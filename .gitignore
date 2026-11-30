@@ -3,3 +3,10 @@ chaitanya-charitamrita/src/CC_SS.pdf
 gaura-krishnodaya/src/Gaura-krsnodaya_scan.pdf
 sources/prema-vivarta/YCUf_*.pdf
 .claude/worktrees/
+
+# Секреты — не в репозитории
+.env
+.env.*
+!.env.example
+*.pem
+*.key
