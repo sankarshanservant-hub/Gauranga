@@ -1,0 +1,466 @@
+# Небожители и пролог (group: celestial). Формат — game/art/CARD-SCHEMA.md.
+# Порядок: 3D-облики (кого встречает герой) → картины пролога и видений (painting) → портреты (portrait).
+# Иконография — каноническая индийская (Пураны, «Брахма-самхита», вайшнавская традиция); где жития дают черты — по ним.
+
+# ───────────── 3D: небожители, которых встречает герой ─────────────
+
+- id: narada
+  lila_db: "@narada"
+  name: {ru: "Нарада Муни", en: "Narada Muni"}
+  group: celestial
+  render: 3d
+  priority: 1
+  first_lila: "P00 Скорбь Нарады о людях Кали-юги"
+  social: sage
+  variants:
+    - key: devarshi
+      age: "ageless, looks about 35"
+      when: "ведущий небесного плана: странствия пролога (P00), весть богам, явление (P01)"
+      face: {shape: long, skin: "fair golden-wheat with a soft inner radiance", build: "slender, light-footed, upright", hair: "long black hair twisted into a high ascetic topknot bound with a strand of tulasi beads, a few loose locks at the temples, clean-shaven"}
+      look_en: "the wandering sage of the gods, an eternal brahmachari who sings the glories of Hari across all worlds; fine long face, high cheekbones, large dark eyes wet with tears of devotion, lean but youthful, ageless rather than old"
+      dress_en: "a knee-length dhoti of light saffron-ochre cotton tied in brahmachari fashion and a matching ochre upper cloth crossing one shoulder; no crown, no gold jewellery"
+      marks_en: "white Vaishnava tilak of two vertical lines with a tulasi-leaf mark on the nose, sandal-paste tilak marks on arms and chest, triple-strand tulasi neck beads, sacred thread, a small garland of forest flowers"
+      props_en: "the mahati vina: a long dark wooden stick zither with two large round gourds, one at each end, carried upright against the left shoulder; small brass kartals (hand cymbals) on a cord in the right hand"
+      palette: ["#d99a3e light saffron ochre", "#f3e9d2 tulasi and tilak white", "#5a3a22 dark vina wood", "#c9a25a brass kartals"]
+      expression_en: "rapt, tearful joy, lips parted as if singing the Holy Name, eyes raised"
+      pose_en: "standing upright, vina held vertically at the left side by its neck, kartals hanging from the right hand"
+  avoid_en: "no crown or tiara, no white silk, no long grey hair (not like the gandharva Chitrasena), no beard, no fantasy wizard look, no wings, no floating clouds hiding the feet"
+  sources: ["ЧМ Сутра 15–37, 117, 157, 276, 468, 505, 514 (Нарада идёт, играя на вине)", "ev-narada-kali-sorrow", "ev-narada-dvaraka-rukmini", "ev-narada-goloka-gaura", "ГКУ 1.44–49 (Нарада — Шриваса)"]
+  notes_ru: "У Лочана Даса Нарада всё время «идёт, играя на вине», плачет от премы, тело его «сверкает, словно солнце» — отсюда вина, слёзы и мягкое сияние. Облик нарочно разведён с готовым Читрасеной (ref/portrait_chitrasena.png: корона, седые длинные волосы, белый шёлк) и гандхарвами: у Нарады пучок, охра, никакого золота; вина — махати с двумя тыквами. По Карнапуре, в лиле Гауры Нарада — Шриваса; облик Шривасы — в pancha-tattva."
+
+- id: brahma
+  lila_db: "@brahma"
+  name: {ru: "Брахма", en: "Lord Brahma"}
+  group: celestial
+  render: 3d
+  priority: 2
+  first_lila: "P00 Кришна наставляет Брахму: четыре шлоки «Бхагаватам»"
+  social: god
+  variants:
+    - key: creator
+      age: "ancient yet vigorous, looks about 60"
+      when: "пролог (P00); незримая хвала Господу в лоне Шачи (P01); боги в доме Мишры (P02)"
+      face: {shape: square, skin: "red-gold, like a lotus at dawn", build: "tall, broad-chested, stately", hair: "four heads, each with a tall cylindrical crown of matted locks (jata-mukuta) set with gold bands; long full white beards on all four faces"}
+      look_en: "the four-faced creator of the universe: four bearded faces looking to the four directions (three visible from the front), four arms, a wise grandfatherly dignity; luminous red-gold skin"
+      dress_en: "a dhoti of deep red silk with a gold border, an upper cloth of white silk, a black antelope skin over the left shoulder, a garland of pink lotuses"
+      marks_en: "sacred thread, gold earrings, armlets and bracelets, sandal-paste marks, a vertical tilak on each forehead"
+      props_en: "upper right hand a crystal rosary (akshamala), upper left hand the Vedas as a bound palm-leaf manuscript, lower left hand a gold water-pot (kamandalu), lower right hand raised in blessing"
+      palette: ["#c8553d red-gold skin", "#8e1f1f deep red silk", "#f2ece0 white silk", "#d4a537 gold"]
+      expression_en: "grave, humble, reverent, as one who has just heard the Lord's own instruction"
+      pose_en: "standing, four arms spread symmetrically away from the body, attributes held at the sides; the four heads in a ring on one neck"
+  avoid_en: "no monstrous or grotesque heads, no fifth head, no fantasy armour, no wings; the swan (hamsa) carrier only in paintings"
+  sources: ["ЧЧ Ади 1.50–56", "ГКУ 1.6–33 («Ведоустый», «Самосущий»)", "ЧБ Ади 2.150–194", "БР 12.1028–1033 («Четырёхликий»)", "ev-krishna-teaches-brahma-catuhshloki"]
+  notes_ru: "Каноническая иконография: четыре лица, четыре руки (чётки, Веды, камандалу), красно-золотистый цвет, белые бороды. В житиях Брахма — «Четырёхликий», «Ведоустый»; Шачи видит его среди богов в доме (БР 12). По житиям Брахма воплощается Харидасом (ГКУ 1.44–49; «Адвайта-пракаша» 7) — облик Харидаса в family, не сходен."
+
+- id: shiva
+  lila_db: "@shiva"
+  name: {ru: "Шива (Махадева)", en: "Lord Shiva (Mahadeva)"}
+  group: celestial
+  render: 3d
+  priority: 2
+  first_lila: "P00 Шива вкушает махапрасад и пляшет"
+  social: god
+  variants:
+    - key: mahadeva
+      age: "eternal, looks about 35"
+      when: "Кайласа (P00); боги славят Господа в лоне Шачи и в доме Мишры (P01–P02)"
+      face: {shape: oval, skin: "camphor-white, faintly ash-dusted, with a blue throat", build: "tall, lean and powerful, ascetic", hair: "long matted locks (jata) piled high and coiled, a crescent moon set in them and a thin sculpted stream of the Ganga springing from the top"}
+      look_en: "the great Vaishnava among the gods, an ascetic of serene power: camphor-white skin, a gentle half-closed gaze, a closed vertical third eye on the forehead, a blue mark on the throat"
+      dress_en: "a tiger skin wrapped around the waist to the knees, tied with a cord; otherwise bare-bodied, smeared with sacred ash"
+      marks_en: "three horizontal lines of ash on the forehead, rudraksha bead necklaces and armlets, small cobras coiled around the neck and upper arms, earrings of coiled serpents"
+      props_en: "a trident (trishula) held upright in the right hand, a small hourglass drum (damaru) tied to the trident shaft"
+      palette: ["#eef0ee camphor white", "#5b7a96 blue throat", "#c08a3e tiger skin", "#6b3b24 rudraksha"]
+      expression_en: "blissful, absorbed in the Holy Name, eyes moist, a faint smile"
+      pose_en: "standing tall, trident planted at the right side, left hand open at the side"
+  avoid_en: "no smoking pipe or intoxicants, no blood, no skulls, no menacing scowl, no blue skin over the whole body (only the throat), no water spray hiding the head"
+  sources: ["ЧМ Сутра 219–249 («Держащий трезубец»)", "ЧБ Ади 2.150–194", "БР 12.1028–1033 («Пятиликий»)", "ev-shiva-mahaprasada-dance"]
+  notes_ru: "Каноническая иконография: белый как камфора, Ганга и полумесяц в джатах, змеи, трезубец, дамару, тигровая шкура, синее горло. Для гаудия-вайшнавов Шива — величайший вайшнав: в прологе он пляшет от крупицы махапрасада, поэтому выражение — блаженство, не грозность. По житиям Садашива — Адвайта Ачарья; облик Адвайты (pancha-tattva) с этим не смешивать."
+
+- id: parvati
+  lila_db: "@parvati"
+  name: {ru: "Парвати (Гаури)", en: "Goddess Parvati (Gauri)"}
+  group: celestial
+  render: 3d
+  priority: 2
+  first_lila: "P00 Обет Парвати раздать махапрасад всем"
+  social: goddess
+  variants:
+    - key: goddess
+      age: "eternal youth, looks about 20"
+      when: "Кайласа: пляска Шивы и обет о махапрасаде (P00)"
+      face: {shape: heart, skin: "fair golden (gauri), warm and luminous", build: "graceful, medium height, full-cheeked", hair: "long black hair in a large bun encircled by a gold diadem and jasmine, sindur in the parting"}
+      look_en: "the gracious consort of Shiva, mother of the world, a fair golden goddess with a broad clear forehead, arched brows and a firm small chin"
+      dress_en: "a deep red silk sari with a broad gold border, draped modestly over both shoulders, end drawn over the bun behind the diadem"
+      marks_en: "red sindur dot and sindur in the parting, conch-shell and gold bangles, gold armlets, nose ring with a pearl, ankle bells"
+      props_en: "a pink lotus held in the left hand; the right hand in a gesture of giving"
+      palette: ["#e8c27a golden skin", "#a3192b deep red silk", "#d4a537 gold border", "#f1c9d2 lotus pink"]
+      expression_en: "resolute and loving, the look of one vowing to give the Lord's remnants to every creature"
+      pose_en: "standing, lotus held low at the left side, right palm open"
+    - key: disguised
+      age: 32
+      when: "богиня в облике брахманки приходит посмотреть Младенца (P02)"
+      face: {shape: heart, skin: "fair golden, toned down to a Bengali wheat colour", build: "graceful, medium height", hair: "long black hair in a low bun under the sari end, sindur in the parting"}
+      look_en: "the same heart-shaped face as the goddess, now an unassuming Bengali brahmin housewife of Navadvipa, only a hint of radiance gives her away"
+      dress_en: "an unbleached cotton sari with a broad green border, end drawn over the head, draped over both shoulders"
+      marks_en: "sindur dot and sindur in the parting, conch-shell and red lac bangles, no other jewellery"
+      props_en: "a brass plate with paddy, durva grass, a small lamp and sweets as gifts for the newborn"
+      palette: ["#e6dcc4 unbleached cotton", "#3f7a4a green border", "#b8873a brass"]
+      expression_en: "hiding a deep joy behind modest lowered eyes, a secret smile"
+      pose_en: "standing, plate held at waist height at the right side"
+  avoid_en: "no midriff, no blouse with sleeves, no fierce Durga attributes, no weapons"
+  sources: ["ЧМ Сутра 219–271", "ГКУ 2.34–38 (Парвати в облике брахманки)", "ЧЧ Ади 13.104–107 (Гаури)", "ev-parvati-mahaprasada-vow"]
+  notes_ru: "У Лочана Даса Парвати (Вайшнави) обижена, что Шива вкусил махапрасад без неё, и даёт обет раздать его всем, вплоть до псов (предание о Вимале в Пури). В P02 она среди богинь, пришедших к Младенцу «в облике брахманок» (ГКУ 2, ЧЧ Ади 13) — тот же овал сердечком, но облик простой. Цвета брахманки разведены с Шачи (белое с красной каймой)."
+
+- id: indra
+  lila_db: "@indra"
+  name: {ru: "Индра", en: "Indra, king of the gods"}
+  group: celestial
+  render: 3d
+  priority: 3
+  first_lila: "P00 Брахма у Молочного океана: молитва о бремени Кали"
+  social: god
+  variants:
+    - key: devaraja
+      age: "eternal, looks about 40"
+      when: "Молочный океан (P00); боги славят Шачи, носящую Господа (P01)"
+      face: {shape: broad, skin: "bright golden-tan", build: "heavy-shouldered, muscular, regal", hair: "thick black hair to the shoulders under a tall jewelled crown, a short trimmed black moustache"}
+      look_en: "the king of heaven, a powerful broad-faced ruler with a strong jaw and a slightly proud bearing softened by awe before the Lord"
+      dress_en: "a dhoti of emerald-green silk with a heavy gold border, a white silk upper cloth over one shoulder, a jewelled belt"
+      marks_en: "tall gold crown (kirita) with rubies, large gold earrings, necklaces of pearls and rubies, gold armlets, a garland of parijata flowers"
+      props_en: "the vajra, a double-pronged golden thunderbolt, held at the right side"
+      palette: ["#c99a5a golden tan", "#1f6b4f emerald silk", "#d4a537 gold", "#f2ece0 white silk"]
+      expression_en: "dignified, humbled, palms ready to fold in prayer"
+      pose_en: "standing, vajra held vertically at the right side"
+  avoid_en: "no thousand eyes on the body, no European armour, no cape, no wings"
+  sources: ["ГКУ 1.11 (Махендра у Молочного океана)", "ЧК 1.5.5–15 (Брахма, Индра и боги славят Шачи)", "ГКУ 1.44–49 (Индра — Пратапарудра)"]
+  notes_ru: "Каноническая иконография: царь богов с ваджрой, в короне; слон Айравата — только в картинах. По Карнапуре, Индра в лиле Гауры — царь Пратапарудра (позже, не в волне)."
+
+- id: ganga-devi
+  lila_db: "@ganga-devi"
+  name: {ru: "Ганга-деви", en: "Ganga Devi, goddess of the Ganges"}
+  group: celestial
+  render: 3d
+  priority: 2
+  first_lila: "P01 Лабхе снится Маха-Вишну; дитя призывает святыни (Пана-тиртха)"
+  social: goddess
+  variants:
+    - key: river-goddess
+      age: "eternal youth, looks about 22"
+      when: "святыни приходят к юному Адвайте (P01); Шачи чтит Гангу (P02); Ганга волнами обходит Гаурангу (P03)"
+      face: {shape: oval, skin: "moon-white with a pearly sheen", build: "tall, willowy, flowing", hair: "very long black hair falling loose to the knees in soft waves, a small crown of pearls and white lotus buds"}
+      look_en: "the holy river as a goddess, born from the feet of Vishnu: a tall moon-white maiden with a long gentle oval face, large liquid eyes and a calm rounded mouth"
+      dress_en: "a sari of white silk with a broad border woven in silver-blue wave pattern, draped over both shoulders, the end flowing behind like a current"
+      marks_en: "a small white sandal-paste dot on the forehead, pearl necklaces and earrings, bangles of white conch and silver, a garland of white lotuses"
+      props_en: "a full water pot (purna-kumbha) with mango leaves held at the left hip, a white lotus in the right hand"
+      palette: ["#f4f3ee moon white", "#7fa7c4 silver-blue waves", "#dfe7ea pearl", "#e9efe3 white lotus"]
+      expression_en: "tender, devoted, quietly overflowing with love for Gauranga"
+      pose_en: "standing, water pot at the left hip, lotus held low at the right side"
+  avoid_en: "no water effects hiding the body, no mermaid tail, no blue skin; the makara carrier only in paintings"
+  sources: ["«Адвайта-пракаша» 2.1–48 (apr-0005)", "Джаянанда, «Детские проказы» (jcm-0022)", "ЧБ Ади 4.18–22 (cb-0032)", "ЧЧ Ади 14.48–61"]
+  notes_ru: "Каноническая иконография: белая богиня с полным кувшином и лотосом, вахана — макара. У Джаянанды Ганга «в смятении любви под видом волн обходит Гаурангу кругом»; Ганга исходит от стоп Вишну — поэтому облик не мирской красавицы, а преданной. Белое с серебристо-синей волной разведено с белыми сари Шачи и брахманок."
+
+- id: prithivi
+  lila_db: "@prithivi"
+  name: {ru: "Притхиви (богиня Земли)", en: "Prithivi, the Earth goddess (Bhudevi)"}
+  group: celestial
+  render: 3d
+  priority: 2
+  first_lila: "P00 Земля жалуется Брахме на бремя Кали-юги"
+  social: goddess
+  variants:
+    - key: bhudevi
+      age: "eternal, looks about 35"
+      when: "жалоба Брахме и путь к Молочному океану (P00); алые стопы Младенца унимают её жар (P02)"
+      face: {shape: round, skin: "dusky dark brown with a greenish-olive undertone, like rich soil", build: "full-bodied, sturdy, motherly", hair: "thick black hair in a heavy low bun with a gold crown, tendrils of young green leaves twined in it"}
+      look_en: "the patient mother Earth: a round, broad-cheeked, motherly face with heavy-lidded sorrowful eyes and a full mouth, a body that bears every burden"
+      dress_en: "a sari of deep leaf-green silk with a wide ochre-brown and gold border patterned with sprouting rice, draped modestly over both shoulders"
+      marks_en: "red sindur dot, gem-studded gold ornaments (she holds all jewels in her womb), bangles of gold and green glass-like stone, a garland of paddy ears and marigolds"
+      props_en: "a blue water lily (utpala) in the right hand, a small gold pot of grain and herbs at the left hip"
+      palette: ["#5e4630 dusky soil skin", "#2f5d3a leaf green", "#8a5a2b ochre-brown border", "#d4a537 gold"]
+      expression_en: "weary and tearful under her burden, yet with a dawning hope"
+      pose_en: "standing heavily, slightly bowed as if under a weight, pot of grain at the left hip"
+  avoid_en: "no globe on the head, no planet imagery, no blue skin; her cow form only in paintings"
+  sources: ["«Гаура-кришнодая» 1.6–13 (gkd-0002, gkd-0003)", "Джаянанда, «Жалоба Земли» (jcm-0009)", "Лочан ЧМ Сутра 219–249 (lcm-0013)", "Мурари 1.6.7 (mkc-0021)"]
+  notes_ru: "В «Гаура-кришнодае» Земля приходит к Брахме «в облике коровы» и дрожит, «словно корова перед гиеной», — корова будет в картине пролога; встречный облик — каноническая Бху-деви: смуглая, в зелёном, с голубым лотосом. У Лочана Земля жалуется Парвати, когда от пляски Шивы проседает в Расаталу."
+
+- id: yogamaya
+  lila_db: "@yogamaya"
+  name: {ru: "Йогамайя (Паурнамаси)", en: "Yogamaya as Paurnamasi"}
+  group: celestial
+  render: 3d
+  priority: 3
+  first_lila: "P00 Причина явления Адвайты: подвижничество Шивы и Маха-Вишну"
+  social: sage
+  variants:
+    - key: paurnamasi
+      age: 72
+      when: "внутренняя энергия, устраивающая игры Господа; во Врадже — старица Паурнамаси (P00–P01)"
+      face: {shape: long, skin: 2, build: "thin, upright, wiry", hair: "silver-white hair gathered in a small knot at the nape, thin silver strands at the temples"}
+      look_en: "a venerable ascetic grandmother of Vraja with a long fine-boned face, deep crow's-feet of kindness, a knowing sidelong smile and very bright black eyes"
+      dress_en: "a plain saffron-ochre cotton cloth of a renunciate woman, wrapped modestly and drawn over the head, a second ochre cloth over the shoulders"
+      marks_en: "white Vaishnava tilak, tulasi neck beads, no jewellery"
+      props_en: "a tall thin bamboo staff in the right hand, tulasi japa beads in the left"
+      palette: ["#c9792e saffron ochre", "#eceae4 silver hair", "#5a7a3a tulasi green"]
+      expression_en: "playful wisdom, as one who quietly arranges everything behind the scenes"
+      pose_en: "standing very upright, staff planted at the right side"
+  avoid_en: "no witch-like features, no hunched crone, no magic effects; not the same face as the sleep-goddess Nidra"
+  sources: ["«Адвайта-пракаша» 1.1–15 (apr-0001)", "«Махабхава-пракаша» 3 (mpk-0021: Йогамайя-Субхадра)", "«Гаура-чарита-чинтамани» 17.55–62 (gcc-0024)", "«Гаура-кришнодая» 1.44–49 (Паурнамаси — Сита)"]
+  notes_ru: "Йогамайя — внутренняя энергия Господа (не внешняя майя). Встречный облик — Паурнамаси, старица-подвижница Враджа, будящая Кришну вместе с Яшодой (ГЧЧ 17). Отдельная богиня сна Нидра уже есть (ref/portrait_nidra.png) — лица не повторять. По «Гаура-кришнодае», Паурнамаси в лиле Гауры — Сита, жена Адвайты (облик Ситы — в family)."
+
+- id: maya-durga
+  lila_db: "@durga"
+  name: {ru: "Майя-деви (Дурга)", en: "Maya Devi (Durga)"}
+  group: celestial
+  render: 3d
+  priority: 3
+  first_lila: "P01 Майя-деви испытывает Харидаса и получает имя Кришны"
+  social: goddess
+  variants:
+    - key: durga
+      age: "eternal, looks about 30"
+      when: "Дурга — служанка Господа, держательница внешнего мира («Ганга и Дурга — Мои служанки», P03)"
+      face: {shape: diamond, skin: "molten gold with a warm crimson glow", build: "tall, strong-shouldered, majestic", hair: "long black hair partly loose behind, crowned with a tall gold crown (mukuta)"}
+      look_en: "the ten-armed mother goddess who rules the material world in the service of the Lord: a diamond-shaped face with wide-set enormous eyes, a third eye, a straight nose and a calm commanding mouth"
+      dress_en: "a sari of crimson silk with a broad gold border, draped over both shoulders, a gold breast-band hidden under the sari end"
+      marks_en: "sindur dot and sindur in the parting, a vertical third eye, heavy gold necklaces, armlets on all ten arms, conch-shell and gold bangles, nose ring"
+      props_en: "ten arms holding, symmetrically, trident, discus, sword, shield, bow, arrow, conch, noose, bell and a lotus; all weapons clean and held upright"
+      palette: ["#e0a64a molten gold", "#b01e2e crimson silk", "#d4a537 gold"]
+      expression_en: "majestic, stern yet maternal, utterly obedient to the Lord"
+      pose_en: "standing frontally, the ten arms fanned out symmetrically on both sides, weapons pointing up"
+    - key: maya
+      age: "eternal, looks about 25"
+      when: "три лунные ночи у пещеры Харидаса (P01)"
+      face: {shape: diamond, skin: "molten gold, radiant as moonlight", build: "tall, graceful", hair: "long black hair in a smooth bun with jasmine, sindur in the parting"}
+      look_en: "the same diamond-shaped face as the goddess, two-armed, as a radiant unknown lady of unearthly beauty who comes at night to the cave of Haridasa; dignified, not seductive"
+      dress_en: "a deep crimson silk sari with a fine gold border, draped modestly over both shoulders and over the head"
+      marks_en: "sindur dot, conch-shell bangles, small gold earrings"
+      props_en: "none, palms joined to bow before tulasi"
+      palette: ["#e0a64a golden skin", "#8f1426 deep crimson silk"]
+      expression_en: "at first enigmatic and testing, at the end humble and grateful, receiving the Holy Name"
+      pose_en: "standing, palms joined at the chest"
+  avoid_en: "no blood, no severed heads, no demon under her feet, no revealing clothes, no flirtation; not the dark goddess Kali; not the eight-armed vision of the Lord"
+  sources: ["ЧЧ Антья 3.225–258 (cc-4035)", "ЧЧ Ади 14.48–61 (cc-0211)", "«Према-виласа» (Дурга — служанка Кришны)"]
+  notes_ru: "Майя — внешняя энергия, служанка Господа; в ЧЧ (Антья 3) она приходит к Харидасу «сияющей женщиной», испытывает его три ночи и сама просит имя Кришны — сцена благоговейная, без мирского: облик строгий и скромный. Дурга — каноническая десятирукая (без Махиши и крови); лев — только в картинах. Не путать с видением восьмирукого Господа (ref/vision_ashtabhuja.png)."
+
+- id: sarasvati
+  lila_db: "@sarasvati-devi"
+  name: {ru: "Сарасвати", en: "Goddess Sarasvati"}
+  group: celestial
+  render: 3d
+  priority: 3
+  first_lila: "P02 Богини в облике брахманок благословляют Младенца"
+  social: goddess
+  variants:
+    - key: goddess
+      age: "eternal youth, looks about 18"
+      when: "богиня учёности и речи"
+      face: {shape: long, skin: "snow-white, like jasmine and the autumn moon", build: "slim, tall, poised", hair: "long black hair in a single thick braid over one shoulder, a delicate pearl diadem with a white lotus"}
+      look_en: "the goddess of learning and speech: a youthful long face with a high clear forehead, finely drawn brows, thoughtful downcast eyes and a small serene mouth"
+      dress_en: "a sari of white silk with a narrow border of silver and pale sky-blue, draped over both shoulders"
+      marks_en: "a small white sandal dot, pearl necklace, pearl earrings, white conch bangles"
+      props_en: "a kachchhapi vina with a flat tortoise-shell-shaped body held upright at the left side, a palm-leaf manuscript in the right hand, a crystal rosary around the wrist"
+      palette: ["#f7f6f2 snow white", "#a9c7dc pale sky blue", "#c9ccd0 silver"]
+      expression_en: "serene, inward, attentive, as if listening to a hymn"
+      pose_en: "standing, vina held vertically at the left side, book in the right hand at the side"
+    - key: disguised
+      age: 30
+      when: "в облике брахманки приходит к новорождённому (P02)"
+      face: {shape: long, skin: "very fair wheat, faintly luminous", build: "slim, tall", hair: "long black braid coiled into a bun under the sari end, sindur in the parting"}
+      look_en: "the same long thoughtful face as the goddess, now a quiet learned brahmin wife of Navadvipa"
+      dress_en: "an off-white handloom cotton sari with a narrow indigo-blue border, end over the head"
+      marks_en: "sindur dot and sindur in the parting, conch-shell and red lac bangles"
+      props_en: "a small clay lamp and a garland of white jasmine as a gift"
+      palette: ["#efe9dc off-white cotton", "#2f3f7a indigo border"]
+      expression_en: "composed, eyes shining as she gazes at the child"
+      pose_en: "standing, lamp held at waist height on the right"
+  avoid_en: "no peacock, no four arms in the meeting form, no modern veena with frets of metal, no blouse with sleeves"
+  sources: ["ЧЧ Ади 13.104–107 (cc-0195)", "«Гаура-кришнодая» 2.34–38 (gkd-0012)"]
+  notes_ru: "Каноническая бенгальская иконография: белая богиня с виной и книгой, вахана — лебедь (в картинах). В ЧЧ Ади 13 и «Гаура-кришнодае» Сарасвати среди богинь, пришедших к Младенцу «в облике брахманок». Вина нарочно другая, чем у Нарады и гандхарвов: плоская качхапи."
+
+- id: aditi
+  lila_db: "@aditi"
+  name: {ru: "Адити, мать богов", en: "Aditi, mother of the gods"}
+  group: celestial
+  render: 3d
+  priority: 3
+  first_lila: "P02 Неузнанные богини благословляют Младенца; Адити желает Ему долгой жизни"
+  social: goddess
+  variants:
+    - key: goddess
+      age: "eternal, looks about 50"
+      when: "мать богов, мать Ваманы"
+      face: {shape: round, skin: "warm golden-wheat", build: "plump, motherly, medium height", hair: "black hair with silver streaks in a large bun, a modest gold crown-band"}
+      look_en: "the mother of the gods and of Lord Vamana: a round, kindly, dimpled matron's face, soft double chin, deep laughing eyes"
+      dress_en: "a sari of maroon silk with a broad gold border, draped over both shoulders and over the head"
+      marks_en: "sindur dot and sindur in the parting, conch-shell and gold bangles, a gold necklace, nose ring"
+      props_en: "a gold plate with unhusked rice and durva grass for blessing"
+      palette: ["#d3a46e golden wheat", "#6e1f2a maroon silk", "#d4a537 gold"]
+      expression_en: "smiling, blessing, full of motherly delight"
+      pose_en: "standing, plate held at waist height on the left"
+    - key: disguised
+      age: 60
+      when: "неузнанной касается головы Младенца рисом и дурвой: «Живи долго!» (P02)"
+      face: {shape: round, skin: "golden-wheat, slightly weathered", build: "plump, a little stooped", hair: "grey hair in a low bun under the sari end, sindur in the parting"}
+      look_en: "the same round dimpled face, now an elderly Bengali brahmin matron with laughter lines, indistinguishable from the old women of the neighbourhood except for her light"
+      dress_en: "a sari of golden-beige tussar silk with a narrow maroon border, end over the head"
+      marks_en: "sindur, old conch-shell and red lac bangles"
+      props_en: "a cane basket tray with unhusked rice, durva grass and a few bananas"
+      palette: ["#cdb48a tussar beige", "#6e1f2a maroon border", "#8f7a4a cane basket"]
+      expression_en: "beaming, touching the child's head in blessing"
+      pose_en: "standing, slightly stooped, basket held at the left hip"
+  avoid_en: "no blouse with sleeves, no modern jewellery"
+  sources: ["ЧБ Ади 3.32–42 (cb-0027)", "Мурари 1.5.5–15 (mkc-0015: боги славят Шачи как Адити)"]
+  notes_ru: "ЧБ Ади 3: «мать богов Адити, улыбаясь, касается головы Младенца рисом и травой дурва: „Живи долго!“». Пожилая матрона, чтобы отличаться от молодых богинь; в облике брахманки — тусор, а не белое с красной каймой (Шачи)."
+
+- id: vrinda-devi
+  lila_db: "@vrinda-devi"
+  name: {ru: "Вринда-деви", en: "Vrinda Devi"}
+  group: celestial
+  render: 3d
+  priority: 3
+  first_lila: "P00 Происхождение облика Джаганнатхи: Кришна в Двараке, царицы, Вринда и рассказ Рохини"
+  social: goddess
+  variants:
+    - key: forest-goddess
+      age: "eternal youth, looks about 17"
+      when: "богиня леса Вриндавана, устроительница игр Радхи и Кришны (P00)"
+      face: {shape: heart, skin: "warm molten-gold, sun-kissed", build: "small, quick, lively", hair: "long black hair in a loose side braid woven with fresh leaves, tulasi sprigs and small wild flowers"}
+      look_en: "the forest goddess of Vrindavana and organiser of the Divine Couple's meetings: a small lively heart-shaped face with bright alert eyes, an upturned nose and a ready smile"
+      dress_en: "a sari of fresh leaf-green cotton-silk printed by hand with no pattern but woven with small white flower dots, with a narrow pink border, draped over both shoulders"
+      marks_en: "a small round tilak dot of sandal, a necklace of tulasi beads and forest flowers, bangles of twisted creeper, a garland of tulasi"
+      props_en: "a green parrot perched on the left wrist, a small cane basket of flowers at the right side"
+      palette: ["#e0aa55 molten gold", "#4f8a3c leaf green", "#e79bb0 pink border", "#3fae5a parrot green"]
+      expression_en: "alert, merry, conspiratorial, devoted"
+      pose_en: "standing, parrot on the raised left wrist close to the body, basket at the right side"
+  avoid_en: "not a tree-spirit or dryad, no fantasy elf features, no sindur, no leaves growing from the skin"
+  sources: ["«Махабхава-пракаша» 3.153–215 (mpk-0021)", "ЧЧ Ади 4.121–136 (cc-0048)", "«Гаура-чарита-чинтамани» 17.55–62 (gcc-0024: Вринда будит Пару голосами птиц)"]
+  notes_ru: "Вринда — богиня леса Вриндавана, устроительница игр Радхи и Кришны; у Нарахари (ГЧЧ 17) она будит Пару голосами птиц — отсюда попугай. В «Махабхава-пракаше» царицы Двараки идут к ней за ответом о Радхе. Девичий облик без синдура; с туласи (Вринда и туласи едины)."
+
+- id: yama
+  lila_db: "@yama"
+  name: {ru: "Яма (Дхармараджа)", en: "Yamaraja, lord of death and justice"}
+  group: celestial
+  render: 3d
+  priority: 3
+  first_lila: "P01 Сон Лабхи: Хари-Хара поёт «Харе Кришна»; Яма просит Его сокрыться"
+  social: god
+  variants:
+    - key: dharmaraja
+      age: "eternal, looks about 50"
+      when: "во сне Лабхи просит Хари-Хару сокрыться, ибо грешники спасутся (P01)"
+      face: {shape: square, skin: "deep dusky green-black (shyama), sombre", build: "massive, heavy-set, imposing", hair: "black hair under a dark gold crown, a thick black curling moustache and short square beard"}
+      look_en: "the lord of death and judge of souls, one of the great devotees: a heavy square face with a broad nose, deep-set searching eyes and a stern mouth that softens into reverence"
+      dress_en: "a dhoti of dark blood-red silk (deep madder, not bright) with a black-and-gold border, a dark red upper cloth, a broad gold belt"
+      marks_en: "dark gold crown, heavy gold earrings and armlets, a necklace of large dark beads, white Vaishnava tilak (he is a great devotee)"
+      props_en: "a long iron-bound mace (danda) in the right hand and a coiled noose (pasha) in the left, both held at the sides"
+      palette: ["#2f3a30 dusky green-black", "#6b1c1c deep madder red", "#a8863a dark gold", "#3a3a3a iron"]
+      expression_en: "grave and just, yet humble and pleading before the Lord"
+      pose_en: "standing solidly, mace upright at the right side, noose hanging from the left hand"
+  avoid_en: "no horns, no skulls, no monstrous fangs, no fire; the buffalo carrier only in paintings; not a demon"
+  sources: ["«Адвайта-пракаша» 1.54–81 (apr-0003)"]
+  notes_ru: "Каноническая иконография: тёмный, в красном, с булавой и петлёй, вахана — буйвол. Яма — один из двенадцати махаджан, поэтому с вайшнавским тилаком и почтительный, а не страшилище. В «Адвайта-пракаше» он просит Хари-Хару сокрыться: иначе все грешники спасутся."
+
+- id: kali-personified
+  lila_db: "@kali-personified"
+  name: {ru: "Кали (олицетворение века Кали)", en: "Kali, the personified Age of Kali"}
+  group: celestial
+  render: 3d
+  priority: 2
+  first_lila: "P01 Кали и Адхарма: явление в полнолуние во время затмения"
+  social: king
+  variants:
+    - key: king-of-the-age
+      age: "looks about 45"
+      when: "царь эпохи в аллегорических сценах: опечален явлением, дрожит от киртана детей (P01–P03)"
+      face: {shape: broad, skin: "sooty ash-grey dark", build: "corpulent, flabby, heavy-jowled", hair: "oily black hair hanging lank from under a lopsided gaudy crown, a thin straggling moustache"}
+      look_en: "a low-born usurper dressed as a king, the master of quarrel and hypocrisy: a broad coarse face with small restless suspicious eyes, puffy cheeks and a sneering mouth; threatening but pitiable, never gory"
+      dress_en: "ill-fitting royal clothes worn carelessly: a stained crimson-and-black brocade dhoti with tarnished gold, a gaudy purple upper cloth slipping off the shoulder"
+      marks_en: "too many cheap gold necklaces and rings, a tarnished crown set askew, dice hanging from the belt, no tilak, no sacred thread"
+      props_en: "a short heavy wooden club held at the right side"
+      palette: ["#4a4744 sooty grey", "#7a1f2a stained crimson", "#5a2a6a gaudy purple", "#8c7a3a tarnished gold"]
+      expression_en: "scowling arrogance cracking into fear at the sound of the Holy Name"
+      pose_en: "standing heavily, belly forward, club hanging at the right side"
+  avoid_en: "not the goddess Kali: no tongue, no garland of heads, no blood, no demon horns or fangs, no fire; not comic"
+  sources: ["«Чайтанья-чандродая» 1, интерлюдия (ccd-0005, ccd-0006)", "ЧБ Ади 2.211–234 (cb-0023: «только Кали опечален»)", "пада Мурари (pad-0271: «Кали дрожит»)", "Бхаг. 1.16–17 (Кали в царском облике бьёт быка и корову)"]
+  notes_ru: "Олицетворение века, а не богиня Кали. Облик — по «Бхагавате» 1.17: шудра в царском наряде с дубиной (кости — одно из его прибежищ). В «Чайтанья-чандродае» он с Адхармой перечисляет нисшедших спутников; в ЧБ и падах он печалится и дрожит от имени Хари. Грозный, но не кровавый."
+
+- id: adharma
+  lila_db: "@adharma"
+  name: {ru: "Адхарма (Беззаконие)", en: "Adharma, Irreligion personified"}
+  group: celestial
+  render: 3d
+  priority: 3
+  first_lila: "P01 Кали и Адхарма: о спутниках, нисшедших прежде Господа"
+  social: servant
+  variants:
+    - key: crony
+      age: "looks about 40"
+      when: "друг и слуга Кали в аллегорической интерлюдии (P01)"
+      face: {shape: long, skin: "sallow yellow-grey", build: "thin, narrow-shouldered, slightly crooked", hair: "thinning greasy hair combed sideways, patchy stubble"}
+      look_en: "the sly companion and flatterer of Kali: a long pinched face with a sharp chin, darting sideways glance and an ingratiating half-smile"
+      dress_en: "a once-fine mustard-yellow dhoti, frayed and soiled, a torn shawl of faded green silk"
+      marks_en: "a smudged fake tilak, mismatched rings, a pouch of coins at the waist"
+      props_en: "a crooked walking stick in the left hand"
+      palette: ["#b9a77a sallow skin", "#b8932e mustard yellow", "#5f6b4a faded green"]
+      expression_en: "fawning, anxious, scheming"
+      pose_en: "standing slightly crooked, leaning on the stick at the left side"
+  avoid_en: "no demon features, no horns, not comic caricature"
+  sources: ["«Чайтанья-чандродая» 1, интерлюдия (ccd-0005, ccd-0006)"]
+  notes_ru: "Аллегорическое лицо из пролога пьесы Карнапуры; черт внешности текст не даёт — условно: льстец-приживал, противоположность Кали по сложению (худой против тучного)."
+
+- id: kumaras
+  lila_db: "@sanaka-kumaras"
+  name: {ru: "Четыре Кумара (Санака, Сананда, Санатана, Санат-кумара)", en: "The four Kumaras"}
+  group: celestial
+  render: 3d
+  priority: 3
+  first_lila: "P00 Рассказ Брахмы: Хамса, четыре шлоки и происхождение «Бхагаваты»"
+  social: sage
+  variants:
+    - key: sanaka
+      age: 5
+      when: "вечно пятилетние мудрецы, сыновья Брахмы: рассказ Брахмы (P00), хвала в лоне Шачи (P01)"
+      face: {shape: round, skin: "fair luminous golden", build: "small child, sturdy", hair: "black hair tied in a small topknot on the crown, shaven around"}
+      look_en: "the eldest of four eternally five-year-old sages: a round serene child's face with grave wise eyes, the gaze of a great ascetic in a small body"
+      dress_en: "a simple loincloth of beaten bark cloth (valkala) and a short bark-cloth upper wrap across one shoulder"
+      marks_en: "white Vaishnava tilak, a small tulasi bead necklace, sacred thread"
+      props_en: "a tiny water pot (kamandalu) at the right side"
+      palette: ["#e3c58e luminous gold", "#8b6a45 bark brown", "#f2ece0 tilak white"]
+      expression_en: "calm and deeply attentive"
+      pose_en: "standing, child proportions, pot hanging from the right hand"
+    - key: sananda
+      age: 5
+      when: "второй из Кумаров"
+      face: {shape: oval, skin: "fair luminous wheat", build: "small child, slender", hair: "black curly hair in a small topknot"}
+      look_en: "a slender oval-faced five-year-old sage with long-lashed downcast eyes and a gentle smile"
+      dress_en: "the same simple bark-cloth loincloth and bark upper wrap"
+      marks_en: "white Vaishnava tilak, tulasi beads, sacred thread"
+      props_en: "a sprig of tulasi held in the right hand"
+      palette: ["#e8cf9e luminous wheat", "#8b6a45 bark brown"]
+      expression_en: "tender, inwardly joyful"
+      pose_en: "standing, tulasi sprig held low at the right side"
+    - key: sanatana
+      age: 5
+      when: "третий из Кумаров"
+      face: {shape: square, skin: "fair golden, a shade warmer", build: "small child, stocky", hair: "black straight hair in a small topknot"}
+      look_en: "a square-jawed five-year-old sage with a broad forehead and thoughtful frowning brows"
+      dress_en: "the same simple bark-cloth loincloth and bark upper wrap"
+      marks_en: "white Vaishnava tilak, tulasi beads, sacred thread"
+      props_en: "a bound palm-leaf manuscript at the left side"
+      palette: ["#dcb57a warm gold", "#8b6a45 bark brown"]
+      expression_en: "earnest, questioning"
+      pose_en: "standing, manuscript held at the left side"
+    - key: sanat-kumara
+      age: 5
+      when: "четвёртый из Кумаров"
+      face: {shape: heart, skin: "fair luminous, almost white-gold", build: "small child, light", hair: "black wavy hair in a small topknot"}
+      look_en: "a heart-faced five-year-old sage with a pointed chin and wide shining eyes, the liveliest of the four"
+      dress_en: "the same simple bark-cloth loincloth and bark upper wrap"
+      marks_en: "white Vaishnava tilak, tulasi beads, sacred thread"
+      props_en: "small kartals in the right hand"
+      palette: ["#efdcae white-gold", "#8b6a45 bark brown"]
+      expression_en: "bright, wondering, about to sing"
+      pose_en: "standing, kartals hanging at the right side"
+  avoid_en: "no nudity, no adult features or beards, no cherub wings, not ordinary village boys"
+  sources: ["Лочан ЧМ Сутра 288–318 (lcm-0017)", "Лочан ЧМ Ади, «Джанма-лила» 31–46 (lcm-0034)", "«Према-виласа» 24.290–320 (pvl-0257)", "«Адвайта-пракаша» 7 (apr-0022)"]
+  notes_ru: "Каноническая иконография: четыре мальчика-мудреца, вечно пятилетние; в Пуранах они нагие, у нас — в лубяной набедренной повязке. Одна карточка, четыре лица. У Лочана Брахма рассказывает об их сомнении и ответе Хамсы; в лоне Шачи Господа славят «Брахма, Шива, Санака и другие»."

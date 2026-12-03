@@ -1,0 +1,196 @@
+# NPC сцен P01–P03 — типы фигур (не отдельные лица). Основа — CAST-navadvipa.md, часть 2, и сцены базы лил P01–P03.
+# Каждый тип — одна карточка, варианты — разные люди этого типа (лицо, оттенок кожи, сложение, ткань), чтобы толпа не была одинаковой.
+# Быт и одежда — по карточкам material-culture (mc-…; ветка claude/determined-shannon-vbm76p).
+
+- id: npc-neighbor-women
+  name: {ru: "Соседки и женщины Навадвипы", en: "Women of Navadvipa"}
+  group: npc
+  render: 3d
+  priority: 1
+  first_lila: "P02 Женщины Навадвипы у новорождённого; P03 соседки Шачи"
+  social: married-woman
+  variants:
+    - key: young-wife
+      age: 19
+      when: "молодая жена, возвращается с Ганги (P02–P03)"
+      face: {shape: heart, skin: 2, build: slight, hair: "long black hair in a single heavy plait, centre parting with fresh sindur, under the sari end"}
+      look_en: "shy young Bengali wife, pointed chin, wide-set almond eyes, small mouth, slender neck"
+      dress_en: "unbleached cream handloom cotton sari with a narrow leaf-green border, wrapped over both shoulders and drawn over the head, damp at the hem from the river"
+      marks_en: "bright red sindur in the parting and a small red dot, one pair of white conch-shell bangles and red lac bangles, tiny gold nose stud"
+      props_en: "small brass lota of Ganga water in one hand, a wet folded cloth over the forearm"
+      palette: ["#e9dfc6 unbleached cotton", "#4f7a3a leaf-green border", "#b3262b sindur"]
+      expression_en: "modest, glancing down, a hidden smile"
+    - key: mother-hip
+      age: 27
+      when: "мать с ребёнком на бедре, соседка Шачи (P02–P03)"
+      face: {shape: long, skin: 5, build: sturdy, hair: "thick wavy black hair in a low loose knot, sindur in the parting"}
+      look_en: "strong, warm village mother, long face with a high forehead, broad nose, full lips, laugh lines already at the eyes"
+      dress_en: "handloom cotton sari in a red-and-white small check (gamcha weave), worn tucked up for housework, end over the head and the left shoulder"
+      marks_en: "sindur in the parting and a red dot, white conch-shell bangles and a plain iron bangle on the left wrist, small gold nose ring"
+      props_en: "a naked toddler boy (2 years) sitting on her left hip, with a black cord round his waist and a black kajal dot on his cheek"
+      palette: ["#b8402f red check", "#f0e8d8 white check", "#3a2a1e iron bangle"]
+      expression_en: "amused, mid-gossip, eyebrows raised"
+      pose_en: "standing with the child on her left hip, right arm slightly away from the body"
+    - key: elder
+      age: 62
+      when: "пожилая соседка, жена брахмана, мужа ещё не потеряла (P02–P03)"
+      face: {shape: square, skin: 3, build: stout, hair: "thin grey hair in a small bun, faded sindur in the parting"}
+      look_en: "authoritative old matron, square jaw, heavy eyelids, deep lines from nose to mouth, lips reddened by betel"
+      dress_en: "white cotton sari with a broad dark-red border (a palm wide), heavy and soft with washing, drawn over the head"
+      marks_en: "faded sindur, old conch-shell bangles worn thin, a plain iron bangle, a thin gold chain"
+      props_en: "small brass betel box (bata) held at her side"
+      palette: ["#f1ece0 white", "#7e1f1c broad dark-red border", "#b88a3a brass"]
+      expression_en: "shrewd, kindly, about to give advice nobody asked for"
+    - key: widow
+      age: 55
+      when: "вдова в белом без каймы, соседка (P02–P03)"
+      face: {shape: diamond, skin: 4, build: thin, hair: "grey-black hair pulled straight back, completely covered by the sari end"}
+      look_en: "quiet, austere widow, narrow forehead and chin with prominent cheekbones, hollow cheeks, gentle deep-set eyes"
+      dress_en: "plain white cotton sari with no border at all, coarse and spotless, drawn over the head and both shoulders"
+      marks_en: "no sindur, no bangles, no ornaments except a single strand of small tulasi beads at the throat"
+      props_en: "a small brass tray with a few tulasi leaves and a lamp wick"
+      palette: ["#f4f1ea plain white", "#6f6a4e tulasi beads"]
+      expression_en: "calm, inward, softly praying"
+    - key: maid
+      age: 35
+      when: "служанка-шудра в доме брахмана (по образцу Духкхи), носит воду (P02–P03)"
+      face: {shape: broad, skin: 6, build: wiry, hair: "coarse black hair twisted into a tight knot at the nape, sindur in the parting"}
+      look_en: "hard-working low-caste maidservant, broad flat face, wide nose, strong jaw, bright dark eyes, sinewy arms"
+      dress_en: "short coarse unbleached cotton sari with a thin black border, wrapped high to the calves and tucked at the waist for work, end over the shoulder and head"
+      marks_en: "sindur and red dot, cheap plain conch-shell bangles, a black thread on the upper arm"
+      props_en: "large round clay water pot (kalashi) on the hip, a broom of palm-leaf ribs in the other hand"
+      palette: ["#cdbb98 coarse unbleached", "#1f1b18 black border", "#9a5a35 clay pot"]
+      expression_en: "cheerful, unhurried, a little tired"
+      pose_en: "standing with the clay pot on her right hip"
+    - key: noble
+      age: 40
+      when: "знатная горожанка в тусор-шёлке, на празднике рождения (P02)"
+      face: {shape: oval, skin: 1, build: plump, hair: "glossy black hair in a large knot at the nape with a string of small pearls, sindur in the parting"}
+      look_en: "dignified wealthy townswoman, soft oval face, double chin, arched brows, kohl-lined large eyes"
+      dress_en: "golden-brown tussar silk sari with a deep maroon border woven with a simple gold-thread stripe, draped over both shoulders and over the head, covering the upper body"
+      marks_en: "sindur at the hairline with a small dot of sandal paste below, conch-shell bangles capped with gold, gold armlets, a heavy gold necklace, pearl nose ring"
+      props_en: "a folded betel leaf (pan) in the left hand"
+      palette: ["#b88a4a tussar silk", "#5e1a22 maroon border", "#d4a640 gold"]
+      expression_en: "gracious, slightly condescending, pleased with the celebration"
+  avoid_en: "no stitched blouse with sleeves, no printed fabric, no modern jewellery, no vertical tilak on married women, no sensual or glamorous poses"
+  sources: ["ЧБ Ади 4.21", "ЧБ Ади 7.17–22", "ЧЧ Ади 13.110–114", "ЧБ Мадхья 9.40–41 (Духкхи)", "mc-sari", "mc-shankha-bangles", "mc-sindur-kunkuma", "mc-widow-dress", "mc-cloth-border", "mc-silk-kinds", "mc-womens-festive-attire", "mc-household-servants", "mc-neighbours-gossip"]
+  notes_ru: "Дополняют готовую соседку (ref/portrait_neighbor.png: средних лет, круглое лицо, индиго с золотистой каймой) — здесь другие возраста, ткани и каймы. Знатная — по описанию нарядных горожанок у Лочана (Ади, ч. 10, 14); служанка — по образцу Духкхи; вдова — по «Манаса-мангалу» (белое без каймы, без украшений)."
+
+- id: npc-birth-women
+  name: {ru: "Женщины у новорождённого", en: "Women at the newborn's house"}
+  group: npc
+  render: 3d
+  priority: 1
+  first_lila: "P01–P02 Явление Господа; праздник рождения в доме Мишры"
+  social: married-woman
+  variants:
+    - key: midwife
+      age: 58
+      when: "повитуха (дхатри-мата), принимает роды в сутика-гхаре (P01–P02)"
+      face: {shape: round, skin: 5, build: "short, strong", hair: "salt-and-pepper hair in a tight bun, faded sindur"}
+      look_en: "capable old village midwife, round weathered face, small bright eyes, strong forearms and worn hands"
+      dress_en: "coarse unbleached cotton sari with a narrow brown border, sleeveless, end tied firmly round the waist for work and pulled over the head"
+      marks_en: "faded sindur, old conch-shell bangles pushed up the forearm, a red protective thread on the wrist"
+      props_en: "a small brass bowl of warm mustard oil and a folded soft white cloth for the baby"
+      palette: ["#c9b48e unbleached", "#6b4a2b brown border", "#b0812f brass bowl"]
+      expression_en: "brisk, unflappable, tender underneath"
+    - key: conch
+      age: 30
+      when: "женщина с раковиной-шанкхой: трубит в миг рождения и на празднике (P01–P02)"
+      face: {shape: oval, skin: 3, build: medium, hair: "long black hair in a coiled bun with a small jasmine garland, sindur in the parting"}
+      look_en: "joyful young matron, full cheeks, straight nose, eyes shining with celebration"
+      dress_en: "turmeric-yellow cotton sari with a broad red border, festive, drawn over the head and both shoulders"
+      marks_en: "sindur and a red dot, white conch-shell bangles and red lac bangles, small gold earrings"
+      props_en: "a large white conch shell (shankha) held to her lips in the portrait, held at her side in the sheet"
+      palette: ["#d9a62c turmeric yellow", "#b02a24 red border", "#f3ead8 conch"]
+      expression_en: "cheeks puffed, blowing the conch, eyes laughing"
+    - key: gifts
+      age: 45
+      when: "женщина с подносом даров, издающая улу-дхвани (P02)"
+      face: {shape: long, skin: 2, build: tall, hair: "black hair with a few grey strands, smooth knot, sindur in the parting"}
+      look_en: "tall gracious woman, long face, thin aquiline nose, mouth open in the trilling ulu cry, hand raised near the lips"
+      dress_en: "deep madder-red cotton sari with a thin golden-yellow border, end over the head"
+      marks_en: "sindur and a red dot, conch-shell bangles, a thin gold necklace, kajal-lined eyes"
+      props_en: "a flat woven bamboo tray (kula) heaped with puffed rice (khai), bananas, a coconut, betel leaves and areca nuts, a tiny oil pot and a small wooden sindur box"
+      palette: ["#8f2a22 madder red", "#d8b23a yellow border", "#c9a46a bamboo tray"]
+      expression_en: "ecstatic, trilling ulu-ulu"
+      pose_en: "tray carried on the left palm at shoulder height, right hand near the mouth (sheet: tray at the side)"
+  avoid_en: "no blood, no birth scene, no stitched blouse with sleeves, no modern objects, no vertical tilak on married women"
+  sources: ["ЧЧ Ади 13.96, 13.104–110", "ЧБ Ади 3.32–33, 4.21", "Джаянанда, Надия-кханда, отр. 5 (повитуха Нараяни)", "mc-ulu-dhvani", "mc-auspicious-gifts", "mc-jatakarma", "mc-sutika-ghar", "mc-conch-and-bells"]
+  notes_ru: "Повитуха у Джаянанды названа Нараяни, «мать-кормилица» (не путать с Нараяни, племянницей Шривасы); примет её облика нет — облик условный. Женщины с раковиной и подносом — по ЧЧ Ади 13 (дары: синдур, куркума, масло, кхаи, кокосы, бананы) и обычаю улу-дхвани. Малини и жена Чандрашекхары — лица семьи, не эти NPC."
+
+- id: npc-child-thieves
+  name: {ru: "Воры, унёсшие Нимая", en: "The two thieves who carried Nimai away"}
+  group: npc
+  render: 3d
+  priority: 1
+  first_lila: "P03 Воры уносят Нимая ради украшений"
+  social: low-caste
+  variants:
+    - key: a
+      age: 35
+      when: "первый вор: несёт Нимая на плечах, угощает сандешем (P03)"
+      face: {shape: diamond, skin: 5, build: "lean, wiry", hair: "shoulder-length black hair tied with a strip of cloth, short scruffy beard"}
+      look_en: "ordinary-looking townsman who could pass for a fond father, angular face with sharp cheekbones, quick narrow eyes, easy friendly smile"
+      dress_en: "knee-length coarse grey-brown cotton dhoti, a faded checked gamcha thrown over one shoulder, bare chest"
+      marks_en: "no tilak, a black thread amulet on the upper arm"
+      props_en: "a sal-leaf packet with a few sandesh sweets"
+      palette: ["#8a7a62 grey-brown dhoti", "#a5483a faded red check"]
+      expression_en: "coaxing, fatherly smile, eyes sliding sideways to the child's gold bracelets"
+    - key: b
+      age: 28
+      when: "второй вор: «Мы уже почти дома» (P03)"
+      face: {shape: round, skin: 4, build: stocky, hair: "thick black hair in a knot at the crown, heavy moustache, clean-shaven chin"}
+      look_en: "thickset young man, round face, heavy brows, small eyes, a nervous habit of glancing over his shoulder"
+      dress_en: "unbleached cotton dhoti with a narrow indigo border, a plain cloth knotted round the waist as a belt, bare chest"
+      marks_en: "a brass ring in one ear"
+      props_en: "a small bundle tied in cloth hanging from the hand"
+      palette: ["#d6c8a8 unbleached", "#2e3d6b indigo border"]
+      expression_en: "hurried, greedy, a little uneasy"
+  avoid_en: "not caricatured villains: no scars, no eye-patches, no daggers, no menacing grins; ordinary men of the street"
+  sources: ["ЧБ Ади 4.108–132", "ЧЧ Ади 14.38", "Гаура-кришнодая 3.24–29", "mc-child-thieves", "mc-child-ornaments"]
+  notes_ru: "Прохожие принимали их за отца с сыном (ЧБ Ади 4.112) — поэтому облик обыденный, без злодейских примет. Вриндаван Дас называет их счастливцами: они несли Господа на плечах. В сцене — угощают сандешем, сбиваются с пути по воле Господа."
+
+- id: npc-rama-devotee-brahmin
+  name: {ru: "Брахман — почитатель Рамы", en: "Brahmin devotee of Lord Rama"}
+  group: npc
+  render: 3d
+  priority: 1
+  first_lila: "P02 Брахман-почитатель Рамы в доме Мишры в миг явления"
+  social: householder-brahmin
+  variants:
+    - key: a
+      age: 52
+      when: "в доме Мишры в ночь явления и дома в медитации на Раму (P02)"
+      face: {shape: long, skin: 3, build: "tall, lean", hair: "grey-streaked hair shaved except for a long shikha, grey stubble on the cheeks"}
+      look_en: "devout householder brahmin with a long gentle face, high forehead, hooded thoughtful eyes, thin lips pressed together as if keeping a secret"
+      dress_en: "white cotton dhoti and uttariya with a thin dark-green border, uttariya over the left shoulder"
+      marks_en: "vertical white clay tilak, sacred thread over the left shoulder, tulasi bead necklace"
+      props_en: "a palm-leaf manuscript of the Ramayana tied between wooden boards and wrapped in red cloth"
+      palette: ["#f2ede0 white", "#2f5a3c dark-green border", "#a3322a red wrapping"]
+      expression_en: "tears of joy held back, inner wonder he tells no one"
+  avoid_en: "no ochre cloth, no beard, not a copy of the old bearded pilgrim brahmin"
+  sources: ["Бхакти-ратнакара 12.599–624", "mc-tilak-shikha-thread", "mc-dhoti-uttariya"]
+  notes_ru: "БР 12: был в доме Мишры в миг явления, понял, что Мишра — Дашаратха, а Шачи — Каушалья; во сне увидел Гаурачандру и Раму с Ситой, Лакшманой и Хануманом и хранил это в тайне. Дожил до глубокой старости, поэтому в 1486 г. взят лет пятидесяти; облик условный. Отличать от брахмана-паломника (ref/portrait_brahmana.png: длинная белая борода)."
+
+- id: npc-sadhu-astrologer
+  name: {ru: "Садху-брахман, предсказавший судьбу младенца", en: "Saintly brahmin astrologer"}
+  group: npc
+  render: 3d
+  priority: 1
+  first_lila: "P02 Садху-брахман предсказывает величие младенца и нарекает Его Вишвамбхарой"
+  social: sage
+  variants:
+    - key: a
+      age: 66
+      when: "приходит в дом Мишры после рождения (P02)"
+      face: {shape: broad, skin: 4, build: "heavy-set, broad-shouldered", hair: "white hair gathered in a small top-knot (shikha), clean-shaven face with white stubble, bushy white eyebrows"}
+      look_en: "venerable saintly brahmin, broad open face, wide nose, deep-set luminous eyes under bushy white brows, deep laugh lines"
+      dress_en: "white cotton dhoti and a pale turmeric-yellow uttariya, coarse and clean"
+      marks_en: "vertical white clay tilak, sacred thread, a double strand of tulasi beads"
+      props_en: "a bundle of palm-leaf horoscope pages, a short stick of chalk and a small wooden board with a square horoscope chart of houses drawn in chalk"
+      palette: ["#efe8d6 white", "#d7b552 pale yellow", "#5b4630 wooden board"]
+      expression_en: "overwhelmed with awe and joy, tears running, about to bow"
+  avoid_en: "no saffron sannyasi robes, no long beard, no zodiac fantasy symbols, no readable text"
+  sources: ["ЧБ Ади 3.15–31", "mc-horoscope", "mc-astrologer"]
+  notes_ru: "ЧБ Ади 3.15–31: составил гороскоп, предрёк, что дитя — Нараяна, нарёк Его Вишвамбхарой и Навадвипа-чандрой, умолчал о санньясе; Мишра и он плакали, обхватив стопы друг друга. Примет облика нет; «садху» — святой домохозяин-брахман, не санньяси. Отличать от брахмана-паломника и Ниламбары Чакраварти."

@@ -1,0 +1,595 @@
+# Спутники и современники (волна 1, периоды P01–P03). Формат — game/art/CARD-SCHEMA.md.
+# Внешность — по записям lila-db и переводам в репозитории; где жития молчат — условно, но каждое лицо своё.
+
+# ---------- Предки и Шрихатта ----------
+- id: upendra-mishra
+  lila_db: "@upendra-mishra"
+  name: {ru: "Упендра Мишра", en: "Upendra Mishra"}
+  group: associate
+  render: portrait
+  priority: 3
+  first_lila: "P01 Джаджпур и Шрихатта: родословие Господа"
+  social: householder-brahmin
+  variants:
+    - key: elder
+      age: 60
+      when: "дед Господа, глава рода в Шрихатте (P01, рассказ о предках)"
+      face: {shape: long, skin: 2, build: "tall, broad-chested, slightly heavy with age", hair: "white hair cropped short with a long white shikha, full white moustache, clean-shaven chin"}
+      look_en: "venerable, prosperous Vedic brahmin patriarch from Sylhet, long dignified face, high forehead, deep-set calm eyes, aquiline nose, a few deep lines from nose to mouth"
+      dress_en: "fine white handloom dhoti with a thin indigo border, a heavy cream cotton shawl with a broad indigo-and-white woven border wrapped over both shoulders"
+      marks_en: "white Vaishnava tilak of two vertical lines, thick sacred thread, tulasi bead necklace in three strands, a single gold ring"
+      props_en: "a bundle of palm-leaf manuscripts tied with red cord, held at the side"
+      palette: ["#f1ead8 white cotton", "#2f3f6e indigo border", "#e7dcc2 cream shawl"]
+      expression_en: "grave, kindly, quietly proud of his seven learned sons"
+  avoid_en: "no turban, no stitched shirt, no jewellery other than one ring"
+  sources: ["ЧЧ Ади 13.56–58 (cc-0188)", "«Вайшнава-лиламрита» 8, 70–80 (vlm-0152)", "«Према-виласа» 24 (pvl-0263)"]
+  notes_ru: "ЧЧ называет его вайшнавом, учёным и богатым; «Вайшнава-лиламрита» — ведийским брахманом и пандитом шести даршан, владельцем шасаны. Черт лица жития не дают — облик условный; индиговая кайма — «шрихаттская» примета рода, её же можно дать родне Мишры."
+
+- id: kuvera-pandita
+  lila_db: "@kuvera-pandita"
+  name: {ru: "Кувера Пандит (Кубера Ачарья Тарка-панчанана)", en: "Kuvera Pandita (Kubera Acharya Tarka-panchanana)"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P01 Кубера и Лабха в Шантипуре; зачатие Адвайты"
+  social: householder-brahmin
+  variants:
+    - key: elder
+      age: 72
+      when: "отец младенца и мальчика Адвайты, придворный пандит царя Лауды; переселение в Шантипур (P01)"
+      face: {shape: square, skin: 3, build: "short and wiry, still upright", hair: "bald crown with a thin white shikha, short white beard trimmed close to the jaw"}
+      look_en: "old court logician with a square jaw, bushy white eyebrows, sharp penetrating eyes softened by grief and hope, prominent cheekbones, thin lips"
+      dress_en: "off-white cotton dhoti tied in the scholarly way, a deep maroon cotton shawl with a thin gold-thread border over the left shoulder"
+      marks_en: "white tilak of two vertical lines, sacred thread, a single strand of tulasi beads, small gold ear studs (court pandit)"
+      props_en: "a short bamboo walking staff held at the side"
+      palette: ["#ece3cf off-white cotton", "#6e1f2a maroon shawl", "#c9a24a gold thread"]
+      expression_en: "stern scholar's face breaking into tender wonder"
+  avoid_en: "no crown or royal jewels, no turban, no modern spectacles"
+  sources: ["«Адвайта-пракаша» 1–4 (apr-0002…0010)", "«Бхакти-ратнакара» 5 и 12 (brt-2003, brt-6080)", "«Према-виласа» 24 (pvl-0241)"]
+  notes_ru: "Возраст — по «Адвайта-пракаше» 4.6–7: когда Адвайта, уже пандит, служил родителям, Куберу и Лабхе было по девяносто, так что сын родился у них в глубокой старости. Придворный пандит царя Дивья Симхи — отсюда золотая нить на шали и серьги. Внешность в житиях не описана."
+
+- id: labha
+  lila_db: "@labha"
+  name: {ru: "Лабха-деви (Набха)", en: "Labha Devi (Nabha)"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P01 Сон Лабхи; рождение Адвайты"
+  social: married-woman
+  variants:
+    - key: mother
+      age: 66
+      when: "мать младенца и мальчика Адвайты в Навограме и Шантипуре (P01)"
+      face: {shape: round, skin: 2, build: "small, soft and plump", hair: "thin grey-white hair parted in the centre with sindur, small low bun under the sari"}
+      look_en: "elderly but glowing mother, full round face with soft folds, small chin, gentle crescent eyes with many laughter lines, a radiance of joy at a child given late in life"
+      dress_en: "unbleached cream cotton sari with a broad deep-maroon border and a narrow mustard stripe, end drawn over the head and both shoulders"
+      marks_en: "red sindur in the parting and a small red dot, conch-shell and red lac bangles, a thin iron bangle, no tilak lines"
+      props_en: "a small brass lamp (pradip) held at the side"
+      palette: ["#e9dfc6 unbleached cotton", "#7a2230 maroon border", "#c79a2e mustard stripe"]
+      expression_en: "radiant, wondering, tearful with happiness"
+  avoid_en: "no blouse with sleeves, no vertical tilak, not a young woman"
+  sources: ["«Адвайта-пракаша» 1–2, 4 (apr-0001…0005, apr-0010)", "«Бхакти-ратнакара» 12 (brt-6080)"]
+  notes_ru: "По «Адвайта-пракаше» ровесница мужа (девяносто лет к их уходу), значит Адвайту она родила в старости — облик пожилой, но светлый. Внешность в житиях не описана."
+
+# ---------- Лауда и Шантипур ----------
+- id: divya-simha
+  lila_db: "@divya-simha"
+  name: {ru: "Дивья Симха (Лаудия Кришнадас)", en: "Divya Simha (Laudiya Krishnadasa)"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P01 Камалакша и царевич в храме Кали"
+  social: king
+  variants:
+    - key: king
+      age: 42
+      when: "царь Лауды в детство Адвайты: храм Кали, царевич (P01)"
+      face: {shape: broad, skin: 4, build: "big, heavy-shouldered, powerful", hair: "thick black hair to the shoulders under a turban, full curled black moustache, short beard"}
+      look_en: "hill-country Hindu raja of Laur, broad face with heavy jaw, wide nose, large bold eyes under thick brows, commanding but not cruel"
+      dress_en: "dark crimson silk dhoti with a gold border, a saffron-yellow silk uttariya over the shoulders, a wrapped turban of cream silk with a gold band"
+      marks_en: "red vermilion Shakta mark on the forehead (before he became a Vaishnava), gold armlets, gold earrings, a pearl necklace, gold rings"
+      props_en: "a sheathed straight sword held at the side"
+      palette: ["#8d1c24 crimson silk", "#d9a23a saffron uttariya", "#efe2c2 cream turban", "#c9a24a gold"]
+      expression_en: "proud, curious, uneasy before the strange boy"
+    - key: renunciant
+      age: 62
+      when: "Кришнадас — ученик Адвайты в Шантипуре и Пхуллавати; «секретарь» на свадьбе Адвайты (P01)"
+      face: {shape: broad, skin: 4, build: "still big-framed, but lean from austerity", hair: "grey hair cropped very short with a shikha, short grey beard"}
+      look_en: "the same broad face as the king, now softened and humble, heavy brows gone grey, eyes moist and gentle, the bearing of a former ruler who has become a servant"
+      dress_en: "plain white cotton dhoti and a white cotton shawl without any border, simply wrapped"
+      marks_en: "white Vaishnava tilak of two vertical lines, tulasi bead necklace in two strands, no gold ornaments"
+      props_en: "a palm-leaf manuscript of his Sanskrit sutras held at the side"
+      palette: ["#f2ecdc plain white cotton", "#7c8a4e tulasi beads"]
+      expression_en: "humble, absorbed, quietly joyful"
+      pose_en: "neutral A-pose, slight bow of the head"
+  avoid_en: "no Mughal costume, no European armour, the king is not a villain"
+  sources: ["«Адвайта-пракаша» 1.31–35, 2.49–102, 6.80–92, 8.38 (apr-0002, 0006, 0007, 0021, 0026)", "«Према-виласа» 24 (pvl-0249)"]
+  notes_ru: "Царь-шакта, после чуда в храме Кали ставший учеником Адвайты: Адвайта нарёк его Кришнадасом; десять лет изучал шастры о бхакти, жил за Гангой в Пхуллавати, затем ушёл во Врадж («Кришнадас Брахмачари» «Према-виласы»). Красная метка на лбу — только у царя до обращения. Черты лица условные."
+
+- id: shanta-vedantavagisha
+  lila_db: "@shanta-vedantavagisha"
+  name: {ru: "Шанта Ведантавагиша (Шантачарья)", en: "Shanta Vedantavagisha (Shantacharya)"}
+  group: associate
+  render: 3d
+  priority: 3
+  first_lila: "P01 Лотос среди змей: учитель признаёт в ученике Ишвару"
+  social: householder-brahmin
+  variants:
+    - key: teacher
+      age: 68
+      when: "учитель Вед юного Адвайты в Пурнавати / Пхуллавати (P01)"
+      face: {shape: diamond, skin: 4, build: "very tall and thin, slightly stooped", hair: "long white hair tied in a knot at the back with the shikha, long thin white beard"}
+      look_en: "ascetic Vedic teacher, narrow diamond-shaped face with sharp cheekbones and pointed chin, hollow cheeks, long nose, mild hooded eyes that weep easily"
+      dress_en: "coarse white cotton dhoti and a faded ochre-yellow cotton shawl with no border, worn thin"
+      marks_en: "thick sacred thread, a faint white tilak of two vertical lines, no ornaments at all"
+      props_en: "a bundle of Veda manuscripts wrapped in red cloth, held at the side"
+      palette: ["#efe8d6 coarse white", "#c8a65a faded ochre-yellow", "#8e2a22 red wrapping cloth"]
+      expression_en: "teasing smile turning into awe and tears"
+      pose_en: "neutral A-pose, slight forward stoop of age"
+  avoid_en: "no saffron sannyasi robes, he is a householder teacher"
+  sources: ["«Адвайта-пракаша» 3.31–61 (apr-0009)", "«Према-виласа» 24 (pvl-0209, pvl-0244)"]
+  notes_ru: "Учитель Вед, «Бхагаваты» и «Йога-васиштхи»; дал Адвайте звание Веда-панчананы и со слезами отпустил его, поняв, что ученик — Ишвара. Облик условный: аскетичный старый учитель, без украшений."
+
+- id: shyamadasa-acharya
+  lila_db: "@shyamadasa-acharya"
+  name: {ru: "Шьямадас Ачарья (Бада Шьямадас, Бхагавата Ачарья)", en: "Shyamadasa Acharya (Bada Shyamadasa, Bhagavata Acharya)"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P01 Дигвиджайи Шьямадас в Шантипуре: «Имя Ему — Адвайта»"
+  social: householder-brahmin
+  variants:
+    - key: digvijayi
+      age: 46
+      when: "покоритель сторон света, побеждённый Адвайтой в Шантипуре; затем ученик и сват на свадьбе Адвайты (P01)"
+      face: {shape: oval, skin: 3, build: "big, tall and imposing, thick-necked", hair: "shaven head with a long thick black shikha, thick black moustache, clean-shaven jaw"}
+      look_en: "famous travelling debater of strict brahminical habits, large oval face with fleshy cheeks, strong hooked nose, heavy-lidded confident eyes, a voice-filled chest"
+      dress_en: "pristine white dhoti with a broad saffron-orange border, a costly yellow tussar silk shawl draped grandly over both shoulders"
+      marks_en: "three horizontal lines of white ash on the forehead with a red dot (he had won his boon by worshipping Shiva in Kashi), thick sacred thread, gold earrings, a gold chain"
+      props_en: "a tall stack of palm-leaf manuscripts in a carved wooden case held at the side"
+      palette: ["#f4efe2 pristine white", "#d9731f saffron-orange border", "#d8b45a tussar silk"]
+      expression_en: "lofty self-assurance giving way to astonishment"
+  avoid_en: "not a sannyasi, no saffron robes, not comic"
+  sources: ["«Адвайта-пракаша» 6.1–77 (apr-0020)", "«Према-виласа» 24.186–196, 331–333 (pvl-0250, pvl-0258)"]
+  notes_ru: "«Брахман строжайших правил» (ПВ 24.186), получил от Шивы в Каши дар побеждать в спорах — отсюда пепельный трипундра до обращения. Побеждённый, принял у Адвайты мантру Кришны и прославился как Бхагавата Ачарья; на свадьбе Адвайты он сват — тот же облик, но с вайшнавским тилаком и туласи вместо пепла (менять только текстуру)."
+
+- id: vijaya-puri
+  lila_db: "@vijaya-puri"
+  name: {ru: "Виджая Пури", en: "Vijaya Puri"}
+  group: associate
+  render: portrait
+  priority: 3
+  first_lila: "P01 Ночь в Каши: Адвайта и Виджая Пури беседуют о Кришне"
+  social: sannyasi
+  variants:
+    - key: sannyasi
+      age: 70
+      when: "санньяси, жрец рода Куберы, собеседник Адвайты в Каши (P01)"
+      face: {shape: long, skin: 5, build: "very tall, gaunt and bony", hair: "shaven head with grey stubble, a short grey stubble beard"}
+      look_en: "old wandering sannyasi with a long narrow dark face, deep vertical furrows, sunken cheeks, large bright eyes full of humour, long ears"
+      dress_en: "faded brick-red ochre (gerua) cotton outer cloth wrapped over one shoulder, ochre kaupina, worn patched edges"
+      marks_en: "white Vaishnava tilak, a long single strand of large tulasi beads"
+      props_en: "a bamboo danda staff and a dark coconut-shell kamandalu held at the side"
+      palette: ["#9c4a2a faded brick-ochre", "#3b2a1e coconut kamandalu"]
+      expression_en: "delighted, eyes shining with tears of love"
+  avoid_en: "do not make him resemble Madhavendra Puri or Ishvara Puri: older, darker, gaunter"
+  sources: ["«Адвайта-пракаша» 4.105–145 (apr-0015)", "«Према-виласа» 24.35–62, 102–111 (pvl-0241, pvl-0245)"]
+  notes_ru: "По «Према-виласе» — жрец семьи Куберы и источник сведений о детстве Адвайты; по «Адвайта-пракаше» — санньяси, с которым Адвайта провёл ночь в беседе о Кришне в Каши. Облик условный; нарочно старше, темнее и худее других Пури."
+
+- id: raghavendra-puri
+  lila_db: "@raghavendra-puri"
+  name: {ru: "Рагхавендра Пури", en: "Raghavendra Puri"}
+  group: associate
+  render: portrait
+  priority: 3
+  first_lila: "P01 Мадхавендра в Ремуне и Бентапуре с учениками"
+  social: sannyasi
+  variants:
+    - key: disciple
+      age: 36
+      when: "ученик Мадхавендры Пури в Ремуне и Бентапуре (P01)"
+      face: {shape: round, skin: 3, build: "medium height, compact and strong", hair: "freshly shaven head, clean-shaven face"}
+      look_en: "young sannyasi disciple with a round open face, full cheeks, small straight nose, wide-set earnest eyes, a dimple when he smiles"
+      dress_en: "clean saffron-orange cotton outer cloth and kaupina, the cloth bright and new, tied neatly"
+      marks_en: "white Vaishnava tilak, a short necklace of small tulasi beads"
+      props_en: "a bamboo danda and a small brass kamandalu held at the side"
+      palette: ["#e07a26 bright saffron", "#b58a3c brass kamandalu"]
+      expression_en: "eager, devoted, attentive to his guru"
+  avoid_en: "do not repeat the face of Ishvara Puri"
+  sources: ["«Вайшнава-лиламрита» 3.47–83 (vlm-0113, vlm-0114)"]
+  notes_ru: "Ученик Мадхавендры («Рагхава»), вместе с Ишварой Пури сопровождал учителя в Ремуне и Бентапуре; по «Бхаджана-нирнае» — гуру Рамананды Рая. Сцены в Ориссе — только портрет для журнала. Облик условный."
+
+- id: yadunandana-acharya
+  lila_db: "@yadunandana-acharya"
+  name: {ru: "Ядунандана Ачарья (Тарка-чудамани)", en: "Yadunandana Acharya (Tarka-chudamani)"}
+  group: associate
+  render: 3d
+  priority: 3
+  first_lila: "P01 Тарка-чудамани насмехается над Харидасом и получает мантру у Адвайты"
+  social: householder-brahmin
+  variants:
+    - key: scholar
+      age: 30
+      when: "пандит-логик, побеждённый Харидасом, ученик Адвайты; «писец» на свадьбе Адвайты (P01)"
+      face: {shape: heart, skin: 2, build: "slight and narrow-shouldered", hair: "black hair cut short at the sides with a neat shikha, a thin clipped moustache"}
+      look_en: "clever young logician, heart-shaped face with a wide forehead and narrow pointed chin, thin arched eyebrows, quick ironic eyes, a slightly crooked smile"
+      dress_en: "white cotton dhoti with a narrow black border, a pale sky-blue cotton shawl knotted at the shoulder"
+      marks_en: "sacred thread, a white tilak, a reed pen tucked behind the ear"
+      props_en: "a folded palm-leaf notebook and a small ink pot held at the side"
+      palette: ["#f0ebdf white", "#1f1f22 black border", "#a9c3cf pale sky-blue shawl"]
+      expression_en: "sceptical half-smile turning into humble surprise"
+  avoid_en: "not the digvijayi Shyamadasa: younger, thinner, lighter"
+  sources: ["«Адвайта-пракаша» 7.119–156; 8 (apr-0025, apr-0026)", "«Према-виласа» 24.208–214 (pvl-0252)"]
+  notes_ru: "Насмешник «Тарка-чудамани», назвавший Харидаса безумцем; побеждённый, получил мантру Кришны у Адвайты, позже — учитель Рагхунатхи Даса. Молод в P01 (его ученик родится ок. 1495 г.). Облик условный."
+
+- id: nrisimha-bhaduri
+  lila_db: "@nrisimha-bhaduri"
+  name: {ru: "Нрисимха Бхадури", en: "Nrisimha Bhaduri"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P01 Нрисимха Бхадури с дочерьми у гхата Шантипура; свадьба Адвайты"
+  social: householder-brahmin
+  variants:
+    - key: father
+      age: 55
+      when: "отец Ситы и Шри, приплывший с дочерьми к Шантипуру; сват и тесть Адвайты (P01)"
+      face: {shape: broad, skin: 3, build: "short and portly, round belly", hair: "receding grey-black hair with a shikha, thick grey moustache, double chin"}
+      look_en: "warm, prosperous village brahmin from Narayanapura, broad fleshy face, button nose, round soft eyes, easily moved to tears"
+      dress_en: "white cotton dhoti with a red-and-black checked border, a mustard-yellow cotton shawl over the shoulders"
+      marks_en: "sacred thread, white tilak, tulasi beads, a gold ring with a red stone"
+      props_en: "a betel-leaf box of brass held at the side"
+      palette: ["#f2ecdd white", "#a52a24 red check border", "#d2a63c mustard shawl"]
+      expression_en: "anxious fatherly hope turning into joy"
+  avoid_en: "no turban, no stitched garments"
+  sources: ["«Адвайта-пракаша» 8 (apr-0026, apr-0027)", "«Бхакти-ратнакара» 12.1778–1787 (brt-6082)", "«Према-виласа» 24.321–353 (pvl-0258)"]
+  notes_ru: "Брахман из Нараянапура, нашедший Ситу в лотосе; увидев Адвайту в четырёхруком облике (АП) или во сне (ПВ) мужем дочерей, отдал за Него Ситу и Шри. Облик условный — добродушный зажиточный сельский брахман."
+
+- id: jangali
+  lila_db: "@jangali"
+  name: {ru: "Джангали", en: "Jangali"}
+  group: associate
+  render: 3d
+  priority: 3
+  first_lila: "P01 Служанки Ситы; Джангали-тота"
+  social: servant
+  variants:
+    - key: ascetic
+      age: 34
+      when: "служанка Ситы Тхакурани, ушедшая подвижничать в лес (P01)"
+      face: {shape: long, skin: 5, build: "tall, lean and strong", hair: "long black hair coiled into a rough topknot, a few loose strands"}
+      look_en: "serene forest ascetic woman, long dark face, strong straight nose, steady large eyes, sun-darkened skin, an air of fearlessness and motherliness together"
+      dress_en: "a plain faded saffron-ochre cotton sari without border, wrapped modestly over both shoulders and the upper body, the end over the head"
+      marks_en: "white Vaishnava tilak of two vertical lines (initiated renunciant), tulasi beads, no sindur, no bangles"
+      props_en: "a string of tulasi japa beads in a cloth bag and a rough wooden staff held at the side"
+      palette: ["#b8752f faded saffron-ochre", "#6d7a45 tulasi green"]
+      expression_en: "calm, motherly, unafraid"
+  avoid_en: "no sindur, no ornaments, nothing glamorous"
+  sources: ["«Према-виласа» 24.354–368 (pvl-0259, pvl-0223)"]
+  notes_ru: "Служанка Ситы, получившая от неё мантру, ушла в лес и жила среди тигров и медведей; добрые люди звали её «Мать». Для неё как для посвящённой подвижницы допускаем вайшнавский тилак (исключение из правила о тилаке у женщин) — если смущает, убрать. Облик условный."
+
+- id: nandini-sita
+  lila_db: "@nandini-sita"
+  name: {ru: "Нандини (служанка Ситы)", en: "Nandini (servant of Sita)"}
+  group: associate
+  render: 3d
+  priority: 3
+  first_lila: "P01 Служанки Ситы; Адвайта посвящает Нандини в Навадвипе"
+  social: servant
+  variants:
+    - key: servant
+      age: 26
+      when: "служанка Ситы Тхакурани в Шантипуре (P01–P03)"
+      face: {shape: round, skin: 4, build: "short, sturdy and quick", hair: "thick black hair in a single long braid, the end of the sari over it"}
+      look_en: "cheerful hard-working young servant woman, round face, snub nose, bright round eyes, strong capable arms"
+      dress_en: "coarse unbleached cotton sari with a narrow leaf-green border, tucked up for work and drawn over both shoulders"
+      marks_en: "no sindur, simple white shell-bead necklace, a tulasi bead strand"
+      props_en: "a woven bamboo winnowing tray (kula) with flowers held at the side"
+      palette: ["#e6dcc3 unbleached cotton", "#3f7a3a leaf-green border"]
+      expression_en: "eager to serve, bright smile"
+  avoid_en: "no blouse with sleeves, no rich ornaments"
+  sources: ["«Према-виласа» 24.354–355 (pvl-0259)", "«Адвайта-пракаша» 10.28 (apr-0037)"]
+  notes_ru: "«Нандини служит стопам Шри Ситы» (ПВ 24.355); по «Адвайта-пракаше» получила мантру у Адвайты в Навадвипе. Замужество не известно — без синдура; облик условный, нарочно контрастный Джангали."
+
+# ---------- Харидас: власть и землевладельцы ----------
+- id: ramachandra-khan
+  lila_db: "@ramachandra-khan"
+  name: {ru: "Рамачандра Кхан", en: "Ramachandra Khan"}
+  group: associate
+  render: portrait
+  priority: 3
+  first_lila: "P01 Блудница, подосланная Рамачандрой Кханом, слушает имя"
+  social: official
+  variants:
+    - key: zamindar
+      age: 40
+      when: "заминдар Бенаполя, подославший блудницу к Харидасу (P01)"
+      face: {shape: square, skin: 2, build: "heavy, thick-set, soft from luxury", hair: "oiled black hair to the nape, a thick black moustache with upturned ends, clean-shaven chin"}
+      look_en: "rich Hindu landholder in the Sultan's service, square fleshy face, heavy jowls, small narrowed calculating eyes, thick lips red with betel"
+      dress_en: "a white muslin knee-length jama coat with side ties worn over a fine dhoti, a brocade waist sash (patka), a small white turban; the Sultan's title Khan shows in his court dress"
+      marks_en: "a smear of red sandal paste on the forehead (no Vaishnava tilak), gold earrings, several gold rings, a gold chain"
+      props_en: "a silver betel box held at the side"
+      palette: ["#f3efe6 white muslin", "#8a6a2c brocade sash", "#c9a24a gold"]
+      expression_en: "smug, scheming, cold contempt"
+  avoid_en: "not a caricature or monster; no Vaishnava tilak, no tulasi beads"
+  sources: ["ЧЧ Антья 3.98–142 (cc-4031)"]
+  notes_ru: "Заминдар Бенаполя, ненавидевший вайшнавов (ЧЧ Антья 3). Индус на службе султана с титулом «Кхан» — потому в джаме и тюрбане придворного; в P01 только портрет для журнала. Черты условные: неприятный, но живой человек, не карикатура."
+
+- id: gauda-sultan
+  lila_db: "@gauda-sultan"
+  name: {ru: "Владыка Гауды (султан)", en: "Sultan of Gauda"}
+  group: associate
+  render: portrait
+  priority: 2
+  first_lila: "P01 Харидаса вызывают к царю"
+  social: king
+  variants:
+    - key: sultan
+      age: 48
+      when: "правитель Бенгалии на суде над Харидасом; указ о разорении Надии; Джангали-тота (P01)"
+      face: {shape: long, skin: 3, build: "tall and upright, broad-shouldered", hair: "full well-groomed black beard streaked with grey, trimmed moustache, hair hidden under the turban"}
+      look_en: "dignified Bengal Sultan of the late 15th century, long face with high cheekbones, strong straight nose, heavy-lidded intelligent eyes, the gravity of a ruler"
+      dress_en: "a long jama coat of deep green silk brocade with gold floral weave, tied at the side, a wide gold-embroidered sash, a white muslin turban wound high with a jewelled aigrette and a feather"
+      marks_en: "a ruby ring, a string of large pearls, no Hindu forehead marks"
+      props_en: "a curved sword in a jewelled scabbard held at the side"
+      palette: ["#1f4a35 deep green brocade", "#c9a24a gold weave", "#f4f1ea white turban"]
+      expression_en: "severe, troubled, later remorseful"
+  avoid_en: "no Ottoman or Arabian costume, no caricature, no villain grin; a real ruler of Bengal around 1480"
+  sources: ["ЧБ Ади 16.36–171 (cb-0112…0114)", "Джаянанда, Надия-кханда 4 (jcm-0016)", "«Према-виласа» 24.357–367 (pvl-0259)"]
+  notes_ru: "В житиях — «царь Бенгалии», «владыка Гауды» без имени; база отождествляет его с Хусейн-шахом, но в 1480-е годы правили его предшественники — в карточке просто бенгальский султан того времени. Решено: только портрет (суд над Харидасом и указ о Надии идут вне сцен Навадвипы); при необходимости 3D сделать позже."
+
+- id: malaya-kazi
+  lila_db: "@malaya-kazi"
+  name: {ru: "Малая Кази", en: "Malaya Kazi"}
+  group: associate
+  render: portrait
+  priority: 3
+  first_lila: "P01 Сирота Харидас растёт в доме правителя Андуи"
+  social: official
+  variants:
+    - key: kazi
+      age: 56
+      when: "правитель Андуи, в доме которого вырос осиротевший Харидас (P01)"
+      face: {shape: oval, skin: 4, build: "stout and solid, broad belly", hair: "grey beard trimmed square, shaved upper lip, grey hair under a small turban"}
+      look_en: "provincial Muslim judge and governor, oval weathered face, broad nose, kindly heavy-lidded eyes, deep lines on the forehead"
+      dress_en: "a plain off-white cotton jama with a dark brown sash, a simple white turban wound flat, an indigo wool shawl over one shoulder"
+      marks_en: "a silver ring, a prayer-bead string at the wrist, no Hindu marks"
+      props_en: "a bound manuscript of law held at the side"
+      palette: ["#ece6d6 off-white jama", "#4a3626 brown sash", "#2e3c66 indigo shawl"]
+      expression_en: "grave, fair-minded, fatherly"
+  avoid_en: "no caricature; not the same face as the Sultan or the later Chand Kazi"
+  sources: ["«Према-виласа» 24.197–207 (pvl-0251)"]
+  notes_ru: "Только «Према-виласа» 24: Харидас — брахманский сирота из Будханы, выросший у правителя Андуи Малаи Кази. Облик условный, мягче и скромнее султана."
+
+- id: hiranya-majumdar
+  lila_db: "@hiranya-majumdar"
+  name: {ru: "Хиранья Маджумдар", en: "Hiranya Majumdar"}
+  group: associate
+  render: portrait
+  priority: 3
+  first_lila: "P01 Свадьба Адвайты в Пхулии на средства Хираньи и Говардханы"
+  social: official
+  variants:
+    - key: landholder
+      age: 38
+      when: "землевладелец Саптаграма, оплативший свадьбу Адвайты (P01)"
+      face: {shape: long, skin: 2, build: "tall, solid and erect", hair: "black hair combed back to the nape, a full black moustache and a short trimmed beard"}
+      look_en: "wealthy Kayastha landholder and revenue official, long composed face, straight nose, level appraising eyes, a calm businesslike dignity"
+      dress_en: "a fine white muslin dhoti and a pale saffron silk shawl with a broad gold border wrapped over both shoulders"
+      marks_en: "white tilak of two vertical lines (a pious Vaishnava donor), a gold chain, gold armlet, no sacred thread"
+      props_en: "a rolled revenue ledger tied with red string held at the side"
+      palette: ["#f3eee3 white muslin", "#e3b46a pale saffron silk", "#b8922e gold border"]
+      expression_en: "dignified generosity, respectful reserve"
+  avoid_en: "no sacred thread (not a brahmin); no Mughal court dress"
+  sources: ["«Према-виласа» 24.321–353 (pvl-0258)", "ЧЧ Антья 6 (как дядя Рагхунатхи Даса, вне волны)"]
+  notes_ru: "Старший из братьев-Маджумдаров Саптаграма, дядя Рагхунатхи Даса; по «Према-виласе» вместе с Говардханой оплатил свадьбу Адвайты. Кайастхи — без брахманского шнура. Черт жития не дают; братья разведены по лицу и цвету."
+
+- id: govardhana-majumdar
+  lila_db: "@govardhana-majumdar"
+  name: {ru: "Говардхана Маджумдар", en: "Govardhana Majumdar"}
+  group: associate
+  render: portrait
+  priority: 3
+  first_lila: "P01 Свадьба Адвайты в Пхулии на средства Хираньи и Говардханы"
+  social: official
+  variants:
+    - key: landholder
+      age: 32
+      when: "младший брат Хираньи, будущий отец Рагхунатхи Даса; спонсор свадьбы Адвайты (P01)"
+      face: {shape: round, skin: 1, build: "medium height, plump and soft", hair: "wavy black hair to the collar, clean-shaven face with a thin moustache"}
+      look_en: "young rich landholder, round light-skinned face, soft cheeks, small mouth, large gentle eyes, pleasant and slightly shy"
+      dress_en: "a white dhoti with a fine red border and a rose-pink cotton shawl woven with small white motifs"
+      marks_en: "a small white tilak, a gold ring and small gold ear studs, no sacred thread"
+      props_en: "a small cloth purse of coins held at the side"
+      palette: ["#f4efe5 white", "#b8333a red border", "#d88a93 rose-pink shawl"]
+      expression_en: "friendly, devout, eager to help"
+  avoid_en: "no sacred thread; must not look like his elder brother Hiranya"
+  sources: ["«Према-виласа» 24.321–353 (pvl-0258)"]
+  notes_ru: "Младший брат Хираньи, отец Рагхунатхи Даса (родится позже, около 1495 г.). Облик условный: светлее, круглее и мягче брата."
+
+# ---------- Навадвипа до явления и детство Нимая: взрослые ----------
+- id: gangadasa-pandita
+  lila_db: "@gangadasa-pandita"
+  name: {ru: "Гангадас Пандит", en: "Gangadasa Pandita"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P01 Адвайта обещает Шривасе, Гангадасу и Шукламбаре, что Кришна явится"
+  social: householder-brahmin
+  variants:
+    - key: pandit
+      age: 36
+      when: "учитель грамматики в Навадвипе, в кругу вайшнавов у Адвайты (P01–P03); позже учитель Нимая"
+      face: {shape: square, skin: 3, build: "stocky, broad-chested, of middle height", hair: "black hair cut short with a thick shikha, clean-shaven face"}
+      look_en: "renowned teacher of grammar, square face with a firm jaw, broad flat forehead, short straight nose, alert disciplined eyes, a teacher's commanding mouth"
+      dress_en: "white cotton dhoti with a narrow brick-red border, a white cotton chadar with a thin brick-red stripe, folded neatly over the left shoulder"
+      marks_en: "sacred thread, white tilak of two vertical lines, tulasi beads"
+      props_en: "a thin bamboo pointer and a palm-leaf grammar (Kalapa) held at the side"
+      palette: ["#f1ebdd white", "#9a3b26 brick-red border"]
+      expression_en: "strict but warm, proud of a good pupil"
+  avoid_en: "no spectacles, no stitched shirt"
+  sources: ["ЧБ Ади 2.96–126 (cb-0016, cb-0017)", "ЧЧ Ади 13.61 (cc-0189)", "ЧБ Ади 8.26–31 (позже, учитель Нимая)"]
+  notes_ru: "«Лучший из учёных, равный Сандипани Муни; в грамматике ему не было равных» (ЧБ Ади 8.26–27). В P01–P03 он уже зрелый пандит в кругу Адвайты. Внешность в житиях не описана."
+
+- id: shuklambara
+  lila_db: "@shuklambara"
+  name: {ru: "Шукламбара Брахмачари", en: "Shuklambara Brahmachari"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P01 Обет Адвайты низвести Кришну"
+  social: brahmachari
+  variants:
+    - key: brahmachari
+      age: 40
+      when: "нищий брахмачари Навадвипы, живущий подаянием риса (P01–P03)"
+      face: {shape: long, skin: 4, build: "thin and sinewy, long-limbed", hair: "black hair tied in a small knot with a long shikha, sparse short beard"}
+      look_en: "poor wandering brahmachari, long thin face, hollow cheeks, prominent Adam's apple, large guileless eyes, quick to laugh and to weep"
+      dress_en: "a plain white (shukla) cotton dhoti and a white cotton wrap, worn and greyed from washing in the Ganga"
+      marks_en: "sacred thread, white tilak of two vertical lines, tulasi bead necklace"
+      props_en: "a cloth begging bag of rice (jhuli) slung on the shoulder, hanging at the hip"
+      palette: ["#e8e4da greyed white cotton", "#8b7a5c faded cloth bag"]
+      expression_en: "simple, joyful, childlike devotion"
+      pose_en: "neutral A-pose, the rice bag hanging from the shoulder at the side"
+  avoid_en: "not a sannyasi, no saffron, no danda"
+  sources: ["ЧБ Ади 2.111–126 (cb-0017)", "ЧБ Мадхья 16.120–140 (позже: Господь ест его рис)"]
+  notes_ru: "Имя значит «облачённый в белое». Живёт подаянием: в ЧБ Мадхья 16 он пляшет с сумой риса, собранного в десяти домах, на плече — примета сохранена. Лицо условное."
+
+- id: srirama-pandita
+  lila_db: "@srirama-pandita"
+  name: {ru: "Шри Рама Пандит (Рамай)", en: "Srirama Pandita (Ramai)"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P01 Шриваса с братьями и вайшнавы собираются у Адвайты"
+  social: householder-brahmin
+  variants:
+    - key: younger-brother
+      age: 28
+      when: "младший брат Шривасы, певец киртана в его доме (P01–P03)"
+      face: {shape: oval, skin: 3, build: "athletic and quick, long-legged", hair: "glossy black hair to the shoulders tied back with the shikha, clean-shaven face"}
+      look_en: "energetic young brahmin, smooth oval face, high arched eyebrows, bright laughing eyes, a wide ready smile, a messenger's quickness"
+      dress_en: "white cotton dhoti with a narrow green border, a light green cotton chadar tied crosswise over the chest"
+      marks_en: "sacred thread, white tilak of two vertical lines, tulasi beads"
+      props_en: "a pair of small brass hand cymbals (kartal) held at the side"
+      palette: ["#f1ecdf white", "#4f7f45 green border", "#9fc08c light green chadar"]
+      expression_en: "eager, joyful, ready to run on an errand"
+  avoid_en: "must not look like his elder brother Shrivasa: younger, slimmer, clean-shaven"
+  sources: ["ЧБ Ади 2.28–55, 96–110 (cb-0013, cb-0016)", "«Према-виласа» 23 (pvl-0190)"]
+  notes_ru: "Один из четырёх братьев Шривасы из Шрихатты, вместе с ними трижды в день омывается в Ганге и поёт имена; позже — вестник Господа к Адвайте (ЧБ Мадхья 6), отсюда быстрота облика. Лицо условное."
+
+- id: vasudeva-datta
+  lila_db: "@vasudeva-datta"
+  name: {ru: "Васудева Датта", en: "Vasudeva Datta"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P01 Адвайта открывает школу в Навадвипе; Васудева принимает мантру"
+  social: householder
+  variants:
+    - key: householder
+      age: 32
+      when: "вайшнав из Чаттаграма в Навадвипе, ученик Адвайты, старший брат Мукунды (P01–P03)"
+      face: {shape: heart, skin: 4, build: "slim and graceful, narrow waist", hair: "wavy black hair parted in the middle, falling to the neck, a soft short beard"}
+      look_en: "compassionate Kayastha gentleman from Chittagong, heart-shaped face with a wide forehead and gentle tapering chin, large sorrowful eyes, a soft generous mouth"
+      dress_en: "a cream cotton dhoti with a thin purple border and an unbleached cotton shawl with a purple-and-white woven border"
+      marks_en: "white tilak of two vertical lines, tulasi beads in two strands, no sacred thread"
+      props_en: "a small cloth bundle of alms for the poor held at the side"
+      palette: ["#ede5d2 cream", "#5d3a6e purple border", "#e4dac4 unbleached shawl"]
+      expression_en: "tender, merciful, a little sad for the suffering of others"
+  avoid_en: "no sacred thread; not a brahmin pandit"
+  sources: ["ЧБ Ади 2.28–55 (cb-0013)", "«Адвайта-пракаша» 10.21–29 (apr-0037)", "Джаянанда, Надия-кханда (jcm-0031)"]
+  notes_ru: "Родом из Чаттаграма, брат Мукунды Датты; принял мантру у Адвайты в Навадвипе ещё до явления Господа. Известен беспредельным состраданием (позже просил взять на себя грехи всех душ) — отсюда мягкость облика. Варна — кайастха (без шнура), это традиционная, но не бесспорная атрибуция."
+
+- id: vishnudasa-acharya
+  lila_db: "@vishnudasa-acharya"
+  name: {ru: "Вишнудас Ачарья", en: "Vishnudasa Acharya"}
+  group: associate
+  render: 3d
+  priority: 3
+  first_lila: "P01 Адвайта открывает школу в Навадвипе"
+  social: householder-brahmin
+  variants:
+    - key: disciple
+      age: 44
+      when: "ученик Адвайты в его навадвипской школе (P01)"
+      face: {shape: round, skin: 4, build: "short and stout, thick arms", hair: "greying black hair with a receding hairline and a shikha, short greying beard"}
+      look_en: "solid, plain-spoken village acharya, round weathered face, broad nose, small deep-set kind eyes, heavy eyebrows"
+      dress_en: "a coarse white dhoti with a dark blue border and a dark blue cotton shawl with white stripes"
+      marks_en: "sacred thread, white tilak, tulasi beads"
+      props_en: "a cloth-wrapped Bhagavata manuscript held at the side"
+      palette: ["#ece6d6 coarse white", "#26355e dark blue"]
+      expression_en: "steady, attentive, quietly devoted"
+  avoid_en: "no ornaments"
+  sources: ["«Адвайта-пракаша» 10.21–29 (apr-0037)"]
+  notes_ru: "Известен только из «Адвайта-пракаши» как ученик, принявший мантру у Адвайты в Навадвипе. Облик условный."
+
+- id: ratnagarbha-acharya
+  lila_db: "@ratnagarbha-acharya"
+  name: {ru: "Ратнагарбха Ачарья", en: "Ratnagarbha Acharya"}
+  group: associate
+  render: portrait
+  priority: 3
+  first_lila: "P01 Родословие Махапрабху (Ниламбара Чакраварти и его дети)"
+  social: householder-brahmin
+  variants:
+    - key: acharya
+      age: 40
+      when: "земляк Джаганнатхи Мишры из Шрихатты; по «Према-виласе» — брат Шачи (P01–P03)"
+      face: {shape: diamond, skin: 2, build: "medium height, lean and upright", hair: "black hair cut short with a shikha, neat short black beard"}
+      look_en: "scholarly reciter of the Bhagavata, diamond-shaped face with high cheekbones and a narrow forehead, thin nose, dreamy half-closed eyes"
+      dress_en: "white cotton dhoti with a saffron-yellow border and a white chadar with the same border"
+      marks_en: "sacred thread, white tilak of two vertical lines, tulasi beads"
+      props_en: "a palm-leaf Bhagavata on a small carved wooden book-rest held at the side"
+      palette: ["#f2ecdf white", "#d6a033 saffron-yellow border"]
+      expression_en: "rapt, inward, gently smiling"
+  avoid_en: "do not repeat the face of Nilambara Chakravarti or Jagannatha Mishra"
+  sources: ["ЧЧ Ади 13 (земляк Мишры)", "«Према-виласа» 24.441–455 (pvl-0263)"]
+  notes_ru: "В P01–P03 есть только в родословии (ПВ 24: сын Ниламбары, брат Шачи; ЧЧ — земляк Мишры), в сценах не участвует — портрет на случай журнала, приоритет 3. Позже (ЧБ Мадхья 1) декламирует «Бхагавату» — отсюда облик чтеца."
+
+- id: shridhara
+  lila_db: "@shridhara"
+  name: {ru: "Шридхара Кхолавеча", en: "Shridhara Kholavecha"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P03 Товарищи детских игр Гаурачандры (Джаянанда)"
+  social: householder-brahmin
+  variants:
+    - key: leaf-seller
+      age: 46
+      when: "бедный продавец банановых листьев на рынке Навадвипы (P03 и далее)"
+      face: {shape: long, skin: 5, build: "small, gaunt and bony, slightly bent", hair: "unkempt greying hair with a shikha, rough greying stubble"}
+      look_en: "very poor, cheerful brahmin vendor, long sun-darkened face, deep creases, a few missing teeth, big honest eyes that light up when he chants Hari"
+      dress_en: "a short, much-patched coarse cotton dhoti of faded grey-white, a frayed gamcha cloth over one shoulder"
+      marks_en: "sacred thread darkened with age, white tilak, tulasi beads"
+      props_en: "a bundle of green banana leaves and leaf cups held at the side; at home an old iron water pot patched many times"
+      palette: ["#d8d2c2 faded grey-white", "#4f8a3a banana-leaf green", "#5a5752 old iron"]
+      expression_en: "humble, merry, haggling indignantly yet full of love"
+      pose_en: "neutral A-pose, slight stoop, the leaf bundle at the side"
+  avoid_en: "not a beggar in rags; poor but clean; no ornaments"
+  sources: ["ЧБ Ади 12.183–204 (позже)", "ЧБ Мадхья 9.139–187; 23.437–442 (позже)", "Джаянанда, Надия-кханда (jcm-0031)"]
+  notes_ru: "Живёт продажей чашек из банановых листьев, ест скудно, «на мне всегда есть какая-то одежда» (ЧБ Ади 12.185); дом из одной разбитой комнаты, у входа — железный кувшин, залатанный много раз (ЧБ Мадхья 23.437–438). В P03 он лишь в списке Джаянанды, но как торговец на рынке Навадвипы нужен в сценах уже теперь."
+
+- id: hiranya-pandita
+  lila_db: "@hiranya-pandita"
+  name: {ru: "Хиранья Пандит (Хиранья Бхагавата)", en: "Hiranya Pandita (Hiranya Bhagavata)"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P03 В экадаши Нимай просит наиведью Вишну у Джагадиши и Хираньи"
+  social: householder-brahmin
+  variants:
+    - key: neighbour
+      age: 48
+      when: "сосед и друг Джаганнатхи Мишры; в экадаши отдаёт Нимаю приготовленное для Вишну (P03)"
+      face: {shape: broad, skin: 3, build: "big, heavy and slow-moving", hair: "thick greying wavy hair with a shikha, full greying beard"}
+      look_en: "large, gentle, great-hearted devotee, broad face with full cheeks, generous mouth, heavy-lidded eyes moist with emotion, a deep belly laugh"
+      dress_en: "a white dhoti with a narrow ochre border and a soft ochre-brown cotton shawl, the dress of a fasting day, freshly washed"
+      marks_en: "sacred thread, fresh white tilak of two vertical lines, tulasi beads, a tulasi leaf behind the ear"
+      props_en: "a brass plate of fasting-day offerings (fruit, sweets) covered with a cloth, held at the side"
+      palette: ["#f2ece0 white", "#9a6a34 ochre-brown shawl", "#b58a3c brass"]
+      expression_en: "astonished, then laughing with joy as the child eats"
+  avoid_en: "must not look like Jagadisha Pandita or Jagannatha Mishra"
+  sources: ["ЧБ Ади 6.16–41 (cb-0047)", "ЧЧ Ади 10.69–71; 14.39 (cc-0130, cc-0208)", "«Джагадиша-чаритра-виджая» 7.26–71 (jcv-0008)", "«Бхакти-ратнакара» 12.1111–1115 (brt-6040)"]
+  notes_ru: "«Великодушный Хиранья Бхагавата, высший преданный Кришны» (ДЧВ 7.26), друг Джагадиши, с которым у него «один ум, одно бхаджана»; дружил с Мишрой (БР 12). Облик условный, нарочно крупный и тёмно-русый по одежде — в пару к светлому, стройному Джагадише."

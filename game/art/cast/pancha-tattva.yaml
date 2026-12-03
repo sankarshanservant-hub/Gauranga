@@ -1,0 +1,130 @@
+# Панча-таттва — главные лица игры: Шри Чайтанья Махапрабху (group: lord), Нитьянанда, Адвайта, Гададхара, Шриваса.
+# Приметы облика — по полным житиям (ЧБ, ЧЧ, Мурари, Лочан, Джаянанда, Карнапура, «Адвайта-пракаша»); ссылки — в sources.
+# Формат — game/art/CARD-SCHEMA.md; проверка — python3 game/art/tools/make_prompts.py --check
+
+- id: mahaprabhu
+  lila_db: "@mahaprabhu"
+  name: {ru: "Шри Чайтанья Махапрабху", en: "Sri Chaitanya Mahaprabhu"}
+  group: lord
+  render: 3d
+  priority: 1
+  first_lila: "P01 Явление Гаурачандры в полнолуние пхалгуны 1486 г."
+  social: god
+  variants:
+    - key: infant
+      age: 1
+      when: "младенец Вишвамбхара (Нимай) ползает и делает первые шаги (P02): звон ножных колокольчиков, змей во дворе, воры уносят Его ради украшений"
+      face: {shape: round, skin: golden, build: "chubby toddler", hair: "soft dark-brown baby curls, a little tuft on the crown tied with a thread and a small peacock feather"}
+      look_en: "A radiant divine baby boy of about one year with a visibly golden complexion like molten gold, large lotus-petal eyes with a thin line of kajal, plump moon-like face, two tiny milk teeth, palms and soles rosy red like a lotus. The same round face and dark-brown curls as the five-year-old Nimai, only a baby."
+      dress_en: "Only a tiny white cotton loincloth held by a thin golden waist chain hung with little tinkling bells (kinkini); otherwise unclothed like a Bengali toddler of the time."
+      marks_en: "A tiger-claw amulet set in gold and a short string of red-and-black gunja seeds at the neck, a small silver necklace, little gold bangles on the wrists and armlets on the upper arms, golden anklets with bells; no tilak lines."
+      props_en: "A small round milk sweet (laddu) in one hand."
+      palette: ["#e8b84a molten-gold skin", "#f3efe4 white cotton", "#d4a537 gold ornaments", "#b3262b gunja red"]
+      expression_en: "delighted, mischievous baby laughter, eyes sparkling"
+      pose_en: "toddler standing pose, feet apart, arms slightly away from the body (in the game He mostly crawls on hands and knees)"
+    - key: child
+      age: 5
+      when: "дитя Нимай, шалости P03: глина, брахман-паломник (первая сцена), девочки у Ганги, товарищи игр; есть: ref/portrait_nimai.png, sheet_nimai.png, sheet_nimai_loincloth.png"
+      face: {shape: round, skin: golden, build: "small sturdy child", hair: "thick dark-brown curly hair, ear-length, loose and untied"}
+      look_en: "A divinely beautiful Bengali boy of about five with a visibly golden complexion, big dark mischievous eyes, soft round cheeks, small nose, a smudge of dust or ink on one cheek. Childlike features only."
+      dress_en: "Unbleached cream handwoven cotton: a short dhoti wrapped and tucked at the waist reaching the calves, and a matching cloth wrapped over both shoulders and crossed on the chest. Alternative look: bare torso with a short white cotton waist-wrap."
+      marks_en: "A necklace of small round brown wooden tulasi beads; no tilak lines, no sacred thread yet."
+      props_en: ""
+      palette: ["#e8b84a golden skin", "#efe3c8 unbleached cream cotton", "#6b4a2e wooden beads", "#2a1a12 dark-brown curls"]
+      expression_en: "playful, teasing half-smile, sidelong glance"
+      pose_en: ""
+    - key: scholar
+      age: 19
+      when: "Нимай Пандит — учитель в Навадвипе (P05–P06): школа, прогулки с учениками, победа над дигвиджаем; затем домохозяин и, после Гаи, предводитель киртана — до санньясы"
+      face: {shape: oval, skin: golden, build: "tall, broad-chested and slim-waisted, lion-like neck, elephant-like shoulders, long arms", hair: "thick black wavy-curly hair to the shoulders, gathered in a loose knot high on the crown, a few curls on the forehead and nape"}
+      look_en: "A radiant young Bengali brahmin scholar of about nineteen with a visibly golden complexion like molten gold, large elongated lotus-petal eyes faintly reddish at the corners, a high straight nose, full moon-like face, naturally red lips and pearly teeth, clean-shaven. Tall and majestic, with noticeably long graceful arms whose fingertips reach toward the knees; divinely beautiful and dignified, never effeminate."
+      dress_en: "Fine bright-white handloom cotton dhoti with a narrow golden-yellow border, tucked up between the legs (kaccha style) to just below the knees so it moves freely in walking and running; a light turmeric-yellow cotton uttariya over the left shoulder, wrapped once around the chest with its ends tucked firmly at the waist, no loose trailing ends."
+      marks_en: "White sacred thread over the left shoulder across the chest; Vaishnava tilak of white clay (two vertical lines) on the forehead; light sandal paste on the arms; a slender tulasi bead necklace."
+      props_en: "A palm-leaf manuscript between two wooden boards tied with red string, held at the side in one hand."
+      palette: ["#e8b84a golden skin", "#f6f2e6 bright white cotton", "#e9c35a turmeric-yellow uttariya", "#c9a227 golden-yellow border", "#1b1512 black hair"]
+      expression_en: "confident, witty and sweet smile, bright lively eyes of a brilliant young teacher"
+      pose_en: ""
+    - key: sannyasi
+      age: 24
+      when: "Шри Кришна Чайтанья после санньясы (с магхи 1510 г., на исходе 24-го года): Катва, три дня в Радхе, Шантипур, путь в Пури; киртан и паломничества"
+      face: {shape: oval, skin: golden, build: "tall, broad-chested and slim-waisted, long arms", hair: "head and face shaven clean (even the shikha was shaved at sannyasa), only a faint shadow of very short black stubble"}
+      look_en: "The same radiant young man with a molten-gold complexion, now a renunciant: shaven head, large lotus-petal eyes often brimming with tears of love, high nose, gentle humble majesty. Tall and long-armed, luminous, never an ordinary monk."
+      dress_en: "Plain handloom cotton dyed bright saffron-red like the rising sun: a kaupina under a knee-length outer cloth (bahirvasa) wrapped as a short dhoti tucked between the legs and tied with a thin cord at the slim waist; a second saffron-red cloth over the left shoulder, wrapped across the upper body with its ends tucked at the waist."
+      marks_en: "White clay tilak (two vertical lines) on the forehead, tulasi bead necklace, sandal paste on the body; a fresh flower garland may be added (removable). No sacred thread."
+      props_en: "A tall straight bamboo staff (danda) in the right hand and a water-pot (kamandalu) of dried gourd in the left, both held at the side."
+      palette: ["#e8b84a golden skin", "#d2512b saffron-red cloth", "#c8a46a bamboo danda", "#7a4a26 gourd kamandalu"]
+      expression_en: "absorbed in love of Krishna: tender, tear-filled eyes, a soft longing smile, humble and luminous"
+      pose_en: ""
+  avoid_en: "no crown, no halo disc, no extra arms, no flute, no blue skin, no beard or moustache, no turban, no stitched garments or shoes; never sensual, effeminate, comic or ordinary"
+  sources: ["ЧЧ Ади 3.41–44 (золото, рост в четыре локтя, ньягродха-паримандала, руки до колен, глаза-лотосы, нос как цветок кунжута)", "ЧЧ Ади 14.14–15 (32 признака)", "Мурари 1.6.4–6 (младенец: серебряное ожерелье, гирлянда в кудрях, браслеты)", "Джаянанда, Надия-кханда, отрывок 6 (тигровый коготь, гунджа, хохолок с павлиньим пером, ножные браслеты)", "ЧБ Ади 4.65, 4.109–114 (поясок с колокольчиками, украшения)", "Лочан, Ади-кханда, ч. 3–4 (детский наряд: дхоти с красной каймой, жемчуг, сурьма)", "ЧБ Ади 8.184–187", "ЧБ Ади 10.12–14", "ЧБ Ади 11.3–6", "ЧБ Ади 12.242–246 (жёлтая ткань, книги, тилака)", "ЧБ Ади 13.59–66", "Карнапура, Махакавья 4.6–16 (учитель в светлой одежде)", "ЧБ Мадхья 3.182–189 (волосы узлом на макушке, шнур, тилака)", "ЧБ Мадхья 28.139–163 (постриг, шафрановое одеяние, данда и камандалу)", "Карнапура 11.56–65, 16.6–8 (шафран, посох, кувшин; алое одеяние, тонкий стан)", "ЧЧ Мадхья 3.110 (одежды цвета восходящего солнца)", "ЧЧ Мадхья 7.36–37"]
+  notes_ru: "Золотой (как расплавленное золото), высокий, руки до колен, шея льва, плечи слона, широкая грудь, тонкий стан, глаза-лотосы с алым отливом, кудри — во всех житиях. Младенец у Мурари «одет лишь ветром», для игры — крохотная повязка с пояском-колокольчиками; дитя (child) совпадает с готовым Нимаем (есть: ref/portrait_nimai.png, sheet_nimai.png, sheet_nimai_loincloth.png), а праздничный наряд по Лочану (дхоти с красной каймой, жемчуг, сурьма, тилака) — для отдельных сцен. Одежда пандита расходится: у ЧБ — жёлтая ткань «как у царя», у Карнапуры — светлая; выбрано белое дхоти и жёлтый уттарья. Для 3D дхоти подоткнуто (каччха), концы уттарьи заправлены — так Господь подвязывал одежду и в киртане (Карнапура); санньяси без шнура, голова обрита вместе с шикхой (ЧБ Мадхья 28.139), цвет — «аруна», красновато-шафрановый."
+
+- id: nityananda
+  lila_db: "@nityananda"
+  name: {ru: "Шри Нитьянанда Прабху", en: "Sri Nityananda Prabhu"}
+  group: pancha-tattva
+  render: 3d
+  priority: 1
+  first_lila: "P01 Нитьянанда в Экачакре: детские представления лил Рамы и Кришны"
+  social: god
+  variants:
+    - key: boy
+      age: 10
+      when: "мальчик Нитай в Экачакре (P01): ставит с друзьями представления лил Кришны и Рамы — в роли Лакшманы с луком; до 12 лет, когда уходит с санньяси"
+      face: {shape: round, skin: "fair ivory-gold", build: "tall for his age, sturdy and supple", hair: "wavy black hair gathered in a high topknot, a few loose locks at the temples"}
+      look_en: "A radiant, unusually tall and strong Bengali brahmin boy of about ten with a soft fair complexion of warm ivory touched with gold, a broad smiling face, long reddish-cornered eyes full of fun, pearly teeth. Childlike, noble and lovable, the leader of all the village boys."
+      dress_en: "A knee-length handloom cotton dhoti dyed pale indigo-blue, tucked between the legs for running and play; a strip of the same cloth tied as a sash around the waist. Bare torso."
+      marks_en: "Thin white sacred thread (newly invested brahmin boy), a garland of wild forest flowers and leaves, a short string of red-and-black gunja seeds, small white clay tilak on the forehead."
+      props_en: "A small play bow of bent bamboo with a string (for the role of Lakshmana), held at the side."
+      palette: ["#f0d9a8 fair ivory-gold skin", "#8fa6c9 pale indigo dhoti", "#4e7a3a forest garland", "#b3262b gunja red"]
+      expression_en: "bright, joyful, theatrical — a boy deep in the play, laughing with his friends"
+      pose_en: ""
+    - key: avadhuta
+      age: 32
+      when: "Нитьянанда-авадхута приходит в Навадвипу (P07, ок. 1508): дом Нанданы Ачарьи, встреча с Гаурой, Вьяса-пуджа, киртаны у Шривасы; до санньясы Господа"
+      face: {shape: broad, skin: "fair ivory-gold", build: "very tall and massive, broad chest, powerful shoulders, long arms reaching the knees", hair: "long thick wavy black hair to the shoulders, partly wound into a loose blue turban"}
+      look_en: "A towering, mighty avadhuta of about thirty-two, radiant as the sun, with a fair ivory-gold complexion, a broad beautiful face, long reddish lotus eyes shining with ecstatic love, pearly teeth, clean-shaven. Huge in body yet tender, feet soft as lotuses; playful and holy, intoxicated with love of Gaura like Balarama, never drunk-looking or rough."
+      dress_en: "Deep indigo-blue handloom cotton: a dhoti tucked between the legs (kaccha) reaching just below the knees, and a blue cloth wrapped across the chest and over one shoulder, ends tucked at the waist; a turban of the same blue cloth loosely wound on the head."
+      marks_en: "A single ornate golden earring (kundala) in the LEFT ear only, white clay tilak on the forehead, a tulasi bead necklace, a garland of forest flowers; the sacred thread."
+      props_en: "A tall, stout wooden staff carried on the shoulder in walking (held upright at the side in the sheet), and in the left hand a water-pot (kamandalu) bound with woven cane."
+      palette: ["#f0d9a8 fair ivory-gold skin", "#2f4a8a deep indigo-blue cloth", "#d4a537 gold earring", "#7a5a3a wooden staff", "#a88b5a cane-bound kamandalu"]
+      expression_en: "blissful laughter, eyes moist and reddish with love, childlike joy and great compassion"
+      pose_en: "stands tall and slightly swaying, weight on one leg, head a little tilted with a smile"
+  avoid_en: "no crown, no extra arms, no plough or club, no beard, no stitched garments or shoes, no saffron-orange cloth (He wears blue); never drunk, rough or comic"
+  sources: ["ЧБ Ади 1.1 (тела жёлто-золотые, руки до колен)", "ЧБ Ади 9.13–40 (детские представления в Экачакре)", "ЧБ Мадхья 3.73–75 (нежное тело ребёнка)", "ЧБ Мадхья 3.124–130 (огромное тело, длинные красноватые глаза, руки до колен, широкая грудь, нежные стопы)", "ЧБ Мадхья 3.142–147 (сон: очень высокий, шест на плече, камандалу в тростнике, синие одежды и синий тюрбан, серьга в левом ухе, наряд авадхуты)", "ЧБ Мадхья 5.62–73 (данда и камандалу сломаны после Вьяса-пуджи)", "ЧБ Мадхья 8.64 (видение Шачи: белый и тёмный мальчики)", "ЧБ Антья 5.338–351 (позже: шёлк белый, голубой, жёлтый; посох)", "parshadas/Nityananda"]
+  notes_ru: "Синие одежды, синий тюрбан, шест на плече, камандалу, оплетённое тростником, и одна золотая серьга в левом ухе — по сну Господа о Нём (ЧБ Мадхья 3.142–147), «как у Баладевы»; огромный рост, руки до колен, широкая грудь, длинные красноватые глаза — ЧБ Мадхья 3.125–130. Цвет кожи: ЧБ Ади 1.1 называет обоих «жёлто-золотыми», о детстве — «нежно-светлое тело», Баладева — белый; выбран светлый, слоново-золотистый, заметно светлее золота Гауры. Данду и камандалу Он сломал вскоре после прихода (Вьяса-пуджа), так что в сценах после неё реквизит снимается. Синее дхоти мальчика — условно, как связь с Баларамой; в житиях цвет детской одежды не назван."
+
+- id: advaita
+  lila_db: "@advaita"
+  name: {ru: "Шри Адвайта Ачарья", en: "Sri Advaita Acharya"}
+  group: pancha-tattva
+  render: 3d
+  priority: 1
+  first_lila: "P01 Явление Адвайты (Камалакши) в Навагаме, Шрихатта"
+  social: householder-brahmin
+  variants:
+    - key: young
+      age: 27
+      when: "юный учёный и паломник (P01): учёба в Шантипуре у Шанты Ведантавагиши, паломничество (Пури, Матхура, Митхила), встреча с Мадхавендрой Пури, Мадана-Мохан, победа над Шьямадасой"
+      face: {shape: square, skin: "light golden-wheat", build: "big, broad-shouldered and powerful, long arms", hair: "shaven crown with a thick black shikha tied in a knot; short neat black beard and moustache"}
+      look_en: "A powerfully built young Bengali brahmin scholar-pilgrim of about twenty-seven, with a light golden-wheat complexion that glows like gold, a strong square jaw under a short black beard, a broad forehead, large lotus-like eyes under thick level brows, long arms with lotus-like palms and slender fingers. Grave, learned and fearless."
+      dress_en: "Plain white handloom cotton dhoti tucked between the legs to the calves for walking, a white cotton uttariya with a thin saffron border wrapped around the chest and tied at the waist for travel."
+      marks_en: "White sacred thread, white clay Vaishnava tilak (two vertical lines), tulasi bead necklace."
+      props_en: "A bamboo walking staff in one hand and a cloth bundle of palm-leaf manuscripts slung across the back by a cord; a small brass water pot (lota) at the waist."
+      palette: ["#e2bd7a light golden-wheat skin", "#f4efe2 white cotton", "#d08a2e thin saffron border", "#a37c45 bamboo staff"]
+      expression_en: "serene, intense concentration; a scholar absorbed in Krishna"
+      pose_en: ""
+    - key: elder
+      age: 52
+      when: "Адвайта Ачарья в час явления Господа (1486) и в детстве Нимая (P01–P03): глава вайшнавов Шантипура и Навадвипы, призывает Кришну туласи и водой Ганги, учит «Бхагаватам» и «Гиту»"
+      face: {shape: square, skin: "light golden-wheat", build: "massive, broad-chested elder, still very strong, slight weight at the waist", hair: "shaven crown with a thick grey-white shikha; a full white-and-grey beard to mid-chest, bushy grey eyebrows"}
+      look_en: "A mighty, venerable Bengali brahmin acharya of about fifty-two with a light golden-wheat complexion that still glows, a large noble head, a broad square face framed by a full white-and-grey beard, bushy grey brows that knit when He roars the holy name, deep lotus-like eyes. Majestic, warm, thunder-voiced; a great teacher, not a frail old man."
+      dress_en: "White handloom cotton dhoti with a thin saffron border, tucked to the calves; an ivory tussar-silk uttariya with a narrow saffron border over the left shoulder, wrapped around the chest and tucked at the waist."
+      marks_en: "White sacred thread across the chest, white clay Vaishnava tilak (two vertical lines) on the forehead, a double strand of tulasi beads at the neck."
+      props_en: "A small copper vessel of Ganga water in one hand and sprigs of tulasi leaves with blossoms (manjari) in the other, held at the sides."
+      palette: ["#e2bd7a light golden-wheat skin", "#f2ecdf white cotton", "#e8dcc0 ivory tussar silk", "#d08a2e saffron border", "#b8733a copper vessel", "#4d7a3a tulasi green"]
+      expression_en: "fierce and loving at once — knitted brows, a roaring call to Krishna, eyes wet with longing; or a deep fatherly smile"
+      pose_en: "upright and broad, chin slightly raised; in dance He touches His beard with one hand"
+  avoid_en: "no crown, no extra arms, no matted dreadlocks, no ash or trident (not a Shaiva yogi), no stitched garments or shoes; not frail, not comic"
+  sources: ["Адвайта-пракаша 1.10 (тело цвета чистого золота)", "Адвайта-пракаша 2.69–103 (шнур, учёба в Шантипуре)", "Адвайта-пракаша 4–5 (паломничество, Мадхавендра Пури, Мадана-Мохан)", "Адвайта-пракаша 8.5–6, 8.33–35 (затмевает золото, руки до колен, ладони-лотосы, пальцы-бутоны чампаки; белые одежды)", "ЧБ Мадхья 16.99 (касается бороды, рычит, хмурит брови в танце)", "ЧЧ Ади 3.108 (громко зовёт Кришну)", "ЧЧ Ади 3 (туласи и вода Ганги)", "parshadas/Advaita-Acharya (явление 1434 г., в 1486 г. — 52 года)"]
+  notes_ru: "«Адвайта-пракаша» описывает тело Адвайты золотым, затмевающим лучшее золото, с руками до колен, ладонями-лотосами и пальцами — бутонами чампаки; чтобы не спутать с Гаурой, взят светлый пшенично-золотой тон. Борода — по ЧБ Мадхья 16.99 (в танце «касался бороды»); у старшего — седая, у юного — короткая чёрная (условно). Туласи и вода Ганги — Его знаменитое поклонение, которым Он призвал Господа. Шелковый уттарья — по «Адвайта-пракаше» 8.35 (белые шелка), в будни Он мог носить и хлопок."

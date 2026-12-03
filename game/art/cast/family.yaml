@@ -1,0 +1,412 @@
+# Семья Господа и близкие (родные — group: family; прочие лица этой группы — group: associate).
+# Формат — game/art/CARD-SCHEMA.md. Проверка: python3 game/art/tools/make_prompts.py --check
+
+- id: shachi
+  lila_db: "@shachi"
+  name: {ru: "Шачи-деви", en: "Shachi Devi"}
+  group: family
+  render: 3d
+  priority: 1
+  first_lila: "P01 Ниламбара Чакраварти отдаёт Шачи в жёны Джаганнатхе Мишре"
+  social: married-woman
+  variants:
+    - key: bride
+      age: 14
+      when: "невеста на свадьбе с Джаганнатхой Мишрой в Навадвипе (P01)"
+      face: {shape: oval, skin: 3, build: slight, hair: "long thick black hair, slightly wavy, centre parting with a fresh line of sindur, braided and coiled low under the sari"}
+      look_en: "very young, modest Bengali bride with a gentle oval face, large dark almond eyes lowered shyly, soft full cheeks and a small straight nose; the same face as the grown Shachi of the mother variant, only girlish and unlined"
+      dress_en: "new turmeric-yellow handloom cotton sari with a narrow red border, end drawn over the head and both shoulders, covering the upper body; a plain shola-pith bridal crown (mukut) set on the covered head"
+      marks_en: "a fresh red sindur line in the parting and a small red dot, delicate sandal-paste dots above the brows, white conch-shell and red lac bangles, small gold nose stud and plain gold ear studs; no tilak lines"
+      props_en: "a small garland of white jasmine held in both hands at waist height"
+      palette: ["#d9a531 turmeric yellow cotton", "#a8322a red border", "#f2ede0 white shola crown"]
+      expression_en: "shy, serene, eyes lowered, a faint trusting smile"
+    - key: mother
+      age: 35
+      when: "мать младенца и мальчика Нимая (P02–P03); есть: ref/portrait_shachi.png, ref/sheet_shachi.png"
+      face: {shape: oval, skin: 3, build: medium, hair: "black, softly curly, a few silver strands at the temples, centre parting with sindur, loose bun under the sari"}
+      look_en: "warm motherly Bengali woman in her thirties, soft oval face with full cheeks, large kind brown eyes with faint lines at the corners, small straight nose, gentle closed-lip smile"
+      dress_en: "cream-white handloom cotton sari with a narrow red border and thin red stripes, end drawn over the head and both shoulders, covering the upper body"
+      marks_en: "red sindur in the parting and a small round red dot on the forehead, one white conch-shell bangle with a red lac bangle on each wrist, a close-fitting necklace of small tulasi beads; no tilak lines"
+      props_en: ""
+      palette: ["#ece3cf cream cotton", "#b4423a red border and stripes", "#8a5a34 tulasi beads"]
+      expression_en: "tender, quietly joyful, a little anxious for her child"
+  avoid_en: "no blouse with sleeves, no vertical tilak, no heavy jewellery, nothing glamorous; the bride is a modest young girl, never sensual"
+  sources: ["ЧЧ Ади 13.56–60", "Карнапура, «Махакавья» 2.12–16", "Мурари Гупта 1.2.1–4", "ЧБ Ади 2", "ref/portrait_shachi.png"]
+  notes_ru: "Жития не описывают её черт; Карнапура называет Шачи «прекрасноокой». Облик матери — по готовым portrait_shachi и sheet_shachi (белое сари с красной каймой, раковинные и лаковые браслеты, бусы туласи, седина у висков); невеста — то же лицо девочкой. Возраст невесты и матери условные: в житиях их нет (восемь дочерей и Вишварупа рождаются до Нимая, поэтому матери Нимая — за тридцать)."
+
+- id: jagannatha-mishra
+  lila_db: "@jagannatha-mishra"
+  name: {ru: "Джаганнатха Мишра (Пурандара)", en: "Jagannatha Mishra Purandara"}
+  group: family
+  render: 3d
+  priority: 1
+  first_lila: "P01 Мишра поселяется у Ганги в Надии; женитьба на Шачи"
+  social: householder-brahmin
+  variants:
+    - key: groom
+      age: 22
+      when: "молодой учёный брахман, жених Шачи (P01)"
+      face: {shape: round, skin: 4, build: lean, hair: "thick black hair shaved at the front and sides with a long black shikha tied in a knot at the crown"}
+      look_en: "young scholarly Bengali brahmin with a round face and broad high forehead, calm deep-set eyes, a wide gentle mouth, clean-shaven; recognisably the same man as the older father variant"
+      dress_en: "new pale-yellow silk dhoti (pattavastra) for the wedding, a fresh white cotton uttariya over the left shoulder; a tall white shola-pith groom's crown (topor)"
+      marks_en: "white sacred thread across the chest, two vertical white tilak lines on the forehead, a tulasi bead necklace, sandal-paste dots on the brow"
+      props_en: "a garland of white flowers held at the side"
+      palette: ["#e4cf8a pale-yellow silk", "#f1ebdd white uttariya", "#f4efe2 shola crown"]
+      expression_en: "composed, earnest, quietly happy"
+    - key: father
+      age: 55
+      when: "отец Вишварупы и Нимая (P01–P03); есть: ref/portrait_mishra.png, ref/sheet_mishra.png"
+      face: {shape: round, skin: 4, build: lean, hair: "bald crown, shaven head with a long grey-white shikha tied loosely at the crown, grey eyebrows"}
+      look_en: "kindly elderly Bengali brahmin with a round face, high bald forehead, smiling eyes with deep crow's feet and soft bags beneath, a gentle closed-lip smile; lean but sinewy body"
+      dress_en: "cream handloom cotton dhoti and an uttariya with thin maroon stripes near the border, worn over the left shoulder"
+      marks_en: "white sacred thread across the chest, two vertical white tilak lines from the hairline to the nose, a necklace of tulasi beads"
+      props_en: ""
+      palette: ["#ebe2cf cream cotton", "#8e3b3b maroon stripes", "#7a5030 tulasi beads"]
+      expression_en: "warm, wise, a little humorous"
+  avoid_en: "no moustache, no beard, no stitched garments"
+  sources: ["ЧЧ Ади 13.56–60", "Карнапура, «Махакавья» 2.12–16", "Мурари Гупта 1.2.1–4", "ЧБ Ади 2.136–143", "ref/portrait_mishra.png"]
+  notes_ru: "Отец — по готовым portrait_mishra и sheet_mishra. Возраст жениха в житиях не назван; Карнапура говорит лишь, что Ниламбара выбрал его за знание Вед и достоинства, а Мурари Гупта — что гуру дал ему звание «Мишра Пурандара»: молодой, уже учёный брахман, около 22 лет. Свадебный наряд (жёлтый шёлк, шола-топор) — бенгальский обычай, в житиях не описан."
+
+- id: vishvarupa
+  lila_db: "@vishvarupa"
+  name: {ru: "Вишварупа", en: "Vishvarupa"}
+  group: family
+  render: 3d
+  priority: 1
+  first_lila: "P01 Рождение Вишварупы после восьми дочерей"
+  social: brahmachari
+  variants:
+    - key: boy
+      age: 7
+      when: "старший брат младенца Нимая, сажает Его на колени (P02)"
+      face: {shape: long, skin: 3, build: slender, hair: "shaved head with a short black childhood tuft (shikha) at the crown"}
+      look_en: "serious, unusually composed Bengali boy with a narrow long face, large calm dark eyes, fine straight nose and a small gentle mouth; a child, but with the stillness of a scholar"
+      dress_en: "small plain white cotton dhoti wrapped to the shins, a light white cotton shawl over one shoulder"
+      marks_en: "two vertical white tilak lines, a small tulasi bead necklace; no sacred thread yet"
+      props_en: "a bundle of palm-leaf manuscript pages tied with a cord, held at the side"
+      palette: ["#f1ece0 white cotton", "#a07a46 palm leaf"]
+      expression_en: "grave, kind, attentive"
+    - key: youth
+      age: 16
+      when: "юноша-брахмачари перед уходом в санньясу (P03); есть: ref/portrait_vishvarupa.png, ref/sheet_vishvarupa.png"
+      face: {shape: long, skin: 3, build: slender, hair: "shaven head with a long black shikha tied in a high knot"}
+      look_en: "radiant, slender Bengali youth with a long narrow face, large luminous dark eyes looking into the distance, fine straight nose, a faint inward smile; noble and detached, not an ordinary boy"
+      dress_en: "cream-white handloom cotton dhoti and a cream uttariya with a thin gold-yellow border, draped over the left shoulder"
+      marks_en: "white sacred thread across the chest, two vertical white tilak lines, a necklace of round tulasi beads"
+      props_en: ""
+      palette: ["#efe9da cream cotton", "#d3a84a thin gold-yellow border", "#9a6b3c tulasi beads"]
+      expression_en: "serene, far-away, gently resolute"
+  avoid_en: "no ochre cloth yet (he is not a sannyasi in these scenes), no jewellery, no adult beard"
+  sources: ["ЧБ Ади 4.3–9", "ЧБ Ади 7.8–16, 68–73", "Мурари Гупта 1.7.4–6", "Карнапура, «Махакавья» 2", "ref/portrait_vishvarupa.png"]
+  notes_ru: "Юноша — по готовым portrait/sheet_vishvarupa (на картинке 15–16 лет; со шнуром, значит после упанаяны). Мурари Гупта и Карнапура: санньяса в шестнадцать лет, «сиял, как луна», ещё ребёнком изучил Веды; ЧБ: отрешён с рождения, Махасанкаршана — поэтому облик благородный, не обычный. Мальчик — до упанаяны (без шнура), возраст условный."
+
+- id: nilambara-chakravarti
+  lila_db: "@nilambara-chakravarti"
+  name: {ru: "Ниламбара Чакраварти", en: "Nilambara Chakravarti"}
+  group: family
+  render: 3d
+  priority: 2
+  first_lila: "P01 Переселение из Шрихатты; отдаёт дочь Шачи за Мишру"
+  social: householder-brahmin
+  variants:
+    - key: elder
+      age: 62
+      when: "дед-астролог, составляет гороскоп внука и нарекает имя (P02)"
+      face: {shape: broad, skin: 2, build: stout, hair: "thin white hair cropped short around a bald crown, a white shikha, a short neat white beard"}
+      look_en: "dignified, heavy-set elderly Bengali brahmin astrologer with a broad fleshy face, light wheat complexion, bushy white eyebrows over shrewd twinkling eyes, a prominent nose and a short white beard"
+      dress_en: "white cotton dhoti and a white uttariya with a broad indigo-blue border, wrapped around both shoulders like a scholar's shawl"
+      marks_en: "white sacred thread, two vertical white tilak lines, a necklace of large tulasi beads"
+      props_en: "a long palm-leaf horoscope tied with red string held at the side"
+      palette: ["#f0ebe0 white cotton", "#33527a indigo border", "#c9b07a palm-leaf horoscope"]
+      expression_en: "delighted, knowing, holding back a secret"
+  avoid_en: "no spectacles, no books with bindings, no mystical glow, no zodiac signs"
+  sources: ["ЧЧ Ади 13.56–60, 13.121", "ЧЧ Ади 14.12–20", "ЧБ Ади 3.9–14", "ЧБ Ади 4.42–62", "Мурари Гупта 1.5.23–27"]
+  notes_ru: "Отец Шачи, знаток джьотиши: по лагне видит знаки махапуруши, тайно говорит зятю, нарекает Вишвамбхарой. Облик в житиях не описан — сделан грузным, светлокожим и бородатым, чтобы не путать с худым Мишрой."
+
+- id: haridasa-thakura
+  lila_db: "@haridasa-thakura"
+  name: {ru: "Харидас Тхакур", en: "Haridasa Thakura"}
+  group: associate
+  render: 3d
+  priority: 1
+  first_lila: "P01 Харидас у Адвайты в Шантипуре, в Пхулии и Бенаполе"
+  social: sage
+  variants:
+    - key: ascetic
+      age: 35
+      when: "подвижник Имени в Пхулии, Бенаполе и у Адвайты до явления Господа (P01–P03)"
+      face: {shape: long, skin: 5, build: lean, hair: "clean-shaven head with short stubble, no tuft, clean-shaven face"}
+      look_en: "lean, radiant Bengali renunciant with a long face, high cheekbones, deep-set luminous eyes wet with tears of love, a soft humble smile; long arms; a body that glows with calm strength, not frailty"
+      dress_en: "a plain off-white coarse cotton kaupina with a knee-length undyed cotton wrap over it, tied with a simple cord at the waist, and a small plain cotton cloth over one shoulder"
+      marks_en: "Vaishnava tilak of gopichandana clay (two vertical lines) on the forehead, nose and arms, a close tulasi bead necklace; no sacred thread"
+      props_en: "a long strand of tulasi japa beads held in the right hand at the side"
+      palette: ["#e7dfcc undyed cotton", "#d8c7a0 gopichandana tilak", "#8b6a3e tulasi japa beads"]
+      expression_en: "blissful, humble, absorbed in chanting the Name"
+  avoid_en: "no Muslim cap or beard, no sacred thread, no shikha, no ochre sannyasi robes, no bruises or wounds, never a caricature"
+  sources: ["Адвайта-пракаша 7.73–118", "Адвайта-пракаша 9", "ЧБ Ади 16.16–35, 68–147", "ЧЧ Антья 3"]
+  notes_ru: "По «Адвайта-пракаше» (7.80, 7.113–114): «руки до колен, тело полно сияния»; Адвайта обрил ему голову, нанёс тилаку, надел бусы туласи, повязал набедренную повязку и пояс-шнур; затем он облачился в «смиренные одежды». Рождён в мусульманской семье (1372 г. Шака = 1450): в P01 ему около 30–35. Брахманских знаков (шнура, шикхи) нет; одежда некрашеная, не санньяси."
+
+- id: sita-thakurani
+  lila_db: "@sita-thakurani"
+  name: {ru: "Сита Тхакурани", en: "Sita Thakurani"}
+  group: associate
+  render: 3d
+  priority: 1
+  first_lila: "P01 Явление Ситы из лотоса в Нараянапуре; свадьба с Адвайтой"
+  social: married-woman
+  variants:
+    - key: bride
+      age: 14
+      when: "невеста Адвайты: встреча у Ганги, свадьба (P01)"
+      face: {shape: heart, skin: 1, build: slight, hair: "very long glossy black hair in a single thick braid under the sari, a new line of sindur in the parting"}
+      look_en: "luminous young Bengali bride, very fair with a bright golden glow like lightning, heart-shaped face with a small pointed chin, wide clear eyes full of quiet certainty, delicate arched brows; regal yet modest"
+      dress_en: "deep red silk sari with a gold-thread border, end drawn over the head and both shoulders, covering the upper body; a small shola-pith bridal crown on the covered head"
+      marks_en: "fresh red sindur in the parting and a red dot, fine sandal-paste dots along the brows, white conch-shell and red lac bangles with thin gold bangles, gold ear ornaments and a small gold nose ring; no tilak lines"
+      props_en: "a garland of red and white flowers held low at the side"
+      palette: ["#9e1f24 deep red silk", "#caa23c gold-thread border", "#f3e3c2 luminous fair skin"]
+      expression_en: "serene, inwardly joyful, steady gaze of one who already knows her Lord"
+      pose_en: "neutral A-pose with only two arms, the sari end held over the head"
+    - key: matron
+      age: 28
+      when: "жена Адвайты приезжает в паланкине благословить младенца Нимая дарами (P02)"
+      face: {shape: heart, skin: 1, build: medium, hair: "long black hair in a heavy low bun under the sari, sindur in the parting"}
+      look_en: "radiant, stately Bengali lady with the same heart-shaped face as the bride, now fuller and motherly, very fair glowing complexion, large compassionate eyes, a calm authoritative smile; revered by all"
+      dress_en: "golden-saffron tussar silk sari with a broad red border, end drawn over the head and both shoulders, covering the upper body"
+      marks_en: "red sindur in the parting and a red dot, conch-shell and red lac bangles with gold bangles, a gold chain necklace and a tulasi bead strand, gold earrings; no tilak lines"
+      props_en: "a brass plate with durva grass, unhusked rice, turmeric, kunkuma and a small ghee lamp, held at the side with both hands"
+      palette: ["#d49a3a saffron-gold tussar silk", "#a62a2a broad red border", "#b88a2e brass plate"]
+      expression_en: "overflowing maternal tenderness, blessing"
+  avoid_en: "never four arms in the portrait or sheet, no crown of a goddess, no halo, no blouse with sleeves, no vertical tilak"
+  sources: ["Адвайта-пракаша 8.4–15, 49–74, 109", "Према-виласа 24.321–353", "ЧЧ Ади 13.111–118", "Адвайта-пракаша 10.133–139", "БР 12.1778–1787"]
+  notes_ru: "По «Адвайта-пракаше» 8.60: девочка из лотоса «красотою — как молния», четырёхрукая; Шривас: Сита — Йогамайя-Паурнамаси (ГГД). Поэтому очень светлая, сияющая кожа и царственная осанка, но в 3D — две руки: четырёхрукий облик (в лотосе и на пакаспарше, ПВ 24) — для отдельной картины-миниатюры. Матрона — по ЧЧ Ади 13.111–118: богатые дары, золото, шёлковые сари, дурва и рис на голову Младенца. Возрасты условные."
+
+- id: shri-thakurani
+  lila_db: "@shri-thakurani"
+  name: {ru: "Шри Тхакурани", en: "Shri Thakurani"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P01 Свадьба Адвайты с Ситой и Шри"
+  social: married-woman
+  variants:
+    - key: young-wife
+      age: 15
+      when: "младшая сестра Ситы, вторая жена Адвайты, вскоре после свадьбы, служит Кришне (P01)"
+      face: {shape: round, skin: 2, build: slight, hair: "black hair, slightly curly at the hairline, centre parting with sindur, braided and pinned low under the sari"}
+      look_en: "sweet, bright-faced young Bengali wife with a round face, dimpled cheeks, softly rounded nose, lively laughing eyes; a different face from Sita, warmer and more playful"
+      dress_en: "pale madder-pink handloom cotton sari with a dark green border, end drawn over the head and both shoulders, covering the upper body"
+      marks_en: "red sindur in the parting and a red dot, conch-shell and red lac bangles, small gold earrings, a tulasi bead necklace; no tilak lines"
+      props_en: "a small woven basket of tulasi leaves and white flowers for worship, held at the hip"
+      palette: ["#d9a3a0 madder pink cotton", "#2f5a3a dark green border", "#6f8a3c tulasi leaves"]
+      expression_en: "cheerful, devoted, a smile about to break out"
+  avoid_en: "no blouse with sleeves, no vertical tilak, not a twin copy of Sita"
+  sources: ["Адвайта-пракаша 8.10–15, 65, 88–89, 112–113", "БР 12.1778–1787", "Према-виласа 24.321–353"]
+  notes_ru: "Дочь Нрисимхи Бхадури, «красотою подобная Лакшми» (АП 8.10); выросла с Ситой «как близнец», но не родная по плоти — поэтому лицо своё. Её шутливый ответ санньяси про мёд (АП 8.88–89) — повод дать живой, весёлый взгляд."
+
+- id: madhavendra-puri
+  lila_db: "@madhavendra-puri"
+  name: {ru: "Мадхавендра Пури", en: "Madhavendra Puri"}
+  group: associate
+  render: 3d
+  priority: 1
+  first_lila: "P01 Мадхавендра Пури и Адвайта; Гопала на Говардхане; Кширачора в Ремуне"
+  social: sannyasi
+  variants:
+    - key: elder
+      age: 72
+      when: "странствующий санньяси, корень древа премы: Говардхан, Ремуна, Шантипур, последние дни (P01)"
+      face: {shape: long, skin: 4, build: frail, hair: "shaven head with white stubble, white stubble on the cheeks and chin, white eyebrows"}
+      look_en: "very old, gaunt Bengali-looking sannyasi with a long hollow-cheeked face, sun-darkened deeply lined skin, large soft eyes brimming with tears of love, trembling lips half-open as if about to sing; thin as a reed but upright, a body made of prema"
+      dress_en: "faded, threadbare pale-ochre cotton kaupina and a worn pale-ochre outer cloth wrapped to the shins with one end over the left shoulder"
+      marks_en: "two vertical white tilak lines, a short strand of tulasi beads at the neck; no sacred thread, no shikha (he is an ekadandi sannyasi)"
+      props_en: "a single tall gnarled bamboo staff (ekadanda) in the left hand and a dark coconut-shell water pot (kamandalu) hanging from the right hand"
+      palette: ["#c9a070 faded pale ochre", "#5c4630 gnarled bamboo staff", "#3e2c1e coconut-shell pot"]
+      expression_en: "ecstatic, tearful, utterly humble, lost in longing for Krishna"
+      pose_en: "neutral A-pose, a slight stoop of age, staff upright at the left side"
+  avoid_en: "no bright orange polyester tone, no rudraksha, no trident, no ash, no matted locks, nothing Shaiva or mayavada; not a beggar caricature"
+  sources: ["ЧЧ Мадхья 4", "ЧЧ Антья 8.26–35", "ЧБ Антья 4", "ЧЧ Ади 9.10–11", "Адвайта-пракаша 5"]
+  notes_ru: "ЧЧ Мадхья 4: ничего не просил, ночевал под деревом, пастушок принёс ему молоко; ЧБ Антья 4: постоянные слёзы, дрожь, рёв — «тело из премы». Санньяси рода Пури (экаданди): без шнура и шикхи, один посох. P01 охватывает десятилетия — облик дан старческий, как в Ремуне и в последние дни при Ишваре Пури."
+
+- id: ishvara-puri
+  lila_db: "@ishvara-puri"
+  name: {ru: "Ишвара Пури", en: "Ishvara Puri"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P01 Служение Мадхавендре Пури в его последние дни"
+  social: sannyasi
+  variants:
+    - key: young
+      age: 30
+      when: "молодой санньяси, любимый ученик Мадхавендры (P01)"
+      face: {shape: square, skin: 5, build: sturdy, hair: "freshly shaven head with dark stubble, clean-shaven face, thick black eyebrows"}
+      look_en: "strong, broad-shouldered young sannyasi from Kumarahatta with a square jaw, dark brown complexion, deep-set earnest eyes, a firm but gentle mouth; humble bearing despite a powerful frame"
+      dress_en: "deep saffron-ochre (gerua) cotton kaupina and a saffron outer cloth wrapped to the shins with one end over the left shoulder, clean and neat"
+      marks_en: "two vertical white tilak lines, a tulasi bead necklace; no sacred thread, no shikha"
+      props_en: "a straight polished bamboo staff (ekadanda) in the left hand and a round clay water pot (kamandalu) in the right hand"
+      palette: ["#b8622a deep saffron gerua", "#a57a3e polished bamboo", "#8e4f2c clay pot"]
+      expression_en: "devoted, attentive, quietly moved"
+  avoid_en: "no rudraksha, no trident, no ash, no matted hair, no bright synthetic orange"
+  sources: ["ЧЧ Антья 8.26–29", "ЧЧ Ади 9.10–11", "ЧБ Ади 9 (встреча с Нитьянандой)", "ЧБ Ади 11.70–125"]
+  notes_ru: "Родом из Кумарахатты, брахман; принял от Мадхавендры санньясу и своими руками служил немощному гуру (ЧЧ Антья 8). Жития его не описывают; сделан крепким и тёмным, в насыщенной охре, чтобы не путать со старым Мадхавендрой. Позже (P04) он придёт в Навадвипу в одежде не санньяси — это будет отдельный облик."
+
+- id: ishana-navadvipa
+  lila_db: "@ishana-navadvipa"
+  name: {ru: "Ишана, слуга в доме Господа", en: "Ishana, servant of the Mishra household"}
+  group: associate
+  render: 3d
+  priority: 1
+  first_lila: "P01 Дом Мишры — Махайогапитха; рождение Господа"
+  social: servant
+  variants:
+    - key: young
+      age: 20
+      when: "молодой слуга в доме Джаганнатхи Мишры и Шачи (P01–P03)"
+      face: {shape: round, skin: 5, build: wiry, hair: "short-cropped black hair, clean-shaven"}
+      look_en: "eager, good-natured young Bengali household servant with a round open face, dark brown skin, bright attentive eyes, slightly protruding ears and a ready smile; quick and willing"
+      dress_en: "short coarse unbleached cotton dhoti tucked up to the knees, a red-and-white checked gamcha towel over one shoulder"
+      marks_en: "a simple single line of clay tilak, a thin tulasi bead necklace; no sacred thread"
+      props_en: "a brass water pot (lota) for washing feet held in the right hand, a short bamboo broom tucked at the waist"
+      palette: ["#d8ccb0 unbleached coarse cotton", "#b33a2e red checked gamcha", "#b98b35 brass lota"]
+      expression_en: "cheerful, ready to serve"
+  avoid_en: "no turban, no upper garment, no jewellery"
+  sources: ["БР 12.851–869", "ЧБ Мадхья 8.59, 73–74", "Вайшнава-вандана"]
+  notes_ru: "Слуга Шачи всю жизнь, потом — Шачи и Вишнуприи; глубоким старцем показывал Шринивасе места игр (БР 12). Значит, в детстве Нимая он молод. Каста не названа — без шнура; одежда рабочая, с гамчей."
+
+- id: malini
+  lila_db: "@malini"
+  name: {ru: "Малини, жена Шривасы", en: "Malini, wife of Srivasa"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P02 Малини и жена Ачарьяратны совершают благие обряды при рождении Господа"
+  social: married-woman
+  variants:
+    - key: matron
+      age: 32
+      when: "соседка и подруга Шачи, совершает обряды над новорождённым (P02)"
+      face: {shape: broad, skin: 4, build: plump, hair: "thick black hair in a large low bun under the sari, sindur in the parting"}
+      look_en: "robust, motherly Bengali woman with a broad warm face, wheat-brown skin, wide-set laughing eyes, a short broad nose and full cheeks; capable and kind, the neighbour everyone calls for"
+      dress_en: "earth-red (madder-brown) handloom cotton sari with a cream border, end drawn over the head and both shoulders, covering the upper body"
+      marks_en: "red sindur in the parting and a red dot, white conch-shell and red lac bangles, a tulasi bead necklace; no tilak lines"
+      props_en: "a flat winnowing tray (kula) with paddy, durva grass, turmeric and a clay lamp, held at the hip"
+      palette: ["#8a4a34 madder-brown cotton", "#efe4cc cream border", "#c8a060 bamboo winnowing tray"]
+      expression_en: "beaming, bustling, full of blessings"
+  avoid_en: "no blouse with sleeves, no vertical tilak, no gold display"
+  sources: ["ЧЧ Ади 13.108–110", "пада Нарахари = БР 12.937–942", "ЧБ Мадхья 11.1–30"]
+  notes_ru: "Жена Шривасы, старшая подруга Шачи; с женой Ачарьяратны и Ситой совершает обряды при рождении (ЧЧ Ади 13, пада Нарахари). Позже кормит Нитьянанду как сына. Облик в житиях не описан — сделана полной, тёплой, «хозяйкой» в землисто-красном сари."
+
+- id: chandrashekhara-acharya
+  lila_db: "@chandrashekhara-acharya"
+  name: {ru: "Чандрашекхара Ачарьяратна", en: "Chandrashekhara Acharyaratna"}
+  group: family
+  render: 3d
+  priority: 2
+  first_lila: "P01 Переселение из Шрихатты с Джаганнатхой Мишрой"
+  social: householder-brahmin
+  variants:
+    - key: mature
+      age: 42
+      when: "муж сестры Шачи; совершает обряд рождения (джатакарму) над Нимаем (P02)"
+      face: {shape: round, skin: 2, build: medium, hair: "black hair greying at the temples, shaven around a black shikha tied at the crown, clean-shaven face"}
+      look_en: "mild, moon-faced Bengali brahmin with a round pale-wheat face, calm half-lidded eyes, a soft rounded chin and a patient smile; dependable, a family elder who manages everything quietly"
+      dress_en: "white cotton dhoti and a white uttariya with a narrow saffron-yellow border, worn over the left shoulder"
+      marks_en: "white sacred thread, two vertical white tilak lines, a tulasi bead necklace"
+      props_en: "a small brass ritual spoon and a palm-leaf ritual manual held at the side"
+      palette: ["#f2ede2 white cotton", "#d79a2b saffron-yellow border", "#b8913f brass spoon"]
+      expression_en: "calm, gentle, attentive"
+  avoid_en: "no beard, no stitched garments"
+  sources: ["ЧЧ Ади 13.108–110", "ЧЧ Ади 10.12–13", "ГГД 112", "Према-виласа 24 (переселение)"]
+  notes_ru: "Ачарьяратна — «месо» Господа, муж сестры Шачи; переселился из Шрихатты вместе с Мишрой и помогал вести дом. По ГГД 112 он — Чандра (Луна): отсюда мягкое «лунное» круглое лицо и светлая кожа. Возраст условный."
+
+- id: murari-gupta
+  lila_db: "@murari-gupta"
+  name: {ru: "Мурари Гупта", en: "Murari Gupta"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P03 Нимай передразнивает Мурари, толкующего йогу на дороге"
+  social: vaidya
+  variants:
+    - key: youth
+      age: 25
+      when: "молодой врач-вайдья, «подобный риши»; Нимай-ребёнок над ним подшучивает (P03)"
+      face: {shape: diamond, skin: 4, build: athletic, hair: "long black hair tied in a knot at the back of the head, a thin black moustache"}
+      look_en: "lean, energetic young Bengali physician with a diamond-shaped face, high cheekbones, intense intelligent eyes under straight brows, a thin moustache; carries himself like a serious young sage, gesturing as he explains"
+      dress_en: "white cotton dhoti wrapped to mid-calf and a light grey-white uttariya with a thin dark-blue border, thrown over both shoulders"
+      marks_en: "two vertical white tilak lines, a tulasi bead necklace; no sacred thread"
+      props_en: "a small cloth pouch of medicinal herbs tied at the waist and a short palm-leaf book of Ayurveda held at the side"
+      palette: ["#ede7da white cotton", "#2e3f63 dark-blue border", "#6d7a45 herb pouch"]
+      expression_en: "earnest, lecturing, slightly indignant but good-hearted"
+  avoid_en: "no stethoscope or any modern medical object, no turban, no sacred thread"
+  sources: ["Лочана, «Чайтанья-мангала», Ади-кханда (lochana/ru/12.md, 13.md)", "БР 12.1127–1129, 2149–2150", "ЧБ Ади 2 (рождение в Шрихатте)"]
+  notes_ru: "Вайдья из Шрихатты, старше Нимая; «в Надии подобен риши, его все почитают» (БР 12.1127). Идёт по дороге, размахивая руками и толкуя гьяну/йогу, — Нимай с детьми передразнивает его (Лочана; БР 12.2149). Шнур у вайдьев того времени — спорный вопрос; даём без шнура, чтобы не спутать с брахманами. Социальный уклад — «vaidya» (нет в списке схемы)."
+
+- id: lakshmipriya
+  lila_db: "@lakshmipriya"
+  name: {ru: "Лакшмиприя", en: "Lakshmipriya"}
+  group: family
+  render: 3d
+  priority: 2
+  first_lila: "P03 Девочка Лакшми у Ганги встречает Нимая"
+  social: girl
+  variants:
+    - key: girl
+      age: 7
+      when: "дочь Валлабхачарьи после омовения в Ганге приносит цветы и сандал (P03)"
+      face: {shape: round, skin: 2, build: slight, hair: "long black hair in a single braid down the back, a few white jasmine buds tucked in it"}
+      look_en: "small, pure-faced Bengali girl with a round childlike face, softly glowing light-golden skin, large serene dark eyes and a tiny smile; innocent and composed, a child in every feature"
+      dress_en: "a small white handloom cotton sari with a red-and-yellow border, wrapped simply in the girls' way over one shoulder, not covering the head"
+      marks_en: "a tiny dot of sandal paste on the forehead, thin silver anklets, small silver bangles; no sindur"
+      props_en: "a small brass plate with flowers, a cup of sandal paste and a little flower garland, held in both hands at waist height"
+      palette: ["#f3eee2 white cotton", "#c23a2c red-and-yellow border", "#c9a24a brass plate"]
+      expression_en: "shy, sweet, reverent"
+  avoid_en: "no sindur, no adult features, no makeup, nothing romantic or coquettish, no wet clothes"
+  sources: ["ЧЧ Ади 14.62–70", "БР 12.2152–2155", "ГГД 45"]
+  notes_ru: "Будущая первая супруга Господа, Сама Лакшми (ГГД 45: Джанаки и Рукмини). ЧЧ Ади 14: после омовения в Ганге поклоняется богам, умащает Нимая сандалом и украшает гирляндой — поэтому поднос с цветами и сандалом. Возраст спорен: по хронологии брака (около 1500 г.) в детстве Нимая она едва родилась; для сцены — девочка лет семи, облик чисто детский."
+
+- id: padmavati
+  lila_db: "@padmavati"
+  name: {ru: "Падмавати", en: "Padmavati"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P01 Явление Нитьянанды в Экачакре"
+  social: married-woman
+  variants:
+    - key: mother
+      age: 34
+      when: "мать мальчика Нитьянанды в Экачакре (P01)"
+      face: {shape: long, skin: 2, build: tall, hair: "long straight black hair in a braid coiled under the sari, sindur in the parting"}
+      look_en: "tall, graceful Bengali mother with a long gentle face, light wheat skin, soft drooping eyes full of affection, a long straight nose and a quiet smile"
+      dress_en: "unbleached ecru handloom cotton sari with a broad indigo-blue border, end drawn over the head and both shoulders, covering the upper body"
+      marks_en: "red sindur in the parting and a red dot, white conch-shell and red lac bangles, a small gold nose stud; no tilak lines"
+      props_en: "a small brass bowl of turmeric paste mixed with oil, held at the side"
+      palette: ["#e6dcc4 ecru cotton", "#2c4f86 indigo border", "#d6a21e turmeric paste"]
+      expression_en: "doting, tender, a little wistful"
+  avoid_en: "no blouse with sleeves, no vertical tilak"
+  sources: ["ЧБ Ади 9", "Адвайта-пракаша 14", "БР 11 (Экачакра)"]
+  notes_ru: "По АП 14 — Рохини; БР 11: мать умащала сына куркумой и маслом, а после его ухода с санньяси родители три месяца не ели и звали его. Облик в житиях не описан."
+
+- id: hadai-pandita
+  lila_db: "@hadai-pandita"
+  name: {ru: "Хадаи Пандит (Хадаи Оджха)", en: "Hadai Pandita (Hadai Ojha)"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P01 Явление Нитьянанды в Экачакре"
+  social: householder-brahmin
+  variants:
+    - key: father
+      age: 45
+      when: "отец мальчика Нитьянанды; отдаёт сына странствующему санньяси (P01)"
+      face: {shape: square, skin: 4, build: stout, hair: "black hair streaked with grey, shaven around a thick shikha, a neatly trimmed black-and-grey moustache"}
+      look_en: "strong, square-jawed brahmin of Rarh with a broad chest, wheat-brown skin, heavy brows over warm brown eyes, a trimmed moustache; a learned village pandit with the frame of a farmer"
+      dress_en: "white cotton dhoti and a plain unbleached uttariya with a narrow brick-red border, wrapped across the chest and over the left shoulder"
+      marks_en: "white sacred thread, two vertical white tilak lines, a tulasi bead necklace"
+      props_en: "a palm-leaf manuscript held at the side"
+      palette: ["#eee8dc white cotton", "#a44a30 brick-red border", "#b49a6a palm leaf"]
+      expression_en: "loving, proud, with a shadow of fear of losing his son"
+  avoid_en: "no full beard, no stitched garments"
+  sources: ["ЧБ Ади 9", "Адвайта-пракаша 14", "БР 11", "Према-виласа 7.35–48"]
+  notes_ru: "По АП 14 — Васудева; «Оджха» — брахман-рархи из Экачакры. БР 11: не мог уйти из дома, не оглянувшись на сына; отдал Нитьянанду санньяси. Облик не описан — крепкий сельский пандит с усами, чтобы не путать с Мишрой и Чандрашекхарой."
