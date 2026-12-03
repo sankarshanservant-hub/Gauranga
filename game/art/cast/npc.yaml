@@ -361,8 +361,8 @@
       palette: ["#b4612b ochre gerua", "#9c8a5a cane", "#c7a066 bamboo"]
       expression_en: "serene and immovable, gentle in speech yet without a trace of pity for the parents"
   avoid_en: "not Mahaprabhu, not Ishvara Puri or Madhavendra Puri as drawn elsewhere; no tiger skin, no matted locks, no trident"
-  sources: ["Бхакти-ратнакара 11.532–552, 11.592", "ЧБ Ади 9 (ст. о уходе с санньяси)", "Према-виласа 7.35–48", "mc-kaupina-bahirvasa", "mc-danda-kamandalu"]
-  notes_ru: "В БР 11 — безымянный «санньяси-госани, во всём прекрасный, но без капли жалости»; в ЧБ Ади 9 — странствующий санньяси; «Према-виласа» 24–25 называет Ишвару Пури. В базе он не отождествлён, поэтому облик условный — не Ишвара Пури и не Мадхавендра (их карточки в family.yaml)."
+  sources: ["Бхакти-ратнакара 11.532–552, 11.592", "ЧБ Ади 9.100", "Према-виласа 7.35–48", "mc-kaupina-bahirvasa", "mc-danda-kamandalu"]
+  notes_ru: "В БР 11 — безымянный «санньяси-госани, во всём прекрасный, но без капли жалости»; в ЧБ Ади 9.100 Нитьянанда в двенадцать лет просто уходит в паломничество; «Према-виласа» 24–25 называет Ишвару Пури. В базе он не отождествлён, поэтому облик условный — не Ишвара Пури и не Мадхавендра (их карточки в family.yaml)."
 
 - id: npc-snake-charmer
   name: {ru: "Заклинатель змей", en: "Snake charmer of Phulia"}
@@ -385,3 +385,122 @@
   avoid_en: "no live cobra draped on the body, no caricature, no horror; dignified and pious"
   sources: ["ЧБ Ади 16.178–250", "mc-snakebite-cure"]
   notes_ru: "ЧБ Ади 16.199–250: благочестивый заклинатель со спутниками (мриданга, флейта) танцует, Царь змей входит в него, он стоит в стороне со сложенными ладонями, пока Харидас в экстазе, и бьёт лицемерного брахмана, подражавшего экстазу. Заклинатели из Пхулии советовали Харидасу покинуть пещеру со змеёй (16.178). Облик условный."
+
+- id: npc-harinadi-brahmin
+  name: {ru: "Брахман из Харинади, хулитель громкого воспевания", en: "Brahmin of Harinadi who scorned loud chanting"}
+  group: npc
+  render: 3d
+  priority: 2
+  first_lila: "P01 Брахман из Харинади требует от Харидаса шастр в пользу громкого воспевания"
+  social: householder-brahmin
+  variants:
+    - key: a
+      age: 45
+      when: "в собрании брахманов спорит с Харидасом (P01)"
+      face: {shape: square, skin: 2, build: "well-fed, broad-chested", hair: "black hair shaved at the front with a thick knotted shikha, clean-shaven, heavy jowls"}
+      look_en: "proud, prosperous village brahmin, square heavy jaw, fair skin, flared nostrils, thin arched eyebrows, lips curled in scorn"
+      dress_en: "fine white dhoti with a broad red border and a white shawl with a red-and-gold border thrown over both shoulders"
+      marks_en: "thick sacred thread, a round red sandal dot on the forehead (no Vaishnava tilak), small gold earrings"
+      props_en: "none; one hand raised with an accusing forefinger"
+      palette: ["#f3eee2 white", "#a62a26 broad red border", "#c9a13c gold"]
+      expression_en: "contemptuous, scolding"
+  avoid_en: "no disease, no disfigurement, no horns or demonic features; a real, respectable-looking man whose pride is his flaw"
+  sources: ["ЧБ Ади 16.267–307"]
+  notes_ru: "ЧБ Ади 16.267–297: требует от Харидаса шастр в пользу громкого имени, грозит отрезать ему нос и уши; Харидас с улыбкой уходит, воспевая. Позднейшую кару (16.306) не показываем. Облик условный — гордый достатком брахман (тип из ЧБ Ади 2.62–75)."
+
+- id: npc-mathura-brahmin
+  name: {ru: "Брахман из Матхуры, хулитель вайшнавов, усмирённый Адвайтой", en: "Proud brahmin of Mathura humbled by Advaita"}
+  group: npc
+  render: 3d
+  priority: 2
+  first_lila: "P01 Адвайта в Матхуре усмиряет брахмана, хулившего вайшнавов"
+  social: householder-brahmin
+  variants:
+    - key: proud
+      age: 40
+      when: "до встречи с Адвайтой: гордый учёностью, хулит вайшнавов (P01)"
+      face: {shape: long, skin: 3, build: "tall, thin", hair: "long black hair tied in a knot at the crown with a shikha, thin black moustache"}
+      look_en: "haughty scholar from elsewhere settled in Mathura, long narrow face, hollow cheeks, high cheekbones, a sneer on thin lips, chin lifted"
+      dress_en: "white dhoti and a cream woollen shawl with a dark-brown border, a small white cloth turban"
+      marks_en: "sacred thread, three horizontal lines of ash on the forehead, a large gold ring in each ear"
+      props_en: "a fat palm-leaf manuscript under the arm"
+      palette: ["#f0ead8 white", "#d8c7a0 cream wool", "#4e3524 brown border"]
+      expression_en: "arrogant, mocking"
+    - key: penitent
+      age: 41
+      when: "после милости Адвайты: смиренно ходит по домам вайшнавов и поёт святое имя (P01)"
+      face: {shape: long, skin: 3, build: "tall, thin", hair: "head shaved except the shikha, the moustache gone"}
+      look_en: "the same man transformed: long narrow face softened, eyes red from weeping, humble bowed head"
+      dress_en: "plain unbleached cotton dhoti and a simple uttariya, no shawl, no turban"
+      marks_en: "fresh vertical white clay Vaishnava tilak, tulasi bead necklace, no gold earrings"
+      props_en: "a pair of small brass hand cymbals (kartals)"
+      palette: ["#e4d9bf unbleached", "#b88a3a brass cymbals", "#6d6a48 tulasi beads"]
+      expression_en: "tearful, humble, singing the holy name"
+  avoid_en: "no demonic features, no caricature; the change must show in posture, dress and eyes"
+  sources: ["Бхакти-ратнакара 5.173–197"]
+  notes_ru: "БР 5.173–197: пришлый брахман в Матхуре, гордый учёностью, хулит вайшнавов при Адвайте; Адвайта является четырёхруким, брахман кается и по Его слову предаётся санкиртане и служению вайшнавам. Два варианта — до и после: одно лицо, разные одежда и знаки (поперечные полосы пепла до, вайшнавская тилака после). Облик условный."
+
+- id: npc-benapol-courtesan
+  name: {ru: "Блудница, посланная к Харидасу и ставшая вайшнавкой", en: "The woman sent to tempt Haridasa, who became a Vaishnavi"}
+  group: npc
+  render: 3d
+  priority: 2
+  first_lila: "P01 Рамачандра Кхан подсылает к Харидасу блудницу; она обращается"
+  social: low-caste
+  variants:
+    - key: before
+      age: 20
+      when: "приходит ночью к хижине Харидаса в лучшем наряде (P01)"
+      face: {shape: heart, skin: 3, build: slender, hair: "glossy black hair in a large knot at the nape adorned with a jasmine garland"}
+      look_en: "young townswoman in worldly finery, heart-shaped face, finely arched brows, kohl-lined eyes, composed and calculating look"
+      dress_en: "dark madder-red silk sari with a gold-thread border, draped modestly over both shoulders and over the head, covering the whole upper body"
+      marks_en: "many gold ornaments: nose ring, earrings, layered necklaces, armlets and bangles; no sindur"
+      props_en: "none; a small folded betel leaf in the hand"
+      palette: ["#7d1d24 madder-red silk", "#d1a43f gold border", "#f2efe6 jasmine"]
+      expression_en: "cool, confident, sizing up the hermit"
+    - key: after
+      age: 21
+      when: "после обращения: живёт в хижине Харидаса, поливает туласи, повторяет святое имя (P01)"
+      face: {shape: heart, skin: 3, build: "slender, thinner from fasting", hair: "head shaved"}
+      look_en: "the same woman transformed into a renunciant Vaishnavi, heart-shaped face now without ornament, peaceful lowered eyes, gentle smile"
+      dress_en: "a single plain white cotton cloth with no border, wrapped as a sari and drawn over the shaved head"
+      marks_en: "small vertical white clay tilak, tulasi bead necklace, no jewellery at all"
+      props_en: "a small brass water pot for watering the tulasi plant, a strand of tulasi chanting beads in the other hand"
+      palette: ["#f4f1ea plain white", "#6f6a4e tulasi beads", "#b0873a brass pot"]
+      expression_en: "humble, peaceful, absorbed in the holy name"
+  avoid_en: "absolutely no sensuality: no exposed skin, no seductive pose, no glamour lighting; before = rich but fully covered dress, after = renunciant"
+  sources: ["ЧЧ Антья 3.98–142", "Адвайта-пракаша 9.48–76", "Према-виласа 24.261–289", "mc-widow-dress", "mc-tulasi-mala"]
+  notes_ru: "ЧЧ Антья 3: Рамачандра Кхан подсылает к Харидасу юную блудницу; три ночи она слушает святое имя, кается, раздаёт имущество брахманам, оставляет одну одежду, бреет голову и остаётся в хижине, повторяя имя и служа туласи. Тилаку и чётки от Харидаса упоминает «Према-виласа» 24 (там её посылает кази). Изображаем скромно, как «до» и «после», без чувственности."
+
+- id: npc-potter
+  name: {ru: "Гончар", en: "Potter (kumbhakar)"}
+  group: npc
+  render: 3d
+  priority: 2
+  first_lila: "P01–P03 Улицы и квартал гончаров Навадвипы"
+  social: low-caste
+  variants:
+    - key: master
+      age: 50
+      when: "мастер у гончарного круга (фон рынка и улицы)"
+      face: {shape: broad, skin: 5, build: "stocky, muscular", hair: "grey-black hair cropped short, thick grey moustache"}
+      look_en: "seasoned potter, broad weathered face, flattened nose, kind creased eyes, powerful forearms grey with dried clay"
+      dress_en: "short grey-white cotton dhoti tucked up between the legs, smeared with clay, bare chest, a cloth knotted round the head"
+      marks_en: "clay smears on arms and shins"
+      props_en: "a wooden beating paddle and a smooth round anvil-stone"
+      palette: ["#bdb4a3 clay-grey dhoti", "#8c5a3a terracotta"]
+      expression_en: "contented, absorbed in work"
+    - key: apprentice
+      age: 16
+      when: "сын гончара несёт горшки на коромысле"
+      face: {shape: oval, skin: 4, build: "lanky", hair: "untidy black hair, a cloth band round the forehead"}
+      look_en: "gangly potter's son, oval face, long neck, wide grin"
+      dress_en: "short unbleached cotton dhoti, bare chest"
+      marks_en: "none"
+      props_en: "a bamboo carrying pole across the shoulder with rope slings holding stacks of red clay pots at each end"
+      palette: ["#dcd0b3 unbleached", "#a85a35 red clay pots", "#c4a46b bamboo"]
+      expression_en: "cheerful, calling out to buyers"
+      pose_en: "carrying pole across the shoulders (sheet: pole held at the side)"
+  avoid_en: "no glazed or modern ceramics, no plastic, no metal wheel"
+  sources: ["ЧЧ Антья 15.6 (сравнение с кругом гончара)", "mc-potter-wheel", "mc-navadvipa-crafts"]
+  notes_ru: "Гончары-кумары жили своим кварталом у реки; глиняные горшки меняли часто (после траура и затмения выбрасывали все). Облики условные, фон рынка и улицы."
