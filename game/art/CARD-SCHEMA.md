@@ -15,7 +15,7 @@
   first_lila: "P01 Женитьба Джаганнатхи Мишры на Шачи"
   social: married-woman           # god | goddess | sage | sannyasi | brahmachari | householder-brahmin |
                                   # married-woman | widow | girl | boy | infant | king | official | soldier | servant | low-caste |
-                                  # vaidya | kayastha | ekadandi-sannyasi | vaishnava-ascetic
+                                  # vaidya | kayastha | ekadandi-sannyasi | vaishnava-ascetic | artisan | merchant
   variants:                       # возрасты/облики; у большинства один
     - key: mother                 # латиницей, войдёт в имя файла
       age: 30

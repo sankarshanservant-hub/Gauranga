@@ -422,7 +422,7 @@
       face: {shape: long, skin: 3, build: "tall, thin", hair: "long black hair tied in a knot at the crown with a shikha, thin black moustache"}
       look_en: "haughty scholar from elsewhere settled in Mathura, long narrow face, hollow cheeks, high cheekbones, a sneer on thin lips, chin lifted"
       dress_en: "white dhoti and a cream woollen shawl with a dark-brown border, a small white cloth turban"
-      marks_en: "sacred thread, three horizontal lines of ash on the forehead, a large gold ring in each ear"
+      marks_en: "sacred thread, a broad smear of red sandal paste on the forehead, a large gold ring in each ear"
       props_en: "a fat palm-leaf manuscript under the arm"
       palette: ["#f0ead8 white", "#d8c7a0 cream wool", "#4e3524 brown border"]
       expression_en: "arrogant, mocking"
@@ -438,7 +438,7 @@
       expression_en: "tearful, humble, singing the holy name"
   avoid_en: "no demonic features, no caricature; the change must show in posture, dress and eyes"
   sources: ["Бхакти-ратнакара 5.173–197"]
-  notes_ru: "БР 5.173–197: пришлый брахман в Матхуре, гордый учёностью, хулит вайшнавов при Адвайте; Адвайта является четырёхруким, брахман кается и по Его слову предаётся санкиртане и служению вайшнавам. Два варианта — до и после: одно лицо, разные одежда и знаки (поперечные полосы пепла до, вайшнавская тилака после). Облик условный."
+  notes_ru: "БР 5.173–197: пришлый брахман в Матхуре, гордый учёностью, хулит вайшнавов при Адвайте; Адвайта является четырёхруким, брахман кается и по Его слову предаётся санкиртане и служению вайшнавам. Два варианта — до и после: одно лицо, разные одежда и знаки (мазок красного сандала до, вайшнавская тилака после). Облик условный."
 
 - id: npc-benapol-courtesan
   name: {ru: "Блудница, посланная к Харидасу и ставшая вайшнавкой", en: "The woman sent to tempt Haridasa, who became a Vaishnavi"}
@@ -504,3 +504,296 @@
   avoid_en: "no glazed or modern ceramics, no plastic, no metal wheel"
   sources: ["ЧЧ Антья 15.6 (сравнение с кругом гончара)", "mc-potter-wheel", "mc-navadvipa-crafts"]
   notes_ru: "Гончары-кумары жили своим кварталом у реки; глиняные горшки меняли часто (после траура и затмения выбрасывали все). Облики условные, фон рынка и улицы."
+
+- id: npc-weaver
+  name: {ru: "Ткач", en: "Weaver (tantuvaya)"}
+  group: npc
+  render: 3d
+  priority: 2
+  first_lila: "P03 Улица ремесленников; позднее — ткач даёт Нимаю ткань «заплатишь потом»"
+  social: low-caste
+  variants:
+    - key: a
+      age: 38
+      when: "ткач у станка под навесом (фон рынка и улицы)"
+      face: {shape: long, skin: 3, build: "thin, slightly stooped", hair: "black hair tied in a knot at the nape, neat short beard"}
+      look_en: "gentle, generous craftsman, long face, mild short-sighted squint, fine-boned hands"
+      dress_en: "clean white handwoven cotton dhoti with a thin indigo stripe along the edge, a fine white shawl over the shoulder"
+      marks_en: "small vertical white clay tilak, tulasi beads"
+      props_en: "a wooden boat-shaped shuttle and a skein of white cotton yarn, a folded length of new cloth over the arm"
+      palette: ["#f3efe4 fine white", "#2b3a6b indigo stripe", "#8a6a45 wooden shuttle"]
+      expression_en: "warm, open-handed: 'take it, pay when You wish'"
+  avoid_en: "no printed fabric, no machine-made cloth"
+  sources: ["ЧБ Ади 12.108–112", "mc-weaver", "mc-loom", "mc-bengal-cotton", "mc-navadvipa-crafts"]
+  notes_ru: "ЧБ Ади 12.108–112: ткач даёт юному Нимаю-пандиту ткань в долг «когда захочешь». В P03 — фон улицы ремесленников. Облик условный."
+
+- id: npc-cowherd
+  name: {ru: "Пастухи-гопы", en: "Cowherds (gopa)"}
+  group: npc
+  render: 3d
+  priority: 2
+  first_lila: "P01–P03 Молочный ряд, стада на окраине Навадвипы"
+  social: low-caste
+  variants:
+    - key: milkman
+      age: 45
+      when: "гопа с молоком и йогуртом на коромысле"
+      face: {shape: round, skin: 5, build: "sturdy, barrel-chested", hair: "black hair under a loosely tied yellow turban, thick moustache"}
+      look_en: "jovial milkman, round sun-darkened face, full cheeks, small merry eyes"
+      dress_en: "short white cotton dhoti tucked up, a loosely tied yellow cloth turban, a checked gamcha over the shoulder"
+      marks_en: "sandal-paste mark on the brow, a brass bracelet"
+      props_en: "bamboo shoulder-pole with rope slings and covered clay pots of milk and curd at each end"
+      palette: ["#f0e9da white", "#d9b43a yellow turban", "#9f5e3a clay pots"]
+      expression_en: "hearty, offering milk"
+      pose_en: "pole across the shoulders (sheet: pole held at the side)"
+    - key: boy
+      age: 13
+      when: "пастушок со стадом"
+      face: {shape: diamond, skin: 6, build: "slim, agile", hair: "curly black hair with a peacock feather tucked in"}
+      look_en: "bright-eyed cowherd boy, pointed chin, high cheekbones, wide smile"
+      dress_en: "short yellow-ochre cotton cloth wrapped at the waist, bare chest"
+      marks_en: "necklace of red-and-black gunja seeds and wild flowers, sandal dots on the brow"
+      props_en: "a short herding stick and a coiled cow rope, a small buffalo-horn bugle on a cord"
+      palette: ["#c99a3a yellow ochre", "#b3262b gunja red"]
+      expression_en: "carefree, whistling"
+  avoid_en: "not Krishna or the Vraja cowherds: ordinary Bengali goalas; no blue skin, no crown"
+  sources: ["ЧБ Ади 12.113–121", "mc-cowherds", "mc-turban", "mc-navadvipa-crafts"]
+  notes_ru: "ЧБ Ади 12.113–121: Нимай сидит на веранде у пастухов, они несут молоко, йогурт, гхи, сливки. Жёлтый тюрбан и пастушьи приметы — по mc-turban и mc-cowherds (по падам). Пастухи Бхима и Рамадас из Гадигачхи — лица Части 1, это фон."
+
+- id: npc-florist
+  name: {ru: "Цветочники-малакары", en: "Garland makers (malakar)"}
+  group: npc
+  render: 3d
+  priority: 2
+  first_lila: "P01–P03 Цветочный ряд, гирлянды на праздниках"
+  social: low-caste
+  variants:
+    - key: man
+      age: 34
+      when: "цветочник с корзиной гирлянд"
+      face: {shape: oval, skin: 4, build: "medium, graceful", hair: "black hair oiled and combed back into a knot, clean-shaven"}
+      look_en: "neat, gentle flower-seller, oval face, soft eyes, an easy courteous smile"
+      dress_en: "white cotton dhoti with a pale-green border and a light shawl"
+      marks_en: "small sandal-paste tilak, a jasmine string round the wrist"
+      props_en: "a round bamboo basket of jasmine, malati and lotus garlands, a single garland held up in the other hand"
+      palette: ["#f1ece0 white", "#a9c49a pale green border", "#f4f0e6 jasmine", "#e3a0ad lotus pink"]
+      expression_en: "welcoming, offering a garland"
+    - key: woman
+      age: 30
+      when: "жена цветочника нанизывает гирлянды"
+      face: {shape: round, skin: 3, build: medium, hair: "black hair in a knot with a flower, sindur in the parting"}
+      look_en: "cheerful flower-seller's wife, round face, dimples, lively eyes"
+      dress_en: "unbleached cotton sari with a soft pink border, end over the head"
+      marks_en: "sindur and a red dot, conch-shell bangles"
+      props_en: "a half-strung jasmine garland and a long needle with thread, a leaf full of loose blossoms"
+      palette: ["#e6dcc4 unbleached", "#d58a96 pink border", "#f4f0e6 jasmine"]
+      expression_en: "busy, chatting while she strings"
+  avoid_en: "no marigolds (a New World flower, absent in 1490 Bengal); jasmine, malati, lotus, champaka only"
+  sources: ["ЧБ Ади 12.122–134", "mc-perfumer-florist", "mc-navadvipa-crafts"]
+  notes_ru: "ЧБ Ади 12: цветочник даром надевает на Нимая гирлянду. По mc-perfumer-florist: бархатцы — американское растение, в гирляндах эпохи их быть не должно."
+
+- id: npc-conch-seller
+  name: {ru: "Торговец раковинами (шанкхари)", en: "Conch-shell craftsman (shankhari)"}
+  group: npc
+  render: 3d
+  priority: 2
+  first_lila: "P01–P03 Ряды ремесленников Навадвипы"
+  social: low-caste
+  variants:
+    - key: a
+      age: 60
+      when: "мастер раковин у лавки"
+      face: {shape: long, skin: 2, build: "thin, wiry", hair: "thinning white hair in a knot, white stubble"}
+      look_en: "old shell-carver, long fair face, beaky nose, fine wrinkles, nimble fingers dusted white"
+      dress_en: "white cotton dhoti and a plain unbleached shawl, white shell dust on the cloth"
+      marks_en: "vertical white clay tilak, tulasi beads"
+      props_en: "a large white conch shell in one hand and a stick strung with white carved conch-shell bangles in the other"
+      palette: ["#f2ede2 white", "#ece3cf shell white", "#6b5a44 wooden stick"]
+      expression_en: "beaming: 'take the conch, pay when You like'"
+  avoid_en: "no plastic or glass bangles, no painted shells"
+  sources: ["ЧБ Ади 12.146–149", "mc-shankha-bangles", "mc-navadvipa-crafts"]
+  notes_ru: "ЧБ Ади 12.146–149: шанкхари даёт Нимаю раковину «заплатишь, когда захочешь». Шанкхари резали браслеты из морских раковин — знак замужества. Облик условный."
+
+- id: npc-leaf-seller
+  name: {ru: "Продавцы бананов и листьев", en: "Banana and leaf sellers"}
+  group: npc
+  render: 3d
+  priority: 2
+  first_lila: "P01–P03 Торговцы с подстилки рядом с хижиной Шридхары"
+  social: low-caste
+  variants:
+    - key: woman
+      age: 50
+      when: "женщина продаёт банановые листья и чашечки из листьев"
+      face: {shape: square, skin: 6, build: "solid, broad-hipped", hair: "grey-streaked hair in a knot, faded sindur"}
+      look_en: "seasoned market woman, square dark face, strong jaw, shrewd humorous eyes, betel-reddened lips"
+      dress_en: "coarse dark-blue indigo cotton sari with a thin red border, tucked up for sitting on the ground"
+      marks_en: "faded sindur, plain conch-shell bangles, an iron bangle"
+      props_en: "a stack of fresh green banana leaves and a pile of stitched sal-leaf cups"
+      palette: ["#2e3c64 indigo", "#a8322a red border", "#4f8a3a banana leaf green"]
+      expression_en: "bargaining, amused"
+      pose_en: "standing with the leaf stack held against the hip"
+    - key: man
+      age: 22
+      when: "парень с гроздьями бананов на коромысле"
+      face: {shape: heart, skin: 4, build: "lean", hair: "short black hair, a thin new moustache"}
+      look_en: "eager young vendor, heart-shaped face, wide-set eyes, quick grin"
+      dress_en: "knee-length unbleached cotton dhoti, a faded orange cloth tied round the head"
+      marks_en: "a black thread on the wrist"
+      props_en: "bamboo carrying pole with heavy green-and-yellow banana bunches at both ends"
+      palette: ["#d9ccb0 unbleached", "#d07a35 faded orange", "#c9b53a banana yellow"]
+      expression_en: "calling out his wares"
+      pose_en: "pole across one shoulder (sheet: pole held at the side)"
+  avoid_en: "not Shridhara himself (he is a named devotee); no modern fruit or produce from the Americas"
+  sources: ["ЧБ Ади 12.184–205", "mc-shridhar-hut", "mc-hat-market"]
+  notes_ru: "Шридхара (лицо Части 1) торговал банановыми листьями, цветами и черенками; рядом — другие торговцы с подстилки (CAST, ч. 2.3). Облики условные."
+
+- id: npc-boatman
+  name: {ru: "Лодочники и паромщики", en: "Boatmen and ferrymen"}
+  group: npc
+  render: 3d
+  priority: 2
+  first_lila: "P01–P03 Переправы через Гангу (на Кулию и др.)"
+  social: low-caste
+  variants:
+    - key: ferryman
+      age: 38
+      when: "паромщик с шестом у гхата: «Лодка на Кулию!»"
+      face: {shape: broad, skin: 5, build: "powerful, broad-shouldered", hair: "black hair tied up under a bamboo-and-leaf rain hat, short beard"}
+      look_en: "strong river boatman, broad face, heavy brow, calm watchful eyes narrowed against the glare"
+      dress_en: "short knee-length unbleached cotton dhoti tucked up, a red checked gamcha tied round the waist, bare chest"
+      marks_en: "a copper amulet on a black cord"
+      props_en: "a long bamboo punting pole taller than himself, a flat conical hat of split bamboo and leaves"
+      palette: ["#d4c6a6 unbleached", "#b0412f red check", "#b9995c bamboo"]
+      expression_en: "calm, calling passengers"
+    - key: old-helmsman
+      age: 64
+      when: "старый кормчий пассажирской лодки с навесом"
+      face: {shape: oval, skin: 4, build: "lean, sinewy", hair: "white hair in a small knot, a short white beard"}
+      look_en: "weathered old helmsman, oval face burnt by sun and wind, deep crow's feet, steady hands"
+      dress_en: "faded indigo cotton dhoti, a coarse white shawl knotted over one shoulder"
+      marks_en: "sandal-paste mark on the brow"
+      props_en: "a broad-bladed wooden stern oar"
+      palette: ["#4a5a7d faded indigo", "#e4dccb coarse white", "#7d5b38 oar wood"]
+      expression_en: "unhurried, reading the river"
+  avoid_en: "no modern boats, no engines, no rubber, no metal oars"
+  sources: ["ЧБ Мадхья 9.110–113", "mc-boat-types", "mc-crowd-crossing", "mc-ferries-tolls"]
+  notes_ru: "Переправы через Гангу и лодки-дингхи и пансой — по mc-boat-types. В ЧБ Мадхья 9.110–113 Господь Сам однажды является паромщиком — этот тип даёт фон переправ. Облики условные."
+
+- id: npc-fisherfolk
+  name: {ru: "Рыбаки", en: "Fisherfolk (jaliya, kaivarta)"}
+  group: npc
+  render: 3d
+  priority: 2
+  first_lila: "P01–P03 Ганга, пруды и берег у Навадвипы"
+  social: low-caste
+  variants:
+    - key: netcaster
+      age: 30
+      when: "рыбак с забрасываемой сетью"
+      face: {shape: diamond, skin: 6, build: "lean, sinewy", hair: "short curly black hair, wet, no beard"}
+      look_en: "agile young fisherman, angular face, sharp cheekbones, quick bright eyes"
+      dress_en: "a short dark loincloth of coarse cotton, bare body glistening with river water"
+      marks_en: "a black cord with a small shell at the neck"
+      props_en: "a round cast net with clay sinkers folded over the shoulder, a woven bamboo fish trap (basket) in the other hand"
+      palette: ["#3b3530 dark loincloth", "#c7bd9e net twine", "#9c7c4a bamboo trap"]
+      expression_en: "focused, judging where to throw"
+    - key: seller
+      age: 42
+      when: "жена рыбака несёт улов на рынок"
+      face: {shape: round, skin: 5, build: "stocky, strong", hair: "thick black hair in a knot under the sari end, sindur in the parting"}
+      look_en: "loud, good-humoured fisherwoman, round face, broad smile, strong arms"
+      dress_en: "coarse brick-red cotton sari tucked up to the calves, end tied round the waist and over the head"
+      marks_en: "sindur, plain conch-shell bangles and an iron bangle"
+      props_en: "a flat bamboo basket of small river fish balanced on the head (sheet: held at the side)"
+      palette: ["#9b3d2c brick red", "#a7a6a0 silver fish", "#a98a56 basket"]
+      expression_en: "shouting prices, laughing"
+  avoid_en: "no modern nylon nets, no metal buckets"
+  sources: ["mc-fisherman", "mc-hat-market", "CAST-navadvipa ч. 2.2"]
+  notes_ru: "Рыбаки-джалии и кайварты — фон Ганги и рынка. По mc-fisherman: ловят кайварты, продают на рынке. Облики условные. id — npc-fisherfolk (мужчина и женщина)."
+
+- id: npc-muslim-official
+  name: {ru: "Мусульманский чиновник (кази, шикдар)", en: "Muslim official of the Sultan of Gauda"}
+  group: npc
+  render: 3d
+  priority: 2
+  first_lila: "P01 Суд над Харидасом; власть владыки Гауды в округе"
+  social: official
+  variants:
+    - key: qazi
+      age: 56
+      when: "кази — судья округа (типовой, не Чанд Кази) (P01)"
+      face: {shape: long, skin: 2, build: "tall, spare", hair: "grey hair under a small white turban, a neatly trimmed white beard"}
+      look_en: "grave, learned Muslim judge, long face, high forehead, deep-set heavy-lidded eyes, thin firm lips"
+      dress_en: "long white ankle-length jama of fine cotton fastened at the side, a silk sash at the waist, a small white turban, embroidered leather slippers"
+      marks_en: "a silver ring with a carnelian stone"
+      props_en: "a cloth-wrapped book of law held at the side, a string of prayer beads"
+      palette: ["#f3efe6 fine white", "#3f6b4f green silk sash", "#a33f2f carnelian"]
+      expression_en: "stern, deliberate, weighing a verdict"
+    - key: shikdar
+      age: 40
+      when: "шикдар — военный и податной начальник округа (P01)"
+      face: {shape: square, skin: 3, build: "burly, broad-chested", hair: "black hair under a wound turban, full black beard"}
+      look_en: "forceful district officer, square face, thick brows, hooked nose, a commanding stare"
+      dress_en: "knee-length indigo-blue jama of fine cotton over white drawers, a red silk sash, a white turban of several turns, leather shoes"
+      marks_en: "gold rings on two fingers"
+      props_en: "a silver-mounted dagger in the sash, a curved sword in a leather scabbard at the hip"
+      palette: ["#2f3f6e indigo jama", "#a3262a red sash", "#f1ede4 white turban", "#b9b9b5 silver"]
+      expression_en: "authoritative, impatient"
+  avoid_en: "dignified real people of the time, never caricatures; no fez, no Ottoman or Arabian-nights costume, no Persian miniature exaggeration"
+  sources: ["ЧБ Ади 16.80–128", "mc-muslim-dress", "mc-turban", "mc-kazi", "mc-revenue-collector"]
+  notes_ru: "Мусульманская знать Бенгалии — по Барбозе (ок. 1514–1518; mc-muslim-dress): длинная белая рубаха, кушак с кинжалом, шапочка или малая чалма, кожаные туфли (носили обувь, в отличие от индусов). Чанд Кази Навадвипы — лицо Части 1; кази в суде над Харидасом (ЧБ Ади 16) — этот тип. Шикдар — по ЧЧ (обращение «к шикдару», mc-weapons-pathans)."
+
+- id: npc-muslim-soldiers
+  name: {ru: "Солдаты владыки Гауды", en: "Soldiers of the Sultan of Gauda"}
+  group: npc
+  render: 3d
+  priority: 2
+  first_lila: "P01 Стража и войско при власти владыки Гауды"
+  social: soldier
+  variants:
+    - key: pathan
+      age: 32
+      when: "конник-патан (спешенный)"
+      face: {shape: long, skin: 2, build: "tall, rangy", hair: "black hair under a high wound turban, long black beard"}
+      look_en: "Afghan cavalryman, long face, prominent hooked nose, deep-set grey-brown eyes, weathered skin"
+      dress_en: "knee-length white cotton jama, loose drawers, a dark-green cloth sash, a high white turban with a trailing end, leather boots"
+      marks_en: "none"
+      props_en: "a curved sword (talwar) in a leather scabbard, a round hide shield on the back, a small curved signal horn on a cord"
+      palette: ["#ece6d8 white jama", "#2f5a3f dark-green sash", "#6b4a2e hide shield"]
+      expression_en: "alert, proud, not cruel"
+    - key: foot-soldier
+      age: 25
+      when: "пеший воин из бенгальцев-мусульман"
+      face: {shape: round, skin: 5, build: "compact, strong", hair: "short black hair under a small turban of three or four turns, short black beard"}
+      look_en: "young Bengali Muslim infantryman, round face, broad nose, frank dark eyes"
+      dress_en: "short white cotton shirt to mid-thigh, white drawers, a small white turban, a plain cloth belt"
+      marks_en: "a black thread amulet on the upper arm"
+      props_en: "a bamboo-shafted spear and a round leather shield"
+      palette: ["#efe9dc white", "#7a5636 leather shield", "#b7a26c bamboo shaft"]
+      expression_en: "dutiful, a little bored"
+  avoid_en: "no European armour or helmets, no firearms, no caricature, no cruelty in expression"
+  sources: ["mc-weapons-pathans", "mc-muslim-dress", "mc-turban", "ЧЧ Мадхья 18 (патаны)"]
+  notes_ru: "Патанские конники и простые пешие воины — по mc-weapons-pathans и Барбозе (простые люди: короткие белые рубахи, шаровары, малая чалма). Изображать достойно, как людей эпохи; в житиях патаны потом падают к стопам Господа."
+
+- id: npc-kazi-guard
+  name: {ru: "Стражник при суде над Харидасом", en: "Guard (paik) at Haridasa's trial"}
+  group: npc
+  render: 3d
+  priority: 2
+  first_lila: "P01 Стражники ведут Харидаса через двадцать два рынка"
+  social: soldier
+  variants:
+    - key: a
+      age: 36
+      when: "стражник-пайк кази (P01)"
+      face: {shape: diamond, skin: 4, build: "tall, rawboned", hair: "black hair under a small cloth skullcap and head-wrap, rough black beard"}
+      look_en: "hard-bitten town guard, angular face, deep lines between the brows, heavy-lidded tired eyes that begin to show awe"
+      dress_en: "short white cotton jama to mid-thigh over a knee-length dhoti-like wrap, a cloth head-wrap, a leather belt"
+      marks_en: "none"
+      props_en: "a long bamboo staff (lathi) of man's height and a round leather shield"
+      palette: ["#e6dfcf off-white", "#c2a568 bamboo lathi", "#6e4b2e leather shield"]
+      expression_en: "grim and dutiful, yet uneasy and awed"
+  avoid_en: "no gore, no beating scene, no sadistic grin; a real man under orders"
+  sources: ["ЧБ Ади 16.96–128, 16.157", "mc-watchmen", "mc-weapons-pathans"]
+  notes_ru: "ЧБ Ади 16: по приговору кази стражники ведут Харидаса через двадцать два рынка; Харидас молится за них, и они признают в нём святого (16.115–127, 16.157). Облик — по mc-watchmen (пайк: палка-латхи, круглый щит). Сцену избиения не показываем."

@@ -560,3 +560,205 @@
   avoid_en: "no wizard hat, no telescope or instruments of later ages"
   sources: ["Лочан ЧМ Сутра 319–349 (стих Гарги, Бхаг. 10.8.13)", "ЧЧ Ади 3.36–40", "Гаура-ганоддеша-дипика (Гарга — Ниламбара Чакраварти)"]
   notes_ru: "Гарга нарёк имя Кришне и сказал о трёх цветах Господа (белый, красный, жёлтый) — гаудии видят в «жёлтом» Гауру. Ранних лил в базе нет, карточка по заданию. По «Гаура-ганоддеша-дипике», Гарга — Ниламбара Чакраварти, дед Господа: черты нарочно не совпадают с Ниламбарой (family) — здесь ведический жрец Двапара-юги."
+
+# ───────────── Картины пролога и видений (painting) ─────────────
+# Общий канон обликов в картинах: Кришна — цвета свежей грозовой тучи, в жёлтом шёлке, с флейтой и павлиньим пером
+# (во Врадже) или в венце царя (Дварака); Радха — расплавленного золота, в синем сари; Баларама — белый как раковина,
+# в синем, с плугом; Нараяна — четырёхрукий, тёмно-синий (раковина, диск, палица, лотос); Лакшми — золотая, в алом;
+# Гаура — золотой, высокий, лотосоокий.
+
+- id: painting-goloka-radha-krishna
+  lila_db: "@krishna"
+  name: {ru: "Голока: Кришна открывает Радхе замысел явиться Гаурой", en: "Goloka: Krishna reveals to Radha His wish to appear as Gaura"}
+  group: celestial
+  render: painting
+  priority: 2
+  first_lila: "P00 Кришна решает явиться в облике Радхи, чтобы вкусить Её любовь"
+  variants:
+    - key: resolve
+      when: "внутренняя причина явления: три желания Кришны (P00)"
+      face: {skin: "Krishna fresh rain-cloud blue-black, Radha molten gold"}
+      look_en: "Sri Krishna, the Supreme Lord, eternally youthful, His complexion like a fresh monsoon cloud, lotus-petal eyes, a peacock feather in His curling hair, gazing with deep longing at Sri Radha; Sri Radha, His eternal beloved and the embodiment of pure love, Her complexion like molten gold, modest, eyes lowered, Her veil drawn over Her head"
+      dress_en: "Krishna in a dhoti and shawl of shining yellow silk, a long garland of forest flowers (vanamala), the Kaustubha jewel, a bamboo flute in His hand; Radha in a deep blue silk sari with a fine gold border, covering Her modestly, jewelled ornaments, a pearl nose ornament"
+      marks_en: "Krishna's tilak of sandal paste; Radha's small sindur-red dot; golden light from Radha subtly beginning to tinge Krishna's form on the side facing Her"
+      props_en: "Krishna's flute held lowered, as if forgotten"
+      palette: ["#2b3a6b rain-cloud blue", "#e7b43c molten gold", "#f0c419 yellow silk", "#1f3f8f deep blue sari"]
+      expression_en: "Krishna wonder-struck and tender; Radha shy, astonished and loving"
+      scene_en: "A secluded bower (kunja) of flowering creepers and kadamba trees on the bank of the Yamuna in Goloka Vrindavana at moonrise; peacocks, a jewelled platform under a desire-tree; Lalita and a few sakhis watching reverently at a distance; above, on a faint golden cloud, a small vision of a golden youth dancing in kirtan on the bank of the Ganga — the future Gauranga. Reverent, devotional, nothing sensual."
+  avoid_en: "no embrace, no sensuality, no exposed skin, no modern Bollywood look, no Western cherubs"
+  sources: ["ЧЧ Ади 1.5–6, 4.99–136, 4.220–268 (cc-0004, cc-0045, cc-0048, cc-0052)", "пады Баларамы Даса, нанди «Гаура-пада-тарангини» (pad-0260–0262: Радха видит во сне золотого юношу)", "«Гаура-кришнодая» 1.34–50 (gkd-0004)", "ev-krishna-resolves-advent-radha-bhava"]
+  notes_ru: "Внутренняя причина явления (ЧЧ Ади 1 и 4): Кришна желает познать любовь Радхи, Свою сладость и её счастье и потому принимает её бхаву и сияние. По падам нанди, Радха видит во сне золотого юношу — отсюда видение Гауры в облаке. Радха и Кришна — с величайшим благоговением: без объятий, Радха под покрывалом."
+
+- id: painting-krishna-brahma
+  lila_db: "@brahma"
+  name: {ru: "Господь наставляет Брахму: четыре шлоки", en: "The Lord instructs Brahma in the four essential verses"}
+  group: celestial
+  render: painting
+  priority: 3
+  first_lila: "P00 Кришна наставляет Брахму: самбандха, абхидхея, прайоджана и четыре шлоки"
+  variants:
+    - key: chatuhshloki
+      when: "Бхаг. 2.9: после подвижничества Брахма видит Вайкунтху и слышит четыре шлоки (P00)"
+      face: {skin: "the Lord deep sapphire blue, Brahma red-gold"}
+      look_en: "the Supreme Lord in His four-armed form as the master of Vaikuntha, deep sapphire-blue, lotus-eyed, smiling with affection; before Him the four-faced Lord Brahma, red-gold, white-bearded, kneeling with folded hands, tears in his eyes"
+      dress_en: "the Lord in brilliant yellow silk, a jewelled crown, the Shrivatsa mark and Kaustubha gem on His chest, a vanamala garland, holding conch, discus, club and lotus; Brahma in deep red silk with a white upper cloth and antelope skin"
+      marks_en: "Lakshmi, golden, in red silk, seated at the Lord's feet; four-armed associates of Vaikuntha with fly-whisks"
+      props_en: "Brahma's palm-leaf Vedas and kamandalu laid at his side"
+      palette: ["#1d3b8a sapphire blue", "#f0c419 yellow silk", "#c8553d red-gold", "#e7d7a8 Vaikuntha light"]
+      expression_en: "the Lord benevolent and intimate; Brahma rapt and humbled"
+      scene_en: "The spiritual sky of Vaikuntha: a palace of jewels and crystal under a canopy, celestial airplanes and blue-skinned four-armed residents in the background; below, far away, a tiny lotus on dark waters where Brahma performed his penance. Brahma has come up to the Lord's throne and receives the four verses that are the seed of the Bhagavata."
+  avoid_en: "no Brahma larger than the Lord, no Western throne room, no clouds of smoke"
+  sources: ["ЧЧ Ади 1.50–56 (cc-0014)", "Бхаг. 2.9.30–36", "ev-krishna-teaches-brahma-catuhshloki"]
+  notes_ru: "ЧЧ Ади 1 приводит четыре шлоки (Бхаг. 2.9.32–35), которые Господь Сам изрекает Брахме; по «Бхагавате», Он прежде явил ему Вайкунтху — поэтому Господь здесь в четырёхруком облике Владыки Вайкунтхи."
+
+- id: painting-earth-cow-brahma
+  lila_db: "@prithivi"
+  name: {ru: "Земля в облике коровы жалуется Брахме", en: "The Earth as a cow complains to Brahma"}
+  group: celestial
+  render: painting
+  priority: 2
+  first_lila: "P00 Земля жалуется Брахме на бремя Кали-юги"
+  variants:
+    - key: complaint
+      when: "начало пролога: бремя Кали-юги (P00)"
+      face: {skin: "a white-grey cow with tear-wet eyes, Brahma red-gold"}
+      look_en: "Mother Earth in the form of a thin white-grey cow with tear-filled eyes, trembling, her legs bowed under an invisible burden; the four-faced Brahma, red-gold and white-bearded, seated on a great lotus, bending forward to console her, one hand raised in blessing"
+      dress_en: "Brahma in deep red silk with a white upper cloth and antelope skin; the cow adorned only with a faded marigold garland and a small bell"
+      marks_en: "a faint shadow of Earth's goddess form (dusky, in green silk) reflected in the lotus pond beside the cow"
+      props_en: "Brahma's palm-leaf Vedas, rosary and kamandalu; his swan (hamsa) carrier resting nearby"
+      palette: ["#d9d4c7 white-grey cow", "#c8553d red-gold", "#8e1f1f deep red silk", "#4f6b3a muted earth green"]
+      expression_en: "the cow weeping and pleading; Brahma compassionate and grave"
+      scene_en: "Brahma's abode Satyaloka: a high palace hall of gold and white marble open to a pale-gold sky, sages chanting Vedas in the background; the cow stands at the threshold. Below, through an opening in the clouds, a small dark view of the earth in Kali-yuga: quarrelling people, a crumbling temple. Sorrowful but hopeful tone."
+  avoid_en: "no gore, no violent scenes in detail, no globe"
+  sources: ["«Гаура-кришнодая» 1.6–10 (gkd-0002)", "Джаянанда, «Жалоба Земли» (jcm-0009)", "ev-earth-complains-to-brahma"]
+  notes_ru: "«Гаура-кришнодая»: не в силах нести бремя людей Кали, Земля «приняла облик коровы и пошла в мир Нерождённого», дрожа, «словно корова в страхе перед гиеной»; Брахма утешает её: её единственный Друг снова снимет бремя. У Джаянанды Земля плачет у дверей Брахмы."
+
+- id: painting-milk-ocean
+  lila_db: "@narayana"
+  name: {ru: "Брахма и боги у Молочного океана", en: "Brahma and the gods at the shore of the Milk Ocean"}
+  group: celestial
+  render: painting
+  priority: 2
+  first_lila: "P00 Брахма у Молочного океана: молитва о бремени Кали и ответ Господа"
+  variants:
+    - key: prayer
+      when: "молитва Брахмы и ответ Господа (P00)"
+      face: {skin: "Vishnu deep blue, Brahma red-gold, Shiva camphor-white, Indra golden-tan"}
+      look_en: "on the white shore, the four-faced red-gold Brahma stands with joined palms raised above his head, chanting hymns; behind him the camphor-white Shiva with crescent and trident, the golden-tan Indra in his crown, other gods, and the Earth as a white-grey cow; far out on the ocean, the Lord Kshirodakashayi Vishnu, four-armed and deep blue, reclines on the white coils of the thousand-hooded serpent Ananta, under a canopy of hoods, and turns His gaze to them"
+      dress_en: "Vishnu in yellow silk with jewelled crown and Kaustubha, holding conch, discus, club and lotus; Brahma in deep red silk; Shiva in a tiger skin; Indra in emerald silk with gold"
+      marks_en: "Lakshmi, golden in red silk, seated at Vishnu's feet; a lotus rising from His navel"
+      props_en: "Brahma's swan carrier, Indra's white elephant Airavata and Shiva's bull Nandi waiting on the shore"
+      palette: ["#f4f1e8 milk-white ocean", "#1d3b8a deep blue", "#c8553d red-gold", "#eef0ee camphor white", "#d4a537 gold"]
+      expression_en: "the gods anxious and devout; the Lord serene and reassuring"
+      scene_en: "The Ocean of Milk: luminous white waves with sprays of white water on a wide pearly shore; a pale dawn sky; the gods are small in the foreground, the Lord on Ananta in the middle distance surrounded by a soft golden radiance. Composition after classical Pahari and Bengal devotional miniatures."
+  avoid_en: "no sea monsters, no stormy dark sea, no European angels"
+  sources: ["«Гаура-кришнодая» 1.11–33 (gkd-0003)", "ev-brahma-prayer-milk-ocean", "по образцу Бхаг. 10.1"]
+  notes_ru: "«Гаура-кришнодая» (по образцу Бхаг. 10.1): Брахма с Землёй, Махендрой и Шанкарой идёт к Молочному океану, молится, «сложив ладони над головой», и Господь отвечает. Возлежащий на Ананте Вишну — каноническая иконография; Ананта здесь — его ложе (отдельная картина — painting-ananta-shesha)."
+
+- id: painting-ananta-shesha
+  lila_db: ""
+  name: {ru: "Ананта-Шеша", en: "Ananta Shesha"}
+  group: celestial
+  render: painting
+  priority: 3
+  first_lila: "P01 Господь входит в тела Мишры и Шачи; Ананта восклицает «Джая!»"
+  variants:
+    - key: thousand-hooded
+      when: "Ананта держит миры и вечно поёт славу Господа; при явлении восклицает «Джая!» (P01)"
+      face: {skin: "white as the moon and conch, with a bluish shimmer"}
+      look_en: "Ananta Shesha, the Lord's own form as His eternal servant: a vast moon-white serpent with a thousand jewelled hoods spread like an umbrella, coils endlessly looped; in the midst of the hoods an upper body in divine form, fair-white, serene, with joined palms, wearing blue garments and a single earring, singing the Lord's glories with countless mouths"
+      dress_en: "the divine upper form in dark blue silk with gold ornaments and a crown; each hood set with a glowing gem"
+      marks_en: "the whole universe resting like a mustard seed on one hood, tiny and glowing"
+      props_en: "none"
+      palette: ["#f2f2ef moon white", "#2f4f8f dark blue garment", "#c94f4f hood gems", "#d4a537 gold"]
+      expression_en: "blissful, devoted, eternally singing"
+      scene_en: "Beneath the worlds, in a deep indigo cosmic ocean lit from within; above, through the dark, a tiny golden glow over a Bengali village at night (Navadvipa) where the Lord is entering the home of Jagannatha Mishra and Shachi. Majestic and gentle, never menacing."
+  avoid_en: "no menacing snake, no fangs, no dragon, no venom"
+  sources: ["ЧБ Ади 2.144–149, 211–234 (cb-0020, cb-0023)", "Лочан ЧМ Сутра 264 (змей Ананта — верёвка при пахтании; Ананта держит землю)", "«Адвайта-пракаша» 7 (apr-0022: Ананта-Шеша у врат Кришны)"]
+  notes_ru: "Ананта — образ Самого Господа (Баларамы) в служении: ложе, зонт, держатель миров; у Вриндавана Даса он восклицает «Джая!» при входе Господа в тела Мишры и Шачи и вместе с богами в облике людей приходит к новорождённому. Ведущий автор ЧБ, по преданию, — воплощение служения Ананты, поэтому Ананта благостный, не грозный. В базе отдельной записи лица нет (lila_db пуст)."
+
+- id: painting-dvaraka
+  lila_db: "@rukmini"
+  name: {ru: "Дварака: слёзы Рукмини и обет Кришны", en: "Dvaraka: Rukmini's tears and Krishna's vow"}
+  group: celestial
+  render: painting
+  priority: 2
+  first_lila: "P00 Нарада в Двараке: слёзы Рукмини и обет Кришны явиться Гаурой"
+  variants:
+    - key: rukmini-tears
+      when: "Рукмини омывает стопы Кришны и плачет, прославляя Его стопы и любовь Радхи (P00)"
+      face: {skin: "Krishna rain-cloud blue in royal splendour, Rukmini fair golden, Satyabhama wheat-gold"}
+      look_en: "Sri Krishna as the king of Dvaraka, two-armed, His complexion like a monsoon cloud, seated on a jewelled lion-throne, His eyes like red lotuses filled with tears of compassion; at His feet Queen Rukmini, the goddess of fortune, fair golden, gently washing His lotus feet in a golden basin and weeping as she speaks of Radha's love; Queen Satyabhama, wheat-gold and spirited, standing beside the throne with a white fly-whisk"
+      dress_en: "Krishna in yellow silk with a royal gold crown topped by a small peacock feather, Kaustubha jewel, vanamala garland, gold armlets and earrings shaped like makaras; Rukmini in a rose-red silk sari with a gold border, veiled; Satyabhama in a saffron-orange silk sari with a green border"
+      marks_en: "the queens' sindur and conch-shell bangles; maidservants with lamps and pitchers"
+      props_en: "golden foot-basin, golden water jug, white chamara"
+      palette: ["#2b3a6b rain-cloud blue", "#f0c419 yellow silk", "#c8455a rose red", "#e07b24 saffron orange", "#d4a537 gold"]
+      expression_en: "Krishna moved, intent, as if hearing something He has never heard; Rukmini in tearful devotion"
+      scene_en: "An inner hall of the palace of Dvaraka: carved white marble and gold pillars, latticed windows opening on the blue sea with ships, peacocks on the balustrade; in the doorway the sage Narada has just arrived, in light ochre with his two-gourd vina, sorrowful-faced. Reverent, regal, intimate but not sensual."
+    - key: gaura-to-narada
+      when: "Кришна даёт обет явиться в Навадвипе и впервые являет Нараде золотой облик Гауры (P00)"
+      face: {skin: "Krishna's form turning to molten gold, Narada fair golden-wheat"}
+      look_en: "in the same hall, Krishna rises from the throne and as He speaks His dark form becomes radiant molten gold, tall, with arms reaching to the knees, beautiful as Mount Sumeru, a gentle smile — the first revelation of Gauranga; the sage Narada, in light ochre with a high topknot, has fallen back on a seat, eyes shut against the dazzling light, trembling, tears streaming"
+      dress_en: "the Lord's yellow silk now glowing like sunlight; Narada in light saffron-ochre brahmachari cloth with tulasi beads"
+      marks_en: "a radiance brighter than millions of moons, painted as gold leaf radiating from the Lord; Rukmini in rose-red, palms joined in wonder"
+      props_en: "Narada's two-gourd mahati vina slipping from his hands"
+      palette: ["#f2c14e molten gold", "#ffe9a8 radiance", "#d99a3e light ochre", "#c8455a rose red"]
+      expression_en: "the Lord compassionate and joyful; Narada overwhelmed with ecstasy"
+      scene_en: "The palace hall of Dvaraka filled with golden light; the sea outside turned gold; Rukmini and queens bowing at the edges. Gold leaf, devotional miniature style."
+  avoid_en: "Rukmini not sitting on the Lord's lap, no embrace, no sensuality, no Western throne"
+  sources: ["Лочан ЧМ Сутра 38–116 (lcm-0008, lcm-0009)", "Мурари 1.3.5–23 (mkc-0009)", "ev-narada-dvaraka-rukmini"]
+  notes_ru: "У Лочана Даса (Сутра 38–116) Рукмини омывает стопы Кришны и плачет о любви Радхи; Кришна даёт обет «вкусить счастье премы» и, говоря о теле «золотистом, высоком, руки до колен, прекрасном, как Сумеру», становится золотым — «первое явление Горы» Нараде. Сцену на коленях из текста не изображаем — только омовение стоп и трон."
+
+- id: painting-naimisharanya
+  lila_db: "@uddhava"
+  name: {ru: "Нарада и Уддхава в Наймишаранье", en: "Narada and Uddhava in the Naimisha forest"}
+  group: celestial
+  render: painting
+  priority: 3
+  first_lila: "P00 Нарада и Уддхава в Наймишаранье"
+  variants:
+    - key: meeting
+      when: "Уддхава рассказывает об остатках трапезы Господа (P00)"
+      face: {skin: "Narada golden-wheat, Uddhava dark, the sages varied"}
+      look_en: "the sage Narada, slender, high topknot, in light saffron-ochre, his two-gourd vina on his shoulder, embracing the dark lotus-eyed Uddhava, who wears Krishna's old yellow silk and a faded forest-flower garland; both weeping with joy"
+      dress_en: "Narada in light ochre brahmachari cloth; Uddhava in yellow silk; the forest sages in bark cloth and deerskins"
+      marks_en: "tulasi beads and white Vaishnava tilak on both"
+      props_en: "a sacrificial fire pit with a thin line of smoke, palm-leaf manuscripts, kusha grass seats"
+      palette: ["#d99a3e light ochre", "#e1b52e yellow silk", "#3f6b3a forest green", "#8b6a45 bark"]
+      expression_en: "joyful reunion, tender remembrance of Krishna"
+      scene_en: "The sacred forest of Naimisharanya: huge old banyan and sal trees, deer grazing, a clearing with thatched hermitages, an assembly of white-bearded sages seated on kusha grass listening; soft morning light through the leaves."
+  avoid_en: "no Western forest, no magic glow, no dramatic battle"
+  sources: ["Лочан ЧМ Сутра 117–156 (lcm-0010)", "ev-narada-uddhava-naimisharanya"]
+  notes_ru: "По Лочану Дасу (из «Джаймини-бхараты»): после Двараки Нарада встречает Уддхаву в Наймишаранье; слова Уддхавы об остатках трапезы Господа ведут Нараду к Лакшми за махапрасадом."
+
+- id: painting-vaikuntha
+  lila_db: "@lakshmi"
+  name: {ru: "Вайкунтха: Лакшми-Нараяна и Нарада", en: "Vaikuntha: Lakshmi-Narayana and Narada"}
+  group: celestial
+  render: painting
+  priority: 3
+  first_lila: "P00 Нарада получает махапрасад от Лакшми"
+  variants:
+    - key: lakshmi-mahaprasada
+      when: "Нарада двенадцать лет служит Лакшми и получает махапрасад (P00)"
+      face: {skin: "Lakshmi radiant gold, Narayana deep sapphire, Narada golden-wheat"}
+      look_en: "the goddess Lakshmi, radiant gold, four-armed, holding lotuses, graciously placing a morsel of the remnants of the Lord's meal on a golden plate into the joined palms of the sage Narada, who kneels, weeping with gratitude; in the inner sanctum behind her, Lord Narayana, four-armed and deep sapphire-blue, seated, smiling; the disc Sudarshana personified as a fiery-golden guardian at the door"
+      dress_en: "Lakshmi in rose-red silk with heavy gold border and jewelled crown; Narayana in yellow silk with crown, Kaustubha and Shrivatsa, holding conch, discus, club and lotus; Narada in light ochre"
+      marks_en: "Narada's face shining a hundredfold after touching the mahaprasada"
+      props_en: "golden plates and bowls of the Lord's remnants, a broom and water pot that Narada used in his twelve years of service set aside"
+      palette: ["#e8b43a radiant gold", "#c43a4e rose red", "#1d3b8a sapphire blue", "#f0c419 yellow silk"]
+      expression_en: "Lakshmi merciful; Narada overwhelmed with bliss"
+      scene_en: "The kitchen-courtyard of the Lord's palace in Vaikuntha: walls of gold and gems, lotus ponds, desire-trees, four-armed blue-skinned residents passing with offerings."
+    - key: narayana-throne
+      when: "Владыка Вайкунтхи обнимает Нараду и говорит, что Вишну — часть Гауры (P00)"
+      face: {skin: "Narayana deep sapphire, Lakshmi gold, Narada trembling in ochre"}
+      look_en: "Lord Narayana, four-armed, deep sapphire-blue, rising from His jewelled throne to lift and embrace Narada, who had fallen at His feet; Lakshmi, golden, stands beside the throne; four-armed associates with fly-whisks and umbrellas"
+      dress_en: "Narayana in yellow silk with crown, Kaustubha, Shrivatsa and vanamala, holding conch, discus, club and lotus in His four hands; Lakshmi in rose-red silk"
+      marks_en: "above the throne, in a small golden halo, a faint image of a golden Lord dancing in kirtan — Gaura, of whom Vishnu calls Himself a part"
+      props_en: "jewelled throne, white chamaras, pearl umbrella"
+      palette: ["#1d3b8a sapphire blue", "#f0c419 yellow silk", "#e8b43a gold", "#cfe6f0 crystal"]
+      expression_en: "the Lord affectionate and confiding; Narada astonished"
+      scene_en: "The throne hall of Vaikuntha, crystal and gold under a sky of spiritual light, celestial airplanes, the river Viraja at the edge."
+  avoid_en: "no Western palace, no angels with wings, Lakshmi modestly dressed"
+  sources: ["Лочан ЧМ Сутра 191–218, 503–513 (lcm-0012, lcm-0024)", "ev-narada-lakshmi-mahaprasada", "ev-narada-vaikuntha"]
+  notes_ru: "У Лочана: Нарада двенадцать лет служит Лакшми, получает махапрасад, и «сияние возросло стократ»; Сударшана в рассказе тоже есть. Позже Владыка Вайкунтхи обнимает Нараду и открывает: «Я, Вишну, — Его часть», посылая его к Гауре. Иконография Лакшми-Нараяны каноническая."
