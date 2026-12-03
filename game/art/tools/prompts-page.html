@@ -1,0 +1,170 @@
+<title>Промпты персонажей Гауры</title>
+<!-- Страница промптов (артефакт https://claude.ai/artifact/Jbh1J49zarWQCkPEyz2gMX). Данные: python3 game/art/tools/make_page_data.py prompts.json — рядом со страницей. -->
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday working tool, devotional and calm
+   IDEA a painter's commission ledger: one row per figure, tick when the picture arrives
+   PICTURE the wave as a field of 314 cells by group, filling as pictures are made
+   COLOUR turmeric band, white page, sindur accent, indigo ink; groups in gold, sindur, indigo, teal, earth
+   TYPE Alegreya display + Alegreya Sans text
+   LAYOUT laptop: title and figures left, cell field right in the band; list below. Phone: title, field, filters, list */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#12100c);--ink:light-dark(#1c1a16,#f1ebdd);--mut:light-dark(#6b645a,#b4ab9a);--band:light-dark(#e9b23a,#3a2a0c);--bandink:light-dark(#241703,#f6e3b4);--card:light-dark(#fbf8f1,#1c1913);--line:light-dark(#e6dfd0,#3a342a);--acc:light-dark(#b3262b,#ff7a6e);--g0:#d99a1e;--g1:#b3262b;--g2:#3446a0;--g3:#1e8796;--g4:#8a5a2b;--empty:light-dark(rgba(36,23,3,.16),rgba(246,227,180,.14))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.top{background:var(--band);color:var(--bandink);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(24px,4vw,48px))}
+.top .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,48px);align-items:start}
+h1{font:700 clamp(34px,5vw,50px)/1.05 Alegreya,serif;letter-spacing:-.02em;margin:0 0 12px}
+.lead{margin:0 0 18px;max-width:34em}
+.nums{display:flex;flex-wrap:wrap;gap:8px 28px;margin:0 0 18px}
+.nums b{display:block;font:700 30px/1 Alegreya,serif}
+.nums span{font-size:14px}
+.btn{font:500 15px "Alegreya Sans",sans-serif;border:1px solid currentColor;background:transparent;color:inherit;border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer}
+.btn.solid{background:var(--bandink);color:var(--band);border-color:var(--bandink)}
+.btn:hover{filter:brightness(1.08)}
+.btn:active{transform:scale(.97)}
+.field{display:grid;grid-template-columns:repeat(auto-fill,minmax(19px,1fr));gap:4px}
+.field i{aspect-ratio:1;border-radius:2px;background:color-mix(in srgb,var(--c) 22%,var(--empty));cursor:pointer}
+.field i.on{background:var(--c)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:14px}
+.legend span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:2px;background:var(--c);margin-right:6px;vertical-align:-1px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:10px}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{font:500 14px "Alegreya Sans",sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;min-height:36px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#q{font:16px "Alegreya Sans",sans-serif;border:1px solid var(--line);border-radius:8px;padding:7px 10px;background:var(--card);color:var(--ink);flex:1 1 160px;min-height:38px}
+label.tg{font-size:14px;display:flex;gap:6px;align-items:center;white-space:nowrap}
+.howto{font-size:15px;color:var(--mut);margin:0 0 8px}
+.list{display:grid;gap:14px}
+.card{border:1px solid var(--line);border-left:4px solid var(--c);background:var(--card);border-radius:10px;padding:14px 16px}
+.card h2{font:700 22px/1.15 Alegreya,serif;margin:0;letter-spacing:-.01em}
+.card h2 small{font:400 15px "Alegreya Sans",sans-serif;color:var(--mut);margin-left:6px}
+.meta{font-size:14px;color:var(--mut);margin:4px 0 0}
+.tag{display:inline-block;font-size:13px;border-radius:4px;padding:0 6px;margin-right:6px;background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--ink)}
+details.note{margin-top:6px;font-size:15px}
+details.note summary{cursor:pointer;color:var(--mut)}
+.var{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)}
+.var h3{font:700 16px "Alegreya Sans",sans-serif;margin:0;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+.var h3 em{font-style:normal;font-weight:400;color:var(--mut)}
+.sw{display:inline-flex;gap:3px}
+.sw i{width:14px;height:14px;border-radius:3px;border:1px solid rgba(0,0,0,.15)}
+.pr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:start;margin-top:8px}
+.pr code{font:13px/1.4 ui-monospace,Menlo,monospace;color:var(--mut);overflow-wrap:anywhere}
+.pr p{grid-column:1/-1;margin:0;font-size:15px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+.pr p.open{display:block}
+.acts{display:flex;gap:8px;align-items:center}
+.cp{font:700 14px "Alegreya Sans",sans-serif;border:0;border-radius:8px;padding:8px 14px;min-height:40px;background:var(--acc);color:#fff;cursor:pointer}
+.cp.ok{background:var(--g3)}
+.done{width:22px;height:22px;accent-color:var(--g3)}
+.pr.is-done p,.pr.is-done code{opacity:.5}
+.empty{color:var(--mut);padding:24px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+@media(max-width:600px){.bar{position:static}.chips{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:2px}.chip{flex:none}}
+@media(max-width:760px){.top .wrap{grid-template-columns:minmax(0,1fr)}.field{grid-template-columns:repeat(auto-fill,minmax(11px,1fr))}}
+@media(prefers-reduced-motion:reduce){.btn:active{transform:none}}
+</style>
+
+<header class="band top"><div class="wrap">
+  <div>
+    <h1>Промпты персонажей, первая волна</h1>
+    <p class="lead">От пролога до детства Нимая, по хронологии базы лил. Один персонаж — один чат в Проекте ChatGPT: сначала портрет, потом лист персонажа. Готовую картинку сохраните под указанным именем и отметьте здесь.</p>
+    <div class="nums"><div><b id="nDone">0</b><span>из <span id="nAll">…</span> готово</span></div><div><b id="nCards">…</b><span>персонажей и типов</span></div><div><b id="n3d">…</b><span>пойдут в 3D</span></div></div>
+    <button class="btn solid" id="copyProj">Скопировать инструкции Проекта</button>
+  </div>
+  <div><div class="field" id="field" aria-label="Ход работ: клетка — одна картинка"></div><div class="legend" id="legend"></div></div>
+</div></header>
+
+<div class="band bar"><div class="wrap">
+  <div id="groups" class="chips"></div>
+  <input id="q" type="search" placeholder="Найти: Шачи, Narada, санньяси…">
+  <label class="tg"><input type="checkbox" id="p1"> только приоритет 1</label>
+  <label class="tg"><input type="checkbox" id="hide"> скрыть готовое</label>
+</div></div>
+
+<main class="band" style="padding-top:18px"><div class="wrap">
+  <p class="howto">Инструкции Проекта вставляются один раз: ChatGPT → Проекты → новый Проект → «Инструкции». Нажмите на текст промпта, чтобы прочитать его целиком. Отметки хранятся в этом браузере; общий список — <code>game/art/TRACKER.md</code>.</p>
+  <div class="list" id="list"><p class="empty">Загружаю промпты…</p></div>
+</div></main>
+
+<script>
+{
+const GROUPS = ['Панча-таттва', 'Семья и ближайшие', 'Спутники и современники', 'Небожители и пролог', 'Жители мира'];
+const RENDER = { '3d': '3D-модель', portrait: 'портрет', painting: 'картина' };
+const KIND = { portrait: 'портрет', sheet: 'лист персонажа', painting: 'картина' };
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const $ = id => document.getElementById(id);
+let data = null, done = {}, group = 'Все';
+try { done = JSON.parse(localStorage.getItem('gaura.prompts.done') || '{}'); } catch (e) { done = {}; }
+const save = () => { try { localStorage.setItem('gaura.prompts.done', JSON.stringify(done)); } catch (e) {} };
+const gc = g => `var(--g${Math.max(0, GROUPS.indexOf(g))})`;
+const yrs = n => n + ' ' + (n % 10 === 1 && n % 100 !== 11 ? 'год' : [2, 3, 4].includes(n % 10) && ![12, 13, 14].includes(n % 100) ? 'года' : 'лет');
+const all = () => data.cards.flatMap(c => c.v.flatMap(v => v.p.map(p => ({ c, v, p }))));
+
+async function copy(text, btn) {
+  let ok = false;
+  try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {
+    const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select();
+    try { ok = document.execCommand('copy'); } catch (e2) {} t.remove();
+  }
+  const was = btn.textContent; btn.textContent = ok ? 'Скопировано' : 'Не вышло — выделите текст'; btn.classList.toggle('ok', ok);
+  setTimeout(() => { btn.textContent = was; btn.classList.remove('ok'); }, 1600);
+}
+
+function stats() {
+  const ps = all(), n = ps.filter(x => done[x.p.file]).length;
+  $('nDone').textContent = n; $('nAll').textContent = ps.length; $('nCards').textContent = data.cards.length;
+  $('n3d').textContent = data.cards.filter(c => c.r === '3d').length;
+  $('field').innerHTML = ps.map(x => `<i style="--c:${gc(x.c.g)}" class="${done[x.p.file] ? 'on' : ''}" title="${esc(x.c.ru + ' · ' + x.p.file)}" data-id="${esc(x.c.id)}"></i>`).join('');
+}
+
+function render() {
+  const q = $('q').value.trim().toLowerCase(), p1 = $('p1').checked, hide = $('hide').checked;
+  const cards = data.cards.filter(c => (group === 'Все' || c.g === group) && (!p1 || c.pr === 1)
+    && (!q || (c.ru + ' ' + c.en + ' ' + c.id + ' ' + c.note + ' ' + c.v.map(v => v.k + ' ' + v.when + ' ' + v.p.map(p => p.text).join(' ')).join(' ')).toLowerCase().includes(q))
+    && (!hide || c.v.some(v => v.p.some(p => !done[p.file]))));
+  $('list').innerHTML = cards.length ? cards.map(c => `
+    <article class="card" id="c-${esc(c.id)}" style="--c:${gc(c.g)}">
+      <h2>${esc(c.ru)}<small>${esc(c.en)}</small></h2>
+      <p class="meta"><span class="tag">${esc(c.g)}</span><span class="tag">${RENDER[c.r] || esc(c.r)}</span><span class="tag">приоритет ${c.pr}</span>${c.first ? esc('с ' + c.first) : ''}</p>
+      ${c.note ? `<details class="note"><summary>Почему так</summary>${esc(c.note)}</details>` : ''}
+      ${c.v.map(v => `<div class="var">
+        ${c.v.length > 1 || v.when ? `<h3>${c.v.length > 1 ? esc(v.k) : ''}${v.age ? `<em>${typeof v.age === 'number' ? yrs(v.age) : esc(v.age)}</em>` : ''}<em>${esc(v.when)}</em><span class="sw">${v.pal.map(h => `<i style="background:${esc(h)}"></i>`).join('')}</span></h3>` : ''}
+        ${v.p.filter(p => !hide || !done[p.file]).map(p => `<div class="pr ${done[p.file] ? 'is-done' : ''}">
+          <code>${KIND[p.kind] || esc(p.kind)} → ${esc(p.file)}</code>
+          <div class="acts"><input type="checkbox" class="done" aria-label="Готово" data-f="${esc(p.file)}" ${done[p.file] ? 'checked' : ''}><button class="cp" data-f="${esc(p.file)}">Копировать</button></div>
+          <p title="Показать целиком">${esc(p.text)}</p>
+        </div>`).join('')}
+      </div>`).join('')}
+    </article>`).join('') : '<p class="empty">Ничего не нашлось. Сбросьте фильтр или поиск.</p>';
+}
+
+function boot(d) {
+  data = d;
+  const counts = g => d.cards.filter(c => c.g === g).length;
+  $('legend').innerHTML = GROUPS.map(g => `<span style="--c:${gc(g)}">${esc(g)} · ${counts(g)}</span>`).join('');
+  $('groups').innerHTML = ['Все', ...GROUPS].map(g => `<button class="chip" aria-pressed="${g === group}" data-g="${esc(g)}">${esc(g)}</button>`).join('');
+  stats(); render();
+}
+
+$('groups').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; group = b.dataset.g;
+  document.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === b)); render(); });
+$('q').addEventListener('input', render); $('p1').addEventListener('change', render); $('hide').addEventListener('change', render);
+$('list').addEventListener('click', e => {
+  const b = e.target.closest('.cp'); if (b) { const x = all().find(x => x.p.file === b.dataset.f); if (x) copy(x.p.text, b); return; }
+  const p = e.target.closest('.pr p'); if (p) p.classList.toggle('open');
+});
+$('list').addEventListener('change', e => { const c = e.target.closest('.done'); if (!c) return;
+  if (c.checked) done[c.dataset.f] = 1; else delete done[c.dataset.f]; save(); c.closest('.pr').classList.toggle('is-done', c.checked); stats(); });
+$('field').addEventListener('click', e => { const i = e.target.closest('i'); if (!i) return; group = 'Все'; $('q').value = ''; $('p1').checked = false; $('hide').checked = false;
+  document.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x.dataset.g === 'Все')); render();
+  document.getElementById('c-' + i.dataset.id)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+$('copyProj').addEventListener('click', e => data && copy(data.project, e.target));
+
+fetch('prompts.json').then(r => r.json()).then(boot).catch(() => { $('list').innerHTML = '<p class="empty">Не удалось загрузить промпты. Обновите страницу.</p>'; });
+}
+</script>
