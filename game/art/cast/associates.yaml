@@ -592,4 +592,294 @@
       expression_en: "astonished, then laughing with joy as the child eats"
   avoid_en: "must not look like Jagadisha Pandita or Jagannatha Mishra"
   sources: ["ЧБ Ади 6.16–41 (cb-0047)", "ЧЧ Ади 10.69–71; 14.39 (cc-0130, cc-0208)", "«Джагадиша-чаритра-виджая» 7.26–71 (jcv-0008)", "«Бхакти-ратнакара» 12.1111–1115 (brt-6040)"]
-  notes_ru: "«Великодушный Хиранья Бхагавата, высший преданный Кришны» (ДЧВ 7.26), друг Джагадиши, с которым у него «один ум, одно бхаджана»; дружил с Мишрой (БР 12). Облик условный, нарочно крупный и тёмно-русый по одежде — в пару к светлому, стройному Джагадише."
+  notes_ru: "«Великодушный Хиранья Бхагавата, высший преданный Кришны» (ДЧВ 7.26), друг Джагадиши, с которым у него «один ум, одно бхаджана»; дружил с Мишрой (БР 12). Облик условный: нарочно крупный, тёмнее и в охристо-буром — в пару к светлому, стройному Джагадише."
+
+# ---------- Товарищи игр Нимая (дети) ----------
+- id: mukunda-datta
+  lila_db: "@mukunda-datta"
+  name: {ru: "Мукунда Датта", en: "Mukunda Datta"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P03 Товарищи детских игр Гаурачандры (Джаянанда)"
+  social: boy
+  variants:
+    - key: boy
+      age: 9
+      when: "мальчик-певец среди товарищей Нимая, младший брат Васудевы Датты (P03)"
+      face: {shape: oval, skin: 3, build: "slight and small for his age", hair: "black hair cut in a short boyish crop with a tiny tuft, a few curls over the forehead"}
+      look_en: "sweet-voiced Bengali boy, delicate oval face, long eyelashes, soft rounded chin, mouth slightly open as if about to sing, the gentle eyes of his elder brother"
+      dress_en: "a small white cotton dhoti with a thin purple border (like his brother's), a short white cotton cloth over one shoulder"
+      marks_en: "a small white tilak, a thin string of tulasi beads, no sacred thread"
+      props_en: "a small clay drum (khol) slung at the hip"
+      palette: ["#f2ede2 white", "#5d3a6e purple border", "#9b5a36 clay drum"]
+      expression_en: "shy, dreamy, breaking into song"
+  avoid_en: "a real child of nine, not a small adult; no sacred thread"
+  sources: ["Джаянанда, Надия-кханда: «Товарищи детских игр» (jcm-0031)", "ЧЧ Ади 13.61 (cc-0189)", "Мурари 1.4 (mkc-0010: Мукунда — гандхарва)"]
+  notes_ru: "Возраст условный: Мукунда — товарищ детских игр (Джаянанда) и позже однокашник Нимая, которого Тот поддевает в спорах, — значит немного старше Господа. Главная примета — дивный голос (Мурари называет его гандхарвой), отсюда маленький кхол. Пурпурная кайма — как у брата Васудевы."
+
+- id: damodara-pandita
+  lila_db: "@damodara-pandita"
+  name: {ru: "Дамодара Пандит", en: "Damodara Pandita"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P03 Товарищи детских игр Гаурачандры (Джаянанда)"
+  social: boy
+  variants:
+    - key: youth
+      age: 14
+      when: "подросток-брахман среди старших товарищей Нимая; позже собеседник Мурари (P03)"
+      face: {shape: square, skin: 4, build: "wiry and straight-backed, taller than the other boys", hair: "black hair cut short with a firm shikha, no beard yet"}
+      look_en: "serious, outspoken brahmin youth, squarish face with a strong brow and straight thick eyebrows, direct unblinking eyes, firm closed lips, a frown of principle"
+      dress_en: "a white cotton dhoti with a narrow dark green border tied tightly, a plain white cloth across the shoulders"
+      marks_en: "new white sacred thread (recent upanayana), white tilak of two vertical lines"
+      props_en: "a palm-leaf book tied with string held at the side"
+      palette: ["#f1ebde white", "#2f5a3e dark green border"]
+      expression_en: "earnest, slightly stern, honest to the bone"
+  avoid_en: "not a grown man, no beard; must not resemble Gadadhara"
+  sources: ["Джаянанда, Надия-кханда: «Товарищи детских игр» (jcm-0031)", "Мурари 1.4 (mkc-0010)", "«Чайтанья-чандродая» 1 (ccd-0006)"]
+  notes_ru: "Возраст условный: Джаянанда ставит его среди товарищей детских игр, Мурари делает его своим собеседником — значит старше Нимая; даём подростка. Прямота и строгость — по его позднейшему нраву (в Пури он не боялся поправлять Самого Господа)."
+
+- id: vakreshvara
+  lila_db: "@vakreshvara"
+  name: {ru: "Вакрешвара Пандит", en: "Vakreshvara Pandita"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P03 Товарищи детских игр Гаурачандры (Джаянанда)"
+  social: boy
+  variants:
+    - key: boy
+      age: 10
+      when: "мальчик-плясун среди товарищей Нимая (P03)"
+      face: {shape: heart, skin: 2, build: "lithe, light and springy, long arms and legs", hair: "black hair grown a little long, falling over the ears, with a small tuft"}
+      look_en: "nimble, bright-eyed boy, heart-shaped face with a pointed chin, high cheekbones, quick mischievous smile, eyes that seem to dance"
+      dress_en: "a short saffron-yellow cotton dhoti tucked up for running, no upper cloth"
+      marks_en: "thin sacred thread, a small white tilak, tiny brass anklet bells on one ankle"
+      props_en: "none, hands free for dancing"
+      palette: ["#e2b445 saffron-yellow dhoti", "#b58a3c brass bells"]
+      expression_en: "playful, delighted, about to spin into a dance"
+      pose_en: "neutral A-pose, weight lightly on the toes"
+  avoid_en: "a real child, not an adult dancer"
+  sources: ["Джаянанда, Надия-кханда: «Товарищи детских игр» (jcm-0031)", "«Чайтанья-чандродая» 1 (ccd-0006)"]
+  notes_ru: "Возраст условный — товарищ детских игр у Джаянанды. Позже — великий плясун киртана; отсюда гибкость и бубенцы. Лицо светлее и острее, чем у Мукунды и Дамодары."
+
+# ---------- Джагадиша Пандит и его семья («Джагадиша-чаритра-виджая») ----------
+- id: jagadisha-pandita
+  lila_db: "@jagadisha-pandita"
+  name: {ru: "Джагадиша Пандит", en: "Jagadisha Pandita"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P01 Рождение Джагадиши: дар Нараяны Камалакше и Бхагьявати"
+  social: householder-brahmin
+  variants:
+    - key: boy
+      age: 9
+      when: "мальчик-вундеркинд в Восточной Бенгалии: играет в санкиртану, чтит «Бхагавату», упанаяна в девять лет (P01)"
+      face: {shape: oval, skin: 1, build: "slender, well-proportioned, long arms", hair: "freshly shaven head after upanayana with a short shikha"}
+      look_en: "radiant brahmin boy with a moon-like oval face, eyebrows reaching toward the ears, large lotus-shaped eyes, a fine nose, bimba-red lips, a fair golden complexion like turmeric and champaka"
+      dress_en: "a new white cotton dhoti with a thin yellow border, a small white shawl over one shoulder"
+      marks_en: "brand-new sacred thread, white tilak of two vertical lines, a small tulasi bead necklace"
+      props_en: "a cloth-wrapped Bhagavata held reverently at the side"
+      palette: ["#f4efe3 new white", "#d9b23a yellow border"]
+      expression_en: "blissful, smiling at the name of Krishna"
+    - key: adult
+      age: 46
+      when: "пандит в Навадвипе, сосед Мишры; в экадаши Нимай съедает его подношение (P03)"
+      face: {shape: oval, skin: 1, build: "tall, graceful and lean, a dancer's poise", hair: "black hair with grey temples tied back with the shikha, clean-shaven face"}
+      look_en: "the same luminous oval face grown mature, long brows, large lotus eyes now lined at the corners, a golden-fair complexion, an air of tender ecstasy"
+      dress_en: "a fine white cotton dhoti with a narrow saffron border and a light saffron cotton chadar draped over both shoulders"
+      marks_en: "sacred thread, white tilak of two vertical lines, tulasi beads in three strands"
+      props_en: "a small brass offering plate for Vishnu with a tulasi leaf, held at the side"
+      palette: ["#f4efe3 white", "#e39a3b saffron chadar"]
+      expression_en: "overwhelmed with love, tears and a smile"
+  avoid_en: "no sensual or effeminate look; the golden complexion must not rival the radiance of Nimai"
+  sources: ["«Джагадиша-чаритра-виджая» 2.50–60, 3, 5.69–70, 7 (jcv-0002…0009)", "ЧБ Ади 6.16–41 (cb-0047)", "ЧЧ Ади 10.69–71 (cc-0130)"]
+  notes_ru: "ДЧВ описывает младенца: лицо как луна, брови до ушей, большие глаза, нос как цветок кунжута, губы-бимба, жёлтый цвет ярче куркумы и чампаки (2.51–57); жених — «золотистое тело» (5.69). В P03 Нимай зовёт его «старым почтенным брахманом, пожилым пандитом» (7.86–87) — даём ~46 с сединой на висках. ГГД: Нритья-виноди, танцор — отсюда стать."
+
+- id: duhkhini-jagadisha
+  lila_db: "@duhkhini-jagadisha"
+  name: {ru: "Духкхини-деви, жена Джагадиши", en: "Duhkhini Devi, wife of Jagadisha"}
+  group: associate
+  render: 3d
+  priority: 2
+  first_lila: "P01 Явление Господа; Духкхини нянчит Нимая"
+  social: married-woman
+  variants:
+    - key: nurse
+      age: 40
+      when: "подруга Шачи, нянчит младенца и ребёнка Нимая; видит Его четырёхруким (P02–P03)"
+      face: {shape: heart, skin: 3, build: "slight and small-boned", hair: "long black hair with a few grey threads, centre parting with sindur, a soft bun under the sari"}
+      look_en: "gentle, self-effacing brahmin wife, heart-shaped face with a broad smooth forehead and small pointed chin, large soft doe eyes, a modest shy smile, motherly warmth"
+      dress_en: "a saffron-yellow handloom cotton sari with a broad red border, worn over the head and both shoulders"
+      marks_en: "red sindur in the parting and a red dot, conch-shell and red lac bangles, a thin gold nose ring, no tilak lines"
+      props_en: "a small brass bowl of milk sweets for the child, held at the side"
+      palette: ["#e7b84a saffron-yellow sari", "#a8262c red border", "#b58a3c brass"]
+      expression_en: "loving, playful with the child, then trembling in awe"
+  avoid_en: "no blouse with sleeves, no vertical tilak; must not look like Shachi"
+  sources: ["«Джагадиша-чаритра-виджая» 5, 7.17–25, 7.96–104 (jcv-0005, jcv-0007, jcv-0009)"]
+  notes_ru: "Дочь бедного брахмана Тапаны; с Шачи их любовь «словно у двух родных сестёр»; Шачи вверила ей Нимая, и она растила Его, «считая обычным ребёнком» (ДЧВ 7.18–25), пока не увидела четырёхрукий облик. Черт лица житие не даёт; шафрановое сари — чтобы не спутать с Шачи."
+
+- id: kamalaksha-jagadisha
+  lila_db: "@kamalaksha-jagadisha"
+  name: {ru: "Камалакша Бандья, отец Джагадиши", en: "Kamalaksha Bandya, father of Jagadisha"}
+  group: associate
+  render: portrait
+  priority: 3
+  first_lila: "P01 Рождение Джагадиши"
+  social: householder-brahmin
+  variants:
+    - key: father
+      age: 56
+      when: "отец Джагадиши в Восточной Бенгалии; рождение и детство сына, свадьба, уход (P01)"
+      face: {shape: oval, skin: 4, build: "lean, medium height, a little stooped", hair: "thinning grey hair with a shikha, short white beard"}
+      look_en: "pious East Bengal brahmin, lean oval face, long upper lip, gentle wondering eyes under drooping lids, deep lines of patience"
+      dress_en: "a plain white dhoti with a narrow red border and a faded red cotton shawl"
+      marks_en: "sacred thread, white tilak, tulasi beads"
+      props_en: "a small shalagrama box wrapped in cloth held at the side"
+      palette: ["#efe8d8 white", "#a5463a faded red shawl"]
+      expression_en: "astonished joy at his son's radiance"
+  avoid_en: "not the same face as his son"
+  sources: ["«Джагадиша-чаритра-виджая» 2, 5, 6 (jcv-0002, jcv-0005, jcv-0006)"]
+  notes_ru: "Брахман из рода Бандья (Бандьопадхьяя), из «восточного края»; получил от Нараяны дар — сына-вайшнава. Портрет — сцены его жизни вне Навадвипы. Облик условный."
+
+- id: bhagyavati
+  lila_db: "@bhagyavati"
+  name: {ru: "Бхагьявати", en: "Bhagyavati"}
+  group: associate
+  render: portrait
+  priority: 3
+  first_lila: "P01 Рождение Джагадиши"
+  social: married-woman
+  variants:
+    - key: mother
+      age: 48
+      when: "мать Джагадиши в Восточной Бенгалии (P01)"
+      face: {shape: oval, skin: 4, build: "medium, comfortably plump", hair: "black hair streaked with grey, centre parting with sindur, bun under the sari"}
+      look_en: "devout village mother, full oval face, wide-set kind eyes, small mouth, a mole on the cheek, a calm contented face"
+      dress_en: "a handloom red-and-white checked (gamcha-pattern) cotton sari with a plain red border, drawn over the head"
+      marks_en: "red sindur in the parting and a red dot, conch-shell and red lac bangles, no tilak lines"
+      props_en: "a clay lamp held at the side"
+      palette: ["#c74a3c red check", "#f0e8d8 white check", "#8f2a24 red border"]
+      expression_en: "tender, gazing at her son's face"
+  avoid_en: "no blouse with sleeves, no vertical tilak"
+  sources: ["«Джагадиша-чаритра-виджая» 2.49–58, 6 (jcv-0002, jcv-0006)"]
+  notes_ru: "«Бхагьявати неотрывно смотрит» на дивного младенца (ДЧВ 2.50). Облик условный; клетчатое домотканое сари — чтобы отличить от прочих матерей."
+
+- id: mahesha-pandita
+  lila_db: "@mahesha-pandita"
+  name: {ru: "Махеша Пандит", en: "Mahesha Pandita"}
+  group: associate
+  render: 3d
+  priority: 3
+  first_lila: "P01 Рождение Махеши; переселение в Навадвипу с Джагадишей"
+  social: householder-brahmin
+  variants:
+    - key: younger-brother
+      age: 27
+      when: "младший брат Джагадиши, живущий с ним в Навадвипе (P01–P03); позже один из двенадцати гопалов"
+      face: {shape: round, skin: 2, build: "sturdy, broad-shouldered, cowherd-strong", hair: "thick curly black hair tied back with the shikha, clean-shaven"}
+      look_en: "hearty young brahmin, round face with full cheeks, short broad nose, merry sparkling eyes, the open simplicity of a cowherd boy of Vraja"
+      dress_en: "a white dhoti with a sky-blue border tied high for work, a blue-and-white striped cotton gamcha over the shoulder"
+      marks_en: "sacred thread, white tilak of two vertical lines, tulasi beads"
+      props_en: "a bamboo flute tucked in the waistband at the side"
+      palette: ["#f1ecdf white", "#6ea6c9 sky-blue border"]
+      expression_en: "cheerful, devoted to his elder brother"
+  avoid_en: "must not look like Jagadisha: rounder, curlier, sturdier, not golden"
+  sources: ["«Джагадиша-чаритра-виджая» 5, 6 (jcv-0005, jcv-0006)"]
+  notes_ru: "Родился незадолго до свадьбы Джагадиши (ДЧВ 5), пошёл с братом в Навадвипу (ДЧВ 6); позже — спутник Нитьянанды, один из двенадцати гопалов (флейта — намёк на это). Возраст — по разнице с братом; облик условный."
+
+- id: tapana-pandita-jcv
+  lila_db: "@tapana-pandita-jcv"
+  name: {ru: "Тапана Пандит, тесть Джагадиши", en: "Tapana Pandita, father-in-law of Jagadisha"}
+  group: associate
+  render: portrait
+  priority: 3
+  first_lila: "P01 Свадьба Джагадиши и Духкхини"
+  social: householder-brahmin
+  variants:
+    - key: father-in-law
+      age: 54
+      when: "бедный брахман из Восточной Бенгалии, сосватавший дочь Духкхини за Джагадишу (P01)"
+      face: {shape: broad, skin: 5, build: "thin and narrow-chested", hair: "grey hair with a shikha, untrimmed grey beard"}
+      look_en: "poor but dignified village brahmin, broad flat face with high cheekbones, wide nose, anxious hopeful eyes, sun-darkened skin"
+      dress_en: "an old but clean white dhoti without border, a thin brown cotton shawl, darned in places"
+      marks_en: "sacred thread, white tilak, no ornaments"
+      props_en: "a horoscope written on palm leaf held at the side"
+      palette: ["#e9e3d3 old white", "#7a5a3a thin brown shawl"]
+      expression_en: "humble pleading, then relieved happiness"
+  avoid_en: "no ornaments, not a beggar"
+  sources: ["«Джагадиша-чаритра-виджая» 5.28–68 (jcv-0005)"]
+  notes_ru: "«Бедный брахман Тапана», сосватавший дочь Духкхини и сказавший, что вопреки имени («несчастная») она будет счастлива. Облик условный."
+
+- id: vidyanidhi-bhattacharya-jcv
+  lila_db: "@vidyanidhi-bhattacharya-jcv"
+  name: {ru: "Видьянидхи Бхаттачарья", en: "Vidyanidhi Bhattacharya"}
+  group: associate
+  render: portrait
+  priority: 3
+  first_lila: "P01 Спор с Видьянидхи Бхаттачарьей о Брахмане"
+  social: householder-brahmin
+  variants:
+    - key: pandit
+      age: 52
+      when: "пандит, учивший о бесформенном Брахмане, побеждённый юным Джагадишей (P01)"
+      face: {shape: square, skin: 2, build: "corpulent and heavy-set", hair: "shaven head with a thick grey shikha, clean-shaven face, heavy jowls"}
+      look_en: "proud scholar of the impersonal doctrine, large square face, thick neck, a high bald forehead, half-lidded condescending eyes that later fill with tears"
+      dress_en: "a fine white dhoti with a broad black-and-gold border, a heavy white wool shawl with a black border"
+      marks_en: "sacred thread, a horizontal line of white sandal paste on the forehead (no Vaishnava tilak yet), gold ear studs"
+      props_en: "a thick palm-leaf Vedanta commentary held at the side"
+      palette: ["#f2eee4 white", "#1e1c1a black border", "#bfa14a gold"]
+      expression_en: "haughty certainty breaking into humble love"
+  avoid_en: "not Pundarika Vidyanidhi; no caricature"
+  sources: ["«Джагадиша-чаритра-виджая» 4 (jcv-0004)"]
+  notes_ru: "Только ДЧВ 4: пандит, доказывавший бесформенность Брахмана; побеждённый Джагадишей, предался и обрёл прему. Не Пундарика Видьянидхи! Облик условный; горизонтальная метка — до обращения."
+
+# ---------- Паломничество Адвайты ----------
+- id: vidyapati
+  lila_db: "@vidyapati"
+  name: {ru: "Видьяпати", en: "Vidyapati"}
+  group: associate
+  render: portrait
+  priority: 3
+  first_lila: "P01 Видьяпати поёт о Кришне под баньяном; Адвайта обнимает его"
+  social: householder-brahmin
+  variants:
+    - key: poet
+      age: 76
+      when: "престарелый придворный поэт Митхилы, поющий под баньяном (P01)"
+      face: {shape: long, skin: 3, build: "tall, thin and frail", hair: "long silver-white hair and a long silver beard, a shikha under the turban"}
+      look_en: "aged Maithil court poet, long refined face, high forehead, deep eye sockets, luminous moist eyes, a musician's long fingers"
+      dress_en: "a white dhoti and a pale cream shawl with a thin red border, a white turban wound in the Mithila court manner"
+      marks_en: "sacred thread, a red-and-white tilak, a small gold ear ring"
+      props_en: "a palm-leaf book of his songs held at the side"
+      palette: ["#f3efe5 white", "#e6dcc4 pale cream", "#a3312c thin red border"]
+      expression_en: "rapt, singing with closed eyes, then tearful recognition"
+  avoid_en: "no musical instruments of later centuries"
+  sources: ["«Адвайта-пракаша» 4.89–104 (apr-0014)"]
+  notes_ru: "«Дваждырождённый Видьяпати, ем царский хлеб» (АП 4.99) — придворный поэт Митхилы, автор песен о Радхе и Кришне. Во время паломничества Адвайты (около середины XV в.) он глубокий старик. Только портрет."
+
+- id: damodara-chaube
+  lila_db: "@damodara-chaube"
+  name: {ru: "Дамодара Чаубе", en: "Damodara Chaube"}
+  group: associate
+  render: portrait
+  priority: 3
+  first_lila: "P01 Адвайта обретает Мадана-мохана; Божество уходит к Чаубе"
+  social: householder-brahmin
+  variants:
+    - key: chaube
+      age: 34
+      when: "брахман-чаубе Матхуры, которому Мадана-мохан велел отдать Себя (P01)"
+      face: {shape: broad, skin: 3, build: "burly, wrestler's shoulders and neck", hair: "shaven head with a long shikha, a big black moustache"}
+      look_en: "strong, simple Mathura Chaube brahmin, broad face with a thick neck, heavy brows, small affectionate eyes, a big laugh, loving the Deity like his own child"
+      dress_en: "a white dhoti tied high in the Braj manner and a yellow cotton shawl tied around the waist, bare chest"
+      marks_en: "sacred thread, white Vaishnava tilak with a small red dot, tulasi beads, a silver bangle"
+      props_en: "a small brass bell for worship held at the side"
+      palette: ["#f2eee2 white", "#e3c143 yellow shawl", "#b58a3c brass"]
+      expression_en: "fatherly tenderness and pride"
+  avoid_en: "not Bengali dress; the Deity is never called a statue"
+  sources: ["«Према-виласа» 24.112–165 (pvl-0211, pvl-0246)"]
+  notes_ru: "По «Према-виласе» Мадана-мохан во сне велел Адвайте отдать Себя брахману-чаубе Матхуры, «любящему Его как сына». Чаубе Матхуры славились силой — отсюда стать борца. Облик условный; только портрет."
