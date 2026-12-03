@@ -70,14 +70,14 @@ def desc(c, v):
                                  f"skin tone {fc['skin']} of 6 (1 light wheat, 6 dark brown)" if isinstance(fc.get('skin'), int) else
                                  (f"{fc['skin']} complexion" if fc.get('skin') else ''),
                                  f"{fc['build']} build" if fc.get('build') else '', fc.get('hair', '')] if x)
-    age = v.get('age'); age = f'about {age} years old' if isinstance(age, int) else (age or '')
+    age = v.get('age'); age = (f'about {age} year old' if age == 1 else f'about {age} years old') if isinstance(age, int) else (age or '')
     parts = [f"{c['name']['en']}" + (f' ({v["key"]})' if len(c['variants']) > 1 else '') + (f', {age}' if age else '') + '.',
              v.get('look_en', ''), face and f'Face and body: {face}.', v.get('dress_en') and f"Clothing: {v['dress_en']}",
              v.get('marks_en') and f"Marks and ornaments: {v['marks_en']}", v.get('props_en') and f"Props: {v['props_en']}",
              v.get('expression_en') and f"Expression: {v['expression_en']}",
              v.get('palette') and 'Colours: ' + '; '.join(str(p) for p in v['palette']) + '.',
              c.get('avoid_en') and f"Avoid: {c['avoid_en']}"]
-    return ' '.join(p.strip() for p in parts if p and p.strip())
+    return ' '.join(p if p.endswith(('.', '!', '?')) else p + '.' for p in (x.strip() for x in parts if x and x.strip()))
 
 
 def prompts(c, v):
