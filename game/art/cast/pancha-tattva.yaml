@@ -126,5 +126,53 @@
       expression_en: "fierce and loving at once — knitted brows, a roaring call to Krishna, eyes wet with longing; or a deep fatherly smile"
       pose_en: "upright and broad, chin slightly raised; in dance He touches His beard with one hand"
   avoid_en: "no crown, no extra arms, no matted dreadlocks, no ash or trident (not a Shaiva yogi), no stitched garments or shoes; not frail, not comic"
-  sources: ["Адвайта-пракаша 1.10 (тело цвета чистого золота)", "Адвайта-пракаша 2.69–103 (шнур, учёба в Шантипуре)", "Адвайта-пракаша 4–5 (паломничество, Мадхавендра Пури, Мадана-Мохан)", "Адвайта-пракаша 8.5–6, 8.33–35 (затмевает золото, руки до колен, ладони-лотосы, пальцы-бутоны чампаки; белые одежды)", "ЧБ Мадхья 16.99 (касается бороды, рычит, хмурит брови в танце)", "ЧЧ Ади 3.108 (громко зовёт Кришну)", "ЧЧ Ади 3 (туласи и вода Ганги)", "parshadas/Advaita-Acharya (явление 1434 г., в 1486 г. — 52 года)"]
-  notes_ru: "«Адвайта-пракаша» описывает тело Адвайты золотым, затмевающим лучшее золото, с руками до колен, ладонями-лотосами и пальцами — бутонами чампаки; чтобы не спутать с Гаурой, взят светлый пшенично-золотой тон. Борода — по ЧБ Мадхья 16.99 (в танце «касался бороды»); у старшего — седая, у юного — короткая чёрная (условно). Туласи и вода Ганги — Его знаменитое поклонение, которым Он призвал Господа. Шелковый уттарья — по «Адвайта-пракаше» 8.35 (белые шелка), в будни Он мог носить и хлопок."
+  sources: ["Адвайта-пракаша 1.10 (тело цвета чистого золота)", "Адвайта-пракаша 2.69–103 (шнур, учёба в Шантипуре)", "Адвайта-пракаша 4–5 (паломничество, Мадхавендра Пури, Мадана-Мохан)", "Адвайта-пракаша 8.5–6, 8.33–35 (затмевает золото, руки до колен, ладони-лотосы, пальцы-бутоны чампаки; белые одежды)", "ЧБ Мадхья 16.99 (касается бороды, рычит, хмурит брови в танце)", "ЧЧ Ади 3.104–108 (туласи-манджари и вода Ганги, громкий зов)", "parshadas/Advaita-Acharya (явление 1434 г., в 1486 г. — 52 года)"]
+  notes_ru: "«Адвайта-пракаша» описывает тело Адвайты золотым, затмевающим лучшее золото, с руками до колен, ладонями-лотосами и пальцами — бутонами чампаки; чтобы не спутать с Гаурой, взят светлый пшенично-золотой тон. Борода — по ЧБ Мадхья 16.99 (в танце «касался бороды»); у старшего — седая, у юного — короткая чёрная (условно). Туласи и вода Ганги — Его знаменитое поклонение, которым Он призвал Господа. Шёлковый уттарья — по «Адвайта-пракаше» 8.35 (белые шелка), в будни Он мог носить и хлопок."
+
+- id: gadadhara-pandita
+  lila_db: "@gadadhara-pandita"
+  name: {ru: "Гададхара Пандит", en: "Gadadhara Pandita"}
+  group: pancha-tattva
+  render: 3d
+  priority: 2
+  first_lila: "P05 Нимай побеждает в споре Мукунду и Гададхару (о признаках мукти)"
+  social: brahmachari
+  variants:
+    - key: youth
+      age: 17
+      when: "юный друг и соученик Нимая в Навадвипе (P04–P06): споры в школе, учёба у Ишвары Пури по «Кришна-лиламрите», с Господом у Адвайты; затем первые слёзы премы, киртан"
+      face: {shape: heart, skin: "fair golden", build: "slender, graceful, of medium height", hair: "soft straight black hair to the nape, tied back in a small knot at the back of the head (a student's shikha knot), a smooth beardless face"}
+      look_en: "A gentle, delicate young Bengali brahmin of about seventeen with a fair golden complexion (softer and paler than Gaura's molten gold), a heart-shaped face with a small chin, large tender almond eyes often wet with tears, fine arched brows, a small mouth; slender and graceful but manly. Serious, shy and reserved, deeply devoted."
+      dress_en: "Plain white handloom cotton dhoti without any border, tucked to the calves; a plain white cotton uttariya over both shoulders, wrapped around the chest and tucked at the waist — the simple, austere dress of a lifelong brahmachari."
+      marks_en: "White sacred thread, fine white clay Vaishnava tilak (two vertical lines), a single strand of tulasi beads."
+      props_en: "A few palm-leaf manuscript pages (Ishvara Puri's 'Krishna-lilamrita') held against the side with one hand; sometimes a small bundle of betel leaves for the Lord."
+      palette: ["#ecc98f fair golden skin", "#f7f4ec plain white cotton", "#b59a63 palm-leaf pages", "#151210 black hair"]
+      expression_en: "shy, soft, inward; eyes brimming with tears, a faint embarrassed smile when Nimai teases him"
+      pose_en: "stands modestly, shoulders slightly drawn in, head a little lowered"
+  avoid_en: "no saffron cloth (he is not yet a sannyasi), no coloured border, no ornaments, no beard; not effeminate, not sensual"
+  sources: ["parshadas/Gadadhara-Pandita (явление 1486 г.; с 12 лет в Навадвипе; брахмачари всю жизнь; серьёзен и сдержан)", "ЧБ Ади 11.100 (Ишвара Пури учит его «Кришна-лиламрите»)", "ЧБ Мадхья 2.126–142 (с Господом у Адвайты, «прикусил язык»)", "ЧБ Мадхья 2.202–207 (приносит бетель, утешает Господа)", "ГГД 153 (Гададхара Пандит — облик Шри Радхики)"]
+  notes_ru: "Жития не описывают его облик; черты условные, но в согласии с природой: Гададхара — облик Шри Радхики (ГГД), с детства отрешён, сдержан и слезлив, брахмачари всю жизнь — отсюда простое белое без каймы и без украшений. Кожа светло-золотистая, но не «расплавленное золото» Гауры. Ровесник Господа (или моложе на год), так что в P04–P06 ему 14–20 лет; взят 17. Позже (в Пури) он принял обет отречения — тот облик в первую волну не входит."
+
+- id: srivasa
+  lila_db: "@srivasa"
+  name: {ru: "Шриваса Тхакур (Шринивас Пандит)", en: "Srivasa Thakura (Srinivasa Pandita)"}
+  group: pancha-tattva
+  render: 3d
+  priority: 1
+  first_lila: "P01 Шриваса с братьями и вайшнавы собираются у Адвайты; насмешки мирян"
+  social: householder-brahmin
+  variants:
+    - key: householder
+      age: 40
+      when: "домохозяин-брахман в Навадвипе, у Ганги, рядом с домом Мишры (P01–P03): ночной киртан с братьями, насмешки соседей, ликование при явлении Господа, благословляет мальчика Нимая"
+      face: {shape: long, skin: 4, build: "lean and wiry, of medium height, long-limbed", hair: "close-cropped black hair on a shaven crown with a black shikha; a short neat black beard with a few grey threads, a thin moustache"}
+      look_en: "A warm, lively Bengali brahmin householder of about forty with a medium-brown complexion, a long face with high cheekbones, a straight nose, a short neat black beard touched with grey, kind bright eyes with laughter lines, an open-hearted grin. Ardent, cheerful and fearless in kirtan."
+      dress_en: "Off-white handloom cotton dhoti with a broad indigo-blue border, tucked to the calves; an unbleached cotton uttariya with a thin indigo border over the left shoulder, wrapped around the chest and tucked at the waist for kirtan."
+      marks_en: "White sacred thread, white clay Vaishnava tilak (two vertical lines), a tulasi bead necklace, a little sandal paste on the arms."
+      props_en: "A pair of small brass hand cymbals (kartals) joined by a cord, held in one hand at the side."
+      palette: ["#a46e45 medium-brown skin", "#efe8d8 off-white cotton", "#2e4f86 indigo border", "#c9a24a brass kartals"]
+      expression_en: "joyful, laughing aloud, eyes shining; in kirtan tears and an open-mouthed song"
+      pose_en: ""
+  avoid_en: "no saffron cloth, no long grey beard, no ornaments of gold, no stitched garments or shoes; not comic"
+  sources: ["parshadas/Srivasa (братья из Шрихатты, дом у Ганги рядом с Мишрой, жена Малини, ночной киртан до явления)", "ЧЧ Ади 10.11 (четыре брата служили Господу)", "ЧЧ Ади 13.52–55 (послан прежде Господа)", "ЧБ Ади 12.247–248 (громко смеётся и благословляет Нимая)", "ЧБ Мадхья 18.50–51 (в спектакле играл Нараду с приклеенной белой бородой)", "ГГД (Шриваса — Нарада)"]
+  notes_ru: "Внешность в житиях не описана — облик условный. Год рождения не известен; он старший современник Мишры и Адвайты, в 1486 г. взят ~40 лет. Короткая чёрная борода отличает его от бритого Мишры и седобородого брахмана-паломника, тёмная кожа и синяя кайма — от Адвайты и Гададхары. Караталы — знак его дома, где шёл киртан ещё до явления Господа. Для киртанов Навадвипы (P07–P08, ему тогда за шестьдесят) позже понадобится второй, пожилой облик."

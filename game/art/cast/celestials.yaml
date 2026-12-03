@@ -464,3 +464,99 @@
   avoid_en: "no nudity, no adult features or beards, no cherub wings, not ordinary village boys"
   sources: ["Лочан ЧМ Сутра 288–318 (lcm-0017)", "Лочан ЧМ Ади, «Джанма-лила» 31–46 (lcm-0034)", "«Према-виласа» 24.290–320 (pvl-0257)", "«Адвайта-пракаша» 7 (apr-0022)"]
   notes_ru: "Каноническая иконография: четыре мальчика-мудреца, вечно пятилетние; в Пуранах они нагие, у нас — в лубяной набедренной повязке. Одна карточка, четыре лица. У Лочана Брахма рассказывает об их сомнении и ответе Хамсы; в лоне Шачи Господа славят «Брахма, Шива, Санака и другие»."
+
+- id: uddhava
+  lila_db: "@uddhava"
+  name: {ru: "Уддхава", en: "Uddhava"}
+  group: celestial
+  render: 3d
+  priority: 3
+  first_lila: "P00 Нарада и Уддхава в Наймишаранье"
+  social: sage
+  variants:
+    - key: friend-of-krishna
+      age: "looks about 30"
+      when: "Наймишаранья: беседа с Нарадой об остатках трапезы Господа (P00)"
+      face: {shape: oval, skin: 6, build: "tall, long-armed, graceful", hair: "black wavy hair to the shoulders, tied back with a strip of yellow silk, clean-shaven"}
+      look_en: "Krishna's dearest friend and counsellor, who so resembled his Lord that the gopis mistook him for Krishna: a dark, handsome oval face with long lotus-petal eyes, a gentle earnest mouth and the bearing of a learned noble devotee"
+      dress_en: "a dhoti and upper cloth of yellow silk that were once Krishna's own, worn with reverence; a simple cotton sash"
+      marks_en: "white Vaishnava tilak, tulasi neck beads, a faded garland of forest flowers (Krishna's prasada garland), small gold earrings, no crown"
+      props_en: "a bundle of palm-leaf manuscripts tied with cord held at the left side"
+      palette: ["#4a2f22 dark skin", "#e1b52e yellow silk", "#7a9a4a faded garland"]
+      expression_en: "tender, remembering Krishna, eyes moist, speaking with quiet conviction"
+      pose_en: "standing, manuscripts at the left side, right hand open"
+  avoid_en: "no flute, no peacock feather, no blue skin (he is not Krishna), no crown, no armour"
+  sources: ["Лочан ЧМ Сутра 117–190 (lcm-0010, lcm-0011)", "Бхаг. 10.46–47 (Уддхава в жёлтых одеждах и гирлянде Кришны)"]
+  notes_ru: "По «Бхагавате», Уддхава смугл, лотосоок, в жёлтых одеждах и гирлянде Кришны — гопи приняли его за Кришну; чтобы не спутать с Господом, кожа — человечески тёмная (6), без флейты и пера. У Лочана Нарада слышит от него об остатках трапезы Господа — завязка истории о махапрасаде."
+
+- id: vyasa
+  lila_db: "@vyasa"
+  name: {ru: "Вьясадева", en: "Vyasadeva"}
+  group: celestial
+  render: 3d
+  priority: 3
+  first_lila: "P00 Рассказ Брахмы: Хамса, четыре шлоки и происхождение «Бхагаваты»"
+  social: sage
+  variants:
+    - key: compiler
+      age: "ageless, looks about 70"
+      when: "составитель Вед и «Бхагаваты» (рассказ Брахмы, P00); Бадарикашрама в паломничестве Адвайты (P01)"
+      face: {shape: long, skin: 6, build: "tall, gaunt, sinewy", hair: "great coils of tawny-brown matted locks (jata) piled on the head and falling to the back, a long tawny-grey beard to the chest"}
+      look_en: "the dark-skinned island-born sage who divided the Vedas and wrote the Bhagavata: a long, deeply lined, majestic face, a high forehead, hooded luminous eyes full of compassion"
+      dress_en: "a lower cloth of tree bark (valkala) and a black antelope skin across the shoulder"
+      marks_en: "white Vaishnava tilak, rudraksha and tulasi bead strands, sacred thread"
+      props_en: "a bundle of palm-leaf manuscripts and a stylus in the left hand, a tall wooden staff in the right"
+      palette: ["#3d2a1f dark skin", "#a0723c tawny jata", "#7a5a3a bark", "#2a2622 antelope skin"]
+      expression_en: "profound, compassionate, after the long meditation that revealed the Bhagavata"
+      pose_en: "standing upright, staff in the right hand at the side, manuscripts at the left"
+  avoid_en: "no wizard robe, no European grey-wizard look, no hat"
+  sources: ["Лочан ЧМ Сутра 288–318 (lcm-0017)", "«Адвайта-пракаша» 4.77–88 (apr-0013)", "Бхаг. 1.4–7 (Кришна Двайпаяна)"]
+  notes_ru: "Кришна Двайпаяна — «тёмный, рождённый на острове»; в Пуранах — с рыжеватыми джатами и бородой, в лубе и шкуре антилопы. Лицо разведено с Пиппаладой (светлее, бело-седой) и Гаргой (домохозяин в белом)."
+
+- id: pippalada
+  lila_db: "@pippalada"
+  name: {ru: "Пиппалада", en: "Pippalada Rishi"}
+  group: celestial
+  render: 3d
+  priority: 3
+  first_lila: "P00 Брахма открывает Пиппаладе тайну явления Гауры и маха-мантру"
+  social: sage
+  variants:
+    - key: rishi
+      age: "looks about 65"
+      when: "вопрошает Брахму о Кали-юге и слышит о Гауре и маха-мантре («Чайтанья-упанишад», P00)"
+      face: {shape: diamond, skin: 3, build: "lean, wiry, of medium height", hair: "snow-white hair in a small knot on the crown, a forked white beard of medium length"}
+      look_en: "the Atharva-vedic sage named after the pippala fig tree: a diamond-shaped weathered face with prominent cheekbones, a narrow chin under the white beard, bright inquisitive eyes"
+      dress_en: "a plain undyed cotton lower cloth and an off-white upper cloth knotted at the shoulder, both much washed"
+      marks_en: "three horizontal lines of white ash and a small dot on the forehead, rudraksha strand, sacred thread"
+      props_en: "a staff cut from a pippala branch with a few heart-shaped leaves still on it, a coconut-shell water pot"
+      palette: ["#c99c6e wheat skin", "#e9e1cf undyed cotton", "#6e8a3a pippala leaves"]
+      expression_en: "inquiring, earnest, then overjoyed at the answer"
+      pose_en: "standing, staff in the right hand, pot hanging from the left"
+  avoid_en: "no wizard look, no long robe, no tawny matted locks (that is Vyasa)"
+  sources: ["«Чайтанья-упанишад» 1–19 (cup-0001, cup-0002)"]
+  notes_ru: "Риши «Прашна-упанишад»; в «Чайтанья-упанишад» он ученик, вопрошающий Брахму. Черт внешности текст не даёт — условно: подвижник-ведант в некрашеном хлопке, посох из ветви пиппалы как знак имени. Тилак — пепельный (ведийский риши, не вайшнавская община)."
+
+- id: garga-muni
+  lila_db: "@garga-muni"
+  name: {ru: "Гарга Муни", en: "Garga Muni"}
+  group: celestial
+  render: 3d
+  priority: 3
+  first_lila: "P00 Рассказ Брахмы о юга-аватарах (слова Гарги о трёх цветах Господа)"
+  social: householder-brahmin
+  variants:
+    - key: astrologer
+      age: "looks about 60"
+      when: "жрец Ядавов, нарёкший имя Кришне; его стих о трёх цветах Господа — основа пророчества о Гауре (P00)"
+      face: {shape: square, skin: 2, build: "stout, broad-shouldered, solid", hair: "white hair with a thick shikha at the back, a neat rounded white beard and moustache"}
+      look_en: "the kindly family priest and astrologer of the Yadus: a square, ruddy, good-humoured face with bushy white brows, keen narrowed eyes used to reading the stars, a broad nose"
+      dress_en: "a white cotton dhoti with a narrow saffron border and a white uttariya over both shoulders"
+      marks_en: "white Vaishnava tilak, tulasi beads, sacred thread"
+      props_en: "a palm-leaf horoscope scroll in the right hand and a small wooden board with chalk diagrams of the planets under the left arm"
+      palette: ["#d8b58f light wheat", "#f1ece2 white cotton", "#d9822b saffron border", "#6a4a2a wooden board"]
+      expression_en: "benign and knowing, smiling at a secret he will not fully tell"
+      pose_en: "standing, scroll held at the right side, board under the left arm"
+  avoid_en: "no wizard hat, no telescope or instruments of later ages"
+  sources: ["Лочан ЧМ Сутра 319–349 (стих Гарги, Бхаг. 10.8.13)", "ЧЧ Ади 3.36–40", "Гаура-ганоддеша-дипика (Гарга — Ниламбара Чакраварти)"]
+  notes_ru: "Гарга нарёк имя Кришне и сказал о трёх цветах Господа (белый, красный, жёлтый) — гаудии видят в «жёлтом» Гауру. Ранних лил в базе нет, карточка по заданию. По «Гаура-ганоддеша-дипике», Гарга — Ниламбара Чакраварти, дед Господа: черты нарочно не совпадают с Ниламбарой (family) — здесь ведический жрец Двапара-юги."
