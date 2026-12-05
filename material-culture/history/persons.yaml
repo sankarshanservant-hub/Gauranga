@@ -612,7 +612,7 @@
     en: "In Husain Shahi Bengal the title 'khan' was given to Hindus as well — landholders, officials, revenue farmers. By the CB, Buddhimanta Khan took on all the expenses of the Lord's second wedding (to Vishnupriya) and arranged it with royal splendour, sending a palanquin; the CC counts him the thirty-sixth branch of the Chaitanya tree. He represents the prosperous upper stratum of Navadvipa connected with the sultan's service."
   sources: ["ЧБ Ади 15.69–71, 15.137", "ЧЧ Ади 10.74", "Bhaduri, Social Formation in Medieval Bengal (2001) (титулы «хан» у индусской знати; через socform-facts)"]
   same_as: "@buddhimanta-khan"
-  events: []
+  events: [hv-1500-hindu-officials-court]
 
 - id: hp-ramachandra-khan-chhatrabhoga-hist
   ru: "Рамачандра Хан — правитель Чхатрабхоги"
@@ -772,7 +772,7 @@
   summary:
     ru: "Поэт из Канакпура близ Джханкада, почитатель богини Сарала; по преданию — простой земледелец. При Капилендре сложил на ория «Махабхарату», «Виланка-Рамаяну» и «Чанди-пурану», положив начало орийской литературе. Его «Махабхарата» вольно пересказывает эпос, вплетая в него жизнь Ориссы своего века."
     en: "A poet from Kanakpur near Jhankad, devotee of the goddess Sarala; by tradition a simple farmer. Under Kapilendra he composed in Oriya the Mahabharata, the Vilanka-Ramayana and the Chandi-purana, beginning Oriya literature. His Mahabharata retells the epic freely, weaving in the Orissan life of his age."
-  sources: ["research/primary-sources.md, P30"]
+  sources: ["material-culture/research/primary-sources.md, P30"]
   events: [hv-1450-sarala-mahabharata]
 
 - id: hp-chakrapratapa
@@ -1099,3 +1099,39 @@
     en: "Captain of the Coromandel pearl fisheries; on Nuno da Cunha's commission he came to Saptagrama, drove away ships from Cambay and through envoys (his nephew Diogo de Spindola and Duarte Dias) demanded the captives from the sultan. Mahmud Shah returned twenty-two men and sought alliance with the Portuguese."
   sources: ["Campos, History of the Portuguese in Bengal (1919), p. 36–38"]
   events: [hv-1535-teliagarhi-portuguese]
+
+# ── Этап 2: учёные и поэты эпохи (исторические справки) ──
+- id: hp-maladhar-basu
+  ru: "Малладхар Басу (Гунараджа-хан)"
+  en: "Maladhar Basu (Gunaraja Khan)"
+  life: "XV в.; поэма — 1473–1480"
+  role: {ru: "поэт из Кулинаграмы, автор «Шри Кришна-виджаи»", en: "poet of Kulinagrama, author of the Shri Krishna-vijaya"}
+  summary:
+    ru: "Историческая справка (о нём в житиях — в базе лил). Каястха из Кулинаграмы, получивший от султана Гауды титул «Гунараджа-хан». В 1473–1480 гг. переложил по-бенгальски Десятую и Одиннадцатую песни «Бхагаваты» — первый бенгальский пересказ «Бхагаваты». Махапрабху хвалил его книгу и род Басу из Кулинаграмы."
+    en: "Historical note (as in the hagiographies — in the lila database). A kayastha of Kulinagrama who received from the sultan of Gauda the title 'Gunaraja Khan'. In 1473–1480 he rendered in Bengali the Tenth and Eleventh Cantos of the Bhagavata — the first Bengali retelling of the Bhagavata. Mahaprabhu praised his book and the Basu family of Kulinagrama."
+  sources: ["material-culture/research/primary-sources.md, P21", "Stewart, History of Bengal (1813), p. 101–102"]
+  same_as: "@gunaraja-khan"
+  events: [hv-1474-yusuf-shah, hv-1500-hindu-officials-court]
+
+- id: hp-raghunatha-shiromani-hist
+  ru: "Рагхунатха Широмани"
+  en: "Raghunatha Shiromani"
+  life: "кон. XV – XVI в."
+  role: {ru: "логик Навадвипы, автор «Дидхити»", en: "logician of Navadvipa, author of the Didhiti"}
+  summary:
+    ru: "Историческая справка. По преданию, ученик Васудевы Сарвабхаумы; его «Дидхити» — комментарий к «Таттва-чинтамани» Гангеши — сделал Навадвипу главной школой навья-ньяи и затмил Митхилу. Поздние предания связывают его юность с Нимаем Пандитом."
+    en: "Historical note. By tradition a pupil of Vasudeva Sarvabhauma; his Didhiti, a commentary on Gangesha's Tattva-chintamani, made Navadvipa the chief school of navya-nyaya and eclipsed Mithila. Later legends link his youth with Nimai Pandita."
+  sources: ["D. C. Sen, Chaitanya and His Age (1922), p. 100", "«Шри Гаура-паршада…» (Майяпур, 2019), с. 1018"]
+  same_as: "@raghunatha-shiromani"
+  events: [hv-1505-navya-nyaya-didhiti, hv-1555-raghunandana-tattva]
+
+- id: hp-raghunandana-smarta
+  ru: "Рагхунандана Бхаттачарья (смарта)"
+  en: "Raghunandana Bhattacharya (the smarta)"
+  life: "XVI в."
+  role: {ru: "законовед Навадвипы, автор «Двадцати восьми таттв»", en: "jurist of Navadvipa, author of the Twenty-eight Tattvas"}
+  summary:
+    ru: "Навадвипский смарта, сведший в «Аштавимшати-таттву» правила календаря, чистоты, брака, шраддхи и наследства; его свод стал законом бенгальских индусов на века. Не путать с Рагхунанданой Тхакуром из Шрикханды. Предание о его учёбе у Сарвабхаумы вместе с Чайтаньей житиями не подтверждается."
+    en: "A smarta of Navadvipa who gathered into the Ashtavimshati-tattva the rules of the calendar, purity, marriage, shraddha and inheritance; his code became the law of Bengali Hindus for centuries. Not to be confused with Raghunandana Thakura of Shrikhanda. The tradition of his studying under Sarvabhauma together with Chaitanya is not confirmed by the hagiographies."
+  sources: ["D. C. Sen, History of Bengali Language and Literature (1911), p. 74–75", "material-culture/research/smriti-facts.md"]
+  events: [hv-1555-raghunandana-tattva]

@@ -422,13 +422,13 @@
   date: {year: 1500, precision: range, to: 1514}
   title: {ru: "Индусы при дворе Хусейн-шаха: Рупа, Санатана и другие", en: "Hindus at Husain Shah's court: Rupa, Sanatana and others"}
   text:
-    ru: "Султан опирается на местных людей. Визирь — каястх Гопинатх Басу по прозвищу Пурандар-хан; начальник телохранителей — Кешава Чхатри; глава монетного двора — Ануп; личный лекарь — Мукунда Дас из Шрикханды. Братья-брахманы, будущие Рупа и Санатана, служат под персидскими титулами — Дабир-и-хас (личный секретарь) и Сакар-маллик — и живут в Рамакели у столицы, где ещё видны их пруды «Рупа-сагар» и «Санатана-сагар». Однажды лекарь Мукунда, беседуя с султаном на высоком помосте, увидел над царём опахало из павлиньих перьев и, вспомнив Кришну, упал без чувств; султан сам привёл его в себя и понял, что перед ним святая душа."
-    en: "The sultan leans on local men. The vizier is the Kayastha Gopinath Basu, called Purandar Khan; the captain of the bodyguard is Keshava Chhatri; the master of the mint is Anup; the personal physician is Mukunda Dasa of Shrikhanda. Two brahmana brothers, the future Rupa and Sanatana, serve under Persian titles — Dabir-i-khas (private secretary) and Sakar Mallik — and live at Ramakeli near the capital, where their ponds Rupa-sagar and Sanatana-sagar can still be seen. Once the physician Mukunda, talking with the sultan on a high dais, saw a peacock-feather fan held over the king, remembered Krishna and fell senseless; the sultan himself brought him round and understood that this was a saintly soul."
+    ru: "Султан опирается на местных людей. Визирь — каястх Гопинатх Басу по прозвищу Пурандар-хан; начальник телохранителей — Кешава Чхатри; глава монетного двора — Ануп; личный лекарь — Мукунда Дас из Шрикханды. Братья-брахманы, будущие Рупа и Санатана, служат под персидскими титулами — Дабир-и-хас (личный секретарь) и Сакар-маллик — и живут в Рамакели у столицы, где ещё видны их пруды «Рупа-сагар» и «Санатана-сагар». Однажды лекарь Мукунда, беседуя с султаном на высоком помосте, увидел над царём опахало из павлиньих перьев и, вспомнив Кришну, упал без чувств; султан сам привёл его в себя и понял, что перед ним святая душа. Титул «хан» султаны жаловали и индусской знати вне двора: Гунараджа-хан (Малладхар Басу) в Кулинаграме, Буддхиманта-хан в Навадвипе, оплативший свадьбу Господа с Вишнуприей."
+    en: "The sultan leans on local men. The vizier is the Kayastha Gopinath Basu, called Purandar Khan; the captain of the bodyguard is Keshava Chhatri; the master of the mint is Anup; the personal physician is Mukunda Dasa of Shrikhanda. Two brahmana brothers, the future Rupa and Sanatana, serve under Persian titles — Dabir-i-khas (private secretary) and Sakar Mallik — and live at Ramakeli near the capital, where their ponds Rupa-sagar and Sanatana-sagar can still be seen. Once the physician Mukunda, talking with the sultan on a high dais, saw a peacock-feather fan held over the king, remembered Krishna and fell senseless; the sultan himself brought him round and understood that this was a saintly soul. The sultans gave the title 'khan' to Hindu notables outside the court too: Gunaraja Khan (Maladhar Basu) at Kulinagrama, and Buddhimanta Khan at Navadvipa, who paid for the Lord's wedding to Vishnupriya."
   kind: political
   region: bengal
-  persons: [hp-husain-shah, "@gauda-sultan", "@rupa-gosvami", "@sanatana-gosvami", "@keshava-vasu", "@mukunda-dasa", hp-gopinath-basu, hp-anup-mint, hp-gaur-mallik]
+  persons: [hp-husain-shah, "@gauda-sultan", "@rupa-gosvami", "@sanatana-gosvami", "@keshava-vasu", "@mukunda-dasa", hp-gopinath-basu, hp-anup-mint, hp-gaur-mallik, "@gunaraja-khan", "@buddhimanta-khan"]
   places: ["#gauda", "#ramakeli"]
-  sources: ["Sarkar (ed.), History of Bengal II (1948), p. 151–152 (через scholarship-facts № 96)", "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 34", "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 3–4 (через scholarship-facts № 115, 121)"]
+  sources: ["Sarkar (ed.), History of Bengal II (1948), p. 151–152 (через scholarship-facts № 96)", "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 34", "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 3–4 (через scholarship-facts № 115, 121)", "Bhaduri, Social Formation in Medieval Bengal (2001) (титулы «хан» у индусской знати; через socform-facts)", "ЧБ Ади 15 (свадьба; Буддхиманта-хан)"]
   hagiography: ["ЧЧ Мадхья 1.175–181", "ЧЧ Мадхья 15.121–127", "ЧЧ Мадхья 19.18–30"]
   lila_events: [ev-ramakeli-rupa-sanatana]
   items: [mc-ramakeli, mc-sultan-gauda, mc-mint-treasury]
@@ -1470,7 +1470,7 @@
     en: "By tradition Vasudeva Sarvabhauma learned by heart the books of the Mithila logicians, who would not let outsiders copy them, and opened his school of the 'new logic' in Navadvipa. From then on students came here, not to Mithila, to learn logic. His famous successor Raghunatha Shiromani writes the Didhiti around the start of the sixteenth century — the commentary that made Navadvipa the capital of navya-nyaya. This is the learned world in which young Nimai defeated every pandit in debate, and which He then left for the Holy Name."
   kind: cultural
   region: bengal
-  persons: ["@sarvabhauma"]
+  persons: ["@sarvabhauma", "@raghunatha-shiromani", "@pakshadhara-mishra"]
   places: ["#navadvipa"]
   sources: ["«Шри Гаура-паршада о Гаудия-ачарьяганера чаритавали» (Майяпур, 2019), с. 1018", "B. B. Tirtha, Sri Chaitanya: His Life and Associates (2001), p. 112", "D. C. Sen, Chaitanya and His Age (1922), p. 100", "статья material-culture/articles/smarta-vaishnava.ru.md, сн. 8–9"]
   hagiography: ["ЧБ Ади 2.60–72 (Навадвипа — город учёных)", "ЧЧ Мадхья 6.52–54"]
@@ -1506,7 +1506,7 @@
     en: "The Navadvipa smarta Raghunandana Bhattacharya gathers into the 'Twenty-eight Tattvas' the rules of the calendar, purity and impurity, marriage, shraddha, penance and inheritance. For centuries the code becomes the law of Bengali Hindus; later British courts translate its section on inheritance. A tradition recorded by Colebrooke in 1810 has Raghunandana studying under Sarvabhauma together with Raghunatha Shiromani and Chaitanya; the hagiographies do not confirm it."
   kind: religious
   region: bengal
-  persons: []
+  persons: [hp-raghunandana-smarta, "@sarvabhauma", "@raghunatha-shiromani"]
   places: ["#navadvipa"]
   sources: ["D. C. Sen, History of Bengali Language and Literature (1911), p. 74–75", "The Dayatattwa of Raghunandana, 2nd ed. (1904), p. i–ii (Colebrooke 1810)", "material-culture/research/smriti-facts.md"]
   hagiography: ["ЧБ Ади 8.26–28 (Нимай учился у Гангадаса)"]
@@ -1950,7 +1950,7 @@
   region: orissa
   persons: [hp-sarala-dasa, "@kapilendra"]
   places: ["#jhankad"]
-  sources: ["research/primary-sources.md, P30 (Сарала Дас, сер. XV в., при Капилендре; изд. 1898–1923)"]
+  sources: ["material-culture/research/primary-sources.md, P30 (Сарала Дас, сер. XV в., при Капилендре; изд. 1898–1923)"]
   hagiography: []
   lila_events: [ev-jhankad-sarala-rasa]
   items: []
@@ -2379,3 +2379,127 @@
   items: []
   period: P14
   evidence: later-chronicle
+
+# ═════════════ Этап 2: вайшнавские книги, датированные колофонами ═════════════
+- id: hv-1532-vidagdha-madhava
+  date: {year: 1532, precision: year}
+  title: {ru: "Рупа Госвами завершает «Видагдха-мадхаву» в Гокуле", en: "Rupa Gosvami completes the Vidagdha-madhava at Gokula"}
+  text:
+    ru: "В заключительных стихах драмы о Враджа-лиле Кришны Рупа Госвами называет место и время её окончания: Шри Гокула, по истечении 1589 г. эры Викрамы (1454 г. Шака, 1532/33 г.). Драму, задуманную ещё по пути и прочитанную Махапрабху, Раманандой Раей и Сварупой Дамодарой в Пури, Рупа завершил во Врадже — ещё при явленных играх Господа в Нилачале, незадолго до Его сокрытия."
+    en: "In the closing verses of the drama on Krishna's Vraja-lila Rupa Gosvami names the place and time of its completion: Shri Gokula, after the expiry of Vikrama year 1589 (Shaka 1454, 1532/33). The drama, conceived on the road and heard by Mahaprabhu, Ramananda Raya and Svarupa Damodara at Puri, Rupa completed in Vraja — while the Lord's pastimes in Nilachala were still manifest, shortly before His disappearance."
+  kind: cultural
+  region: north-india
+  persons: ["@rupa-gosvami"]
+  places: ["#gokula"]
+  sources: ["Колофон «Видагдха-мадхавы» по: «Шри Гаура-паршада о Гаудия-ачарьяганера чаритавали» (Майяпур, 2019), с. 365–366 (через parshadas/facts/rupa-gosvami.md, F476–F477)"]
+  hagiography: ["ЧЧ Антья 1 (чтение драмы перед Махапрабху в Пури)"]
+  lila_events: [ev-rupa-puri-dramas]
+  items: []
+  period: P14
+  evidence: epoch-source
+  disputed: {ru: "Самват 1589 соответствует 1532–1533 гг.; «Чаритавали» даёт 1532 г.", en: "Samvat 1589 corresponds to 1532–1533; the Charitavali gives 1532."}
+
+- id: hv-1537-lalita-madhava
+  date: {year: 1537, precision: year}
+  title: {ru: "«Лалита-мадхава» завершена в Бхадраване", en: "The Lalita-madhava completed at Bhadravana"}
+  text:
+    ru: "В предпоследнем стихе второй драмы Рупа Госвами пишет, что завершил её в Бхадраване, поклонившись Хари, в 1459 г. Шака (1537), в месяц шукра (джьештха), в четвёртую титхи, в воскресенье. Это драма о лилах Кришны в Двараке и Матхуре — та вторая половина замысла, которую Махапрабху велел Рупе отделить от враджской."
+    en: "In the penultimate verse of his second drama Rupa Gosvami writes that he completed it at Bhadravana, bowing to Hari, in Shaka 1459 (1537), in the month of Shukra (Jyeshtha), on the fourth tithi, a Sunday. This is the drama of Krishna's pastimes in Dvaraka and Mathura — the second half of the plan which Mahaprabhu told Rupa to separate from the Vraja drama."
+  kind: cultural
+  region: north-india
+  persons: ["@rupa-gosvami"]
+  places: ["#bhadravana"]
+  sources: ["Колофон «Лалита-мадхавы» по: «Шри Гаура-паршада…» (Майяпур, 2019), с. 369 (через parshadas/facts/rupa-gosvami.md, F491)"]
+  hagiography: ["ЧЧ Антья 1 (Господь велит разделить драму на две)"]
+  lila_events: [ev-rupa-puri-dramas]
+  items: []
+  period: P15
+  evidence: epoch-source
+
+- id: hv-1541-bhakti-rasamrita-sindhu
+  date: {year: 1541, precision: year}
+  title: {ru: "«Бхакти-расамрита-синдху» завершена в Гокуле", en: "The Bhakti-rasamrita-sindhu completed at Gokula"}
+  text:
+    ru: "В 1463 г. Шака (1541) Рупа Госвами, живя в Гокуле, завершает «Бхакти-расамрита-синдху» — «Океан нектара расы преданности», учение о садхане, бхаве и пяти основных расах, полученное им от Махапрабху в Праяге. В том же году во Вриндаване составлена и «Хари-бхакти-виласа». Так через восемь лет после сокрытия Господа Его наставления получили во Врадже стройное письменное изложение."
+    en: "In Shaka 1463 (1541) Rupa Gosvami, living at Gokula, completes the Bhakti-rasamrita-sindhu — the 'Ocean of the Nectar of Devotional Rasa', the teaching on sadhana, bhava and the five principal rasas that he received from Mahaprabhu at Prayaga. In the same year the Hari-bhakti-vilasa was compiled in Vrindavana. So eight years after the Lord's disappearance His instructions received an ordered written form in Vraja."
+  kind: cultural
+  region: north-india
+  persons: ["@rupa-gosvami"]
+  places: ["#gokula"]
+  sources: ["Заключительный стих «Бхакти-расамрита-синдху» (хронограмма 1463 г. Шака)", "«Шри Гаура-паршада…» (Майяпур, 2019), с. 373 (через parshadas/facts/rupa-gosvami.md, F510)"]
+  hagiography: ["ЧЧ Мадхья 19 (наставления Рупе в Праяге)"]
+  lila_events: [ev-gosvami-works-vraja]
+  items: []
+  period: P15
+  evidence: epoch-source
+
+- id: hv-1542-karnapura-mahakavya
+  date: {year: 1542, month: 6, precision: circa}
+  title: {ru: "Кави Карнапура завершает «Чайтанья-чарита-махакавью»", en: "Kavi Karnapura completes the Chaitanya-charita-mahakavya"}
+  text:
+    ru: "Колофон поэмы в двадцати песнях (20.49) зашифрован хронограммой: Веды — 4, расы — 6, шрути — 4, луна — 1, то есть 1464 г. Шака (1542), месяц ашадха, понедельник, вторая титхи тёмной половины. Автор, младший сын Шивананды Сены, получивший милость Махапрабху ещё ребёнком, опирался, по его словам, на записи Мурари Гупты. Это одно из первых жизнеописаний Господа, законченное через девять лет после Его сокрытия."
+    en: "The colophon of the twenty-canto poem (20.49) is a chronogram: the Vedas — 4, the rasas — 6, the shrutis — 4, the moon — 1, that is Shaka 1464 (1542), the month of Ashadha, a Monday, the second tithi of the dark fortnight. The author, the youngest son of Shivananda Sena, who received Mahaprabhu's mercy as a child, relied, he says, on the notes of Murari Gupta. It is one of the first lives of the Lord, finished nine years after His disappearance."
+  kind: cultural
+  region: bengal
+  persons: ["@kavi-karnapura"]
+  places: []
+  sources: ["Кави Карнапура, «Чайтанья-чарита-махакавья» 20.49 (колофон; пер. в karnapura-mahakavya/ru/20.md)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P15
+  evidence: epoch-source
+  disputed: {ru: "Часть знатоков (по «Анубхашье» к ЧЧ Ади 10.62) приписывает махакавью старшему брату, Чайтанье Дасу.", en: "Some scholars (per the Anubhashya on CC Adi 10.62) ascribe the mahakavya to the elder brother, Chaitanya Dasa."}
+
+- id: hv-1554-brihad-vaishnava-toshani
+  date: {year: 1554, precision: year}
+  title: {ru: "Санатана завершает «Вайшнава-тошани» на Десятую песнь", en: "Sanatana completes the Vaishnava-toshani on the Tenth Canto"}
+  text:
+    ru: "По стиху «Лагху-тошани», который приводит «Бхакти-ратнакара», Санатана Госвами завершает свой комментарий к Десятой песни «Бхагаваты» в 1476 г. Шака (1554). Он отдаёт труд племяннику Дживе, и тот по его велению сокращает его в «Лагху-тошани» (1504 г. Шака, 1582); отсюда и название первого — «Брихад-вайшнава-тошани». В начале комментария Санатана чтит своих учителей, среди них Сарвабхауму Бхаттачарью."
+    en: "By a verse of the Laghu-toshani quoted in the Bhakti-ratnakara, Sanatana Gosvami completes his commentary on the Tenth Canto of the Bhagavata in Shaka 1476 (1554). He gives the work to his nephew Jiva, who at his bidding abridges it as the Laghu-toshani (Shaka 1504, 1582); hence the name of the first, Brihad-vaishnava-toshani. At the beginning of the commentary Sanatana honours his teachers, among them Sarvabhauma Bhattacharya."
+  kind: cultural
+  region: north-india
+  persons: ["@sanatana-gosvami", "@jiva-gosvami", "@sarvabhauma"]
+  places: ["#vrindavana"]
+  sources: ["«Шри Гаура-паршада…» (Майяпур, 2019), с. 407, 475, 489, 492 (через parshadas/facts/sanatana-gosvami.md, F29, F477)"]
+  hagiography: ["«Бхакти-ратнакара» 1.803"]
+  lila_events: [ev-gosvami-works-vraja]
+  items: []
+  period: P15
+  evidence: later-chronicle
+
+- id: hv-1535-chaitanya-bhagavata
+  date: {year: 1535, precision: circa}
+  title: {ru: "Вриндаван Дас пишет «Чайтанья-бхагавату»", en: "Vrindavana Dasa writes the Chaitanya-bhagavata"}
+  text:
+    ru: "Вскоре после сокрытия Господа ученик Нитьянанды Вриндаван Дас слагает в Бенгалии первую большую бенгальскую поэму о Махапрабху — «Чайтанья-бхагавату» (сперва «Чайтанья-мангалу»). Она рассказывает прежде всего о навадвипских играх и о Нитьянанде; позже Кришнадас Кавираджа назовёт её автора «Вьясой лилы Чайтаньи» и будет дополнять то, о чём тот сказал кратко."
+    en: "Soon after the Lord's disappearance Nityananda's disciple Vrindavana Dasa composes in Bengal the first great Bengali poem on Mahaprabhu — the Chaitanya-bhagavata (first called Chaitanya-mangala). It tells above all of the Navadvipa pastimes and of Nityananda; later Krishnadasa Kaviraja would call its author 'the Vyasa of Chaitanya's lila' and fill in what he had told briefly."
+  kind: cultural
+  region: bengal
+  persons: ["@vrindavana-dasa", "@krishnadasa-kaviraja"]
+  places: []
+  sources: ["parshadas/facts/vrindavana-dasa.md, F25 (T, с. 191 — 1535 г.; ГВА — 1457 г. Шака)"]
+  hagiography: ["ЧЧ Ади 8.34 (Вриндаван Дас — Вьяса лилы Чайтаньи)"]
+  lila_events: []
+  items: []
+  period: P15
+  evidence: scholarship
+  disputed: {ru: "Колофона с годом нет: 1535 г. (1457 Шака) — по поздним справочникам; «Према-виласа» даёт 1495 г. Шака (1573).", en: "There is no dated colophon: 1535 (Shaka 1457) follows later handbooks; the Prema-vilasa gives Shaka 1495 (1573)."}
+
+- id: hv-1572-chaitanya-chandrodaya
+  date: {year: 1572, precision: year}
+  title: {ru: "Кави Карнапура завершает драму «Чайтанья-чандродая»", en: "Kavi Karnapura completes the drama Chaitanya-chandrodaya"}
+  text:
+    ru: "В заключительном стихе десятого акта Кави Карнапура датирует драму хронограммой: Гаура Хари явился в 1407 г. Шака, а книга завершена в 1494 г. Шака (1572). Драма в десяти актах представляет жизнь Господа от санньясы до последних лет в Пури; её пролог помещает первую постановку в Пури при Ратха-ятре «по велению Пратапарудры»."
+    en: "In the closing verse of the tenth act Kavi Karnapura dates the drama by a chronogram: Gaura Hari appeared in Shaka 1407, and the book was completed in Shaka 1494 (1572). The ten-act drama presents the Lord's life from sannyasa to the last years at Puri; its prologue places the first staging in Puri at the Ratha-yatra 'by order of Prataparudra'."
+  kind: cultural
+  region: [bengal, orissa]
+  persons: ["@kavi-karnapura", "@prataparudra"]
+  places: ["#puri"]
+  sources: ["Кави Карнапура, «Чайтанья-чандродая» 10.85 (пер. в chaitanya-chandrodaya/en/10.md, прим. 85)", "parshadas/facts/kavi-karnapura.md, F22, ⚠11"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P15
+  evidence: epoch-source
+  disputed: {ru: "Пратапарудра умер ок. 1540 г.; указание пролога на его повеление расходится с датой колофона (1572) — это рамка драмы, а не хроника.", en: "Prataparudra died c. 1540; the prologue's reference to his order conflicts with the colophon date (1572) — it is the drama's frame, not a chronicle."}
