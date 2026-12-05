@@ -698,3 +698,313 @@
   see: [mc-palm-leaf-notes, mc-bark-paper, mc-manuscript-ink, mc-letters-riddles, mc-pathshala, mc-champaka]
   images: []
   game: {model: "—", where: ["puri"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-snake-proof-mat
+  kind: highlight
+  title: {ru: "Циновка, по которой не проползёт змея", en: "A mat no snake can crawl across"}
+  rubric: home
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Шитал-пати: материал, способ и поговорка о змее — Mukharji (1888, XIX в.); «циновки, похожие на шёлк» — «Айн-и
+      Акбари» (1590-е); названия *шитал-пати* и *лохит-пати* в бенгальской литературе — Тарафдар (1965). Средства от
+      зноя в житиях — ЧЧ Мадхья 4.165, 15.220; Антья 10.83–91; ЧБ Ади 15.126; опахала — см. mc-hand-fan.
+    en: >-
+      The shital-pati: material, technique and the saying about the snake — Mukharji (1888, 19th c.); 'mats like woven
+      silk' — the Ain-i Akbari (1590s); the names shital-pati and lohit-pati in Bengali literature — Tarafdar (1965).
+      Remedies for heat in the hagiographies — CC Madhya 4.165, 15.220; Antya 10.83–91; CB Adi 15.126; fans — see
+      mc-hand-fan.
+  text:
+    ru: >-
+      Самая прохладная постель Бенгалии — *шитал-пати*, «прохладная циновка», сплетённая из тонких глянцевых полосок
+      болотного тростника. Чем глаже она блестит, тем лучше, и говорили, что по хорошей шитал-пати не проползёт и змея:
+      соскользнёт. В зной её стелили поверх постели, и тело не потело; плели такие циновки женщины Восточной Бенгалии, и
+      умение это ценилось при сватовстве. Других «кондиционеров» не было: слуга обмахивал опахалом из пальмового листа
+      или павлиньих перьев, воду пили из пористых глиняных кувшинов, а тело умащали сандаловой пастой, которая холодит
+      кожу, — потому летом сандалом умащают и Божество. Дела переносили на вечер: Вишвамбхару стали наряжать к свадьбе,
+      лишь «когда спала полуденная жара».
+    en: >-
+      The coolest bed in Bengal was the shital-pati, the 'cool mat', woven from thin glossy strips of a marsh reed. The
+      smoother it shone, the better, and people said a snake could not crawl across a good shital-pati — it would slide
+      off. In the heat it was spread over the bed and the body did not sweat; women of East Bengal wove such mats, and
+      the skill counted in a bride's favour. There was no other 'air-conditioning': a servant waved a fan of palm leaf
+      or peacock feathers, water was drunk from porous clay jars, and the body was anointed with sandal paste, which cools
+      the skin — that is why in summer the Deity too is anointed with sandal. Business waited for evening: Vishvambhara
+      was dressed for His wedding only 'when the midday heat had abated'.
+  hagiography: ["ЧЧ Мадхья 4.165", "ЧЧ Мадхья 15.220", "ЧЧ Антья 10.83–91", "ЧБ Ади 15.126", "ЧЧ Мадхья 15.122"]
+  sources: ["Mukharji 1888, с. 311–314", "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122",
+            "Tarafdar, Husain Shahi Bengal (1965), с. 150"]
+  see: [mc-sital-pati, mc-hot-season, mc-hand-fan, mc-sandal-paste, mc-water-jar, mc-pidi-mat, mc-summer-heat,
+        mc-snakes]
+  images: []
+  game: {model: "—", where: ["mishra-house/courtyard"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-winter-without-wool
+  kind: highlight
+  title: {ru: "Зима без шерсти: одеяло из старых сари", en: "Winter without wool: a quilt of old saris"}
+  rubric: home
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Кантха Господа — ЧЧ Антья 19.72; имущество Госвами — ЧЧ Мадхья 19.129, ЧБ Антья 9.261; бхотский плед — ЧЧ Мадхья
+      20.36–92 («три *мудра̄*», металл не назван); зимний холод — ЧБ Антья 5.611–615. Пхуллара и зимний огонь —
+      Мукундарам, по Sen (1911), с. ~302; одеяла лишь у богатых — Taylor (1840, XIX в.).
+    en: >-
+      The Lord's kantha — CC Antya 19.72; the Gosvamis' possessions — CC Madhya 19.129, CB Antya 9.261; the Bhota
+      blanket — CC Madhya 20.36–92 ('three mudras', metal not named); winter cold — CB Antya 5.611–615. Phullara and the
+      winter fire — Mukundaram, after Sen (1911), p. ~302; blankets only for the rich — Taylor (1840, 19th c.).
+  text:
+    ru: >-
+      Зимние месяцы в Бенгалии сырые и зябкие, особенно по утрам над рекой, — а шерсть была роскошью: тёплые пледы
+      везли с гор, из «Бхота». Ничего не пропадало: износившиеся дхоти и сари складывали в несколько слоёв и простёгивали
+      мелкими стежками — получалась *кантха*, лёгкое и тёплое одеяло. Кантхой Махапрабху в Пури укрыл спящего Шанкару,
+      а лоскутное одеяло, кувшин и потёртая накидка составляли всё имущество Госвами во Вриндаване. Когда Санатане
+      подарили бхотский плед ценой в три монеты, Господь только поглядывал на него — и Санатана выменял плед на старую
+      накидку, сушившуюся у Ганги. Бедняки грелись у костерка из соломы и выходили на утреннее солнце, а охотница
+      Пхуллара из поэмы XVI в. жалуется, что огонь из хвороста почти не греет. Купаться в Ганге на рассвете не переставали
+      и зимой.
+    en: >-
+      Bengal's winter months are damp and chilly, especially in the mornings by the river — and wool was a luxury: warm
+      blankets came from the mountains, from 'Bhota'. Nothing was wasted: worn-out dhotis and saris were folded in
+      several layers and quilted with tiny stitches into a kantha, a light, warm quilt. With His kantha Mahaprabhu in
+      Puri covered the sleeping Shankara, and a patched quilt, a water pot and a threadbare wrap were all the Gosvamis
+      owned in Vrindavana. When Sanatana was given a Bhota blanket worth three coins, the Lord merely kept glancing at it
+      — and Sanatana traded it for an old wrap drying by the Ganges. The poor warmed themselves at little straw fires and
+      went out into the morning sun, and the huntress Phullara in a 16th-century poem complains that a fire of twigs
+      gives almost no warmth. Dawn baths in the Ganges did not stop even in winter.
+  hagiography: ["ЧЧ Антья 19.71–73", "ЧЧ Мадхья 19.129", "ЧБ Антья 9.261", "ЧЧ Мадхья 20.36", "ЧЧ Мадхья 20.82–92",
+                "ЧБ Антья 5.611–615"]
+  sources: ["Sen 1911, с. 59, ~302", "Taylor 1840, с. 333–334", "Martin 1838, т. III, с. 102–103"]
+  see: [mc-kantha, mc-cold-season, mc-bhota-kambala, mc-fuel, mc-six-seasons, mc-kaupina-bahirvasa]
+  images: []
+  game: {model: "—", where: ["mishra-house/courtyard"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-unstitched-clothes
+  kind: highlight
+  title: {ru: "Одежда без единого шва", en: "Clothes without a single seam"}
+  rubric: dress
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Жёлтое полотно Нимая, *трикаччха*, дары — ЧБ Ади 12.243, 15.130; ЧЧ Ади 13.113; край сари — Лочан Ади ч. 3.271,
+      4.359. Лиф-канчули у поэтов с Виджая Гупты (1494) — Sen (1911), с. 388–389; три полотна знатного — там же; Фэй Синь
+      (1436) о женщинах; Фитч (1586) и «Айн-и Акбари» о простом люде. Несшитая одежда стряпающего — Achaya (1994).
+    en: >-
+      Nimai's yellow cloth, trikachchha, gifts — CB Adi 12.243, 15.130; CC Adi 13.113; the sari end — Lochana Adi ch.
+      3.271, 4.359. The kanchuli bodice in poets from Vijay Gupta (1494) — Sen (1911), p. 388–389; a noble's three cloths
+      — ibid.; Fei Xin (1436) on women; Fitch (1586) and the Ain-i Akbari on common folk. Unsewn clothes for the cook —
+      Achaya (1994).
+  text:
+    ru: >-
+      Бенгальская одежда почти не знала иглы. Мужчина носил два несшитых полотна: дхоти, обёрнутое вокруг пояса и
+      подоткнутое между ног, — у брахмана в торжественный день в трёх местах, «трикаччха», — и уттарью-накидку на плечи;
+      знатный добавлял тюрбан. Простой люд, как заметили и англичанин Фитч, и «Айн-и Акбари», обходился куском ткани
+      вокруг бёдер. Женщина оборачивалась сари в несколько локтей, а его край-анчал покрывал голову, служил узелком и
+      веером. Нарядные женщины, по описаниям поэтов начиная с 1494 г., надевали под сари лиф-канчули — но привычная нам
+      сшитая блузка вошла в обиход гораздо позже. А тот, кто готовил для Господа, надевал свежевыстиранную несшитую ткань.
+    en: >-
+      Bengali clothing hardly knew the needle. A man wore two unsewn lengths of cloth: the dhoti, wrapped round the waist
+      and tucked between the legs — by a brahmin on a solemn day in three places, 'trikachchha' — and the uttariya over
+      the shoulders; a nobleman added a turban. Common folk, as both the Englishman Fitch and the Ain-i Akbari noticed,
+      made do with a cloth around the hips. A woman wrapped herself in a sari several cubits long, and its end, the
+      anchal, covered her head and served as a purse and a fan. Well-dressed women, as poets describe them from 1494 on,
+      wore a kanchuli bodice under the sari — but the stitched blouse we know today came into use much later. And whoever
+      cooked for the Lord put on a freshly washed unsewn cloth.
+  hagiography: ["ЧБ Ади 12.243", "ЧБ Ади 15.130", "ЧЧ Ади 13.113", "Лочан, Ади-кханда, ч. 3, ст. 271",
+                "Лочан, Ади-кханда, ч. 4, ст. 359"]
+  sources: ["Sen 1911, с. 387–389",
+            "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443",
+            "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 111, 118–120",
+            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 63"]
+  see: [mc-dhoti-uttariya, mc-sari, mc-cloth-end-uses, mc-turban, mc-womens-festive-attire, mc-groom-attire,
+        mc-kitchen-purity, mc-muslim-dress]
+  images: []
+  game: {model: "—", where: ["navadvipa"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-running-water-muslin
+  kind: highlight
+  title: {ru: "Ткань «текучая вода»", en: "A cloth called 'running water'"}
+  rubric: dress
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Муслин и его поэтические названия — Taylor (1840, по преданию ткачей); Барбоза (ок. 1515) о тонких тканях и
+      покрывалах; 20 сортов тканей на джонке — Пиреш (1512–15, видел груз в Малакке), с. 92; ткани у Ма Хуаня (1433).
+      Тонкое жёлтое полотно Нимая — ЧБ Ади 12.243, 15.130. Вес муслина при Моголах — Taylor (позднее).
+    en: >-
+      Muslin and its poetic names — Taylor (1840, from weavers' tradition); Barbosa (c. 1515) on fine cloths and veils;
+      20 sorts of cloth on a junk — Pires (1512–15, who saw the cargo at Malacca), p. 92; cloths in Ma Huan (1433).
+      Nimai's fine yellow cloth — CB Adi 12.243, 15.130. The weight of muslin under the Mughals — Taylor (later).
+  text:
+    ru: >-
+      Бенгалия славилась муслином такой тонкости, что его называли «текучей водой» и «ночной росой»: намокший на траве, он
+      не отличался от росы на ней. Уже при жизни Махапрабху португалец Барбоза писал, что бенгальцы ткут тончайшие
+      ткани — цветные для себя и белые на продажу, — а арабы и персы шьют из них шапки и женские покрывала. На одной
+      бенгальской джонке в Малакку Пиреш насчитал до двадцати сортов белых и цветных тканей. Лучшую нить пряли вручную
+      из местного хлопка, и позже, при Моголах, кусок в десять локтей на два весил чуть больше пятидесяти граммов. Юный
+      Нимай-пандит ходил по Навадвипе в тонком жёлтом полотне, «словно Кришна».
+    en: >-
+      Bengal was famed for muslin so fine that it was called 'running water' and 'evening dew': laid wet on the grass, it
+      could not be told from dew. Already in Mahaprabhu's lifetime the Portuguese Barbosa wrote that the Bengalis weave
+      the finest cloths — coloured for themselves and white for sale — and Arabs and Persians make caps and women's veils
+      of them. On a single Bengali junk at Malacca Pires counted up to twenty sorts of white and coloured cloth. The best
+      thread was hand-spun from local cotton, and later, under the Mughals, a piece ten cubits by two weighed little more
+      than fifty grams. Young Nimai Pandita walked about Navadvipa in fine yellow cloth, 'like Krishna'.
+  hagiography: ["ЧБ Ади 12.243", "ЧБ Ади 15.130"]
+  sources: ["Barbosa, пер. Stanley 1866, с. 179", "Taylor 1840, с. 168–172",
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 92",
+            "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 439–440"]
+  see: [mc-muslin, mc-bengal-cotton, mc-spinning, mc-loom, mc-weaver, mc-silk-kinds, mc-sea-trade-malacca]
+  images: []
+  game: {model: "—", where: ["navadvipa"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-chhana-at-shantipur
+  kind: highlight
+  title: {ru: "Творог с сахаром на пиру у Адвайты", en: "Curd cheese with sugar at Advaita's feast"}
+  rubric: kitchen
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      *на̄рикела-ш́асйа, чха̄на̄, ш́аркара̄ мадхура* — ЧЧ Мадхья 3.48 (в нашем переводе — «простокваша»); *чха̄на̄-бад̣а̄* —
+      Мадхья 15.210; Мадхья 14.26; Джаянанда, фр. 10 (ок. 1560). Прессованный узорный сандеш — позднее (см. mc-chhana,
+      mc-sandesh). Способ створаживания — Миштанна-пак (1898, реконструкция).
+    en: >-
+      nārikela-śasya, chānā, śarkarā madhura — CC Madhya 3.48 (our translation has 'yoghurt'); chānā-baḍā — Madhya
+      15.210; Madhya 14.26; Jayananda, fr. 10 (c. 1560). Pressed, moulded sandesh is later (see mc-chhana, mc-sandesh).
+      The curdling method — Mishtanna-pak (1898, reconstruction).
+  text:
+    ru: >-
+      Принято считать, что творог-чхану бенгальцы начали делать поздно, — но жития эпохи её знают. Когда Махапрабху
+      после санньясы пришёл в Шантипур, Адвайта среди множества блюд подал Ему кокос, чхану и сладкое на сахаре. У
+      Сарвабхаумы в Пури Господа угощали жареными «чхана-бадами», а поэт Джаянанда в перечне пира Лакшми-деви пишет о
+      «твороге-чхене». Чхану получали, «разбивая» кипящее молоко кислой сывороткой и откидывая хлопья на ткань. Но
+      узорного прессованного сандеша, без которого сейчас не обходится ни один бенгальский праздник, ещё не было: чхана
+      тех дней — белые комочки на листе или оладьи.
+    en: >-
+      It is usually thought that Bengalis began making chhana curd cheese late — yet the hagiographies of the period
+      know it. When Mahaprabhu came to Shantipur after taking sannyasa, Advaita served Him, among a multitude of dishes,
+      coconut, chhana and sweets made with sugar. At Sarvabhauma's house in Puri the Lord was treated to fried
+      'chhana-badas', and the poet Jayananda lists 'chhena curd' in the feast of Lakshmi-devi. Chhana was made by
+      'breaking' boiling milk with sour whey and draining the curds on a cloth. But the moulded, pressed sandesh without
+      which no Bengali festival is now complete did not yet exist: the chhana of those days was white lumps on a leaf, or
+      fritters.
+  hagiography: ["ЧЧ Мадхья 3.48", "ЧЧ Мадхья 14.26", "ЧЧ Мадхья 15.210", "Джаянанда, фр. 10, дв. 20, 25"]
+  sources: ["Миштанна-пак 1898, с. 48–50",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 40–41, s.v. chhana; p. 22–23, s.v. Bengali sweets"]
+  see: [mc-chhana, mc-sandesh, mc-dairy, mc-meal-serving, mc-sar-sarapuri, mc-coconut-palm]
+  images: []
+  game: {model: "—", where: ["mishra-house/kitchen"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-panihati-chida
+  kind: highlight
+  title: {ru: "Пир-«наказание» в Панихати", en: "The 'punishment' feast at Panihati"}
+  rubric: kitchen
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      ЧЧ Антья 6.48–80: рецепт приведён в самом житии (6.56–58), 400 глиняных горшков, по два на каждого, еда на
+      берегу и в воде; торговцы чидой и сладостями, Рагхунатха платит полную цену — Антья 6.91–92. Ежегодный праздник
+      «данда-махотсава» — поздняя традиция.
+    en: >-
+      CC Antya 6.48–80: the recipe is given in the hagiography itself (6.56–58), 400 clay pots, two for each person,
+      eating on the bank and in the water; vendors of chida and sweets, Raghunatha pays the full price — Antya 6.91–92.
+      The yearly 'danda-mahotsava' festival is a later tradition.
+  text:
+    ru: >-
+      Нитьянанда «поймал» Рагхунатху даса, сына богатого землевладельца, который всё пытался бежать из дома, и назначил
+      ему наказание: «Накорми Моих спутников простоквашей с рисовыми хлопьями!» На берег Ганги в Панихати сошлась вся
+      округа; торговцы несли чиду, простоквашу, сандеш и бананы, и Рагхунатха скупал всё за полную цену. Принесли сотни
+      глиняных горшков: замоченную чиду в одних смешали с простоквашей, сахаром и бананами, в других — с уваренным
+      молоком, бананами чампа, сахаром, гхи и камфорой. Каждому поставили по два горшка; места не хватило, и брахманы
+      ели на берегу и даже стоя в воде. А Нитьянанда в медитации призвал Махапрабху, и Они, смеясь, кормили друг друга
+      из каждого горшка.
+    en: >-
+      Nityananda 'caught' Raghunatha Dasa, the son of a rich landholder who kept trying to run away from home, and set
+      him a punishment: 'Feed My companions yoghurt with flattened rice!' The whole district gathered on the Ganges bank
+      at Panihati; vendors brought chida, yoghurt, sandesh and bananas, and Raghunatha bought it all at the full price.
+      Hundreds of clay pots were brought: in some the soaked chida was mixed with yoghurt, sugar and bananas, in others
+      with thickened milk, champa bananas, sugar, ghee and camphor. Each guest was given two pots; there was not room
+      enough, and brahmins ate on the bank and even standing in the water. And Nityananda in meditation called
+      Mahaprabhu, and the Two of Them, laughing, fed each other from every pot.
+  hagiography: ["ЧЧ Антья 6.48–80", "ЧЧ Антья 6.91–92", "ЧЧ Мадхья 3.54", "ЧЧ Мадхья 15.216"]
+  sources: ["Пак-пранали, с. 456 (чирар паес)"]
+  see: [mc-dadhi-chida, mc-khai-chida, mc-mahotsava-feast, mc-dairy, mc-banana-tree, mc-landlord-estate, mc-handi]
+  images: []
+  game: {model: "—", where: ["ganga-ghat"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-three-of-eight
+  kind: highlight
+  title: {ru: "Пошлина «три из восьми»", en: "A duty of 'three in eight'"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Пиреш (1512–15, Малакка; о Бенгалии — со слов купцов): пошлина «три с восьми», прибыль в 2,5–3 раза, 10–12
+      сборщиков, султан неблагосклонен к купцам (с. 93, 95); пошлина в Малакке — 6 % (с. 92). Мукундарам о притеснениях —
+      Sen (1911), с. 337; сборщик пошлин в житии — ЧБ Антья 2.164–185, ЧЧ Антья 1.18–20.
+    en: >-
+      Pires (1512–15, Malacca; on Bengal from merchants' reports): duty of 'three in eight', profit 2.5–3 times, 10–12
+      collectors, the sultan ill-disposed to merchants (p. 93, 95); the Malacca duty — 6 % (p. 92). Mukundaram on
+      oppression — Sen (1911), p. 337; the toll-collector in the hagiography — CB Antya 2.164–185, CC Antya 1.18–20.
+  text:
+    ru: >-
+      Купец в Бенгалии отдавал казне три восьмых стоимости товара — больше трети! Для сравнения, в Малакке брали всего
+      шесть сотых. И всё же, как слышал португалец Пиреш, бенгальские купцы считали такую пошлину справедливой: прибыль
+      на их товар доходила до двух с половиной — трёх раз. Хуже было другое: пошлину собирали десять-двенадцать
+      человек, каждый свою долю, и каждый норовил прижать купца; говорили, что султан купцам неблагосклонен и многие
+      уходят торговать в другие края. Через полвека поэт Мукундарам жаловался, что при притеснениях вещь ценой в рупию
+      шла за десять ан. Даже паломников к Махапрабху задерживали сборщики на переправах — пока, тронутые их плачем, не
+      отпускали.
+    en: >-
+      A merchant in Bengal paid the treasury three-eighths of the value of his goods — more than a third! At Malacca, by
+      comparison, the duty was a mere six per cent. And yet, as the Portuguese Pires heard, Bengali merchants thought
+      the duty fair: the profit on their goods reached two and a half to three times. What was worse was this: the duty
+      was collected by ten or twelve men, each taking his own share, and each tried to squeeze the merchant; people said
+      the sultan was ill-disposed to merchants and many left to trade elsewhere. Half a century later the poet
+      Mukundaram complained that under oppression a thing worth a rupee went for ten annas. Even pilgrims going to
+      Mahaprabhu were held up by collectors at the crossings — until, moved by their weeping, they let them go.
+  hagiography: ["ЧБ Антья 2.164–185", "ЧЧ Антья 1.18–20"]
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 92–95", "Sen 1911, с. 337"]
+  see: [mc-ferries-tolls, mc-prices, mc-sea-trade-malacca, mc-merchants-saptagram, mc-peasant-revenue,
+        mc-revenue-collector, mc-river-trade]
+  images: []
+  game: {model: "—", where: ["navadvipa/market"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-junk-to-malacca
+  kind: highlight
+  title: {ru: "Варенье и муслин — за море, камфора — домой", en: "Jam and muslin overseas, camphor home"}
+  rubric: travel
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Пиреш (1512–15; груз в Малакке видел сам): джонка на 80–90 тыс. крузадо, ткани, пологи, сталь, варенья, благоуханные
+      сосуды; обратный груз; муссонный календарь (с. 92–93); бенгальцы в Малакке — рыбаки и портные (с. 93). Камфора в
+      житиях — сладости с камфорой (ЧЧ Антья 6.56–58, 10.13–40).
+    en: >-
+      Pires (1512–15; saw the cargo at Malacca himself): a junk worth 80–90,000 cruzados, cloths, bed-hangings, steel,
+      preserves, fragrant vessels; the return cargo; the monsoon calendar (p. 92–93); Bengalis at Malacca as fishermen
+      and tailors (p. 93). Camphor in the hagiographies — sweets with camphor (CC Antya 6.56–58, 10.13–40).
+  text:
+    ru: >-
+      Бенгальские купцы ходили не только по Ганге: каждый год в Малакку, главный рынок Востока, уходили их джонки, и одна
+      везла товара на восемьдесят-девяносто тысяч крузадо. Везли тончайшие ткани двадцати сортов, пологи для
+      кроватей с яркой аппликацией, сталь, дешёвые, но очень благоуханные сосуды из тёмной глины и множество варенья — в
+      сиропе плавали миробаланы, имбирь, апельсины, лимоны и даже огурцы с морковью. Плыли по муссону: в августе из
+      Малакки, месяц пути, а первого февраля — обратно, с камфорой с Борнео, перцем, гвоздикой, сандалом, белым и
+      зелёным фарфором и шапками из алого сукна. Камфорой же ароматизировали и сладости, которые готовили для
+      Махапрабху. В Малакке жило немало бенгальцев — большей частью рыбаки и портные.
+    en: >-
+      Bengali merchants sailed not only the Ganges: every year their junks left for Malacca, the great market of the
+      East, and one could carry goods worth eighty or ninety thousand cruzados. They carried the finest cloths in
+      twenty sorts, bed-hangings with bright appliqué, steel, cheap but very fragrant vessels of dark clay, and a wealth of
+      preserves — myrobalans, ginger, oranges, limes and even cucumbers and carrots floating in syrup. They sailed with
+      the monsoon: out of Malacca in August, a month's voyage, and back on the first of February with Borneo camphor,
+      pepper, cloves, sandalwood, white and green porcelain and caps of scarlet broadcloth. Camphor also
+      perfumed the sweets prepared for Mahaprabhu. Many Bengalis lived in Malacca — mostly fishermen and tailors.
+  hagiography: ["ЧЧ Антья 6.56–58", "ЧЧ Антья 10.13–40"]
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 88, 92–93"]
+  see: [mc-sea-trade-malacca, mc-imports-bengal, mc-preserves, mc-scented-clay-vessels, mc-bed-canopies,
+        mc-foreign-merchants, mc-spices, mc-hl-running-water-muslin]
+  images: []
+  game: {model: "—", where: ["navadvipa/ganga-ghat"], notes: "сводная карточка «знаете ли вы»"}

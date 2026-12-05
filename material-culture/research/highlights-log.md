@@ -21,3 +21,10 @@
   mc-hl-new-pot-every-time, mc-hl-banana-trunk-crossing, mc-hl-verse-in-the-thatch.
 - Легенда «Канчи-кавери» взята только как в mc-king-sweeper (отказ, «подметальщик»); подробностей о сватовстве в
   карточках нет — не добавлялись.
+
+## Порция 3 (2026-12-05)
+- mc-hl-snake-proof-mat, mc-hl-winter-without-wool, mc-hl-unstitched-clothes, mc-hl-running-water-muslin,
+  mc-hl-chhana-at-shantipur, mc-hl-panihati-chida, mc-hl-three-of-eight, mc-hl-junk-to-malacca.
+- Расхождение в исходных карточках: цена бхотского пледа — «три золотых» (mc-bhota-kambala, заголовок) и «три
+  серебряные монеты» (mc-prices); в оригинале ЧЧ Мадхья 20.92 — «три *мудра̄*», металл не назван (mc-silver-taka).
+  В highlight — нейтрально «три монеты». Предложение: выровнять заголовок mc-bhota-kambala.
