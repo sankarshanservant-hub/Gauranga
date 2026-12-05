@@ -195,6 +195,24 @@ def main():
         dump('history_events.json', ev)
         dump('history_persons.json', pe)
         meta['history_events'], meta['history_persons'] = len(ev), len(pe)
+    art_dir = os.path.join(BASE, 'articles')
+    if os.path.isdir(art_dir):
+        arts = {}
+        for fn in sorted(glob.glob(os.path.join(art_dir, '*.*.md'))):
+            slug, lang = os.path.basename(fn)[:-3].rsplit('.', 1)
+            md = open(fn, encoding='utf-8').read()
+            aid = (re.search(r'id: (art-[\w-]+)', md) or [None, 'art-' + slug])[1]
+            title = (re.search(r'(?m)^# (.+)$', md) or [None, slug])[1]
+            body = re.sub(r'(?s)^<!--.*?-->\s*', '', md)
+            a = arts.setdefault(aid, {'id': aid, 'slug': slug, 'title': {}, 'markdown': {},
+                                      'items': sorted(set(re.findall(r'\b(mc-[\w-]+)', md)))})
+            a['title'][lang], a['markdown'][lang] = title, body
+            for yf in re.findall(r'items/([\w-]+\.yaml)', md):
+                yp = os.path.join(BASE, 'items', yf)
+                if os.path.exists(yp):
+                    a['items'] = sorted(set(a['items']) | {c['id'] for c in yaml.safe_load(open(yp, encoding='utf-8')) or []})
+        dump('articles.json', list(arts.values()))
+        meta['articles'] = len(arts)
     meta['quantities'] = sum(len(i['quantities']) for i in out_items)
     meta['codex_keys'] = len(codex)
     dump('meta.json', meta)

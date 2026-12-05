@@ -27621,7 +27621,9 @@
   "see": [
    "mc-tol-school",
    "mc-scholars-debate",
-   "mc-sastra-subjects"
+   "mc-sastra-subjects",
+   "mc-st-raghunandana",
+   "mc-st-ashaucha"
   ],
   "images": [],
   "audio": [],
@@ -28106,6 +28108,7 @@
    "cc-1047"
   ],
   "see": [
+   "mc-st-raghunandana",
    "mc-smarta-pandit",
    "mc-ghata-pata-logic",
    "mc-tol-school"
@@ -28742,7 +28745,7 @@
     "en": "evidence of the period"
    },
    "note": {
-    "ru": "ШТ 1908, с. 294–295: если в водоёме умер человек или животное — из большого вычерпать 100, 60 или 30 кувшинов (по величине), бросить панча-гавью с мантрой; малый — вычерпать весь. Определения (бенг. пер. 1908): *вāпӣ* — пруд со ступенями, *кӯпа* — без ступеней, *тадāга* — где цветут лотосы. Ср. `mc-pond` (если есть) и пруд в доме Мишры.",
+    "ru": "ШТ 1908, с. 294–295: если в водоёме умер человек или животное — из большого вычерпать 100, 60 или 30 кувшинов (по величине), бросить панча-гавью с мантрой; малый — вычерпать весь. Определения (бенг. пер. 1908): *вāпӣ* — пруд со ступенями, *кӯпа* — без ступеней, *тадāга* — где цветут лотосы. Ср. `mc-pond-and-ghat`.",
     "en": "Śuddhitattva 1908, pp. 294–295: if a man or animal died in a tank, draw off 100, 60 or 30 pots and add the five cow-products with a mantra; a small one is emptied. Vapi — a tank with steps; kupa — without; tadaga — where lotuses bloom."
    }
   },
@@ -28921,6 +28924,324 @@
   "game": {
    "model": "календарь сезонов: свадебные месяцы подсвечены",
    "where": [
+    "navadvipa/lane"
+   ]
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-daughter-house",
+  "kind": "item",
+  "title": {
+   "ru": "Невестка в доме и «не ешь у дочери»",
+   "en": "The bride in the house, and \"don't eat at your daughter's\""
+  },
+  "text": {
+   "ru": "Невестку в новом доме свекровь встречала подарками — тканью, угощением и питьём. Дальше в её руках оказывалось всё хозяйство: смрити велит поручить жене собирать и тратить деньги, следить за чистотой, обрядами, кухней, постелями и сиденьями. Если муж уезжал надолго, жена снимала наряды, оставляя лишь несколько украшений «на счастье», и больше времени проводила у домашнего алтаря. А её родители старались не есть в доме дочери, пока у неё нет детей, — зятя же почитали «как Вишну». Так было и у Шачи с юной Лакшмиприей, а потом с Вишнуприей.",
+   "en": "In her new home the mother-in-law welcomed the bride with gifts — cloth, food and drink. Then the whole household passed into her hands: the smriti says to entrust the wife with gathering and spending money, with cleanliness, rites, the kitchen, beds and seats. If the husband went away for long, the wife put off her finery, keeping only a few ornaments \"for good fortune\", and spent more time at the home altar. Her own parents avoided eating in their daughter's house until she had children — and honoured the son-in-law \"like Vishnu\". So it was with Shachi and young Lakshmipriya, and later with Vishnupriya."
+  },
+  "rubric": "home",
+  "rubric_title": {
+   "ru": "Дом",
+   "en": "Home"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ II, Удваха-таттва, ок. с. 146–148: Харивамша — свекровь встречает невестку одеждой, едой и питьём; Ману 9.11 — жену занимают сбором и расходом денег, чистотой, обрядами, приготовлением пищи, уходом за утварью; Ману 9.13 — «шесть порч» женщины; «Вишну-дхармоттара» — жена мужа в отъезде без нарядов, лишь немного украшений «на счастье»; «Агни-пурана» (у Хемадри) — не есть у бездетной дочери; «Адитья-пурана» — чтить зятя как Вишну. Бенгальский обычай «родители не едят в доме замужней дочери» — позднейшие описания; здесь его книжная основа.",
+    "en": "Smṛititattva II, Udvaha-tattva, c. pp. 146–148: the mother-in-law receives the bride with clothes, food and drink (Harivamsha); the wife manages income and spending, purity, rites, cooking and household goods (Manu 9.11); a wife whose husband is away wears few ornaments; parents should not eat at a childless daughter's house (Agni Purana); honour the son-in-law like Vishnu."
+   }
+  },
+  "hagiography": [
+   "ЧБ Ади 15.166–189"
+  ],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. II, Udvāha-tattva, c. pp. 146–148 — ОД"
+  ],
+  "lilas": [
+   "cb-0109"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "связка ключей и короб-шкатулка у невестки; при отъезде мужа — сняты лишние браслеты",
+   "where": [
+    "mishra-house/kitchen"
+   ]
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-eight-parts-day",
+  "kind": "item",
+  "title": {
+   "ru": "День из восьми частей и бетель после еды",
+   "en": "A day of eight parts, and betel after the meal"
+  },
+  "text": {
+   "ru": "Смарт-домохозяин делил день на восемь частей, по полтора часа: на заре — омовение и молитва, потом учёба, заработок, поклонение, полуденная трапеза. Поев, он полоскал рот, садился, вспоминал своё Божество, читал стих «пусть огонь живота переварит съеденное» и поглаживал живот. Затем — бетель: орех, лист и известь, сначала поднесённые богам и брахманам; у листа отрывали черешок, кончик и жилку — от них, говорили, болезнь, грех и тупость. Шестую и седьмую части дня отдавали Пуранам, восьмую — делам, а на закате выходили к реке на вечернюю молитву.",
+   "en": "A smarta householder divided the day into eight parts of an hour and a half: at dawn bath and prayer, then study, earning, worship, the midday meal. After eating he rinsed his mouth, sat down, remembered his Deity, recited \"may the fire of the belly digest what is eaten\" and stroked his stomach. Then betel: areca, leaf and lime, first offered to the gods and brahmanas; the stalk, tip and midrib of the leaf were torn off — they were said to bring sickness, sin and dullness. The sixth and seventh parts of the day went to the Puranas, the eighth to business, and at sunset he went to the river for the evening prayer."
+  },
+  "rubric": "home",
+  "rubric_title": {
+   "ru": "Дом",
+   "en": "Home"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ I, Ахника-таттва, ок. с. 325–326 (Дакша: день — восемь частей, от брахма-мухурты до вечерних сумерек); ок. с. 459–460 (после еды — стихи о пищеварении из «Вишну-пураны», погладить живот, бетель: орех, лист, известь, сначала брахманам и богам; Вашиштха — оторвать черешок, кончик, жилку; 6–7-я части — Итихасы и Пураны, 8-я — «мирские дела», вечерняя сандхья лицом на запад до звёзд). ≠ХБВ 11 (вайшнавский распорядок, без бетеля для санньяси). Меры — `units.yaml` (прахара). Ср. `mc-pan`, `mc-danda-prahara`.",
+    "en": "Smṛititattva I, Ahnika-tattva, c. pp. 325–326 (Daksha: the day in eight parts); c. pp. 459–460 (after the meal: verses for digestion, stroking the belly, betel — areca, leaf, lime — first offered to brahmanas and gods; remove the leaf's stalk, tip and midrib; parts six and seven — Itihasa and Purana; part eight — worldly affairs; evening sandhya facing west till the stars appear)."
+   }
+  },
+  "hagiography": [
+   "ЧБ Ади 4.21",
+   "ЧБ Ади 10.87"
+  ],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. I, Āhnika-tattva, c. pp. 325–326, 459–460 — ОД"
+  ],
+  "lilas": [
+   "cb-0032",
+   "cb-0078"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "лист бетеля с оторванным черешком и кончиком, срезанной средней жилкой; латунная коробочка для извести",
+   "where": [
+    "mishra-house/courtyard"
+   ],
+   "notes": "суточный цикл NPC-смарта по 8 частям"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-clay-linga",
+  "kind": "item",
+  "title": {
+   "ru": "Глиняный линга смарта",
+   "en": "The smarta's clay linga"
+  },
+  "text": {
+   "ru": "У многих смартов Надии утренняя пуджа начиналась с комочка глины. Из речной глины лепили маленький линга и на каждом шаге называли Шиву новым именем: «Хара» — беря глину, «Махешвара» — вылепливая, «Пашупати» — омывая, «Махадева» — отпуская после поклонения; потом линга возвращали воде. После этого поклонялись Вишну шестнадцатью подношениями. В вайшнавском доме, по «Хари-бхакти-виласе», служат одному Господу Вишну-Кришне — и эта разница была видна на домашних алтарях соседей.",
+   "en": "For many smartas of Nadia the morning puja began with a lump of clay. From river clay they shaped a small linga and at each step called Shiva by a new name: \"Hara\" when taking the clay, \"Maheshvara\" when shaping it, \"Pashupati\" when bathing it, \"Mahadeva\" when dismissing it after worship; then the linga was returned to the water. After this they worshipped Vishnu with sixteen offerings. In a Vaishnava home, by the Hari-bhakti-vilasa, the one Lord Vishnu-Krishna is served — and the difference showed on the neighbours' home altars."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ I, Ахника-таттва, ок. с. 410–413: *пāртхива-линга* из глины или песка (Брахма-пурана, Шивадхарма); имена на каждом шаге (Хара, Махешвара, Шулапани, Пинакадхрик, Пашупати, Шива, Махадева); восемь «тел» Шивы; затем пуджа Вишну шестнадцатью упачарами. ≠ХБВ 5 (у вайшнава — только Вишну/шалаграма). Житие: брахманы Надии — «кто чтит Чанди, кто Вишахари» (ЧБ Ади 2.64–65).",
+    "en": "Smṛititattva I, Ahnika-tattva, c. pp. 410–413: a parthiva-linga of clay or sand; a name of Shiva for each step; the eight forms of Shiva; then Vishnu worship with sixteen offerings. ≠HBV 5 (a Vaishnava worships Vishnu alone)."
+   }
+  },
+  "hagiography": [
+   "ЧБ Ади 2.64–65"
+  ],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. I, Āhnika-tattva, c. pp. 410–413 — ОД"
+  ],
+  "lilas": [
+   "cb-0014"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "глиняный линга высотой ~5–8 см на медной тарелочке, цветок бильвы; рядом — малая шалаграма",
+   "where": [
+    "navadvipa/lane",
+    "ganga-ghat"
+   ]
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-tithi-taboos",
+  "kind": "item",
+  "title": {
+   "ru": "Тыква не в первый день: овощи по лунным дням",
+   "en": "No pumpkin on the first: vegetables by lunar day"
+  },
+  "text": {
+   "ru": "Бенгальская кухня жила по луне. В первый лунный день не варили тыкву, в четвёртый — редьку, в шестой — горький ним, в восьмой не ели кокос, в девятый — лау, в десятый — зелень калми, в тринадцатый — баклажан, в четырнадцатый — бобы урад; за каждое нарушение смрити грозит бедой, от убытка до «греха, как за убийство коровы». В воскресенье — ни мяса, ни красной зелени. Смарт рыбу и мясо в принципе допускал, но в Карттику и в праздники — нет; вайшнав же, как Махапрабху и Его спутники, не ел их вовсе.",
+   "en": "The Bengali kitchen lived by the moon. On the first lunar day no pumpkin was cooked, on the fourth no radish, on the sixth no bitter neem, on the eighth no coconut, on the ninth no bottle-gourd, on the tenth no kalmi greens, on the thirteenth no brinjal, on the fourteenth no urad beans; for each the smriti threatens misfortune, from loss of money to \"sin like killing a cow\". On Sundays, no meat and no red greens. A smarta allowed fish and meat in principle, but not in Karttika or on festival days; a Vaishnava, like Mahaprabhu and His associates, ate none at all."
+  },
+  "rubric": "kitchen",
+  "rubric_title": {
+   "ru": "Кухня и еда",
+   "en": "Kitchen and food"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ I, Ахника-таттва, ок. с. 447–452: стих «Смрити» — 1-я титхи кушманда, 2-я брихати, 3-я патол, 4-я редька, 5-я бильва, 6-я ним, 7-я тала, 8-я кокос, 9-я тумби (лау), 10-я калмӣ, 11-я шимби, 12-я пӯтикā, 13-я баклажан, 14-я маш; мясо в парвы; «вайшнав не ест тала и баклажана»; в воскресенье — ни мяса, ни «красного шака»; мясо в Карттику запрещено; прокшита-мясо допустимо, но воздержание — заслуга (Ману 5.53). ≠ХБВ (вайшнав мяса и рыбы не ест вовсе). Ср. `mc-food-calendar`.",
+    "en": "Smṛititattva I, Ahnika-tattva, c. pp. 447–452: a smriti verse lists vegetables forbidden on each tithi (pumpkin, brihati, patol, radish, bilva, neem, palmyra, coconut, bottle-gourd, kalmi, beans, putika, brinjal, urad); no meat on the parvas or on Sundays or in Karttika; \"a Vaishnava does not eat palmyra fruit or brinjal\"."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. I, Āhnika-tattva, c. pp. 447–452 — ОД"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "кухонный календарь: при выборе овоща игра проверяет титхи",
+   "where": [
+    "mishra-house/kitchen"
+   ],
+   "notes": "мини-механика «можно ли сегодня это варить»"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-scribe",
+  "kind": "item",
+  "title": {
+   "ru": "Писец: лицом на восток, буквы ровные",
+   "en": "The scribe: facing east, letters even"
+  },
+  "text": {
+   "ru": "Книги в Надии не печатали — их переписывали. Смрити учит: начинать в благоприятный день, почтив Шиву, Брахму и Вишну; писец садится лицом на восток, руки держит неподвижно, а пальмовый лист — ровно. Лучший писец тот, у кого буквы «полные, ровными строками и одной величины». Заказать переписку Пураны и подарить её — заслуга выше многих даров. Так переписывали и книги, которые Махапрабху и Его спутники читали, а потом — первые жития.",
+   "en": "Books in Nadia were not printed but copied. The smriti teaches: begin on an auspicious day after honouring Shiva, Brahma and Vishnu; the scribe sits facing east, keeps his hands steady and the palm leaf level. The best scribe is one whose letters are \"full, in even lines and of one size\". To commission a copy of a Purana and give it away is a merit above many gifts. So were copied the books Mahaprabhu and His associates read — and later the first hagiographies."
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ I, Ахника-таттва, ок. с. 347–348: «Нанди-пурана» — переписывать в благоприятный день, почтив Шиву, Брахму и Джанардану; писец лицом на восток, руки неподвижны, лист держит ровно; «Матсья-пурана» — буквы полные, ровными строками, одного размера; «Гаруда-пурана» — заказать переписку и подарить книгу — заслуга; благословение в конце чтения. Ср. `mc-palm-leaf-notes`, `mc-sacred-books`.",
+    "en": "Smṛititattva I, Ahnika-tattva, c. pp. 347–348: copy on an auspicious day after worshipping Shiva, Brahma and Janardana; the scribe faces east, hands steady, holding the leaf level; the best letters are full, in even lines, of equal size; to have scriptures copied and give them away is great merit."
+   }
+  },
+  "hagiography": [
+   "ЧЧ Мадхья 1.61–66",
+   "ЧЧ Антья 1.80–81"
+  ],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. I, Āhnika-tattva, c. pp. 347–348 — ОД"
+  ],
+  "lilas": [
+   "cc-0302",
+   "cc-4008"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "писец на циновке лицом на восток, лист ~40×5 см на колене, железный стилус, чернильница из раковины/глины",
+   "where": [
+    "navadvipa/lane"
+   ]
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-kojagara",
+  "kind": "item",
+  "title": {
+   "ru": "Коджагара: «Кто не спит?»",
+   "en": "Kojagara: \"Who is awake?\""
+  },
+  "text": {
+   "ru": "В полнолуние осеннего ашвина вся Надия не спала. Днём дороги у города мели и украшали, дома убирали цветами, плодами, рисом и белой горчицей; взрослые постились до вечера. Вечером почитали ворота и стены дома, огонь у порога и саму полную луну — ячменём, рисом, кунжутом, молоком и сладким пайасом; хозяева коров чтили небесную корову Сурабхи. Потом ели — без мяса — и бодрствовали всю ночь: имя праздника толкуют как «ко джāгара?» — «кто не спит?». Бенгальцы и сегодня ставят в эту ночь Лакшми-пуджу.",
+   "en": "On the full moon of autumnal Ashvina all Nadia stayed awake. By day the roads by the town were swept and decorated, and the houses adorned with flowers, fruit, rice and white mustard; adults fasted till evening. In the evening they worshipped the gates and walls of the house, the fire at the door and the full moon itself — with barley, rice, sesame, milk and sweet payasa; cow-owners honoured Surabhi, the heavenly cow. Then they ate — without meat — and kept awake all night: the name is explained as \"ko jagara?\" — \"who is awake?\". Bengalis still hold a Lakshmi-puja on this night."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ I, Титхи-таттва, с. 125–126: «Брахма-пурана» (у «Калпатару») — полнолуние ашвина; дороги у города чистят и украшают, дома — цветами, плодами, кореньями, рисом, белой горчицей; днём не едят (кроме женщин, детей, больных); почитают ворота, стены, огонь у порога, луну — ячменём, рисом, кунжутом, молоком, пайасом; Сурабхи — владельцы коров, Агни — коз, Винаяка — слонов, Реванта — коней; едят без мяса; «Линга-пурана» — ночное бдение («Каумуди»). Лакшми-пуджа этой ночи — бенгальский обычай; у Рагхунанданы — бдение и почитание луны.",
+    "en": "Smṛititattva I, Tithi-tattva, pp. 125–126: Ashvina full moon; roads and houses decorated with flowers, fruit, roots, rice and white mustard; a daytime fast; worship of gates, walls, the fire at the door and the moon with barley, rice, sesame, milk and payasa; cattle-owners honour Surabhi; a meatless meal; an all-night vigil."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. I, Tithi-tattva, pp. 125–126 — ОД"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "ночная сцена: двор, лампы, блюдо пайаса под полной луной, у ворот — гирлянды и горки риса с белой горчицей",
+   "where": [
+    "mishra-house/courtyard",
     "navadvipa/lane"
    ]
   },

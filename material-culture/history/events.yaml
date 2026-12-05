@@ -1460,3 +1460,58 @@
   period: P15
   evidence: scholarship
   disputed: {ru: "Сроки смещения русла и его причины (тектоника, наносы) обсуждаются; процесс шёл столетиями, а не в один год.", en: "The timing and causes of the shift (tectonics, silting) are debated; the process took centuries, not a single year."}
+
+# ───────────── Учёная Навадвипа: логики, смарты и вайшнавская смрити ─────────────
+- id: hv-1505-navya-nyaya-didhiti
+  date: {year: 1505, precision: circa}
+  title: {ru: "Навья-ньяя в Навадвипе: Сарвабхаума и «Дидхити» Рагхунатхи Широмани", en: "Navya-nyaya in Navadvipa: Sarvabhauma and Raghunatha Shiromani's Didhiti"}
+  text:
+    ru: "По преданию, Васудева Сарвабхаума выучил наизусть книги митхильских логиков, которые там не позволяли переписывать, и открыл в Навадвипе свою школу «новой логики». С тех пор учиться логике ехали сюда, а не в Митхилу. Его прославленный преемник Рагхунатха Широмани около начала XVI в. пишет «Дидхити» — комментарий, сделавший Навадвипу столицей навья-ньяи. Это тот учёный мир, где юный Нимай побеждал в спорах всех пандитов, а затем оставил логику ради Святого Имени."
+    en: "By tradition Vasudeva Sarvabhauma learned by heart the books of the Mithila logicians, who would not let outsiders copy them, and opened his school of the 'new logic' in Navadvipa. From then on students came here, not to Mithila, to learn logic. His famous successor Raghunatha Shiromani writes the Didhiti around the start of the sixteenth century — the commentary that made Navadvipa the capital of navya-nyaya. This is the learned world in which young Nimai defeated every pandit in debate, and which He then left for the Holy Name."
+  kind: cultural
+  region: bengal
+  persons: ["@sarvabhauma"]
+  places: ["#navadvipa"]
+  sources: ["«Шри Гаура-паршада о Гаудия-ачарьяганера чаритавали» (Майяпур, 2019), с. 1018", "B. B. Tirtha, Sri Chaitanya: His Life and Associates (2001), p. 112", "D. C. Sen, Chaitanya and His Age (1922), p. 100", "статья material-culture/articles/smarta-vaishnava.ru.md, сн. 8–9"]
+  hagiography: ["ЧБ Ади 2.60–72 (Навадвипа — город учёных)", "ЧЧ Мадхья 6.52–54"]
+  lila_events: []
+  items: [mc-ghata-pata-logic, mc-smarta-pandit]
+  period: P05
+  evidence: scholarship
+  disputed: {ru: "Рассказ о Митхиле — предание; часть историков в нём сомневается. Годы Рагхунатхи Широмани и «Дидхити» известны лишь приблизительно (ок. 1500–1510).", en: "The Mithila story is a tradition that some historians doubt. Raghunatha Shiromani's dates and those of the Didhiti are only approximate (c. 1500–1510)."}
+
+- id: hv-1541-hari-bhakti-vilasa
+  date: {year: 1541, precision: circa}
+  title: {ru: "«Хари-бхакти-виласа» — вайшнавская смрити", en: "The Hari-bhakti-vilasa, a Vaishnava smriti"}
+  text:
+    ru: "По указанию Махапрабху, данному Санатане Госвами в Варанаси, во Вриндаване составлен свод правил жизни и поклонения вайшнава — «Хари-бхакти-виласа» (Гопала Бхатта Госвами, с участием Санатаны). Распорядок дня, тилака, дикша, поклонение Божеству, экадаши и праздники описаны в нём по шастрам, но с вайшнавской опорой. Для гаудия-вайшнавов он стал своей смрити, отдельной от сводов смарта-пандитов."
+    en: "On Mahaprabhu's instruction to Sanatana Gosvami at Varanasi, a code of the Vaishnava's life and worship is compiled in Vrindavana: the Hari-bhakti-vilasa (Gopala Bhatta Gosvami, with Sanatana). The daily round, tilaka, initiation, Deity worship, ekadashi and festivals are set out according to scripture but on a Vaishnava footing. For Gaudiya Vaishnavas it became their own smriti, distinct from the codes of the smarta pandits."
+  kind: religious
+  region: north-india
+  persons: ["@sanatana-gosvami", "@gopala-bhatta"]
+  places: ["#vrindavana"]
+  sources: ["material-culture/research/hbv-facts.md", "статья material-culture/articles/smarta-vaishnava.ru.md"]
+  hagiography: ["ЧЧ Мадхья 24.325–340", "ЧЧ Ади 1.35 (Гопала Бхатта)"]
+  lila_events: []
+  items: []
+  period: P15
+  evidence: scholarship
+  disputed: {ru: "Точный год не известен; обычно — ок. 1541. Доли авторства Гопалы Бхатты и Санатаны обсуждаются.", en: "The exact year is unknown; usually c. 1541. The shares of Gopala Bhatta and Sanatana are debated."}
+
+- id: hv-1555-raghunandana-tattva
+  date: {year: 1555, precision: circa}
+  title: {ru: "Рагхунандана составляет «Аштавимшати-таттву»", en: "Raghunandana compiles the Ashtavimshati-tattva"}
+  text:
+    ru: "Навадвипский смарта Рагхунандана Бхаттачарья сводит в «Двадцать восемь таттв» правила календаря, чистоты и нечистоты, брака, шраддхи, покаяний и наследства. Свод на века становится законом для бенгальских индусов; позднее британские суды переводят его раздел о наследстве. По преданию, записанному Колбруком в 1810 г., Рагхунандана учился у Сарвабхаумы вместе с Рагхунатхой Широмани и Чайтаньей; жития этого не подтверждают."
+    en: "The Navadvipa smarta Raghunandana Bhattacharya gathers into the 'Twenty-eight Tattvas' the rules of the calendar, purity and impurity, marriage, shraddha, penance and inheritance. For centuries the code becomes the law of Bengali Hindus; later British courts translate its section on inheritance. A tradition recorded by Colebrooke in 1810 has Raghunandana studying under Sarvabhauma together with Raghunatha Shiromani and Chaitanya; the hagiographies do not confirm it."
+  kind: religious
+  region: bengal
+  persons: []
+  places: ["#navadvipa"]
+  sources: ["D. C. Sen, History of Bengali Language and Literature (1911), p. 74–75", "The Dayatattwa of Raghunandana, 2nd ed. (1904), p. i–ii (Colebrooke 1810)", "material-culture/research/smriti-facts.md"]
+  hagiography: ["ЧБ Ади 8.26–28 (Нимай учился у Гангадаса)"]
+  lila_events: []
+  items: [mc-smarta-pandit, mc-hl-four-classmates]
+  period: P15
+  evidence: scholarship
+  disputed: {ru: "Годы жизни Рагхунанданы и время свода известны приблизительно (ок. 1540–1570).", en: "Raghunandana's dates and those of the code are approximate (c. 1540–1570)."}

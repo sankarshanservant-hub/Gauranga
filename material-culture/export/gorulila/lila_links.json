@@ -9,7 +9,8 @@
   "mc-night",
   "mc-scholar-titles",
   "mc-smarta-pandit",
-  "mc-snakes"
+  "mc-snakes",
+  "mc-st-clay-linga"
  ],
  "cb-0015": [
   "mc-tulasi-mancha"
@@ -62,6 +63,7 @@
   "mc-pond-and-ghat",
   "mc-sindur-kunkuma",
   "mc-st-birth-impurity",
+  "mc-st-eight-parts-day",
   "mc-sutika-ghar"
  ],
  "cb-0034": [
@@ -245,7 +247,8 @@
   "mc-auspicious-gifts",
   "mc-hl-no-tea-no-tobacco",
   "mc-khai-chida",
-  "mc-pan"
+  "mc-pan",
+  "mc-st-eight-parts-day"
  ],
  "cb-0081": [
   "mc-sastra-subjects"
@@ -389,6 +392,7 @@
   "mc-palanquin-rank",
   "mc-pradakshina",
   "mc-st-cloth-colours",
+  "mc-st-daughter-house",
   "mc-st-wedding-months",
   "mc-summer-heat",
   "mc-tilak-shikha-thread",
@@ -1349,7 +1353,8 @@
   "mc-scents"
  ],
  "cc-0302": [
-  "mc-palm-leaf-notes"
+  "mc-palm-leaf-notes",
+  "mc-st-scribe"
  ],
  "cc-0303": [
   "mc-elephants-horses"
@@ -2332,7 +2337,8 @@
   "mc-jasmines",
   "mc-palm-leaf-notes",
   "mc-six-seasons",
-  "mc-spring-vasanta"
+  "mc-spring-vasanta",
+  "mc-st-scribe"
  ],
  "cc-4009": [
   "mc-chaturmasya",
