@@ -833,3 +833,258 @@
   notes:
     ru: "По аюрведе пахту не пьют вечером и в холод (Амиш 1902, с. 40); днём в жару она лучшее питьё. С бадами — гхол-бада (rc-phula-bara)."
     en: "By Ayurveda buttermilk is not drunk in the evening or in the cold (Amish 1902, p. 40); in the heat of the day it is the best drink. With badas it is ghol-bada (rc-phula-bara)."
+
+# ───────────────────────── Порция 4: молочное — пайас, кхир, чида, пули ─────────────────────────
+
+- id: rc-paramanna
+  title: {ru: "Параманна — сладкий рис в молоке с гхи", en: "Paramanna — sweet rice in milk with ghee"}
+  card: mc-payasa
+  served:
+    - {ref: "ЧЧ Мадхья 3.53", ru: "Шантипур: *са-гхр̣та-па̄йаса* в новых глиняных горшочках", en: "Shantipur: *sa-ghrita-payasa* in new clay pots"}
+    - {ref: "ЧЧ Мадхья 15.217", ru: "Пури, Сарвабхаума: *гхр̣та-сикта парама̄нна* в глиняных горшочках, сверху — бананы чампа, уваренное молоко и манго", en: "Puri, Sarvabhauma: *ghrita-sikta paramanna* in clay pots, topped with champa bananas, thickened milk and mango"}
+    - {ref: "ЧЧ Мадхья 15.89", ru: "Панихати: Рагхава готовит Кришне сладкий рис", en: "Panihati: Raghava cooks sweet rice for Krishna"}
+  from_hagiography:
+    ru: "Рис, сваренный в молоке, политый гхи (*гхр̣та-сикта*), в новых глиняных горшочках; у Сарвабхаумы сверху — бананы чампа, *гхана-дугдха* (уваренное молоко) и манго."
+    en: "Rice cooked in milk, sprinkled with ghee (*ghrita-sikta*), in new clay pots; at Sarvabhauma’s topped with champa bananas, *ghana-dugdha* (thickened milk) and mango."
+  ingredients:
+    - {ru: "ароматный рис камини или гобиндобхог (новый, непропаренный)", en: "fragrant kamini or gobindobhog rice (new, unparboiled)", qty: "80 г"}
+    - {ru: "цельное коровье молоко", en: "whole cow’s milk", qty: "1,5 л"}
+    - {ru: "батаса или кханда (либо нолен-гур — зимой)", en: "batasa or khanda (or nolen gur — in winter)", qty: "120 г"}
+    - {ru: "гхи", en: "ghee", qty: "1 ст. л."}
+    - {ru: "мелкий кардамон, молотый; крупинка камфоры", en: "small cardamom, ground; a grain of camphor", qty: "4 коробочки / щепоть"}
+    - {ru: "бананы чампа, спелое манго (по сезону)", en: "champa bananas, ripe mango (in season)", qty: "2 шт. / 1 шт."}
+  method:
+    ru:
+      - "Рис промой и обсуши; смажь зёрна каплей гхи."
+      - "Молоко вскипяти в широком горшке, всыпь рис и вари прямо в молоке, без воды, всё время мешая со дна."
+      - "Когда рис почти готов и молоко загустело наполовину, клади батасу — с ней молоко не створожится."
+      - "Как только пайас стал густым, сними с огня: перестоявший невкусен."
+      - "Вмешай кардамон и растёртую камфору; разлей по новым горшочкам, полей гхи, сверху — ломтики бананов и манго."
+    en:
+      - "Wash and dry the rice; coat the grains with a drop of ghee."
+      - "Boil the milk in a wide pot, add the rice and cook it straight in the milk, without water, stirring from the bottom all the time."
+      - "When the rice is nearly done and the milk reduced by half, add the batasa — with it the milk does not split."
+      - "As soon as the payasa is thick, take it off: an over-cooked one is dull."
+      - "Stir in cardamom and crushed camphor; pour into new clay pots, sprinkle with ghee, top with slices of banana and mango."
+  source_of_method: "Пак-пранали, с. 455–456 («камини чалер паес»: «прежде вместо розовой воды клали камфору и кардамон»)"
+  evidence: hagiography
+  offering:
+    ru: "Пайас подносят в новом глиняном горшочке, накрытом листом; на поверхность — лист туласи. Пока варишь — не пробуй и не нюхай; помешивай чистой лопаткой, не касаясь ею ничего другого."
+    en: "Payasa is offered in a new clay pot covered with a leaf; a tulasi leaf on the surface. While cooking, neither taste nor sniff it; stir with a clean paddle that touches nothing else."
+  notes:
+    ru: "⚠ Изюм, фисташки, розовую воду поздних книг опускаем — аромат даёт камфора, как в ЧЧ Антья 6.58. Сахар-рафинад заменён батасой/кхандой."
+    en: "⚠ The raisins, pistachios and rose water of later books are omitted — camphor gives the scent, as in CC Antya 6.58. Refined sugar replaced by batasa/khanda."
+
+- id: rc-gopinatha-kshira
+  title: {ru: "Кхир Гопинатхи — «амрита-кели»", en: "Gopinatha’s kshira — ‘amrita-keli’"}
+  card: mc-gopinatha-kshira
+  served:
+    - {ref: "ЧЧ Мадхья 4.117–118", ru: "Ремуна: каждый вечер Гопинатхе подносят кхир в двенадцати глиняных горшочках; за нектарный вкус его зовут «амрита-кели», а по всей земле — «Гопинатха-кхир»", en: "Remuna: every evening Gopinatha is offered kshira in twelve clay pots; for its nectarean taste it is called ‘amrita-keli’, and all over the world ‘Gopinatha-kshira’"}
+    - {ref: "ЧЧ Мадхья 4.127–139", ru: "Гопинатх прячет горшочек для Мадхавендры Пури — Он «Кширачора»", en: "Gopinatha hides a pot for Madhavendra Puri — He is ‘Kshira-chora’"}
+    - {ref: "ЧЧ Мадхья 4.205–207", ru: "Махапрабху в Ремуне: из двенадцати горшочков Он берёт пять, семь отдаёт пуджари", en: "Mahaprabhu at Remuna: of the twelve pots He takes five and gives seven to the pujari"}
+  from_hagiography:
+    ru: "Вечерний *кш̣ӣра* в двенадцати глиняных горшочках; «такого нигде больше не готовят». Состав в житии не назван: в переводе — «сладкий рис»."
+    en: "An evening *kshira* in twelve clay pots; ‘nowhere else is it made’. The composition is not given: the Russian translation says ‘sweet rice’."
+  ingredients:
+    - {ru: "цельное молоко (лучше от коров, пасущихся на траве)", en: "whole milk (best from grass-fed cows)", qty: "2 л"}
+    - {ru: "ароматный мелкий рис", en: "small fragrant rice", qty: "50 г"}
+    - {ru: "кханда или мисри", en: "khanda or misri", qty: "120 г"}
+    - {ru: "гхи", en: "ghee", qty: "1 ч. л."}
+    - {ru: "камфора (крупинка), мелкий кардамон", en: "camphor (a grain), small cardamom", qty: "щепоть / 3 коробочки"}
+  method:
+    ru:
+      - "Молоко вари в широком горшке на тихом огне, непрерывно помешивая и соскребая пенки со стенок обратно, пока не уварится на треть."
+      - "Всыпь промытый и смазанный гхи рис и вари, пока зёрна не разойдутся и кхир не станет густым и кремовым."
+      - "Добавь кханду, дай раствориться; уваривай ещё немного."
+      - "Сними, вмешай кардамон и камфору; разлей по двенадцати маленьким глиняным горшочкам."
+    en:
+      - "Cook the milk in a wide pot over a gentle fire, stirring without pause and scraping the skin from the sides back in, until reduced by a third."
+      - "Add the washed, ghee-coated rice and cook until the grains break down and the kshira is thick and creamy."
+      - "Add the khanda, let it melt, reduce a little more."
+      - "Take off, stir in cardamom and camphor; pour into twelve small clay pots."
+  source_of_method: "Реконструкция: кшира «три части выпарить, одна остаётся» — Миштанна-пак 1898, гл. 1; рис в молоке — Пак-пранали, с. 455–456. Подлинный рецепт храма Ремуны не опубликован."
+  evidence: later-reconstruction
+  offering:
+    ru: "Главный урок этого блюда — в житии: Мадхавендра Пури устыдился даже желания узнать вкус кхира прежде, чем его поднесут (ЧЧ Мадхья 4.119–121). Варя кхир для Господа, не пробуй и не думай о вкусе для себя; горшочки ставь в ряд, накрыв листьями, на каждый — лист туласи."
+    en: "The real lesson of this dish is in the hagiography: Madhavendra Puri was ashamed even of wishing to know the kshira’s taste before it was offered (CC Madhya 4.119–121). Cooking kshira for the Lord, do not taste it or think of its taste for yourself; set the pots in a row covered with leaves, a tulasi leaf on each."
+  notes:
+    ru: "Двенадцать горшочков — число из жития. Пустой горшок Мадхавендра Пури разбил и каждый день съедал по черепку."
+    en: "Twelve pots is the number in the text. Madhavendra Puri broke the empty pot and ate one shard a day."
+
+- id: rc-ghana-dugdha
+  title: {ru: "Гхана-дугдха — уваренное молоко (кшира)", en: "Ghana-dugdha — reduced milk (kshira)"}
+  card: mc-dairy
+  served:
+    - {ref: "ЧЧ Мадхья 3.53", ru: "Шантипур: в каждом из трёх подношений — горшок *гхана̄варта-дугдха*", en: "Shantipur: in each of the three offerings a pot of *ghanavarta-dugdha*"}
+    - {ref: "ЧЧ Мадхья 15.217", ru: "Пури, Сарвабхаума: *гханадугдха* поверх параманны", en: "Puri, Sarvabhauma: *ghanadugdha* over the paramanna"}
+    - {ref: "ЧЧ Антья 6.58", ru: "Панихати: *гхана̄вр̣та-дугдха* для дугдха-чиды", en: "Panihati: *ghanavrita-dugdha* for the dugdha-chida"}
+  from_hagiography:
+    ru: "Молоко, уваренное до густоты (*гхана-а̄варта* — «многократно увариваемое»), подают отдельным горшком и кладут в другие сладости."
+    en: "Milk boiled down until thick (*ghana-avarta* — ‘reduced again and again’) is served in its own pot and added to other sweets."
+  ingredients:
+    - {ru: "цельное молоко, без воды", en: "whole milk, unwatered", qty: "2 л (выход ≈ 500–600 мл)"}
+    - {ru: "кханда или мисри (по желанию)", en: "khanda or misri (optional)", qty: "60 г"}
+  method:
+    ru:
+      - "Молоко лей в широкую неглубокую сковороду-караи и вари на ровном огне."
+      - "Мешай не переставая, соскребая пенки со стенок и дна обратно в молоко."
+      - "Для густого кширa выпари три части из четырёх; для твёрдого (кхоа) — почти всё."
+      - "Сладкое — в самом конце; остуди в глиняном горшке."
+    en:
+      - "Pour the milk into a wide shallow karai and boil over an even fire."
+      - "Stir without stopping, scraping the skin from the sides and bottom back into the milk."
+      - "For thick kshira boil away three parts in four; for firm khoa, nearly all."
+      - "Sweeten only at the very end; cool in a clay pot."
+  source_of_method: "Миштанна-пак 1898, гл. 1 («три части молока выпарив, одну оставить — густой кшир; почти всё — кхоа»; «молоко без воды даёт белый кшир, разбавленное — тёмный»)"
+  evidence: hagiography
+  offering:
+    ru: "Молоко для Господа не разбавляют и не покупают у того, кто разбавляет. Горшок кширы ставят рядом с пайасом; лист туласи."
+    en: "Milk for the Lord is never watered and never bought from one who waters it. The pot of kshira stands beside the payasa; a tulasi leaf."
+  notes:
+    ru: "Из такого кширa делают долгохранящиеся сладости *кш̣ӣраса̄ра* (ЧЧ Антья 10.26). Анахронизмов нет."
+    en: "Such kshira is the base of the long-keeping *kshirasara* sweets (CC Antya 10.26). No anachronisms."
+
+- id: rc-dadhi-chida
+  title: {ru: "Дадхи-чида Панихати", en: "Dadhi-chida of Panihati"}
+  card: mc-dadhi-chida
+  served:
+    - {ref: "ЧЧ Антья 6.51–57", ru: "Панихати, берег Ганги: Нитьянанда «наказывает» Рагхунатху Даса — накормить всех спутников простоквашей с чидой; сотни горшков, тысячи гостей", en: "Panihati, the Ganga bank: Nityananda ‘punishes’ Raghunatha Dasa — he must feed all the associates curd and chida; hundreds of pots, thousands of guests"}
+  from_hagiography:
+    ru: "Чиду замачивают в горячем молоке (*тапта-дугдхе*); половину смешивают с простоквашей (*дадхи*), сахаром (*чини*) и бананами (*кала̄*). Каждому гостю — по два глиняных горшка (*кун̣д̣ӣ*): в одном дадхи-чида, в другом дугдха-чида."
+    en: "Chida is soaked in hot milk (*tapta-dugdhe*); half is mixed with curd (*dadhi*), sugar (*chini*) and bananas (*kala*). Each guest gets two clay pots (*kundi*): dadhi-chida in one, dugdha-chida in the other."
+  ingredients:
+    - {ru: "чида (плющеный рис)", en: "chida (flattened rice)", qty: "250 г"}
+    - {ru: "горячее молоко", en: "hot milk", qty: "500 мл"}
+    - {ru: "густая простокваша", en: "thick curd", qty: "400 г"}
+    - {ru: "чини/кханда", en: "chini/khanda", qty: "80 г"}
+    - {ru: "спелые бананы", en: "ripe bananas", qty: "3 шт."}
+  method:
+    ru:
+      - "Чиду перебери и один раз ополосни водой."
+      - "Залей горячим молоком и дай набухнуть 10–15 минут."
+      - "Отожми лишнее молоко (оно пригодится для дугдха-чиды), смешай чиду с простоквашей и сахаром."
+      - "Вмешай бананы, размятые или ломтиками, и разложи по глиняным горшочкам."
+    en:
+      - "Pick over the chida and rinse it once in water."
+      - "Pour hot milk over it and let it swell 10–15 minutes."
+      - "Press out the extra milk (keep it for the dugdha-chida), mix the chida with the curd and sugar."
+      - "Fold in the bananas, mashed or sliced, and spoon into clay pots."
+  source_of_method: "Житие (состав и способ); ополаскивание чиды — Пак-пранали, с. 456"
+  evidence: hagiography
+  offering:
+    ru: "В Панихати первым поднесли Господу: Нитьянанда в медитации призвал Махапрабху, и Тот, незримый другим, ел из каждого горшка (Антья 6.65–80). Подавай в двух горшках, накрыв листом; лист туласи."
+    en: "At Panihati the Lord was served first: Nityananda in meditation called Mahaprabhu, and He, unseen by others, ate from every pot (Antya 6.65–80). Serve in two pots covered with a leaf; a tulasi leaf."
+  notes:
+    ru: "Праздник чида-дадхи в Панихати празднуют и сейчас — в светлую тринадцатую лунного месяца джьяйштха. Чида — «чистая» пища: её может есть и строгий брахман, даже купленную."
+    en: "The chida-dadhi festival at Panihati is still kept — on the bright thirteenth of Jyaishtha. Chida is a ‘pure’ food: even a strict brahmin may eat it, even bought."
+
+- id: rc-dugdha-chida
+  title: {ru: "Дугдха-чида с бананами чампа, гхи и камфорой", en: "Dugdha-chida with champa bananas, ghee and camphor"}
+  card: mc-dadhi-chida
+  served:
+    - {ref: "ЧЧ Антья 6.58", ru: "Панихати: другую половину чиды смешали с уваренным молоком, бананами чампа, сахаром, гхи и камфорой", en: "Panihati: the other half of the chida was mixed with thickened milk, champa bananas, sugar, ghee and camphor"}
+    - {ref: "ЧЧ Мадхья 3.54", ru: "Шантипур: *дугдха-чид̣а̄-кала̄*", en: "Shantipur: *dugdha-chida-kala*"}
+    - {ref: "ЧЧ Мадхья 15.216", ru: "Пури, Сарвабхаума: *дугдха-чид̣а̄*", en: "Puri, Sarvabhauma: *dugdha-chida*"}
+  from_hagiography:
+    ru: "Рецепт дан почти полностью: чида, замоченная в горячем молоке, + *гхана̄вр̣та-дугдха* (уваренное молоко) + бананы *ча̄̐па̄* + *чини* + *гхр̣та* + *карпӯра*."
+    en: "The recipe is given almost in full: chida soaked in hot milk + *ghanavrita-dugdha* (reduced milk) + *champa* bananas + *chini* + *ghrita* + *karpura*."
+  ingredients:
+    - {ru: "чида", en: "chida", qty: "250 г"}
+    - {ru: "горячее молоко", en: "hot milk", qty: "500 мл"}
+    - {ru: "уваренное молоко (rc-ghana-dugdha)", en: "reduced milk (rc-ghana-dugdha)", qty: "300 мл"}
+    - {ru: "бананы чампа (мелкие ароматные)", en: "champa bananas (small fragrant)", qty: "4 шт."}
+    - {ru: "чини/кханда", en: "chini/khanda", qty: "80 г"}
+    - {ru: "гхи", en: "ghee", qty: "2 ст. л."}
+    - {ru: "камфора съедобная (бхимсени)", en: "edible camphor (bhimseni)", qty: "крупинка с рисовое зерно"}
+  method:
+    ru:
+      - "Чиду ополосни и замочи в горячем молоке на 10 минут."
+      - "Вмешай уваренное молоко и сахар."
+      - "Добавь бананы ломтиками и растопленное гхи."
+      - "Камфору разотри с щепотью сахара и вмешай в самом конце."
+    en:
+      - "Rinse the chida and soak it in hot milk for 10 minutes."
+      - "Stir in the reduced milk and the sugar."
+      - "Add the bananas in slices and the melted ghee."
+      - "Crush the camphor with a pinch of sugar and fold it in at the very end."
+  source_of_method: "Житие (состав)"
+  evidence: hagiography
+  offering:
+    ru: "Камфоры — едва-едва: её аромат для Господа, а не для повара. Подавай в глиняном горшке рядом с дадхи-чидой; лист туласи."
+    en: "Only the least pinch of camphor: its fragrance is for the Lord, not the cook. Serve in a clay pot beside the dadhi-chida; a tulasi leaf."
+  notes:
+    ru: "Камфора — съедобная (*карпӯра*), не та, что для светильников."
+    en: "The camphor is the edible kind (*karpura*), not lamp camphor."
+
+- id: rc-kshira-puli
+  title: {ru: "Кшира-пули — рисовые пирожки, сваренные в молоке", en: "Kshira-puli — rice dumplings simmered in milk"}
+  card: mc-pitha-puli
+  served:
+    - {ref: "ЧЧ Мадхья 3.50", ru: "Шантипур: *кш̣ӣрапулӣ, на̄рикела, йата пӣт̣ха̄ иш̣т̣а*", en: "Shantipur: *kshirapuli, narikela, yata pitha ishta*"}
+    - {ref: "ЧЧ Мадхья 15.215", ru: "Пури, Сарвабхаума: *кш̣ӣра-пули, на̄рикела-пулӣ*", en: "Puri, Sarvabhauma: *kshira-puli, narikela-puli*"}
+  from_hagiography:
+    ru: "Пули — пирожки-полумесяцы; *кш̣ӣра-пули* — в молоке, *на̄рикела-пулӣ* — с кокосом. Подробностей нет."
+    en: "Puli are crescent dumplings; *kshira-puli* are in milk, *narikela-puli* with coconut. No details."
+  ingredients:
+    - {ru: "рисовая мука (свежемолотая на дхенки)", en: "rice flour (freshly pounded in the dhenki)", qty: "200 г"}
+    - {ru: "кипяток", en: "boiling water", qty: "≈ 220 мл"}
+    - {ru: "тёртый кокос", en: "grated coconut", qty: "1 кокос (≈ 200 г)"}
+    - {ru: "гур (финиковый нолен-гур — зимой)", en: "gur (date nolen gur in winter)", qty: "150 г"}
+    - {ru: "молоко", en: "milk", qty: "1 л"}
+    - {ru: "мелкий кардамон", en: "small cardamom", qty: "3 коробочки"}
+  method:
+    ru:
+      - "Начинка: кокос с половиной гура уваривай на сковороде, помешивая, пока масса не станет липкой; остуди."
+      - "Рисовую муку замеси на кипятке, накрой, дай постоять и вымеси мягко, смочив руки."
+      - "Отщипывай шарики, расплющивай в ладони, клади начинку, складывай полумесяцем и защипывай край."
+      - "Молоко вскипяти и уварь на треть; опусти пули и вари на тихом огне, пока не всплывут и не станут прозрачными по краю."
+      - "Добавь оставшийся гур, когда молоко чуть остынет (горячее с гуром створаживается), и кардамон."
+    en:
+      - "Filling: cook the coconut with half the gur in a pan, stirring, till sticky; cool."
+      - "Knead the rice flour with boiling water, cover, let it rest, then knead soft with wet hands."
+      - "Pinch off balls, flatten in the palm, fill, fold into a crescent and crimp."
+      - "Boil the milk and reduce by a third; drop in the puli and simmer until they float and look clear at the edge."
+      - "Add the rest of the gur when the milk has cooled a little (hot milk curdles with gur), and the cardamom."
+  source_of_method: "Миштанна-пак 1898, с. 260–263 («бхапа-пули», «дудхе аотано пули»); Мукундарам, изд. 1868, с. 141 (кшира-пули у Кхулланы)"
+  evidence: later-reconstruction
+  offering:
+    ru: "Пули лепят в чистой одежде, после омовения; горшок с пули подносят целиком. Лист туласи."
+    en: "Puli are shaped in clean clothes after bathing; the pot of puli is offered whole. A tulasi leaf."
+  notes:
+    ru: "Пули и питха — зимняя радость, на праздник урожая в пауше. Анахронизмов нет."
+    en: "Puli and pitha are a winter joy, for the harvest festival in Paush. No anachronisms."
+
+- id: rc-narikela-puli
+  title: {ru: "Нарикела-пули — пирожки с кокосом, на пару", en: "Narikela-puli — steamed coconut dumplings"}
+  card: mc-pitha-puli
+  served:
+    - {ref: "ЧЧ Мадхья 15.215", ru: "Пури, Сарвабхаума: *на̄рикела-пулӣ*", en: "Puri, Sarvabhauma: *narikela-puli*"}
+    - {ref: "ЧЧ Мадхья 3.50", ru: "Шантипур: *на̄рикела* среди питх", en: "Shantipur: *narikela* among the pithas"}
+  from_hagiography:
+    ru: "Пули с кокосом. Способ не описан."
+    en: "Coconut puli. The method is not described."
+  ingredients:
+    - {ru: "рисовая мука", en: "rice flour", qty: "200 г"}
+    - {ru: "кипяток", en: "boiling water", qty: "≈ 220 мл"}
+    - {ru: "тёртый кокос", en: "grated coconut", qty: "200 г"}
+    - {ru: "гур или кханда", en: "gur or khanda", qty: "100 г"}
+    - {ru: "кардамон, щепоть камфоры", en: "cardamom, a pinch of camphor", qty: "по вкусу"}
+  method:
+    ru:
+      - "Начинку из кокоса и гура уварь до липкости, вмешай кардамон."
+      - "Тесто — как для кшира-пули; слепи полумесяцы с начинкой."
+      - "Сварить: опусти в кипящую воду и вынь, когда всплывут, — или поставь на пар над горшком, накрыв тканью (бхапа-пули)."
+      - "Остуди в холодной воде, чтобы не слиплись."
+    en:
+      - "Cook the coconut and gur filling until sticky; add cardamom."
+      - "Dough as for kshira-puli; shape filled crescents."
+      - "Cook: drop into boiling water and lift out when they float — or steam over a pot under a cloth (bhapa-puli)."
+      - "Cool in cold water so they do not stick."
+  source_of_method: "Миштанна-пак 1898, с. 260–263 («бхапа-пули»)"
+  evidence: later-reconstruction
+  offering:
+    ru: "На банановом листе, в ряд; лист туласи."
+    en: "On a banana leaf, in a row; a tulasi leaf."
+  notes:
+    ru: "Анахронизмов нет."
+    en: "No anachronisms."
