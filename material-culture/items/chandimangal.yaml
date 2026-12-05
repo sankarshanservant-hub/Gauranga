@@ -248,3 +248,336 @@
   images: []
   game: {model: "морской корабль-дингá: нос-макара, каюта, гребцы, мачта", where: ["ganga-ghat"],
          notes: "см. mc-boat-types, mc-river-trade, mc-hl-harmad-armada"}
+
+- id: mc-cm-simhala-barter
+  title: {ru: "Обмен «одно на другое»: товары купца на Ланке", en: "Barter 'this for that': the merchant's goods in Lanka"}
+  rubric: town
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 128–129 (перевод — 05-voyage.md). Купец Дханапати перечисляет царю
+      Симхалы, что он даст в обмен: за оленей — коней, за кокосы — раковины-*шанкха*, за сушёный имбирь — танки, за
+      джут и *шон* — белые опахала, за стекло — сапфир, за куркуму — *горочану*, за сахар — камфору и т. д. Это
+      поэтическая шутка: купец везёт дешёвое и требует драгоценное, рифмуя пары; правдоподобен лишь сам перечень
+      бенгальских товаров вывоза (зерно, бобовые, гхи и масло в кувшинах, джут, сахар, куркума, имбирь). Царь даёт
+      100 кахан «на стряпню».
+    en: >-
+      Poem of c. 1590s: Mukundaram, ed. 1868, pp. 128–129 (translation in 05-voyage.md). The merchant Dhanapati lists
+      to the king of Simhala what he will give in exchange: deer for horses, coconuts for conch shells, dried ginger for
+      tankas, jute and *shon* for white yak-tail whisks, glass for sapphire, turmeric for *gorochana*, sugar for camphor,
+      etc. It is a poetic joke: the merchant brings the cheap and demands the precious in rhyming pairs; only the list of
+      Bengal's exports is credible (grain, pulses, ghee and oil in jars, jute, sugar, turmeric, ginger). The king gives
+      100 kahans 'for cooking'.
+  text:
+    ru: >-
+      За море бенгальский купец вёз то, чем богата его земля: рис и бобовые, масло и гхи в кувшинах, сахар, куркуму,
+      сушёный имбирь, джут и циновки. Назад он надеялся привезти то, чего в Бенгалии нет, — коней, слонов, сандал,
+      жемчуг, камфору, белые опахала из хвостов яка, драгоценные камни. Торговали не столько на деньги, сколько обменом
+      «одно на другое», и в поэме купец торгуется рифмованными парами, как на ярмарке. Пока шёл торг, царь страны давал
+      гостю содержание на стол.
+    en: >-
+      Across the sea a Bengal merchant carried what his land was rich in: rice and pulses, oil and ghee in jars, sugar,
+      turmeric, dried ginger, jute and mats. He hoped to bring back what Bengal lacked — horses, elephants, sandalwood,
+      pearls, camphor, white yak-tail whisks, precious stones. Trade went less by money than by barter, 'this for that',
+      and in the poem the merchant bargains in rhyming pairs as at a fair. While the bargaining lasted, the king of the
+      country gave his guest an allowance for his table.
+  hagiography: []
+  sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 128–129; перевод — primary/chandimangal/05-voyage.md"]
+  images: []
+  game: {model: "диалог обмена: таблица «что везём — что хотим»", where: ["ganga-ghat"],
+         notes: "см. mc-river-trade, mc-ports-chittagong-satgaon, mc-hl-yak-tail-for-four-panas"}
+
+- id: mc-cm-poor-hunters-year
+  title: {ru: "Год бедной охотницы (бāромāсья Пхуллары)", en: "A poor huntress's year (Phullara's baromasya)"}
+  rubric: home
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 42–43 (перевод — 03-baromasya.md). Жанр «двенадцати месяцев»: Пхуллара
+      рассказывает, как живёт бедная семья: хижина из листьев с подпорой из клещевины, протекающая в дожди, пиявки,
+      голод в Чайтре, рваное *допатта* вместо одеяла, старое ватное *кхуна* в пыли, заложенная за малый сер глиняная
+      миска, *амани* в ямке в полу. Зима — «пять т»: *тула* (вата), *тули*, *тайла* (масло), *тамбула*, *тапана* (огонь).
+    en: >-
+      Poem of c. 1590s: Mukundaram, ed. 1868, pp. 42–43 (translation in 03-baromasya.md). In the 'twelve months' genre
+      Phullara tells how a poor family lives: a leaf hut with a castor-wood post that leaks in the rains, leeches, hunger in
+      Chaitra, a torn *dopatta* instead of a blanket, an old cotton *khuna* quilt full of dust, an earthen bowl pawned for a
+      small ser, *amani* kept in a hole in the floor. Winter needs 'the five t's': *tula* (cotton), *tuli*, *taila* (oil),
+      *tambula* (betel), *tapana* (fire).
+  text:
+    ru: >-
+      Бедные жили в хижине из листьев, где крышу подпирал шест из клещевины. В жару торговать на рынке тяжко, в дожди
+      хижина течёт, ноги в пиявках, а река заливает тропы. Зимой греются у костра из хвороста, «колени к солнцу и огню»,
+      укрываясь старым ватным одеялом; богатому же, говорили, нужны «пять т» — вата, подушка, масло, бетель и жаровня.
+      Весной, в Чайтре, до нового урожая наступал голод: глиняную миску закладывали за малую меру риса, а рисовую воду
+      хранили в ямке в полу.
+    en: >-
+      The poor lived in a hut of leaves whose roof was propped by a castor-wood pole. In the heat it is hard to sell at
+      market; in the rains the hut leaks, leeches cling to the legs, and the river floods the paths. In winter they warm
+      themselves at a fire of sticks, 'knees to sun and fire', under an old cotton quilt — while the rich, people said,
+      need 'the five t's': cotton, pillow, oil, betel and brazier. In spring, in Chaitra, before the new harvest came
+      hunger: the earthen bowl was pawned for a small measure of rice, and rice-water was kept in a hole in the floor.
+  hagiography: []
+  sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 42–43; перевод — primary/chandimangal/03-baromasya.md"]
+  images: []
+  game: {model: "хижина бедняков по сезонам: протечки, костёр, пустые горшки", where: ["map/villages"],
+         notes: "см. mc-chala-hut, mc-cold-season, mc-poor-brahmin-life"}
+
+- id: mc-cm-poet-flight-tax
+  title: {ru: "Как поэт бежал от сборщиков податей (ок. 1590)", en: "How the poet fled the tax-gatherers (c. 1590)"}
+  rubric: town
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 3–4, «Причина создания книги» (перевод — 07-intro.md). Автобиография
+      поэта: при Ман Сингхе местным правителем стал Мамуд Шариф; землю мерили укороченной верёвкой (15 *катха* за *куда*),
+      пустошь записывали как пашню, меняла давал за танку на 2½ аны меньше и брал ежедневный процент, танка шла за
+      10 ан; господина Гопинатху Нанди заточили, стражники стерегли двери крестьян. Семья поэта бежала из Дамуньи, жила
+      подаянием маслодела Джаду Кунду, пока не нашла покровителя — раджу Арады. Это свидетельство конца XVI в., не
+      эпохи Махапрабху.
+    en: >-
+      Poem of c. 1590s: Mukundaram, ed. 1868, pp. 3–4, 'Why this book was made' (translation in 07-intro.md). The
+      poet's autobiography: under Man Singh, Mamud Sharif became local ruler; land was measured with a shortened rope
+      (15 kathas to the kuda), waste land was recorded as tilled, the money-changer gave 2½ annas less per tanka and took
+      daily interest, a tanka fetched 10 annas; the lord Gopinatha Nandi was imprisoned, guards watched the peasants'
+      doors. The poet's family fled Damunya, lived on the alms of the oilman Jadu Kundu until it found a patron, the raja
+      of Arada. This is evidence of the late 16th century, not of Mahaprabhu's time.
+  text:
+    ru: >-
+      Сборщики податей мерили поле укороченной верёвкой, и крестьянин платил за землю, которой у него не было; пустоши
+      записывали как пашню. Меняла при размене серебряной танки удерживал часть и каждый день брал проценты, а зерно и
+      коров, которые все бросились продавать, никто не покупал. Чтобы крестьяне не разбежались, у дверей ставили стражу.
+      Семья поэта всё же ушла ночью, по рекам, без масла для омовения, с плачущим от голода ребёнком; у пруда поэт
+      поднёс богине стебли кувшинки — и во сне получил повеление слагать песнь.
+    en: >-
+      Tax-gatherers measured fields with a shortened rope, so the peasant paid for land he did not have; waste land was
+      recorded as tilled. The money-changer kept back part of every silver tanka he changed and took interest daily, and the
+      grain and cattle everyone rushed to sell found no buyers. To stop the peasants running away, guards were posted at
+      their doors. The poet's family fled all the same, by the rivers, without oil to bathe with, the child crying with
+      hunger; by a pond the poet offered water-lily stalks to the goddess — and in a dream was bidden to compose a song.
+  hagiography: []
+  sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 3–4; перевод — primary/chandimangal/07-intro.md"]
+  images: []
+  game: {model: "фоновая история для кодекса: «век спустя»", where: ["map/villages"],
+         notes: "см. mc-revenue-collector, mc-peasant-revenue, mc-moneylender, mc-silver-taka"}
+
+- id: mc-cm-stri-achar
+  title: {ru: "Женские свадебные обряды: нить, драка у ворот, «плата за подъём»", en: "Women's wedding customs: the thread, the gate brawl, the 'bed-rising money'"}
+  rubric: rites
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 77–78 (перевод — 06-rites.md). На свадьбе Дханапати и Кхулланы: мать
+      невесты собирает «снадобья», чтобы зять был покорен (верёвка из носа буйвола, желчь рыбы кой, коровий череп,
+      кислое молоко из ослиного молока) — поэт пишет это с иронией; партии жениха и невесты дерутся у ворот, пока тесть не
+      разнимет; тёща совершает *стри-ачара*: измеряет нитью губы и руки жениха и привязывает её к невесте, обвивает
+      жениха семь раз «нитью *айо*» с веретеном и завязывает на краю сари невесты; наутро шутники требуют «плату за
+      подъём с постели» (50 кахан).
+    en: >-
+      Poem of c. 1590s: Mukundaram, ed. 1868, pp. 77–78 (translation in 06-rites.md). At the wedding of Dhanapati and
+      Khullana: the bride's mother collects 'charms' to make the groom docile (a buffalo's nose-rope, koi-fish gall, a cow's
+      skull, curd of donkey's milk) — the poet writes this ironically; the groom's and bride's parties brawl at the gate
+      until the father-in-law parts them; the mother-in-law performs the *stri-achara*: she measures the groom's lips and
+      hands with a thread and ties it to the bride, winds the 'aio thread' round the groom seven times with its spindle and
+      knots it to the end of the bride's sari; next morning jesters demand 'bed-rising money' (50 kahans).
+  text:
+    ru: >-
+      Кроме брахманского обряда, у свадьбы была своя, женская половина. Когда жених подъезжал к дому невесты со
+      светильниками и музыкой, у ворот затевалась шуточная потасовка двух партий — с толкотнёй, бранью и комьями земли.
+      Потом мать невесты встречала зятя: омывала ему ноги, давала воду и кислое молоко, мерила нитью его губы и руки и
+      привязывала эту нить к дочери — «чтобы муж никогда не открыл рта для брани». Замужние женщины семь раз обвивали
+      жениха благой нитью. А наутро шутники не выпускали молодых, пока не получали «плату за подъём с постели».
+    en: >-
+      Besides the brahminical rite, a wedding had its women's half. When the groom arrived at the bride's house with lamps
+      and music, a mock scuffle broke out at the gate between the two parties — shoving, abuse and clods of earth. Then the
+      bride's mother received her son-in-law: she washed his feet, gave him water and curd, measured his lips and hands with
+      a thread and tied the thread to her daughter — 'so that the husband never opens his mouth to scold'. The married
+      women wound an auspicious thread round the groom seven times. And next morning jesters would not let the couple out
+      until they got their 'bed-rising money'.
+  hagiography: []
+  sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 77–78; перевод — primary/chandimangal/06-rites.md"]
+  images: []
+  game: {model: "свадебная сцена: ворота, светильники, тёща с подносом и нитью", where: ["mishra-house/courtyard"],
+         notes: "см. mc-wedding-rite, mc-wedding-procession, mc-adhivasa"}
+
+- id: mc-cm-hunters-wedding
+  title: {ru: "Свадьба охотников: выкуп и лук в приданое", en: "A hunters' wedding: bride-price and a bow for dowry"}
+  rubric: rites
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 29–30 (перевод — 06-rites.md). Сватает брахман-пурохит охотников;
+      выкуп (*пан*) за невесту — 12 кахан, плата свахе — 12 пана, пять орехов и два сера патоки; лагна — воскресенье,
+      13-я титхи, Ревати; *гандха-адхиваса*, навес-*чхадна*, *алипана*, 16 матрик, носилки несут *багди*; невесту сажают на
+      доску поверх тигровой шкуры, приданое — лук и три стрелы; Арундхати и *ладжа-хома*; вечером молодые едят рыбу и
+      мясо. Жёны охотников кричат «Хари!».
+    en: >-
+      Poem of c. 1590s: Mukundaram, ed. 1868, pp. 29–30 (translation in 06-rites.md). The hunters' brahmin purohit is the
+      match-maker; the bride-price (*pan*) is 12 kahans, the match-maker's fee 12 panas, five areca nuts and two sers of
+      gur; the lagna is Sunday, the 13th tithi, Revati; the *gandha-adhivasa*, the *chhadna* canopy, *alipana*, the 16
+      Mothers, a palanquin carried by Bagdis; the bride sits on a plank over a tiger-skin, the dowry is a bow and three
+      arrows; Arundhati and the *laja-homa*; in the evening the couple eat fish and meat. The hunters' wives cry 'Hari!'.
+  text:
+    ru: >-
+      Даже у лесных охотников свадьба шла по брахманскому образцу: родовой пурохит находил невесту, читал альманах,
+      ставил навес и кувшин, совершал *адхивасу* с куркумой. Но были и свои черты: у низших каст семья жениха платила за
+      невесту выкуп — двенадцать каханов каури, — а сваху награждали патокой и орехами. Невесту сажали на свадебную доску
+      поверх тигровой шкуры, а в приданое отец давал лук и три острых стрелы. Вечером молодые вкушали рыбу и мясо, и пять
+      ночей жених жил в доме тестя.
+    en: >-
+      Even among forest hunters a wedding followed the brahminical pattern: the family purohit found the bride, read the
+      almanac, set up the canopy and the pot, and performed the *adhivasa* with turmeric. But it had its own features:
+      among the lower castes the groom's family paid a bride-price — twelve kahans of cowries — and the match-maker was
+      rewarded with molasses and areca nuts. The bride was seated on the wedding plank over a tiger-skin, and as dowry her
+      father gave a bow and three sharp arrows. In the evening the couple ate fish and meat, and for five nights the groom
+      lived in his father-in-law's house.
+  hagiography: []
+  sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 29–30; перевод — primary/chandimangal/06-rites.md"]
+  images: []
+  game: {model: "вариант свадебной сцены для деревни низших каст", where: ["map/villages"],
+         notes: "см. mc-wedding-rite, mc-marriage-age, mc-adhivasa"}
+
+- id: mc-cm-birth-days
+  title: {ru: "Дни после родов: отвар, Шаштхи, «восемь бобов»", en: "The days after birth: the decoction, Shashthi, the 'eight pulses'"}
+  rubric: rites
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 132–133 (перевод — 06-rites.md). Роды Кхулланы: подруги ведут её в
+      родильную, растирают маслом, кладут в рот *кхаи*; зовут повитуху; у дверей вешают сеть, тростник и сандалию;
+      огонь зажигают соломой из кровли; у двери — Шаштхи и коровий череп; три дня — лечебный отвар, на 6-й день —
+      Шаштхи с ночным бдением, на 8-й — *ат-калаи* («восемь бобовых»), на 9-й — неясный обряд, на 31-й — снова Шаштхи;
+      звездочёты по «Дипике» и «Бхасвати» составляют гороскоп. Подтверждает и уточняет mc-sutika-ghar.
+    en: >-
+      Poem of c. 1590s: Mukundaram, ed. 1868, pp. 132–133 (translation in 06-rites.md). Khullana's childbirth: friends lead
+      her to the birth-room, rub her with oil, put *khai* in her mouth; a midwife is called; a net, a cane and a sandal are
+      hung at the door; the fire is lit with straw from the thatch; at the door Shashthi and a cow's skull; three days of
+      medicinal decoction, on the 6th day Shashthi with a night vigil, on the 8th the *at-kalai* ('eight pulses'), on the
+      9th an unclear rite, on the 31st Shashthi again; astrologers cast the horoscope from the Dipika and Bhasvati.
+      Confirms and refines mc-sutika-ghar.
+  text:
+    ru: >-
+      Когда младенец рождался, служанка бежала с вестью, а у входа в родильную хижину вешали обереги — сеть, тростник и
+      сандалию. Огонь в хижине разжигали соломой, выдернутой из кровли, и поддерживали всё время. Три дня мать пила
+      варёный лечебный отвар; на шестую ночь чтили богиню Шаштхи, охранительницу детей, и не спали до утра. На восьмой
+      день раздавали детям восемь видов жареных бобов, а через месяц, на тридцать первый день, снова чтили Шаштхи.
+      Звездочёты тем временем составляли по книгам гороскоп и предсказывали ребёнку судьбу.
+    en: >-
+      When a child was born, the maid ran with the news, and charms were hung at the entrance of the lying-in hut — a net,
+      a cane and a sandal. The fire in the hut was lit with straw pulled from the thatch and kept burning all the time. For
+      three days the mother drank a boiled medicinal decoction; on the sixth night Shashthi, the guardian of children, was
+      worshipped and no one slept till morning. On the eighth day eight kinds of parched pulses were given out to the
+      children, and after a month, on the thirty-first day, Shashthi was worshipped again. Meanwhile astrologers cast the
+      horoscope from their books and foretold the child's fate.
+  hagiography: []
+  sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 132–133; перевод — primary/chandimangal/06-rites.md"]
+  images: []
+  game: {model: "сутика-гхар: обереги у входа, огонь, события 6-го и 8-го дня", where: ["mishra-house/sutika-ghar"],
+         notes: "см. mc-sutika-ghar, mc-horoscope, mc-banyan-shashthi, mc-birth-music"}
+
+- id: mc-cm-womans-toilette
+  title: {ru: "Туалет знатной женщины: гребень, зеркало с ручкой, цирюльница", en: "A lady's toilette: comb, handled mirror, the barber-woman"}
+  rubric: dress
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 97 (Лахана) и с. 101 (Кхуллана); перевод — 06-rites.md. Служанка
+      приносит из кладовой ларец украшений; гребень, зеркало с ручкой; волосы в душистом масле, узел «клюв попугая»;
+      *напитини* (жена цирюльника) убирает ступни (алта), *малини* приносит гирлянду; *каджал*, *синдур*, серьги, пояс-цепь,
+      лиф-*канчули*; золотые *кундалики*, цветы *бакула* в волосах, серебряные *пашули*, *тулакоти*, наручья, шёлковое сари,
+      золотые *чуди* и запирающиеся раковинные браслеты, ожерелья из алмаза, сапфира, жемчуга, коралла; кувшин и коробка
+      для бетеля в руках, *нупуры* на ногах.
+    en: >-
+      Poem of c. 1590s: Mukundaram, ed. 1868, p. 97 (Lahana) and p. 101 (Khullana); translation in 06-rites.md. The maid
+      brings the ornament-box from the store-room; comb, handled mirror; hair in scented oil, the 'parrot's beak' knot; the
+      *napitini* (barber's wife) adorns the feet (alta), the *malini* brings a garland; *kajal*, *sindur*, ear-rings, a
+      waist-chain, a *kanchuli* bodice; gold *kundalikas*, *bakula* flowers in the hair, silver *pashulis*, *tulakotis*,
+      armlets, a silk sari, gold *churis* and locked conch-shell bangles, necklaces of diamond, sapphire, pearl and coral;
+      a water-jug and a betel-box in the hands, *nupuras* on the feet.
+  text:
+    ru: >-
+      Наряжаясь к приходу мужа, хозяйка дома велела служанке принести из кладовой ларец с украшениями. Волосы расчёсывали
+      гребнем, умащали душистым маслом и собирали в узел, глядясь в зеркало с ручкой. Приходила жена цирюльника и
+      расписывала ступни красной краской, цветочница приносила гирлянду. Затем — сурьма для глаз, *синдур* в проборе
+      (знак замужней), серьги, ожерелья, золотые браслеты рядом с раковинными, ножные браслеты со звоном. Сари надевали
+      шёлковое, а в руки брали кувшин с водой и коробочку с бетелем.
+    en: >-
+      Dressing for her husband's coming, the lady of the house had the maid bring the ornament-box from the store-room.
+      The hair was combed, oiled with scented oil and gathered in a knot before a handled mirror. The barber's wife came
+      and painted the feet with red dye, the flower-woman brought a garland. Then kohl for the eyes, *sindur* in the
+      parting (the sign of a married woman), ear-rings, necklaces, gold bangles beside the conch-shell ones, chiming
+      anklets. The sari was silk, and in her hands she took a water-jug and a little betel-box.
+  hagiography: []
+  sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 97, 101; перевод — primary/chandimangal/06-rites.md"]
+  images: []
+  game: {model: "женский набор: ларец, гребень, зеркало с ручкой, раковинные браслеты", where: ["mishra-house/courtyard"],
+         notes: "см. mc-silk-kinds, mc-child-ornaments; для Шачи и Вишнуприи — скромный вариант"}
+
+- id: mc-cm-wedding-gifts
+  title: {ru: "Свадебные дары и приданое купцов", en: "Merchants' wedding gifts and dowry"}
+  rubric: rites
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 76–78 (перевод — 06-rites.md). Сваха Джанардана несёт от жениха на
+      коромыслах: масло, *синдур*, бетель и арека, чашу душистого порошка, манго, гранаты, *кхаи*, кувшины гхи и кислого
+      молока, *кшира-пури*, воду Ганги, кокосы, сахар, рис и дал, попарно холощёных козлов, рыбу, крашеные ткани,
+      *горочану*, раковину, опахало, сандал, *каджал*, зеркало. Отец невесты даёт колесницу, слона, коня, носилки, золотое
+      ожерелье, наутро — камни и десять *бхаров* раковин *дакшинаварта*; женщины — сари (белые, *нет*, шёлковые) и шкатулку
+      каури; тёща — *панча-ратну*. Размеры богатства поэтичны.
+    en: >-
+      Poem of c. 1590s: Mukundaram, ed. 1868, pp. 76–78 (translation in 06-rites.md). The match-maker Janardana carries
+      from the groom on poles: oil, *sindur*, betel and areca, a bowl of scented powder, mangoes, pomegranates, *khai*, pots
+      of ghee and curd, *kshira-puri*, Ganga water, coconuts, sugar, rice and dal, gelded goats in pairs, fish, dyed cloth,
+      *gorochana*, a conch, a whisk, sandal, *kajal*, a mirror. The bride's father gives a chariot, an elephant, a horse, a
+      palanquin, a gold necklace, next morning gems and ten *bhars* of *dakshinavarta* conches; the women give saris
+      (white, *net*, silk) and a box of cowries; the mother-in-law gives the *pancharatna*. The scale is poetic.
+  text:
+    ru: >-
+      Перед свадьбой из дома жениха в дом невесты шла целая процессия носильщиков с коромыслами: масло и *синдур*, бетель и
+      орехи, фрукты, воздушный рис, кувшины гхи и кислого молока, сладости, вода Ганги, рис и бобовые, рыба, козы,
+      крашеные ткани, зеркало и сурьма. Всё это несли рядами под пение, а впереди шёл сваха-брахман. Отец невесты, в свою
+      очередь, одаривал зятя, а на прощанье мать вкладывала дочери в руку «пять драгоценностей». Подруги дарили
+      молодым сари и шкатулку, полную каури.
+    en: >-
+      Before the wedding a whole procession of porters with carrying-poles went from the groom's house to the bride's:
+      oil and *sindur*, betel and areca, fruit, puffed rice, pots of ghee and curd, sweets, Ganga water, rice and pulses,
+      fish, goats, dyed cloth, a mirror and kohl. It was all carried in rows to singing, with the brahmin match-maker in
+      front. The bride's father in turn gave gifts to his son-in-law, and at parting the mother placed 'the five gems' in
+      her daughter's hand. Friends gave the couple saris and a box full of cowries.
+  hagiography: []
+  sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 76–78; перевод — primary/chandimangal/06-rites.md"]
+  images: []
+  game: {model: "процессия даров (таттва): носильщики с коромыслами", where: ["navadvipa/lanes"],
+         notes: "см. mc-wedding-rite, mc-wedding-procession, mc-adhivasa"}
+
+- id: mc-cm-lullaby
+  title: {ru: "Колыбельная матери", en: "A mother's lullaby"}
+  rubric: home
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 133 (перевод — 06-rites.md, с. 133.3–4): колыбельная Кхулланы
+      «Иди, дитятко, иди ко мне» (*ай ре ай бачха*) — небесные цветы, ожерелье, *кшира-кханда*, *чуа*, бетель с камфарой,
+      женитьба на царевне; ребёнок спит на подушке, его обмахивают опахалом. Форма близка к бенгальским народным
+      колыбельным (*гхумпарани*).
+    en: >-
+      Poem of c. 1590s: Mukundaram, ed. 1868, p. 133 (translation in 06-rites.md, p. 133.3–4): Khullana's lullaby 'Come,
+      little one, come to me' — sky-flowers, a necklace, *kshira-khanda*, *chua*, betel with camphor, marriage to a
+      princess; the child sleeps on a pillow and is fanned with a whisk. The form is close to Bengali folk lullabies
+      (*ghumparani*).
+  text:
+    ru: >-
+      Укачивая сына, мать пела ему: «Иди, дитятко, иди ко мне! О чём ты плачешь? Сорву тебе небесный цветок, сплету
+      ожерелье, накормлю сладким молоком, умащу благовониями, а вырастешь — женю на царской дочери». Ребёнка натирали
+      шафраном, мускусом и сандалом, клали спать на подушку и обмахивали опахалом. Такие колыбельные — с обещаниями
+      сладостей и свадьбы — пели в Бенгалии из поколения в поколение.
+    en: >-
+      Rocking her son, the mother sang: 'Come, little one, come to me! Why are you crying? I'll pluck you a flower from the
+      sky, string you a necklace, feed you sweet milk, anoint you with perfumes, and when you grow up I'll marry you to a
+      king's daughter.' The child was rubbed with saffron, musk and sandal, laid to sleep on a pillow and fanned with a
+      whisk. Such lullabies — promising sweets and a wedding — were sung in Bengal from generation to generation.
+  hagiography: []
+  sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 133; перевод — primary/chandimangal/06-rites.md"]
+  images: []
+  game: {model: "звуковой фон двора: колыбельная (текст — наш перевод)", where: ["mishra-house/courtyard"],
+         notes: "Шачи укачивает Нимая — см. детские лилы в житиях"}
