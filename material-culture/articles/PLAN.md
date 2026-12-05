@@ -38,7 +38,7 @@
 | 24 | neighbours-faiths | **Соседи по вере: Чанди, Манаса, Дхарма, пиры.** Кому поклонялись соседи, — спокойно и с вайшнавской позиции. | Улицы Навадвипы, Кази | `worship.yaml` (chandi, manasa), `shunya.yaml`, `life.yaml` (pirs-fakirs), `chandimangal.yaml` | 3 | ⬜ |
 | 25 | night-and-danger | **Ночь, воры и разбойники.** Темнота, факелы, стража, дакойты, тигры, оружие патанов. | Ночные сцены, путь | `life.yaml` (night, torches, watchmen, dacoits, weapons-pathans), `fauna.yaml` (tiger) | 3 | ⬜ |
 | 26 | gauda-capital | **Гауда — столица султанов.** Цитадель, ворота, мечети, монетный двор, хабши, пальмовые хижины. | Рамакели, Гауда | `epoch.yaml`, `socform.yaml`, `pires.yaml`, `highlights.yaml` | 3 | ⬜ |
-| 27 | crafts-trades | **Ремёсла и касты Навадвипы.** Ткачи, гончары, шанкхари, гопы, маякары, кузнецы, ростовщики; как Нимай ходил по лавкам. | Прогулки Нимая по рынку (ЧБ Ади 12) | `town.yaml`, `society.yaml`, `dasgupta.yaml`, `habib.yaml` (craft-map) | 2 | ⬜ |
+| 27 | crafts-trades | **Ремёсла и касты Навадвипы.** Ткачи, гончары, шанкхари, гопы, маякары, кузнецы, ростовщики; как Нимай ходил по лавкам. | Прогулки Нимая по рынку (ЧБ Ади 12) | `town.yaml`, `society.yaml`, `dasgupta.yaml`, `habib.yaml` (craft-map) | 2 | ✅ |
 
 ## Журнал
 
