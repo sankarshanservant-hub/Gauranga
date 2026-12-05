@@ -40,7 +40,7 @@
             "M. Broo, Haribhaktivilāsa of Sanātana Gosvāmin, vol. 1 (Brill 2023), CC BY-NC-ND"]
   images: []
   game: {model: "рукопись на пальмовых листьях между двумя дощечками, перевязанная шнуром (пуди), ~40×5 см",
-         where: ["vrindavana"], notes: "предмет-«справочник»: из карточки кликом — к правилам ХБВ"}
+         where: ["vrindavan"], notes: "предмет-«справочник»: из карточки кликом — к правилам ХБВ"}
 
 - id: mc-hbv-morning-routine
   title: {ru: "Утро вайшнава: брахма-мухурта", en: "A Vaishnava's morning: the brahma-muhurta"}
@@ -753,3 +753,243 @@
   images: []
   game: {model: "гардероб Божества: шёлковые дхоти/чадар (жёлтый, алый), крошечный кафтан и тюрбан, пояс; без синего
          (индиго) на хлопке", where: ["mishra-house/thakur-ghar"]}
+
+- id: mc-hbv-tulasi-grove
+  title: {ru: "Роща туласи у дома и храма", en: "The tulasi grove by house and temple"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 9.98–113 (поклонение туласи в её роще: аргхья, сандал, цветы, рис, поклон; обход по правую руку; особенно на
+      двадаши); 9.115–124 (дом без амалаки, туласи и вайшнавов — «как место кремации»; сажать у храмов и святых мест;
+      поливать кувшинами и из вёдер водяного колеса — *йантра-гхатӣ*; шраддха в её тени); 9.182–199 (глина от корней —
+      на голову; дерево туласи: огонь для бхоги и хомы, полено в погребальном костре, чётки и шейные бусы); 7 (изд. 1909:
+      рвать листья с позволения, не в двадаши и др. запретные дни). Туласи у Мурари, Харидаса — ЧЧ Антья 3.100, 11.
+    en: >-
+      HBV 9.98–113 (worship of tulasi in her grove: arghya, sandal, flowers, rice, prostration; walk round her keeping
+      her on the right; especially on dvadashi); 9.115–124 (a house without amalaki, tulasi and Vaishnavas is "like a
+      cremation ground"; plant by temples and holy places; water with pots and from the buckets of a water-wheel —
+      *yantra-ghati*; shraddha in her shade); 9.182–199 (clay from her roots — on the head; tulasi wood: fire for bhoga
+      and homa, a log in the funeral pyre, japa beads and neck beads); 7 (1909 ed.: pick leaves with her leave, not on
+      dvadashi and other barred days). Tulasi at Haridasa's cave — CC Antya 3.100.
+  text:
+    ru: >-
+      Где живёт вайшнав, там растёт туласи — не одним кустом, а целой рощицей у дома и у храма; в житиях о таком доме
+      говорят, что без туласи и вайшнавов он «как место кремации». Утром её поливают из кувшина, а большую рощу — из
+      вёдер водяного колеса; ей подносят сандал, цветы и рис, кланяются до земли и обходят, держа справа. Листья рвут
+      бережно, попросив позволения, и не в запретные дни. Ничто от туласи не пропадает: глиной от её корней касаются
+      лба, сухими стволами топят очаг, на котором варят для Господа, полено туласи кладут в погребальный костёр, а из
+      её дерева точат бусины чёток и шейных бус.
+    en: >-
+      Where a Vaishnava lives, tulasi grows — not as a single bush but as a little grove by the house and the temple; a
+      house without tulasi and Vaishnavas is said to be "like a cremation ground". In the morning she is watered from a
+      pot, and a large grove from the buckets of a water-wheel; she is offered sandal, flowers and rice, one bows to the
+      ground and walks round her keeping her on the right. Leaves are picked gently, after asking her leave, and not on
+      barred days. Nothing of tulasi is wasted: clay from her roots touches the forehead, dry stems feed the hearth on
+      which the Lord's food is cooked, a tulasi log is laid in the funeral pyre, and from her wood the beads of japa
+      and neck malas are turned.
+  hagiography: ["ЧЧ Антья 3.100"]
+  sources: ["Хари-бхакти-виласа 9.98–199 (санскр., ОД); 7 (изд. 1909)"]
+  images: []
+  game: {model: "грядка-роща туласи (кусты 40–80 см) у тхакур-гхара, глиняный кувшин для полива; рядом амалаки",
+         where: ["mishra-house/courtyard", "mishra-house/backyard"], notes: "утренний полив и обход — повторяемое действие"}
+
+- id: mc-hbv-fast-foods
+  title: {ru: "Пост экадаши и хавишья накануне", en: "The ekadashi fast and havishya on the eve"}
+  rubric: kitchen
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 12.30–32 (пост для всех варн, ашрамов и женщин, от 8 до 80 лет, в обе половины месяца; царь Рукмангада
+      объявлял барабаном); 12.40 (не нарушают поста: вода, корни, плоды, молоко, гхи, лекарство); 12.41 (в Шаяни,
+      Паршва-париварттини и Прабодхини посвящённому — ни плодов, ни кореньев); 13.3–4 (дашами: одна трапеза хавишьи —
+      непропаренный рис, мунг, ячмень, кунжут, нивара, хеленча, каменная/морская соль, коровьи гхи и простокваша, манго,
+      джекфрут, банан, амалаки, сахар кроме гура; не жарить в масле); 13.4–5 (нельзя: есть из кансы, масур, мёд, нут,
+      кодрава, второй раз есть, азартные игры); 13 (бдение с пением, парана на двадаши, не в «хари-васару»). Изд. 1891.
+      Экадаши в житиях — mc-ekadashi.
+    en: >-
+      HBV 12.30–32 (the fast for all varnas, ashramas and women, from 8 to 80, in both fortnights; King Rukmangada had it
+      proclaimed by drum); 12.40 (not breaking the fast: water, roots, fruit, milk, ghee, medicine); 12.41 (on Shayani,
+      Parshva-parivartini and Prabodhini the initiate takes not even fruit or roots); 13.3–4 (dashami: one meal of
+      havishya — unparboiled rice, mung, barley, sesame, nivara, helencha, rock/sea salt, cow's ghee and curd, mango,
+      jackfruit, banana, amalaki, sugar but not gur; no frying in oil); 13.4–5 (not: eating from kansa, masur, honey,
+      chickpea, kodrava, a second meal, gambling); 13 (vigil with singing, parana on dvadashi, not in "hari-vasara").
+      1891 ed.
+  text:
+    ru: >-
+      Накануне экадаши едят один раз и просто — хавишью: белый непропаренный рис, мунг-дал, немного зелени вроде
+      хеленчи, коровье гхи и простоквашу, банан, манго, амалаки, соль каменную или морскую; ничего, жаренного в масле,
+      и не из бронзовой посуды-кансы; ни чечевицы масур, ни нута, ни мёда. В сам экадаши не едят зерна: кто может —
+      постится полностью, остальным позволены вода, плоды, коренья, молоко и гхи. Пост держат все — мужчины и женщины,
+      юноши и старики, от восьми до восьмидесяти лет. Ночь проводят без сна, с пением, музыкой и чтением Пуран перед
+      Господом, а пост прерывают утром двенадцатого дня в положенный час.
+    en: >-
+      On the eve of ekadashi one eats once and simply — havishya: white unparboiled rice, mung dal, a few greens such as
+      helencha, cow's ghee and curd, banana, mango, amalaki, rock or sea salt; nothing fried in oil and nothing from
+      bronze kansa ware; no masur lentils, chickpeas or honey. On ekadashi itself no grain is eaten: those who can fast
+      completely, others may take water, fruit, roots, milk and ghee. Everyone keeps the fast — men and women, young
+      and old, from eight to eighty. The night is spent awake with singing, music and the reading of Puranas before the
+      Lord, and the fast is broken on the morning of the twelfth day at the proper hour.
+  hagiography: ["ЧБ Ади 6", "ЧЧ Ади 15.9"]
+  sources: ["Хари-бхакти-виласа 12.30–41, 13.3–5 (изд. 1891, санскр. с бенг. пер., ОД)"]
+  images: []
+  game: {model: "глиняный горшок хавишьи на одном очаге; на экадаши — блюдо фруктов (банан, манго, амалаки) и молоко",
+         where: ["mishra-house/kitchen"], notes: "календарь: дашами → экадаши (без зерна) → двадаши-парана"}
+
+- id: mc-hbv-dola-swing
+  title: {ru: "Дола: качели Господа на помосте", en: "Dola: the Lord's swing on a platform"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 14.100–102 (Чайтра шукла-двадаши: особая бхога, почитание вайшнавов, «великое арати», благовонные порошки;
+      качели на высоком помосте снаружи, чтобы видели все; каждую стражу — пуджа и качание, день и ночь с пением; комм.
+      Санатаны — флаги, вымпелы, тораны, качели на крепких шёлковых тканях между двух столбов; иные качают месяц);
+      14.103–104 (в Пури — в полнолуние Пхалгуны; по примеру Джаганнатхи справлять Дола-, Чандана-, Снана-, Ратха-ятру в
+      те же дни). Явление Махапрабху — Пхалгуна-пурнима, Дол-пурнима (ЧЧ Ади 13.89–95).
+    en: >-
+      HBV 14.100–102 (Chaitra shukla-dvadashi: special bhoga, honouring Vaishnavas, the "great arati", fragrant powders;
+      a swing on a high platform outside so all can see; every watch — puja and swinging, day and night with singing;
+      Sanatana's comm. — flags, pennants, toranas, the swing hung on strong silk cloths between two posts; some swing
+      Him a month); 14.103–104 (at Puri — on the Phalguna full moon; following Jagannatha, keep Dola, Chandana, Snana
+      and Ratha yatras on the same days). Mahaprabhu appeared on Phalguna purnima, Dol purnima (CC Adi 13.89–95).
+  text:
+    ru: >-
+      Весной Господа выносят из храма и сажают на качели. Под открытым небом ставят высокий помост, чтобы всем было
+      видно, украшают его флагами, вымпелами и арками, а сиденье подвешивают на крепких шёлковых полотнищах между двух
+      столбов. Господа осыпают душистой пудрой, подносят Ему особое угощение, чествуют вайшнавов — омывают им ноги,
+      дарят гирлянды — и тихо раскачивают качели под пение. Каждые три часа пуджа и качание повторяются, весь день и
+      всю ночь; утром с песнями Господа возвращают в храм. В Пури Дола приходится на полнолуние Пхалгуны — тот самый
+      день, когда в Навадвипе родился Махапрабху.
+    en: >-
+      In spring the Lord is carried out of the temple and set on a swing. A high platform is built in the open so that
+      everyone can see, adorned with flags, pennants and arches, and the seat is hung on strong silk cloths between two
+      posts. The Lord is showered with fragrant powder and given a special feast, Vaishnavas are honoured — their feet
+      washed, garlands given — and the swing is gently rocked to singing. Every three hours the puja and swinging are
+      repeated, all day and all night; in the morning the Lord is brought back to the temple with songs. At Puri Dola
+      falls on the Phalguna full moon — the very day Mahaprabhu was born in Navadvipa.
+  hagiography: ["ЧЧ Ади 13.89–95"]
+  sources: ["Хари-бхакти-виласа 14.100–104 с комм. «Диг-даршини» (изд. 1891, ОД)"]
+  images: []
+  game: {model: "дола-мандапа: помост ~1,5 м, два резных столба, сиденье-качели на шёлковых полотнищах, флажки, торана из
+         листьев манго", where: ["navadvipa", "puri/jagannatha-temple"], notes: "событие Пхалгуна-пурнимы"}
+
+- id: mc-hbv-janmashtami-sutika
+  title: {ru: "Джанмаштами: «родильная комната» для Господа", en: "Janmashtami: a 'birth room' for the Lord"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 15.246 сл. (Джанмаштами обязательна для всех, пост и ночная пуджа); 15.416–431 (сутика-гриха: самоцветы,
+      тонкий шёлк, обереги, гирлянды над входами, «всё как в Гокуле»; кувшины благополучия, колокольчики, раковины,
+      смоченный ячмень, свастики, лотосы; обереги родильной комнаты — железный меч, светильник, мутовка, вода, горчица,
+      огонь, пест у двери; образ Шаштхи; в середине — Деваки на ложе с младенцем, рядом Яшода с дочерью; на картине —
+      боги, Васудева, спящие стражи Камсы, Калия, Нанда и пастухи; образ из золота, серебра, меди, латуни, глины,
+      дерева, самоцветов или нарисованный — 15.421); далее аргхья луне, джата-карма. Изд. 1891 и англ. пер. (пересказ).
+      Обереги бенгальской родильной — ср. mc-sutika-ghar.
+    en: >-
+      HBV 15.246 ff. (Janmashtami binding on all; fast and night puja); 15.416–431 (the sutika-griha: gems, fine silk,
+      amulets, garlands over the doors, "all as in Gokula"; auspicious pots, bells, conches, soaked barley, svastikas,
+      lotuses; birth-room guards — an iron sword, a lamp, a churning stick, water, mustard, fire, a pestle at the door;
+      an image of Shashthi; in the middle Devaki on a couch with the Babe, Yashoda with her daughter beside; painted —
+      gods, Vasudeva, Kamsa's sleeping guards, Kaliya, Nanda and the cowherds; the image of gold, silver, copper,
+      brass, clay, wood, gems, or painted — 15.421); then arghya to the moon, jata-karma. 1891 ed. and English (retold).
+  text:
+    ru: >-
+      В ночь Джанмаштами в храме устраивают настоящую родильную комнату — «всё как в Гокуле». Над входами висят
+      гирлянды, стоят кувшины благополучия, на полу рисуют свастики и лотосы, кругом — проросший ячмень, звон
+      колокольчиков и раковин. Как в любой бенгальской родильной, у двери кладут пест, держат огонь, светильник,
+      горчичные зёрна и железный меч от недобрых сил, ставят образ богини Шаштхи, хранительницы детей. Посередине —
+      Деваки на ложе, «как расплавленное золото», с младенцем Кришной, рядом Яшода с новорождённой дочкой; на стене
+      нарисованы боги с гирляндами в небе, Васудева, уснувшие стражи Камсы, змей Калия в Ямуне, Нанда и пастухи.
+      Фигуры лепят из глины, режут из дерева, отливают из металла — или просто пишут красками. Весь день постятся, а в
+      полночь совершают пуджу рождения и подносят аргхью луне.
+    en: >-
+      On Janmashtami night a real birth room is set up in the temple — "all as in Gokula". Garlands hang over the doors,
+      auspicious pots stand about, svastikas and lotuses are drawn on the floor, all around is sprouted barley and the
+      ring of bells and conches. As in any Bengali birth room, a pestle lies by the door, a fire, a lamp, mustard seeds
+      and an iron sword are kept against evil powers, and an image of the goddess Shashthi, guardian of children, is set
+      up. In the middle is Devaki on a couch, "like molten gold", with the Babe Krishna, and beside her Yashoda with her
+      newborn daughter; on the wall are painted gods with garlands in the sky, Vasudeva, Kamsa's sleeping guards, the
+      serpent Kaliya in the Yamuna, Nanda and the cowherds. The figures are modelled in clay, carved in wood, cast in
+      metal — or simply painted. The day is fasted, and at midnight the birth puja is done and arghya offered to the
+      moon.
+  hagiography: ["ЧБ Ади 3", "ЧЧ Ади 13"]
+  sources: ["Хари-бхакти-виласа 15.246–500, особ. 15.416–431 (изд. 1891, ОД; англ. пер. — пересказ)"]
+  images: []
+  game: {model: "декорация-диорама «сутика-гриха»: ложе с фигурой Деваки и младенца, глиняные фигурки, кувшины, пест у
+         двери, светильник, роспись на стене", where: ["mishra-house/thakur-ghar", "navadvipa/shrivasa-house"],
+         notes: "сравнить с mc-sutika-ghar: тот же набор оберегов, что в родильной Шачи"}
+
+- id: mc-hbv-karttika
+  title: {ru: "Карттика: ряды светильников и месяц воздержания", en: "Karttika: rows of lamps and a month of restraint"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 16.1–30 (обет Карттики, утреннее омовение); 16.99–149 (лампада на вершине храма над калашей — 16.130–137; ряды
+      светильников внутри и снаружи храма — 16.138–149); 16.169–171 (вставать в последнюю стражу ночи, будить Господа,
+      арати, слушать о дхарме, идти на реку); 16.187–190 (нельзя: раджамаша, нишпава, патол, баклажан, соленья,
+      рыба, мясо, чужая еда и постель); 16.195–210 (Радха-Дамодара, «Дамодараштака»); 15.61 (Карттика — последний месяц
+      чатурмасьи). Англ. пер. вил. 16 и изд. 1891 — пересказ.
+    en: >-
+      HBV 16.1–30 (the Karttika vow, morning bath); 16.99–149 (a lamp atop the temple above the kalasha — 16.130–137;
+      rows of lamps inside and outside the temple — 16.138–149); 16.169–171 (rise in the last watch of night, wake the
+      Lord, arati, hear dharma, go to the river); 16.187–190 (not: rajamasha, nishpava, patol, aubergine, pickles, fish,
+      meat, another's food or bed); 16.195–210 (Radha-Damodara, the Damodarashtaka); 15.61 (Karttika closes the
+      chaturmasya).
+  text:
+    ru: >-
+      Осенний месяц Карттика посвящён Дамодаре — Кришне, связанному верёвкой любви Яшоды. Встают затемно, в последнюю
+      стражу ночи, будят Господа молитвами и идут к реке на омовение. Вечером храм светится: на шесте над венчающим
+      кувшином-калашей горит высокая лампада, видная издалека, а внутри и снаружи вдоль стен выстраивают ряды маленьких
+      глиняных светильников. Весь месяц обходятся без бобов, патола, баклажанов, солений, не едят чужой еды и не спят
+      на чужой постели. Поют «Дамодараштаку» и поклоняются Радхе и Дамодаре.
+    en: >-
+      The autumn month of Karttika is dedicated to Damodara — Krishna bound by Yashoda's rope of love. One rises in the
+      dark, in the last watch of the night, wakes the Lord with prayers and goes to the river to bathe. In the evening
+      the temple glows: on a pole above the crowning kalasha pot a tall lamp burns, seen from afar, and inside and
+      outside along the walls rows of little clay lamps are set out. All month one does without beans, patol,
+      aubergines and pickles, does not eat another's food or sleep in another's bed. The Damodarashtaka is sung and
+      Radha and Damodara are worshipped.
+  hagiography: []
+  sources: ["Хари-бхакти-виласа 16.1–210 (англ. пер. вил. 16 и изд. 1891, ОД — пересказ); 15.61"]
+  images: []
+  game: {model: "ряды глиняных светильников-прадипов вдоль стены храма; шест с лампадой над калашей (высота +2 м)",
+         where: ["mishra-house/thakur-ghar", "navadvipa/shrivasa-house"], notes: "вечерняя подсветка сцены в месяц Карттика"}
+
+- id: mc-hbv-prabodhini-ratha
+  title: {ru: "Пробуждение Господа и ночная колесница", en: "The Lord's awakening and the night chariot"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 16 (Прабодхини, изд. 1891 ~16.170–183): великая пуджа с цветами, плодами, камфорой, агуру, кумкумой; Господа
+      сажают на колесницу; ночью царь сам провозит Его по городу под большие трубы, по дороге со светильниками, с танцем
+      и пением (16.176); тянуть колесницу Кришны — великая заслуга (16.177); плясать перед колесницей «как танцовщица»
+      (16.178), петь и играть перед ней (16.180); украшать флагами (16.183). 15 (Виджая-дашами: Господа с луком и
+      колчаном на колеснице). Ратха-ятра в Пури — mc-rathayatra-chariots; 14.104 (следовать Пури).
+    en: >-
+      HBV 16 (Prabodhini, 1891 ed. ~16.170–183): a great puja with flowers, fruit, camphor, aguru, kunkuma; the Lord is
+      set on a chariot; at night the king himself draws Him through the town to great trumpets, along a road lit with
+      lamps, with dance and song (16.176); pulling Krishna's chariot is a great merit (16.177); dance before the chariot
+      "like a dancing-girl" (16.178), sing and play before it (16.180); adorn it with flags (16.183). 15 (Vijaya-dashami:
+      the Lord with bow and quiver on a chariot).
+  text:
+    ru: >-
+      В конце Карттики Господь «просыпается» после четырёх месяцев сна. Ему совершают великую пуджу — с горами цветов и
+      плодов, с камфорой, агуру и кумкумой, — а потом сажают на колесницу, украшенную флагами. Ночью колесницу везут по
+      городу под рёв больших труб, по улице, освещённой светильниками; правитель сам берётся за верёвку, и за каждый
+      шаг, на который тянут колесницу Кришны, обещана великая заслуга. Перед ней пляшут, поют и играют на инструментах
+      — так же, как в Пури перед колесницами Джаганнатхи, где этот танец потом вёл Махапрабху.
+    en: >-
+      At the end of Karttika the Lord "wakes" after four months of sleep. A great puja is done for Him — with heaps of
+      flowers and fruit, camphor, aguru and kunkuma — and then He is set on a chariot adorned with flags. At night the
+      chariot is drawn through the town to the roar of great trumpets, along a street lit with lamps; the ruler himself
+      takes the rope, and for every step Krishna's chariot is pulled great merit is promised. Before it people dance,
+      sing and play instruments — just as at Puri before Jagannatha's chariots, where Mahaprabhu later led the dance.
+  hagiography: ["ЧЧ Мадхья 13.1–80"]
+  sources: ["Хари-бхакти-виласа 16.170–183 (изд. 1891, ОД; англ. пер. — пересказ); 15 (виджайотсава)"]
+  images: []
+  game: {model: "малая деревянная колесница-ратха на 4 колёсах (~3 м), флаги, факелы и светильники вдоль улицы, трубы-
+         карна", where: ["navadvipa/lane"], notes: "ночное событие: шествие, игрок тянет верёвку"}
