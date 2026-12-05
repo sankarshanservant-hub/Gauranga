@@ -174,7 +174,7 @@
   sources: ["Śuddhitattvam, Калькутта 1908, с. 8–10 — ОД"]
   images: []
   game: {model: "у вдовы: глиняная/каменная тарелка или лист вместо бронзовой, циновка из тростника вместо кровати",
-         where: ["mishra-house/courtyard"], codex: hs_widow}
+         where: ["mishra-house/courtyard"]}
 
 - id: mc-st-sahamarana
   title: {ru: "Сахамарана: что о ней говорит смрити", en: "Sahamarana: what the smriti says"}
@@ -244,3 +244,243 @@
   game: {model: "скины женских персонажей: замужняя — красная/цветная ткань с краем на голове, узел волос с цветами,
          серебряные ножные браслеты, золото на руках и шее; девушка — белая ткань; вдова — белая без каймы",
          where: ["navadvipa/lane", "ganga-ghat"]}
+
+- id: mc-st-after-cremation
+  title: {ru: "Возвращение с кремации: ним, огонь и камень", en: "Home from the cremation: neem, fire and a stone"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ШТ 1908, с. 312–313 (место костра: расчистить мотыгой, обмазать навозом, черта; голова умершего — на юг);
+      с. 363–365 (Яджнавалкья 3.7–13 и др.: омовение, водное приношение, утешение преданиями на траве дурва, «не
+      плакать — умерший пьёт слёзы»; домой младшие впереди; у двери разжевать листья нима, ачамана, коснуться огня,
+      воды, навоза, белой горчицы, ступить на камень; Шанкха-Ликхита — сменить одежду, пинда у двери, коснуться
+      шами, камня, быка, помазать голову гхи с горчицей, войти с оружием). Житийная сторона — `mc-death-by-the-ganga`.
+    en: >-
+      Śuddhitattva 1908, pp. 312–313 (preparing the pyre site; the body laid head to the south); pp. 363–365
+      (Yajnavalkya 3.7–13 etc.: bathing, water-offering, consolation with old stories on durva grass, "do not weep —
+      the dead drinks the tears"; youngest first going home; chewing neem leaves at the door, touching fire, water,
+      cow-dung and white mustard, stepping on a stone; changing clothes, a pinda at the door, entering with a weapon).
+  text:
+    ru: >-
+      Место для костра расчищали мотыгой и обмазывали коровьим навозом, а тело клали головой на юг. После сожжения
+      родные омывались в реке, подносили умершему воду и садились на мягкую траву, а старшие утешали их древними
+      преданиями: тело из пяти стихий вернулось к ним — о чём же плакать? Слёз смрити не одобряет: «умерший поневоле
+      пьёт слёзы родных». Домой шли младшие впереди; у двери каждый разжёвывал горький лист нима, касался огня, воды,
+      коровьего навоза и белой горчицы и, медленно ступив на камень, входил в дом.
+    en: >-
+      The pyre site was cleared with a hoe and plastered with cow-dung, and the body laid with its head to the south.
+      After the cremation the family bathed in the river, offered water to the dead and sat on soft grass while the
+      elders consoled them with old stories: the body of five elements had returned to them — why weep? The smriti
+      does not approve of tears: "the dead must drink the tears of his kin." They walked home youngest first; at the
+      door each chewed a bitter neem leaf, touched fire, water, cow-dung and white mustard and, stepping slowly on a
+      stone, entered the house.
+  hagiography: ["ЧБ Ади 8.109–121"]
+  sources: ["Śuddhitattvam, Калькутта 1908, с. 312–313, 363–365 — ОД"]
+  images: []
+  game: {model: "у порога дома в день похорон: плоский камень, глиняная плошка с огнём, кувшин воды, комок навоза,
+         горсть белой горчицы, ветка нима", where: ["mishra-house/courtyard", "ganga-ghat"]}
+
+- id: mc-st-vessel-cleaning
+  title: {ru: "Как очищали посуду: зола, кислое и огонь", en: "Cleaning vessels: ash, sour juice and fire"}
+  rubric: kitchen
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ШТ 1908, с. 271–274 (Брихаспати, Ману, Вишну-смрити): золото, серебро, железо — водой; бронза (*кāнса*) — золой;
+      медь и латунь — кислым; глиняная — обжечь вновь; деревянная — состругать; осквернённую нечистотами, вином,
+      кровью глиняную — выбросить; камень, раковину, рог, кость — закопать на 7 ночей; осквернённое шудрой — щёлочь,
+      кислое, вода; бронзовую тарелку, тронутую водой для ног или обнюханную коровой, — «десятью» (комм.: 10 дней не
+      пользоваться); евший из треснувшей бронзы — 108 гаятри; треснувшие медь, серебро, золото, хрусталь — не порок.
+      ≈ХБВ 4 (очищение утвари), но здесь — домашний, не храмовый быт. Ср. `mc-puja-copperware`.
+    en: >-
+      Śuddhitattva 1908, pp. 271–274: gold, silver, iron — with water; bell-metal — with ash; copper and brass — with
+      sour juice; pottery — re-fired; wood — planed; pottery defiled by filth, wine or blood — thrown away; stone,
+      shell, horn, bone — buried seven nights; eating from cracked bell-metal needs 108 gayatris, cracked copper,
+      silver or gold does not.
+  text:
+    ru: >-
+      Бенгальская хозяйка знала: у каждой посуды своя чистка. Золотую, серебряную и железную довольно сполоснуть
+      водой, бронзовую тарелку-кансу трут золой, медную и латунную — кислым соком (тамариндом), глиняный горшок
+      заново обжигают в огне, а деревянную ложку остругивают ножом. Глиняную посуду, осквернённую всерьёз, просто
+      выбрасывают — потому глиняные горшки и стоили гроши. Есть из треснувшей бронзовой тарелки брахману нельзя, а
+      треснувшая медная, серебряная или золотая — не беда.
+    en: >-
+      A Bengali housewife knew that every vessel had its own cleaning. Gold, silver and iron needed only a rinse of
+      water; the bell-metal plate (kansa) was scoured with ash, copper and brass with sour tamarind juice; an earthen
+      pot was fired again, and a wooden spoon was shaved with a knife. Pottery that was badly defiled was simply thrown
+      away — which is why earthen pots cost next to nothing. A brahmana must not eat from a cracked bell-metal plate,
+      but a cracked copper, silver or gold one did no harm.
+  hagiography: []
+  sources: ["Śuddhitattvam, Калькутта 1908, с. 271–274 — ОД"]
+  images: []
+  game: {model: "у пруда: горка золы, плошка тамариндовой мякоти, бронзовая тарелка-канса (Ø ~25–30 см), медный
+         кувшин; глиняные горшки — в стороне; мини-игра «чем чистить»", where: ["mishra-house/pond", "mishra-house/kitchen"]}
+
+- id: mc-st-always-pure
+  title: {ru: "Где о чистоте не спрашивают", en: "Where purity is not questioned"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ШТ 1908, с. 274–277: Шататапа — «не исследовать чистоту» коровника, *канду-шāлы* (лавки жарщика зерна; бенг.
+      толкователь 1908 г.: «лавка бхунджи»), маслобойни, сахарной давильни, женщин, детей, больных; Ману, Баудхаяна,
+      Атри — мухи, брызги слюны при чтении, тень, корова (кроме морды), конь, солнечные лучи, пыль, ветер, огонь,
+      текущая вода, кошачьи лапы чисты; Яма — сырое мясо, гхи, мёд, масло в посуде *млеччхи* нечисты, лишь пока в ней;
+      гхи и масло — нагреть; книгу — окропить. Ср. `mc-cow-and-purity`.
+    en: >-
+      Śuddhitattva 1908, pp. 274–277: Shatatapa — do not inquire into the purity of a cowshed, a grain-roaster's shop,
+      an oil-press, a sugar-press, women, children or the sick; flies, shadows, the cow (but for its mouth), sunrays,
+      dust, wind, fire, flowing water, cats' paws are pure; ghee, honey or oil in a Muslim's vessel are impure only
+      while in it.
+  text:
+    ru: >-
+      Правил чистоты было так много, что смрити сама оставляет «вольные зоны». О коровнике, лавке, где жарят рис и
+      воздушный рис, маслобойне и давильне сахарного тростника не спрашивают, чисты ли они, — как и о женщинах,
+      детях и больных. Мухи, тень, пыль, ветер, солнечный луч, текущая вода и кошачьи лапы никогда не оскверняют.
+      А гхи, мёд или масло, купленные у мусульманина, нечисты только пока стоят в его посуде: переложи в свою — и
+      можно есть. Так закон уживался с базаром, где торговали все.
+    en: >-
+      There were so many purity rules that the smriti itself leaves "free zones". Nobody asks whether a cowshed, a
+      shop where rice and puffed rice are roasted, an oil-press or a sugar-cane press is pure — nor women, children
+      or the sick. Flies, shade, dust, wind, a sunbeam, flowing water and a cat's paws never defile. And ghee, honey
+      or oil bought from a Muslim are impure only while they stand in his pot: pour them into your own and they may be
+      eaten. So the law got along with the bazaar where everyone traded.
+  hagiography: []
+  sources: ["Śuddhitattvam, Калькутта 1908, с. 274–277 — ОД"]
+  images: []
+  game: {model: "лавка жарщика на хате: глиняная печь, широкая сковорода с песком, корзины мури; рядом маслобойня с волом",
+         where: ["navadvipa/hat"], notes: "подсказка игроку: здесь «проверка чистоты» не нужна"}
+
+- id: mc-st-tank-cleaning
+  title: {ru: "Вапи, купа, тадага: как очищали пруд", en: "Vapi, kupa, tadaga: cleansing a tank"}
+  rubric: nature
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ШТ 1908, с. 294–295: если в водоёме умер человек или животное — из большого вычерпать 100, 60 или 30 кувшинов (по
+      величине), бросить панча-гавью с мантрой; малый — вычерпать весь. Определения (бенг. пер. 1908): *вāпӣ* — пруд со
+      ступенями, *кӯпа* — без ступеней, *тадāга* — где цветут лотосы. Ср. `mc-pond-and-ghat`.
+    en: >-
+      Śuddhitattva 1908, pp. 294–295: if a man or animal died in a tank, draw off 100, 60 or 30 pots and add the five
+      cow-products with a mantra; a small one is emptied. Vapi — a tank with steps; kupa — without; tadaga — where lotuses
+      bloom.
+  text:
+    ru: >-
+      В Бенгалии жили у воды, и у каждой воды было своё имя: вапи — пруд со ступенями-гхатом, купа — колодец или яма
+      без ступеней, тадага — большой пруд, где цветут лотосы. Если в пруду утонул человек или животное, воду считали
+      осквернённой: из большого пруда вычерпывали сто, шестьдесят или тридцать кувшинов, смотря по величине, и
+      бросали в него пять даров коровы — молоко, простоквашу, гхи, мочу и навоз — с мантрой. Маленький пруд
+      вычерпывали до дна.
+    en: >-
+      In Bengal people lived by the water, and every water had its name: a vapi is a tank with steps (a ghat), a kupa a
+      well or pit without steps, a tadaga a large pond where lotuses bloom. If a man or animal drowned in a tank its
+      water was defiled: from a big tank a hundred, sixty or thirty pots were drawn off, according to size, and the
+      five gifts of the cow — milk, curd, ghee, urine and dung — were thrown in with a mantra. A small pond was bailed
+      out to the bottom.
+  hagiography: []
+  sources: ["Śuddhitattvam, Калькутта 1908, с. 294–295 — ОД"]
+  images: []
+  game: {model: "три типа водоёмов для карты: вапи (кирпичные ступени), купа (круглый колодец без ступеней),
+         тадага (лотосы)", where: ["mishra-house/pond", "navadvipa/lane"]}
+
+- id: mc-st-smarta-ekadashi
+  title: {ru: "Экадаши у смартов и у вайшнавов", en: "Ekadashi for smartas and for Vaishnavas"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ II, Экадаши-таттва, ок. с. 36–55, 92–93: вайшнавы (и домохозяева с сыновьями) — все экадаши; не-вайшнавы с
+      сыновьями — тёмные экадаши только в четыре месяца сна Хари; бездетные и **все вдовы** — все экадаши (Катьяяна);
+      8–80 лет; «пронзённость» дашами смарт считает по восходу, для вайшнава Рагхунандана сам приводит правило
+      арунодаи; «домохозяин — в первый день, прочие и вдова — во второй»; беременные, родильницы, девочки — едят ночью
+      (*накта*). ≠ХБВ 12 (пост для всех в обе половины, правило арунодаи). Ср. `mc-ekadashi`, `mc-hbv-fast-foods`.
+    en: >-
+      Smṛititattva II, Ekadashi-tattva, c. pp. 36–55, 92–93: Vaishnavas (even householders with sons) fast every
+      ekadashi; non-Vaishnava householders with sons fast dark-fortnight ekadashis only in the four months of Hari's
+      sleep; childless householders and all widows every ekadashi; ages 8–80; "piercing" by the tenth tithi is reckoned
+      from sunrise for smartas, from dawn (arunodaya) for Vaishnavas.
+  text:
+    ru: >-
+      Смарт Рагхунандана не отменяет экадаши, но различает людей. Вайшнав постится на каждый экадаши — даже
+      домохозяин с сыновьями; не-вайшнав с сыновьями держит пост тёмной половины лишь в четыре месяца, пока Господь
+      спит; вдова — всегда. Беременным и родильницам вместо поста дают поесть вечером. А главное различие — в счёте
+      дней: смарты смотрят на восход солнца, вайшнавы — на рассвет, за полтора часа до него. Поэтому в Надии соседи
+      порой постились в разные дни — и мальчик Нимай, по житию, просил мать не есть зерна на экадаши.
+    en: >-
+      The smarta Raghunandana does not abolish ekadashi, but he distinguishes between people. A Vaishnava fasts on every
+      ekadashi — even a householder with sons; a non-Vaishnava with sons keeps the dark-fortnight fast only during the
+      four months while the Lord sleeps; a widow always. Pregnant women and new mothers eat in the evening instead of
+      fasting. The main difference lies in reckoning the day: smartas look at sunrise, Vaishnavas at dawn, an hour and a
+      half before it. So in Nadia neighbours sometimes fasted on different days — and the boy Nimai, says the
+      hagiography, asked His mother not to eat grain on ekadashi.
+  hagiography: ["ЧЧ Ади 15.9–10"]
+  sources: ["Smṛititattva, ed. Jivananda Vidyasagara, Calcutta 1895, vol. II, Ekādaśī-tattva, c. pp. 36–55, 92–93 — ОД",
+            "Ekādaśītattva с комм. Радхамохана Госвами, Хугли 1894 (archive.org AULd_ekadashi-tattva-…) — ОД"]
+  images: []
+  game: {model: "календарь-доска игрока: два значка экадаши (смартовый и вайшнавский) иногда на разных днях",
+         where: ["mishra-house/courtyard"], notes: "квест «Какой сегодня день?» — спор соседей"}
+
+- id: mc-st-smarta-prasada
+  title: {ru: "Даже смарт: «не ешь неподнесённого Вишну»", en: "Even the smarta: \"eat nothing not offered to Vishnu\""}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ II, Экадаши-таттва, ок. с. 73–80: «неподнесённое Васудеве: рис — нечистоты, молоко — моча»; Бхаг. 11.6.46
+      («едящие Твои остатки… побеждаем Твою майю»); найведья Вишну = тысяча агништом; Амбариша; мантра для пāдодаки;
+      вода шалаграмы — пить и на голову; найведью Шивы не брать (кроме коснувшейся шалаграмы); вайшнаву — не есть
+      поднесённого лишь Солнцу или Шиве. ≈ХБВ 9 (махапрасад). Ср. `mc-mahaprasad`, `mc-shesha-prasad`.
+    en: >-
+      Smṛititattva II, Ekadashi-tattva, c. pp. 73–80: "unoffered to Vasudeva, rice is filth and milk is urine";
+      Bhagavata 11.6.46; Vishnu's naivedya equals a thousand agnishtomas; the mantra for the Lord's foot-water;
+      shalagrama water drunk and put on the head; Shiva's offerings not taken. ≈HBV 9.
+  text:
+    ru: >-
+      Смарты и вайшнавы спорили о многом, но не об этом. В главе об экадаши сам Рагхунандана собирает стихи о пище,
+      поднесённой Господу: «то, что не предложено Васудеве, — рис как нечистоты, молоко как моча»; «вкусить остатки
+      Вишну — плод тысячи жертвоприношений». Он приводит и мантру, с которой пьют воду, омывшую стопы Господа, и
+      советует кропить голову водой омовения шалаграмы. А вот подношения Шиве брать не велит — если только они не
+      коснулись шалаграмы.
+    en: >-
+      Smartas and Vaishnavas argued about many things, but not about this. In his chapter on ekadashi Raghunandana
+      himself gathers verses on food offered to the Lord: "what is not offered to Vasudeva — rice is like filth, milk
+      like urine"; "to taste Vishnu's remnants brings the fruit of a thousand sacrifices." He gives the mantra for
+      drinking the water that has washed the Lord's feet, and advises sprinkling one's head with the bathing water of
+      the shalagrama. But Shiva's offerings he forbids — unless they have touched the shalagrama.
+  hagiography: ["ЧБ Ади 6.21–29"]
+  sources: ["Smṛititattva, Calcutta 1895, vol. II, Ekādaśī-tattva, c. pp. 73–80 — ОД"]
+  images: []
+  game: {model: "медная чашечка чаранамриты у алтаря в доме смарта", where: ["mishra-house/thakur-ghar"]}
+
+- id: mc-st-wedding-months
+  title: {ru: "Месяцы для свадьбы", en: "Months for a wedding"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ II, Удваха-таттва, ок. с. 125–130: «Раджа-марттанда» — свадьба в ашадху (бедность), шраван (смерть детей),
+      бхадро (дурной нрав), ашвин (смерть), картик (болезни), пауш (вдовство), чайтру («опьянение»); в прочие месяцы —
+      «с сыновьями и счастлива»; другое мнение — годны десять месяцев кроме чайтры и пауша; Ангирас — отдать дочь
+      «на десятом году» (8 лет — гаури, 9 — рохини, 10 — канья). Ср. `mc-marriage-age`, `mc-wedding-rite`.
+    en: >-
+      Smṛititattva II, Udvaha-tattva, c. pp. 125–130: weddings in Ashadha, Shravana, Bhadra, Ashvina, Karttika, Pausha,
+      Chaitra bring misfortune; the other months bring sons and happiness; another view allows ten months except Chaitra
+      and Pausha; Angiras — give a daughter "in her tenth year".
+  text:
+    ru: >-
+      Свадьбу в Бенгалии не играли когда попало. В дожди и осенью — с ашадха до картика — женить не советовали: смрити
+      грозит бедностью, болезнями и смертью; в пауш свадьба сулит вдовство, в чайтру — беду. Счастливые месяцы — магх,
+      пхалгун, вайшакх, джйаиштх и аграхаян: тогда жена будет «с сыновьями и счастлива». Дочь, по Ангирасу, лучше
+      отдать на десятом году. Свадьба Нимая и Вишнуприи — с гаданием на благоприятный день и час — шла по тем же
+      правилам.
+    en: >-
+      In Bengal weddings were not held at just any time. In the rains and the autumn — from Ashadha to Karttika —
+      marrying was discouraged: the smriti threatens poverty, sickness and death; a wedding in Pausha forebodes
+      widowhood, in Chaitra misfortune. The happy months are Magha, Phalguna, Vaishakha, Jyeshtha and Agrahayana: then
+      the wife will be "blessed with sons and happy". A daughter, says Angiras, is best given in her tenth year. The
+      wedding of Nimai and Vishnupriya, with its auspicious day and hour fixed by astrologers, followed the same rules.
+  hagiography: ["ЧБ Ади 15.166–189"]
+  sources: ["Smṛititattva, Calcutta 1895, vol. II, Udvāha-tattva, c. pp. 125–130 — ОД"]
+  images: []
+  game: {model: "календарь сезонов: свадебные месяцы подсвечены", where: ["navadvipa/lane"]}
