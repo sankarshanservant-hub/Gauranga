@@ -596,7 +596,9 @@
       вывоза и ввоза (фарфор, шёлк, ртуть из Китая). Пиреш (1512–15): бенгальские купцы с большими состояниями сами
       ходят на джонках; в Малакку и Пасе — 4–5 кораблей и джонок в год, джонка везёт на 80–90 тыс. крузадо; из Малакки
       выходят в начале августа, 30 дней пути, обратно — 1 февраля (с. 88, 92–93). Морская торговля подробнее —
-      mc-sea-trade-malacca.
+      mc-sea-trade-malacca. Хабиб (XVII в.): из Хугли в Патну ходили барки в 4000–6000 бенгальских манов; путь шёл не
+      по Бхагиратхи, а по Каурия-Ганге (Джаланги), судоходной круглый год, — к Навадвипе; от Патны на восток ездили
+      чаще рекой, на запад — сушей; морские суда до 600 тонн поднимались до Хугли.
     en: >-
       Vijaya Gupta's Manasa-mangala (1494): the merchant Chand's seven ships led by the 'Madhukar' sail as far as
       Ceylon, trading by barter — Sen 1911, pp. 260–262; Sen mentions Mukundaram's 'long catalogue of the cargo' of
@@ -609,7 +611,10 @@
       exports and imports (porcelain, silk, quicksilver from China). Pires (1512–15): Bengali merchants of large
       fortune sail in junks themselves; 4–5 ships and junks a year go to Malacca and Pase, a junk carrying 80–90,000
       cruzados' worth; they leave Malacca in early August, 30 days' sailing, and return from 1 February (pp. 88,
-      92–93). Sea trade in detail — mc-sea-trade-malacca.
+      92–93). Sea trade in detail — mc-sea-trade-malacca. Habib (17th c.): barges of 4,000–6,000 Bengal maunds went
+      from Hugli to Patna, not by the Bhagirathi but by the Kauriya Ganga (Jalangi), navigable all year — to
+      Navadvipa; east of Patna people travelled mostly by river, west of it by land; sea-going ships of up to 600 tons
+      went up to Hugli.
   text:
     ru: >-
       Ганга и её рукава были главной дорогой Бенгалии. По ним ходили большие гружёные суда купцов с рисом, тканями,
@@ -630,8 +635,10 @@
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 411, 438",
             "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 114",
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443–444",
-            "Pires, Suma Oriental (ed. Cortesão 1944), p. 88, 92–93"]
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 88, 92–93",
+            "Habib, An Atlas of the Mughal Empire (1982), листы 10B, 11B; Notes, с. 41, 47–48"]
   images: []
+  visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11B (PDF 38)", "shows": "«главный судоходный канал» Ганги: Раджмахал — Каурия-Ганга (Джаланги) — Надия — Хугли; Бхагиратхи — второстепенная", "use": "речные пути торговых барок на карте"}]
   game: {model: "грузовое речное судно 15–20 м: высокая корма с рулевым веслом, плетёная каюта-навес, прямой парус, гребцы",
          where: ["ganga-ghat", "panihati"], notes: "лодки разных типов — mc-boat-types (transport.yaml)"}
   todo: "каталог груза Дханапати (Мукундарам) — выписать по Sen 1911, с. 327–328, или по Sen, Bengali Ramayanas/Folk-literature"
@@ -1080,7 +1087,9 @@
       пруды, тропы, хаты, сады, купальные гхаты; ни крепостной стены, ни караван-сарая, ни бань, ни больших рынков —
       ворота и ограды лишь у домов богачей; сюда ехали учиться даже из Силхета; город входил в саркар Сатгаон, им
       ведал кази, было немало мусульман; жили учёные, врачи, учителя, мелкие торговцы, ткачи, маслобои, садовники,
-      цирюльники, золотых и железных дел мастера.
+      цирюльники, золотых и железных дел мастера. Атлас Хабиба (данные XVII в.): Надия стоит у слияния Джаланги
+      (Каурия-Ганги, главного судоходного рукава Ганги) с Бхагиратхи; прилив поднимался до самой Надии (Тавернье); в
+      Надии ткали муслин (Мэншолл, 1670-е).
     en: >-
       'Who can describe the wealth of Navadvipa? A hundred thousand people bathe daily at a single ghat'; hundreds of
       thousands of inhabitants count themselves scholars; people come from different provinces to study — CB Adi
@@ -1092,7 +1101,9 @@
       bathing ghats; no city wall, caravanserai, baths or big markets — gates and walls only round rich men's houses;
       students came even from Sylhet; the town lay in sarkar Satgaon under a kazi, with a sizeable Muslim population;
       its people were scholars, physicians, teachers, small traders, weavers, oil-pressers, gardeners, barbers, gold-
-      and blacksmiths.
+      and blacksmiths. Habib's atlas (17th-c. data): Nadia stands where the Jalangi (Kauriya Ganga, the main navigable
+      arm of the Ganges) meets the Bhagirathi; the tide reached as far as Nadia (Tavernier); muslin was woven at Nadia
+      (Marshall, 1670s).
   text:
     ru: >-
       Навадвипа на Ганге была одним из самых больших и богатых городов Бенгалии: Вриндаван Дас пишет, что у одного
@@ -1109,8 +1120,10 @@
   hagiography: ["ЧБ Ади 2.57–62", "ЧБ Ади 6.49"]
   sources: ["Sen 1911, с. 409–410 (кварталы и площадь Навадвипы по «Бхакти-ратнакаре»)",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 25–26",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 223, 229"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 223, 229",
+            "Habib, An Atlas of the Mughal Empire (1982), листы 11A, 11B; Notes, с. 47, 49"]
   images: []
+  visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11B (PDF 38)", "shows": "Надия у слияния Джаланги и Бхагиратхи; рядом Самудрагарх, Мирзапур, Амбуа (Кална); значки «муслин», «индиго»", "use": "положение Навадвипы на развилке рек; слой ремёсел"}]
   game: {model: "карта города: цепь кварталов вдоль Ганги, гхаты, рыночный холм, толы; дом Мишры у Ганги",
          where: ["navadvipa"], notes: "ремёсла поимённо — mc-navadvipa-crafts"}
   todo: "сверить перечень кварталов по нашему переводу БР (bhakti-ratnakara/, таранга 12)"

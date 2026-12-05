@@ -194,7 +194,10 @@
       в Бенгалию: Катак, Яджпур, Ремуна, граница, Пичхалда, Панихати — ЧЧ Мадхья 16.116–202. Ежегодный караван
       преданных — Мадхья 16.19–26, Антья 1.15–25, 12.15. Эпоха: Ван Даюань (1349) — люди Ориссы «честны», не подбирают
       оброненное на дороге; Федеричи (1569) — при царях-индусах по Ориссе «можно было пройти с золотом в руке без
-      всякой опасности».
+      всякой опасности». Атлас Хабиба (на 1595 г., дороги — по источникам XVII в.): дорога Хугли — Дханиакхали —
+      Мидна­пур — Нараянгарх — Дантан — Джалесар — Баласор, туда же сходится путь из Бурдвана; дальше Баласор —
+      Бхадрак — Катак и прямой отрезок Катак — Пури; в Ориссе много каменных мостов над малыми реками (Гамильтон),
+      мосты у Джаджпура, Бхубанешвара и в Пури. Расстояния и координаты — research/habib-maps.md.
     en: >-
       The Lord's first journey to Puri: along the Ganga to Chhatrabhoga, where the Ganga spreads into a hundred
       streams — CB Antya 2.60–80; a night crossing by boat into Orissa to Prayaga-ghat — 2.130–148; the toll-collector
@@ -202,7 +205,11 @@
       kroshas — CC Madhya 5.140–151. The road back to Bengal: Kataka, Yajpur, Remuna, the border, Pichhalda, Panihati
       — CC Madhya 16.116–202. The yearly caravan of devotees — Madhya 16.19–26, Antya 1.15–25, 12.15. Period: Wang
       Dayuan (1349) — the people of Orissa are honest and do not pick up what is dropped on the road; Federici (1569)
-      — under the Hindu kings one 'might travel with gold in hand without any danger'.
+      — under the Hindu kings one 'might travel with gold in hand without any danger'. Habib's atlas (as of 1595;
+      roads from 17th-c. sources): the road Hugli — Dhaniakhali — Midnapore — Narayangarh — Dantan — Jalesar —
+      Balasore, joined by the route from Burdwan; then Balasore — Bhadrak — Cuttack and a direct stretch Cuttack —
+      Puri; many stone bridges over the small rivers of Orissa (Hamilton), bridges at Jajpur, Bhubaneswar and Puri.
+      Distances and coordinates — research/habib-maps.md.
   text:
     ru: >-
       Из Навадвипы в Пури шли около месяца. Путь вёл на юг вдоль Ганги до Чхатрабхоги, где река расходится на множество
@@ -220,8 +227,10 @@
   hagiography: ["ЧБ Антья 2.60–80", "ЧБ Антья 2.130–148", "ЧБ Антья 2.286", "ЧЧ Мадхья 5.140–151", "ЧЧ Мадхья 16.116–202",
                 "ЧЧ Мадхья 16.19–26", "ЧЧ Антья 1.15–25"]
   sources: ["Wang Dayuan, «Дао-и чжи-люэ» (1349), пер. Rockhill, T'oung Pao 16 (1915), с. 444–446",
-            "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409"]
+            "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409",
+            "Habib, An Atlas of the Mughal Empire (1982), листы 11B, 12A, 12B; Notes, с. 48, 50–51"]
   images: []
+  visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11B (PDF 38)", "shows": "дорога Хугли — Дханиакхали — Мидна­пур — Нараянгарх — Дантан — Джалесар, сходящаяся с дорогой из Бурдвана; переправы через Дамодар и Рупнараян", "use": "трасса пути паломников на карте игры (данные XVII в. — реконструкция)"}, {"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 12B (PDF 40)", "shows": "дорога Баласор — Бхадрак — Катак и прямой отрезок Катак — Джаганнатх-Пури; Чилка, Конарак", "use": "южная половина пути; положение Пури, Катака, Чилки"}]
   game: {model: "карта пути: Навадвипа — Шантипур — Чхатрабхога — Праяга-гхат — Ремуна — Яджапур — Катак — Бхуванешвар — Камалапур (Атхаранала) — Пури",
          where: ["road-to-puri"], notes: "«около месяца» — оценка; паломники возвращаются в Бенгалию через четыре месяца после выхода (ЧЧ Антья 6.248) — с пребыванием в Пури"}
   todo: "проверить длительность пути по ЧЧ/ЧБ; станции пути в ЧЧ Мадхья 5 (Ремуна, Яджапур, Катак)"

@@ -1920,7 +1920,10 @@
       (Бенгалия) хвалит его, «Кханар бачан» советует его в месяц магх; в «Чанди-мангале» Шиве готовят на горчичном
       масле, Вишну — на гхи. Bhaduri (2001, с. 158, 182): соль была редкостью — в «Чарьяпадах» бедняк, раздобывший
       каменной соли на тангку, чувствует себя царевичем; у Мукундарама (позже) соль разносят по домам *чандалы*, и
-      герой просит жену занять четыре каури на соль; Абул Фазл называет соль среди ввозных товаров.
+      герой просит жену занять четыре каури на соль; Абул Фазл называет соль среди ввозных товаров. Откуда соль
+      (Хабиб): выпаривание морской воды на побережье между Кхаджури и Хиджли; Маникпатна у устья Чилки («Айн»);
+      солеварни Читтагонга облагались сбором; в саркаре Мадаран делали «соль из банановых стволов» (зола). Гхи —
+      Баласор, Бхадрак, Катак.
     en: >-
       Rice "drenched in yellow fragrant ghee" — CC Madhya 3.44, 15.208, Antya 12.125; at the Annakuta everything
       "floats in ghee" — Madhya 4.71; ghee-fried food — Antya 6.72; jars of oil, salt and ghee at Advaita's — CB Antya
@@ -1933,7 +1936,9 @@
       Chandimangal Shiva's food is cooked in mustard oil, Vishnu's in ghee. Bhaduri (2001, p. 158, 182): salt was
       scarce — in the Charyapadas a poor man who gets a tanka's worth of rock salt feels like a prince; in Mukundaram
       (later) *chandals* carry salt from door to door, and the hero asks his wife to borrow four cowries for salt;
-      Abul Fazl lists salt among imports.
+      Abul Fazl lists salt among imports. Where salt came from (Habib): evaporation of sea water on the coast between
+      Khajuri and Hijili; Manikpatna at the mouth of the Chilka (Ain); Chittagong's salt-pans paid a levy; in sarkar
+      Madaran 'salt from banana stems' (ash) was made. Ghee — Balasore, Bhadrak, Cuttack.
   text:
     ru: >-
       Будничная бенгальская кухня жарит на горчичном масле — острым, золотистым — и на кунжутном; гхи, топлёное масло из
@@ -1957,8 +1962,10 @@
             "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 113–114",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 79, s.v. ghee; p. 167, s.v. mustard oil",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 158, 182"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 158, 182",
+            "Habib, An Atlas of the Mughal Empire (1982), листы 11B, 12B; Notes, с. 45, 48–49, 51"]
   images: []
+  visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11B (PDF 38); sheet 12B (PDF 40)", "shows": "солеварни у Хиджли, Кхаджури, Маникпатны; «соль из банановых стволов» в Мадаране", "use": "где на карте добывают соль"}]
   game: {model: "глиняные кувшины с маслом, гхи и солью в кладовой; плошка соли у листа", where: ["mishra-house/storeroom", "mishra-house/kitchen"]}
   todo: "PD о солеварнях Ориссы и Хиджли (Hunter, Orissa 1872) — соль эпохи; сайндхава для Бенгалии — привозная?"
 

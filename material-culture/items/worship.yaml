@@ -389,8 +389,14 @@
   rubric: rites
   era_evidence: hagiography
   evidence_note:
-    ru: "ЧЧ Мадхья 4.112–168 (рассказ Махапрабху о Мадхавендре Пури); Мадхья 4.204–207; 16.30. О самом блюде — mc-gopinatha-kshira."
-    en: "CC Madhya 4.112–168 (Mahaprabhu's account of Madhavendra Puri); Madhya 4.204–207; 16.30. On the dish itself — mc-gopinatha-kshira."
+    ru: >-
+      ЧЧ Мадхья 4.112–168 (рассказ Махапрабху о Мадхавендре Пури); Мадхья 4.204–207; 16.30. О самом блюде —
+      mc-gopinatha-kshira. Хабиб: Ремуна — махал «Рамна» саркара Джалесар в «Айн-и Акбари», в нём пять крепостей (одна
+      — Рамчандпур).
+    en: >-
+      CC Madhya 4.112–168 (Mahaprabhu's account of Madhavendra Puri); Madhya 4.204–207; 16.30. On the dish itself —
+      mc-gopinatha-kshira. Habib: Remuna is the mahal 'Ramna' of sarkar Jalesar in the Ain-i Akbari, containing five
+      forts (one being Ramchandpur).
   text:
     ru: >-
       В деревне Ремуна в Ориссе стоит храм Гопинатхи. Каждый вечер Ему подносили сладкий рис в двенадцати глиняных
@@ -408,7 +414,7 @@
       gift, tied the potsherds in the end of his cloth and ate a piece each day. Passing Remuna, Mahaprabhu too
       received twelve pots of this khir.
   hagiography: ["ЧЧ Мадхья 4.112–142", "ЧЧ Мадхья 4.154–168", "ЧЧ Мадхья 4.204–207", "ЧЧ Мадхья 16.30"]
-  sources: []
+  sources: ["Habib, An Atlas of the Mughal Empire (1982), лист 12A; Notes, с. 50"]
   images: []
   game: {model: "двенадцать глиняных горшочков с кхиром перед алтарём; черепки, завязанные в край ткани",
          where: ["remuna/gopinatha-temple"]}

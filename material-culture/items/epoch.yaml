@@ -745,7 +745,9 @@
       казна (с. 205, 208–210); Ганга текла у самого города, и лодки с товаром входили прямо в него; из-за ежегодных
       разливов Хусейн-шах держал ставку в Экдале (с. 215–216); Пиреш и Барбоза — ≈ 40 тыс. жителей, большей частью в
       соломенных хижинах, Баррош — ≈ 200 тыс. (с. 226–227); Хумаюн (1538) — дворцы с фонтанами, садами с каменными
-      канальцами и китайскими изразцами (с. 216).
+      канальцами и китайскими изразцами (с. 216). Хабиб: в «Айн» саркар назван «Джаннатабад, т. е. Лакхнаути», город —
+      прежняя столица; к 1595 г. столица уже в Танде, в XVII в. Гаур — развалины; рукав Ганги к югу от Гаура был
+      судоходен — лодка Манрике подошла почти на милю к крепости.
     en: >-
       Measurements of the ruins — Abid Ali, Memoirs of Gaur and Pandua, ed. Stapleton (1931): the citadel on the bank
       of the old Ganga — about a mile north–south and up to half a mile wide, an earthen rampart over 30 ft high and
@@ -766,7 +768,10 @@
       markets, the chief mint and treasury (p. 205, 208–210); the Ganga ran by the city and boats with goods came
       right in; because of yearly floods Husain Shah kept his seat at Ekdala (p. 215–216); Pires and Barbosa — ≈
       40,000 people, mostly in thatched huts, Barros — ≈ 200,000 (p. 226–227); Humayun (1538) — palaces with
-      fountains, gardens with stone water channels and Chinese tiles (p. 216).
+      fountains, gardens with stone water channels and Chinese tiles (p. 216). Habib: the Ain names the sarkar
+      'Jannatabad, i.e. Lakhnauti', the city being the former capital; by 1595 the capital was at Tanda, and in the
+      17th c. Gaur lay in ruins; the arm of the Ganges south of Gaur was navigable — Manrique's boat came within about
+      a mile of the fortress.
   text:
     ru: >-
       Столица султанов Гауда тянулась вдоль Ганги на три лиги. Широкие прямые улицы обсаживали деревьями для тени, и в
@@ -789,8 +794,10 @@
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 90–91",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 23, 43, 165–167",
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 205, 208–210, 215–216, 226–227",
-            "McCutchion, Late Mediaeval Temples of Bengal (1972), p. 6, 10 (Чхота-Сона-масджид при Хусейн-шахе; Кадам-расул, 1531)"]
+            "McCutchion, Late Mediaeval Temples of Bengal (1972), p. 6, 10 (Чхота-Сона-масджид при Хусейн-шахе; Кадам-расул, 1531)",
+            "Habib, An Atlas of the Mughal Empire (1982), листы 11A, 11B; Notes, с. 42, 46"]
   images: []
+  visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11A (PDF 37)", "shows": "Гаур (Jannatabad), Танда, Малда, Раджмахал на рукавах Ганги и Махананды", "use": "положение Гауды среди рек"}]
   game: {model: "земляной вал ~9 м и ров ~60 м; ворота Дакхил: проход 4,3 × 34,6 м, красный кирпич с рельефом; Фируз-минар ~25,6 м",
          where: ["gauda/citadel", "ramakeli"]}
   todo: "PD-гравюры руин Гауды (Creighton 1817, Ravenshaw 1878) — проверить права и привязать"

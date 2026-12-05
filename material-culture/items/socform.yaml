@@ -152,21 +152,27 @@
   era_evidence: epoch
   evidence_note:
     ru: >-
-      Bhaduri (2001, с. 166–167): Гияс-ад-дин Иваз (1211–26) насыпал длинные дамбы против паводков с дорогами по верху;
-      Хусейн-шах (1493–1519) провёл дорогу между реками Тангон и Пурнабхаба до Гхорагхата, «царскую дорогу» (*шахи-сарак*)
-      в восточном Бирбхуме и поставил мост между Тривени и Саптаграмом; повозки на быках для дальних перевозок
-      использовали мало — дорого и долго, водой дешевле; кочевые торговцы зерном (*банджары*) водили стада быков и вьючных
-      лошадей. Во внутренней торговле видны речные станы сбора пошлины (*кутгхат*). В житиях: Нрисимхананда мысленно
-      мостит широкую дорогу от Кулии с рядами деревьев бакула и прудами вдоль неё — ЧЧ Мадхья 1.155–162; путь Махапрабху
-      в Ориссу и обратно — см. mc-road-to-puri.
+      Bhaduri (2001, с. 166–167): Гияс-ад-дин Иваз (1211–26) насыпал длинные дамбы против паводков с дорогами по
+      верху; Хусейн-шах (1493–1519) провёл дорогу между реками Тангон и Пурнабхаба до Гхорагхата, «царскую дорогу»
+      (*шахи-сарак*) в восточном Бирбхуме и поставил мост между Тривени и Саптаграмом; повозки на быках для дальних
+      перевозок использовали мало — дорого и долго, водой дешевле; кочевые торговцы зерном (*банджары*) водили стада
+      быков и вьючных лошадей. Во внутренней торговле видны речные станы сбора пошлины (*кутгхат*). В житиях:
+      Нрисимхананда мысленно мостит широкую дорогу от Кулии с рядами деревьев бакула и прудами вдоль неё — ЧЧ Мадхья
+      1.155–162; путь Махапрабху в Ориссу и обратно — см. mc-road-to-puri. Хабиб: насыпная дорога-*аль* от Багдвара к
+      Куч-Бихару «построена с древних времён», валы шириной около 40 футов (наблюдение XIX в.); каменные мосты
+      Бенгалии XVII в. — у Сонаргаона, у Шрипура (три арки, мост Миркадим 173 фута); в Ориссе — много каменных мостов
+      над малыми реками.
     en: >-
-      Bhaduri (2001, p. 166–167): Ghiyas al-Din Iwaz (1211–26) raised long dykes against floods with roads along the top;
-      Husain Shah (1493–1519) built a road between the Tangon and Purnabhaba rivers to Ghoraghat, a 'royal road'
-      (*shahi sarak*) in eastern Birbhum, and a bridge between Triveni and Saptagram; bullock carts were little used for
-      long hauls — costly and slow; water was cheaper; nomadic grain dealers (*banjara*) drove herds of oxen and pack
-      horses. River toll stations (*kutghat*) show internal trade. In the hagiographies: Nrisimhananda in his mind paves a
-      broad road from Kuliya with rows of bakula trees and tanks along it — CC Madhya 1.155–162; Mahaprabhu's way to Orissa
-      and back — see mc-road-to-puri.
+      Bhaduri (2001, p. 166–167): Ghiyas al-Din Iwaz (1211–26) raised long dykes against floods with roads along the
+      top; Husain Shah (1493–1519) built a road between the Tangon and Purnabhaba rivers to Ghoraghat, a 'royal road'
+      (*shahi sarak*) in eastern Birbhum, and a bridge between Triveni and Saptagram; bullock carts were little used
+      for long hauls — costly and slow; water was cheaper; nomadic grain dealers (*banjara*) drove herds of oxen and
+      pack horses. River toll stations (*kutghat*) show internal trade. In the hagiographies: Nrisimhananda in his
+      mind paves a broad road from Kuliya with rows of bakula trees and tanks along it — CC Madhya 1.155–162;
+      Mahaprabhu's way to Orissa and back — see mc-road-to-puri. Habib: the raised road (*al*) from Bagdwar to Kuch
+      Bihar was 'built since ancient times', its ramparts about 40 ft wide (19th-c. observation); 17th-c. stone
+      bridges in Bengal near Sonargaon and Sripur (three arches, the Mirkadim bridge 173 ft long); in Orissa, many
+      stone bridges over small rivers.
   text:
     ru: >-
       Бенгалия — страна рек, и в половодье вода заливала всё, кроме насыпей. Поэтому лучшие дороги шли по верху длинных
@@ -183,7 +189,8 @@
       of bakula and tanks with stone steps, Nrisimhananda laid out for the Lord in his mind from Kuliya. But heavy loads
       still went by water: an ox cart was slower and dearer than a boat.
   hagiography: ["ЧЧ Мадхья 1.155–162", "Мурари 4.25.30"]
-  sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 166–167, 182"]
+  sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 166–167, 182",
+            "Habib, An Atlas of the Mughal Empire (1982), листы 11B, 12B; Notes, с. 48, 51"]
   images: []
   game: {model: "земляная насыпь ≈ 2–3 м высотой, дорога по верху, деревья по краям; пруд-дигхи у дороги",
          where: ["navadvipa/lanes", "travel/road"], notes: "см. mc-road-to-puri, mc-ferries-tolls, mc-boat-types"}
@@ -288,26 +295,34 @@
   era_evidence: epoch
   evidence_note:
     ru: >-
-      Bhaduri (2001, с. 176, 180–183, 212, 217–223) по Вартеме (1503–08), Барбозе (ок. 1518), Пирешу (1512–15), Баррошу:
-      Читтагонг — первый порт, ворота к Гауде, у португальцев «Порто Гранде»; Сатгаон (Саптаграм) на Бхагиратхи у Тривени —
-      «Порто Пекено», по Пирешу ≈ 10 тыс. жителей, хороший порт напротив Ориссы; из Сатгаона вывозили рис, сахар, пряности
-      и ткани; у Бипрадаса (1494–95) — открытый порт у Тривени; порт «Бенгала» — по Пирешу 40 тыс. жителей, богатейшие
-      купцы (Вартема), большие суда мусульманских купцов (Барбоза), к 1560–80-м исчез из описаний, местоположение спорно;
-      Вартема — ежегодно 50 кораблей с хлопком и шёлком на запад; пошлина на ввоз в Бенгалии 35–36 %, 10–12 сборщиков
-      (Пиреш); Читтагонг захватил трипурский раджа (1513), Нусрат-шах вернул (1517); 1536 — португальцам разрешили
-      фактории в Читтагонге и Сатгаоне. Купцы Саптаграма живут в довольстве, не выезжая из дома, — Мукундарам, ок. 1590 (там же, с. 221; позже). В житиях: Нитьянанда в Саптаграме у Тривени, в доме купца Уддхараны Датты —
-      ЧБ Антья 5.443–468; откупщики Саптаграма — ЧЧ Антья 6.17.
+      Bhaduri (2001, с. 176, 180–183, 212, 217–223) по Вартеме (1503–08), Барбозе (ок. 1518), Пирешу (1512–15),
+      Баррошу: Читтагонг — первый порт, ворота к Гауде, у португальцев «Порто Гранде»; Сатгаон (Саптаграм) на
+      Бхагиратхи у Тривени — «Порто Пекено», по Пирешу ≈ 10 тыс. жителей, хороший порт напротив Ориссы; из Сатгаона
+      вывозили рис, сахар, пряности и ткани; у Бипрадаса (1494–95) — открытый порт у Тривени; порт «Бенгала» — по
+      Пирешу 40 тыс. жителей, богатейшие купцы (Вартема), большие суда мусульманских купцов (Барбоза), к 1560–80-м
+      исчез из описаний, местоположение спорно; Вартема — ежегодно 50 кораблей с хлопком и шёлком на запад; пошлина на
+      ввоз в Бенгалии 35–36 %, 10–12 сборщиков (Пиреш); Читтагонг захватил трипурский раджа (1513), Нусрат-шах вернул
+      (1517); 1536 — португальцам разрешили фактории в Читтагонге и Сатгаоне. Купцы Саптаграма живут в довольстве, не
+      выезжая из дома, — Мукундарам, ок. 1590 (там же, с. 221; позже). В житиях: Нитьянанда в Саптаграме у Тривени, в
+      доме купца Уддхараны Датты — ЧБ Антья 5.443–468; откупщики Саптаграма — ЧЧ Антья 6.17. Хабиб: Сатгаон стоял на
+      протоке в одной курохе выше Хугли, на западном берегу; Сарасвати к XVII в. — мелкая протока, но в её бывшем
+      русле глубоко в земле находили остатки больших кораблей; в эпоху Махапрабху порт ещё жил. Читтагонг в 1595 г.
+      принадлежал Аракану (Моголы взяли его лишь в 1666 г.); один из его махалов — сбор с солеварен.
     en: >-
-      Bhaduri (2001, p. 176, 180–183, 212, 217–223) after Varthema (1503–08), Barbosa (c. 1518), Pires (1512–15), Barros:
-      Chittagong was the first port and the gateway to Gauda, the Portuguese 'Porto Grande'; Satgaon (Saptagram) on the
-      Bhagirathi by Triveni was 'Porto Pequeno', per Pires ≈ 10,000 people and a good port opposite Orissa; it exported
-      rice, sugar, spices and cloth; Bipradas (1494–95) shows it an open port at Triveni; the port of 'Bengala' — per Pires
-      40,000 people, the richest merchants (Varthema), large ships of Muslim merchants (Barbosa) — vanished from accounts by
-      the 1560s–80s, its site disputed; Varthema: 50 ships a year with cotton and silk to the west; import duty in Bengal
-      35–36 %, 10–12 collectors (Pires); Chittagong taken by the Tripura raja (1513), regained by Nusrat Shah (1517); in
-      1536 the Portuguese were allowed factories at Chittagong and Satgaon. Saptagram merchants live in comfort without ever leaving home — Mukundaram, c. 1590 (ibid., p. 221; later). In the hagiographies: Nityananda at Saptagram
-      by Triveni, in the house of the merchant Uddharana Datta — CB Antya 5.443–468; the Saptagram revenue farmers — CC
-      Antya 6.17.
+      Bhaduri (2001, p. 176, 180–183, 212, 217–223) after Varthema (1503–08), Barbosa (c. 1518), Pires (1512–15),
+      Barros: Chittagong was the first port and the gateway to Gauda, the Portuguese 'Porto Grande'; Satgaon
+      (Saptagram) on the Bhagirathi by Triveni was 'Porto Pequeno', per Pires ≈ 10,000 people and a good port opposite
+      Orissa; it exported rice, sugar, spices and cloth; Bipradas (1494–95) shows it an open port at Triveni; the port
+      of 'Bengala' — per Pires 40,000 people, the richest merchants (Varthema), large ships of Muslim merchants
+      (Barbosa) — vanished from accounts by the 1560s–80s, its site disputed; Varthema: 50 ships a year with cotton
+      and silk to the west; import duty in Bengal 35–36 %, 10–12 collectors (Pires); Chittagong taken by the Tripura
+      raja (1513), regained by Nusrat Shah (1517); in 1536 the Portuguese were allowed factories at Chittagong and
+      Satgaon. Saptagram merchants live in comfort without ever leaving home — Mukundaram, c. 1590 (ibid., p. 221;
+      later). In the hagiographies: Nityananda at Saptagram by Triveni, in the house of the merchant Uddharana Datta —
+      CB Antya 5.443–468; the Saptagram revenue farmers — CC Antya 6.17. Habib: Satgaon stood on a creek one kuroh
+      above Hugli, on the west bank; by the 17th c. the Saraswati was a shallow creek, yet remains of large ships were
+      found deep in the ground of its old bed; in Mahaprabhu's time the port was still alive. In 1595 Chittagong
+      belonged to Arakan (the Mughals took it only in 1666); one of its revenue units was a levy on salt-pans.
   text:
     ru: >-
       У Бенгалии было два морских окна. На востоке, в устье Мегхны, — Читтагонг, куда первыми приходили корабли из
@@ -325,8 +340,10 @@
       Every year dozens of ships sailed west with Bengal cotton and silk, and the treasury took more than a third of the
       price of goods brought in.
   hagiography: ["ЧБ Антья 5.443–468", "ЧЧ Антья 6.17"]
-  sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 176, 180–183, 212, 217–223"]
+  sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 176, 180–183, 212, 217–223",
+            "Habib, An Atlas of the Mughal Empire (1982), листы 11A, 11B; Notes, с. 44–45, 47–48"]
   images: []
+  visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11B (PDF 38)", "shows": "Сатгаон на Сарасвати у Тривени, Хугли, Чинсура; эстуарий Хугли, якорные стоянки у о. Сагар, опасные мели", "use": "расположение порта и устья для карты"}, {"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11A (PDF 37)", "shows": "саркары Сатгаон и Читтагонг; Читтагонг у Аракана", "use": "границы для политического слоя карты"}]
   game: {model: "речная пристань с навесами-складами; морская джонка у причала; лодки-перевозчики",
          where: ["saptagram/ghat"], notes: "см. mc-merchants-saptagram, mc-sea-trade-malacca, mc-river-trade"}
   todo: "Описание порта Сатгаона у Пиреша (ed. Cortesão 1944, p. 91) — сверить с карточкой mc-merchants-saptagram."

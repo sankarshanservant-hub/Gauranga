@@ -200,15 +200,20 @@
     ru: >-
       Пиреш (1512–15, со слов купцов): Аракан — со стороны Пегу, много коней, воюет с Бенгалией; «Кус» (по ред. —
       Куч/Кох) — индусское царство, до 70 000 всадников, много перца, шёлка и опиума; Трипура — индусское царство в
-      глубине страны, много слонов и хлопка, около трёх лет как восстала против Бенгалии и ведёт тяжёлую войну;
-      Пиреш считает их данниками султана, покорными ради выхода к морю (с. 89–90). Орисса — mc-gajapati-court;
-      война с Ориссой — mc-gauda-orissa-war.
+      глубине страны, много слонов и хлопка, около трёх лет как восстала против Бенгалии и ведёт тяжёлую войну; Пиреш
+      считает их данниками султана, покорными ради выхода к морю (с. 89–90). Орисса — mc-gajapati-court; война с
+      Ориссой — mc-gauda-orissa-war. Хабиб: Трипура (Типара) — большой край со столицей Удайпур, «Айн» не утверждает
+      над ним власти Моголов; Аракан (Ракханг, жители — магхи) — независимое царство, державшее Читтагонг до 1666 г.;
+      их набеги опустошили острова и берега у входа в Хугли.
     en: >-
       Pires (1512–15, from merchants' reports): Arakan, on the Pegu side, rich in horses, at war with Bengal; 'Cous'
       (Kuch/Koch, per the editor), a Hindu kingdom with up to 70,000 horse and much pepper, silk and opium; Tripura, a
       Hindu inland kingdom with many elephants and much cotton, which rose against Bengal some three years ago and is
       waging fierce war; Pires counts them as the sultan's tributaries, obedient for the sake of an outlet to the sea
-      (pp. 89–90). Orissa — mc-gajapati-court; the war with Orissa — mc-gauda-orissa-war.
+      (pp. 89–90). Orissa — mc-gajapati-court; the war with Orissa — mc-gauda-orissa-war. Habib: Tripura (Tipara) was
+      a large tract with its capital at Udaipur, over which the Ain claims no Mughal rule; Arakan (Rakhang, its people
+      the Maghs) was an independent kingdom holding Chittagong until 1666; their raids laid waste the islands and
+      shores at the entrance to the Hugli.
   text:
     ru: >-
       Султанат Гауды был окружён царствами, которые то платили дань, то воевали. На востоке, в лесистых холмах, —
@@ -222,7 +227,8 @@
       bore the sultan's rule — while they had to. Around 1510, just as the Lord settled in Puri, Tripura was in
       revolt.
   hagiography: []
-  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 89–90"]
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 89–90",
+            "Habib, An Atlas of the Mughal Empire (1982), лист 11A; Notes, с. 45–46"]
   images: []
   game: {model: "карта Бенгалии с соседями: Трипура, Кух, Аракан, Орисса", where: ["gauda/ramakeli", "road-to-puri"]}
 

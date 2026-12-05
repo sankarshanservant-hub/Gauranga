@@ -86,7 +86,9 @@
       слухам): у султана Бенгалии до 100 000 всадников; у царя Ориссы и у Трипуры — множество слонов; Аракан и Кух
       богаты конями (с. 89). Bhaduri (2001, с. 135, 166–167): при Хусейн-шахе посылали чиновника собирать
       *гхора-мулья* — сбор с лошадей — в казну Гауды; в Гхорагхате продавали коней каждый день; султаны дарили коней
-      учёным и поэтам.
+      учёным и поэтам. Хабиб: дикие слоны — по всей Ориссе и в Джхаркханде, в саркарах Сатгаон, Махмудабад и
+      Халифатабад («Айн»); низкорослые кони *танган* приводили с гор Бхутана, продавали в Гхорагхате; вьючные быки —
+      саркар Шарифабад.
     en: >-
       "Royal dress, elephants, horses…" at Kurukshetra (Radha on Krishna) — CC Madhya 1.79 (an image); Gopinatha
       Pattanayaka offers the royal treasury over ten horses against his debt, and the prince undervalues them — CC
@@ -97,7 +99,9 @@
       to 100,000 horsemen; the kings of Orissa and Tripura have great numbers of elephants; Arakan and Kuch are rich
       in horses (p. 89). Bhaduri (2001, p. 135, 166–167): under Husain Shah an officer was sent to collect
       *ghora-mulya*, a levy on horses, for the Gauda treasury; horses were sold daily at Ghoraghat; sultans gave
-      horses to scholars and poets.
+      horses to scholars and poets. Habib: wild elephants — all over Orissa and in Jharkhand, in sarkars Satgaon,
+      Mahmudabad and Khalifatabad (Ain); small *tangan* horses came from the Bhutan hills and were sold at Ghoraghat;
+      pack oxen — sarkar Sharifabad.
   text:
     ru: >-
       Простые бенгальцы ходили пешком, плыли на лодках или ехали в повозке на быках; кони и слоны были роскошью
@@ -116,10 +120,12 @@
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122, 129",
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 89",
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 135, 166–167",
-            "Michell (ed.), Brick Temples of Bengal (1983), p. 151–153; fig. 422, 617"]
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 151–153; fig. 422, 617",
+            "Habib, An Atlas of the Mughal Empire (1982), листы 10B, 11B, 12B; Notes, с. 41, 48, 51"]
   images: []
   visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 617 (PDF 325)", "shows": "Кантанагар, 1704–1722: всадник на вздыбленном коне колет зверя, большой слон с наездником; сбруя с кистями и стременами (p. 153)", "use": "упряжь коня, посадка на слоне"},
                 {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 422 нижний ряд (PDF 279)", "shows": "Бишнупур, Шьяма-рай, 1643: слон с попоной в сцене охоты, воины в расклешённых кафтанах", "use": "попона слона"}]
+  visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 12B (PDF 40); sheet 11B (PDF 38)", "shows": "надписи «дикие слоны» в Ориссе, Джхаркханде и Сундарбанах; «Tangan horses» у Бхутана", "use": "где водятся слоны и откуда кони"}]
   game: {model: "боевой слон с попоной и паланкином-хаудой; конь с седлом и кистями", where: ["puri/palace", "gauda/court"]}
   todo: "найти в ЧБ/ЧЧ слонов и коней Хуссейн-шаха (ЧЧ Мадхья 1, сцена в Рамакели)"
 

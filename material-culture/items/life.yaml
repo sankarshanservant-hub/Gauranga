@@ -765,7 +765,10 @@
       осаду из-за измены Говинды Видьядхары (Sarkar HB II 1948; Banerji 1930); граница стояла у Чхатрабхоги (ныне у
       Даймонд-Харбора) под началом Рамачандры Кхана, около 1513–14 г. её закрыли (Sarkar HB II, прим.). Пиреш
       (1512–15, по слухам): во внутренних областях Бенгалии постоянная война, города там — укреплённые гарнизоны;
-      султан воюет с индусскими соседями; Ориссу он ⚠ ошибочно числит данницей Бенгалии (с. 89, 91).
+      султан воюет с индусскими соседями; Ориссу он ⚠ ошибочно числит данницей Бенгалии (с. 89, 91). К 1595 г.
+      (Хабиб): Орисса — часть субы Бенгалия, саркары Джалесар, Бхадрак, Катак; граница Бенгалии и Ориссы — между
+      саркарами Мадаран и Джалесар (≈ 22° с. ш.), анклав Шахпур саркара Мадаран лежал внутри Джалесара; Ремуна
+      («Рамна» «Айн») имела пять крепостей, на дороге стояли форты Нараянгарх и Рамчандпур.
     en: >-
       'The two kingdoms are on the brink of war' — CB Antya 2.11–13; Ramachandra Khan: 'the king's men have planted
       sharp spikes on the roads; a stranger is accused of spying and executed', a secret night crossing — CB Antya
@@ -783,7 +786,10 @@
       the frontier lay at Chhatrabhoga (near present Diamond Harbour) under Ramachandra Khan, and was closed around
       1513–14 (Sarkar HB II, note). Pires (1512–15, hearsay): there is constant war in Bengal's interior, whose towns
       are fortified garrisons; the sultan fights his Hindu neighbours; he ⚠ wrongly counts Orissa as Bengal's
-      tributary (pp. 89, 91).
+      tributary (pp. 89, 91). By 1595 (Habib): Orissa was part of the suba of Bengal, with the sarkars Jalesar,
+      Bhadrak and Cuttack; the Bengal–Orissa line ran between sarkars Madaran and Jalesar (≈ 22° N), the Madaran
+      enclave of Shahpur lying inside Jalesar; Remuna ('Ramna' of the Ain) had five forts, and the forts of
+      Narayangarh and Ramchandpur stood on the road.
   text:
     ru: >-
       Все годы жизни Господа в Пури между мусульманской Гаудой и индусской Ориссой шла то война, то настороженный мир.
@@ -808,8 +814,10 @@
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 410",
             "Sarkar (ed.), History of Bengal II (1948), гл. VII (Habibullah), с. 147–148, 151 прим.",
             "Banerji, History of Orissa (1930), т. I, с. 327–328",
-            "Pires, Suma Oriental (ed. Cortesão 1944), p. 89, 91"]
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 89, 91",
+            "Habib, An Atlas of the Mughal Empire (1982), листы 11A, 12A; Notes, с. 43, 49–50"]
   images: []
+  visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11A (PDF 37); sheet 12A (PDF 39)", "shows": "граница саркаров Мадаран/Мидна­пур и Джалесар (≈ 22° с. ш.), крепости Нараянгарх, Ремуна", "use": "пограничная полоса на карте игры (по 1595 г.)"}]
   game: {model: "застава: бамбуковый частокол, навес, заострённые колья у дороги; украшенное судно с каютой",
          where: ["travel/orissa-border"], notes: "сюжетный уровень «переход границы» ночью"}
 
