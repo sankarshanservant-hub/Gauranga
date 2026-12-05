@@ -54,15 +54,15 @@ cowshed|backyard|pond|fence|lane`, `ganga-ghat`, `navadvipa/...`).
 
 | Рубрика | Карточек | epoch / hagiography / later-reconstruction | Файлы |
 |---|---|---|---|
-| rites — обряды, поклонение, этикет | 78 | 4 / 72 / 2 | rites, worship, etiquette |
-| town — общество, деньги, учёба, здоровье, жизнь | 71 | 16 / 50 / 5 | town, society, health, life |
-| kitchen — кухня, блюда, рецепты | 64 | 5 / 53 / 6 | kitchen, food |
-| nature — флора, фауна, погода | 56 | 3 / 49 / 4 | nature, flora, fauna, weather |
-| home — дом, семья, тело, климат | 43 | 3 / 36 / 4 | home, household, body |
-| dress — одежда, ткани | 33 | 8 / 20 / 5 | dress, dress2 |
-| travel — путь, регионы | 22 | 3 / 19 / 0 | travel, transport, regions |
-| puri | 8 | 3 / 5 / 0 | puri |
-| music | 4 | 1 / 3 / 0 | music |
+| rites — обряды, поклонение, этикет | 87 | 7 / 77 / 3 | rites, worship, etiquette |
+| town — общество, деньги, учёба, здоровье, жизнь | 94 | 34 / 54 / 6 | town, society, health, life |
+| kitchen — кухня, блюда, рецепты | 74 | 8 / 58 / 8 | kitchen, food |
+| nature — флора, фауна, погода | 58 | 3 / 51 / 4 | nature, flora, fauna, weather |
+| home — дом, семья, тело, климат | 49 | 6 / 38 / 5 | home, household, body |
+| dress — одежда, ткани | 37 | 9 / 23 / 5 | dress, dress2 |
+| travel — путь, регионы | 29 | 8 / 21 / 0 | travel, transport, regions |
+| puri | 17 | 6 / 10 / 1 | puri |
+| music | 5 | 1 / 4 / 0 | music |
 
 **Изображения — 50 файлов** в `img/` (≤ 2 МБ), 64 привязки к карточкам: PD (Public Domain Mark Wellcome и PD по сроку) — 38,
 CC0 — 14, CC BY — 3, CC BY-SA — 9. Полные сведения (автор, учреждение, шифр, URL, эпоха) — `research/images.md`.
