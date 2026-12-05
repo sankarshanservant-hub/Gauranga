@@ -1,0 +1,319 @@
+# Карточки по Bhaduri, Social Formation in Medieval Bengal (2001) и Dimock 1975 — исполнитель socform.
+# Выписки — research/socform-facts.md; журнал — research/socform-log.md. Оба источника под охраной: только факты своими словами.
+
+- id: mc-irrigation
+  title: {ru: "Вода для полей: дождь, пруд и черпак-донга", en: "Water for the fields: rain, tank and the donga scoop"}
+  rubric: nature
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Bhaduri (2001, с. 156) по бенгальским текстам XV–XVI вв.: колодезное орошение известно, «персидского колеса» нет;
+      три способа — вода из реки или канала по межам; из глубокого колодца верёвкой и кувшином; из пруда подъёмником
+      *гхати-янтра* (*арагхатта*) или черпаком-*донгой*, дальше по бороздам; в Радхе — большие водохранилища *ахар*,
+      только для полива; главный источник воды для рисовых полей — дождь. В житиях: противники киртана боятся, что
+      шум разгневает Господа и Он нашлёт засуху на их земли — ЧБ Ади 16.256–259; при рождении Господа после засухи
+      пошёл долгожданный дождь — ЧБ Ади 4.47; Хуссейн Хан, будущий султан, руководил рытьём глубокого пруда —
+      ЧЧ Мадхья 25.181; в мысленной дороге Нрисимхананды вдоль пути — пруды с гхатами — ЧЧ Мадхья 1.157–158. Устройство
+      донги (выдолбленный ствол на оси-противовесе) — по этнографии XIX в., реконструкция.
+    en: >-
+      Bhaduri (2001, p. 156) from Bengali texts of the 15th–16th c.: well irrigation is known, the 'Persian wheel' is not;
+      three methods — water from a river or channel led along the field ridges; from a deep well by rope and pitcher;
+      from a tank by a *ghati-yantra* (*araghatta*) lift or a *donga* scoop, then along furrows; in Radha, large
+      reservoirs (*ahar*) kept for irrigation only; the main source of water for the rice fields is rain. In the
+      hagiographies: opponents of kirtan fear the noise will anger the Lord and He will send drought on their lands —
+      CB Adi 16.256–259; at the Lord's birth the long-awaited rain fell after drought — CB Adi 4.47; Husain Khan, the
+      future sultan, supervised the digging of a deep tank — CC Madhya 25.181; Nrisimhananda's imagined road is lined
+      with tanks with ghats — CC Madhya 1.157–158. The build of the donga (a hollowed trunk on a counterweighted pivot)
+      follows 19th-c. ethnography — reconstruction.
+  text:
+    ru: >-
+      Рисовое поле Бенгалии пьёт прежде всего дождь: опоздают тучи — пропал урожай, и люди говорили, что засуха — знак
+      гнева богов. Поэтому в каждой деревне копали пруды, а копать большой пруд считалось делом достойным, даже для
+      знатного человека. В засуху воду поднимали на поля из пруда: длинный черпак-*донгу*, выдолбленный из ствола, ставили
+      на ось, человек наступал на край, и вода выплёскивалась в канавку и бежала по межам от клетки к клетке. Где пруда
+      не было, тянули воду из колодца верёвкой и кувшином. На западе, в Радхе, держали целые водохранилища-*ахары*
+      только для полива.
+    en: >-
+      A Bengal rice field drinks first of all the rain: if the clouds are late the harvest is lost, and people said
+      drought was a sign of the gods' anger. So every village dug tanks, and digging a large tank was thought a worthy
+      deed even for a great man. In a drought water was lifted to the fields from the tank: a long *donga* scoop
+      hollowed from a trunk was set on a pivot, a man stepped on its end, and the water splashed into a channel and ran
+      along the ridges from plot to plot. Where there was no tank, water was drawn from a well by rope and pitcher. In
+      the west, in Radha, whole reservoirs (*ahar*) were kept for watering alone.
+  hagiography: ["ЧБ Ади 16.256–259", "ЧБ Ади 4.47", "ЧЧ Мадхья 25.181", "ЧЧ Мадхья 1.157–158"]
+  sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 156"]
+  images: []
+  game: {model: "черпак-донга (выдолбленный ствол пальмы ≈ 3–4 м) на бамбуковой оси с противовесом-камнем; канавка в меже",
+         where: ["mishra-house/pond", "navadvipa/fields"], notes: "мини-игра: перелить воду в рисовую клетку"}
+  todo: "Описание донги и гхати-янтры по PD-этнографии (Buchanan, Solvyns); есть ли в ЧБ/ЧЧ полив полей."
+
+- id: mc-field-labourer
+  title: {ru: "Батрак на поле: три еды, четыре ткани и тангка в месяц", en: "The field hand: three meals, four cloths and a tanka a month"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Бипрадас Пиплаи, «Манаса-виджая» (1494–95), по пересказу Bhaduri (2001, с. 152, 155–156): на поле господина работают
+      сто крестьян; умелому пахарю на время полевых работ положены еда трижды в день, четыре куска ткани и одна тангка в
+      месяц, но хозяева торговались с бедняками — денег не платили, давали одну ткань вместо трёх, а кормили трижды; большой
+      участок — *бакури*, его пашут плугами наёмные крестьяне; *кури* = 20 катха (= бигха). Лестница сельских званий — от
+      *прадхана* и *мандала* до батраков *кхетуа* и *нафара* (там же, с. 150). Мукундарам (ок. 1594, позже): разорённые
+      крестьяне продают орудие ценой в тангку за восемь ан (с. 154). В житиях наёмный полевой работник не описан.
+    en: >-
+      Bipradas Piplai, Manasa-vijaya (1494–95), as retold by Bhaduri (2001, p. 152, 155–156): a hundred peasants work a
+      lord's field; a skilled ploughman is due, for the season of field work, food three times a day, four pieces of
+      cloth and one tanka a month, but masters bargained with the poor — paid no money, gave one cloth instead of three,
+      and fed them three times a day; a large holding is a *bakuri*, ploughed by hired peasants; a *kuri* = 20 kathas
+      (= a bigha). The village ladder runs from *pradhan* and *mandal* down to the labourers *khetua* and *nafar*
+      (ibid., p. 150). Mukundaram (c. 1594, later): ruined peasants sell a tool worth a tanka for eight annas (p. 154).
+      The hired field hand is not described in the hagiographies.
+  text:
+    ru: >-
+      Не у всякого пахаря было своё поле. На земле богатого хозяина в страду работали десятки наёмных крестьян — *кхетуа*,
+      «полевые». Поэт Бипрадас, писавший, когда Нимаю было восемь лет, называет честную плату умелому пахарю: кормить
+      трижды в день, дать четыре куска ткани и тангку серебром в месяц. Но тут же жалуется: бедняку денег не платят,
+      ткани дают одну вместо трёх — только кормят. Над батраками стояли деревенские старосты — *мандал* и *прадхан*, а
+      землю мерили бигхами по двадцать катха.
+    en: >-
+      Not every ploughman had a field of his own. At harvest dozens of hired peasants — *khetua*, 'field men' — worked a
+      rich master's land. The poet Bipradas, writing when Nimai was eight, names the fair wage for a skilled ploughman:
+      food three times a day, four pieces of cloth and a silver tanka a month. But he complains in the same breath:
+      the poor man is paid no money and given one cloth instead of three — only fed. Above the labourers stood the
+      village headmen, the *mandal* and the *pradhan*, and land was measured in bighas of twenty kathas.
+  hagiography: []
+  sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 150, 152, 154–156"]
+  images: []
+  game: {model: "батрак в набедренной повязке с серпом; сноп риса; узелок с едой",
+         where: ["navadvipa/fields"], notes: "связать с mc-plough-bullocks и mc-prices"}
+  todo: "Сверить по изданию «Манаса-виджаи» Бипрадаса (PD-издание 1953? — нет, искать Sen 1911); плата в каури или в серебре."
+
+- id: mc-masons-terracotta
+  title: {ru: "Каменщики и терракота: как строили Гауду", en: "Masons and terracotta: how Gauda was built"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Bhaduri (2001, с. 171–173): каменщики, резчики, плотники (*сутрадхара*), зодчие (*стхапати*) при султанах — в
+      основном индусы, ткачи — чаще мусульмане; Фируза-минар в Гауде при Сайф-ад-дине Фируз-шахе (1486–89): по преданию,
+      султан казнил главного каменщика за похвальбу, и минар достраивали мастера из соседнего Морагаона; при независимых
+      султанах городские дома стали переводить из дерева и соломы в кирпич; мечети строили по образцу хижин
+      *ат-чала/чау-чала*; терракотовые рельефы, глазурованные изразцы (белые и цветные), мозаика, штукатурка, резьба;
+      при Хусейн-шахах — расцвет резьбы по камню (Золотая и Малая Золотая мечети). Китайский источник нач. XV в.: у богачей
+      кирпичные дома с плоской кровлей, внутри росписи цветами и зверями. Хумаюн (1538) — полы и покои дворцов в китайских
+      изразцах (с. 216). В житиях стройки Гауды не описаны; Махапрабху был в Рамакели у самой столицы — ЧЧ Мадхья 1.166 сл.
+    en: >-
+      Bhaduri (2001, p. 171–173): under the sultans masons, carvers, carpenters (*sutradhara*) and architects (*sthapati*)
+      were mostly Hindus, weavers more often Muslims; the Firuza Minar at Gauda under Saif al-Din Firuz Shah (1486–89):
+      by tradition the sultan put his chief mason to death for boasting, and the minar was finished by masters from nearby
+      Moragaon; under the independent sultans town houses were turned from wood and thatch into brick; mosques were built
+      on the model of the *at-chala/chau-chala* huts; terracotta reliefs, glazed tiles (white and coloured), mosaic,
+      plaster and carving; under the Husain Shahis stone carving flourished (the Great and Small Golden Mosques). A Chinese
+      source of the early 15th c.: the rich have brick houses with flat roofs, painted inside with flowers and animals.
+      Humayun (1538) — palace floors and rooms in Chinese tiles (p. 216). The hagiographies do not describe Gauda's
+      buildings; Mahaprabhu stayed at Ramakeli by the capital — CC Madhya 1.166 ff.
+  text:
+    ru: >-
+      Столицу султанов, Гауду, строили бенгальские мастера — индусы-каменщики, плотники-*сутрадхары*, резчики по камню и
+      гончары, что лепили и обжигали терракотовые плитки с лотосами, лозами и цепочками. Кирпичные мечети повторяли
+      изогнутую кровлю деревенской хижины-чалы, стены облицовывали глазурованными изразцами — белыми, синими, жёлтыми. В
+      годы, когда в Навадвипе родился Нимай, в Гауде достраивали высокий минар, и рассказывали, что султан казнил главного
+      мастера за похвальбу, а доделывать работу привезли каменщиков из соседней деревни. Богачи жили в кирпичных домах с
+      плоскими крышами и росписью внутри, а простой люд — по-прежнему в хижинах из бамбука и соломы.
+    en: >-
+      The sultans' capital, Gauda, was built by Bengali craftsmen — Hindu masons, *sutradhara* carpenters, stone carvers
+      and potters who moulded and fired terracotta plaques with lotuses, vines and chains. Brick mosques repeated the
+      curved roof of the village chala hut, and walls were faced with glazed tiles — white, blue, yellow. In the years
+      when Nimai was born in Navadvipa, a tall minar was being finished at Gauda, and it was told that the sultan had put
+      the master mason to death for boasting and brought masons from a nearby village to complete the work. The rich lived
+      in brick houses with flat roofs and painted rooms; common folk still lived in huts of bamboo and thatch.
+  hagiography: ["ЧЧ Мадхья 1.166–213"]
+  sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 171–173, 216"]
+  images: []
+  game: {model: "терракотовая плитка 20×20 см (лотос/лоза), кирпич 20×15×5 см, изразец с глазурью; минар (Фируза-минар ≈ 26 м, 5 ярусов)",
+         where: ["gauda/city"], notes: "фон для Рамакели; см. mc-gauda-citadel, mc-hl-bent-bamboo-roof"}
+  todo: "Высота и ярусы Фируза-минара — по Abid Ali 1931 (PD); есть ли в житиях описания построек Гауды."
+
+- id: mc-roads-embankments
+  title: {ru: "Дороги на насыпях и мост у Тривени", en: "Roads on embankments and the bridge at Triveni"}
+  rubric: travel
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Bhaduri (2001, с. 166–167): Гияс-ад-дин Иваз (1211–26) насыпал длинные дамбы против паводков с дорогами по верху;
+      Хусейн-шах (1493–1519) провёл дорогу между реками Тангон и Пурнабхаба до Гхорагхата, «царскую дорогу» (*шахи-сарак*)
+      в восточном Бирбхуме и поставил мост между Тривени и Саптаграмом; повозки на быках для дальних перевозок
+      использовали мало — дорого и долго, водой дешевле; кочевые торговцы зерном (*банджары*) водили стада быков и вьючных
+      лошадей. Во внутренней торговле видны речные станы сбора пошлины (*кутгхат*). В житиях: Нрисимхананда мысленно
+      мостит широкую дорогу от Кулии с рядами деревьев бакула и прудами вдоль неё — ЧЧ Мадхья 1.155–162; путь Махапрабху
+      в Ориссу и обратно — см. mc-road-to-puri.
+    en: >-
+      Bhaduri (2001, p. 166–167): Ghiyas al-Din Iwaz (1211–26) raised long dykes against floods with roads along the top;
+      Husain Shah (1493–1519) built a road between the Tangon and Purnabhaba rivers to Ghoraghat, a 'royal road'
+      (*shahi sarak*) in eastern Birbhum, and a bridge between Triveni and Saptagram; bullock carts were little used for
+      long hauls — costly and slow; water was cheaper; nomadic grain dealers (*banjara*) drove herds of oxen and pack
+      horses. River toll stations (*kutghat*) show internal trade. In the hagiographies: Nrisimhananda in his mind paves a
+      broad road from Kuliya with rows of bakula trees and tanks along it — CC Madhya 1.155–162; Mahaprabhu's way to Orissa
+      and back — see mc-road-to-puri.
+  text:
+    ru: >-
+      Бенгалия — страна рек, и в половодье вода заливала всё, кроме насыпей. Поэтому лучшие дороги шли по верху длинных
+      земляных дамб: они и держали воду, и вели путника сухим. Султан Хусейн-шах, современник Махапрабху, строил «царские
+      дороги» и поставил мост между святым Тривени и торговым Саптаграмом. Хорошей дорогой считали ту, вдоль которой
+      посажены тенистые деревья и выкопаны пруды, чтобы путник мог напиться и омыться, — такую дорогу, с рядами бакулы и
+      прудами с каменными спусками, мысленно выстлал для Господа от Кулии Нрисимхананда. Но тяжёлый груз всё равно везли
+      по воде: повозка на быках была медленнее и дороже лодки.
+    en: >-
+      Bengal is a land of rivers, and in flood the water covered everything but the embankments. So the best roads ran
+      along the top of long earthen dykes, which both held back the water and kept the traveller dry. Sultan Husain Shah,
+      Mahaprabhu's contemporary, built 'royal roads' and put a bridge between holy Triveni and trading Saptagram. A good
+      road was one lined with shady trees and dug tanks so that a traveller could drink and bathe — such a road, with rows
+      of bakula and tanks with stone steps, Nrisimhananda laid out for the Lord in his mind from Kuliya. But heavy loads
+      still went by water: an ox cart was slower and dearer than a boat.
+  hagiography: ["ЧЧ Мадхья 1.155–162", "Мурари 4.25.30"]
+  sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 166–167, 182"]
+  images: []
+  game: {model: "земляная насыпь ≈ 2–3 м высотой, дорога по верху, деревья по краям; пруд-дигхи у дороги",
+         where: ["navadvipa/lanes", "travel/road"], notes: "см. mc-road-to-puri, mc-ferries-tolls, mc-boat-types"}
+  todo: "Мост Хусейн-шаха у Тривени — надпись/следы (Blochmann, PD); дороги-*джангал* в PD-описаниях."
+
+- id: mc-rent-free-lands
+  title: {ru: "Земля в дар: брахмоттар, девоттар, пироттар", en: "Land as a gift: brahmottar, devottar, pirottar"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Bhaduri (2001, с. 122–128): дарение доходов с земли брахманам и храмам — древний обычай (дарственные плиты до XIII в.);
+      при султанах — суфиям и улемам (*инам, мадад-и-маш, аймма*), получатель брал доход, а не саму землю; Хусейн-шах
+      (1493–1519) дал 47 деревень на содержание даргаха Нур Кутб-и Алама в Пандуа, в надписи 1512 г. из Девкота —
+      «возобновление благочестивых даров»; заминдары дарили земли факирам — отсюда деревни с названиями на *-пироттар,
+      -пирпал* (позже); земли под вайшнавские обители — *вайшнавоттар* (позже, с. 128); грамота Хусейн-шаха о безоброчном
+      поместье зятя, свободном от податей, работ и охоты. Хусейн-шах пешком ходил из Экдалы к даргаху в Пандуа (с. 214).
+      Названия *брахмоттар, девоттар* — бенгальские термины для таких дарений (общеизвестно; найти PD-подтверждение для
+      XVI в.). В житиях дарение земли прямо не описано.
+    en: >-
+      Bhaduri (2001, p. 122–128): granting the revenue of land to brahmins and temples is an ancient custom (copper-plate
+      grants before the 13th c.); under the sultans such grants went to Sufis and ulama (*inam, madad-i-ma'ash, aymma*),
+      the grantee taking the revenue, not the land itself; Husain Shah (1493–1519) gave 47 villages for the upkeep of the
+      dargah of Nur Qutb-i Alam at Pandua, and a Devkot inscription of 1512 speaks of 'the renewal of the pious grants';
+      zamindars granted land to faqirs — hence village names in *-pirottar, -pirpal* (later); land for Vaishnava
+      monasteries — *vaishnavottar* (later, p. 128); a charter of Husain Shah for his son-in-law's rent-free estate,
+      free of taxes, labour and hunting. Husain Shah walked on foot from Ekdala to the dargah at Pandua (p. 214). The terms
+      *brahmottar, devottar* are the Bengali names for such grants (well known; find PD confirmation for the 16th c.). Land
+      grants are not described in the hagiographies.
+  text:
+    ru: >-
+      Подарить святому делу землю — значит отдать ему подать, которую платят с этой земли. Так издавна кормились брахманы
+      (*брахмоттар* — «брахману сверх») и храмовые Божества (*девоттар* — «Богу сверх»): крестьяне пахали как прежде, но
+      урожайную долю несли не сборщику, а в храм или в дом учёного. Мусульманские султаны держались того же обычая для
+      своих святых: Хусейн-шах отдал сорок семь деревень на содержание гробницы суфия в Пандуа и, говорят, ходил туда
+      пешком. Позже, когда вайшнавских обителей стало много, и им давали землю — *вайшнавоттар*.
+    en: >-
+      To give land to a holy cause meant giving it the revenue that the land paid. So brahmins had long been supported
+      (*brahmottar*, 'over to the brahmin') and temple Deities (*devottar*, 'over to God'): the peasants ploughed as before,
+      but their share went not to the collector but to the temple or the scholar's house. The Muslim sultans kept the same
+      custom for their saints: Husain Shah gave forty-seven villages for the upkeep of a Sufi's tomb at Pandua and, it is
+      said, walked there on foot. Later, when Vaishnava monasteries multiplied, they too were given land — *vaishnavottar*.
+  hagiography: []
+  sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 108, 122–128, 214"]
+  images: []
+  game: {model: "грамота на бумаге с печатью; межевой камень",
+         where: ["navadvipa/temple"], notes: "фон к mc-chandi-mandapa, mc-landlord-estate"}
+  todo: "PD-подтверждение терминов брахмоттар/девоттар для XVI в. (Hunter, Statistical Account; Hobson-Jobson s.v. Brahmottar)."
+
+- id: mc-mint-treasury
+  title: {ru: "Монетный двор и казна султана", en: "The sultan's mint and treasury"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Bhaduri (2001, с. 189–196, 205) по нумизматике и Тарафдару: право чеканки (*сикка*) и поминовение в пятничной
+      проповеди (*хутба*) — знаки законной власти; монетные дворы — во всех главных городах (Гаур, Пандуа, Сатгаон,
+      Сонаргаон, Читтагонг, Фатхабад, Муаззамабад, Барбакабад и др.), при Хусейн-шахе — семь; Гаур — главный двор
+      (*дар-ус-зарб*) и казна (*хазана*); начальник — *дарога-и-таксал*; серебро Хусейн-шахов трёх весов: ≈160 гран
+      (полная), 80 и 40, средний вес 166 гран; надпись «Хазана» — монеты прямо из казны; золотых найдено меньше десяти — только
+      памятные (коронация, победа, дар иноземцам); по Тарафдару, при новом султане старые монеты собирали и перечеканивали
+      с его именем; серебро шло из Пегу. Нусрат-шах на монетах — просто «султан, сын султана». Пиреш: бенгальская монета
+      ходила и в Малакке. В житиях: крупные суммы — *мудра̄* «монеты» (ЧЧ Мадхья 19.9, 20.8; Антья 6.146), откупщик
+      Саптаграма должен 12 лакхов в казну султана — ЧЧ Антья 6.17–20; царская казна Ориссы и долг Гопинатхи — Антья
+      9.20–52, 9.124.
+    en: >-
+      Bhaduri (2001, p. 189–196, 205) from numismatics and Tarafdar: the right to coin (*sikka*) and mention in the Friday
+      sermon (*khutba*) were the marks of lawful rule; mints stood in every chief town (Gaur, Pandua, Satgaon, Sonargaon,
+      Chittagong, Fathabad, Muazzamabad, Barbakabad and others), seven under Husain Shah; Gaur held the chief mint
+      (*dar-us-zarb*) and the treasury (*khazana*), under a *darogha-i-taksal*; Husain Shahi silver came in three weights:
+      ≈160 grains (full), 80 and 40, averaging 166 grains; the legend 'Khazana' marks coins struck in the treasury itself;
+      fewer than ten gold coins are known — all commemorative (accession, victory, gifts abroad); per Tarafdar, under a new
+      sultan the old coins were called in and restruck in his name; silver came from Pegu. Nusrat Shah calls himself simply
+      'sultan, son of a sultan'. Pires: Bengal coin circulated in Malacca too. In the hagiographies: large sums are *mudra*,
+      'coins' (CC Madhya 19.9, 20.8; Antya 6.146); the Saptagram revenue farmers owe 12 lakhs to the sultan's treasury —
+      CC Antya 6.17–20; the Orissan royal treasury and Gopinatha's debt — Antya 9.20–52, 9.124.
+  text:
+    ru: >-
+      Чеканить монету мог только законный государь: новый султан первым делом велел выбить своё имя на серебре и
+      произнести его в пятничной молитве. В Гауде, рядом с дворцом, стоял главный монетный двор — *таксал* — и казна,
+      *хазана*: туда со всей страны везли подати, туда же откупщики Саптаграма должны были сдавать свои двенадцать лакхов.
+      Серебряная тангка Хусейн-шаха весила около одиннадцати граммов; были и половинки, и четвертушки, а золотые монеты
+      били только по особым случаям — на коронацию или в дар чужеземному царю. Изображений на монетах не было — только
+      арабская вязь с именем и титулами султана.
+    en: >-
+      Only a lawful ruler could strike coin: a new sultan's first act was to have his name stamped on the silver and read
+      out at the Friday prayer. In Gauda, by the palace, stood the chief mint — the *taksal* — and the treasury, the
+      *khazana*: revenue came there from the whole country, and there the Saptagram revenue farmers had to pay in their
+      twelve lakhs. Husain Shah's silver tanka weighed about eleven grams; there were halves and quarters too, while gold
+      was struck only on special occasions — an accession or a gift to a foreign king. The coins bore no images — only
+      Arabic script with the sultan's name and titles.
+  hagiography: ["ЧЧ Антья 6.17–20", "ЧЧ Антья 9.20–52", "ЧЧ Антья 9.124", "ЧЧ Мадхья 19.9"]
+  sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 189–196, 205"]
+  images: []
+  game: {model: "серебряная тангка Ø ≈ 28–30 мм, ≈ 10,8 г, арабская надпись с двух сторон; кожаный мешок с монетами; весы менялы",
+         where: ["gauda/city"], notes: "см. mc-silver-taka, mc-gold-mohur, mc-cowrie-money"}
+  todo: "Фото тангки Хусейн-шаха с открытой лицензией (British Museum CC BY-NC? — нет; искать PD/CC); диаметр по каталогу."
+
+- id: mc-ports-chittagong-satgaon
+  title: {ru: "Большая и Малая гавань: Читтагонг и Сатгаон", en: "The Great and the Little Port: Chittagong and Satgaon"}
+  rubric: travel
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Bhaduri (2001, с. 176, 180–183, 212, 217–223) по Вартеме (1503–08), Барбозе (ок. 1518), Пирешу (1512–15), Баррошу:
+      Читтагонг — первый порт, ворота к Гауде, у португальцев «Порто Гранде»; Сатгаон (Саптаграм) на Бхагиратхи у Тривени —
+      «Порто Пекено», по Пирешу ≈ 10 тыс. жителей, хороший порт напротив Ориссы; из Сатгаона вывозили рис, сахар, пряности
+      и ткани; у Бипрадаса (1494–95) — открытый порт у Тривени; порт «Бенгала» — по Пирешу 40 тыс. жителей, богатейшие
+      купцы (Вартема), большие суда мусульманских купцов (Барбоза), к 1560–80-м исчез из описаний, местоположение спорно;
+      Вартема — ежегодно 50 кораблей с хлопком и шёлком на запад; пошлина на ввоз в Бенгалии 35–36 %, 10–12 сборщиков
+      (Пиреш); Читтагонг захватил трипурский раджа (1513), Нусрат-шах вернул (1517); 1536 — португальцам разрешили
+      фактории в Читтагонге и Сатгаоне. Купцы Саптаграма живут в довольстве, не выезжая из дома, — Мукундарам, ок. 1590 (там же, с. 221; позже). В житиях: Нитьянанда в Саптаграме у Тривени, в доме купца Уддхараны Датты —
+      ЧБ Антья 5.443–468; откупщики Саптаграма — ЧЧ Антья 6.17.
+    en: >-
+      Bhaduri (2001, p. 176, 180–183, 212, 217–223) after Varthema (1503–08), Barbosa (c. 1518), Pires (1512–15), Barros:
+      Chittagong was the first port and the gateway to Gauda, the Portuguese 'Porto Grande'; Satgaon (Saptagram) on the
+      Bhagirathi by Triveni was 'Porto Pequeno', per Pires ≈ 10,000 people and a good port opposite Orissa; it exported
+      rice, sugar, spices and cloth; Bipradas (1494–95) shows it an open port at Triveni; the port of 'Bengala' — per Pires
+      40,000 people, the richest merchants (Varthema), large ships of Muslim merchants (Barbosa) — vanished from accounts by
+      the 1560s–80s, its site disputed; Varthema: 50 ships a year with cotton and silk to the west; import duty in Bengal
+      35–36 %, 10–12 collectors (Pires); Chittagong taken by the Tripura raja (1513), regained by Nusrat Shah (1517); in
+      1536 the Portuguese were allowed factories at Chittagong and Satgaon. Saptagram merchants live in comfort without ever leaving home — Mukundaram, c. 1590 (ibid., p. 221; later). In the hagiographies: Nityananda at Saptagram
+      by Triveni, in the house of the merchant Uddharana Datta — CB Antya 5.443–468; the Saptagram revenue farmers — CC
+      Antya 6.17.
+  text:
+    ru: >-
+      У Бенгалии было два морских окна. На востоке, в устье Мегхны, — Читтагонг, куда первыми приходили корабли из
+      Малакки, Пегу и Аравии; отсюда товар шёл реками до Гауды, и португальцы прозвали его «Большой гаванью». На западе, на
+      Ганге у святого Тривени, — Саптаграм, «Малая гавань»: город тысяч на десять жителей, где грузили рис, сахар, пряности и
+      ткани, а купцы-ваники жили так богато, что, по присловью, им незачем было выезжать из дома. Сюда приходил Нитьянанда,
+      и здесь в доме купца Уддхараны Датты гремел киртан. Каждый год на запад уходили десятки судов с бенгальским хлопком и
+      шёлком, а с ввезённого товара казна брала больше трети его цены.
+    en: >-
+      Bengal had two windows on the sea. In the east, at the mouth of the Meghna, was Chittagong, where ships from Malacca,
+      Pegu and Arabia arrived first; from there goods went by river to Gauda, and the Portuguese called it the 'Great
+      Port'. In the west, on the Ganga by holy Triveni, was Saptagram, the 'Little Port': a town of some ten thousand where
+      rice, sugar, spices and cloth were loaded, and the *vanik* merchants lived so well that, as the saying went, they had
+      no need ever to leave home. Nityananda came here, and kirtan thundered in the house of the merchant Uddharana Datta.
+      Every year dozens of ships sailed west with Bengal cotton and silk, and the treasury took more than a third of the
+      price of goods brought in.
+  hagiography: ["ЧБ Антья 5.443–468", "ЧЧ Антья 6.17"]
+  sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 176, 180–183, 212, 217–223"]
+  images: []
+  game: {model: "речная пристань с навесами-складами; морская джонка у причала; лодки-перевозчики",
+         where: ["saptagram/ghat"], notes: "см. mc-merchants-saptagram, mc-sea-trade-malacca, mc-river-trade"}
+  todo: "Описание порта Сатгаона у Пиреша (ed. Cortesão 1944, p. 91) — сверить с карточкой mc-merchants-saptagram."
