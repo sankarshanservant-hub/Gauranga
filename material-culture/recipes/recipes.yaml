@@ -972,8 +972,8 @@
   source_of_method: "Житие (состав и способ); ополаскивание чиды — Пак-пранали, с. 456"
   evidence: hagiography
   offering:
-    ru: "В Панихати первым поднесли Господу: Нитьянанда в медитации призвал Махапрабху, и Тот, незримый другим, ел из каждого горшка (Антья 6.65–80). Подавай в двух горшках, накрыв листом; лист туласи."
-    en: "At Panihati the Lord was served first: Nityananda in meditation called Mahaprabhu, and He, unseen by others, ate from every pot (Antya 6.65–80). Serve in two pots covered with a leaf; a tulasi leaf."
+    ru: "В Панихати, когда всем раздали угощение, Нитьянанда в медитации призвал Махапрабху и брал пригоршню из каждого горшка, чтобы положить Ему в рот (Антья 6.77–80). Дома прежде трапезы подноси Господу: подавай в двух горшках, накрыв листом; лист туласи."
+    en: "At Panihati, once all were served, Nityananda called Mahaprabhu in meditation and took a handful from each pot to put into His mouth (Antya 6.77–80). At home offer it to the Lord before the meal: in two pots covered with a leaf; a tulasi leaf."
   notes:
     ru: "Праздник чида-дадхи в Панихати празднуют и сейчас — в светлую тринадцатую лунного месяца джьяйштха. Чида — «чистая» пища: её может есть и строгий брахман, даже купленную."
     en: "The chida-dadhi festival at Panihati is still kept — on the bright thirteenth of Jyaishtha. Chida is a ‘pure’ food: even a strict brahmin may eat it, even bought."
@@ -1344,3 +1344,148 @@
   notes:
     ru: "Чхана в житиях есть (ЧЧ, Джаянанда); поздним считают лишь прессованный сандеш из чханы — его здесь нет (см. mc-chhana, mc-sandesh)."
     en: "Chhana is in the hagiographies (CC, Jayananda); only the pressed chhana-sandesh is thought later — it is not given here (see mc-chhana, mc-sandesh)."
+
+# ───────────────────────── Порция 6: напитки и пуринская сладость ─────────────────────────
+
+- id: rc-shikharini
+  title: {ru: "Шикхарини (расала) — взбитая простокваша с сахаром, камфорой и перцем", en: "Shikharini (rasala) — whipped curd with sugar, camphor and pepper"}
+  card: mc-buttermilk-rasala
+  served:
+    - {ref: "ЧЧ Мадхья 15.218", ru: "Пури, Сарвабхаума: *раса̄ла̄-матхита дадхи* — взбитая простокваша-расала", en: "Puri, Sarvabhauma: *rasala-mathita dadhi* — whipped curd, rasala"}
+    - {ref: "ЧЧ Мадхья 14.33", ru: "Пури, сад: *дадхи-дугдха, нанӣ, такра, раса̄ла̄, ш́икхарин̣ӣ* среди прасада Джаганнатхи", en: "Puri, the garden: *dadhi-dugdha, nani, takra, rasala, shikharini* among Jagannatha’s prasad"}
+  from_hagiography:
+    ru: "Расала и шикхарини названы рядом с простоквашей, сливочным маслом (*нанӣ*) и пахтой (*такра*); расалу «взбивают» (*матхита*). Состав не дан."
+    en: "Rasala and shikharini are named beside curd, butter (*nani*) and buttermilk (*takra*); rasala is ‘churned’ (*mathita*). The composition is not given."
+  ingredients:
+    - {ru: "густая простокваша из цельного молока", en: "thick whole-milk curd", qty: "800 г"}
+    - {ru: "мисри или кханда, толчёная", en: "misri or khanda, pounded", qty: "120 г"}
+    - {ru: "мелкий кардамон молотый", en: "ground small cardamom", qty: "5 коробочек"}
+    - {ru: "чёрный перец свежемолотый", en: "freshly ground black pepper", qty: "1/4 ч. л."}
+    - {ru: "камфора съедобная", en: "edible camphor", qty: "крупинка"}
+    - {ru: "гхи или мёд (по желанию)", en: "ghee or honey (optional)", qty: "1 ч. л."}
+  method:
+    ru:
+      - "Простоквашу откинь на чистую ткань и подвесь на 2–3 часа, чтобы стекла сыворотка."
+      - "Протри густую массу через ткань — она станет шелковистой."
+      - "Взбей мутовкой с мисри до пышности."
+      - "Вмешай кардамон, перец и растёртую с сахаром камфору; держи в прохладе в глиняном горшке."
+    en:
+      - "Hang the curd in a clean cloth for 2–3 hours to drain the whey."
+      - "Press the thick mass through the cloth — it turns silky."
+      - "Whip with the misri with the churning stick until light."
+      - "Fold in cardamom, pepper and the camphor crushed with sugar; keep cool in a clay pot."
+  source_of_method: "Реконструкция по традиционному составу «Бхава-пракаши» (простокваша, сахар, перец, кардамон, камфора); отдельного рецепта в PD-книгах XIX в. не найдено"
+  evidence: later-reconstruction
+  offering:
+    ru: "Подносят в глиняной чашке, накрытой листом, в конце трапезы. Лист туласи."
+    en: "Offered in a clay cup covered with a leaf at the end of the meal. A tulasi leaf."
+  notes:
+    ru: "В книгах XIX в. в шикхарини кладут шафран и розовую воду — поздние, опущены. Расала и шикхарини часто считаются одним блюдом."
+    en: "19th-c. books add saffron and rose water — later, omitted. Rasala and shikharini are often taken as one dish."
+
+- id: rc-pana
+  title: {ru: "Пана из спелого беля (или манго) с перцем и камфорой", en: "Pana of ripe bel (or mango) with pepper and camphor"}
+  card: mc-pana-water
+  served:
+    - {ref: "ЧЧ Мадхья 15.221", ru: "Пури, Сарвабхаума: *амр̣та-гут̣ика̄, пит̣ха̄-па̄на̄* — прасад Джаганнатхи поставили отдельно", en: "Puri, Sarvabhauma: *amrita-gutika, pitha-pana* — Jagannatha’s prasad set apart"}
+    - {ref: "ЧЧ Антья 10.109", ru: "Пури: преданные передают Господу *пед̣а̄, на̄д̣у, пит̣ха̄-па̄на̄*", en: "Puri: devotees send the Lord *peda, nadu, pitha-pana*"}
+    - {ref: "ЧЧ Антья 12.126", ru: "Пури, Джагадананда: пирожки и *па̄на̄* из храма Джаганнатхи", en: "Puri, Jagadananda: pithas and *pana* from Jagannatha’s temple"}
+  from_hagiography:
+    ru: "*Па̄на̄* — сладкий прохладный напиток, часть прасада Джаганнатхи («питха-пана» — пирожки и напитки). Состав в житии не назван."
+    en: "*Pana* is a sweet cool drink, part of Jagannatha’s prasad (‘pitha-pana’ — cakes and drinks). The composition is not named."
+  ingredients:
+    - {ru: "спелый плод беля (или 2 спелых манго)", en: "a ripe bel fruit (or 2 ripe mangoes)", qty: "1 шт. (≈ 300 г мякоти)"}
+    - {ru: "холодная вода из глиняного кувшина", en: "cold water from a clay jar", qty: "1 л"}
+    - {ru: "гур или мисри", en: "gur or misri", qty: "80–100 г"}
+    - {ru: "чёрный перец молотый", en: "ground black pepper", qty: "щепоть"}
+    - {ru: "камфора, мелкий кардамон", en: "camphor, small cardamom", qty: "крупинка / 2 коробочки"}
+    - {ru: "листья туласи (для подношения)", en: "tulasi leaves (for the offering)", qty: "несколько"}
+  method:
+    ru:
+      - "Бель расколи о камень, выбери мякоть ложкой и размочи в части холодной воды полчаса."
+      - "Разомни руками, протри через чистую ткань, отделяя семена и волокна."
+      - "Разведи остальной водой, растворив гур или мисри."
+      - "Вмешай перец, кардамон и камфору; поставь охлаждаться в глиняном кувшине."
+    en:
+      - "Crack the bel on a stone, scoop out the pulp and soak it in part of the cold water for half an hour."
+      - "Mash by hand and press through a clean cloth, leaving the seeds and fibres."
+      - "Thin with the rest of the water, dissolving the gur or misri."
+      - "Stir in pepper, cardamom and camphor; set to cool in a clay jar."
+  source_of_method: "Реконструкция (состав паны по традиции Пури); мисри-шарбат — Миштанна-пак 1898, с. 273"
+  evidence: later-reconstruction
+  offering:
+    ru: "Пану подносят в медном или глиняном сосуде, бросив в неё листья туласи; так же поступают с благоуханной водой, которую ставили рядом с трапезой (ЧЧ Мадхья 3.56, 15.220)."
+    en: "Pana is offered in a copper or clay vessel with tulasi leaves dropped in; so too the scented water set beside the meal (CC Madhya 3.56, 15.220)."
+  notes:
+    ru: "⚠ В книгах XIX в. место паны заняли «шарбаты» с розовой водой и льдом — для эпохи не годятся. «Благоуханную воду» ароматизируют камфорой, кардамоном, цветами."
+    en: "⚠ In 19th-c. books pana gave way to ‘sherbets’ with rose water and ice — not for the period. ‘Scented water’ is perfumed with camphor, cardamom, flowers."
+
+- id: rc-coconut-water
+  title: {ru: "Кокосовая вода и мякоть — служение Рагхавы Пандита", en: "Coconut water and flesh — Raghava Pandita’s service"}
+  card: mc-coconut-water
+  served:
+    - {ref: "ЧЧ Мадхья 15.70–85", ru: "Панихати: Рагхава ищет самые сладкие кокосы за десять крош, платит в шестнадцать раз дороже рыночной цены; каждый день охлаждает 5–7 кокосов в воде, срезает верх и подносит Кришне, потом раскалывает и подносит мякоть; кокосы, к которым слуга прикоснулся после притолоки, выбрасывает", en: "Panihati: Raghava seeks the sweetest coconuts ten kroshas away and pays sixteen times the market price; every day he cools 5–7 coconuts in water, cuts off the top and offers them to Krishna, then splits them and offers the flesh; coconuts the servant touched after touching the lintel he throws away"}
+    - {ref: "ЧБ Мадхья 8.293", ru: "Навадвипа: Господь пьёт сок зелёного кокоса и ест его мякоть", en: "Navadvipa: the Lord drinks green-coconut water and eats the flesh"}
+  from_hagiography:
+    ru: "Способ дан житием целиком: молодые кокосы охлаждают, погрузив в холодную воду (*суш́ӣтала… джале д̣уба̄н̃а̄*), очищают, срезают верх и подносят; затем раскалывают и подносят мякоть на отдельном подносе."
+    en: "The hagiography gives the whole method: young coconuts are cooled by sinking them in cold water (*sushitala… jale dubana*), trimmed, their tops cut off, and offered; then split and the flesh offered on a separate tray."
+  ingredients:
+    - {ru: "молодые зелёные кокосы (даб)", en: "young green coconuts (dab)", qty: "4–5 шт."}
+    - {ru: "холодная вода (пруд, колодец, глиняный чан)", en: "cold water (pond, well, clay vat)", qty: "сколько нужно"}
+  method:
+    ru:
+      - "Кокосы выбирай тяжёлые, со звонким плеском внутри."
+      - "Утром погрузи их в чан с холодной водой на несколько часов."
+      - "Срежь зелёную оболочку, не касаясь ничего нечистого; ножом открой верх."
+      - "Подноси кокос целым, с открытым верхом."
+      - "Потом расколи, выскобли нежную мякоть и подноси на отдельном подносе."
+    en:
+      - "Choose heavy coconuts with a ringing slosh inside."
+      - "In the morning sink them in a vat of cold water for several hours."
+      - "Pare the green husk without touching anything unclean; open the top with the knife."
+      - "Offer the coconut whole, with its top open."
+      - "Then split it, scrape out the soft flesh and offer it on a separate tray."
+  source_of_method: "Житие; охлаждение в воде — так же Миштанна-пак 1898, с. 278"
+  evidence: hagiography
+  offering:
+    ru: "Главное в этом рецепте — чистота: Рагхава выбросил десять готовых кокосов, потому что слуга коснулся притолоки, на которую оседает пыль со стоп прохожих. Слуга, несущий подношение, ничего не трогает по пути."
+    en: "The heart of this recipe is purity: Raghava threw away ten prepared coconuts because his servant had touched the lintel where the dust of passers-by’s feet settles. The servant carrying an offering touches nothing on the way."
+  notes:
+    ru: "Цена: на рынке кокос — 5 ганда (20 каури), Рагхава платил по 4 паны (320 каури). Иногда Кришна выпивал всё до капли и вновь наполнял поднос мякотью (15.75–78)."
+    en: "Price: at market a coconut was 5 gandas (20 cowries); Raghava paid 4 panas (320 cowries). Sometimes Krishna drank every drop and filled the tray with flesh again (15.75–78)."
+
+- id: rc-khaja
+  title: {ru: "Кхаджа и тила-кхаджа — слоёная сладость и кунжутная плитка", en: "Khaja and tila-khaja — the layered sweet and the sesame brittle"}
+  card: mc-khaja
+  served:
+    - {ref: "ЧЧ Мадхья 14.31", ru: "Пури, сад у Балаганди: среди прасада Джаганнатхи — *кха̄джа̄, кхан̣д̣аса̄ра… тила̄кха̄джа̄ра прака̄ра*", en: "Puri, the garden at Balagandi: among Jagannatha’s prasad — *khaja, khandasara… tilakhajara prakara*"}
+  from_hagiography:
+    ru: "Кхаджа и разные кунжутные кхаджи — сладости из прасада Джаганнатхи, которые Господь Сам раздавал преданным в саду. Способ не описан."
+    en: "Khaja and various sesame khajas — sweets of Jagannatha’s prasad which the Lord Himself handed out to the devotees in the garden. The method is not described."
+  ingredients:
+    - {ru: "пшеничная мука (тонкого помола)", en: "wheat flour (fine)", qty: "250 г"}
+    - {ru: "гхи — в тесто и для жарки", en: "ghee — for the dough and for frying", qty: "60 г + 400 г"}
+    - {ru: "кханда для сиропа", en: "khanda for the syrup", qty: "300 г"}
+    - {ru: "вода", en: "water", qty: "≈ 100 мл в тесто + 150 мл в сироп"}
+    - {ru: "для тила-кхаджи: очищенный кунжут, гур", en: "for tila-khaja: husked sesame, gur", qty: "100 г / 150 г"}
+  method:
+    ru:
+      - "Вотри гхи в муку («моян»), замеси очень крутое тесто и хорошо отбей."
+      - "Раскатай тонко, «как лист», смажь гхи, сверни рулетом, расплющи, снова раскатай — повтори много раз."
+      - "Нарежь, раскатай каждую дольку кружком и жарь в гхи на умеренном огне, пока слои не раскроются."
+      - "Дай стечь гхи и опусти в сироп крутой варки; вынь, пусть застынет."
+      - "Тила-кхаджа: гур уварить до твёрдого, вылить на смазанную доску, густо посыпать кунжутом, раскатать и нарезать плитками."
+    en:
+      - "Rub ghee into the flour (‘moyan’), knead a very stiff dough and beat it well."
+      - "Roll it ‘thin as a leaf’, brush with ghee, roll up, flatten, roll out again — many times."
+      - "Cut, roll each piece into a round and fry in ghee over a moderate fire until the layers open."
+      - "Drain the ghee and dip into hard-boiled syrup; lift out and let it set."
+      - "Tila-khaja: boil gur until hard, pour onto a greased board, strew thickly with sesame, roll and cut into slabs."
+  source_of_method: "Миштанна-пак 1898, с. 143–145 (кхаджа), с. ~66–67 (тиле-кхаджа)"
+  evidence: later-reconstruction
+  offering:
+    ru: "Пури — город храмовых сладостей: кхаджу и поныне подносят Джаганнатхе и продают у Львиных ворот как махапрасад. Дома — подносить на тарелке, лист туласи."
+    en: "Puri is a city of temple sweets: khaja is still offered to Jagannatha and sold at the Lion Gate as mahaprasad. At home — offer on a plate with a tulasi leaf."
+  notes:
+    ru: "Пшеничная мука в Бенгалии и Ориссе шла больше на жаренные в гхи сладости, чем на лепёшки (mc-ruti-wheat). Анахронизмов нет."
+    en: "In Bengal and Orissa wheat flour went more into ghee-fried sweets than into flatbreads (mc-ruti-wheat). No anachronisms."
