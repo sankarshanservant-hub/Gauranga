@@ -1726,3 +1726,181 @@
   period: P15
   evidence: epoch-source
   disputed: {ru: "В OCR дата читается «959» — это опечатка: Блохман сам говорит, что монета 939 г. х. того же года, что и надпись. «Рияз» в рукописи Азиатского общества даёт Фирузу три года правления, Стюарт — три месяца.", en: "The OCR reads '959' — a misprint: Blochmann himself says a coin of AH 939 is of the same year as the inscription. The Asiatic Society MS of the Riyaz gives Firuz three years, Stewart three months."}
+
+# ═════════════ Этап 2: северо-восток — ахомы, Коч, Аракан (Gait 1906; Phayre 1883) ═════════════
+- id: hv-1497-suhungmung-accession
+  date: {year: 1497, precision: year}
+  title: {ru: "Сухунгмунг — царь ахомов, «Сварга-Нараяна»", en: "Suhungmung becomes king of the Ahoms, 'Svarga-Narayana'"}
+  text:
+    ru: "В 1497 г., почти одновременно с воцарением Пратапарудры в Ориссе, на трон ахомов в Верхнем Ассаме восходит Сухунгмунг. Первым из своего рода он принимает индусское имя — Сварга-Нараяна: при дворе растёт влияние брахманов. Его зовут «Дихингия-раджа», потому что он перенёс столицу в Бакату на реке Дихинг и оградил её дамбой от разливов. Сорок два года его правления — время, когда ахомы подчинили соседей и отбили все походы войск Гауды."
+    en: "In 1497, almost at the same time as Prataparudra's accession in Orissa, Suhungmung ascends the Ahom throne in Upper Assam. The first of his line to take a Hindu name — Svarga-Narayana — he reflects the growing influence of brahmanas at court. He is called 'the Dihingia Raja' because he moved his capital to Bakata on the Dihing river and protected it with an embankment against floods. His forty-two years of rule were the time when the Ahoms subdued their neighbours and beat back every expedition from Gauda."
+  kind: political
+  region: other
+  persons: [hp-suhungmung]
+  places: []
+  sources: ["Gait, A History of Assam (1906), p. 84–85 (воцарение Сухунгмунга, имя Сварга-Нараяна, столица в Бакате на Дихинге)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P05
+  evidence: later-chronicle
+  disputed: {ru: "Даты — по ахомским хроникам-буранджи (в пересказе Гейта); у Гейта год восшествия в OCR искажён («1407»), смерть — 1539.", en: "Dates follow the Ahom buranji chronicles (as retold by Gait); the accession year is garbled in the OCR ('1407'), death 1539."}
+
+- id: hv-1513-ahom-chutiya-war
+  date: {year: 1513, precision: range, to: 1523}
+  title: {ru: "Ахомы покоряют царство чутиев", en: "The Ahoms conquer the Chutiya kingdom"}
+  text:
+    ru: "Царь чутиев Дхир-Нараяна, правивший у Садии на крайнем востоке долины Брахмапутры, напал на ахомов с войском и флотилией, но был разбит на суше и на воде. Война тянулась десять лет: чутии отбивали крепости, ахомы снова шли на них. Наконец Сухунгмунг взял их земли целиком, посадил в Садии особого наместника — Садия-кхова-гохайна, переселил туда триста семей ахомов, а брахманов, кузнецов и ремесленников чутиев увёл в свою столицу. В эти же годы Махапрабху странствовал по Югу и затем жил в Пури."
+    en: "Dhir-Narayana, king of the Chutiyas, who ruled around Sadiya at the far eastern end of the Brahmaputra valley, attacked the Ahoms with an army and a flotilla but was defeated on land and water. The war dragged on for ten years: the Chutiyas retook forts, the Ahoms marched against them again. At last Suhungmung annexed their whole country, placed a special governor at Sadiya — the Sadiya-khowa Gohain — settled three hundred Ahom families there, and carried off the Chutiya brahmanas, smiths and craftsmen to his own capital. In these same years Mahaprabhu was travelling in the South and then living in Puri."
+  kind: war
+  region: other
+  persons: [hp-suhungmung]
+  places: []
+  sources: ["Gait, A History of Assam (1906), p. 85–86 (война с чутиями, присоединение Садии)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P12
+  evidence: later-chronicle
+  disputed: {ru: "Годы в OCR Гейта искажены («1618», «1620»); по общепринятой хронологии буранджи — нападение чутиев 1513 г., окончательное присоединение 1523 г.", en: "The years are garbled in Gait's OCR ('1618', '1620'); by the accepted buranji chronology the Chutiya attack was in 1513 and the final annexation in 1523."}
+
+- id: hv-1515-biswa-singha-koch
+  date: {year: 1515, precision: circa}
+  title: {ru: "Возвышение Коча: Бишва Сингха", en: "The rise of Koch: Bishva Singha"}
+  text:
+    ru: "После того как Хусейн-шах разрушил Камату и не удержал её, земля распалась на мелкие владения бхуянов. Около 1515 г. вождь коч Бишу подчинил их от Каратои до Бар-Нади и стал царём под именем Бишва Сингха; брахманы объявили его сыном Шивы, а его племя — кшатриями. Он перенёс столицу в Коч-Бихар, разделил подданных на десятки, сотни и тысячи, назначил двенадцать министров из знатных родов, приглашал брахманов из Канауджа и Бенареса и чтил богиню Камакхью. Так у северной границы Гауды выросла новая индусская держава, которая при его сыновьях станет сильнейшей в Ассаме."
+    en: "After Husain Shah destroyed Kamata and failed to hold it, the land broke up into petty lordships of bhuiyas. Around 1515 the Koch chief Bisu subdued them from the Karatoya to the Bar Nadi and became king as Bishva Singha; the brahmanas declared him a son of Shiva and his tribe kshatriyas. He moved his capital to Koch Bihar, organised his subjects into tens, hundreds and thousands, appointed twelve ministers from the leading families, invited brahmanas from Kanauj and Benares and honoured the goddess Kamakhya. So on Gauda's northern frontier a new Hindu power arose, which under his sons would become the strongest in Assam."
+  kind: political
+  region: other
+  persons: [hp-biswa-singha, hp-nilambar-kamata]
+  places: []
+  sources: ["Gait, A History of Assam (1906), p. 45–48 (бхуяны после Каматы; Бишу — Бишва Сингха ок. 1515; столица в Коч-Бихаре; смерть ок. 1540)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P13
+  evidence: later-chronicle
+  disputed: {ru: "Год возвышения в OCR Гейта читается «1616» — опечатка за 1515. Гейт пишет, что Бишва Сингха восстановил храм Камакхьи, но храмовая надпись относит постройку к 1565 г. при Нара-Нараяне (см. hv-1565-kamakhya-rebuilt).", en: "The year reads '1616' in Gait's OCR — a misprint for 1515. Gait says Bishva Singha rebuilt the Kamakhya temple, but the temple inscription dates the building to 1565 under Nara-Narayana (see hv-1565-kamakhya-rebuilt)."}
+
+- id: hv-1526-ahom-kachari-dimapur
+  date: {year: 1526, month: 11, precision: circa}
+  title: {ru: "Поход ахомов на Димапур — кирпичную столицу качари", en: "The Ahom campaign against Dimapur, the brick capital of the Kacharis"}
+  text:
+    ru: "В ноябре 1526 г., через полгода после Панипата, Сухунгмунг поднялся по реке Дхансири против качари, отомстив за нападение на свою крепость Марангги. Ахомы шли двумя колоннами по обоим берегам, разбили качари и гнали их до самой столицы — Димапура, «кирпичного города» на Дхансири. Царь качари бежал с сыном; ахомы посадили на трон царевича Детсунга, который отдал Сухунгмунгу в жёны сестру и богатые дары."
+    en: "In November 1526, half a year after Panipat, Suhungmung went up the Dhansiri river against the Kacharis, avenging an attack on his fort at Marangi. The Ahoms advanced in two columns along both banks, defeated the Kacharis and pursued them to their very capital — Dimapur, 'the brick city' on the Dhansiri. The Kachari king fled with his son; the Ahoms set prince Detsung on the throne, who gave Suhungmung his sister in marriage and rich presents."
+  kind: war
+  region: other
+  persons: [hp-suhungmung]
+  places: []
+  sources: ["Gait, A History of Assam (1906), p. 87–89 (поход на качари, Димапур)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P14
+  evidence: later-chronicle
+
+- id: hv-1527-ahom-gauda-war
+  date: {year: 1527, precision: range, to: 1531}
+  title: {ru: "Ахомы отбивают войска Гауды на Брахмапутре", en: "The Ahoms repulse the armies of Gauda on the Brahmaputra"}
+  text:
+    ru: "Через двадцать с лишним лет после неудачного похода Хусейн-шаха на Ассам войска Нусрат-шаха снова поднимаются по Брахмапутре. Ахомы бьют их в лоб и с флангов, гонят до реки Буроли и берут сорок коней и до сорока пушек. Затем полководец Гауды подходит с пятьюдесятью судами — и бежит верхом, бросив корабли, после боя при Темани; при осаде крепости Сингири погибает военачальник Бит Малик, а ахомам достаются кони и пушки. Бенгальская артиллерия впервые сталкивается с тяжёлой войной в болотах и протоках Ассама."
+    en: "Twenty-odd years after Husain Shah's failed expedition to Assam, Nusrat Shah's forces again move up the Brahmaputra. The Ahoms strike them in front and on both flanks, drive them to the Burai river and take forty horses and up to forty cannon. Then a Gauda commander comes up with fifty vessels — and flees on horseback, abandoning his ships, after the battle of Temani; at the siege of the fort of Singiri the general Bit Malik is killed, and horses and guns fall to the Ahoms. Bengal artillery meets for the first time the hard war of the marshes and channels of Assam."
+  kind: war
+  region: [bengal, other]
+  persons: [hp-suhungmung, hp-nusrat-shah]
+  places: []
+  sources: ["Gait, A History of Assam (1906), p. 88–90 (первые походы мусульман при Сухунгмунге, Темани, Сингири, гибель Бит Малика)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P14
+  evidence: later-chronicle
+  disputed: {ru: "«Рияз ас-салатин» сливает поход на Камату (1498) и на ахомов в одно предприятие Хусейн-шаха; Гейт по ахомским хроникам разделяет их и относит войну с ахомами к 1527–1533 гг. Точные годы отдельных боёв в OCR искажены.", en: "The Riyaz merges the Kamata campaign (1498) and the Ahom war into one expedition of Husain Shah; Gait, following the Ahom chronicles, separates them and dates the Ahom war to 1527–1533. The exact years of individual battles are garbled in the OCR."}
+
+- id: hv-1532-turbak-invasion
+  date: {year: 1532, month: 4, precision: range, to: 1533}
+  title: {ru: "Поход Турбака в Ассам и его гибель", en: "Turbak's invasion of Assam and his death"}
+  text:
+    ru: "В апреле 1532 г. полководец Гауды Турбак с тридцатью слонами, тысячей всадников, множеством пехоты и сильной артиллерией вторгся в страну ахомов и стал лагерем против крепости Сингири. Царевич Суклен, вопреки советам астрологов, переправился через Брахмапутру и был тяжело ранен; ахомы отступили. Но в марте 1533 г. в речном бою у Думунисилы они уничтожили двадцать два судна Гауды; затем, после долгого противостояния на реке Дикрай, разбили Турбака у Бхарали — слоны и кони вязли в болоте, сам Турбак пал от копья. Ахомы гнали бегущих до Каратои. Эти бои шли в последние месяцы, когда Махапрабху ещё являл Свою лилу в Пури."
+    en: "In April 1532 the Gauda general Turbak, with thirty elephants, a thousand horse, many foot and a strong train of artillery, invaded the Ahom country and camped opposite the fort of Singiri. Prince Suklen, against his astrologers' advice, crossed the Brahmaputra and was badly wounded; the Ahoms fell back. But in March 1533 in a river battle near Duimunisila they destroyed twenty-two Gauda vessels; then, after a long stand-off on the Dikrai, they defeated Turbak near the Bharali — elephants and horses bogged down in the marsh, and Turbak himself fell to a spear. The Ahoms pursued the fugitives to the Karatoya. These battles were fought in the last months while Mahaprabhu still manifested His lila in Puri."
+  kind: war
+  region: [bengal, other]
+  persons: [hp-turbak, hp-suhungmung, hp-suklenmung, hp-nusrat-shah]
+  places: []
+  sources: ["Gait, A History of Assam (1906), p. 89–92 (Турбак, апрель 1532 — 1533; бой у Думунисилы в марте 1533; гибель Турбака)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P14
+  evidence: later-chronicle
+  disputed: {ru: "Имя Турбака в мусульманских хрониках не найдено (Гейт). Поход начат при Нусрат-шахе (убит в 1532), завершился при его преемниках.", en: "Turbak's name is not found in Muslim chronicles (Gait). The campaign began under Nusrat Shah (killed 1532) and ended under his successors."}
+
+- id: hv-1531-min-bin-arakan
+  date: {year: 1531, precision: year}
+  title: {ru: "Мин Бин на троне Аракана; первые европейские корабли", en: "Min Bin on the throne of Arakan; the first European ships"}
+  text:
+    ru: "В 1531 г. в Мраук-У, столице Аракана, воцаряется молодой и даровитый царь Мин Бин. Араканские цари с XV в. носили и мусульманские титулы и чеканили монету с калимой — память о былой зависимости от Гауды и знак власти над Читтагонгом, за который они век спорили с бенгальскими султанами. По араканским летописям, при Мин Бине, в 1532 г., «из великого океана на больших кораблях» впервые пришли португальцы и грабили прибрежные сёла. Предвидя войну с Бирмой, царь окружил столицу земляными валами и рвом, наполняемым приливом."
+    en: "In 1531 a young and able king, Min Bin, ascends the throne at Mrauk-U, the capital of Arakan. Since the fifteenth century the Arakanese kings had borne Muslim titles as well and struck coins with the kalima — a memory of former dependence on Gauda and a token of sovereignty over Chittagong, which they disputed with the Bengal sultans for a century. By the Arakanese chronicles, under Min Bin, in 1532, the Portuguese first came 'from the great ocean in big ships' and plundered coastal villages. Foreseeing war with Burma, the king surrounded his capital with earthworks and a moat filled by the tide."
+  kind: political
+  region: [other, sea]
+  persons: [hp-min-bin]
+  places: ["#chattagrama"]
+  sources: ["Phayre, History of Burma (1883), p. 78–79 (Мраук-У с 1430; мусульманские титулы и калима на монетах; Мен Бенг — 1531; валы и ров)", "Phayre 1883, p. 172 (араканская летопись: португальцы в 1532)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P14
+  evidence: later-chronicle
+
+- id: hv-1540-naranarayana-koch
+  date: {year: 1540, precision: circa}
+  title: {ru: "Нара-Нараяна и Чиларай: расцвет Коча", en: "Nara-Narayana and Chilarai: the flowering of Koch"}
+  text:
+    ru: "Около 1540 г. умер Бишва Сингха. Его старшие сыновья в это время учились у учёного брахмана в Бенаресе; брат Нар Сингх захватил трон, но они вернулись, разбили его и прогнали. Старший, Малла-дев, воцарился как Нара-Нараяна, а младшего, Шукладхваджа, поставил главнокомандующим; за быстроту походов его прозвали Чиларай — «царь-коршун». При братьях Коч воевал с ахомами, качари и бенгальскими султанами и стал сильнейшей державой северо-востока; Нара-Нараяна чтил учёных и вайшнавских проповедников."
+    en: "Around 1540 Bishva Singha died. His elder sons were then studying under a learned brahmana in Benares; their brother Nar Singh seized the throne, but they returned, defeated him and drove him out. The eldest, Malla-deva, reigned as Nara-Narayana and made the younger, Shukladhvaja, commander-in-chief; for the speed of his campaigns he was nicknamed Chilarai, 'the kite king'. Under the brothers Koch fought the Ahoms, the Kacharis and the Bengal sultans and became the strongest power of the north-east; Nara-Narayana honoured scholars and Vaishnava preachers."
+  kind: political
+  region: other
+  persons: [hp-biswa-singha, hp-naranarayana, hp-chilarai]
+  places: ["#kashi"]
+  sources: ["Gait, A History of Assam (1906), p. 48–50 (смерть Бишва Сингхи ок. 1540; Нара-Нараяна и Чиларай)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P15
+  evidence: later-chronicle
+
+- id: hv-1550-shankaradeva-barpeta
+  date: {year: 1540, precision: range, to: 1568}
+  title: {ru: "Шанкарадева проповедует бхакти в Ассаме", en: "Shankaradeva preaches bhakti in Assam"}
+  text:
+    ru: "Каястх Шанкарадева из Бардовы (Ногаон) проповедует в Ассаме поклонение Вишну-Кришне через веру, молитву и пение имён вместо жертвоприношений. В землях ахомов он встретил гонения со стороны придворных брахманов и ушёл в Барпету, во владения Нара-Нараяны; царь, по преданию, не раз беседовал с ним. Преемником Шанкара назначил Мадхавадеву; его последователи (махапурушии) до сих пор считают Барпету своим средоточием, а сатры на Маджули стали центрами ассамского вайшнавизма. Шанкарадева — старший современник Махапрабху; по ассамскому преданию, он побывал в Пури, но гаудия-жития о встрече не говорят."
+    en: "The kayastha Shankaradeva of Bardowa (Nowgong) preaches in Assam the worship of Vishnu-Krishna through faith, prayer and the singing of the names in place of sacrifices. In Ahom territory he met persecution from the court brahmanas and moved to Barpeta, in Nara-Narayana's domains; the king, by tradition, often conversed with him. Shankara appointed Madhavadeva as his successor; his followers (the Mahapurushias) still regard Barpeta as their centre, and the satras on Majuli became centres of Assamese Vaishnavism. Shankaradeva was an elder contemporary of Mahaprabhu; by Assamese tradition he visited Puri, but the Gaudiya hagiographies say nothing of a meeting."
+  kind: religious
+  region: other
+  persons: [hp-shankaradeva, hp-naranarayana]
+  places: ["#puri"]
+  sources: ["Gait, A History of Assam (1906), p. 57–58 (Шанкарадева: род. по преданию 1449, ум. 1569; гонения у ахомов; Барпета при Нара-Нараяне; Мадхавадева)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P15
+  evidence: scholarship
+  disputed: {ru: "Традиция даёт годы жизни 1449–1569 (120 лет); Гейт считает дату смерти верной, а рождения — завышенной на 30–40 лет. Паломничество в Пури — по ассамским житиям (у Гейта не упомянуто).", en: "Tradition gives 1449–1569 (120 years); Gait accepts the death date and thinks the birth date 30–40 years too early. The pilgrimage to Puri rests on Assamese hagiographies (not mentioned by Gait)."}
+
+- id: hv-1565-kamakhya-rebuilt
+  date: {year: 1565, precision: year}
+  title: {ru: "Храм Камакхьи на Нилачале восстановлен", en: "The Kamakhya temple on Nilachal rebuilt"}
+  text:
+    ru: "Храм богини Камакхьи на холме Нилачал у Гаухати, разрушенный в войнах с мусульманами, восстанавливает Коч: надпись говорит, что «младший брат Шукладева (Чиларай) построил этот храм из светлого камня на Нила-холме» в 1487 г. шаки (1565). Для обрядов пригласили учёных брахманов из Бенгалии. Это тот самый год, когда пала Виджаянагара; на севере индусская держава ещё строила, на юге — рушилась."
+    en: "The temple of the goddess Kamakhya on Nilachal hill near Gauhati, destroyed in the wars with the Muslims, is rebuilt by the Koch: its inscription says that 'the younger brother Shukladeva (Chilarai) built this temple of bright stones on the Nila hill' in Shaka 1487 (1565). Learned brahmanas were brought from Bengal for the rites. It is the very year Vijayanagara fell; in the north a Hindu kingdom was still building while in the south one was collapsing."
+  kind: building
+  region: other
+  persons: [hp-naranarayana, hp-chilarai]
+  places: ["#guwahati"]
+  sources: ["Gait, A History of Assam (1906), p. 55–56 (надпись в храме Камакхьи, 1487 г. шаки)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P15
+  evidence: epoch-source
+  disputed: {ru: "Гейт переводит год надписи как 1566; 1487 г. шаки соответствует 1565–66 гг.", en: "Gait renders the inscription's year as 1566; Shaka 1487 corresponds to 1565–66."}

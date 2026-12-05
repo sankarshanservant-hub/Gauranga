@@ -649,3 +649,92 @@
   sources: ["Sarkar (ed.), History of Bengal II (1948), p. 148 n., 151 n.", "ЧЧ Мадхья 16.156–200"]
   same_as: "@yavana-governor-pichhalda"
   events: [hv-1513-pichhalda-truce]
+
+# ───────────── Северо-восток: ахомы, Коч, Аракан ─────────────
+- id: hp-suhungmung
+  ru: "Сухунгмунг (Сварга-Нараяна, «Дихингия-раджа»)"
+  en: "Suhungmung (Svarga-Narayana, 'the Dihingia Raja')"
+  life: "правил 1497–1539"
+  role: {ru: "царь ахомов (Верхний Ассам)", en: "king of the Ahoms (Upper Assam)"}
+  summary:
+    ru: "Первый ахомский царь с индусским именем. Перенёс столицу в Бакату на Дихинге, провёл перепись подданных, покорил чутиев (к 1523) и качари (1526), отбил все походы войск Гауды (1527–1533), в том числе армию Турбака. Убит в 1539 г. в результате заговора. Его правление совпало почти точно с годами Пратапарудры в Ориссе и с жизнью Махапрабху."
+    en: "The first Ahom king with a Hindu name. He moved the capital to Bakata on the Dihing, held a census of his subjects, subdued the Chutiyas (by 1523) and the Kacharis (1526), and beat back every expedition from Gauda (1527–1533), including Turbak's army. Killed in 1539 in a conspiracy. His reign coincided almost exactly with Prataparudra's years in Orissa and with Mahaprabhu's life."
+  sources: ["Gait, A History of Assam (1906), p. 84–98"]
+  events: [hv-1497-suhungmung-accession, hv-1513-ahom-chutiya-war, hv-1526-ahom-kachari-dimapur, hv-1527-ahom-gauda-war, hv-1532-turbak-invasion]
+
+- id: hp-suklenmung
+  ru: "Суклен (Сукленмунг)"
+  en: "Suklen (Suklenmung)"
+  life: "царевич при Сухунгмунге; царь ахомов 1539–1552"
+  role: {ru: "сын и преемник Сухунгмунга, полководец", en: "son and successor of Suhungmung, a commander"}
+  summary:
+    ru: "В войне с Турбаком (1532) вопреки советам астрологов переправился через Брахмапутру и был тяжело ранен, но, оправившись, снова командовал под Салой. После гибели отца стал царём; при нём начались войны ахомов с Кочем Нара-Нараяны."
+    en: "In the war with Turbak (1532) he crossed the Brahmaputra against his astrologers' advice and was badly wounded, but on recovering again commanded at Sala. After his father's death he became king; under him the Ahom wars with Nara-Narayana's Koch began."
+  sources: ["Gait, A History of Assam (1906), p. 89–92, 48–49"]
+  events: [hv-1532-turbak-invasion]
+
+- id: hp-turbak
+  ru: "Турбак"
+  en: "Turbak"
+  life: "ум. 1533"
+  role: {ru: "полководец Гауды, вторгшийся в землю ахомов", en: "the Gauda general who invaded the Ahom country"}
+  summary:
+    ru: "Известен только по ахомским хроникам: в апреле 1532 г. с слонами, конницей и артиллерией вторгся в Ассам, разбил царевича Суклена, зимовал у Колиабара, но в 1533 г. после поражения на реке погиб от копья в бою у Бхарали. Его имя не найдено в мусульманских летописях."
+    en: "Known only from the Ahom chronicles: in April 1532 he invaded Assam with elephants, cavalry and artillery, defeated prince Suklen and wintered at Koliabar, but in 1533, after a defeat on the river, he fell to a spear in battle near the Bharali. His name is not found in Muslim chronicles."
+  sources: ["Gait, A History of Assam (1906), p. 89–92"]
+  events: [hv-1532-turbak-invasion]
+
+- id: hp-biswa-singha
+  ru: "Бишва Сингха (Бишу)"
+  en: "Bishva Singha (Bisu)"
+  life: "правил ок. 1515 – ок. 1540"
+  role: {ru: "основатель царства Коч (Коч-Бихар)", en: "founder of the Koch kingdom (Koch Bihar)"}
+  summary:
+    ru: "Вождь коч, после разрушения Каматы Хусейн-шахом подчинивший бхуянов от Каратои до Бар-Нади. Принял индусское имя и покровительствовал брахманам, перенёс столицу в Коч-Бихар, устроил войско по десяткам, сотням и тысячам. Сыновей отправил учиться в Бенарес."
+    en: "A Koch chief who, after Husain Shah destroyed Kamata, subdued the bhuiyas from the Karatoya to the Bar Nadi. He took a Hindu name and patronised brahmanas, moved the capital to Koch Bihar and organised his army in tens, hundreds and thousands. He sent his sons to study in Benares."
+  sources: ["Gait, A History of Assam (1906), p. 45–48"]
+  events: [hv-1515-biswa-singha-koch, hv-1540-naranarayana-koch]
+
+- id: hp-naranarayana
+  ru: "Нара-Нараяна (Малла-дев)"
+  en: "Nara-Narayana (Malla-deva)"
+  life: "правил ок. 1540–1587"
+  role: {ru: "царь Коча, покровитель учёных и Шанкарадевы", en: "king of Koch, patron of scholars and of Shankaradeva"}
+  summary:
+    ru: "Старший сын Бишва Сингхи, учившийся в Бенаресе. Вместе с братом Чилараем превратил Коч в сильнейшую державу северо-востока. Восстановил храм Камакхьи, приглашал брахманов из Бенгалии, по преданию беседовал с Шанкарадевой, нашедшим в его землях убежище от гонений."
+    en: "Bishva Singha's eldest son, educated in Benares. With his brother Chilarai he made Koch the strongest power of the north-east. He rebuilt the Kamakhya temple, invited brahmanas from Bengal and, by tradition, conversed with Shankaradeva, who found refuge from persecution in his lands."
+  sources: ["Gait, A History of Assam (1906), p. 48–58"]
+  events: [hv-1540-naranarayana-koch, hv-1550-shankaradeva-barpeta, hv-1565-kamakhya-rebuilt]
+
+- id: hp-chilarai
+  ru: "Чиларай (Шукладхваджа)"
+  en: "Chilarai (Shukladhvaja)"
+  life: "ум. ок. 1571"
+  role: {ru: "главнокомандующий Коча, брат Нара-Нараяны", en: "commander-in-chief of Koch, brother of Nara-Narayana"}
+  summary:
+    ru: "Прозван «царём-коршуном» за быстроту походов; воевал с ахомами, качари, Манипуром и бенгальскими афганцами. По храмовой надписи, построил заново храм Камакхьи на Нилачале (1565). Умер от оспы в походе."
+    en: "Nicknamed 'the kite king' for the speed of his campaigns; he fought the Ahoms, the Kacharis, Manipur and the Afghans of Bengal. By the temple inscription, he rebuilt the Kamakhya temple on Nilachal (1565). He died of smallpox on campaign."
+  sources: ["Gait, A History of Assam (1906), p. 48–56"]
+  events: [hv-1540-naranarayana-koch, hv-1565-kamakhya-rebuilt]
+
+- id: hp-shankaradeva
+  ru: "Шанкарадева"
+  en: "Shankaradeva"
+  life: "по преданию 1449–1569"
+  role: {ru: "вайшнавский проповедник и поэт Ассама", en: "Vaishnava preacher and poet of Assam"}
+  summary:
+    ru: "Каястх из Бардовы (Ногаон), из рода бхуянов-переселенцев. Учил поклонению Вишну-Кришне верой, молитвой и пением имён, отвергая жертвоприношения; гонимый при дворе ахомов, нашёл приют у Нара-Нараяны в Барпете. Его преемник — Мадхавадева; от него идут сатры Ассама. Старший современник Махапрабху; гаудия-жития о нём не упоминают."
+    en: "A kayastha of Bardowa (Nowgong), of a family of settler bhuiyas. He taught the worship of Vishnu-Krishna through faith, prayer and the singing of names, rejecting sacrifices; persecuted at the Ahom court, he found refuge with Nara-Narayana at Barpeta. His successor was Madhavadeva; the satras of Assam descend from him. An elder contemporary of Mahaprabhu; the Gaudiya hagiographies do not mention him."
+  sources: ["Gait, A History of Assam (1906), p. 37–38, 57–58"]
+  events: [hv-1550-shankaradeva-barpeta]
+
+- id: hp-min-bin
+  ru: "Мин Бин (Мен Бенг)"
+  en: "Min Bin (Meng Beng)"
+  life: "правил 1531–1554"
+  role: {ru: "царь Аракана в Мраук-У", en: "king of Arakan at Mrauk-U"}
+  summary:
+    ru: "Молодой и даровитый царь, при котором к берегам Аракана впервые пришли португальцы. Укрепил столицу валами и рвом и выдержал поход бирманского царя Табиншветхи (1544–46). Араканские цари его времени носили и мусульманские титулы и держали Читтагонг, споря за него с Гаудой."
+    en: "A young and able king in whose reign the Portuguese first came to the coast of Arakan. He fortified his capital with ramparts and a moat and withstood the campaign of the Burmese king Tabinshwehti (1544–46). The Arakanese kings of his day also bore Muslim titles and held Chittagong, disputing it with Gauda."
+  sources: ["Phayre, History of Burma (1883), p. 78–79, 172"]
+  events: [hv-1531-min-bin-arakan]
