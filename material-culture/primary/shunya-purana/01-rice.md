@@ -212,7 +212,7 @@ over.*
   anvil).
 [^gua]: *бхогер гуā кхāэ* — «жуёт орех [бетеля] услады»: кузнец работает, жуя бетель. / The smith chews betel as he
   works.
-[^pal]: *пал* — мера веса (ок. 4 *тола*, около 45–50 г; см. `units.yaml`). *кāстā* — серп (сл. Васу: «орудие для резки
+[^pal]: *пал* — мера веса (по шастрам — четыре *карши*, порядка 40–50 г; не путать с *палой* времени в `units.yaml`). *кāстā* — серп (сл. Васу: «орудие для резки
   травы»). / A weight measure; kasta — sickle.
 [^nandi]: *тāтā кария нанди мухāтāк чхāдила* — чтение неуверенное: *тāтā* — «раскалённый» (сл. Васу), *мухāтā* —
   вероятно, молот. Нанди — бык и слуга Шивы, здесь подмастерье. / Uncertain: Nandi as the smith's helper.
@@ -222,3 +222,226 @@ over.*
   names, a spell: the doe is revived.
 [^bhima]: *Бхӣм кхэттӣ* (*кшетри*) — Бхима-«полевой», работник-пахарь Шивы (в поздних «Шиваянах» — Бхима, сын
   Ваю). / Bhima the field-hand of Shiva in Bengali tradition.
+
+## Жатва, пожар скирды и возрождение риса / Harvest, the burnt stack and the rice reborn (с. 111–113)
+
+**с. 111.41** У реки Дурбар[^durbar] много низинных полей (*джоли*)[^joli]; Бхима сжал рис — два с половиной *хāла*
+[земли][^hal].
+*By the Durbar river are many low fields (joli); Bhima reaped the paddy — two and a half hal [of land].*
+
+**с. 111.42** Сложив, как гору Мурагири, он сметал скирду[^palui] и поставил стражем великого героя Ханумана.
+*Piling it up like Mount Muragiri, he built a stack and set the great hero Hanuman to guard it.*
+
+**с. 111.43** Бхима-пахарь пошёл к Харе и всё доложил: «Весь рис, что был, Господи, я сжал».
+*Bhima the field-man went to Hara and reported everything: "All the paddy there was, Lord, I have reaped."*
+
+**с. 111.44** У реки Дурбар много низинных полей; Бхима-пахарь сжал рис — два с половиной *хāла*.
+*By the Durbar river are many low fields; Bhima the field-man reaped the paddy — two and a half hal.*
+
+**с. 112.45** Услышав, великий Хара разгневался; а Бхима-пахарь поджёг тот рис[^fire].
+*Hearing this, great Hara grew angry; and Bhima the field-man set fire to that paddy.*
+
+**с. 112.46** Бхима взял в свидетели Варуну и повёл с собою богиню Хингулу[^hingula].
+*Bhima took Varuna as witness and led the goddess Hingula with him.*
+
+**с. 112.46а** Поджёг — рис горит, валом валит дым; запалив скирду, Бхима убежал.
+*He set it alight — the paddy burns, smoke billows up; having fired the stack, Bhima ran away.*
+
+**с. 112.47** Два с половиной *хāла* риса горели двенадцать лет. Богиня, прядя нить[^spin], видит небо в дыму.
+*Two and a half hal of paddy burned for twelve years. The Goddess, spinning thread, sees the sky full of smoke.*
+
+**с. 112.48** Запах палёного дошёл тогда до Богини[^aghran]; она пошла в собрание богов и явилась [перед ними].
+*The smell of scorching reached the Goddess then; she went to the assembly of the gods and appeared [before them].*
+
+**с. 112.49** «С великим трудом Господь вырастил рис; а Бхиме нужны баклажаны, *патол* и рис-еда[^bhima-eat]!
+*"With great toil the Lord brought forth the paddy; and Bhima needs aubergines, patol and rice to eat!*
+
+**с. 112.50** Ему нужно воды трёх прудов на глоток, воды семи прудов — на один вдох.
+*He needs the water of three ponds for a gulp, the water of seven ponds for a single breath.*
+
+**с. 112.51** Как же спасутся все люди?» Услышав всё это, Хара опечалился.
+*How shall all people be saved?" Hearing all this, Hara was grieved.*
+
+**с. 112.52** Хара гаркнул, призывая Индру: «Спаси мир, Индра!» — [всё] обратилось в пепел[^char].
+*Hara gave a shout, calling Indra: "Save the world, Indra!" — [everything] had turned to ash.*
+
+**с. 112.53** Молоко из молочного пруда, воду из пруда нектара — Индра сам пролил дождём нектара.
+*Milk from the pool of milk, water from the pool of nectar — Indra himself poured down a rain of nectar.*
+
+**с. 112.54** Тогда Госаи махнул опахалом[^biuni] — и весь пепел и пыль, что были, разлетелись.
+*Then Gosai waved a fan — and all the ash and dust there was flew away.*
+
+**с. 113.55** И снова Госаи провёл благой рукой[^srihasta] — и рис стал таким, каким был прежде.
+*And once more Gosai passed his blessed hand over it — and the paddy became just as it had been before.*
+
+## Сорта риса / The kinds of rice (с. 113–115)
+
+**с. 113.56** «Теперь — какие же сорта риса нужны для *мукты*[^mukta]? Прежде всего там нужен *муктахāр*[^muktahar]».
+*"Now which kinds of paddy are needed for the mukta? Above all the muktahar is needed there."*
+
+**с. 113.57** Сеет Госаи рис *джетх*[^jeth], *чхичхрā*, *āмло*; *āлāчит* и *пхэпхэри*, что на вид черны.
+*Gosai sows jeth paddy, chhichhra, amlo; alachit and phepheri, which are black to look at.*
+
+**с. 113.58** *Санā-кхадки*, *дургāбхог*[^durgabhog], *āсāнга*, *кал*[^kal]; сеет *āс-муктахāр*[^asmukta], который даёт
+двойной урожай.
+*Sana-khadki, durgabhog, asanga, kal; he sows as-muktahar, whose yield is double.*
+
+**с. 113.59** Сеет Госаи *кāлā-мугад*[^chhara]; *нāгар-джуāн* сеет Господь, выбрав высокое поле.
+*Gosai sows kala-mugad ...; nagar-juan the Lord sows, choosing high ground.*
+
+**с. 113.60** Сеет Господь *тулā-шāли*, у которого на теле «хлопок»[^tula]; сеет Господь *āстир*, что разносит
+благоухание.
+*The Lord sows tula-shali, which has "cotton" on its body; he sows astir, which spreads a fragrance.*
+
+**с. 113.61** Рис средь рисов — сеет он *бак-кади*[^bak]; сеет *готам-палāл*, у которого тонкий колос.
+*The rice among rices — he sows bak-kadi; he sows gotam-palal, whose ear is slender.*
+
+**с. 113.62** *Пāнгусиā*, *бхāддамукхи*[^bhadda], сеет *кхемрāо*; сеет рис *тулан*, *бириñчи*, *дудхрāо*[^dudh].
+*Pangusia, bhaddamukhi; he sows khemrao; he sows tulan rice, birinchi, dudhrao.*
+
+**с. 113.63** *Гуджурā*, *боāли*, *дāд*, *хāти*, *пāнджаб*; сеет рис *будā-мāттā*, красивый на вид.
+*Gujura, boali, dad, hati, panjab; he sows buda-matta rice, lovely to look at.*
+
+**с. 113.64** *Хāтиā*, *хутиā*, *канйā*, *тил* и ещё *сāгари* — тот, чьей *муктой* Дхарма был умилостивлен[^agusar].
+*Hatia, hutia, kanya, til and sagari besides — the one by whose mukta Dharma was won over.*
+
+**с. 113.65** *Латāмау*, *маукалас* и *кхеджур-чхади* («гроздь фиников»), *парбат-джирā* («горный тмин»),
+*гандха-туласӣ* («благоуханная туласи») и *далā-гуди*[^jira].
+*Latamau, maukalas and khejur-chhadi ("date cluster"), parbat-jira ("mountain cumin"), gandha-tulasi ("fragrant
+tulasi") and dala-gudi.*
+
+**с. 114.66** *Банки*, *бāнс-гаджā*, а ещё *сӣтā-шāли*; *хукули*, *хари-кāли*, сеет *кусума-мāли*[^sita].
+*Banki, bans-gaja, and sita-shali besides; hukuli, hari-kali; he sows kusuma-mali.*
+
+**с. 114.67** *Ракта-шāл* («красный») и *чандан-шāл* («сандаловый») сеет на одной стороне; *рāджадал*, *маукалас* сеет
+поспешно[^rakta].
+*Rakta-shal ("red") and chandan-shal ("sandal") he sows on one side; rajadal and maukalas he sows in haste.*
+
+**с. 114.68** *Удā-шāли*, *биддха-шāли* и ещё *лāу-шāли*; много сортов сеет Господь — тех, что зовутся *бхāдоли*[^bhadoli].
+*Uda-shali, biddha-shali and lau-shali besides; many kinds the Lord sows — those called bhadoli.*
+
+**с. 114.69** *Рāджадал*, *маукалас*, *āджāн*, *сиали*; *кāлā-кāттик* («чёрный кāрттик»), *мэги* — посеял он, не
+позабыв[^kalakattik].
+*Rajadal, maukalas, ajan, siali; kala-kattik ("black Karttik"), megi — he sowed, forgetting none.*
+
+**с. 114.70** Сеет Господь *кхӣр-камбā*[^khir], *пачхāл*, *ранджай*; сеет Господь рис *кāмад*, что растёт в мелкой
+воде[^kamad2].
+*The Lord sows khir-kamba, pachhal, ranjay; the Lord sows kamad rice, which grows in shallow water.*
+
+**с. 114.71** *Кхудда-дудхрāдж* («малый дудхрадж»), сеет *бхаджанā*, *бāнкаи*; *мӯлā-муктахāр* Господь сеет в одном
+месте.
+*Khudda-dudhraj ("little dudhraj"); he sows bhajana, bankai; mula-muktahar the Lord sows in one spot.*
+
+**с. 114.72** *Пипидā* («муравей»), *бāнс-гаджā*, сеет *какачи*; *судху*, *мāдхава-латā*, сеет *бāгун-бичи* («баклажанное
+семечко»)[^bagun].
+*Pipida ("ant"), bans-gaja; he sows kakachi; sudhu, madhava-lata; he sows bagun-bichi ("aubergine seed").*
+
+**с. 114.73** *Котā*, *мэтā*, *рāйгад*, *тоджанā* и *бор*[^bor]; *конгар-бхог* («пища царевича»)[^kongar], *джалā-рāнги* и
+*канакачӯр* («золотой хохолок»)[^kanak].
+*Kota, meta, raygad, tojana and bor; kongar-bhog ("the prince's fare"), jala-rangi and kanakachur ("golden crest").*
+
+**с. 114.74** *Лāл-кāмини*[^kamini], *солпанā*, сеет *пāччхā-бхог*; *āндхāр-кули*, *джхумлэ*, *ули* и *гопāл-бхог*
+(«пища Гопалы»)[^gopal].
+*Lal-kamini, solpana; he sows pachchha-bhog; andhar-kuli, jhumle, uli and gopal-bhog ("Gopala's fare").*
+
+**с. 114.75** *Букхи*, *āджāн*, *лакшмӣ*, сеет *бāсматӣ*[^basmati]; *шāл-чхāтā*, *паси*, *кāндад*, *гандха-мāлатӣ*
+(«благоуханный жасмин»).
+*Bukhi, ajan, lakshmi; he sows basmati; shal-chhata, pasi, kandad, gandha-malati ("fragrant jasmine").*
+
+**с. 114.76** *Āм*, *пāван*, *гайā-бāли*, сеет *пāтхрā*; *маси-лот*, *джхингā-шāл*, сеет *тасрā*[^tasra].
+*Am, pavan, gaya-bali; he sows pathra; masi-lot, jhinga-shal; he sows tasra.*
+
+**с. 115.77** *Сам*, *дхунā*, *суā-шāн*, сеет *тāнган*; *хари*, *махӣпāл*[^mahipal], *бāнк-шāл*, сеет *мангалан*.
+*Sam, dhuna, sua-shan; he sows tangan; hari, mahipal, bank-shal; he sows mangalan.*
+
+**с. 115.78** *Бāнкчӯр*, *пуāн*, *бири*, *гэнри*, *гопāл*; *худā*, *бāнс-кāтā*, сеет *марич* («перец»), *маипāл*.
+*Bankchur, puan, biri, genri, gopal; huda, bans-kata; he sows marich ("pepper"), maipal.*
+
+**с. 115.79** Болотный рис *бāнкуи* сеет он — тот, что полегает[^lotai]; … [^athal]
+*The marsh paddy bankui he sows — the kind that lodges; …*
+
+**с. 115.80** Говорит Рамаи Пандит: рождение риса окончено. Для предводителя преданных Дхарма станет подателем благ.
+*Says Ramai Pandit: the birth of rice is complete. To the leader of the devotees Dharma will be the giver of boons.*
+
+---
+
+**Итог перечня / Tally.** В с. 113.57–115.79 — около **125 названий** (с повторами *маукалас* ×3, *рāджадал* ×2,
+*āджāн* ×2, *бāнс-гаджā* ×2, *муктахāр* в трёх видах; без повторов — около 115). Глоссарий Васу почти для всех даёт
+лишь «вид риса» (*дхāнья-бхеда*). Пометы самого текста: чёрные на вид (*āлāчит*, *пхэпхэри*), двойной урожай
+(*āс-муктахāр*), для высокой земли (*нāгар-джуāн*), «с хлопком» (*тулā-шāли*), благоуханный (*āстир*; по названиям —
+*гандха-туласӣ*, *гандха-мāлатӣ*, *бāсматӣ*), тонкий колос (*готам-палāл*), красивый (*будā-мāттā*), красный
+(*ракта-шāл*), «бхāдовые» — ранние, жатвы в бхāдре (*бхāдоли*, *бхāддамукхи*), для мелкой воды (*кāмад*), болотный
+полегающий (*бāнкуи*), ритуальный (*муктахāр*, *сāгари*). / Some 125 names (c. 115 distinct); the text itself notes
+colour, yield, land, awns, fragrance, slender ear, season (bhadoli = early, reaped in Bhadra), water depth, lodging
+marsh rice, and ritual use.
+
+[^durbar]: *Дубāр гāнг* (чтение OCR неуверенно: *дурбāр/субāр*) — «река»; *гāнг* в Рархе — любая река. / A river
+  (reading uncertain); *gang* = any river in Rarh.
+[^joli]: *джоли* — по сл. Васу «низинный рис» (*нимна-джа дхāнья*): поля в пойме. / Low-lying paddy land.
+[^hal]: *хāл*, *хāкули* — земля, которую обрабатывает один плуг (мера площади, в позднейшей Бенгалии — несколько
+  бигх). / The land worked by one plough, a field measure.
+[^palui]: *пāлаи*, *пāлоэ* — скирда снопов на току (сл. Васу: *стӯп*, «куча»); *Мурāгири/Судāгири* — неясно (гора). /
+  A stack of sheaves; the mountain's name is unclear.
+[^fire]: Причина гнева и поджога в тексте не названа — эпизод, вероятно, сокращён (в поздних «Шиваянах» Бхима —
+  обжора и озорник). / The motive is not given; the episode seems abridged.
+[^hingula]: *Хингулā* (Хинглāдж) — богиня; здесь, видимо, олицетворение огня (*хингул* — киноварь, «огненно-красный»).
+  / Hinglaj, here apparently the fire personified.
+[^spin]: *сутā кāтэ* — «прядёт нить»: богиня сидит за прялкой, как бенгальская хозяйка. / The Goddess spinning, like a
+  village housewife.
+[^aghran]: *чӯнā пода āгхāн* — «запах палёного»: *āгхāн* здесь — «запах» (сл. Васу: *āгхрāн*), не месяц. / Smell of
+  scorching.
+[^bhima-eat]: *бāнджан, патал* — баклажан (сл. Васу: *бэгун*) и патол (*Trichosanthes dioica*), *тāулер ан* — рис-еда
+  (*тāул* = *чāул*). Бхима в бенгальском предании — великан-обжора. / Aubergine, pointed gourd and rice — Bhima the
+  glutton.
+[^char]: *чхāр-кхāр* — «пепел и прах». / Ash and dust.
+[^biuni]: *биуни* — ручное опахало (веер из пальмового листа), им же провеивают; *бāдж* — взмах. / A palm-leaf hand
+  fan, also used in winnowing.
+[^srihasta]: *чхихаста* = *шрӣ-хаста* — «благая рука» (сл. Васу). / The blessed hand.
+[^mukta]: *мукта* — обряд культа Дхармы (*мукти-снāна* с. 104–107, *мукта-мангала* с. 98–101), для которого нужен рис.
+  / A Dharma rite requiring rice.
+[^muktahar]: *муктахāр* — «жемчужное ожерелье»: ритуальный рис культа (его толкут на *дхенки* в «Дхенки-мангале»,
+  с. 77.2). Названия в переводе даны транслитерацией; перевод значения — где оно ясно. / "Pearl necklace", the cult's
+  ritual rice.
+[^jeth]: *джетх* — «джьяйштхский», вероятно летний ранний рис. / Probably early rice (of the month Jyaishtha).
+[^durgabhog]: *дургāбхог* — «пища Дурги» (сл. Васу). Названия на *-бхог* («пища, угощение»: *гопāл-бхог*,
+  *конгар-бхог*, *пāччхā-бхог*) — обычно тонкие ароматные сорта для подношений. / "Durga's fare"; the -bhog names are
+  usually fine fragrant rices.
+[^kal]: *āсāнга кал* — чтение неясно (два названия или одно). / Unclear.
+[^asmukta]: *āс* — возможно, *āуш* (ранний летний рис). / Perhaps aus, early rice.
+[^chhara]: *чхарā мāрибāр тарэ* — неясно: «чтобы бить (выбрасывать?) колос». / Obscure.
+[^tula]: *тулā* — хлопок: вероятно, сорт с белым пушком или остями на колосе. / Probably a downy or awned rice.
+[^bak]: *бак-кади* — «цапля-каури» (белый?). / "Heron-cowrie", perhaps white.
+[^bhadda]: *бхāддамукхи* — «обращённый к бхāдре»: созревающий к бхāдре (август — сентябрь). / Ripening by Bhadra.
+[^dudh]: *дудхрāо* — *дудхрāдж*, «молочный царь» (сл. Васу); *бириñчи* — по сл. Васу «Брахма», здесь как название. /
+  Dudhraj, "milk king"; birinchi = Brahma, here a name.
+[^agusar]: *āгусāр хаила* — «вышел вперёд», т. е. благосклонно явился. / Came forward, was propitiated.
+[^jira]: Названия «жира» (тмин) и «туласи» — у мелкозёрных ароматных сортов (ср. позднейшие *кāлоджирā*,
+  *тулаипāнджи*). / Small-grained fragrant kinds.
+[^sita]: *сӣтā-шāли* — «рис Ситы»; *шāли* — зимний пересаживаемый рис высшего качества. / Shali — fine transplanted
+  winter rice.
+[^rakta]: *ракта-шāли* — красный рис, известный в санскритской медицине как лучший. / Red rice, praised in Ayurveda.
+[^bhadoli]: *бхāдоли* — рис, убираемый в бхāдре (ранний, *āуш*). / Rice reaped in Bhadra (early aus).
+[^kalakattik]: *кāлā-кāттик* — «чёрный кāрттиковый», убираемый в кāрттике; *бхули* — «не забыв» (или ещё одно
+  название *бхули*). / Black, reaped in Karttik; *bhuli* may be another name.
+[^khir]: *кхӣр* — «сгущённое молоко»: вероятно, сорт для *пайаса*. / Probably a rice for milk-rice.
+[^kamad2]: *бāти джалэ* — «в мелкой воде» (сл. Васу: *алпа джалэ*). / In shallow water.
+[^bagun]: Мелкозёрный сорт, «как баклажанное семя». / A tiny-grained kind.
+[^bor]: *бор* — возможно, *боро*, весенний рис, растущий в болотах зимой — весной. / Possibly boro, spring rice of
+  marshes.
+[^kongar]: *конгар* = *кумāр*, царевич (сл. Васу). / Kumar, prince.
+[^kanak]: *канакачӯр* — известный и поныне ароматный сорт (из него — лучшие *кхаи*, воздушный рис). / Still a famed
+  fragrant rice, used for puffed khai.
+[^kamini]: *кāмини* — тонкий ароматный рис (ср. карточку `mc-rice-varieties`: «камини» в «Пак-пранали»). / A fine
+  fragrant rice.
+[^gopal]: *гопāл-бхог* — «пища Гопалы (Кришны-пастушка)», и сейчас ценимый ароматный сорт. / "Gopala's fare", a fragrant
+  rice still prized.
+[^basmati]: *бāсматӣ* (в изд. *бāмсматӣ*) — «благоуханный». / "Fragrant".
+[^tasra]: *джхингā-шāл* — «рис-джхинга» (*джхинге* — ребристая тыква); *тасрā* — неясно. / Names partly obscure.
+[^mahipal]: *махӣпāл*, *маипāл* — «Махипала»: рис назван по царю — вероятно, Махипале I из династии Пала (XI в.),
+  чьи «песни» (*махӣпāлер гӣт*) бенгальская поговорка вспоминает за рисорушкой. / Named after a king, probably
+  Mahipala I of the Pala dynasty (11th c.).
+[^lotai]: *лотāийā джай* — «ложится, полегает»: высокий болотный рис, стебли которого ложатся на воду. / Lodging deep-water
+  rice.
+[^athal]: Вторая половина 115.79 — *āтхал палиэ дāй бидā бай лāй* — не понята: возможно, «в мелкой (?) воде режут
+  серпом и уносят снопы (*бидā*)». Сл. Васу толкования не даёт. / Second half not understood: perhaps "cut with the
+  sickle and carry off the sheaves".
