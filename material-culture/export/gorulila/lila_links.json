@@ -8,10 +8,14 @@
   "mc-navadvipa-city",
   "mc-night",
   "mc-scholar-titles",
+  "mc-smarta-pandit",
   "mc-snakes"
  ],
  "cb-0015": [
   "mc-tulasi-mancha"
+ ],
+ "cb-0017": [
+  "mc-hl-hindus-at-the-kazi"
  ],
  "cb-0023": [
   "mc-birth-music",
@@ -41,6 +45,7 @@
  "cb-0031": [
   "mc-nishkramana",
   "mc-protective-mantras",
+  "mc-st-birth-impurity",
   "mc-sutika-ghar"
  ],
  "cb-0032": [
@@ -56,6 +61,7 @@
   "mc-pan",
   "mc-pond-and-ghat",
   "mc-sindur-kunkuma",
+  "mc-st-birth-impurity",
   "mc-sutika-ghar"
  ],
  "cb-0034": [
@@ -131,7 +137,8 @@
  ],
  "cb-0047": [
   "mc-ekadashi",
-  "mc-ekadashi-food"
+  "mc-ekadashi-food",
+  "mc-st-smarta-prasada"
  ],
  "cb-0048": [
   "mc-bees",
@@ -177,6 +184,7 @@
  ],
  "cb-0057": [
   "mc-embrace",
+  "mc-hl-four-classmates",
   "mc-tol-school"
  ],
  "cb-0058": [
@@ -195,7 +203,10 @@
  ],
  "cb-0060": [
   "mc-death-by-the-ganga",
-  "mc-hl-dying-by-the-ganga"
+  "mc-hl-dying-by-the-ganga",
+  "mc-st-after-cremation",
+  "mc-st-ashaucha",
+  "mc-st-widow-life"
  ],
  "cb-0061": [
   "mc-ganga-puja"
@@ -238,6 +249,10 @@
  ],
  "cb-0081": [
   "mc-sastra-subjects"
+ ],
+ "cb-0082": [
+  "mc-loud-name-dispute",
+  "mc-smarta-pandit"
  ],
  "cb-0085": [
   "mc-manuscript-ink",
@@ -373,6 +388,8 @@
   "mc-palanquin",
   "mc-palanquin-rank",
   "mc-pradakshina",
+  "mc-st-cloth-colours",
+  "mc-st-wedding-months",
   "mc-summer-heat",
   "mc-tilak-shikha-thread",
   "mc-torches",
@@ -394,8 +411,11 @@
  "cb-0117": [
   "mc-ekadashi",
   "mc-ekadashi-food",
+  "mc-hl-alarm-clock-for-god",
   "mc-house-kirtan",
-  "mc-irrigation"
+  "mc-irrigation",
+  "mc-loud-name-dispute",
+  "mc-smarta-pandit"
  ],
  "cb-0119": [
   "mc-seeing-off",
@@ -437,6 +457,10 @@
   "mc-gunja",
   "mc-jackfruit",
   "mc-tamala-tree"
+ ],
+ "cb-1021": [
+  "mc-hl-hindus-at-the-kazi",
+  "mc-loud-name-dispute"
  ],
  "cb-1022": [
   "mc-foot-dust",
@@ -515,6 +539,7 @@
  ],
  "cb-1059": [
   "mc-doors-bolts",
+  "mc-hl-alarm-clock-for-god",
   "mc-house-kirtan",
   "mc-neighbours-gossip",
   "mc-rice-year"
@@ -665,6 +690,8 @@
  ],
  "cb-2066": [
   "mc-amalaki",
+  "mc-st-sahamarana",
+  "mc-st-widow-life",
   "mc-widow-dress"
  ],
  "cb-2068": [
@@ -1048,6 +1075,9 @@
   "mc-bhagavata-reading",
   "mc-tulasi-mancha"
  ],
+ "cc-0191": [
+  "mc-st-child-burial"
+ ],
  "cc-0192": [
   "mc-horoscope",
   "mc-lunar-calendar"
@@ -1098,6 +1128,7 @@
   "mc-sindur-kunkuma",
   "mc-sita-gifts",
   "mc-spirits-omens",
+  "mc-st-birth-impurity",
   "mc-sutika-ghar",
   "mc-tiger-claw"
  ],
@@ -1171,7 +1202,8 @@
   "mc-ekadashi",
   "mc-ekadashi-food",
   "mc-hbv-fast-foods",
-  "mc-lunar-calendar"
+  "mc-lunar-calendar",
+  "mc-st-smarta-ekadashi"
  ],
  "cc-0225": [
   "mc-marriage-age"
@@ -1219,9 +1251,13 @@
   "mc-bhavani-puja-items",
   "mc-colours",
   "mc-cowdung-plaster",
+  "mc-durga-items-slander",
   "mc-house-kirtan",
   "mc-leprosy",
   "mc-sandal-paste"
+ ],
+ "cc-0255": [
+  "mc-durga-items-slander"
  ],
  "cc-0256": [
   "mc-doors-bolts"
@@ -1266,15 +1302,19 @@
  "cc-0274": [
   "mc-dreams",
   "mc-hl-fourteen-mridangas",
+  "mc-hl-hindus-at-the-kazi",
   "mc-hl-no-word-muslim",
   "mc-kazi",
   "mc-kazi-nagar-kirtan",
+  "mc-loud-name-dispute",
   "mc-night",
+  "mc-smarta-pandit",
   "mc-watchmen"
  ],
  "cc-0275": [
   "mc-embrace",
   "mc-hl-fourteen-mridangas",
+  "mc-hl-hindus-at-the-kazi",
   "mc-kazi-nagar-kirtan"
  ],
  "cc-0278": [
@@ -1332,6 +1372,9 @@
  ],
  "cc-0338": [
   "mc-seeing-off"
+ ],
+ "cc-0340": [
+  "mc-durga-items-slander"
  ],
  "cc-0341": [
   "mc-bakula-tree",
@@ -1553,9 +1596,11 @@
   "mc-temple-conduct"
  ],
  "cc-1046": [
+  "mc-hl-four-classmates",
   "mc-jagannatha-darshan"
  ],
  "cc-1047": [
+  "mc-hl-four-classmates",
   "mc-hl-prasad-market",
   "mc-jagannatha-darshan",
   "mc-mahaprasad"
@@ -1565,6 +1610,7 @@
  ],
  "cc-1053": [
   "mc-cloth-end-uses",
+  "mc-hl-mahaprasad-before-washing",
   "mc-hl-no-soap",
   "mc-mahaprasad",
   "mc-teeth-cleaning",
@@ -1745,6 +1791,8 @@
  "cc-2040": [
   "mc-crow-kite-owl",
   "mc-dadhi-bhat",
+  "mc-ghata-pata-logic",
+  "mc-hl-mahaprasad-before-washing",
   "mc-jackal",
   "mc-jagannatha-sweets"
  ],
@@ -2027,7 +2075,8 @@
   "mc-mathura"
  ],
  "cc-2122": [
-  "mc-mathura"
+  "mc-mathura",
+  "mc-sanodiya-brahmana"
  ],
  "cc-2123": [
   "mc-mathura"
@@ -2338,12 +2387,14 @@
   "mc-peasant-revenue"
  ],
  "cc-4033": [
+  "mc-ghata-pata-logic",
   "mc-landlord-estate",
   "mc-leprosy",
   "mc-revenue-collector"
  ],
  "cc-4034": [
-  "mc-shraddha-gaya"
+  "mc-shraddha-gaya",
+  "mc-shraddha-patra"
  ],
  "cc-4035": [
   "mc-japa-counting"

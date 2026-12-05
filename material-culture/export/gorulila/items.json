@@ -27574,6 +27574,1363 @@
   }
  },
  {
+  "id": "mc-smarta-pandit",
+  "kind": "item",
+  "title": {
+   "ru": "Смарта-пандит: «как положено?»",
+   "en": "The smarta pandit: 'what is the proper way?'"
+  },
+  "text": {
+   "ru": "Смарта — знаток смрити, сводов дхармы после Вед: к нему шли спросить, в какой день поститься, что нельзя есть в какую титхи, кого звать на шраддху, сколько дней семья нечиста после рождения или смерти. В Навадвипе такие пандиты с титулами Бхаттачарья, Чакраварти, Мишра держали толы рядом с логиками; главным из них стал Рагхунандана, чей свод потом на века стал законом Бенгалии. Для смарты в центре — правильно совершённый обряд и его плод; для вайшнава — Сам Господь, а правила хороши, пока помогают помнить о Нём. Поэтому громкий киртан, пляшущие брахманы и Харидас, толкующий писания, казались смартам нарушением порядка.",
+   "en": "A smarta is an expert in smriti, the codes of dharma after the Vedas: people came to him to ask on which day to fast, what not to eat on which tithi, whom to invite to a shraddha, how many days a family is impure after a birth or death. In Navadvipa such panditas, titled Bhattacharya, Chakravarti or Mishra, kept their tols beside the logicians; the greatest of them was Raghunandana, whose code became the law of Bengal for centuries. For the smarta the centre is the correctly performed rite and its fruit; for the Vaishnava it is the Lord Himself, and rules are good as long as they help one remember Him. So loud kirtan, dancing brahmanas and Haridasa expounding scripture looked to the smartas like a breach of order."
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "Свод Рагхунанданы «Аштавимшати-таттва» — книга самой Навадвипы XVI в. (research/smriti-facts.md; Sen 1911, p. 74–75). Смарты и их упрёки вайшнавам — в житиях: ЧБ Ади 2.67–72, 11.53–57, 16.256–262; ЧЧ Ади 17.203–213. Определение «смарты» как воззрения — по «Анубхашье» Бхактисиддханты (к ЧЧ Мадхья 3.98, 12.180).",
+    "en": "Raghunandana's Ashtavimshati-tattva is a book of sixteenth-century Navadvipa itself (research/smriti-facts.md; Sen 1911, p. 74–75). The smartas and their reproaches to the Vaishnavas — in the hagiographies: CB Adi 2.67–72, 11.53–57, 16.256–262; CC Adi 17.203–213. \"Smarta\" as an outlook — after Bhaktisiddhanta's Anubhashya (on CC Madhya 3.98, 12.180)."
+   }
+  },
+  "hagiography": [
+   "ЧБ Ади 2.67–72",
+   "ЧБ Ади 11.53–57",
+   "ЧБ Ади 16.256–262",
+   "ЧЧ Ади 17.203–213",
+   "«Анубхашья» к ЧЧ Мадхья 3.98, 12.180"
+  ],
+  "sources": [
+   "Sen, History of Bengali Language and Literature (1911), p. 74–75",
+   "Sen, Chaitanya and His Age (1922), p. 100",
+   "Рагхунандана, «Шуддхи-таттва», изд. 1908 — через research/smriti-facts.md"
+  ],
+  "lilas": [
+   "cb-0014",
+   "cb-0082",
+   "cb-0117",
+   "cc-0274"
+  ],
+  "see": [
+   "mc-tol-school",
+   "mc-scholars-debate",
+   "mc-sastra-subjects"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "пожилой брахман в белом дхоти с уттарией, шнур, тилака-полоска; пальмовые листы свода на подставке; сидит на циновке в дворе-толе",
+   "where": [
+    "navadvipa/tol",
+    "navadvipa/lane"
+   ],
+   "notes": "NPC-советчик «как положено»; диалоги — упрёки из ЧБ Ади 11.55–57"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smarta.yaml"
+  }
+ },
+ {
+  "id": "mc-loud-name-dispute",
+  "kind": "item",
+  "title": {
+   "ru": "Спор о громком Имени",
+   "en": "The dispute over chanting the Name aloud"
+  },
+  "text": {
+   "ru": "Соседи вайшнавов говорили: имя Кришны благочестиво произносить тихо, а петь, плясать и кричать — это для ночных бдений Мангала-чанди, а не для Хари; к тому же имя — как мантра: если его слышат все, оно теряет силу. В деревне Харинади брахман потребовал у Харидаса перед собранием показать, где в шастрах велено петь громко. Харидас ответил: шепчущий спасает себя одного, а поющий громко — и всех, кто слышит, даже птиц и насекомых, потому его благо стократно больше. Брахман пригрозил отрезать ему нос и уши; Харидас улыбнулся и ушёл, громко воспевая Имя. Через несколько дней нос самого брахмана сгнил от оспы.",
+   "en": "The Vaishnavas' neighbours said: it is pious to say Krishna's name softly, while singing, dancing and shouting belong to the night vigils of Mangala-chandi, not to Hari; besides, the name is like a mantra — if everyone hears it, it loses its power. In the village of Harinadi a brahmana demanded that Haridasa show before an assembly where the shastras tell one to sing aloud. Haridasa answered: one who whispers saves himself alone, but one who sings aloud saves all who hear — even birds and insects — so his benefit is a hundredfold. The brahmana threatened to cut off his nose and ears; Haridasa smiled and left, loudly chanting the Name. A few days later the brahmana's own nose rotted away with smallpox."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "hagiography",
+   "label": {
+    "ru": "по житиям",
+    "en": "from the hagiographies"
+   },
+   "note": {
+    "ru": "Раннее житие (ЧБ, сер. XVI в.): брахман из Харинади и Харидас — ЧБ Ади 16.267–307; «тихо произносить имена» — ЧБ Ади 11.55–57; ЧБ Мадхья 2.225–243; Кази и индусы — ЧЧ Ади 17.204–212. Стих о стократном благе громкого пения Вриндаван дас приводит как шастру (ЧБ Ади 16.283).",
+    "en": "Early hagiography (CB, mid-16th c.): the Harinadi brahmana and Haridasa — CB Adi 16.267–307; \"softly saying the names\" — CB Adi 11.55–57; CB Madhya 2.225–243; the Kazi and the Hindus — CC Adi 17.204–212. Vrindavana dasa cites the verse on the hundredfold benefit of loud chanting as scripture (CB Adi 16.283)."
+   }
+  },
+  "hagiography": [
+   "ЧБ Ади 11.53–57",
+   "ЧБ Ади 16.267–307",
+   "ЧБ Мадхья 2.225–243",
+   "ЧЧ Ади 17.204–212"
+  ],
+  "sources": [],
+  "lilas": [
+   "cb-0082",
+   "cb-0117",
+   "cb-1021",
+   "cc-0274"
+  ],
+  "see": [
+   "mc-house-kirtan",
+   "mc-kazi-nagar-kirtan",
+   "mc-smarta-pandit"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "собрание брахманов на веранде: циновки, подушки-валики, Харидас стоя с чётками",
+   "where": [
+    "navadvipa/lane",
+    "travel/ganga-bank"
+   ],
+   "notes": "диалог-спор; выбор реплик по ЧБ Ади 16.269–290"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smarta.yaml"
+  }
+ },
+ {
+  "id": "mc-ghata-pata-logic",
+  "kind": "item",
+  "title": {
+   "ru": "«Горшок и ткань»: как дразнили логиков",
+   "en": "'The pot and the cloth': teasing the logicians"
+  },
+  "text": {
+   "ru": "Навадвипа славилась новой логикой — навья-ньяей, которую, по преданию, Васудева Сарвабхаума привёз из Митхилы, а Рагхунатха Широмани довёл до блеска. Логики разбирали всё на примерах горшка (гхата) и куска ткани (пата): из чего горшок, где его «горшковость», чем он отличается от ткани. Отсюда насмешка: когда молодой сборщик податей Гопала Чакраварти высмеял Харидаса, священник Баларама Ачарья бросил ему: «Ты всего лишь спорщик о горшке и ткани — что ты знаешь о бхакти?» А Сарвабхаума, став вайшнавом, вспоминал, что «среди логиков-шакалов мог лишь лаять», а теперь теми же губами поёт имена Кришны.",
+   "en": "Navadvipa was famous for the new logic, navya-nyaya, which tradition says Vasudeva Sarvabhauma brought from Mithila and Raghunatha Shiromani brought to brilliance. Logicians analysed everything with the examples of a pot (ghata) and a piece of cloth (pata): what the pot is made of, where its \"pot-ness\" lies, how it differs from cloth. Hence the jibe: when the young revenue collector Gopala Chakravarti mocked Haridasa, the priest Balarama Acharya threw at him, \"You are nothing but a wrangler about the pot and the cloth — what do you know of bhakti?\" And Sarvabhauma, once he became a Vaishnava, recalled that \"among jackal-logicians I could only bark,\" while now with the same lips he sang Krishna's names."
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "hagiography",
+   "label": {
+    "ru": "по житиям",
+    "en": "from the hagiographies"
+   },
+   "note": {
+    "ru": "ЧЧ Антья 3.199 — *гхата-патийа̄* («спорщик о горшке и ткани»), упрёк Баларамы Ачарьи Гопале Чакраварти; ЧЧ Мадхья 12.183 — Сарвабхаума о «логиках-шакалах». Школа навья-ньяи в Навадвипе — «Чаритавали» (2019), с. 1018; Sen 1922, p. 100. «Горшок» и «ткань» — стандартные учебные примеры ньяи (общеизвестно; в житиях — как насмешка).",
+    "en": "CC Antya 3.199 — *ghaṭa-paṭiyā* (\"wrangler about the pot and the cloth\"), Balarama Acharya's rebuke to Gopala Chakravarti; CC Madhya 12.183 — Sarvabhauma on \"jackal-logicians.\" The navya-nyaya school of Navadvipa — Charitavali (2019), p. 1018; Sen 1922, p. 100. \"Pot\" and \"cloth\" are the stock textbook examples of nyaya (well known; in the hagiographies used as a jibe)."
+   }
+  },
+  "hagiography": [
+   "ЧЧ Антья 3.188–207",
+   "ЧЧ Мадхья 12.181–184"
+  ],
+  "sources": [
+   "«Шри Гаура-паршада о Гаудия-ачарьяганера чаритавали» (Майяпур, 2019), с. 1018 (через parshadas/facts/sarvabhauma.md, F14–F17)",
+   "Sen, Chaitanya and His Age (1922), p. 100"
+  ],
+  "lilas": [
+   "cc-2040",
+   "cc-4033"
+  ],
+  "see": [
+   "mc-scholars-debate",
+   "mc-tol-school",
+   "mc-smarta-pandit"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "глиняный горшок-гхата и сложенная ткань на циновке учителя ньяи — учебный «натюрморт»",
+   "where": [
+    "navadvipa/tol"
+   ],
+   "notes": "пасхалка: клик по горшку в толе — реплика о гхата-пата"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smarta.yaml"
+  }
+ },
+ {
+  "id": "mc-shraddha-patra",
+  "kind": "item",
+  "title": {
+   "ru": "Шраддха-патра — поминальное блюдо для Харидаса",
+   "en": "The shraddha-patra — a memorial dish for Haridasa"
+  },
+  "text": {
+   "ru": "В день поминовения предков первое и лучшее угощение — шраддха-патру — подавали самому почтенному брахману: считалось, что через его трапезу пища доходит до предков. Адвайта Ачарья, глава брахманов Шантипура, отдал это блюдо Харидасу, мусульманину по рождению: «Накормить тебя — всё равно что накормить десять миллионов брахманов». Харидас смущался: «Зачем Ты бесчестишь Себя среди почтенных брахманов?» — но Адвайта ответил, что поступает по шастрам. Позднее предание рассказывает, что брахманы Шантипура разделились, а противники Адвайты потом сами сели есть рядом с Харидасом.",
+   "en": "On the day of the ancestral rite the first and best portion — the shraddha-patra — was served to the most honoured brahmana: through his meal, people held, the food reached the ancestors. Advaita Acharya, foremost of the brahmanas of Shantipura, gave this dish to Haridasa, a Muslim by birth: \"To feed you is to feed ten million brahmanas.\" Haridasa was abashed: \"Why dishonour Yourself among respectable brahmanas?\" — but Advaita replied that He was acting by the shastras. A later tradition tells that the brahmanas of Shantipura split, and Advaita's opponents afterwards sat down to eat beside Haridasa themselves."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "hagiography",
+   "label": {
+    "ru": "по житиям",
+    "en": "from the hagiographies"
+   },
+   "note": {
+    "ru": "ЧЧ Антья 3.215–220 (Адвайта кормит Харидаса ежедневно и отдаёт ему шраддха-патру); позднее предание о расколе брахманов Шантипура — «Према-виласа» 24.232–249 (⚠ поздняя виласа, подлинность оспаривается). Вайшнавская шраддха — остатками пищи Вишну: «Чаритавали», с. 620 (о ХБВ, 9-я виласа, и «Сат-крия-сара-дипике»).",
+    "en": "CC Antya 3.215–220 (Advaita feeds Haridasa daily and gives him the shraddha-patra); a later tradition of a split among the brahmanas of Shantipura — Prema-vilasa 24.232–249 (⚠ a late vilasa of disputed authenticity). Vaishnava shraddha with the remnants of Vishnu's food — Charitavali, p. 620 (on HBV, vilasa 9, and the Sat-kriya-sara-dipika)."
+   }
+  },
+  "hagiography": [
+   "ЧЧ Антья 3.215–220",
+   "«Према-виласа» 24.232–249 (поздн.)"
+  ],
+  "sources": [
+   "«Шри Гаура-паршада о Гаудия-ачарьяганера чаритавали» (Майяпур, 2019), с. 619–620 (через parshadas/facts/gopala-bhatta.md, F81–F83)"
+  ],
+  "lilas": [
+   "cc-4034"
+  ],
+  "see": [
+   "mc-shraddha-gaya",
+   "mc-banana-leaf-plate",
+   "mc-haridasa-samadhi"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "банановый лист с рисом, далом, сладостями, кунжут и куша рядом; сидение-асана для почётного гостя",
+   "where": [
+    "map/villages"
+   ],
+   "notes": "Шантипур, дом Адвайты; сцена ЧЧ Антья 3.216–220"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smarta.yaml"
+  }
+ },
+ {
+  "id": "mc-durga-items-slander",
+  "kind": "item",
+  "title": {
+   "ru": "Гопала Чапал и «принадлежности для Дурги»",
+   "en": "Gopala Chapala and the 'requisites for Durga'"
+  },
+  "text": {
+   "ru": "Желая опорочить Шривасу, брахман Гопала Чапал ночью оставил у его двери то, что нужно для ночного поклонения Дурге по-шактийски: банановый лист с красным цветком ода, куркумой, киноварью, красной сандаловой пастой и рисом — и рядом кувшин вина. Утром Шривас созвал соседей и с улыбкой сказал: «Видите, каждую ночь я поклоняюсь Дурге!» Соседи возмутились и велели подметальщику убрать всё и очистить место водой с коровьим навозом. Через три дня клеветника поразила проказа; Махапрабху простил его, лишь когда тот, годы спустя, припал к стопам самого Шривасы.",
+   "en": "To defame Shrivasa, the brahmana Gopala Chapala left at his door one night the things needed for the Shakta night worship of Durga: a banana leaf with a red oda flower, turmeric, vermilion, red sandal paste and rice — and a jar of wine beside it. In the morning Shrivasa called the neighbours and said with a smile, \"You see, every night I worship Durga!\" The neighbours were outraged and had a sweeper clear it all away and cleanse the spot with water and cow-dung. Three days later the slanderer was struck with leprosy; Mahaprabhu forgave him only when, years later, he fell at the feet of Shrivasa himself."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "hagiography",
+   "label": {
+    "ru": "по житиям",
+    "en": "from the hagiographies"
+   },
+   "note": {
+    "ru": "ЧЧ Ади 17.36–59 (перечень предметов — 17.39–40; очищение навозом — 17.44); ЧЧ Мадхья 1.153 (прощение в Кулии). Цветок *ода* (бенг. *од̣ра-пушпа*) — по общему толкованию, красный гибискус (джаба), цветок Дурги/Кали.",
+    "en": "CC Adi 17.36–59 (the list of objects — 17.39–40; cleansing with cow-dung — 17.44); CC Madhya 1.153 (forgiveness at Kuliya). The *oda* flower (Beng. *oḍra-puṣpa*) is commonly taken to be the red hibiscus (java), the flower of Durga/Kali."
+   }
+  },
+  "hagiography": [
+   "ЧЧ Ади 17.36–59",
+   "ЧЧ Мадхья 1.153"
+  ],
+  "sources": [],
+  "lilas": [
+   "cc-0254",
+   "cc-0255",
+   "cc-0340"
+  ],
+  "see": [
+   "mc-cow-and-purity",
+   "mc-house-kirtan"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "у порога: банановый лист с красным гибискусом, горкой куркумы, киновари, красного сандала и риса; глиняный кувшин",
+   "where": [
+    "navadvipa/shrivasa-house"
+   ],
+   "notes": "утренняя сцена у двери Шривасы; предметы исчезают после «очищения»"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smarta.yaml"
+  }
+ },
+ {
+  "id": "mc-sanodiya-brahmana",
+  "kind": "item",
+  "title": {
+   "ru": "Обед у санодия-брахмана",
+   "en": "A meal with a Sanodiya brahmana"
+  },
+  "text": {
+   "ru": "В Матхуре жил брахман из общины санодия — по местным правилам из его рук не принимали даже воды, и санньяси у таких не обедали. Но Мадхавендра Пури, увидев в нём вайшнава, сделал его учеником и ел у него. Придя в Матхуру, Махапрабху попросил того же брахмана готовить и для Него. «Ты выше всех правил, — ответил тот, — но глупцы станут Тебя порицать». Господь сказал: Веды, Пураны и мудрецы расходятся, а настоящую дхарму показывают поступки святых — «поведение Мадхавендры Пури и есть суть дхармы».",
+   "en": "In Mathura lived a brahmana of the Sanodiya community — by local rules not even water was taken from his hands, and sannyasis did not dine in such homes. But Madhavendra Puri, seeing a Vaishnava in him, made him his disciple and ate with him. Coming to Mathura, Mahaprabhu asked the same brahmana to cook for Him too. \"You are above all rules,\" he replied, \"but fools will blame You.\" The Lord said: the Vedas, Puranas and sages differ, but true dharma is shown by the conduct of the saints — \"the conduct of Madhavendra Puri is the very essence of dharma.\""
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "hagiography",
+   "label": {
+    "ru": "по житиям",
+    "en": "from the hagiographies"
+   },
+   "note": {
+    "ru": "ЧЧ Мадхья 17.176–186 (санньяси обычно не едят в домах санодиев; Мадхавендра Пури и Махапрабху едят); «Анубхашья» к 17.183 (по рождению — из тех, из чьих рук не принимают воду).",
+    "en": "CC Madhya 17.176–186 (sannyasis usually do not eat in Sanodiya homes; Madhavendra Puri and Mahaprabhu do); Anubhashya on 17.183 (by birth, of those from whose hands water is not accepted)."
+   }
+  },
+  "hagiography": [
+   "ЧЧ Мадхья 17.176–186",
+   "«Анубхашья» к ЧЧ Мадхья 17.183"
+  ],
+  "sources": [],
+  "lilas": [
+   "cc-2122"
+  ],
+  "see": [
+   "mc-mahaprasad",
+   "mc-cow-and-purity"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "—",
+   "where": [
+    "travel/vraja"
+   ],
+   "notes": "эпизод паломничества во Вриндаван"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smarta.yaml"
+  }
+ },
+ {
+  "id": "mc-hl-alarm-clock-for-god",
+  "kind": "highlight",
+  "title": {
+   "ru": "Будильник для Бога",
+   "en": "An alarm clock for God"
+  },
+  "text": {
+   "ru": "В сезон дождей, верили в Навадвипе, Господь четыре месяца спит на змее Ананте в молочном океане. И вот соседи вайшнавов всерьёз тревожились: эти брахманы так громко поют имена, что разбудят Господа — Он разгневается и нашлёт засуху! «Если поднимутся цены на рис, я побью этих вайшнавов!» — грозил один. Другие ворчали, что в экадаши вайшнавы вовсе не спят, а всю ночь поют имена Говинды. Позже, когда засуха и правда случилась, винили киртан. Вайшнавы же понимали иначе: имя Хари не тревожит Господа, а радует Его — и пели дальше.",
+   "en": "In the rainy season, Navadvipa believed, the Lord sleeps for four months on the serpent Ananta in the ocean of milk. So the Vaishnavas' neighbours were seriously worried: these brahmanas sing the names so loudly they will wake the Lord — He will be angry and send drought! \"If the price of rice goes up, I'll beat these Vaishnavas!\" one threatened. Others grumbled that on Ekadashi the Vaishnavas do not sleep at all but sing Govinda's names all night. Later, when a drought did come, they blamed the kirtan. The Vaishnavas understood otherwise: the name of Hari does not disturb the Lord but delights Him — and they sang on."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "hagiography",
+   "label": {
+    "ru": "по житиям",
+    "en": "from the hagiographies"
+   },
+   "note": {
+    "ru": "ЧБ Ади 16.256–262 (сон Господа в сезон дождей, засуха, цены на рис, бдение в экадаши); ЧБ Мадхья 8.246–247 (киртан навлёк голод и засуху). Четыре месяца сна Господа — чатурмасья, от Шаяни- до Уттхана-экадаши (ХБВ 12.41, 15 — по research/hbv-facts.md).",
+    "en": "CB Adi 16.256–262 (the Lord's sleep in the rains, drought, rice prices, the Ekadashi vigil); CB Madhya 8.246–247 (kirtan brought famine and drought). The Lord's four months of sleep — chaturmasya, from Shayani to Utthana Ekadashi (HBV 12.41, 15 — via research/hbv-facts.md)."
+   }
+  },
+  "hagiography": [
+   "ЧБ Ади 16.256–262",
+   "ЧБ Мадхья 8.246–247"
+  ],
+  "sources": [
+   "Хари-бхакти-виласа 12.41, 15 (через research/hbv-facts.md)"
+  ],
+  "lilas": [
+   "cb-0117",
+   "cb-1059"
+  ],
+  "see": [
+   "mc-loud-name-dispute",
+   "mc-chaturmasya",
+   "mc-ekadashi",
+   "mc-house-kirtan"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "—",
+   "where": [
+    "navadvipa/lane",
+    "navadvipa/shrivasa-house"
+   ],
+   "notes": "сводная карточка «знаете ли вы»"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smarta.yaml"
+  }
+ },
+ {
+  "id": "mc-hl-hindus-at-the-kazi",
+  "kind": "highlight",
+  "title": {
+   "ru": "Индусы у дверей Кази",
+   "en": "Hindus at the Kazi's door"
+  },
+  "text": {
+   "ru": "Принято думать, что киртан в Навадвипе запрещал мусульманский судья. Но Чханд Кази сам рассказал Махапрабху, что к нему приходили «пять-семь индусов» и просили изгнать Нимая из города: Он «извратил дхарму индусов», поёт так громко, что никто не спит, а петь и плясать пристало лишь на ночных бдениях Мангала-чанди или Вишахари. И главное — «Он поёт имя Кришны с низкорождёнными, и низкие возвышаются», а мантра, которую слышат все, теряет силу. Пересказывая это, Кази сам произнёс «Хари», «Кришна», «Нараяна» — и Господь обрадовался: «Ты очистился!»",
+   "en": "People tend to think kirtan in Navadvipa was banned by the Muslim judge. But Chand Kazi himself told Mahaprabhu that \"five or seven Hindus\" had come asking him to drive Nimai out of town: He had \"perverted the dharma of the Hindus,\" sang so loudly that no one could sleep, while singing and dancing are fitting only at the night vigils of Mangala-chandi or Vishahari. Above all, \"He sings Krishna's name with the low-born, and the low are rising up,\" and a mantra heard by everyone loses its power. Recounting this, the Kazi himself said \"Hari,\" \"Krishna,\" \"Narayana\" — and the Lord rejoiced: \"You are purified!\""
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "hagiography",
+   "label": {
+    "ru": "по житиям",
+    "en": "from the hagiographies"
+   },
+   "note": {
+    "ru": "ЧЧ Ади 17.203–222 (рассказ самого Кази: жалоба «пяти-семи индусов», доводы о Мангала-чанди, Вишахари, мантре и «низкорождённых»; толкование 17.211 — сноска нашего перевода по Бхактивиноде). Страх перед султаном — ЧБ Ади 2.112–115; ЧБ Мадхья 2.225–243.",
+    "en": "CC Adi 17.203–222 (the Kazi's own account: the complaint of \"five or seven Hindus,\" the arguments about Mangala-chandi, Vishahari, the mantra and the \"low-born\"; reading of 17.211 — note in our translation, after Bhaktivinoda). Fear of the sultan — CB Adi 2.112–115; CB Madhya 2.225–243."
+   }
+  },
+  "hagiography": [
+   "ЧЧ Ади 17.203–222",
+   "ЧБ Ади 2.112–115",
+   "ЧБ Мадхья 2.225–243"
+  ],
+  "sources": [],
+  "lilas": [
+   "cb-0017",
+   "cb-1021",
+   "cc-0274",
+   "cc-0275"
+  ],
+  "see": [
+   "mc-kazi",
+   "mc-kazi-nagar-kirtan",
+   "mc-loud-name-dispute",
+   "mc-smarta-pandit"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "—",
+   "where": [
+    "navadvipa/kazi-house"
+   ],
+   "notes": "сводная карточка «знаете ли вы»"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smarta.yaml"
+  }
+ },
+ {
+  "id": "mc-hl-four-classmates",
+  "kind": "highlight",
+  "title": {
+   "ru": "Четыре однокашника",
+   "en": "Four classmates"
+  },
+  "text": {
+   "ru": "Бенгальские пандиты рассказывали англичанину Колбруку в 1810 году: у великого логика Васудевы Сарвабхаумы учились за одной партой четверо — логик Рагхунатха Широмани, законоучитель Рагхунандана, знаток тантр Кришнананда и Чайтанья. Красиво: вся слава Навадвипы в одном классе! Но жития говорят иное — грамматике Нимай учился у Гангадаса Пандита, а Сарвабхаума, встретив Его в Пури, не знал Его в лицо и помнил лишь, что Его дед учился с отцом Сарвабхаумы. Да и Рагхунандана трудился в основном уже после ухода Махапрабху. Предание неточно в фактах, но верно по сути: все они — дети одного города и одного века.",
+   "en": "Bengali panditas told the Englishman Colebrooke in 1810 that four pupils sat at one desk under the great logician Vasudeva Sarvabhauma — the logician Raghunatha Shiromani, the lawgiver Raghunandana, the tantric scholar Krishnananda, and Chaitanya. A beautiful picture: all Navadvipa's glory in one class! But the hagiographies say otherwise — Nimai studied grammar with Gangadasa Pandita, and Sarvabhauma, meeting Him in Puri, did not know Him by sight and recalled only that His grandfather had studied with Sarvabhauma's father. And Raghunandana did most of his work after Mahaprabhu's departure. The tradition is wrong in its facts but true in essence: all of them were children of one town and one century."
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Предание записал Г. Т. Колбрук (1810), предисловие к «Two Treatises on the Hindu Law of Inheritance», — приведено в англ. пер. «Дая-таттвы» (2-е изд., Калькутта, 1904), p. i–ii; там же неверная дата рождения Чайтаньи (Шака 1411 = 1489). Против — жития: Нимай учится у Гангадаса (ЧБ Ади 8.26–28); Сарвабхаума в Пури не знает Его в лицо и помнит лишь, что Ниламбара учился с его отцом (ЧЧ Мадхья 6.18, 6.52–54). Деятельность Рагхунанданы ок. 1520–1570 (research/smriti-facts.md); Широмани — «по мнению некоторых» ученик Сарвабхаумы (Тиртха 2001, p. 112).",
+    "en": "The tradition was recorded by H. T. Colebrooke (1810), preface to Two Treatises on the Hindu Law of Inheritance — quoted in the English translation of the Dayatattva (2nd ed., Calcutta, 1904), p. i–ii, which also gives a wrong birth date for Chaitanya (Shaka 1411 = 1489). Against it, the hagiographies: Nimai studies with Gangadasa (CB Adi 8.26–28); in Puri Sarvabhauma does not know Him by sight and recalls only that Nilambara studied with his father (CC Madhya 6.18, 6.52–54). Raghunandana active c. 1520–1570 (research/smriti-facts.md); Shiromani \"according to some\" a pupil of Sarvabhauma (Tirtha 2001, p. 112)."
+   }
+  },
+  "hagiography": [
+   "ЧБ Ади 8.26–28",
+   "ЧЧ Мадхья 6.18",
+   "ЧЧ Мадхья 6.52–54"
+  ],
+  "sources": [
+   "The Dayatattwa of Raghunandana, tr. Golapchandra Sarkar Sastri, 2nd ed. (Calcutta, 1904), p. i–ii (цит. Colebrooke 1810)",
+   "Kennedy, The Chaitanya Movement (1925), p. 2",
+   "Sen, Chaitanya and His Age (1922), p. 100",
+   "Б. Б. Тиртха, Sri Chaitanya: His Life and Associates (2001), p. 112 (через parshadas/facts/sarvabhauma.md, F17)"
+  ],
+  "lilas": [
+   "cb-0057",
+   "cc-1046",
+   "cc-1047"
+  ],
+  "see": [
+   "mc-smarta-pandit",
+   "mc-ghata-pata-logic",
+   "mc-tol-school"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "—",
+   "where": [
+    "navadvipa/tol"
+   ],
+   "notes": "сводная карточка «знаете ли вы»; ⚠ предание, не сцена игры"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smarta.yaml"
+  }
+ },
+ {
+  "id": "mc-hl-mahaprasad-before-washing",
+  "kind": "highlight",
+  "title": {
+   "ru": "Махапрасад до умывания",
+   "en": "Mahaprasada before washing"
+  },
+  "text": {
+   "ru": "По правилам смрити брахман не ест, пока не почистит зубы, не омоется и не прочтёт утренних молитв. Сарвабхаума Бхаттачарья, первый пандит Пури, знал это лучше всех. Но однажды на рассвете Махапрабху вложил ему в ладони махапрасад Джаганнатхи — и Сарвабхаума тут же съел его, произнеся стих «Падма-пураны»: махапрасад вкушают сразу, не думая о времени и месте, даже сухой и несвежий. Господь обнял его: «Сегодня Я покорил весь мир!» В Пури люди всех варн ели махапрасад из одних горшков — поэт XVI века Мукундарам писал, что прасад равен воде Ганги.",
+   "en": "By the rules of smriti a brahmana does not eat until he has cleaned his teeth, bathed and said his morning prayers. Sarvabhauma Bhattacharya, the first pandita of Puri, knew this better than anyone. But one dawn Mahaprabhu placed Jagannatha's mahaprasada in his palms — and Sarvabhauma ate it at once, reciting a verse of the Padma Purana: mahaprasada is eaten immediately, without regard to time or place, even if dry and stale. The Lord embraced him: \"Today I have conquered the whole world!\" In Puri people of all varnas ate mahaprasada from the same pots — the sixteenth-century poet Mukundarama wrote that prasada is equal to Ganga water."
+  },
+  "rubric": "puri",
+  "rubric_title": {
+   "ru": "Пури",
+   "en": "Puri"
+  },
+  "evidence": {
+   "level": "hagiography",
+   "label": {
+    "ru": "по житиям",
+    "en": "from the hagiographies"
+   },
+   "note": {
+    "ru": "ЧЧ Мадхья 6.222–236 (стихи «Падма-пураны» — 6.225–226); ЧЧ Мадхья 12.180–184 и «Анубхашья» к 12.180 (прежде держался взглядов смартов). Четыре варны едят прасад вместе — Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 148–149 (см. mc-prasad-bazar).",
+    "en": "CC Madhya 6.222–236 (the Padma Purana verses — 6.225–226); CC Madhya 12.180–184 and the Anubhashya on 12.180 (he had held the views of the smartas). The four varnas eat prasada together — Mukundarama, Chandi-mangala (c. 1590), ed. 1868, p. 148–149 (see mc-prasad-bazar)."
+   }
+  },
+  "hagiography": [
+   "ЧЧ Мадхья 6.222–236",
+   "ЧЧ Мадхья 12.180–184"
+  ],
+  "sources": [
+   "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 148–149"
+  ],
+  "lilas": [
+   "cc-1053",
+   "cc-2040"
+  ],
+  "see": [
+   "mc-mahaprasad",
+   "mc-prasad-bazar",
+   "mc-hl-prasad-market",
+   "mc-smarta-pandit"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "—",
+   "where": [
+    "puri/sarvabhauma-house"
+   ],
+   "notes": "сводная карточка «знаете ли вы»"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smarta.yaml"
+  }
+ },
+ {
+  "id": "mc-st-raghunandana",
+  "kind": "item",
+  "title": {
+   "ru": "Рагхунандана — законник Навадвипы",
+   "en": "Raghunandana — the law-giver of Navadvipa"
+  },
+  "text": {
+   "ru": "Пока Махапрабху пел святое имя, в той же Навадвипе Рагхунандана Бхаттачарья — «Смарта-бхаттачарья» — писал двадцать восемь «таттв»: как считать праздники и посты, сколько дней длится нечистота после рождения и смерти, когда выдавать дочь замуж, как пахать, как каяться и как делить наследство. По его книгам бенгальские индусы жили потом четыреста лет, а суды британской Индии решали дела о наследстве. Предание считает его однокашником Нимая у Васудевы Сарвабхаумы. Для нас это взгляд «с соседнего двора»: так жили смарты Надии, рядом с которыми проповедовали Махапрабху и Его спутники.",
+   "en": "While Mahaprabhu was singing the holy name, in the same Navadvipa Raghunandana Bhattacharya — \"the Smarta Bhattacharya\" — was writing twenty-eight \"tattvas\": how to reckon festivals and fasts, how many days impurity lasts after a birth or a death, when to marry off a daughter, how to plough, how to do penance and how to divide an inheritance. Bengali Hindus lived by his books for four hundred years, and British Indian courts settled inheritance cases by them. Tradition makes him Nimai's fellow student under Vasudeva Sarvabhauma. For us it is a view \"from the neighbour's yard\": this is how the smartas of Nadia lived, among whom Mahaprabhu and His associates preached."
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "Сам свод «Аштавимшати-таттва» (XVI в.; деятельность автора ок. 1520–1570) — изд. Дживананды Видьясагары, 1895, т. I–II (ОД). Подпись «из рода Бандьягхати» — колофон Шраддха-таттвы (СТ I, ок. с. 325). Соученичество с Чайтаньей, Рагхунатхой Широмани и Кришнанандой у Васудевы Сарвабхаумы — бенгальское **предание**, записанное Колбруком (1810; цит. в ДТ 1904, с. ii), документом не подтверждено. В житиях Рагхунандана не упоминается.",
+    "en": "The Ashtavimshati-tattva itself (16th c.; the author active c. 1520–1570) — ed. Jivananda Vidyasagara, 1895, vols. I–II (PD). \"Of the Bandyaghati family\" — colophon of the Shraddha-tattva (vol. I, c. p. 325). Studying with Chaitanya, Raghunatha Shiromani and Krishnananda under Vasudeva Sarvabhauma is a Bengali tradition recorded by Colebrooke (1810; quoted in the 1904 Dayatattva, p. ii), not a documented fact. The hagiographies do not name him."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Raghunandana, Smṛititattva, ed. Jivananda Vidyasagara, Calcutta 1895, vol. I–II (archive.org LIDR_smriti-tattva-…-part-1; in.ernet.dli.2015.495396) — ОД",
+   "Dāyatattva of Raghunandana, tr. Golapchandra Sarkar Sastri, 2nd ed., Calcutta 1904, preface p. i–ii (Colebrooke 1810) — ОД"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "пандит-смарт в белом дхоти и чадаре, с пучком рукописей на пальмовых листьях между дощечками",
+   "where": [
+    "navadvipa/lane"
+   ],
+   "notes": "NPC-«справочник»: из него — карточки smriti.yaml"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-ashaucha",
+  "kind": "item",
+  "title": {
+   "ru": "Нечистота после рождения и смерти: 10, 12, 15, 30 дней",
+   "en": "Impurity after birth and death: 10, 12, 15 or 30 days"
+  },
+  "text": {
+   "ru": "Когда в роду кто-то родился или умер, вся родня становилась «нечистой» (ашауча): не совершала ведийских обрядов, к ней не ходили в гости есть. Брахман очищался через десять дней, кшатрий — через двенадцать, вайшья — через пятнадцать, шудра — через месяц. Если за это время случалось новое рождение или смерть, вторая нечистота кончалась вместе с первой. Рагхунандана добавляет: нынешние «кшатрии» давно утратили свои обряды и стали шудрами — так что в Надии почти у всех, кроме брахманов, траур длился месяц.",
+   "en": "When someone was born or died in the family, all the kin became \"impure\" (ashaucha): they performed no Vedic rites and nobody came to eat at their house. A brahmana was pure again after ten days, a kshatriya after twelve, a vaishya after fifteen, a shudra after a month. If another birth or death came in that time, the second impurity ended with the first. Raghunandana adds that present-day \"kshatriyas\" had long lost their rites and become shudras — so in Nadia nearly everyone but the brahmanas kept a month's mourning."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "ШТ 1908, с. 57–59 (сроки по Ману 5.83; наложение нечистот; спор с майтхилами — Вачаспати Мишрой); с. 164–167 (смешанные касты — «как шудры»; «у нынешних кшатриев возникло шудринство» — Ману 10.43, «Вишну-пурана»). Отсюда позднейшее бенгальское правило «в Кали-югу только брахманы и шудры» — у Рагхунанданы в зародыше. Меры времени — `units.yaml` (сутки, месяц).",
+    "en": "Śuddhitattva 1908 ed., pp. 57–59 (periods per Manu 5.83; overlapping impurities; dispute with the Maithilas — Vachaspati Mishra); pp. 164–167 (mixed castes \"like shudras\"; \"present-day kshatriyas have become shudras\" — Manu 10.43, Vishnu Purana). The later Bengali rule \"in Kali only brahmanas and shudras\" is here in germ."
+   }
+  },
+  "hagiography": [
+   "ЧБ Ади 8.109–121"
+  ],
+  "sources": [
+   "Śuddhitattvam, с бенг. пер. Хришикеши Шастри, Калькутта 1908 (archive.org in.ernet.dli.2015.290743), с. 57–59, 164–167 — ОД"
+  ],
+  "lilas": [
+   "cb-0060"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "у двери дома в трауре — ничего праздничного: нет раковин-шанкха, не горит лампа у тулаcи на вечерней пудже",
+   "where": [
+    "mishra-house/courtyard"
+   ],
+   "notes": "таймер «ашауча» в игре: 10 дней для брахманского дома"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-birth-impurity",
+  "kind": "item",
+  "title": {
+   "ru": "Пуповина, золото и шестая ночь",
+   "en": "The navel cord, the gold and the sixth night"
+  },
+  "text": {
+   "ru": "Пока пуповину не перерезали, дом ещё чист: отец, услышав, что родился сын, спешит совершить обряд рождения и впервые смотрит в лицо младенцу, кладя рядом золото и плоды. Перерезали пуповину — и мать на десять ночей становится «неприкосновенной»; отец, коснувшись её, снова очищается омовением прямо в одежде. В родильной, по смрити, живут богини «Джанмада», дарующие рождение, — им на шестую ночь устраивают поклонение и не спят до утра. Это и есть бенгальская Шашти, которую справляли во всех домах, от брахманских до шудрских.",
+   "en": "Until the cord is cut the house is still pure: hearing that a son is born, the father hurries to perform the birth rite and looks at the baby's face for the first time, laying gold and fruit beside him. Once the cord is cut the mother becomes \"untouchable\" for ten nights; the father, if he touches her, is purified again by bathing in his clothes. In the lying-in room, says the smriti, dwell the \"Janmada\" goddesses who grant birth — on the sixth night they are worshipped and the household stays awake till morning. This is the Bengali Shashthi, kept in every house from brahmana to shudra."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "ШТ 1908, с. 78–84: день рождения сына и шестой день «святы» («Адитья-пурана»); нечистота — с перерезания пуповины; до того отец совершает джата-карму и вриддхи-шраддху, смотрит в лицо сына, «давая золото с плодами» (Гарга); мать неприкосновенна 10 ночей (Гобхила); отец — омовение в одежде. С. 89–91: золото «есть огонь», его не носят на ногах; «Вишну-дхармоттара» — богини Джанмада живут в родильной, жертва им ночью шестого дня с бдением. Ср. `mc-sutika-ghar`, `mc-jatakarma` (житийная сторона).",
+    "en": "Śuddhitattva 1908, pp. 78–84: a son's birthday and sixth day are \"holy\" (Aditya Purana); impurity starts when the cord is cut; before that the father performs the birth rite and the vriddhi-shraddha and looks at the son's face \"giving gold with fruit\" (Garga); the mother is untouchable for ten nights (Gobhila); the father bathes in his clothes. Pp. 89–91: gold \"is fire\" and is not worn on the feet; Vishnudharmottara — the Janmada goddesses dwell in the lying-in room; an offering and vigil for them on the sixth night."
+   }
+  },
+  "hagiography": [
+   "ЧБ Ади 4.17–18",
+   "ЧЧ Ади 13.118"
+  ],
+  "sources": [
+   "Śuddhitattvam, Калькутта 1908, с. 78–84, 89–91 — ОД"
+  ],
+  "lilas": [
+   "cb-0031",
+   "cb-0032",
+   "cc-0197"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "в сутика-гхаре на шестую ночь: глиняная лампа, бетель, рис и сладости на банановом листе для богинь; родня сидит у входа без сна",
+   "where": [
+    "mishra-house/sutika-ghar"
+   ],
+   "notes": "событие «Шашти-джагарана» на 6-й игровой день после рождения"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-child-burial",
+  "kind": "item",
+  "title": {
+   "ru": "Малышей до двух лет не сжигали",
+   "en": "Children under two were not cremated"
+  },
+  "text": {
+   "ru": "Детская смерть была частой гостьей, и смрити говорит о ней просто. Младенца до двух лет не несли на костёр — его тело хоронили в земле. Если у малыша ещё не было зубов, родители были нечисты лишь сутки; если зубки уже прорезались — три ночи. У шудр сроки росли вместе с возрастом ребёнка. Шачи-мата, похоронившая восьмерых дочерей до рождения Вишварупы, знала этот обряд не понаслышке.",
+   "en": "The death of children was a frequent guest, and the smriti speaks of it plainly. A baby under two was not carried to the pyre — the little body was buried in the earth. If the child had no teeth yet, the parents were impure for only a day; if the teeth had come, for three nights. For shudras the periods grew with the child's age. Shachi-mata, who lost eight daughters before Vishvarupa was born, knew this rite at first hand."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "ШТ 1908, с. 190–191: ребёнка младше двух лет «не сжигать, а закопать в землю» (Параскара); нечистота родителей — 1 сутки, если зубов нет, 3 ночи — если прорезались («Курма-пурана»); у шудр — 3 дня, 5 дней, 12 дней, месяц по возрасту (Ангирас, Яма); мертворождённый на 9–10-м месяце — полная родильная нечистота.",
+    "en": "Śuddhitattva 1908, pp. 190–191: a child under two \"is not burned but buried\" (Paraskara); parents' impurity one day if no teeth, three nights if teething had begun (Kurma Purana); graded longer periods for shudras; a stillbirth in the 9th–10th month brings full birth-impurity."
+   }
+  },
+  "hagiography": [
+   "ЧЧ Ади 13.72"
+  ],
+  "sources": [
+   "Śuddhitattvam, Калькутта 1908, с. 190–191 — ОД"
+  ],
+  "lilas": [
+   "cc-0191"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "без модели — только упоминание в диалоге/кодексе",
+   "where": [
+    "mishra-house/backyard"
+   ],
+   "notes": "деликатная тема: без сцен, только знание"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-widow-life",
+  "kind": "item",
+  "title": {
+   "ru": "Как жила вдова по смрити",
+   "en": "A widow's life according to the smriti"
+  },
+  "text": {
+   "ru": "Овдовев, женщина начинала жизнь, похожую на обет. Она ела один раз в день и не из бронзовой посуды, отказывалась от бетеля, благовоний и масляного растирания тела, спала на полу или на циновке — «кто спит на кровати, роняет мужа в ад», говорит смрити. Каждый день она подносила мужу воду с кунжутом и травой куша, если некому было сделать это из сыновей. Таким строгим, но спокойным был быт Шачи-маты после ухода Джаганнатхи Мишры — и её служение Господу.",
+   "en": "Widowed, a woman began a life like a vow. She ate once a day and not from bell-metal dishes, gave up betel, perfumes and oil massage, and slept on the floor or a mat — \"she who sleeps on a bedstead drags her husband down,\" says the smriti. Every day she offered her husband water with sesame and kusha grass, if there was no son to do it. Such was the strict but quiet life of Shachi-mata after Jagannatha Mishra passed away — a life of service to the Lord."
+  },
+  "rubric": "home",
+  "rubric_title": {
+   "ru": "Дом",
+   "en": "Home"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "ШТ 1908, с. 8–10: брахмачарья вдовы — отказ от супружества и бетеля; Прачетас — вдова, аскет и брахмачари не едят из бронзы и не делают масляного растирания (толкователь 1908 г. различает *абхьянгу* и «помазать голову маслом»); «Смрити» — есть раз в день, не спать на кровати, без благовоний, ежедневная тарпана мужу с сезамом и кушей («Мадана-париджата»: если нет сына). Одежда вдовы — `mc-widow-dress`.",
+    "en": "Śuddhitattva 1908, pp. 8–10: a widow's brahmacharya — no conjugal life and no betel; Pracetas — widows, ascetics and celibate students do not eat from bell-metal or have oil massages; one meal a day, no bedstead, no perfumes, a daily water-offering to the husband with sesame and kusha (if there is no son). Dress — mc-widow-dress."
+   }
+  },
+  "hagiography": [
+   "ЧБ Ади 8.109–121",
+   "ЧБ Мадхья 26.174"
+  ],
+  "sources": [
+   "Śuddhitattvam, Калькутта 1908, с. 8–10 — ОД"
+  ],
+  "lilas": [
+   "cb-0060",
+   "cb-2066"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "у вдовы: глиняная/каменная тарелка или лист вместо бронзовой, циновка из тростника вместо кровати",
+   "where": [
+    "mishra-house/courtyard"
+   ]
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-sahamarana",
+  "kind": "item",
+  "title": {
+   "ru": "Сахамарана: что о ней говорит смрити",
+   "en": "Sahamarana: what the smriti says"
+  },
+  "text": {
+   "ru": "В Бенгалии XVI в. знали обычай, когда вдова всходила на погребальный костёр мужа (сахамарана). Рагхунандана подробно излагает его правила — и тут же ограничивает: похвала костру — лишь хвала, у вдовы есть и другой путь, строгая чистая жизнь. Брахманке нельзя сжигать себя позже, на отдельном костре; нельзя и матери малого ребёнка, беременной, совсем юной. Вдовы из окружения Махапрабху — Шачи-мата, Вишнуприя — избрали путь брахмачарьи и служения святому имени.",
+   "en": "Sixteenth-century Bengal knew the custom of a widow mounting her husband's funeral pyre (sahamarana). Raghunandana sets out its rules in detail — and at once limits it: the praise of the pyre is only praise; a widow has another path, a strict and pure life. A brahmana woman may not burn herself later on a separate pyre; nor may the mother of a small child, a pregnant woman or a very young girl. The widows around Mahaprabhu — Shachi-mata and Vishnupriya — chose the path of celibacy and service to the holy name."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "ШТ 1908, с. 8–14: два пути вдовы — брахмачарья или костёр; похвала сахамаране — «стути», не единственный долг; брахманке запрещена анумарана (на отдельном костре, Митакшара, Гаутама); не всходят на костёр мать грудного ребёнка (если некому выкормить), беременная, не достигшая зрелости, в месячные (Брихан-нарадия, Брихаспати); жена в дне пути — можно ждать её сутки. Тема дана как знание эпохи; в житиях Махапрабху сати не описана.",
+    "en": "Śuddhitattva 1908, pp. 8–14: two paths for a widow — celibacy or the pyre; the praise of sahamarana is \"eulogy\", not the sole duty; anumarana on a separate pyre is forbidden to brahmana women; mothers of infants (unless others can nurse), pregnant, immature or menstruating women may not mount the pyre. Given here as knowledge of the age; the hagiographies of Mahaprabhu describe no sati."
+   }
+  },
+  "hagiography": [
+   "ЧБ Мадхья 26.174"
+  ],
+  "sources": [
+   "Śuddhitattvam, Калькутта 1908, с. 8–14 — ОД"
+  ],
+  "lilas": [
+   "cb-2066"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "нет модели — только кодекс",
+   "where": [],
+   "notes": "без игровых сцен; знание эпохи"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-cloth-colours",
+  "kind": "item",
+  "title": {
+   "ru": "Красное — замужней, белое — девушке и вдове",
+   "en": "Red for the wife, white for the girl and the widow"
+  },
+  "text": {
+   "ru": "По цвету ткани в Надии сразу видно, кто перед тобой. Замужняя женщина носит крашеное, чаще красное; девушка до свадьбы — белое; вдова — снова белое, без красок. Ткань у «невестки рода» закрывает тело от лодыжек до выше пупка, голова покрыта краем ткани, а как именно драпировать — «по обычаю страны». После утреннего омовения волосы заплетают и укладывают в узел с цветами. И ещё одно правило: золото — это огонь и все боги, поэтому на ногах носят серебро, а золото — выше пояса.",
+   "en": "In Nadia the colour of a woman's cloth told you at once who she was. A married woman wore dyed cloth, most often red; a girl before marriage wore white; a widow, white again, without colour. A family wife's cloth covered her from the ankles to above the navel, the head veiled with its end, the exact draping \"according to local custom\". After the morning bath the hair was braided and coiled into a knot with flowers. One more rule: gold is fire and all the gods, so the feet wear silver, and gold is worn above the waist."
+  },
+  "rubric": "dress",
+  "rubric_title": {
+   "ru": "Одежда и облик",
+   "en": "Dress"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "ШТ 1908, с. 311–312: «Матсья-пурана» — замужняя носит крашеные (*ракта*) ткани, вдова — нет, девушка — белые; Шанкха-Ликхита — «невестка рода» носит ткань от лодыжек до выше пупка, пупок и грудь не открывает, «способ ношения — по обычаю страны»; Ратнакара — покрывать голову; Вьяса — после омовения заплетать косу (*вени*; толкователь: узел-кхопа) с цветами и тканью, бережно хранить украшения; уттария женщины при поминальном приношении — на правое плечо. С. 89–90: золото не носят на ногах. Ср. `mc-sari-names`, `mc-widow-dress`.",
+    "en": "Śuddhitattva 1908, pp. 311–312: married women wear coloured (rakta) cloth, widows not, girls white; a family wife wears her cloth from ankles to above the navel, never baring navel or breasts, draped \"according to local custom\"; the head is covered; after the bath the hair is braided (veni) and decked with flowers. Pp. 89–90: gold is not worn on the feet."
+   }
+  },
+  "hagiography": [
+   "ЧБ Ади 15.166–189"
+  ],
+  "sources": [
+   "Śuddhitattvam, Калькутта 1908, с. 89–90, 311–312 — ОД"
+  ],
+  "lilas": [
+   "cb-0109"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "скины женских персонажей: замужняя — красная/цветная ткань с краем на голове, узел волос с цветами, серебряные ножные браслеты, золото на руках и шее; девушка — белая ткань; вдова — белая без каймы",
+   "where": [
+    "navadvipa/lane",
+    "ganga-ghat"
+   ]
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-after-cremation",
+  "kind": "item",
+  "title": {
+   "ru": "Возвращение с кремации: ним, огонь и камень",
+   "en": "Home from the cremation: neem, fire and a stone"
+  },
+  "text": {
+   "ru": "Место для костра расчищали мотыгой и обмазывали коровьим навозом, а тело клали головой на юг. После сожжения родные омывались в реке, подносили умершему воду и садились на мягкую траву, а старшие утешали их древними преданиями: тело из пяти стихий вернулось к ним — о чём же плакать? Слёз смрити не одобряет: «умерший поневоле пьёт слёзы родных». Домой шли младшие впереди; у двери каждый разжёвывал горький лист нима, касался огня, воды, коровьего навоза и белой горчицы и, медленно ступив на камень, входил в дом.",
+   "en": "The pyre site was cleared with a hoe and plastered with cow-dung, and the body laid with its head to the south. After the cremation the family bathed in the river, offered water to the dead and sat on soft grass while the elders consoled them with old stories: the body of five elements had returned to them — why weep? The smriti does not approve of tears: \"the dead must drink the tears of his kin.\" They walked home youngest first; at the door each chewed a bitter neem leaf, touched fire, water, cow-dung and white mustard and, stepping slowly on a stone, entered the house."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "ШТ 1908, с. 312–313 (место костра: расчистить мотыгой, обмазать навозом, черта; голова умершего — на юг); с. 363–365 (Яджнавалкья 3.7–13 и др.: омовение, водное приношение, утешение преданиями на траве дурва, «не плакать — умерший пьёт слёзы»; домой младшие впереди; у двери разжевать листья нима, ачамана, коснуться огня, воды, навоза, белой горчицы, ступить на камень; Шанкха-Ликхита — сменить одежду, пинда у двери, коснуться шами, камня, быка, помазать голову гхи с горчицей, войти с оружием). Житийная сторона — `mc-death-by-the-ganga`.",
+    "en": "Śuddhitattva 1908, pp. 312–313 (preparing the pyre site; the body laid head to the south); pp. 363–365 (Yajnavalkya 3.7–13 etc.: bathing, water-offering, consolation with old stories on durva grass, \"do not weep — the dead drinks the tears\"; youngest first going home; chewing neem leaves at the door, touching fire, water, cow-dung and white mustard, stepping on a stone; changing clothes, a pinda at the door, entering with a weapon)."
+   }
+  },
+  "hagiography": [
+   "ЧБ Ади 8.109–121"
+  ],
+  "sources": [
+   "Śuddhitattvam, Калькутта 1908, с. 312–313, 363–365 — ОД"
+  ],
+  "lilas": [
+   "cb-0060"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "у порога дома в день похорон: плоский камень, глиняная плошка с огнём, кувшин воды, комок навоза, горсть белой горчицы, ветка нима",
+   "where": [
+    "mishra-house/courtyard",
+    "ganga-ghat"
+   ]
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-vessel-cleaning",
+  "kind": "item",
+  "title": {
+   "ru": "Как очищали посуду: зола, кислое и огонь",
+   "en": "Cleaning vessels: ash, sour juice and fire"
+  },
+  "text": {
+   "ru": "Бенгальская хозяйка знала: у каждой посуды своя чистка. Золотую, серебряную и железную довольно сполоснуть водой, бронзовую тарелку-кансу трут золой, медную и латунную — кислым соком (тамариндом), глиняный горшок заново обжигают в огне, а деревянную ложку остругивают ножом. Глиняную посуду, осквернённую всерьёз, просто выбрасывают — потому глиняные горшки и стоили гроши. Есть из треснувшей бронзовой тарелки брахману нельзя, а треснувшая медная, серебряная или золотая — не беда.",
+   "en": "A Bengali housewife knew that every vessel had its own cleaning. Gold, silver and iron needed only a rinse of water; the bell-metal plate (kansa) was scoured with ash, copper and brass with sour tamarind juice; an earthen pot was fired again, and a wooden spoon was shaved with a knife. Pottery that was badly defiled was simply thrown away — which is why earthen pots cost next to nothing. A brahmana must not eat from a cracked bell-metal plate, but a cracked copper, silver or gold one did no harm."
+  },
+  "rubric": "kitchen",
+  "rubric_title": {
+   "ru": "Кухня и еда",
+   "en": "Kitchen and food"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "ШТ 1908, с. 271–274 (Брихаспати, Ману, Вишну-смрити): золото, серебро, железо — водой; бронза (*кāнса*) — золой; медь и латунь — кислым; глиняная — обжечь вновь; деревянная — состругать; осквернённую нечистотами, вином, кровью глиняную — выбросить; камень, раковину, рог, кость — закопать на 7 ночей; осквернённое шудрой — щёлочь, кислое, вода; бронзовую тарелку, тронутую водой для ног или обнюханную коровой, — «десятью» (комм.: 10 дней не пользоваться); евший из треснувшей бронзы — 108 гаятри; треснувшие медь, серебро, золото, хрусталь — не порок. ≈ХБВ 4 (очищение утвари), но здесь — домашний, не храмовый быт. Ср. `mc-puja-copperware`.",
+    "en": "Śuddhitattva 1908, pp. 271–274: gold, silver, iron — with water; bell-metal — with ash; copper and brass — with sour juice; pottery — re-fired; wood — planed; pottery defiled by filth, wine or blood — thrown away; stone, shell, horn, bone — buried seven nights; eating from cracked bell-metal needs 108 gayatris, cracked copper, silver or gold does not."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Śuddhitattvam, Калькутта 1908, с. 271–274 — ОД"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "у пруда: горка золы, плошка тамариндовой мякоти, бронзовая тарелка-канса (Ø ~25–30 см), медный кувшин; глиняные горшки — в стороне; мини-игра «чем чистить»",
+   "where": [
+    "mishra-house/pond",
+    "mishra-house/kitchen"
+   ]
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-always-pure",
+  "kind": "item",
+  "title": {
+   "ru": "Где о чистоте не спрашивают",
+   "en": "Where purity is not questioned"
+  },
+  "text": {
+   "ru": "Правил чистоты было так много, что смрити сама оставляет «вольные зоны». О коровнике, лавке, где жарят рис и воздушный рис, маслобойне и давильне сахарного тростника не спрашивают, чисты ли они, — как и о женщинах, детях и больных. Мухи, тень, пыль, ветер, солнечный луч, текущая вода и кошачьи лапы никогда не оскверняют. А гхи, мёд или масло, купленные у мусульманина, нечисты только пока стоят в его посуде: переложи в свою — и можно есть. Так закон уживался с базаром, где торговали все.",
+   "en": "There were so many purity rules that the smriti itself leaves \"free zones\". Nobody asks whether a cowshed, a shop where rice and puffed rice are roasted, an oil-press or a sugar-cane press is pure — nor women, children or the sick. Flies, shade, dust, wind, a sunbeam, flowing water and a cat's paws never defile. And ghee, honey or oil bought from a Muslim are impure only while they stand in his pot: pour them into your own and they may be eaten. So the law got along with the bazaar where everyone traded."
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "ШТ 1908, с. 274–277: Шататапа — «не исследовать чистоту» коровника, *канду-шāлы* (лавки жарщика зерна; бенг. толкователь 1908 г.: «лавка бхунджи»), маслобойни, сахарной давильни, женщин, детей, больных; Ману, Баудхаяна, Атри — мухи, брызги слюны при чтении, тень, корова (кроме морды), конь, солнечные лучи, пыль, ветер, огонь, текущая вода, кошачьи лапы чисты; Яма — сырое мясо, гхи, мёд, масло в посуде *млеччхи* нечисты, лишь пока в ней; гхи и масло — нагреть; книгу — окропить. Ср. `mc-cow-and-purity`.",
+    "en": "Śuddhitattva 1908, pp. 274–277: Shatatapa — do not inquire into the purity of a cowshed, a grain-roaster's shop, an oil-press, a sugar-press, women, children or the sick; flies, shadows, the cow (but for its mouth), sunrays, dust, wind, fire, flowing water, cats' paws are pure; ghee, honey or oil in a Muslim's vessel are impure only while in it."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Śuddhitattvam, Калькутта 1908, с. 274–277 — ОД"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "лавка жарщика на хате: глиняная печь, широкая сковорода с песком, корзины мури; рядом маслобойня с волом",
+   "where": [
+    "navadvipa/hat"
+   ],
+   "notes": "подсказка игроку: здесь «проверка чистоты» не нужна"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-tank-cleaning",
+  "kind": "item",
+  "title": {
+   "ru": "Вапи, купа, тадага: как очищали пруд",
+   "en": "Vapi, kupa, tadaga: cleansing a tank"
+  },
+  "text": {
+   "ru": "В Бенгалии жили у воды, и у каждой воды было своё имя: вапи — пруд со ступенями-гхатом, купа — колодец или яма без ступеней, тадага — большой пруд, где цветут лотосы. Если в пруду утонул человек или животное, воду считали осквернённой: из большого пруда вычерпывали сто, шестьдесят или тридцать кувшинов, смотря по величине, и бросали в него пять даров коровы — молоко, простоквашу, гхи, мочу и навоз — с мантрой. Маленький пруд вычерпывали до дна.",
+   "en": "In Bengal people lived by the water, and every water had its name: a vapi is a tank with steps (a ghat), a kupa a well or pit without steps, a tadaga a large pond where lotuses bloom. If a man or animal drowned in a tank its water was defiled: from a big tank a hundred, sixty or thirty pots were drawn off, according to size, and the five gifts of the cow — milk, curd, ghee, urine and dung — were thrown in with a mantra. A small pond was bailed out to the bottom."
+  },
+  "rubric": "nature",
+  "rubric_title": {
+   "ru": "Природа",
+   "en": "Nature"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "ШТ 1908, с. 294–295: если в водоёме умер человек или животное — из большого вычерпать 100, 60 или 30 кувшинов (по величине), бросить панча-гавью с мантрой; малый — вычерпать весь. Определения (бенг. пер. 1908): *вāпӣ* — пруд со ступенями, *кӯпа* — без ступеней, *тадāга* — где цветут лотосы. Ср. `mc-pond` (если есть) и пруд в доме Мишры.",
+    "en": "Śuddhitattva 1908, pp. 294–295: if a man or animal died in a tank, draw off 100, 60 or 30 pots and add the five cow-products with a mantra; a small one is emptied. Vapi — a tank with steps; kupa — without; tadaga — where lotuses bloom."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Śuddhitattvam, Калькутта 1908, с. 294–295 — ОД"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "три типа водоёмов для карты: вапи (кирпичные ступени), купа (круглый колодец без ступеней), тадага (лотосы)",
+   "where": [
+    "mishra-house/pond",
+    "navadvipa/lane"
+   ]
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-smarta-ekadashi",
+  "kind": "item",
+  "title": {
+   "ru": "Экадаши у смартов и у вайшнавов",
+   "en": "Ekadashi for smartas and for Vaishnavas"
+  },
+  "text": {
+   "ru": "Смарт Рагхунандана не отменяет экадаши, но различает людей. Вайшнав постится на каждый экадаши — даже домохозяин с сыновьями; не-вайшнав с сыновьями держит пост тёмной половины лишь в четыре месяца, пока Господь спит; вдова — всегда. Беременным и родильницам вместо поста дают поесть вечером. А главное различие — в счёте дней: смарты смотрят на восход солнца, вайшнавы — на рассвет, за полтора часа до него. Поэтому в Надии соседи порой постились в разные дни — и мальчик Нимай, по житию, просил мать не есть зерна на экадаши.",
+   "en": "The smarta Raghunandana does not abolish ekadashi, but he distinguishes between people. A Vaishnava fasts on every ekadashi — even a householder with sons; a non-Vaishnava with sons keeps the dark-fortnight fast only during the four months while the Lord sleeps; a widow always. Pregnant women and new mothers eat in the evening instead of fasting. The main difference lies in reckoning the day: smartas look at sunrise, Vaishnavas at dawn, an hour and a half before it. So in Nadia neighbours sometimes fasted on different days — and the boy Nimai, says the hagiography, asked His mother not to eat grain on ekadashi."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ II, Экадаши-таттва, ок. с. 36–55, 92–93: вайшнавы (и домохозяева с сыновьями) — все экадаши; не-вайшнавы с сыновьями — тёмные экадаши только в четыре месяца сна Хари; бездетные и **все вдовы** — все экадаши (Катьяяна); 8–80 лет; «пронзённость» дашами смарт считает по восходу, для вайшнава Рагхунандана сам приводит правило арунодаи; «домохозяин — в первый день, прочие и вдова — во второй»; беременные, родильницы, девочки — едят ночью (*накта*). ≠ХБВ 12 (пост для всех в обе половины, правило арунодаи). Ср. `mc-ekadashi`, `mc-hbv-fast-foods`.",
+    "en": "Smṛititattva II, Ekadashi-tattva, c. pp. 36–55, 92–93: Vaishnavas (even householders with sons) fast every ekadashi; non-Vaishnava householders with sons fast dark-fortnight ekadashis only in the four months of Hari's sleep; childless householders and all widows every ekadashi; ages 8–80; \"piercing\" by the tenth tithi is reckoned from sunrise for smartas, from dawn (arunodaya) for Vaishnavas."
+   }
+  },
+  "hagiography": [
+   "ЧЧ Ади 15.9–10"
+  ],
+  "sources": [
+   "Smṛititattva, ed. Jivananda Vidyasagara, Calcutta 1895, vol. II, Ekādaśī-tattva, c. pp. 36–55, 92–93 — ОД",
+   "Ekādaśītattva с комм. Радхамохана Госвами, Хугли 1894 (archive.org AULd_ekadashi-tattva-…) — ОД"
+  ],
+  "lilas": [
+   "cc-0220"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "календарь-доска игрока: два значка экадаши (смартовый и вайшнавский) иногда на разных днях",
+   "where": [
+    "mishra-house/courtyard"
+   ],
+   "notes": "квест «Какой сегодня день?» — спор соседей"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-smarta-prasada",
+  "kind": "item",
+  "title": {
+   "ru": "Даже смарт: «не ешь неподнесённого Вишну»",
+   "en": "Even the smarta: \"eat nothing not offered to Vishnu\""
+  },
+  "text": {
+   "ru": "Смарты и вайшнавы спорили о многом, но не об этом. В главе об экадаши сам Рагхунандана собирает стихи о пище, поднесённой Господу: «то, что не предложено Васудеве, — рис как нечистоты, молоко как моча»; «вкусить остатки Вишну — плод тысячи жертвоприношений». Он приводит и мантру, с которой пьют воду, омывшую стопы Господа, и советует кропить голову водой омовения шалаграмы. А вот подношения Шиве брать не велит — если только они не коснулись шалаграмы.",
+   "en": "Smartas and Vaishnavas argued about many things, but not about this. In his chapter on ekadashi Raghunandana himself gathers verses on food offered to the Lord: \"what is not offered to Vasudeva — rice is like filth, milk like urine\"; \"to taste Vishnu's remnants brings the fruit of a thousand sacrifices.\" He gives the mantra for drinking the water that has washed the Lord's feet, and advises sprinkling one's head with the bathing water of the shalagrama. But Shiva's offerings he forbids — unless they have touched the shalagrama."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ II, Экадаши-таттва, ок. с. 73–80: «неподнесённое Васудеве: рис — нечистоты, молоко — моча»; Бхаг. 11.6.46 («едящие Твои остатки… побеждаем Твою майю»); найведья Вишну = тысяча агништом; Амбариша; мантра для пāдодаки; вода шалаграмы — пить и на голову; найведью Шивы не брать (кроме коснувшейся шалаграмы); вайшнаву — не есть поднесённого лишь Солнцу или Шиве. ≈ХБВ 9 (махапрасад). Ср. `mc-mahaprasad`, `mc-shesha-prasad`.",
+    "en": "Smṛititattva II, Ekadashi-tattva, c. pp. 73–80: \"unoffered to Vasudeva, rice is filth and milk is urine\"; Bhagavata 11.6.46; Vishnu's naivedya equals a thousand agnishtomas; the mantra for the Lord's foot-water; shalagrama water drunk and put on the head; Shiva's offerings not taken. ≈HBV 9."
+   }
+  },
+  "hagiography": [
+   "ЧБ Ади 6.21–29"
+  ],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. II, Ekādaśī-tattva, c. pp. 73–80 — ОД"
+  ],
+  "lilas": [
+   "cb-0047"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "медная чашечка чаранамриты у алтаря в доме смарта",
+   "where": [
+    "mishra-house/thakur-ghar"
+   ]
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-wedding-months",
+  "kind": "item",
+  "title": {
+   "ru": "Месяцы для свадьбы",
+   "en": "Months for a wedding"
+  },
+  "text": {
+   "ru": "Свадьбу в Бенгалии не играли когда попало. В дожди и осенью — с ашадха до картика — женить не советовали: смрити грозит бедностью, болезнями и смертью; в пауш свадьба сулит вдовство, в чайтру — беду. Счастливые месяцы — магх, пхалгун, вайшакх, джйаиштх и аграхаян: тогда жена будет «с сыновьями и счастлива». Дочь, по Ангирасу, лучше отдать на десятом году. Свадьба Нимая и Вишнуприи — с гаданием на благоприятный день и час — шла по тем же правилам.",
+   "en": "In Bengal weddings were not held at just any time. In the rains and the autumn — from Ashadha to Karttika — marrying was discouraged: the smriti threatens poverty, sickness and death; a wedding in Pausha forebodes widowhood, in Chaitra misfortune. The happy months are Magha, Phalguna, Vaishakha, Jyeshtha and Agrahayana: then the wife will be \"blessed with sons and happy\". A daughter, says Angiras, is best given in her tenth year. The wedding of Nimai and Vishnupriya, with its auspicious day and hour fixed by astrologers, followed the same rules."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ II, Удваха-таттва, ок. с. 125–130: «Раджа-марттанда» — свадьба в ашадху (бедность), шраван (смерть детей), бхадро (дурной нрав), ашвин (смерть), картик (болезни), пауш (вдовство), чайтру («опьянение»); в прочие месяцы — «с сыновьями и счастлива»; другое мнение — годны десять месяцев кроме чайтры и пауша; Ангирас — отдать дочь «на десятом году» (8 лет — гаури, 9 — рохини, 10 — канья). Ср. `mc-marriage-age`, `mc-wedding-rite`.",
+    "en": "Smṛititattva II, Udvaha-tattva, c. pp. 125–130: weddings in Ashadha, Shravana, Bhadra, Ashvina, Karttika, Pausha, Chaitra bring misfortune; the other months bring sons and happiness; another view allows ten months except Chaitra and Pausha; Angiras — give a daughter \"in her tenth year\"."
+   }
+  },
+  "hagiography": [
+   "ЧБ Ади 15.166–189"
+  ],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. II, Udvāha-tattva, c. pp. 125–130 — ОД"
+  ],
+  "lilas": [
+   "cb-0109"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "календарь сезонов: свадебные месяцы подсвечены",
+   "where": [
+    "navadvipa/lane"
+   ]
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
   "id": "mc-irrigation",
   "kind": "item",
   "title": {
