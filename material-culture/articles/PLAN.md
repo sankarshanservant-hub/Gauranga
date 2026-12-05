@@ -39,6 +39,16 @@
 | 25 | night-and-danger | **Ночь, воры и разбойники.** Темнота, факелы, стража, дакойты, тигры, оружие патанов. | Ночные сцены, путь | `life.yaml` (night, torches, watchmen, dacoits, weapons-pathans), `fauna.yaml` (tiger) | 3 | ✅ |
 | 26 | gauda-capital | **Гауда — столица султанов.** Цитадель, ворота, мечети, монетный двор, хабши, пальмовые хижины. | Рамакели, Гауда | `epoch.yaml`, `socform.yaml`, `pires.yaml`, `highlights.yaml` | 3 | ✅ |
 | 27 | crafts-trades | **Ремёсла и касты Навадвипы.** Ткачи, гончары, шанкхари, гопы, маякары, кузнецы, ростовщики; как Нимай ходил по лавкам. | Прогулки Нимая по рынку (ЧБ Ади 12) | `town.yaml`, `society.yaml`, `dasgupta.yaml`, `habib.yaml` (craft-map) | 2 | ✅ |
+| 28 | ratha-yatra-pilgrim | **Ратха-ятра глазами паломника.** Сборы в Пури, Гундича-марджана, колесницы и канаты, семь киртан-групп, Хера-панчами, толпа и прасад; где стоять и что видно. | Ратха-ятра (ЧЧ Мадхья 12–14), Гундича, Айтота | `puri.yaml`, `epoch.yaml` (six baths), `worship.yaml` (jagannatha-darshan), `history/calendar.md` | 2 | ⬜ |
+| 29 | orissa-travel | **Как путешествовали по Ориссе: переправы, сборы, ночлеги.** Паромы и лодочники, заставы и сборщики пошлин, дхарамшалы и храмовые дворы, проводники, еда в пути, счёт дней пути. | Путь в Пури, на юг и обратно; походы Шивананды | `puri.yaml` (ferries-tolls), `transport.yaml`, `travel.yaml`, `regions.yaml` | 2 | ⬜ |
+| 30 | navadvipa-monsoon | **Навадвипа в сезон дождей и ночью.** Разлив Ганги, лодки вместо улиц, сырость и лихорадка, лягушки и светлячки, чатурмасья, ночные киртаны за закрытыми дверями. | Чатурмасья, ночной киртан у Шриваса, Нитьянанда и крокодилы | `weather.yaml`, `nature.yaml`, `fauna.yaml`, `life.yaml` (night) | 2 | ⬜ |
+| 31 | vrindavan-gosvamis-after | **Гаудия-вайшнавы после Махапрабху: Госвами Вриндавана.** Рупа и Санатана в лесах Браджа, обретение Божеств, первые храмы, книги и рукописи, путь книг в Бенгалию. | Эпилог игры, Вриндаван после 1533 | `history/events.yaml` (hv-1517-rupa-vrindavana, hv-1533-govinda-first-temple, hv-1532-vidagdha-madhava, hv-1537-lalita-madhava), `travel.yaml` | 2 | ⬜ |
+| 32 | jagannatha-temple-day | **Один день храма Джаганнатхи.** Порядок служб от мангала-арати до сна, слуги-севаки, подношения и кухня, Гаруда-стамбха, где стоял Господь. | Даршаны в Пури, Гаруда-стамбха, Гамбхира | `puri.yaml`, `epoch.yaml`, `worship.yaml`, `food.yaml` (jagannatha-sweets) | 2 | ⬜ |
+| 33 | kashi-prayaga | **Варанаси и Праяга около 1515 года.** Города санньяси и пандитов, Пракашананда, Тапана Мишра, Чандрашекхара; гхаты, Вишвешвара, слияние рек. | ЧЧ Мадхья 17–20, 25: Каши и Праяга | `regions.yaml`, `travel.yaml`, `history/events.yaml` | 3 | ⬜ |
+| 34 | names-titles-address | **Имена, титулы и обращения.** Как звали друг друга брахманы, вайдьи, каястхи, мусульмане; «Пандит», «Тхакур», «Кхан», «Маллик»; почтительные и бранные слова. | Диалоги игры, подписи персонажей | `etiquette.yaml`, `society.yaml`, `smarta.yaml` | 3 | ⬜ |
+| 35 | gambhira-last-years | **Гамбхира: последние годы в Пури.** Комната Господа, Сварупа и Рамананда, Говинда у двери, ночи разлуки, распорядок дня санньяси. | Антья-лила, дом Каши Мишры | `puri.yaml`, `home.yaml`, `life.yaml` | 3 | ⬜ |
+| 36 | navadvipa-map | **Карта Навадвипы: острова, гхаты, кварталы.** Где жили Шривас, Мурари, Чханд Кази, Гангадас; гхаты и рынки; как всё изменило русло Ганги. | Навигация по Навадвипе в игре | `regions.yaml`, `town.yaml`, `society.yaml` (navadvipa-city) | 2 | ⬜ |
+| 37 | letters-and-books | **Письма, рукописи и переписчики.** Пальмовый лист и бумага, чернила, гонцы, письмо Рупы Санатане, копия «Брахма-самхиты», как книги расходились. | Письма в лилах, «Брахма-самхита», книги Госвами | `town.yaml` (manuscript-ink), `society.yaml` (sacred-books) | 3 | ⬜ |
 
 ## Журнал
 
@@ -54,3 +64,8 @@
   Использованы `history/rulers.md`, `eclipses.md`, `calendar.md` и события `events.yaml` (только чтение). Новых карточек
   не понадобилось. Осталось 6 тем приоритета 3: healers-medicine, no-chili, portuguese-coast, neighbours-faiths,
   night-and-danger, gauda-capital.
+- 2026-12-05 — написаны последние 6 тем приоритета 3 (RU+EN, ок. 970–1270 слов RU / 1190–1510 EN):
+  healers-medicine, no-chili, portuguese-coast, neighbours-faiths, night-and-danger, gauda-capital — все 28 тем плана
+  закрыты. Новых карточек не понадобилось. Добавлены 10 новых тем (№ 28–37, ⬜), полезных для игры и проживания лил:
+  ratha-yatra-pilgrim, orissa-travel, navadvipa-monsoon, vrindavan-gosvamis-after, jagannatha-temple-day, kashi-prayaga,
+  names-titles-address, gambhira-last-years, navadvipa-map, letters-and-books.
