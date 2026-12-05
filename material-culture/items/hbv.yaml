@@ -292,3 +292,236 @@
   game: {model: "персонаж: на лбу U/V-образная светлая тилака высотой ~8–10 пальцев (≈ от переносицы до линии волос),
          с промежутком; ещё 11 узких знаков на теле (видны у мужчин без верхней ткани)", where: ["mishra-house/thakur-ghar"],
          notes: "форма «как лист бамбука / пипала / бутон лотоса» — варианты скина"}
+
+- id: mc-hbv-body-marks
+  title: {ru: "Раковина и диск на плечах: знаки Вишну на теле", en: "Conch and disc on the shoulders: Vishnu's marks on the body"}
+  rubric: dress
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 4.246–306: на теле — знаки оружия Нараяны; раковина и диск на обоих плечах (4.247); по «Гаутамия-тантре» —
+      диск на правой руке, раковина на левой, булава, лотос, меч на груди, лук со стрелой на голове, рыба на правой
+      кисти, черепаха на левой (4.297–300); наносить гопи-чанданой ежедневно, раскалёнными — в праздник засыпания
+      Господа (4.304; ср. ХБВ 15 — «тапта-мудра» в Ашадху); диск — 12 спиц, шестиугольник, три обода; раковина —
+      завиток вправо (4.305); печатка с именем или мантрой (4.306). ⚠ Насколько широко клеймение практиковали
+      бенгальские вайшнавы XVI в. — неизвестно; в житиях не встречено.
+    en: >-
+      HBV 4.246–306: marks of Narayana's weapons on the body; conch and disc on both shoulders (4.247); per the
+      Gautamiya-tantra — disc on the right arm, conch on the left, club, lotus, sword on the chest, bow and arrow on the
+      head, fish on the right hand, tortoise on the left (4.297–300); applied daily in gopi-chandana, heated (branded) at
+      the festival of the Lord's sleep (4.304; cf. HBV 15 — tapta-mudra in Ashadha); the disc has 12 spokes, a hexagon,
+      three rims; the conch spirals to the right (4.305); a seal with the name or mantra (4.306). ⚠ How widely Bengali
+      Vaishnavas of the 16th c. practised branding is unknown; not found in the hagiographies.
+  text:
+    ru: >-
+      Кроме тилаки, вайшнав ставит на тело знаки Господа: на правое плечо — диск Сударшану, на левое — раковину, а по
+      желанию ещё булаву, лотос, рыбу и черепаху. Их отпечатывают латунными печатками, обмакнутыми в гопи-чандану, так что
+      на коже остаются светлые оттиски. Диск — колесо с двенадцатью спицами и шестиугольником в середине, раковина —
+      закрученная вправо. В праздник «засыпания Господа» в начале сезона дождей некоторые получают эти знаки раскалёнными
+      печатями — как вечное клеймо слуги Хари. Есть и печатки с именем Господа или мантрой.
+    en: >-
+      Besides tilaka, a Vaishnava stamps the Lord's marks on his body: the Sudarshana disc on the right shoulder, the
+      conch on the left, and if he likes the club, lotus, fish and tortoise too. They are printed with small brass seals
+      dipped in gopi-chandana, leaving pale imprints on the skin. The disc is a wheel with twelve spokes and a hexagon
+      in the centre; the conch spirals to the right. At the festival of "the Lord's going to sleep" at the start of
+      the rains some receive these marks with heated seals — a lasting brand of Hari's servant. There are also seals
+      bearing the Lord's name or a mantra.
+  hagiography: ["ЧЧ Мадхья 24.328"]
+  sources: ["Хари-бхакти-виласа 4.246–306 (санскр., ОД)"]
+  images: []
+  game: {model: "латунные печатки-мудры на ручке (~8 см, оттиск Ø 2–3 см): диск, раковина, булава, лотос; оттиски
+         гопи-чанданой на плечах персонажа", where: ["mishra-house/thakur-ghar"]}
+
+- id: mc-hbv-temple-cleaning
+  title: {ru: "Уборка храма: навоз, глина, флаг и банановые стволы", en: "Cleaning the shrine: dung, clay, a flag and banana stems"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 4.4–7 (подмести, обмазать пол и двор коровьим навозом с глиной и водой, окропить; Бхаг. 9.4.18 — Амбариша,
+      11.11.39); 4.8–12 (хвала метле); 4.30–42 (узоры сарвато-бхадра, лотосы, свастики; пять порошков — рисовая мука,
+      кумкума/синдур/охра, аурипигмент/куркума, обугленное зерно, зелёный; свастика по 16 клеткам); 4.43–54 (флаг над
+      храмом, вымпелы, вандана-мала — гирлянда над входом, стволы банана). Ср. ЧБ Ади 14.41 (Лакшми рисует свастики
+      в комнате Божества) и mc-alpana.
+    en: >-
+      HBV 4.4–7 (sweep, smear the floor and yard with cow dung, clay and water, sprinkle; Bhag. 9.4.18 — Ambarisha,
+      11.11.39); 4.8–12 (praise of the broom); 4.30–42 (sarvato-bhadra designs, lotuses, svastikas; five powders — rice
+      flour, kunkuma/sindur/ochre, orpiment/turmeric, charred grain, green; a svastika on 16 squares); 4.43–54 (a flag
+      over the shrine, pennants, vandana-mala — a garland over the entrance, banana stems). Cf. CB Adi 14.41 (Lakshmi
+      draws svastikas in the Deity's room) and mc-alpana.
+  text:
+    ru: >-
+      Вернувшись с реки, вайшнав сам подметает комнату Божества и двор, а затем обмазывает пол жидкой смесью коровьего
+      навоза, глины и воды — так пол становится гладким, прохладным и чистым. Сколько раз взмахнёшь метлой в храме
+      Господа — столько тысяч лет блаженства, говорят Пураны. Перед Божеством рисуют узоры — лотосы, свастики, «узор
+      благо со всех сторон» — порошками пяти цветов: белым из рисовой муки, красным из кумкумы или охры, жёлтым из
+      куркумы, чёрным из обугленного зерна. Над храмом поднимают флаг — сколько он полощется на ветру, столько грехов
+      уносит; вход украшают гирляндой из листьев и двумя стволами банана.
+    en: >-
+      Back from the river, a Vaishnava himself sweeps the Deity's room and the yard, then smears the floor with a
+      liquid mix of cow dung, clay and water, leaving it smooth, cool and clean. "As many strokes of the broom in the
+      Lord's temple, so many thousand years of bliss," say the Puranas. Before the Deity patterns are drawn — lotuses,
+      svastikas, the "good-on-all-sides" design — in powders of five colours: white of rice flour, red of kunkuma or
+      ochre, yellow of turmeric, black of charred grain. A flag is raised over the shrine — as long as it flutters, it
+      carries away sins; the entrance is decked with a garland of leaves and two banana stems.
+  hagiography: ["ЧБ Ади 14.41"]
+  sources: ["Хари-бхакти-виласа 4.4–54 (санскр., ОД)"]
+  images: []
+  game: {model: "метла из прожилок кокосовых листьев; глиняный горшок с навозной смесью; пять мисочек с порошками;
+         бамбуковый шест с треугольным флажком; у двери — 2 банановых ствола ~1,5 м и гирлянда из листьев манго",
+         where: ["mishra-house/thakur-ghar", "mishra-house/courtyard"], notes: "мини-игра: подмести → обмазать → нарисовать свастику по сетке 4×4"}
+
+- id: mc-hbv-temple-entry
+  title: {ru: "Как входят к Божеству: стражи двери и правая нога", en: "Entering the Deity's room: the door-guardians and the right foot"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 5.6–13: почтить стражей двери (спутники Кришны, Гаруда перед дверью, Двара-шри над дверью, пары Чанда-Прачанда,
+      Дхатри-Видхатри, Джая-Виджая, Бала-Прабала по сторонам; Васту-пуруша на пороге; Ганга и Ямуна внутри); входить,
+      слегка касаясь левого косяка, сжавшись, не касаясь порога, с правой ноги (5.12; «Шарада-тилака» — 5.13); 5.17
+      (разбросать цветы и рис по сторонам); 5.18–20 (лицом на восток днём, на север ночью). Ср. mc-temple-conduct,
+      mc-jaya-vijaya-gate.
+    en: >-
+      HBV 5.6–13: honour the door-guardians (Krishna's associates, Garuda before the door, Dvara-shri above it, the
+      pairs Chanda-Prachanda, Dhatri-Vidhatri, Jaya-Vijaya, Bala-Prabala on the sides; Vastu-purusha on the threshold;
+      Ganga and Yamuna inside); enter lightly touching the left jamb, drawing oneself in, not touching the threshold,
+      right foot first (5.12; Sharada-tilaka — 5.13); 5.17 (scatter flowers and rice to the quarters); 5.18–20 (east by
+      day, north by night). Cf. mc-temple-conduct, mc-jaya-vijaya-gate.
+  text:
+    ru: >-
+      Перед дверью в комнату Божества склоняются перед её стражами: Гарудой, слугами Господа, Джаей и Виджаей; на пороге
+      живёт дух дома, поэтому на порог не наступают. Входят смиренно, чуть сжавшись и слегка касаясь левого косяка, — с
+      правой ноги. Внутри бросают по сторонам горсть цветов и риса, садятся на своё сиденье и начинают служение. Этот
+      порядок легко показать в игре: персонаж замедляется у двери и перешагивает порог.
+    en: >-
+      Before the door of the Deity's room one bows to its guardians — Garuda, the Lord's servants, Jaya and Vijaya; the
+      spirit of the house dwells on the threshold, so one never steps on it. One enters humbly, slightly drawn in and
+      lightly touching the left door-post, right foot first. Inside one scatters a handful of flowers and rice to the
+      quarters, sits on one's seat and begins the service. The sequence is easy to show in the game: the character
+      slows at the door and steps over the threshold.
+  hagiography: []
+  sources: ["Хари-бхакти-виласа 5.6–20 (санскр., ОД)"]
+  images: []
+  game: {model: "дверной проём тхакур-гхара с высоким деревянным порогом (~10–15 см); анимация перешагивания с правой ноги",
+         where: ["mishra-house/thakur-ghar"]}
+
+- id: mc-hbv-puja-layout
+  title: {ru: "Как расставлена утварь для пуджи", en: "How the worship vessels are laid out"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 5.29–31 (слева впереди — раковина на подставке и сосуды для аргхьи и пр.; справа — сосуды с туласи, сандалом,
+      цветами; слева — полный кувшин-калаша; справа — светильник на гхи, слева — на масле; позади — сосуд для мытья рук);
+      5.32–39 (сосуды в форме лотоса, раковины, лебедя; золото, серебро, медь, глина; медь милее всего Господу —
+      «Вараха-пурана»; аргхья — в раковине); 5.40–42 (мангала-гхата с кувшинчиком-каракой, плодами и камфорой); 5.43–52
+      (что кладут в сосуды: аргхья — вода, молоко, кончики куши, простокваша, рис, кунжут, ячмень, белая горчица;
+      падья — лотос, дурва, просо шьямака, туласи; ачамания — мускатный орех, гвоздика, кубеба; мадхупарка — простокваша,
+      молоко, гхи, мёд, сахар, в сосуде из удумбары). Сами сосуды — mc-puja-copperware.
+    en: >-
+      HBV 5.29–31 (front left — the conch on its stand and the arghya etc. vessels; right — vessels of tulasi, sandal,
+      flowers; left — a full water-pot (kalasha); right — the ghee lamp, left — the oil lamp; behind — a bowl for
+      washing the hands); 5.32–39 (vessels shaped like a lotus, a conch, a swan; gold, silver, copper, clay; copper is
+      dearest to the Lord — Varaha Purana; arghya in a conch); 5.40–42 (the mangala-ghata with a spouted karaka, fruits,
+      camphor); 5.43–52 (what goes in: arghya — water, milk, kusha tips, curd, rice, sesame, barley, white mustard; padya
+      — lotus, durva, shyamaka millet, tulasi; achamaniya — nutmeg, clove, cubeb; madhuparka — curd, milk, ghee, honey,
+      sugar, in an udumbara vessel). The vessels themselves — mc-puja-copperware.
+  text:
+    ru: >-
+      У каждой вещи на месте пуджи своё место. Слева перед собой ставят раковину на подставке и рядом медные чашечки:
+      для омовения стоп Господа, для воды с цветами и рисом, для полоскания рта; справа — блюдца с листьями туласи,
+      сандаловой пастой и цветами. Слева — полный кувшин воды, справа горит светильник на гхи, слева — на масле; за
+      спиной стоит чаша, чтобы мыть руки. Перед Божеством — «кувшин благополучия» с носиком, плодами и кусочком камфоры.
+      В воду для полоскания рта Господу кладут мускатный орех, гвоздику и кубебу, а в чашу для стоп — лотос, траву дурву
+      и лист туласи.
+    en: >-
+      Everything in the place of worship has its place. To one's front left stand the conch on its stand and small
+      copper cups beside it: for washing the Lord's feet, for water with flowers and rice, for rinsing the mouth; to
+      the right, saucers of tulasi leaves, sandal paste and flowers. On the left is a full water-pot; on the right
+      burns a ghee lamp, on the left an oil lamp; behind one stands a bowl for washing the hands. Before the Deity is
+      the "pot of auspiciousness" with a spout, fruits and a piece of camphor. Into the Lord's mouth-rinsing water go
+      nutmeg, clove and cubeb; into the foot-water, a lotus, durva grass and a tulasi leaf.
+  hagiography: ["ЧБ Мадхья 9.46–48"]
+  sources: ["Хари-бхакти-виласа 5.29–52 (санскр., ОД)"]
+  images: []
+  game: {model: "схема-раскладка: раковина на трёхногой подставке (front-left), 4 медные чашечки Ø 6–8 см с ложечками,
+         справа поднос с туласи/сандалом/цветами, калаша ~25 см слева, две лампады (гхи справа, масло слева), сзади — чаша",
+         where: ["mishra-house/thakur-ghar"], notes: "мини-игра «разложи утварь»: проверка по ХБВ 5.29–31"}
+
+- id: mc-hbv-shalagrama
+  title: {ru: "Шалаграма-шила — Господь в камне из Гандаки", en: "Shalagrama-shila — the Lord in a stone from the Gandaki"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 5.296 (камень из реки Гандаки); 5.297–308 (цвета и признаки: гладкая, тёмная, белёсая, жёлтая, синяя;
+      неблагие — красная, шершавая, кривая, огромная, без знаков, с отбитым краем; размер — «с плод амалаки»); 5.308 сл.
+      (оговорка: признаки важны для поклонения с корыстью); 5.436–437 (нельзя продавать, покупать, оценивать); 5.438–439
+      (не нужна церемония установления — «высшее обиталище Хари»); 5.460–475 (Двараки-шила с оттиском диска); 3.286–288,
+      4.143 (вода шалаграмы с туласи — для омовения и питья); 6.60 (омывают в сосуде). В житиях: шалаграма в доме
+      Шриваса и др.; Говардхана-шила — mc-govardhana-shila.
+    en: >-
+      HBV 5.296 (a stone from the Gandaki river); 5.297–308 (colours and signs: smooth, dark, whitish, yellow, blue;
+      inauspicious — red, rough, crooked, huge, unmarked, chipped; size — "like an amalaki fruit"); 5.308 ff. (caveat: the
+      signs matter for worship with selfish aims); 5.436–437 (not to be sold, bought or valued); 5.438–439 (no
+      installation rite is needed — "Hari's highest abode"); 5.460–475 (the Dvaraka-shila with a disc imprint);
+      3.286–288, 4.143 (shalagrama water with tulasi for bathing and drinking); 6.60 (bathed in a vessel).
+  text:
+    ru: >-
+      Шалаграма — гладкий чёрный камень с реки Гандаки в предгорьях Гималаев, в котором видны завитки-«чакры»; для
+      вайшнава это Сам Господь, пришедший в дом, а не символ. Лучшая шалаграма — тёмная, блестящая, величиной примерно с
+      плод амалаки, с ровными знаками. Её не «устанавливают» обрядом, как изваяние, — ей сразу начинают служить;
+      продавать её, покупать или назначать ей цену запрещено. Шалаграму омывают в медном сосуде из раковины, кладут на
+      неё листья туласи, а воду омовения с туласи пьют и льют себе на голову. Рядом нередко хранят камень-чакру из
+      Двараки и раковину.
+    en: >-
+      The shalagrama is a smooth black stone from the Gandaki river in the Himalayan foothills, showing spiral
+      "chakras"; for a Vaishnava it is the Lord Himself come into the home, not a symbol. The best shalagrama is dark,
+      glossy, about the size of an amalaki fruit, with even marks. It is not "installed" by a rite like a carved image
+      — service to it begins at once; selling, buying or putting a price on it is forbidden. The shalagrama is bathed in
+      a copper vessel from a conch, tulasi leaves are laid on it, and the bath water with tulasi is sipped and poured
+      on one's head. A chakra stone from Dvaraka and a conch are often kept beside it.
+  hagiography: ["ЧЧ Мадхья 24.330"]
+  sources: ["Хари-бхакти-виласа 5.296–475; 3.286–288; 4.143; 6.60 (санскр., ОД)"]
+  images: []
+  game: {model: "чёрный округлый камень Ø 2,5–4 см, глянцевый, с отверстием и спиральными бороздками внутри; на маленьком
+         медном троне-сихасане с туласи сверху; рядом белая раковина", where: ["mishra-house/thakur-ghar"],
+         notes: "Сам Господь — без «предметного» обращения в интерфейсе (не продаётся, не переносится в инвентарь)"}
+
+- id: mc-hbv-murti-kinds
+  title: {ru: "Восемь видов Божества: камень, дерево, металл, рисунок…", en: "Eight kinds of Deity form: stone, wood, metal, painting…"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 5.257–259 (Бхаг. 11.27.12–14: каменное, деревянное, металлическое, из глиняной/сандаловой пасты, рисованное,
+      из песка, мысленное, из самоцвета; установленное и переносное; рисованное и лепное не омывают, а протирают);
+      5.261–293 (24 формы Вишну по расположению раковины, диска, булавы, лотоса); ХБВ 18 (изд. 1891: «каменное даёт
+      удачу, золотое — силу, самоцветное — счастье, серебряное — славу, медное — богатство, деревянное — процветание»;
+      рисованные на ткани, стене, сосуде); 15.421 (на Джанмаштами — золото, серебро, медь, латунь, глина, дерево,
+      самоцветы или рисунок). В житиях — каменный Гопал, деревянный Джаганнатха, Гаура-Нитай из нима (поздн.).
+    en: >-
+      HBV 5.257–259 (Bhag. 11.27.12–14: stone, wood, metal, clay/sandal paste, painted, sand, mental, jewel; fixed and
+      movable; painted and modelled forms are wiped, not bathed); 5.261–293 (24 forms of Vishnu by the placing of conch,
+      disc, club, lotus); HBV 18 (1891 ed.: "stone gives fortune, gold strength, jewel happiness, silver fame, copper
+      wealth, wood prosperity"; paintings on cloth, wall, vessel); 15.421 (for Janmashtami — gold, silver, copper, brass,
+      clay, wood, jewels or a painting).
+  text:
+    ru: >-
+      Господь принимает поклонение в восьми видах облика: из камня, дерева, металла, глиняной или сандаловой пасты, в
+      рисунке, из песка, из самоцвета — и в образе, созданном в уме. Одни Божества установлены навсегда, других можно
+      переносить — например, на праздник или к месту омовения. Каменные и металлические Божества омывают водой и молоком,
+      а нарисованные и вылепленные из пасты лишь бережно протирают. По расположению раковины, диска, булавы и лотоса в
+      четырёх руках узнают двадцать четыре формы Вишну — Кешаву, Нараяну, Мадхаву и других.
+    en: >-
+      The Lord accepts worship in eight kinds of form: of stone, wood, metal, clay or sandal paste, in a painting, of
+      sand, of jewel — and in a form created in the mind. Some Deities are installed for good, others can be carried —
+      to a festival, for example, or to the place of bathing. Stone and metal Deities are bathed with water and milk,
+      while painted ones and those modelled in paste are only gently wiped. From how the conch, disc, club and lotus are
+      held in the four hands one recognises the twenty-four forms of Vishnu — Keshava, Narayana, Madhava and the rest.
+  hagiography: ["ЧЧ Мадхья 24.330", "ЧЧ Мадхья 4.55–63"]
+  sources: ["Хари-бхакти-виласа 5.257–293; 15.421 (санскр., ОД)", "Хари-бхакти-виласа 18 (изд. Рамнараяна Видьяратны, 1891, т. II, с. ~150–151) — ОД"]
+  images: []
+  game: {model: "варианты Божеств для тхакур-гхара: малый бронзовый Гопал (~15 см), рисованный пат на ткани, каменный
+         четырёхрукий Вишну (атрибуты по 24 формам)", where: ["mishra-house/thakur-ghar"]}
