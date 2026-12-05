@@ -40,7 +40,11 @@
       обёрнутый кусок хлопка, шёлка или парчи, косметикой не пользуются, волосы собраны узлом на затылке. «Короткая
       рубашка» — свидетельство лифа под тканью уже в XV в. (ср. канчули у Виджая Гупты). Исследования: канчули —
       короткий, до груди, или длинный, до пояса, завязывался сзади лентами, бывал вышит; в XVI в. сари, вероятно,
-      носили со складкой *коча* спереди (Das Gupta 1935); на торжества — накидка поверх (Raychaudhuri 1953).
+      носили со складкой *коча* спереди (Das Gupta 1935); на торжества — накидка поверх (Raychaudhuri 1953). Bhushan
+      1958: в Бенгалии (XX в.) голову покрывали только после замужества — в знак послушания мужу и его родне (с. 43);
+      бенгальская манера — складки сзади, анчал выведен вперёд (с. 44); у Мануччи (XVII в.) девочки с 9–10 лет
+      обёртываются куском ткани и натягивают край на голову, говоря с почтенным человеком (с. 38). Радха в тёмном
+      шёлковом сари поверх алой ткани и в лифе-канчулике — ЧЧ Мадхья 8.167–168; имена сари — mc-sari-names.
     en: >-
       Embroidered saris among the gifts — CC Adi 13.113; the end of the sari — Lochana, Adi-khanda pt. 3 v. 271; pt. 4
       v. 359. The kanchuli bodice — in poets from Vijay Gupta (1494) to the 18th c. (Sen 1911, pp. 388–389). The white
@@ -49,7 +53,11 @@
       at the back. The 'short shirt' attests a bodice under the wrap already in the 15th c. (cf. Vijaya Gupta's
       *kanchuli*). Studies: the kanchuli was short, to the breast, or long, to the waist, tied at the back with
       ribbons, sometimes embroidered; in the 16th c. the sari was probably worn with a front *kocha* pleat (Das Gupta
-      1935); on festive occasions a wrap on top (Raychaudhuri 1953).
+      1935); on festive occasions a wrap on top (Raychaudhuri 1953). Bhushan 1958: in Bengal (20th c.) the head was
+      covered only after marriage, as a sign of deference to the husband and his family (p. 43); the Bengali manner —
+      pleats at the back, the anchal brought to the front (p. 44); in Manucci (17th c.) girls from 9–10 wrap a piece
+      of cloth and pull its end over the head when speaking to a person of rank (p. 38). Radha in a dark silk sari
+      over a rosy cloth and a kanchulika bodice — CC Madhya 8.167–168; sari names — mc-sari-names.
   text:
     ru: >-
       Женщины носили сари — несшитое полотно в несколько локтей, обёрнутое вокруг тела и переброшенное через плечо;
@@ -69,8 +77,9 @@
             "Bose 1881, с. 293 (сари 5 ярдов с цветной каймой — XIX в.)",
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443",
             "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 221",
-            "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 41–48"]
-  game: {model: "простое хлопковое сари (белое/небелёное, цветная кайма); у знатных — лиф-канчули; край на голове у замужних",
+            "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 41–48",
+            "Bhushan, The Costumes and Textiles of India (1958), p. 38, 43–44, 83"]
+  game: {model: "простое хлопковое сари (белое/небелёное, цветная кайма); у знатных — лиф-канчули; край на голове у замужних; полотно ≈ 4,5 × 1,1 м (5 ярдов × 42 дюйма — мерка XIX–XX вв.); бенгальская драпировка XX в. — складки сзади, анчал вперёд (Bhushan 1958, с. 44, 86)",
          where: ["mishra-house/courtyard"], codex: hs_sari}
   todo: "покрой канчули XV–XVI вв. (терракоты XVII в.?); носили ли его простые брахманки"
 

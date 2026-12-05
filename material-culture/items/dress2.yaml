@@ -142,7 +142,12 @@
       Сонаргаона. Пиреш (видел в Малакке, 1512–15): бенгальские тонкие белые ткани — семь сортов *синабафо*
       (шана-бафт), три сорта *чаутар* (большие полотнища, белые и цветные), *беатильи*, *бейрамы* (тонкие цветные) —
       всего до двадцати сортов; бенгальская ткань — «товар по всему Востоку», от Бирмы до Явы и Молукк (с. 92,
-      111–114, 179–181, 207).
+      111–114, 179–181, 207). Bhushan 1958 (по Taylor 1840): лучший сезон — дожди; в мальмале 1000–1800 нитей основы,
+      абраван — второй сорт, шабнам — третий (с. 69); половина куска мальмаль-хас — полгода работы (с. 68);
+      отбеливание 10–12 дней в щёлоке из бенгальского мыла и природной соды, расстил на траве, в конце — вода с соком
+      лайма (с. 68); муслин гладят раковиной, плотную ткань бьют колотушкой на колоде из тамаринда с рисовой водой;
+      штопальщики-рафугары заменяют грубые нити (с. 69); кусок 22 × 1 ярд укладывали в бамбуковую трубку 18 × 1 дюйм
+      (с. 69, 84).
     en: >-
       Period: Barbosa (c. 1515) — the finest Bengal cloths, *saravetis*, used for women's head-coverings and shipped
       abroad; prices in Malabar (Stanley 1866, p. 179). The names *abrawan*, *shabnam* and the price under Jahangir —
@@ -154,7 +159,12 @@
       Sonargaon muslin. Pires (seen in Malacca, 1512–15): Bengal's fine white cloths — seven kinds of *sinabafo*
       (shana-baft), three kinds of *chautar* (large sheets, white or coloured), *beatilhas*, *beirames* (fine coloured
       cotton) — up to twenty kinds; Bengal cloth is 'merchandise all over the East', from Burma to Java and the
-      Moluccas (pp. 92, 111–114, 179–181, 207).
+      Moluccas (pp. 92, 111–114, 179–181, 207). Bhushan 1958 (after Taylor 1840): the best season is the rains; the
+      mulmul has 1000–1800 warp threads, abrawan is the second grade, shabnam the third (p. 69); half a piece of
+      mulmul khas is half a year's work (p. 68); bleaching takes 10–12 days in lye of Bengal soap and natural soda,
+      spreading on grass, and finally water with lime juice (p. 68); muslin is smoothed with a conch shell, stout
+      cloth beaten with a mallet on a tamarind block with rice water; darners (rafugar) replace coarse threads (p.
+      69); a 22 × 1 yard piece was packed in a bamboo tube 18 × 1 inch (pp. 69, 84).
   text:
     ru: >-
       Бенгалия славилась муслином — тканью такой тонкой, что её называли «текучей водой» и «ночной росой»: мокрую её
@@ -179,7 +189,8 @@
             "Linschoten (1596), Hakluyt Society 1885, т. I, с. 95",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 123",
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 92, 111–114, 179–181, 207",
-            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 114–115, 145"]
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 114–115, 145",
+            "Bhushan, The Costumes and Textiles of India (1958), p. 64–69, 83–84 (по Taylor 1840)"]
   images: []
   game: {model: "полупрозрачное белое полотно, сквозь которое видна ладонь; в лавке — свёрнутые отрезы 20 локтей",
          where: ["navadvipa/market"]}
@@ -197,7 +208,9 @@
       труда человека (вероятно, тасар; см. mc-grass-cloth). Мукундарам (ок. 1590, по Das Gupta 1914, с. 159):
       шелкомотальщикам давали землю без подати, а правитель радовался первому красному пат-сари, сотканному в его
       городе. Bhaduri (2001, с. 177): тасар, эри и муга — исконно бенгальские; шелководство на шелковице, по Ма Хуаню
-      (1433), — «есть шелковица, черви и коконы»; Вартема называет шёлк одной из главных статей вывоза.
+      (1433), — «есть шелковица, черви и коконы»; Вартема называет шёлк одной из главных статей вывоза. Имена шёлковых
+      сари в бенгальской поэзии — канча-пат (некрашеное), кала-пат (чёрное), агун-пат (огненное), патер бхуни
+      (узорное, для знатных) — Bhushan 1958, с. 87; см. mc-sari-names.
     en: >-
       Silk in the hagiographies: silk saris at the wedding (Lochana, Adi pt. 10.84, pt. 14.135–148), a silk bedspread
       (Lochana Adi pt. 2.123), a silk dhoti as a gift (Lochana Adi pt. 6.500), the silk ropes of Ratha-yatra. Kinds
@@ -207,6 +220,8 @@
       Gupta 1914, p. 159): silk-reelers were given rent-free land, and the ruler rejoiced at the first red pat-sari
       woven in his town. Bhaduri (2001, p. 177): tasar, eri and muga are native to Bengal; mulberry sericulture, per
       Ma Huan (1433) — 'they have mulberry trees, silkworms and cocoons'; Varthema names silk among the chief exports.
+      Names of silk saris in Bengali poetry — kancha-pat (undyed), kala-pat (black), agun-pat (flame-coloured), pater
+      bhuni (patterned, for ladies of rank) — Bhushan 1958, p. 87; see mc-sari-names.
   text:
     ru: >-
       Шёлк в Бенгалии был трёх главных родов. *Пат* — шёлк тутового шелкопряда из долины Ганга (Малда, Муршидабад,
@@ -227,7 +242,8 @@
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 440",
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409–410",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 103, 159",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 177"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 177",
+            "Bhushan, The Costumes and Textiles of India (1958), p. 87"]
   images: []
   game: {model: "три мотка: белый блестящий (пат), золотисто-бурый (тасар), жёлтый (мунга); сари гарад — белое с красной каймой",
          where: ["navadvipa/market"]}
@@ -272,14 +288,26 @@
   evidence_note:
     ru: >-
       Цвета одежды — жития: жёлтое полотно Нимая (ЧБ Ади 12.243, 15.130), синие дхоти и тюрбан Нитьянанды (ЧБ Мадхья
-      3.144), красная ткань, окрашенная *гери* (охрой) — ЧЧ Антья 13.7. Красители и их сочетания — Mukharji 1888,
-      с. 348–350 (общеиндийский список XIX в.); индиго и сафлор Восточной Бенгалии — Taylor 1840, с. 133–136.
-      Для XVI в. — реконструкция по растениям, известным в Индии издревле.
+      3.144), красная ткань, окрашенная *гери* (охрой) — ЧЧ Антья 13.7. Красители и их сочетания — Mukharji 1888, с.
+      348–350 (общеиндийский список XIX в.); индиго и сафлор Восточной Бенгалии — Taylor 1840, с. 133–136. Для XVI в.
+      — реконструкция по растениям, известным в Индии издревле. Приёмы (Bhushan 1958, общеиндийские, XIX–XX вв.):
+      индиго разводят с природной содой, известью и патокой, тон — числом окунаний (с. 56); аль — корни трёхлетнего
+      растения, ткань сначала протравливают миробаланом-харитаки, затем квасцами с куркумой и лодхрой (с. 57); куркума
+      с квасцами или лимоном — для свадебной одежды; лучший сафлор — даккский; красный — знак святости и удачи (с.
+      57); красный и жёлтый — цвета радости, без них нет пуджи, красно-жёлтая нить на запястье в пудже и на свадьбе
+      (с. 59); смрити (Ману, «Апастамба-смрити») порицают торговлю индиго и ношение синей одежды брахманом (с. 60; см.
+      mc-hl-blue-cloth).
     en: >-
       Colours of clothing — hagiographies: Nimai's yellow cloth (CB Adi 12.243, 15.130), Nityananda's blue dhoti and
       turban (CB Madhya 3.144), red cloth dyed with *geri* (ochre) — CC Antya 13.7. Dyes and their combinations —
-      Mukharji 1888, pp. 348–350 (19th-c. all-India list); indigo and safflower in East Bengal — Taylor 1840,
-      pp. 133–136. For the 16th c. — a reconstruction from plants known in India since antiquity.
+      Mukharji 1888, pp. 348–350 (19th-c. all-India list); indigo and safflower in East Bengal — Taylor 1840, pp.
+      133–136. For the 16th c. — a reconstruction from plants known in India since antiquity. Methods (Bhushan 1958,
+      all-India, 19th–20th c.): indigo is mixed with natural soda, lime and molasses, the shade set by the number of
+      dips (p. 56); al — the roots of a three-year-old plant, the cloth first mordanted with myrobalan (haritaki),
+      then with alum, turmeric and lodhra (p. 57); turmeric with alum or lemon — for wedding clothes; the best
+      safflower is from Dhaka; red is a sign of holiness and good fortune (p. 57); red and yellow are colours of joy,
+      no puja without them, a red-and-yellow thread on the wrist at puja and wedding (p. 59); the smritis (Manu,
+      Apastamba-smriti) censure trading in indigo and a brahmin's wearing blue (p. 60; see mc-hl-blue-cloth).
   text:
     ru: >-
       Обычная одежда была белой или небелёной, а цвет давали растения и земля. Синий — индиго, красный — корень *аль*
@@ -294,7 +322,9 @@
       bedding. Mixing gave green (indigo with yellow) and purple (indigo with safflower). Young Nimai's yellow cloth
       reminded everyone of Krishna's garments, and Nityananda went in blue, like Balarama.
   hagiography: ["ЧБ Ади 12.243", "ЧБ Ади 15.130", "ЧБ Мадхья 3.144", "ЧЧ Антья 13.7"]
-  sources: ["Mukharji 1888, с. 13 (геру), 348–350", "Taylor 1840, с. 133–136 (сафлор, индиго)"]
+  sources: ["Mukharji 1888, с. 13 (геру), 348–350",
+            "Taylor 1840, с. 133–136 (сафлор, индиго)",
+            "Bhushan, The Costumes and Textiles of India (1958), p. 56–60"]
   images: []
   game: {model: "чаны красильщика: синий (индиго), красный (аль), жёлтый (куркума); мотки крашеной нити на шесте; ком охры-геру",
          where: ["navadvipa/market"]}
@@ -648,7 +678,11 @@
       середины бедра, маленький тюрбан в 3–4 витка, золочёные сандалии; портные — по преимуществу мусульмане (Тарафдар
       1965); простой народ в грязи дождей обуви и изара не носил (Karim 1959). Мукундарам (ок. 1590, по Das Gupta
       1914, с. 91–92): шапка о десяти гранях, туго завязанный иджар, бритая голова и борода до груди; с непокрытой
-      головой не ходят.
+      головой не ходят. Ближайшие датированные образцы (Bhushan 1958, с. 28): по аль-Калкашанди (XIV в., Делийский
+      султанат) — «татарские» халаты и хорезмийские кабы, перехваченные поясом, короткие тюрбаны, у знати золотое
+      шитьё, золотые и серебряные пояса, у кади и улемов — широкие халаты, а привозной хлопок носит лишь тот, кого
+      пожаловал султан; миниатюра «Калакачарья-катхи» 1458 г. — «тюрк» в долгополом халате, кабе с полурукавом,
+      сапогах и островерхой шапке. До Акбара мусульманская знать держалась персидского платья (с. 30).
     en: >-
       Period: Barbosa (c. 1514–1518), tr. Stanley 1866, p. 180 — Bengal's Muslim nobles and common people (in detail).
       Hagiographies: at the sultan's court — the physician Mukunda and a servant with a peacock fan behind the sultan
@@ -660,7 +694,12 @@
       silk scarves, rings, turbans, a dagger; ordinary townsmen — short white shirts to mid-thigh, a small turban of
       3–4 turns, gilded sandals; tailors mostly Muslims (Tarafdar 1965); common folk in the rainy mud wore neither
       shoes nor izar (Karim 1959). Mukundaram (c. 1590, after Das Gupta 1914, p. 91–92): a ten-sided cap, a tightly
-      tied ijar, shaven head and a beard to the chest; never bareheaded.
+      tied ijar, shaven head and a beard to the chest; never bareheaded. The nearest dated parallels (Bhushan 1958, p.
+      28): after al-Qalqashandi (14th c., Delhi Sultanate) — 'Tatar' gowns and Khwarizmian qabas belted at the waist,
+      short turbans, gold embroidery for the nobles, gold and silver belts, ample gowns for qadis and ulama, and
+      imported cotton worn only by one whom the Sultan had robed; the Kalakacharya-katha miniature of 1458 — a 'Turk'
+      in a long gown, a half-sleeved qaba, boots and a pointed cap. Until Akbar the Muslim nobility kept to Persian
+      dress (p. 30).
   text:
     ru: >-
       Мусульмане, в отличие от индусов, носили шитую одежду. Знатный мусульманин Бенгалии в дни Махапрабху ходил в
@@ -680,7 +719,8 @@
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 442–443",
             "Tarafdar, Husain Shahi Bengal (1965), с. 313, 316",
             "Karim, Social History of the Muslims in Bengal (1959), с. 192–193",
-            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 91–92, 116"]
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 91–92, 116",
+            "Bhushan, The Costumes and Textiles of India (1958), p. 28, 30"]
   images: []
   game: {model: "кази: белая длинная рубаха-джама до щиколоток, шёлковый кушак, кинжал, белая шапочка/малая чалма, кожаные туфли; слуга с павлиньим опахалом",
          where: ["navadvipa/kazi-house", "gauda/court"]}
@@ -697,7 +737,11 @@
       (ЧБ Мадхья 18.40), тюрбаны из шёлковых тканей с гирляндами (ЧБ Антья 5.347, 5.511), слуги сбрасывают тюрбаны в
       киртане (ЧБ Мадхья 23.383), пастухи в тюрбанах (Лочан, Шеша ч. 3.175); Мурари 2.13.2 — «тюрбан из новой ткани».
       Ван Даюань (1349): мужчины и женщины Бенгалии носят тонкий хлопковый тюрбан; Ма Хуань (1433) и Фэй Синь (1436):
-      белый хлопковый тюрбан у мужчин; Ма Хуань даёт и тюрбанную ткань — 5 дюймов шириной, 40 футов длиной.
+      белый хлопковый тюрбан у мужчин; Ма Хуань даёт и тюрбанную ткань — 5 дюймов шириной, 40 футов длиной. Для
+      сравнения (Bhushan 1958): в Делийском султанате XIV в. воины носили короткие тюрбаны не длиннее 5–6 локтей (по
+      аль-Калкашанди, с. 28); П. делла Валле (1620-е) — у индусов маленький, почти четырёхугольный тюрбан, плоский
+      сверху, у щёголей с цветными шёлковыми или золотыми полосами (с. 36); в XIX в. тюрбанная ткань — 23–30 см
+      шириной и 14–23 м длиной, узор только на концах и кайме (с. 40).
     en: >-
       Period: Vijay Gupta (1494) — a Bengali wears three cloths, one of them a turban (Sen 1911, pp. 387–388).
       Hagiographies: Nityananda's blue turban (CB Madhya 3.144), a silk turban as a reward (CB Adi 4.133), a big
@@ -705,7 +749,10 @@
       servants throwing off their turbans in kirtan (CB Madhya 23.383), cowherds in turbans (Lochana, Shesha pt.
       3.175); Murari 2.13.2 — "a turban of new cloth". Wang Dayuan (1349): men and women of Bengal wear a fine cotton
       turban; Ma Huan (1433) and Fei Xin (1436): a white cotton turban for men; Ma Huan also lists turban cloth 5
-      inches wide and 40 feet long.
+      inches wide and 40 feet long. For comparison (Bhushan 1958): in the 14th-c. Delhi Sultanate soldiers wore short
+      turbans of no more than 5–6 cubits (after al-Qalqashandi, p. 28); P. della Valle (1620s) — Hindus wear a small,
+      almost square turban flat on top, the dandies with coloured silk or gold stripes (p. 36); in the 19th c. turban
+      cloth was 23–30 cm wide and 14–23 m long, ornamented only at the ends and border (p. 40).
   text:
     ru: >-
       В XV–XVI вв. бенгальцы, особенно знатные и служилые люди, повязывали голову тюрбаном — отрезом ткани, обёрнутым
@@ -722,9 +769,10 @@
   sources: ["Sen 1911, с. 387–388 (Виджай Гупта)",
             "Wang Dayuan, «Дао-и чжи-люэ» (1349), пер. Rockhill, T'oung Pao 16 (1915), с. 435",
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 437",
-            "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 442"]
+            "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 442",
+            "Bhushan, The Costumes and Textiles of India (1958), p. 28, 36, 40–41"]
   images: []
-  game: {model: "тюрбан из полосы ткани 4–6 м, обмотанной вокруг головы; у Нитьянанды — синий; у пастухов — небрежно повязанный жёлтый",
+  game: {model: "тюрбан из полосы ткани 4–6 м (короткие тюрбаны воинов султаната XIV в. — не длиннее 5–6 локтей, ≈ 2,5 м; в XIX в. — до 14–23 м при ширине 23–30 см, Bhushan 1958, с. 28, 40), обмотанной вокруг головы; у Нитьянанды — синий; у пастухов — небрежно повязанный жёлтый",
          where: ["navadvipa/lane"]}
   todo: "«Непокрытая голова брахманов» — утверждение по позднейшим данным; проверить по житиям (носил ли Нимай тюрбан? Лочан Мадхья ч. 5.48 — тюрбан цвета чампаки в описании Господа)."
 
