@@ -1,0 +1,250 @@
+# Карточки по первоисточнику: Мукундарам Чакраварти, «Кавиканкан Чанди» («Чанди-мангал», ок. 1590-х),
+# изд. 1868 (ОД), archive.org dli.bengal.10689.5823. Переводы — primary/chandimangal/01–07, журнал —
+# research/chandimangal-log.md. Нумерация «с. N.k» — печатная страница издания 1868 г. и строфа на ней.
+# Все карточки — era_evidence: later-reconstruction (поэма ок. 1590-х, через ~60 лет после Махапрабху).
+# Деньги: 4 каури = ганда, 20 = буди, 80 = пана, 1280 = кахан — см. units.yaml.
+
+- id: mc-cm-durbala-shopping
+  title: {ru: "Поход служанки на рынок: счёт Дурбалы", en: "A maid goes to market: Durbala's account"}
+  rubric: town
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Поэма ок. 1590-х: Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 98–99 (перевод — primary/chandimangal/02-market.md).
+      Служанка Дурбала берёт 50 кахан на пир по случаю возвращения хозяина и отчитывается по статьям. Цены поэтичны и
+      местами завышены ради сатиры (служанка обсчитывает хозяйку), но соотношения правдоподобны. Чхана в списке — ⚠
+      вероятная поздняя вставка или иной смысл слова.
+    en: >-
+      Poem of c. 1590s: Mukundaram, Kavikankan Chandi, ed. 1868, pp. 98–99 (translation in
+      primary/chandimangal/02-market.md). The maid Durbala takes 50 kahans for a homecoming feast and accounts item by
+      item. The prices are poetic and partly inflated for satire (the maid cheats her mistress), but the proportions are
+      plausible. Chhana in the list is ⚠ a probable later insertion or a different sense of the word.
+  text:
+    ru: >-
+      Для большого пира служанка взяла у хозяйки пятьдесят каханов каури и наняла десять носильщиков. Холощёный козёл
+      обошёлся в восемь каханов (10 240 раковин), масло — по десять буди за сер, живых зайца и черепаху взяли за десять
+      пана; камфары на все деньги вышло лишь четыре толы. Звездочёту заплатили кахан, знахарю-оджхе — десять пана,
+      носильщикам — десять пана, себе служанка взяла четыре пана, а семь пана, по её словам, ушло на «плохие» раковины,
+      которые не взял торговец. Хозяйка, проверив счёт, грозит ей: «отрежу нос!».
+    en: >-
+      For a great feast the maid took fifty kahans of cowries from her mistress and hired ten porters. A gelded goat cost
+      eight kahans (10,240 shells), oil ten budis a ser, a live hare and turtle ten panas together; for all that money
+      only four tolas of camphor were had. The astrologer was paid a kahan, the ojha ten panas, the porters ten panas;
+      the maid kept four panas for herself, and seven panas, she says, went on 'bad' cowries the trader refused. Checking
+      the account, the mistress threatens her: 'I'll cut off your nose!'
+  hagiography: []
+  sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), с. 98–99; перевод — primary/chandimangal/02-market.md",
+            "Пересчёт денег — material-culture/units.yaml (кахан = 1280 каури, пана = 80, буди = 20)"]
+  images: []
+  game: {model: "диалог-счёт: корзина покупок с ценами в каури; мини-игра «проверь служанку»", where: ["navadvipa/market"],
+         notes: "цены — только как ориентир ок. 1590; см. mc-prices, mc-cowrie-money, mc-hat-market"}
+
+- id: mc-cm-gold-to-moneychanger
+  title: {ru: "Продажа перстня меняле: вес на рати, проба на камне", en: "Selling a ring to the money-changer: weight in ratis, test on the stone"}
+  rubric: town
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 45–46 (перевод — 02-market.md). Меняла Мурари Шил взвешивает перстень
+      охотника на весах, трёт о пробирный камень, считает вес в рати и «дхан» (зёрнах) и цену в пана и буди; торгуется,
+      обвиняя продавца. Арифметика в тексте (8 пана 2½ буди) расходится с пересчётом (8 пана 1 буди) — вероятно, порча
+      текста. Среди торговцев, пришедших с меняльным товаром, — люди с вайшнавскими именами (Нитьянанда, Адвайта, Гададхара).
+    en: >-
+      Poem of c. 1590s: Mukundaram, ed. 1868, pp. 45–46 (translation in 02-market.md). The money-changer Murari Shil
+      weighs the hunter's ring on his scales, rubs it on the touchstone, reckons the weight in ratis and 'dhan' (grains)
+      and the price in panas and budis, and haggles by accusing the seller. The text's arithmetic (8 panas 2½ budis)
+      differs from the recalculation (8 panas 1 budi) — probably textual corruption. Among the traders who come are men
+      with Vaishnava names (Nityananda, Advaita, Gadadhara).
+  text:
+    ru: >-
+      Меняла (*сараф*, *поддар*) сидит с маленькими весами и чёрным пробирным камнем. Принесённое золото он трёт о камень и
+      по цвету черты судит о пробе, а вес считает в рати — семенах гунджи — и в зёрнах риса. Перстень в шестнадцать рати
+      и два зерна он оценивает по десять ганд за рати и сразу начинает сбивать цену: «Откуда у охотника золото?»
+      Серебряные танки у богатого менялы хранятся в сундуке, а на рынок их везут на быках мешками.
+    en: >-
+      The money-changer (*saraf*, *poddar*) sits with small scales and a black touchstone. He rubs the gold brought to him
+      on the stone, judges its fineness by the colour of the streak, and reckons the weight in ratis — gunja seeds — and in
+      grains of rice. A ring of sixteen ratis and two grains he values at ten gandas a rati, and at once begins to beat
+      the price down: 'Where would a hunter get gold?' A rich changer keeps his silver tankas in a chest, and they go to
+      market in sacks on bullocks.
+  hagiography: []
+  sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 45–46; перевод — primary/chandimangal/02-market.md",
+            "Меры — units.yaml (рати ≈ 0,12 г; ганда = 4 каури)"]
+  images: []
+  game: {model: "лавка менялы: весы-коромысло, пробирный камень, гири-семена гунджи", where: ["navadvipa/market"],
+         notes: "см. mc-weights-scales, mc-moneylender, mc-silver-taka"}
+
+- id: mc-cm-settler-lease
+  title: {ru: "Как заселяли новый город: льготы поселенцам", en: "Settling a new town: terms for settlers"}
+  rubric: town
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 52–53, 56–57 (перевод — 04-city.md). Охотник Калакету основывает город
+      Гуджарат и через крестьянина Булана объявляет условия: три года без податей, потом по одной танке с плуга, грамота
+      (*патта*) с печатью, без сборов *дихидара*, *салами*, платы за бамбук и прочих *абваб*, без пошлины на зерно;
+      брахманы — без податей. Хитрый Бхаду Датта советует «выжимать» доход и грабит рынок. Отражает практику могольской
+      Бенгалии конца XVI в.
+    en: >-
+      Poem of c. 1590s: Mukundaram, ed. 1868, pp. 52–53, 56–57 (translation in 04-city.md). The hunter Kalaketu founds the
+      town of Gujarat and through the peasant Bulan announces his terms: three years tax-free, then one tanka per plough,
+      a deed (*patta*) under seal, no dihidar's dues, *salami*, bamboo fee or other *abwab*, no toll on grain; brahmins pay
+      nothing. The sly Bhadu Datta advises 'squeezing' revenue and plunders the market. Reflects the practice of Mughal
+      Bengal in the late 16th century.
+  text:
+    ru: >-
+      Чтобы на новые земли пришли пахари, владелец обещал им три года не брать податей, а потом — лишь по одной серебряной
+      танке с плуга. Каждому выдавали грамоту-*патту* с печатью, чтобы ни сборщик, ни писарь не могли потребовать лишнего:
+      ни подарка при вводе во владение, ни платы за бамбук, ни прочих поборов. Зерно в городе не облагали пошлиной, а
+      брахманы жили вовсе без податей. Крестьянин просил у нового господина рисовую рушку-*дхенки* и веялку-*кулу* — без них
+      нет хозяйства.
+    en: >-
+      To draw ploughmen to new land, the owner promised three years free of tax, and after that only one silver tanka per
+      plough. Each received a sealed *patta*, so that neither collector nor clerk could demand more: no fee on taking
+      possession, no bamboo money, no other levies. Grain in the town paid no toll, and brahmins lived free of tax
+      altogether. The peasant asked the new lord for a husking lever (*dhenki*) and a winnowing fan (*kula*) — without
+      them there is no household.
+  hagiography: []
+  sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 52–53, 56–57; перевод — primary/chandimangal/04-city.md"]
+  images: []
+  game: {model: "квест «основать деревню»: условия патты, торг с поселенцами", where: ["map/villages"],
+         notes: "см. mc-peasant-revenue, mc-revenue-collector, mc-dhenki"}
+
+- id: mc-cm-mulla-and-maktab
+  title: {ru: "Мусульманский квартал: мулла, забой, мактаб", en: "The Muslim quarter: the mulla, slaughter fees, the maktab"}
+  rubric: town
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 53–54 (перевод — 04-city.md). Западный квартал нового города отведён
+      мусульманам: сайиды, моголы, пуштунские роды, кази на конях; намаз пять раз, Коран, ширни пирам, никах. Мулла режет
+      птицу и скот за плату (курица — 10 ганд, коза — 6 буди и голова) и учит детей в мактабе. Мукундарам пишет как
+      индус-наблюдатель, без вражды. Квартал — на западе (подтверждает todo в mc-town-quarters).
+    en: >-
+      Poem of c. 1590s: Mukundaram, ed. 1868, pp. 53–54 (translation in 04-city.md). The western quarter of the new town
+      is given to Muslims: Sayyids, Mughals, Pathan clans, qazis on horseback; namaz five times, the Koran, shirni to the
+      pirs, nikah. The mulla slaughters fowl and beasts for a fee (a chicken 10 gandas, a goat 6 budis and the head) and
+      teaches children in the maktab. Mukundaram writes as a Hindu observer, without hostility. The quarter is in the
+      west (confirms the todo in mc-town-quarters).
+  text:
+    ru: >-
+      Мусульмане жили своим кварталом, на западной стороне города. На рассвете они расстилали красные циновки и
+      совершали намаз, пять раз в день; читали Коран, носили шапки с десятью клиньями, штаны-*изар* и бороды. Курицу или
+      козу сами не резали — звали муллу: за курицу ему давали десять ганд каури, за козу — шесть буди и голову. Мулла же
+      учил мальчиков в школе-*мактабе*. Здесь жили ткачи-*джола*, торговцы зерном, мастера луков и стрел, бумажники.
+    en: >-
+      Muslims lived in their own quarter on the western side of the town. At dawn they spread red mats and prayed, five
+      times a day; they read the Koran and wore ten-gored caps, *izar* trousers and beards. They did not kill a chicken or
+      goat themselves but called the mulla: for a chicken he got ten gandas of cowries, for a goat six budis and the head.
+      The mulla also taught boys in the *maktab*. Here lived *jola* weavers, grain-dealers, bow- and arrow-makers and
+      paper-makers.
+  hagiography: []
+  sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 53–54; перевод — primary/chandimangal/04-city.md"]
+  images: []
+  game: {model: "квартал на западе карты города: мечеть, циновки, лавка муллы", where: ["navadvipa/muslim-quarter"],
+         notes: "см. mc-muslim-dress, mc-pirs-fakirs, mc-town-quarters"}
+
+- id: mc-cm-pregnancy-cravings
+  title: {ru: "Беременность по месяцам и прихоти (садх)", en: "Pregnancy month by month and its cravings (sadh)"}
+  rubric: home
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 27–28 (беременность Нидаи, жены охотника) и с. 131 (*садх* купчихи
+      Кхулланы); перевод — 01-kitchen.md. Два сословия — два меню: охотница хочет жареного мангуста и ящерицу, купчиха —
+      панту, кислое молоко буйволицы, бананы чампа, *ичли*-рыбу с фигами, пиху и сладкий лау. Обряд *садх* («исполнение
+      желаний» на седьмом месяце) упомянут и в житиях (см. rites.yaml).
+    en: >-
+      Poem of c. 1590s: Mukundaram, ed. 1868, pp. 27–28 (pregnancy of Nidaya, a hunter's wife) and p. 131 (the *sadh* of
+      the merchant's wife Khullana); translation in 01-kitchen.md. Two classes, two menus: the hunter's wife longs for
+      roast mongoose and lizard, the merchant's wife for panta, buffalo curd, champa bananas, *ichli* fish with figs,
+      pitha and sweet lau. The *sadh* rite ('fulfilling wishes' in the seventh month) is also in the hagiographies (see
+      rites.yaml).
+  text:
+    ru: >-
+      Беременность считали по месяцам: в первый — лёгкая слабость, к пятому — тяга к кислому и необычной еде, к девятому
+      — тяжесть, когда «ни сесть, ни встать». Желания беременной исполняли непременно: на седьмом месяце женщины дома
+      устраивали ей *садх* — угощение из всего, чего ей хочется. Богатая купчиха просила вчерашнего риса в воде с кислой
+      подливой, плодов, кислого молока, сладостей и тыквы-лау в молоке; бедная — того, что знала с детства.
+    en: >-
+      Pregnancy was counted by months: a slight weakness in the first, a longing for sour and unusual food by the fifth,
+      by the ninth the heaviness when one 'can neither sit nor rise'. A pregnant woman's wishes were always fulfilled: in
+      the seventh month the women of the house gave her a *sadh* — a meal of everything she craved. A rich merchant's wife
+      asked for yesterday's rice in water with a sour relish, fruit, curd, sweets and lau gourd in milk; a poor woman for
+      what she had known from childhood.
+  hagiography: []
+  sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 27–28, 131; перевод — primary/chandimangal/01-kitchen.md"]
+  images: []
+  game: {model: "событие «садх»: женщины несут блюда беременной", where: ["mishra-house/courtyard"],
+         notes: "см. mc-sutika-ghar; Шачи-мата ждёт Нимая — эпизод садх в житиях"}
+
+- id: mc-cm-ganga-route
+  title: {ru: "Путь купца по Ганге: от Навадвипы до Калигхата", en: "A merchant's way down the Ganga: from Navadvipa to Kalighat"}
+  rubric: travel
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 123–124 (перевод — 05-voyage.md). Купец Дханапати плывёт из Уджани
+      (р. Аджай) вниз по Ганге; в Навадвипе он кланяется стопам Шри Чайтаньи (с. 123.5) — анахронизм поэта: по сюжету купец
+      — современник Махапрабху. Список селений: Шантипур, Гуптипара, Пхулия, Халишахар, Тривени (купцы Саптаграма уже не
+      плавают), Ичхапур, Махеш, Кхардаха, Читпур, Калката, Бетор, Калигхат, Чхатрабхог. Одно из ранних упоминаний
+      Калькутты. Многие названия по OCR искажены.
+    en: >-
+      Poem of c. 1590s: Mukundaram, ed. 1868, pp. 123–124 (translation in 05-voyage.md). The merchant Dhanapati sails
+      from Ujani (on the Ajay) down the Ganga; at Navadvipa he bows to Sri Chaitanya's feet (p. 123.5) — the poet's
+      anachronism: in the story the merchant is Mahaprabhu's contemporary. Places: Shantipur, Guptipara, Phuliya,
+      Halisahar, Triveni (the Saptagram merchants no longer sail), Ichhapur, Mahesh, Khardaha, Chitpur, Kalikata, Betor,
+      Kalighat, Chhatrabhog. One of the early mentions of Calcutta. Many names are garbled in the OCR.
+  text:
+    ru: >-
+      Из глубины Бенгалии купеческие корабли спускались к морю по Ганге, останавливаясь у святых мест. У Навадвипы купец
+      сходит на берег поклониться Шри Чайтанье, дальше проходит Шантипур и Пхулию, у Тривени совершает омовение и
+      обряды, видит купцов разных земель. Ниже по реке — Махеш, Кхардаха, Читпур и Калката, у Бетора — царские гуси и
+      голуби, у Калигхата — поклонение Кали. За Чхатрабхогой река расходится протоками, и начинается путь к морю.
+    en: >-
+      From the heart of Bengal merchant ships went down the Ganga to the sea, halting at holy places. At Navadvipa the
+      merchant goes ashore to bow to Sri Chaitanya; then he passes Shantipur and Phuliya, bathes and performs rites at
+      Triveni and sees merchants of many lands. Further down are Mahesh, Khardaha, Chitpur and Kalikata; at Betor the
+      royal geese and pigeons; at Kalighat the worship of Kali. Beyond Chhatrabhog the river splits into channels, and the
+      way to the sea begins.
+  hagiography: ["ЧБ Антья 5.444–449 (Тривени)", "ЧБ Антья 2.61–62 (Чхатрабхога)"]
+  sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 123–124; перевод — primary/chandimangal/05-voyage.md"]
+  images: []
+  game: {model: "маршрут по реке на карте: остановки-гхаты с краткой справкой", where: ["map/rivers", "ganga-ghat"],
+         notes: "см. mc-bengal-rivers, mc-triveni, mc-river-trade, mc-hl-chandi-poet-bows-to-chaitanya"}
+
+- id: mc-cm-sea-ships
+  title: {ru: "Морские корабли купца: семь «динга»", en: "The merchant's sea-going ships: the seven dingas"}
+  rubric: travel
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 121 и 139–140 (перевод — 05-voyage.md). Корабли Дханапати
+      поднимают ныряльщики со дна реки, конопатят воском и *дхуной* (смолой), крепят железными цепями к сваям; у каждого
+      имя («Пчела», «Танцевальный зал», «Гребень раковины»…), золочёная каюта, ряды гребцов, груз риса. Корабли Шриманты
+      (по чуду их строит Вишвакарма) — 100 гаджей в длину и 20 в ширину, с носом-макарой с рубиновыми глазами, мачтой,
+      казной. Размеры поэтичны.
+    en: >-
+      Poem of c. 1590s: Mukundaram, ed. 1868, p. 121 and pp. 139–140 (translation in 05-voyage.md). Dhanapati's ships
+      are raised from the river bed by divers, caulked with wax and *dhuna* resin, chained with iron to piles; each has a
+      name ('Bee', 'Dancing Hall', 'Conch Crest'…), a gilded cabin, rows of oarsmen, a cargo of rice. Shrimanta's ships
+      (miraculously built by Vishvakarma) are 100 gaj long and 20 wide, with a makara prow with ruby eyes, a mast and a
+      treasury. The dimensions are poetic.
+  text:
+    ru: >-
+      Купец, собравшись за море, снаряжал не один корабль, а целый караван — семь судов, и у каждого было своё имя. В
+      сезон без плаваний корабли держали затопленными в реке, а перед походом их поднимали ныряльщики, конопатили воском и
+      смолой, привязывали железными цепями. На носу — резная голова *макары*, посреди — каюта хозяина, по бортам — ряды
+      гребцов, есть и мачта с парусом. Перед отплытием звездочёт выбирал благоприятный день, а богатство отмеряли мерой,
+      как зерно.
+    en: >-
+      A merchant bound overseas fitted out not one ship but a whole fleet — seven vessels, each with its own name. In the
+      off-season the ships were kept sunk in the river; before a voyage divers raised them, and they were caulked with wax
+      and resin and fastened with iron chains. At the prow a carved *makara* head, amidships the owner's cabin, along the
+      sides rows of oarsmen, and a mast with a sail. Before sailing the astrologer chose an auspicious day, and treasure was
+      measured out like grain.
+  hagiography: []
+  sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 121, 139–140; перевод — primary/chandimangal/05-voyage.md"]
+  images: []
+  game: {model: "морской корабль-дингá: нос-макара, каюта, гребцы, мачта", where: ["ganga-ghat"],
+         notes: "см. mc-boat-types, mc-river-trade, mc-hl-harmad-armada"}
