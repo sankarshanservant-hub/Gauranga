@@ -1406,3 +1406,57 @@
   period: P15
   evidence: later-chronicle
   disputed: {ru: "Судьба Божества: по одним хроникам, сожжено у моря; по орийским — увезено на слоне к Ганге и сожжено там; предание о спасённом «брахма-падартхе» связывает обновление Божества при Рамачандре с прежним. Дата возвращения в Пури — 1575 (К. Н. Махапатра) или ок. 1590–91 (Кульке, П. Мукерджи).", en: "The Deity's fate: by some chronicles burnt by the sea; by Oriya ones carried on an elephant to the Ganga and burnt there; the tradition of the rescued brahma-padartha links Ramachandra's renewal of the Deity with the former one. The return to Puri is dated 1575 (K. N. Mahapatra) or c. 1590–91 (Kulke, P. Mukherjee)."}
+
+# ───────────── Дополнения: юг Ориссы, торговля конями, реки ─────────────
+- id: hv-1505-ramananda-governor
+  date: {year: 1505, precision: range, to: 1512}
+  title: {ru: "Рамананда Рай — наместник Пратапарудры на Годавари", en: "Ramananda Raya, Prataparudra's governor on the Godavari"}
+  text:
+    ru: "Южную окраину державы гаджапати, по Годавари, держат наместники из семьи сановника Бхавананды Рая. Его сын Рамананда правит в Видьянагаре (Раджамахендри) — с войском, свитой, слонами и придворными поэтами. Здесь, на берегу Годавари, в 1510 г. Махапрабху встретит его и проведёт с ним знаменитые беседы о высшей цели жизни. Через несколько лет война с Виджаянагарой отодвинет границу Ориссы к самой Годавари, и Рамананда, по воле Господа, оставит службу и переселится в Пури."
+    en: "The southern march of the Gajapati realm along the Godavari is held by governors from the family of the official Bhavananda Raya. His son Ramananda rules at Vidyanagara (Rajahmundry) — with troops, retinue, elephants and court poets. Here on the bank of the Godavari in 1510 Mahaprabhu will meet him and hold with him the famous talks on life's highest goal. A few years later the war with Vijayanagara will push Orissa's frontier back to the Godavari itself, and Ramananda, by the Lord's wish, will leave office and settle in Puri."
+  kind: political
+  region: [orissa, south-india]
+  persons: ["@ramananda-raya", "@bhavananda-raya", "@prataparudra", "@mahaprabhu"]
+  places: ["#vidyanagara", "#rajamahendri", "#godavari"]
+  sources: ["Banerji, History of Orissa I (1930), p. 322 (пределы державы до Гунтура)"]
+  hagiography: ["ЧЧ Мадхья 8.14–30", "«Вайшнава-лиламрита» 3.132–151"]
+  lila_events: [ev-ramananda-governor-rajamahendri]
+  items: [mc-gajapati-court]
+  period: P05
+  evidence: hagiography
+  disputed: {ru: "Где именно была Видьянагара Рамананды — Раджамахендри или Коввур на Годавари — спорно; по «Вайшнава-лиламрите», он был наместником с 9-го анка Пратапарудры.", en: "Where Ramananda's Vidyanagara lay — Rajahmundry or Kovvur on the Godavari — is disputed; by the Vaishnava-lilamrita he was governor from Prataparudra's 9th anka."}
+
+- id: hv-1514-hajipur-horse-trade
+  date: {year: 1514, precision: range, to: 1515}
+  title: {ru: "Кони для султана: Шриканта в Хаджипуре", en: "Horses for the sultan: Shrikanta at Hajipur"}
+  text:
+    ru: "Конница была главной силой бенгальского войска, а своих хороших коней в стране было мало: их гнали с запада и севера и продавали на ярмарках вроде Хаджипура и Гхорагхата, а казна брала с каждой головы особый сбор — «цену коня». Зять Санатаны, Шриканта, сидел в Хаджипуре с тремя сотнями тысяч золотых султанских денег и закупал коней для Гауды. Сюда, бежав из темницы, вечером пришёл Санатана; Шриканта уговаривал его остаться отдохнуть, но тот лишь принял тёплый плед и переправился через Гангу — на запад, к Господу."
+    en: "Cavalry was the main strength of the Bengal army, yet the country had few good horses of its own: they were driven in from the west and north and sold at fairs such as Hajipur and Ghoraghat, and the treasury levied a special due on every head — the 'horse price'. Sanatana's brother-in-law Shrikanta sat at Hajipur with three hundred thousand gold coins of the sultan's money, buying horses for Gauda. Here Sanatana arrived one evening after escaping from prison; Shrikanta begged him to stay and rest, but he only accepted a warm blanket and crossed the Ganga — westward, to the Lord."
+  kind: economic
+  region: [bengal, north-india]
+  persons: ["@shrikanta-hajipur", "@sanatana-gosvami", hp-husain-shah]
+  places: ["#hajipur", "#ganga"]
+  sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 135, 166–167 (через socform-facts)"]
+  hagiography: ["ЧЧ Мадхья 20.37–44"]
+  lila_events: [ev-sanatana-escape-kashi]
+  items: [mc-elephants-horses, mc-bhota-kambala]
+  period: P13
+  evidence: hagiography
+
+- id: hv-1550-ganga-shifts-east
+  date: {year: 1550, precision: circa}
+  title: {ru: "Ганга уходит на восток: мелеет Бхагиратхи, растёт Падма", en: "The Ganga turns east: the Bhagirathi silts, the Padma grows"}
+  text:
+    ru: "При Махапрабху главное русло Ганги ещё шло по западному коридору — нынешней Бхагиратхи–Хугли, мимо Навадвипы, Катвы, Тривени; потому все святые места Ганги лежат на западе, а Бхагиратхи и сейчас зовут «Ади-Гангой». На протяжении XVI в. река всё больше уходит на восток, в Падму. Мелеют протоки у Гауды и Сарасвати у Саптаграма, и торговля постепенно переходит к новым гаваням. Для игрока: в юности Нимая у Навадвипы текла полноводная, судоходная «главная» Ганга."
+    en: "In Mahaprabhu's day the main channel of the Ganga still ran down the western corridor — the present Bhagirathi–Hugli, past Navadvipa, Katwa and Triveni; that is why all the holy places of the Ganga lie in the west, and the Bhagirathi is still called the 'Adi-Ganga'. Through the sixteenth century the river turns more and more eastward into the Padma. The channels near Gauda and the Sarasvati at Saptagram silt up, and trade gradually moves to new harbours. For the player: in Nimai's youth a full, navigable 'main' Ganga flowed past Navadvipa."
+  kind: natural
+  region: bengal
+  persons: []
+  places: ["#ganga", "#navadvipa", "#saptagrama", "#gauda"]
+  sources: ["Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 1 (через scholarship-facts № 112)", "Bhaduri, Social Formation in Medieval Bengal (2001), p. 215–216, 222"]
+  hagiography: []
+  lila_events: []
+  items: [mc-bengal-rivers, mc-ganga-flood, mc-river-trade]
+  period: P15
+  evidence: scholarship
+  disputed: {ru: "Сроки смещения русла и его причины (тектоника, наносы) обсуждаются; процесс шёл столетиями, а не в один год.", en: "The timing and causes of the shift (tectonics, silting) are debated; the process took centuries, not a single year."}
