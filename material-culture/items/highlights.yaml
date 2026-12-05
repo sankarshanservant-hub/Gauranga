@@ -1787,3 +1787,117 @@
         mc-watchmen]
   images: []
   game: {model: "—", where: ["navadvipa"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-chandi-poet-bows-to-chaitanya
+  kind: highlight
+  title: {ru: "Поэт богини Чанди начинает с поклона Чайтанье", en: "A poet of goddess Chandi opens with a bow to Chaitanya"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Мукундарам, «Чанди-мангал» (ок. 1590): среди вступительных славословий — поклон Чайтанье; поэт говорит о
+      преданности Его спутников и воодушевлении последователей как о недавнем, лично пережитом — по Das Gupta (1914,
+      с. 60), который видит в этом знак того, как глубоко учение Чайтаньи проникло в народ. Поэма написана по велению
+      богини во сне, ради распространения её почитания (там же, с. 61–64). Почитание Чанди в житиях —
+      mc-chandi-worship.
+    en: >-
+      Mukundaram, Chandi-mangala (c. 1590): among the opening invocations is a salutation to Chaitanya; the poet speaks of
+      the devotion of His companions and the fervour of His followers as something recent and personally known — after
+      Das Gupta (1914, p. 60), who sees in it a sign of how deeply Chaitanya's teaching had entered the people. The poem
+      was written at the goddess's bidding in a dream, to spread her worship (ibid., p. 61–64). Worship of Chandi in the
+      hagiographies — mc-chandi-worship.
+  text:
+    ru: >-
+      Около 1590 г. бедный брахман Мукундарам, бежавший от притеснений сборщиков подати, увидел во сне богиню Чанди, и
+      она велела ему сложить поэму в её честь. Поэма разошлась по всей Бенгалии, её пели сказители при дворах
+      землевладельцев. Но, прежде чем начать хвалу своей богине, поэт склонился перед Шри Чайтаньей — и о Его спутниках
+      и о киртанах Его последователей говорил как о том, что видел сам. Через полвека после ухода Махапрабху даже
+      певцы другого культа не могли начать песнь, не вспомнив Его имени.
+    en: >-
+      Around 1590 Mukundaram, a poor brahmin fleeing the exactions of revenue collectors, saw the goddess Chandi in a
+      dream, and she bade him compose a poem in her honour. The poem spread across Bengal and was sung by bards at the
+      courts of landholders. Yet before beginning the praise of his goddess, the poet bowed to Shri Chaitanya — and spoke
+      of His companions and of His followers' kirtans as something he had seen himself. Half a century after
+      Mahaprabhu's departure, even singers of another cult could not begin a song without remembering His name.
+  hagiography: []
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 60–64"]
+  see: [mc-chandi-worship, mc-sacred-books, mc-house-kirtan, mc-dreams, mc-peasant-revenue]
+  images: []
+  game: {model: "—", where: ["navadvipa"], notes: "сводная карточка «знаете ли вы»"}
+  todo: "Привести текст поклона Чайтанье по изданию Мукундарама 1868 (наш перевод с бенгальского)."
+
+- id: mc-hl-harmad-armada
+  kind: highlight
+  title: {ru: "«Хармад»: как бенгальцы назвали португальских пиратов", en: "'Harmad': what Bengalis called the Portuguese pirates"}
+  rubric: travel
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Мукундарам, «Чанди-мангал» (ок. 1590), по Das Gupta (1914, с. 188): купеческие суда на пути на Цейлон минуют
+      «Фиринги-дешу» (страну франков), и гребцы гребут без отдыха изо всех сил, боясь «Хармада»; Das Gupta выводит
+      слово из исп./порт. *armada* и связывает с португальскими пиратами (со ссылкой на Хантера). Моряки — *бангалы*
+      из Читтагонга, их говор с «х» вместо «с» поэт передаёт с насмешкой (с. 188–189). Португальцы у берегов Бенгалии
+      ещё при жизни Махапрабху — Барбоза (ок. 1514) и Пиреш, см. mc-foreign-merchants.
+    en: >-
+      Mukundaram, Chandi-mangala (c. 1590), after Das Gupta (1914, p. 188): merchant ships bound for Ceylon pass
+      'Firinghi-desha' (the land of the Franks), and the oarsmen row without rest with all their might for fear of the
+      'Harmad'; Das Gupta derives the word from Spanish/Portuguese *armada* and links it with the Portuguese pirates
+      (citing Hunter). The sailors are *Bangals* from Chittagong, whose 'h' for 's' the poet mimics (p. 188–189). The
+      Portuguese were already off the Bengal coast in Mahaprabhu's lifetime — Barbosa (c. 1514) and Pires, see
+      mc-foreign-merchants.
+  text:
+    ru: >-
+      При жизни Махапрабху у берегов Бенгалии впервые появились «фиринги» — португальцы. Сначала они приходили
+      торговать, но скоро их корабли стали грабить побережье, и к концу века бенгальцы называли морских разбойников
+      словом «хармад» — переделанной на свой лад португальской «армадой». В поэме Мукундарама купеческие гребцы,
+      проходя мимо «страны фиринги», налегают на вёсла без передышки. Гребли на таких судах моряки-«бангалы» из
+      Читтагонга, и поэт весело передразнивает их восточный говор, где «с» звучит как «х».
+    en: >-
+      In Mahaprabhu's lifetime the 'Firinghis' — the Portuguese — first appeared off the coast of Bengal. At first they
+      came to trade, but soon their ships began to plunder the coast, and by the end of the century Bengalis called sea
+      robbers 'harmad' — the Portuguese 'armada' bent to their own tongue. In Mukundaram's poem the merchant oarsmen,
+      passing the 'land of the Firinghis', pull at the oars without a pause. Such ships were rowed by 'Bangal' sailors
+      from Chittagong, and the poet merrily mimics their eastern speech, with 'h' for 's'.
+  hagiography: []
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 188–189"]
+  see: [mc-foreign-merchants, mc-sea-trade-malacca, mc-bengal-neighbours, mc-languages, mc-boat-types]
+  images: []
+  game: {model: "—", where: ["ganga-ghat"], notes: "сводная карточка «знаете ли вы»"}
+  todo: "Сверить «Хармад» по изданию Мукундарама 1868 и Hobson-Jobson (s.v. ARMADA/HARMAD)."
+
+- id: mc-hl-bent-bamboo-roof
+  kind: highlight
+  title: {ru: "Крыша, которая держится на упругости бамбука", en: "A roof held up by the spring of bamboo"}
+  rubric: home
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Устройство крыши бенгальской хижины — Fergusson (XIX в.), по Das Gupta (1914, с. 165–166): две плоские
+      прямоугольные бамбуковые рамы при установке выгибают, и упругость бамбука держит все крепления в натяжении —
+      «единственный известный мне пример упругости в строительстве». Изогнутые карнизы и кровли кирпичных зданий
+      Гауды XVI в. (Сона-масджид при Хусейн-шахе и Нусрат-шахе) восходят к бамбуковым хижинам и перешли в зодчество
+      Моголов и Раджпутаны — Havell, по Das Gupta (с. 166–167). Хижина-чала в житиях — mc-chala-hut.
+    en: >-
+      The Bengali hut roof — Fergusson (19th c.), after Das Gupta (1914, p. 165–166): two flat rectangular bamboo frames
+      are bent as they are fitted, and the bamboo's spring keeps every fastening in tension — 'the only instance I know
+      of elasticity being employed in building'. The curved cornices and roofs of the brick buildings of 16th-c. Gauda
+      (the Sona Masjid under Husain Shah and Nusrat Shah) derive from the bamboo hut and passed into Mughal and Rajput
+      architecture — Havell, after Das Gupta (p. 166–167). The chala hut in the hagiographies — mc-chala-hut.
+  text:
+    ru: >-
+      Бенгальская хижина-чала держит крышу хитростью: на земле вяжут две плоские бамбуковые рамы, а поднимая их на стены,
+      выгибают дугой. Бамбук стремится распрямиться, и все узлы из лыка и верёвок оказываются туго натянуты — лёгкая
+      кровля из соломы становится на редкость прочной и выдерживает ливни и ветер. Этот изгиб так полюбился, что его
+      повторили в кирпиче: у мечетей и ворот Гауды при Хусейн-шахе карнизы выгнуты, как край соломенной крыши, а позже
+      та же «бенгальская» кровля появилась во дворцах Великих Моголов.
+    en: >-
+      The Bengali chala hut holds its roof by a clever trick: two flat bamboo frames are tied on the ground and bent into
+      an arch as they are lifted onto the walls. The bamboo strains to straighten, so every knot of bast and rope is
+      pulled taut — and a light thatch becomes remarkably strong, standing up to downpours and wind. The curve was so
+      loved that it was repeated in brick: on the mosques and gates of Gauda under Husain Shah the cornices bend like
+      the edge of a thatched roof, and later the same 'Bengal' roof appeared in the palaces of the Great Mughals.
+  hagiography: []
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 165–167"]
+  see: [mc-chala-hut, mc-bamboo, mc-gauda-citadel]
+  images: []
+  game: {model: "—", where: ["mishra-house/courtyard"], notes: "сводная карточка «знаете ли вы»; анимация сборки крыши"}
