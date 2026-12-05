@@ -472,17 +472,17 @@
   era_evidence: hagiography
   evidence_note:
     ru: >-
-      ЧБ Ади 2.64 (*ман̇гала-чан̣д̣ӣра гӣте каре джа̄гаран̣е*), Антья 4.413; ЧБ Ади 12.187; ЧБ Мадхья 13.165–171 (Джагай
-      и Мадхай); разбойники и Чанди — ЧБ Антья 5.538–568, 663; Чанди-мандапа во дворе Мукунды Санджая — ЧБ Ади 10.40,
-      12.91, 15.7, Мадхья 1.126. Поэма Мукундарамы «Чанди-мангал» — конец XVI в. (позже Господа); почитание без образа,
-      перед чашей с водой Ганги, и обеты женщин о детях — Ward 1863 (поздн.).
-      См. также mc-chandi-mandapa.
+      ЧБ Ади 2.64 (*ман̇гала-чан̣д̣ӣра гӣте каре джа̄гаран̣е*), Антья 4.413; ЧБ Ади 12.187; ЧБ Мадхья 13.165–171
+      (Джагай и Мадхай); разбойники и Чанди — ЧБ Антья 5.538–568, 663; Чанди-мандапа во дворе Мукунды Санджая — ЧБ Ади
+      10.40, 12.91, 15.7, Мадхья 1.126. Поэма Мукундарамы «Чанди-мангал» — конец XVI в. (позже Господа); почитание без
+      образа, перед чашей с водой Ганги, и обеты женщин о детях — Ward 1863 (поздн.). См. также mc-chandi-mandapa.
+      Дургоцсава по дням у Рагхунанданы — см. `mc-st-durgotsava`.
     en: >-
       CB Adi 2.64 (mangala-chandira gite kare jagarane), Antya 4.413; CB Adi 12.187; CB Madhya 13.165–171 (Jagai and
-      Madhai); robbers and Chandi — CB Antya 5.538–568, 663; the Chandi-mandapa in Mukunda Sanjaya's courtyard — CB Adi
-      10.40, 12.91, 15.7, Madhya 1.126. Mukundarama's poem "Chandi-mangal" dates to the late 16th c. (after the Lord);
-      worship without an image, before a cup of Ganga water, and women's vows for their children — Ward 1863 (later).
-      See also mc-chandi-mandapa.
+      Madhai); robbers and Chandi — CB Antya 5.538–568, 663; the Chandi-mandapa in Mukunda Sanjaya's courtyard — CB
+      Adi 10.40, 12.91, 15.7, Madhya 1.126. Mukundarama's poem "Chandi-mangal" dates to the late 16th c. (after the
+      Lord); worship without an image, before a cup of Ganga water, and women's vows for their children — Ward 1863
+      (later). See also mc-chandi-mandapa. Raghunandana's day-by-day Durgotsava — see `mc-st-durgotsava`.
   text:
     ru: >-
       Вриндаван Дас говорит, что до Махапрабху вся «религия» Навадвипы сводилась к ночным бдениям с песнями о
@@ -502,7 +502,8 @@
                 "ЧБ Ади 10.40", "ЧБ Ади 12.91", "ЧБ Ади 15.7", "ЧБ Мадхья 1.126"]
   sources: ["Ward 1863, p. 87 (Чанди почитают перед металлической чашей с водой Ганги; обеты женщин о выздоровлении детей; поэма Кавиканканы «Чанди»)",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 60–64",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 3, 77; перевод — primary/chandimangal/07-intro.md"]
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 3, 77; перевод — primary/chandimangal/07-intro.md",
+            "Smṛititattva, Calcutta 1895, vol. I, Tithi-tattva, pp. 60–104 — ОД"]
   images: []
   game: {model: "Чанди-мандапа: открытый навес на столбах с глиняным помостом во дворе богатого дома",
          where: ["navadvipa/mukunda-sanjaya-house"], notes: "школа Нимая проходит в Чанди-мандапе"}
@@ -514,14 +515,18 @@
   evidence_note:
     ru: >-
       Жития: ЧБ Ади 2.65 (*дамбха кари’ виш̣ахари пӯдже*), Антья 4.414, Ади 12.187. Свидетельство эпохи — поэмы о
-      Манасе (Sen HBLL 1911, p. 252–253, 278: «Манаса-мангал» Виджаи Гупты — 1484 по Сену, по другим — 1494). Формы почитания (ветви
-      молочая, кувшин с глиняными змеями, месяц шравана) — Ward 1863, p. 108–110 (ок. 1810); песня певца Манасы, отца
-      Чандравати, XVI в. — см. pd-texts.md (Sen BR 1920).
+      Манасе (Sen HBLL 1911, p. 252–253, 278: «Манаса-мангал» Виджаи Гупты — 1484 по Сену, по другим — 1494). Формы
+      почитания (ветви молочая, кувшин с глиняными змеями, месяц шравана) — Ward 1863, p. 108–110 (ок. 1810); песня
+      певца Манасы, отца Чандравати, XVI в. — см. pd-texts.md (Sen BR 1920). Рагхунандана (Титхи-таттва, по
+      «Деви-пуране»): Манасу чтят во дворе на ветке снухи (*сидж*), змеям — молоко и гхи; облик — на лебеде, в
+      красном.
     en: >-
       Hagiography: CB Adi 2.65 (damba kari' vishahari puje), Antya 4.414, Adi 12.187. Evidence of the epoch — the
-      Manasa poems (Sen HBLL 1911, p. 252–253, 278: Vijaya Gupta's "Manasa-mangal" — 1484 per Sen, 1494 per others). Forms of worship
-      (euphorbia branches, a pot with clay snakes, the month of Shravana) — Ward 1863, p. 108–110 (c. 1810); a Manasa
-      singer, father of Chandravati, 16th c. — see pd-texts.md (Sen BR 1920).
+      Manasa poems (Sen HBLL 1911, p. 252–253, 278: Vijaya Gupta's "Manasa-mangal" — 1484 per Sen, 1494 per others).
+      Forms of worship (euphorbia branches, a pot with clay snakes, the month of Shravana) — Ward 1863, p. 108–110 (c.
+      1810); a Manasa singer, father of Chandravati, 16th c. — see pd-texts.md (Sen BR 1920). Raghunandana
+      (Tithi-tattva, after the Devi Purana): Manasa worshipped in the courtyard on a snuhi branch; milk and ghee for
+      the snakes; she rides a swan, dressed in red.
   text:
     ru: >-
       В краю рек и болот, где кобра — частый гость, почитали Вишахари («Уносящую яд»), иначе Манасу, чтобы она
@@ -537,7 +542,9 @@
       Mahaprabhu's birth poems about Manasa were being composed in Bengal. Vrindavana Dasa notes with sorrow that Vishahari was
       worshipped "with great pomp" while the name of Hari was hardly spoken.
   hagiography: ["ЧБ Ади 2.65", "ЧБ Антья 4.414", "ЧБ Ади 12.187"]
-  sources: ["Ward 1863, p. 108–110", "Sen HBLL 1911, p. 252–253 (ЧБ о гордости почитателей Манасы; змеи в низовьях Ганги), p. 278 (дата Виджаи Гупты)"]
+  sources: ["Ward 1863, p. 108–110",
+            "Sen HBLL 1911, p. 252–253 (ЧБ о гордости почитателей Манасы; змеи в низовьях Ганги), p. 278 (дата Виджаи Гупты)",
+            "Smṛititattva, Calcutta 1895, vol. I, Tithi-tattva, c. pp. 22–23 — ОД"]
   images: []
   game: {model: "глиняный кувшин-гхата с вылепленными змеями, ветка молочая у порога соседского дома",
          where: ["navadvipa/lane"]}
@@ -816,13 +823,15 @@
       Хиранья готовят для Вишну в экадаши, сами постясь — ЧБ Ади 6.21–29, ЧЧ Ади 14.39, 10.71; ночное бдение с именами
       Говинды — ЧБ Ади 16.261; Хари-васара — ЧБ Мадхья 8.138; «чистый» и «смешанный» экадаши — ЧЧ Мадхья 24.337. ХБВ
       12.30–31: пост для всех, вкл. женщин, от 8 до 80 лет; 12.40: не нарушают поста вода, плоды, корни, молоко, гхи;
-      13.3–5: хавишья на дашами — см. mc-hbv-fast-foods.
+      13.3–5: хавишья на дашами — см. mc-hbv-fast-foods. Смартский счёт экадаши (по восходу, а не по арунодае) и кому
+      поститься — `mc-st-smarta-ekadashi`.
     en: >-
       Nimai asks Shachi not to eat grain on Ekadashi — CC Adi 15.9–10; Lochana, Adi-khanda pt. 8 v. 618; Jagadisha and
       Hiranya cook for Vishnu on Ekadashi while fasting themselves — CB Adi 6.21–29, CC Adi 14.39, 10.71; a night
       vigil with the names of Govinda — CB Adi 16.261; Hari-vasara — CB Madhya 8.138; "pure" and "mixed" Ekadashi — CC
       Madhya 24.337. HBV 12.30–31: the fast for all, women included, from 8 to 80; 12.40: water, fruit, roots, milk,
-      ghee do not break it; 13.3–5: havishya on dashami — see mc-hbv-fast-foods.
+      ghee do not break it; 13.3–5: havishya on dashami — see mc-hbv-fast-foods. The smarta reckoning of ekadashi (by
+      sunrise, not arunodaya) and who must fast — `mc-st-smarta-ekadashi`.
   text:
     ru: >-
       Дважды в месяц, на одиннадцатый день после новолуния и полнолуния, вайшнавы постятся: не едят риса, дала и
@@ -839,7 +848,8 @@
       on Shachi fasted strictly.
   hagiography: ["ЧЧ Ади 15.9–10", "Лочан, Ади-кханда, ч. 8, ст. 618", "ЧБ Ади 6.21–29", "ЧЧ Ади 14.39", "ЧЧ Ади 10.71",
                 "ЧБ Ади 16.261", "ЧБ Мадхья 8.138", "ЧЧ Мадхья 24.337"]
-  sources: ["Хари-бхакти-виласа 12.30–41, 13.3–5 (изд. 1891, ОД)"]
+  sources: ["Хари-бхакти-виласа 12.30–41, 13.3–5 (изд. 1891, ОД)",
+            "Smṛititattva, Calcutta 1895, vol. II, Ekādaśī-tattva — ОД"]
   images: []
   game: {model: "календарный значок: луна + пустой лист; в доме — бхога для Вишну без вкушения",
          where: ["mishra-house/kitchen", "navadvipa/jagadisha-house"],
@@ -1091,7 +1101,9 @@
       сжигают на костре из сучьев и опускают в реку — он видел это каждую ночь два месяца; Фитч (1586, Бенарас) —
       умирающего, если не полегчало, несут к реке. Raychaudhuri (1953) приводит свидетельство Федеричи как
       общебенгальский обычай кон. XVI в. Мукундарам (ок. 1590, по Das Gupta 1914, с. 157): брахманы-аградани берут
-      корову, которую умирающий отдаёт ради переправы через Вайтарани, и дар кунжута с золотом.
+      корову, которую умирающий отдаёт ради переправы через Вайтарани, и дар кунжута с золотом. Рагхунандана
+      (Шуддхи-таттва): «Ганга-кшетра» — 2 кроша (`krosha`) от воды; кости опускают в Гангу. См.
+      `mc-st-after-cremation`.
     en: >-
       The hagiographies describe Jagannatha Mishra's passing briefly, without ritual detail (CB Adi 8.109–121; cf. CB
       Adi 1.105); Anupama "left the world on the bank of the Ganga" — CC Antya 1.37. The order of rites follows Ward
@@ -1101,7 +1113,8 @@
       Fitch (1586, Benares) — the dying man, if no better, is carried to the river. Raychaudhuri (1953) cites
       Federici's account as a general Bengal custom of the late 16th c. Mukundaram (c. 1590, after Das Gupta 1914, p.
       157): Agradani brahmins take the cow a dying man gives for crossing the Vaitarani, and the gift of sesame with
-      gold.
+      gold. Raghunandana (Shuddhi-tattva): the Ganga-kshetra extends 2 krosha from the water; bones are given to the
+      Ganga. See `mc-st-after-cremation`.
   text:
     ru: >-
       Умирать хотели у Ганги: тяжелобольного переносили на берег, а в последний миг погружали по пояс в воду и
@@ -1126,7 +1139,8 @@
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 411–412",
             "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 106–107",
             "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 216–217",
-            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 106, 157"]
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 106, 157",
+            "Śuddhitattvam, Calcutta 1908 (пер. Х. Шастри), с. 283–290, 317–320 — ОД"]
   images: []
   game: {model: "место сожжения на берегу (шмашана): поленница, глиняный горшок для воды, факел",
          where: ["ganga-ghat"], notes: "показывать сдержанно; эпизод — уход Джаганнатхи Мишры"}

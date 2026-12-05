@@ -802,18 +802,20 @@
       ХБВ 12.30–32 (пост для всех варн, ашрамов и женщин, от 8 до 80 лет, в обе половины месяца; царь Рукмангада
       объявлял барабаном); 12.40 (не нарушают поста: вода, корни, плоды, молоко, гхи, лекарство); 12.41 (в Шаяни,
       Паршва-париварттини и Прабодхини посвящённому — ни плодов, ни кореньев); 13.3–4 (дашами: одна трапеза хавишьи —
-      непропаренный рис, мунг, ячмень, кунжут, нивара, хеленча, каменная/морская соль, коровьи гхи и простокваша, манго,
-      джекфрут, банан, амалаки, сахар кроме гура; не жарить в масле); 13.4–5 (нельзя: есть из кансы, масур, мёд, нут,
-      кодрава, второй раз есть, азартные игры); 13 (бдение с пением, парана на двадаши, не в «хари-васару»). Изд. 1891.
-      Экадаши в житиях — mc-ekadashi.
+      непропаренный рис, мунг, ячмень, кунжут, нивара, хеленча, каменная/морская соль, коровьи гхи и простокваша,
+      манго, джекфрут, банан, амалаки, сахар кроме гура; не жарить в масле); 13.4–5 (нельзя: есть из кансы, масур,
+      мёд, нут, кодрава, второй раз есть, азартные игры); 13 (бдение с пением, парана на двадаши, не в «хари-васару»).
+      Изд. 1891. Экадаши в житиях — mc-ekadashi. Список хавишьи у Рагхунанданы (Экадаши-таттва) по сути тот же, что в
+      ХБВ 13. См. `mc-st-smarta-ekadashi`.
     en: >-
-      HBV 12.30–32 (the fast for all varnas, ashramas and women, from 8 to 80, in both fortnights; King Rukmangada had it
-      proclaimed by drum); 12.40 (not breaking the fast: water, roots, fruit, milk, ghee, medicine); 12.41 (on Shayani,
-      Parshva-parivartini and Prabodhini the initiate takes not even fruit or roots); 13.3–4 (dashami: one meal of
-      havishya — unparboiled rice, mung, barley, sesame, nivara, helencha, rock/sea salt, cow's ghee and curd, mango,
-      jackfruit, banana, amalaki, sugar but not gur; no frying in oil); 13.4–5 (not: eating from kansa, masur, honey,
-      chickpea, kodrava, a second meal, gambling); 13 (vigil with singing, parana on dvadashi, not in "hari-vasara").
-      1891 ed.
+      HBV 12.30–32 (the fast for all varnas, ashramas and women, from 8 to 80, in both fortnights; King Rukmangada had
+      it proclaimed by drum); 12.40 (not breaking the fast: water, roots, fruit, milk, ghee, medicine); 12.41 (on
+      Shayani, Parshva-parivartini and Prabodhini the initiate takes not even fruit or roots); 13.3–4 (dashami: one
+      meal of havishya — unparboiled rice, mung, barley, sesame, nivara, helencha, rock/sea salt, cow's ghee and curd,
+      mango, jackfruit, banana, amalaki, sugar but not gur; no frying in oil); 13.4–5 (not: eating from kansa, masur,
+      honey, chickpea, kodrava, a second meal, gambling); 13 (vigil with singing, parana on dvadashi, not in
+      "hari-vasara"). 1891 ed. Raghunandana's havishya list (Ekadashi-tattva) is essentially that of HBV 13. See
+      `mc-st-smarta-ekadashi`.
   text:
     ru: >-
       Накануне экадаши едят один раз и просто — хавишью: белый непропаренный рис, мунг-дал, немного зелени вроде
@@ -830,7 +832,8 @@
       and old, from eight to eighty. The night is spent awake with singing, music and the reading of Puranas before the
       Lord, and the fast is broken on the morning of the twelfth day at the proper hour.
   hagiography: ["ЧБ Ади 6", "ЧЧ Ади 15.9"]
-  sources: ["Хари-бхакти-виласа 12.30–41, 13.3–5 (изд. 1891, санскр. с бенг. пер., ОД)"]
+  sources: ["Хари-бхакти-виласа 12.30–41, 13.3–5 (изд. 1891, санскр. с бенг. пер., ОД)",
+            "Smṛititattva, Calcutta 1895, vol. II, Ekādaśī-tattva — ОД"]
   images: []
   game: {model: "глиняный горшок хавишьи на одном очаге; на экадаши — блюдо фруктов (банан, манго, амалаки) и молоко",
          where: ["mishra-house/kitchen"], notes: "календарь: дашами → экадаши (без зерна) → двадаши-парана"}
@@ -842,16 +845,20 @@
   evidence_note:
     ru: >-
       ХБВ 14.100–102 (Чайтра шукла-двадаши: особая бхога, почитание вайшнавов, «великое арати», благовонные порошки;
-      качели на высоком помосте снаружи, чтобы видели все; каждую стражу — пуджа и качание, день и ночь с пением; комм.
-      Санатаны — флаги, вымпелы, тораны, качели на крепких шёлковых тканях между двух столбов; иные качают месяц);
-      14.103–104 (в Пури — в полнолуние Пхалгуны; по примеру Джаганнатхи справлять Дола-, Чандана-, Снана-, Ратха-ятру в
-      те же дни). Явление Махапрабху — Пхалгуна-пурнима, Дол-пурнима (ЧЧ Ади 13.89–95).
+      качели на высоком помосте снаружи, чтобы видели все; каждую стражу — пуджа и качание, день и ночь с пением;
+      комм. Санатаны — флаги, вымпелы, тораны, качели на крепких шёлковых тканях между двух столбов; иные качают
+      месяц); 14.103–104 (в Пури — в полнолуние Пхалгуны; по примеру Джаганнатхи справлять Дола-, Чандана-, Снана-,
+      Ратха-ятру в те же дни). Явление Махапрабху — Пхалгуна-пурнима, Дол-пурнима (ЧЧ Ади 13.89–95). Смарт
+      Рагхунандана тоже предписывает в полнолуние пхалгуна видеть Говинду на качелях (Брахма- и Сканда-пурана) — здесь
+      смарты и вайшнавы совпадают.
     en: >-
-      HBV 14.100–102 (Chaitra shukla-dvadashi: special bhoga, honouring Vaishnavas, the "great arati", fragrant powders;
-      a swing on a high platform outside so all can see; every watch — puja and swinging, day and night with singing;
-      Sanatana's comm. — flags, pennants, toranas, the swing hung on strong silk cloths between two posts; some swing
-      Him a month); 14.103–104 (at Puri — on the Phalguna full moon; following Jagannatha, keep Dola, Chandana, Snana
-      and Ratha yatras on the same days). Mahaprabhu appeared on Phalguna purnima, Dol purnima (CC Adi 13.89–95).
+      HBV 14.100–102 (Chaitra shukla-dvadashi: special bhoga, honouring Vaishnavas, the "great arati", fragrant
+      powders; a swing on a high platform outside so all can see; every watch — puja and swinging, day and night with
+      singing; Sanatana's comm. — flags, pennants, toranas, the swing hung on strong silk cloths between two posts;
+      some swing Him a month); 14.103–104 (at Puri — on the Phalguna full moon; following Jagannatha, keep Dola,
+      Chandana, Snana and Ratha yatras on the same days). Mahaprabhu appeared on Phalguna purnima, Dol purnima (CC Adi
+      13.89–95). The smarta Raghunandana likewise prescribes seeing Govinda on the swing on the Phalguna full moon —
+      here smartas and Vaishnavas agree.
   text:
     ru: >-
       Весной Господа выносят из храма и сажают на качели. Под открытым небом ставят высокий помост, чтобы всем было
@@ -868,7 +875,8 @@
       repeated, all day and all night; in the morning the Lord is brought back to the temple with songs. At Puri Dola
       falls on the Phalguna full moon — the very day Mahaprabhu was born in Navadvipa.
   hagiography: ["ЧЧ Ади 13.89–95"]
-  sources: ["Хари-бхакти-виласа 14.100–104 с комм. «Диг-даршини» (изд. 1891, ОД)"]
+  sources: ["Хари-бхакти-виласа 14.100–104 с комм. «Диг-даршини» (изд. 1891, ОД)",
+            "Smṛititattva, Calcutta 1895, vol. I, Tithi-tattva, c. pp. 139–140 — ОД"]
   images: []
   game: {model: "дола-мандапа: помост ~1,5 м, два резных столба, сиденье-качели на шёлковых полотнищах, флажки, торана из
          листьев манго", where: ["navadvipa", "puri/jagannatha-temple"], notes: "событие Пхалгуна-пурнимы"}

@@ -121,7 +121,8 @@
       предписывает для «родильной комнаты» Джанмаштами — см. mc-hbv-janmashtami-sutika. Изд. 1868, с. 132
       (06-rites.md): подтверждено по тексту поэмы — сеть, тростник и сандалия у входа, огонь соломой из кровли, Шаштхи
       с коровьим черепом у двери, отвар три дня, Шаштхи на 6-й и 31-й день, *ат-калаи* на 8-й; подробнее —
-      mc-cm-birth-days.
+      mc-cm-birth-days. Рагхунандана (Шуддхи-таттва, ШТ 1908, с. 78–91): мать нечиста 10 ночей; бдение шестой ночи с
+      почитанием богинь-хранительниц новорождённого. См. `mc-st-birth-impurity`.
     en: >-
       The fact itself — CB Adi 4.18 (the time to 'leave the mother's room for the first time' after a month) and CC
       Adi 13.118 (first outing and bath after childbirth). The arrangement (a separate hut, fire at the door, iron,
@@ -132,7 +133,9 @@
       prescribes the same guards (pestle at the door, fire, lamp, sword, mustard, Shashthi image) for the Janmashtami
       'birth room'. 1868 ed., p. 132 (06-rites.md): confirmed from the poem's text — net, cane and sandal at the door,
       fire lit with thatch straw, Shashthi with a cow's skull at the door, a decoction for three days, Shashthi on the
-      6th and 31st day, *at-kalai* on the 8th; see mc-cm-birth-days.
+      6th and 31st day, *at-kalai* on the 8th; see mc-cm-birth-days. Raghunandana (Shuddhi-tattva, 1908 ed., pp.
+      78–91): the mother is impure for 10 nights; a sixth-night vigil for the goddesses guarding the newborn. See
+      `mc-st-birth-impurity`.
   text:
     ru: >-
       Роды проходили в особой комнате или наскоро поставленной хижине (сутика-гхар, атур-гхар). Мать с младенцем жила
@@ -151,7 +154,8 @@
             "Day 1874, с. 29 (родильная — в хижине с дхенки)",
             "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 213",
             "Хари-бхакти-виласа 15.416–431 (изд. 1891, ОД)",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 132; перевод — primary/chandimangal/06-rites.md"]
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 132; перевод — primary/chandimangal/06-rites.md",
+            "Śuddhitattvam, Calcutta 1908 (пер. Х. Шастри), с. 78–91 — ОД"]
   images: []
   game: {model: "маленькая хижина-чала у дерева ним, у входа — горшок с тлеющим огнём, на двери — железный серп/нож?",
          where: ["mishra-house/sutika-ghar"], notes: "обереги показывать как народный обычай, не как веру Мишры"}
@@ -377,8 +381,11 @@
   rubric: rites
   era_evidence: hagiography
   evidence_note:
-    ru: "ЧБ Ади 4.17–22 (через месяц); ЧЧ Ади 13.118."
-    en: "CB Adi 4.17–22 (after a month); CC Adi 13.118."
+    ru: >-
+      ЧБ Ади 4.17–22 (через месяц); ЧЧ Ади 13.118. Рагхунандана (Санскара-таттва): первый вынос к солнцу — 4-й месяц.
+    en: >-
+      CB Adi 4.17–22 (after a month); CC Adi 13.118. Raghunandana (Samskara-tattva): the first outing to see the sun
+      in the 4th month.
   text:
     ru: >-
       Через месяц после рождения пришло время малышу впервые покинуть комнату матери. Шачи в окружении женщин с пением
@@ -391,7 +398,7 @@
       protector of children, and returned home, where Shachi gave the women khai, bananas, oil, sindur, areca and pan.
       On that day Sita Thakurani presented mother and son with clothes and ornaments.
   hagiography: ["ЧБ Ади 4.17–22", "ЧЧ Ади 13.118"]
-  sources: []
+  sources: ["Smṛititattva, Calcutta 1895, vol. I, Saṁskāra-tattva, c. p. 910 — ОД"]
   images: []
   game: {model: "шествие женщин к гхату: Шачи с младенцем, музыканты, подносы", where: ["ganga-ghat"]}
 
@@ -431,11 +438,13 @@
   era_evidence: hagiography
   evidence_note:
     ru: >-
-      ЧБ Ади 4.41–52 (вскоре после первого выхода); ЧЧ Ади 14.18–20 (после того, как увидели знаки на стопах);
-      Лочан, Ади-кханда, ч. 2, ст. 103 (в день аннапрашаны). Жития расходятся в сроке.
+      ЧБ Ади 4.41–52 (вскоре после первого выхода); ЧЧ Ади 14.18–20 (после того, как увидели знаки на стопах); Лочан,
+      Ади-кханда, ч. 2, ст. 103 (в день аннапрашаны). Жития расходятся в сроке. Рагхунандана (Санскара-таттва, по
+      Яджнавалкье): имя — на 11-й день, по окончании родильной нечистоты.
     en: >-
       CB Adi 4.41–52 (soon after the first outing); CC Adi 14.18–20 (after the marks on the feet were seen); Lochana,
-      Adi-khanda pt. 2 v. 103 (on the day of annaprashana). The hagiographies differ on the timing.
+      Adi-khanda pt. 2 v. 103 (on the day of annaprashana). The hagiographies differ on the timing. Raghunandana
+      (Samskara-tattva, after Yajnavalkya): the name is given on the 11th day, when birth impurity ends.
   text:
     ru: >-
       На наречение собрались пандиты во главе с Ниламбарой Чакраварти, родственники и нарядные женщины с кумкумой.
@@ -450,7 +459,7 @@
       Vedas, conches and bells sounded, everyone sang Hari's names. The hagiographies differ on when it took place:
       Vrindavana Dasa says soon after the first month, Lochana Dasa on the day of the first rice.
   hagiography: ["ЧБ Ади 4.41–52", "ЧЧ Ади 14.18–20", "Лочан, Ади-кханда, ч. 2, ст. 103–108"]
-  sources: []
+  sources: ["Smṛititattva, Calcutta 1895, vol. I, Saṁskāra-tattva, c. p. 910 — ОД"]
   images: []
   game: {model: "собрание во дворе: пандиты на циновках, женщины, раковины", where: ["mishra-house/courtyard"],
          notes: "эпизод 7 (праздник, имя)"}
@@ -484,8 +493,12 @@
   rubric: rites
   era_evidence: hagiography
   evidence_note:
-    ru: "Лочан, Ади-кханда, ч. 2, ст. 103–108 (через шесть месяцев; украшения младенца); упоминание — Лочан, Сутра-кханда (ст. с *аннапрашане*)."
-    en: "Lochana, Adi-khanda pt. 2 vv. 103–108 (after six months; the baby's ornaments); also mentioned in Lochana's Sutra-khanda."
+    ru: >-
+      Лочан, Ади-кханда, ч. 2, ст. 103–108 (через шесть месяцев; украшения младенца); упоминание — Лочан, Сутра-кханда
+      (ст. с *аннапрашане*). Рагхунандана (Санскара-таттва): аннапрашана — 6-й месяц.
+    en: >-
+      Lochana, Adi-khanda pt. 2 vv. 103–108 (after six months; the baby's ornaments); also mentioned in Lochana's
+      Sutra-khanda. Raghunandana (Samskara-tattva): annaprashana in the 6th month.
   text:
     ru: >-
       Около шести месяцев ребёнку впервые дают рис — это праздник для всей семьи. Лочан Дас рассказывает, что Мишра
@@ -499,7 +512,8 @@
       also performed. The first rice is, of course, the Lord's prasada.
   hagiography: ["Лочан, Ади-кханда, ч. 2, ст. 103–108"]
   sources: ["Bose 1881, с. 27–28 (в 6 месяцев; имя в тот же день; несколько зёрен в рот кладёт мужчина семьи; шёлк и золото)",
-            "Day 1874, с. 40–42 (праздничная трапеза на аннапрашану)"]
+            "Day 1874, с. 40–42 (праздничная трапеза на аннапрашану)",
+            "Smṛititattva, Calcutta 1895, vol. I, Saṁskāra-tattva, c. p. 910 — ОД"]
   images: []
   game: {model: "кансовое блюдо с горкой риса и пятью чашечками, младенец на коленях у дяди по матери? (проверить обычай)",
          where: ["mishra-house/courtyard"]}
@@ -715,14 +729,16 @@
       прадакш̣ин̣а*); Лочан, Ади-кханда, ч. 11, ст. 105–112, ч. 14, ст. 157; первая свадьба — ЧБ Ади 10. Исследования:
       сваха-гхатак, астролог по альманаху; невеста семь раз обходит жениха, встречает его рисом, дурвой и тканью,
       обмен гирляндами, отец кладёт руки дочери в руки жениха (Тарафдар 1965); девочку идеально выдать в 7 лет, позже
-      12 — позор; выкуп за невесту (канья-пан) (Raychaudhuri 1953).
+      12 — позор; выкуп за невесту (канья-пан) (Raychaudhuri 1953). Смартская норма — Удваха-таттва Рагхунанданы:
+      месяцы свадеб, сапинда/готра, формула канья-даны. См. `mc-st-wedding-months`, `mc-st-daughter-house`.
     en: >-
       CB Adi 15.168–189 (antahpata — a cloth screen between groom and bride, rendered 'blindfolded' in the
       translation; sapta pradakshina); Lochana, Adi-khanda pt. 11 vv. 105–112, pt. 14 v. 157; the first wedding — CB
       Adi 10. Studies: the ghatak matchmaker, the astrologer with the almanac; the bride circles the groom seven
       times, greets him with rice, durva and cloth, garlands are exchanged, the father places his daughter's hands in
       the groom's (Tarafdar 1965); ideally a girl was married at 7, past 12 was a disgrace; bride-price (kanya-pan)
-      (Raychaudhuri 1953).
+      (Raychaudhuri 1953). The smarta norm is Raghunandana's Udvaha-tattva: wedding months, sapinda/gotra, the
+      kanyadana formula. See `mc-st-wedding-months`, `mc-st-daughter-house`.
   text:
     ru: >-
       Мать невесты встретила жениха дурвой, рисом и лампадой с семью фитилями. Невесту в нарядах внесли на сиденье;
@@ -739,7 +755,8 @@
                 "ЧБ Ади 10 (свадьба с Лакшмиприей)"]
   sources: ["Tarafdar, Husain Shahi Bengal (1965), с. 324–325",
             "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 214–215",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 29–30, 76–78; перевод — primary/chandimangal/06-rites.md"]
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 29–30, 76–78; перевод — primary/chandimangal/06-rites.md",
+            "Smṛititattva, Calcutta 1895, vol. II, Udvāha-tattva, c. pp. 120–150 — ОД"]
   images: [{file: "material-culture/img/shankha-pola-bengali-bride-hands-photo.jpg", license: "CC-BY-SA 4.0", author: "AnkitaaDeb / Wikimedia Commons, CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Bride_wearing_Shankha_Pola_at_a_Bengali_Wedding.jpg", note: "; Wikimedia Commons."}]
   game: {model: "невеста на деревянной доске-пиди, которую несут родственники; полотнище; гирлянды",
          where: ["navadvipa/bride-house"]}

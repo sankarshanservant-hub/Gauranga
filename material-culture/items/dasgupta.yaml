@@ -143,7 +143,9 @@
       вместе лишь с 10 лет (с. 128). Жития возраста невест Господа прямо не называют; первая свадьба Нимая завершила
       Его «школьные игры» (ЧЧ Ади 15.4, 15.30; ЧБ Ади 10.52 сл.). Мукундарам и Фитч — через 50–60 лет после
       Махапрабху. Изд. 1868: купец велит выдать дочь замуж, «как минует ей шесть лет» (с. 121.2, 05-voyage.md); отец
-      Кхулланы торопится со свадьбой, пока дочь не «вошла в возраст» (с. 76.3, 06-rites.md).
+      Кхулланы торопится со свадьбой, пока дочь не «вошла в возраст» (с. 76.3, 06-rites.md). Рагхунандана
+      (Удваха-таттва) приводит Ангираса: лучшая невеста — 8 лет, затем 9, 10; позже 12 — вина отца. См.
+      `mc-st-wedding-months`.
     en: >-
       Mukundaram, Chandi-mangala (c. 1590), as retold by Das Gupta (1914, p. 178): the father of an unmarried
       twelve-year-old daughter is rebuked — lucky and favoured by the gods is he who marries his daughter in her ninth
@@ -153,7 +155,8 @@
       hagiographies do not state the age of the Lord's brides; Nimai's first marriage closed His 'school pastimes' (CC
       Adi 15.4, 15.30; CB Adi 10.52 ff.). Mukundaram and Fitch are 50–60 years after Mahaprabhu. 1868 ed.: the
       merchant orders a daughter to be married 'once she is past six' (p. 121.2, 05-voyage.md); Khullana's father
-      hurries the wedding before she 'comes of age' (p. 76.3, 06-rites.md).
+      hurries the wedding before she 'comes of age' (p. 76.3, 06-rites.md). Raghunandana (Udvaha-tattva) quotes
+      Angiras: a bride is best at 8, then 9, 10; past 12 the fault is the father's. See `mc-st-wedding-months`.
   text:
     ru: >-
       Дочь в Бенгалии старались выдать рано: счастливым и угодным богам считался отец, устроивший свадьбу дочери на
@@ -170,7 +173,8 @@
   hagiography: ["ЧЧ Ади 15.4", "ЧЧ Ади 15.30", "ЧБ Ади 10.52–76"]
   sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 128, 131, 178",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 121, 76; перевод — primary/chandimangal/05-voyage.md",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 76; перевод — primary/chandimangal/06-rites.md"]
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 76; перевод — primary/chandimangal/06-rites.md",
+            "Smṛititattva, Calcutta 1895, vol. II, Udvāha-tattva, c. pp. 120–130 — ОД"]
   images: []
   game: {model: "—", where: ["mishra-house/courtyard"], notes: "реплики соседок о засидевшейся дочери"}
   todo: "Возраст Лакшмиприи и Вишнуприи при свадьбе — проверить по ЧБ Ади 10, 15 и Лочану; обычай второго обряда (переезд к мужу) в XVI в."

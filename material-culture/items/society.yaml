@@ -816,7 +816,8 @@
       вв.): одним плугом обрабатывали ≈ 10–15 бигх; орудия — плуг и ярмо с волами, серп; бедняки занимали семенное
       зерно у богатых — Тарафдар 1965. Bhaduri (2001, с. 150–156): лестница сельских званий — от *прадхана* и
       *мандала* до батраков *кхетуа* и *нафара*; у Мукундарама пахарь-молочник *халик-гоп*, подать по числу плугов
-      (позже); заминдары давали в долг семена и орудия.
+      (позже); заминдары давали в долг семена и орудия. Обряд первой борозды и сева — `mc-st-ploughing-rite`; покаяние
+      за смерть коровы/вола в упряжке — `mc-st-cow-penance`.
     en: >-
       'The cow is your mother, the bull gives you grain, so he is your father' — CC Adi 17.153; the plough, Balarama's
       emblem, in the Lord's hands — CC Adi 10.73, 17.119. Khana's sayings to 'the ploughman's son' (when to sow, what
@@ -825,7 +826,8 @@
       plough and yoke with oxen, sickle; the poor borrowed seed grain from the rich — Tarafdar 1965. Bhaduri (2001, p.
       150–156): the village ladder runs from *pradhan* and *mandal* down to the labourers *khetua* and *nafar*; in
       Mukundaram the ploughman-milkman *halik-gop*, and tax by the number of ploughs (later); zamindars lent seed and
-      tools.
+      tools. The first-furrow and sowing rite — `mc-st-ploughing-rite`; penance for a cow dying in harness —
+      `mc-st-cow-penance`.
   text:
     ru: >-
       Большинство бенгальцев были крестьянами, и жизнь всей округи держалась на рисе и быках. Деревянный плуг с железным
@@ -842,7 +844,8 @@
   hagiography: ["ЧЧ Ади 17.153", "ЧЧ Ади 10.73", "ЧЧ Ади 17.119"]
   sources: ["Sen 1911, с. 19–20 (изречения Кханы)",
             "Tarafdar, Husain Shahi Bengal (1965), с. 136–138",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 150–156"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 150–156",
+            "Smṛititattva, Calcutta 1895, vol. I, Jyotiṣa-tattva, c. pp. 685–687; Prāyaścitta-tattva, c. pp. 527–529 — ОД"]
   images: []
   game: {model: "плуг: изогнутая рукоять-грядиль из цельного дерева 1,5–2 м, железный лемех-наконечник, ярмо на двух горбатых быков; серп с зубчатым лезвием; мотыга-кодал",
          where: ["navadvipa/fields"], notes: "о молотьбе и веянии — mc-kula, о толчее — mc-dhenki"}
@@ -1051,13 +1054,13 @@
       1.61–66); «почерк Рупы как жемчужные ожерелья» — Антья 1.96–98; Сарвабхаума пишет две шлоки на пальмовом листе и
       посылает Господу — Мадхья 6.250–251; письмо Рупы Санатане — Мадхья 19.32–35, 20.3. Дополняет mc-manuscript-ink.
       Эпоха: «Айн-и Акбари» (1590-е) — в Ориссе пишут на пальмовых листьях железным стилем, держа его в кулаке; перо и
-      чернила почти не употребляют.
+      чернила почти не употребляют. Правила писца у Рагхунанданы — `mc-st-scribe`.
     en: >-
       Rupa writes a verse on a palm leaf and tucks it into the thatched roof — CC Antya 1.80–81 (cf. Madhya 1.61–66);
       'Rupa's handwriting is like strings of pearls' — Antya 1.96–98; Sarvabhauma writes two shlokas on a palm leaf
       and sends it to the Lord — Madhya 6.250–251; Rupa's letter to Sanatana — Madhya 19.32–35, 20.3. Complements
       mc-manuscript-ink. Period: Ain-i Akbari (1590s) — in Orissa they write on palm leaves with an iron stylus held
-      in the fist; pen and ink are hardly used.
+      in the fist; pen and ink are hardly used. Raghunandana's rules for the scribe — `mc-st-scribe`.
   text:
     ru: >-
       Пальмовый лист служил не только для книг, но и для записок и писем. Буквы на нём процарапывали острым железным
@@ -1072,7 +1075,8 @@
       it, read it and was enraptured. Sarvabhauma sent the Lord two shlokas about Him on a palm leaf, and Rupa sent his
       brother in prison a letter from Ramakeli with news of the Lord's journey.
   hagiography: ["ЧЧ Антья 1.80–81", "ЧЧ Мадхья 1.61–66", "ЧЧ Антья 1.96–98", "ЧЧ Мадхья 6.250–251", "ЧЧ Мадхья 19.32–35", "ЧЧ Мадхья 20.3"]
-  sources: ["Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 126"]
+  sources: ["Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 126",
+            "Smṛititattva, Calcutta 1895, vol. I, Āhnika-tattva, c. pp. 347–348 — ОД"]
   images: [{file: "material-culture/img/odisha-1700s-palm-leaf-chandrabhanu-incised-cma.jpg", license: "CC0 1.0",
             author: "ориcсский мастер-писец, кон. XVIII в. (позднее, для облика)", url: "https://clevelandart.org/art/1979.21"}]
   game: {model: "узкий лист пальмиры 30–40 × 4–5 см с процарапанным текстом; железное стило", where: ["puri/siddha-bakula", "puri/haridasa-hut"],

@@ -536,9 +536,10 @@
       Факелы в ночном шествии к Кази: «каждый старался сделать факел побольше», сын готовит свой, хотя отец уже
       сделал; запасные факелы; «наполнили большие горшки маслом и взяли с собой»; хлопали в ладоши, держа факел и
       горшок — ЧБ Мадхья 23.125–139, 23.163–164, 23.224; ЧЧ Ади 17.134. Шриман Пандит держит факел во время ночного
-      киртана — ЧЧ Ади 10.37, ЧБ Антья 8.21, ЧБ Мадхья 18.11; Сварупа с преданными ищут Господа с факелами — ЧЧ
-      Антья 17.14; «огненный круг от вращения факела» (*алата-чакра*) — ЧЧ Мадхья 13.82, 20.391; факелы на свадьбе
-      — ЧБ Ади 15.144. Устройство факела (тряпьё на палке) — реконструкция. Шествие как событие — mc-kazi-nagar-kirtan.
+      киртана — ЧЧ Ади 10.37, ЧБ Антья 8.21, ЧБ Мадхья 18.11; Сварупа с преданными ищут Господа с факелами — ЧЧ Антья
+      17.14; «огненный круг от вращения факела» (*алата-чакра*) — ЧЧ Мадхья 13.82, 20.391; факелы на свадьбе — ЧБ Ади
+      15.144. Устройство факела (тряпьё на палке) — реконструкция. Шествие как событие — mc-kazi-nagar-kirtan. Факелы
+      для предков в новолуние картика — `mc-st-torches-ancestors`.
     en: >-
       Torches in the night procession to the Kazi: 'each tried to make the biggest torch', a son makes his own though
       his father has already made one; spare torches; 'they filled big pots with oil and took them along'; they
@@ -546,7 +547,8 @@
       holds the torch during night kirtan — CC Adi 10.37, CB Antya 8.21, CB Madhya 18.11; Svarupa and the devotees
       search for the Lord with torches — CC Antya 17.14; 'the circle of fire from a whirled torch' (*alata-chakra*) —
       CC Madhya 13.82, 20.391; torches at the wedding — CB Adi 15.144. The torch's construction (rags on a stick) —
-      reconstruction. The procession as an event — mc-kazi-nagar-kirtan.
+      reconstruction. The procession as an event — mc-kazi-nagar-kirtan. Torches for the ancestors on the Karttika new
+      moon — `mc-st-torches-ancestors`.
   text:
     ru: >-
       Ночью улицы Навадвипы темны, и свет несут с собой. Факел — палка или бамбуковое древко с туго намотанной тряпкой;
@@ -566,7 +568,7 @@
   hagiography: ["ЧБ Мадхья 23.125–139", "ЧБ Мадхья 23.163–164", "ЧБ Мадхья 23.224", "ЧЧ Ади 17.134", "ЧЧ Ади 10.37",
                 "ЧБ Антья 8.21", "ЧБ Мадхья 18.11", "ЧЧ Антья 17.14", "ЧЧ Мадхья 13.82", "ЧЧ Мадхья 20.391",
                 "ЧБ Ади 15.144"]
-  sources: []
+  sources: ["Smṛititattva, Calcutta 1895, vol. I, Tithi-tattva, c. pp. 185–186 — ОД"]
   images: []
   game: {model: "факел: бамбук 1,2–1,5 м, обмотка из тряпья 25–30 см; глиняный горшок с маслом на верёвочной ручке",
          where: ["navadvipa/lane", "shrivasa-house/courtyard"], notes: "динамический свет; частицы искр"}
@@ -1332,7 +1334,8 @@
       себе: «общение с мясоедами-*млеччхами* сделало нас врагами коров и брахманической культуры» — ЧЧ Мадхья 1.197;
       Харидас «из семьи мясоедов» — ЧЧ Антья 11.30; мусульманин «был безжалостен к коровам, брахманам и вайшнавам» —
       ЧЧ Мадхья 16.189. Общий обзор — mc-muslims-in-the-lilas; Кази — mc-kazi. Эпоха: Фэй Синь (1436) — «есть род
-      людей, называемых Инь-ду», они не едят говядины; на пиру в Пандуа говядины не подавали.
+      людей, называемых Инь-ду», они не едят говядины; на пиру в Пандуа говядины не подавали. Покаяния за смерть
+      коровы по вине хозяина — `mc-st-cow-penance`.
     en: >-
       The Lord's debate with the Kazi on cow-slaughter: 'the cow is mother, the bull father' (CC Adi 17.153–171); a
       Muslim official, as a punishment, cooks beef for three days in Ramachandra Khan's Durga-mandapa — CC Antya
@@ -1340,7 +1343,8 @@
       brahminical culture' — CC Madhya 1.197; Haridasa 'from a family of meat-eaters' — CC Antya 11.30; the Muslim who
       'was merciless to cows, brahmins and Vaishnavas' — CC Madhya 16.189. General survey — mc-muslims-in-the-lilas;
       the Kazi — mc-kazi. Period: Fei Xin (1436) — 'there is a class of people called Yin-du' who do not eat beef; no
-      beef was served at the Pandua banquet.
+      beef was served at the Pandua banquet. Penances for a cow's death through the owner's fault —
+      `mc-st-cow-penance`.
   text:
     ru: >-
       Главная бытовая граница между индусами и мусульманами Бенгалии проходила через кухню и коровник. Для индуса
@@ -1360,7 +1364,8 @@
       Himself, crying 'Haribol!', pours sand over his body with His own hands on the ocean shore.
   hagiography: ["ЧЧ Ади 17.153–171", "ЧЧ Антья 3.149–161", "ЧЧ Мадхья 1.197", "ЧЧ Антья 11.30", "ЧЧ Мадхья 16.189",
                 "ЧЧ Антья 11.59–69"]
-  sources: ["Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443"]
+  sources: ["Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443",
+            "Smṛititattva, Calcutta 1895, vol. I, Prāyaścitta-tattva, c. pp. 527–529 — ОД"]
   images: []
   game: {model: "без визуализации насилия; тема — в диалогах NPC и кодексе", where: ["navadvipa/lane"],
          notes: "тон спокойный, без вражды; см. mc-cowshed"}

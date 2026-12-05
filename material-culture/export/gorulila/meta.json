@@ -1,11 +1,11 @@
 {
  "generated": "2026-12-05",
- "items": 558,
+ "items": 575,
  "highlights": 60,
  "recipes": 40,
  "images": 64,
  "audio": 8,
- "items_linked_to_lilas": 464,
+ "items_linked_to_lilas": 466,
  "lilas_with_items": 601,
  "rubrics": {
   "dress": {
@@ -14,12 +14,12 @@
    "en": "Dress"
   },
   "home": {
-   "count": 55,
+   "count": 56,
    "ru": "Дом",
    "en": "Home"
   },
   "kitchen": {
-   "count": 79,
+   "count": 81,
    "ru": "Кухня и еда",
    "en": "Kitchen and food"
   },
@@ -29,7 +29,7 @@
    "en": "Music and kirtan"
   },
   "nature": {
-   "count": 62,
+   "count": 68,
    "ru": "Природа",
    "en": "Nature"
   },
@@ -39,12 +39,12 @@
    "en": "Puri"
   },
   "rites": {
-   "count": 136,
+   "count": 142,
    "ru": "Обряды и поклонение",
    "en": "Rites and worship"
   },
   "town": {
-   "count": 119,
+   "count": 121,
    "ru": "Общество и труд",
    "en": "Society and work"
   },
