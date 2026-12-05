@@ -1,0 +1,220 @@
+# Карточки исполнителя cult: по сборнику Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978) — только факты
+# своими словами со страницей (книга под охраной). Выписки — research/cult-facts.md. Формат — material-culture/README.md.
+
+- id: mc-snana-anavasara
+  title: {ru: "Снана-ятра и анавасара: Господь «болеет»", en: "Snana-yatra and anavasara: the Lord 'falls ill'"}
+  rubric: puri
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      ЧЧ Мадхья 11.60–63: Снана-ятра через три дня после разговора Сарвабхаумы с царём; Махапрабху ликует, глядя на
+      омовение, а когда Джаганнатха «удалился отдыхать», в разлуке уходит в Алаланатху (также Мадхья 1.122). Обряд
+      по Tripathi (The Cult of Jagannath, 1978, p. 223–224; совр. наблюдение): Снана-ятра — в полнолуние джйештхи;
+      затем святилище закрыто, Божества считаются больными; в эти дни (первая половина ашадхи) обновляют и
+      перекрашивают покровы Их тел, всеми обрядами ведают дайты (mc-dayitas); храм открывают в первый светлый день
+      ашадхи, назавтра — Ратха-ятра. Mukherjee (там же, p. 311): после праздника храм «как обычно» закрыли, и Господь
+      ушёл в Алаланатху, в 18 милях от Пури. Подробности анавасары в XVI в. (перекраска и т. п.) — по позднейшим данным.
+    en: >-
+      CC Madhya 11.60–63: Snana-yatra three days after Sarvabhauma's talk with the king; Mahaprabhu rejoices watching
+      the bathing, and when Jagannatha 'retired to rest', in separation He goes to Alalanatha (also Madhya 1.122). The
+      rite after Tripathi (The Cult of Jagannath, 1978, pp. 223–224; present-day observation): Snana-yatra is on the
+      full moon of Jyeshtha; then the sanctum is closed and the Deities are held to be ill; in these days (the first
+      half of Ashadha) the coverings of Their bodies are renewed and repainted, and the dayitas are in charge of all
+      the rites (mc-dayitas); the temple reopens on the first bright day of Ashadha, and next day is Ratha-yatra.
+      Mukherjee (ibid., p. 311): after the festival the temple was closed 'as usual', and the Lord went to Alalanatha,
+      18 miles from Puri. Details of anavasara in the 16th c. (repainting etc.) come from later data.
+  text:
+    ru: >-
+      В полнолуние месяца джйештха Джаганнатху, Баладеву и Субхадру выносят на высокий помост и омывают множеством
+      кувшинов воды — это Снана-ятра, праздник омовения. После него Господь, как говорят в Пури, «заболевает»: двери
+      святилища закрываются на две недели, и никто не видит Его, пока служители-дайты втайне подновляют Его облик.
+      Для Махапрабху эти дни были невыносимой разлукой — Он уходил на берег океана, в Алаланатху, и плакал там перед
+      Божеством Нараяны, пока Джаганнатха снова не открывал Свой лик накануне Ратха-ятры.
+    en: >-
+      On the full moon of the month of Jyeshtha, Jagannatha, Baladeva and Subhadra are brought out onto a high platform
+      and bathed with many pots of water — this is Snana-yatra, the bathing festival. After it the Lord, as they say in
+      Puri, 'falls ill': the sanctum doors are closed for two weeks and no one sees Him while the dayita servants
+      quietly renew His form. For Mahaprabhu these days were unbearable separation — He went to the ocean shore, to
+      Alalanatha, and wept there before the Deity of Narayana until Jagannatha once more showed His face on the eve
+      of Ratha-yatra.
+  hagiography: ["ЧЧ Мадхья 11.60–63", "ЧЧ Мадхья 1.122"]
+  sources: ["Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Tripathi, p. 223–224",
+            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Mukherjee, p. 311"]
+  images: []
+  game: {model: "помост Снана-ятры у храмовой стены, ряды кувшинов с водой; затем закрытые двери святилища; дорога вдоль моря в Алаланатху",
+         where: ["puri/jagannatha-temple", "puri/alalanatha"],
+         notes: "«болезнь» — язык преданий Пури: Господь не подвластен немощи; это игра любви"}
+  todo: "найти размеры помоста (снана-веди) и число кувшинов в источниках до XIX в."
+
+- id: mc-dayitas
+  title: {ru: "Дайты — служители, несущие Джаганнатху", en: "The dayitas — servants who carry Jagannatha"}
+  rubric: puri
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      ЧЧ Мадхья 13.8–13: дайиты, «сильные, как опьяневшие слоны», обвязывают Божество толстой шёлковой верёвкой и
+      несут от трона к колеснице. Tripathi (The Cult of Jagannath, 1978, p. 224–225 и прим. 4; совр. и предание):
+      дайты (санскр. *даитья*; в Ориссе — слово о лесных племенах) ведают Божествами во время анавасары, устраивают
+      Ратха-ятру и ведут Наваколевару; по преданию, они потомки шабара Вишвавасу, первым служившего Господу как
+      Ниламадхаве, а потомки его дочери Лалиты и брахмана Видьяпати — *пати-махапатры*; по поэме «Деула-тола» (рубеж
+      XVII–XVIII вв.) последние служат и поварами. При Наваколеваре дайты оплакивают прежнее тело Господа как
+      родственника и десять дней соблюдают траур (p. 261). ⚠ Тезис сборника о «племенном происхождении» культа —
+      мнение исследователей, не переносить.
+    en: >-
+      CC Madhya 13.8–13: the dayitas, 'strong as maddened elephants', tie a thick silk rope around the Deity and carry
+      Him from the throne to the chariot. Tripathi (The Cult of Jagannath, 1978, pp. 224–225 and n. 4; present day and
+      legend): the dayitas (Skt. *daitya*; in Orissa a word for forest tribes) are in charge of the Deities during
+      anavasara, arrange the Ratha-yatra and conduct Navakalevara; by legend they descend from the Shabara Vishvavasu,
+      who first served the Lord as Nilamadhava, while the descendants of his daughter Lalita and the brahmin
+      Vidyapati are the *pati-mahapatras*; per the poem Deula-tola (turn of the 17th–18th c.) the latter also serve
+      as cooks. At Navakalevara the dayitas mourn the Lord's former body as a kinsman and keep ten days of mourning
+      (p. 261). ⚠ The volume's thesis of a 'tribal origin' of the cult is the scholars' opinion and is not carried
+      over.
+  text:
+    ru: >-
+      Дайты — особый род храмовых служителей Пури, могучие люди, которые несут Джаганнатху на Ратха-ятре. Они
+      обвязывают Господа толстыми шёлковыми верёвками и, раскачивая, переносят Его с трона к колеснице, а под ноги
+      Ему кладут хлопковые подушки. По преданию, они происходят от лесного охотника Вишвавасу, который первым служил
+      Господу в облике Ниламадхавы, — и потому любят Джаганнатху как родного: в дни анавасары, когда храм закрыт, за
+      Ним ухаживают только они.
+    en: >-
+      The dayitas are a special clan of Puri temple servants, mighty men who carry Jagannatha at Ratha-yatra. They tie
+      thick silk ropes around the Lord and, swaying, bear Him from the throne to the chariot, with cotton cushions laid
+      beneath His feet. By tradition they descend from the forest hunter Vishvavasu, who first served the Lord in the
+      form of Nilamadhava — and so they love Jagannatha as their own kin: in the days of anavasara, when the temple is
+      closed, only they attend on Him.
+  hagiography: ["ЧЧ Мадхья 13.8–13"]
+  sources: ["Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Tripathi, p. 224–225, 261"]
+  images: []
+  game: {model: "дайты в набедренных повязках, с толстыми шёлковыми верёвками; ряд хлопковых подушек-тули к колеснице",
+         where: ["puri/jagannatha-temple", "puri/bada-danda"], notes: "см. mc-rathayatra-chariots"}
+
+- id: mc-jaya-vijaya-gate
+  title: {ru: "Врата Джая-Виджая: указы царей на камне", en: "The Jaya-Vijaya gate: kings' decrees in stone"}
+  rubric: puri
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Kulke (The Cult of Jagannath, 1978, p. 204–208): на вратах Джая-Виджая — входе в святилище, через который
+      проходит каждый паломник на даршан, — гаджапати высекали свои указы: Капилендра (ок. 1438) отменил налог на соль
+      и каури и проклял будущих царей, которые его восстановят, как «восставших против Джаганнатхи»; там же — указ
+      Пратапарудры о песнях Джаядевы (1499, mc-gita-govinda-decree; Dash, p. 220) и указ Говинды Видьядхары (1540-е) о
+      правах служителей на дары паломников «своей страны и чужих земель». Banerji (1930, т. I, с. 336): указы
+      гаджапати высекали на этих вратах. Надписи — первоисточники XV–XVI вв.
+    en: >-
+      Kulke (The Cult of Jagannath, 1978, pp. 204–208): on the Jaya-Vijaya gate — the entrance to the sanctum through
+      which every pilgrim passes for darshan — the Gajapatis had their decrees carved: Kapilendra (c. 1438) remitted
+      the tax on salt and cowries and cursed future kings who would restore it as 'rebels against Jagannatha'; there
+      also are Prataparudra's decree on Jayadeva's songs (1499, mc-gita-govinda-decree; Dash, p. 220) and Govinda
+      Vidyadhara's decree (1540s) on the servants' rights to the gifts of pilgrims 'of this country and foreign
+      lands'. Banerji (1930, vol. I, p. 336): the Gajapatis' decrees were carved on this gate. The inscriptions are
+      primary sources of the 15th–16th c.
+  text:
+    ru: >-
+      У входа в святилище Джаганнатхи стоят врата, названные по именам вайкунтхских привратников Джаи и Виджаи. Через
+      них проходит каждый паломник — и потому именно здесь цари Ориссы высекали свои указы, словно докладывая их
+      Самому Господу: отмена налогов, порядок храмового пения, права служителей. Указ кончался угрозой: кто его
+      нарушит, тот восстаёт против Джаганнатхи. Махапрабху, проходя к даршану, видел эти строки на камне — среди них
+      и повеление Пратапарудры о песнях «Гита-говинды».
+    en: >-
+      At the entrance to Jagannatha's sanctum stands a gate named after Vaikuntha's doorkeepers Jaya and Vijaya. Every
+      pilgrim passes through it — and so it was here that the kings of Orissa had their decrees carved, as if
+      reporting them to the Lord Himself: tax remissions, the order of temple singing, the servants' rights. A decree
+      ended with a warning: whoever breaks it rebels against Jagannatha. Passing to darshan, Mahaprabhu saw these lines
+      in the stone — among them Prataparudra's command about the songs of the Gita-govinda.
+  hagiography: []
+  sources: ["Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Kulke, p. 204–208",
+            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Dash, p. 220",
+            "Banerji, History of Orissa (1930), т. I, с. 336"]
+  images: []
+  game: {model: "каменный дверной проём с фигурами привратников и строками орийской надписи; масляные лампы",
+         where: ["puri/jagannatha-temple"]}
+  todo: "фото и точное место надписей (Tripathi K. B., Evolution of Oriya Language and Script, 1962 — тексты надписей)"
+
+- id: mc-navakalevara
+  title: {ru: "Наваколевара — «новое тело» Джаганнатхи", en: "Navakalevara — Jagannatha's 'new body'"}
+  rubric: puri
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Tripathi (The Cult of Jagannath, 1978, p. 223–225, 231, 261–262; наблюдение 1969 г.): обряд совершают в год с
+      двумя месяцами ашадха (через 12 или 19 лет), а «малый» — через 8 лет, когда обновляют лишь покровы; поиск
+      дерева начинается за 65 дней до Снана-ятры, в лес идут 21 из 28 дайт; прежние тела погребают в саду
+      Коили-Вайкунтха к северу от храма; пока новые тела скрыты за бамбуковой занавесью, паломники видят на ней
+      писаные образы и малые металлические Божества-«заместители» (Мадана-мохана и др.). ⚠ Ни один ранний текст, даже
+      Пурушоттама-махатмья (ок. 1300), Наваколевару не упоминает (p. 225); проводилась ли она при Махапрабху —
+      неизвестно, в житиях её нет.
+    en: >-
+      Tripathi (The Cult of Jagannath, 1978, pp. 223–225, 231, 261–262; observed in 1969): the rite is held in a year
+      with two months of Ashadha (after 12 or 19 years), and a 'small' one after 8 years, when only the coverings are
+      renewed; the search for the wood begins 65 days before Snana-yatra, 21 of 28 dayitas go to the forest; the former
+      bodies are buried in the Koili-Vaikuntha garden north of the temple; while the new bodies are hidden behind a
+      bamboo curtain, pilgrims see painted images on it and small metal 'representative' Deities (Madana-mohana and
+      others). ⚠ No early text, not even the Purushottama-mahatmya (c. 1300), mentions Navakalevara (p. 225); whether
+      it took place in Mahaprabhu's time is unknown, and the hagiographies do not mention it.
+  text:
+    ru: >-
+      Джаганнатха, Баладева и Субхадра явлены в дереве, и раз в двенадцать или девятнадцать лет — в год, когда в
+      календаре два месяца ашадха, — Господь принимает «новое тело». Дайты уходят в лес искать особые деревья ним с
+      благими знаками, привозят их в храм, и из них втайне вырезают новые Образы, а прежние с плачем погребают в саду
+      Коили-Вайкунтха, как близких. Для преданного это не замена «изваяния», а праздник: Сам Господь, оставаясь Тем же,
+      является в новом облике. Был ли такой праздник при Махапрабху — источники молчат.
+    en: >-
+      Jagannatha, Baladeva and Subhadra are manifest in wood, and once in twelve or nineteen years — in a year when the
+      calendar has two months of Ashadha — the Lord takes a 'new body'. The dayitas go into the forest to seek special
+      neem trees bearing auspicious signs, bring them to the temple, and the new Forms are carved from them in secret,
+      while the former ones are buried with weeping in the Koili-Vaikuntha garden, like kin. For a devotee this is not
+      the replacement of a carving but a festival: the Lord Himself, remaining the same, appears in a new form. Whether
+      such a festival took place in Mahaprabhu's time the sources do not say.
+  hagiography: []
+  sources: ["Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Tripathi, p. 223–225, 231, 261–262"]
+  images: []
+  game: {model: "процессия дайт с бревном ним на повозке; сад Коили-Вайкунтха", where: ["puri/jagannatha-temple"],
+         notes: "в сцены 1510–1534 не вводить без проверки: дата Наваколевары при Махапрабху неизвестна"}
+  todo: "есть ли упоминание Наваколевары в «Мадала-панджи» за 1500–1540 гг."
+
+- id: mc-kalapahar-1568
+  title: {ru: "1568: Калапахар и скитания Джаганнатхи", en: "1568: Kalapahar and Jagannatha's wanderings"}
+  rubric: puri
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Kulke (The Cult of Jagannath, 1978, p. 321–326): в начале XVI в. Ориссу окружили Бенгалия Хусейн-шаха,
+      Виджаянагар Кришнадевы Раи и Голконда; после смерти Пратапарудры (1540) — смуты; Мукунда-дева (1557–1568) в союзе
+      с Акбаром воевал с бенгальским султаном Сулейманом и погиб в 1568 г. Тогда афганский военачальник Калапахар взял
+      беззащитный Пури, разграбил казну, осквернил храм и, найдя спрятанное Божество, сжёг Его (по орийским хроникам —
+      увёз на слоне к Ганге). Затем жрецы больше десяти раз за ~180 лет прятали Господа в горах и на островах Чилики.
+      Дата возвращения в Пури спорна: 1575 (К. Н. Махапатра) или, вернее, ок. 1590–1591 — после договора Ман Сингха
+      (1590), когда Рамачандра Кхурдский, «второй Индрадьюмна», вновь водворил Божества (Kulke). Источники: персидские
+      хроники, «Мадала-панджи». ⚠ Цифры добычи (700 золотых образов, 52 кроры) — поздние оценки. Гаудия-вайшнавы
+      понимают это так: Господь не подвластен огню — Он лишь скрыл Себя (по преданию, частицу Брахма-падартхи спасли).
+    en: >-
+      Kulke (The Cult of Jagannath, 1978, pp. 321–326): in the early 16th c. Orissa was hemmed in by Husain Shah's
+      Bengal, Krishnadeva Raya's Vijayanagara and Golconda; after Prataparudra's death (1540) came turmoil; Mukunda-deva
+      (1557–1568), allied with Akbar, fought Sultan Sulaiman of Bengal and fell in 1568. Then the Afghan general
+      Kalapahar took undefended Puri, plundered the treasury, desecrated the temple and, finding the hidden Deity,
+      burnt Him (per the Oriya chronicles, took Him on an elephant to the Ganga). Thereafter for ~180 years the priests
+      hid the Lord more than ten times in the hills and on Chilika islands. The date of the return to Puri is
+      disputed: 1575 (K. N. Mahapatra) or, more likely, c. 1590–1591 — after Man Singh's treaty (1590), when Ramachandra
+      of Khurda, the 'second Indradyumna', re-installed the Deities (Kulke). Sources: Persian chronicles, the Madala
+      Panji. ⚠ The loot figures (700 gold images, 52 crores) are later estimates. Gaudiya Vaishnavas understand it
+      thus: the Lord is not subject to fire — He only hid Himself (by tradition the Brahma-padartha was saved).
+  text:
+    ru: >-
+      Через тридцать пять лет после ухода Махапрабху независимая Орисса пала. В 1568 г. афганский полководец Калапахар
+      ворвался в Пури, разграбил храмовую казну и осквернил храм; служители заранее спрятали Божество, но враг нашёл
+      Его. Потом почти двести лет жрецы не раз уносили Господа в горы и на острова озера Чилика, пока около 1590 г.
+      царь Кхурды Рамачандра не вернул Джаганнатху на Его трон. Преданные помнят эти годы как время, когда Господь
+      скрывал Себя от недостойных глаз, — и как испытание верности Его слуг.
+    en: >-
+      Thirty-five years after Mahaprabhu's departure independent Orissa fell. In 1568 the Afghan general Kalapahar
+      burst into Puri, plundered the temple treasury and desecrated the temple; the servants had hidden the Deity, but
+      the enemy found Him. For almost two centuries afterwards the priests more than once carried the Lord away to the
+      hills and the islands of Chilika lake, until about 1590 the king of Khurda, Ramachandra, restored Jagannatha to
+      His throne. Devotees remember these years as a time when the Lord hid Himself from unworthy eyes — and as a test
+      of His servants' faithfulness.
+  hagiography: []
+  sources: ["Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Kulke, p. 321–326"]
+  images: []
+  game: {model: "не для сцен 1510–1534: справочная карточка (хронология после Махапрабху)", where: ["puri/jagannatha-temple"]}
+  todo: "предание о спасении Брахма-падартхи (Бишара Моханти?) — найти источник до XX в."

@@ -203,7 +203,13 @@
       тянулась от Хугли до Гунтура; указы гаджапати высекали на вратах Джая-Виджая храма (см. mc-gita-govinda-decree);
       царь считался слугой Джаганнатхи. Пиреш (1512–15, по слухам): царь Ориссы — великий и богатый, с множеством
       слонов; из его страны — лучшие в мире алмазы (с. 89, 224). ⚠ Пиреш называет его данником Бенгалии — неверно для
-      времени Пратапарудры.
+      времени Пратапарудры. Kulke (The Cult of Jagannath, 1978, p. 204–208): гаджапати правили как «заместители»
+      Джаганнатхи, государя Ориссы (с 1230 г.); Капилендра первым назвал себя *севакой* Господа (1464) и высекал указы
+      на вратах Джая-Виджая; Пурушоттама подтверждал пожалования храму и служителям; Говинда Видьядхара, убивший
+      сыновей Пратапарудры и захвативший престол (1541/42), там же подтвердил права служителей на дары паломников.
+      Mukherjee (p. 316): Пратапарудра, вайшнав, жаловал землю и на служение Дурге; его южные походы 1513 и 1516 гг. —
+      оборона от Кришнадевы Раи. ⚠ Мнение Кульке и Даша, будто царь поддерживал Махапрабху ради ослабления жрецов, —
+      гипотеза, не переносить.
     en: >-
       An order to governors to build houses with provisions for the Lord, new boats at the crossings, memorial
       columns; the ministers Harichandana and Mangaraja; noble ladies on elephants in covered howdahs — CC Madhya
@@ -219,7 +225,14 @@
       Guntur; the Gajapatis' decrees were carved on the temple's Jaya-Vijaya gate (see mc-gita-govinda-decree); the
       king was reckoned Jagannatha's servant. Pires (1512–15, hearsay): the king of Orissa is great and rich, with
       many elephants; his country yields the world's best diamonds (pp. 89, 224). ⚠ Pires calls him a tributary of
-      Bengal, which is wrong for Prataparudra's time.
+      Bengal, which is wrong for Prataparudra's time. Kulke (The Cult of Jagannath, 1978, pp. 204–208): the Gajapatis
+      ruled as 'deputies' of Jagannatha, the sovereign of Orissa (from 1230); Kapilendra was the first to call himself
+      the Lord's *sevaka* (1464) and had decrees carved on the Jaya-Vijaya gate; Purushottama confirmed grants to the
+      temple and its servants; Govinda Vidyadhara, who killed Prataparudra's sons and seized the throne (1541/42),
+      confirmed there the servants' rights to pilgrims' gifts. Mukherjee (p. 316): Prataparudra, a Vaishnava, also
+      granted land for the worship of Durga; his southern campaigns of 1513 and 1516 were defence against Krishnadeva
+      Raya. ⚠ The view of Kulke and Dash that the king supported Mahaprabhu to weaken the priests is a hypothesis and
+      is not carried over.
   text:
     ru: >-
       Орисса была отдельным царством, и её царь-гаджапати Пратапарудра считал себя слугой Джаганнатхи. Страной он
@@ -242,7 +255,9 @@
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 126–127",
             "Stirling, Account of Orissa, Asiatic Researches XV (1825), с. 121–123",
             "Banerji, History of Orissa (1930), т. I, с. 322, 333–336",
-            "Pires, Suma Oriental (ed. Cortesão 1944), p. 89, 224"]
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 89, 224",
+            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Kulke, p. 204–208",
+            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Mukherjee, p. 316"]
   images: []
   game: {model: "царский указ на пальмовом листе; гонцы; слон с крытым паланкином-хаудой", where: ["puri/palace", "road-to-puri"],
          notes: "царь с золотой метлой — mc-king-sweeper (puri.yaml)"}

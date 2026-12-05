@@ -14,7 +14,13 @@
       едоков; от храма кормятся ≈ 20 000 человек. Ачая (1994, p. 68; современное описание): паломники едят махапрасад
       в просторной бхога-мандапе или покупают на большом рынке в стенах храма; там же (p. 65) — в храме и теперь
       готовят *нала-паку*, пищу «без огня», по имени легендарного царя-повара Налы. ⚠ Его же замечание, что из клубней
-      Джаганнатхе подносят только батат, — о современности: батат сам американский.
+      Джаганнатхе подносят только батат, — о современности: батат сам американский. Обряд по Tripathi (The Cult of
+      Jagannath, 1978, p. 286–287, 300–302; совр. наблюдение, свод обряда — XV в.): варить начинают лишь после хомы в
+      храмовой кухне; бхогу ставят на пол святилища в глиняных сосудах, малую часть — на металлическом блюде на
+      помосте; ранняя утренняя бхога не варёная (воздушный рис, фрукты, дахи, масло); поднесённое Джаганнатхе несут к
+      Вимале, и лишь затем оно зовётся махапрасадом и раздаётся; пищу для подношения паломник покупает в храмовой
+      кладовой — принесённое извне не вносят. Hein (p. 442, XX в.): махапрасад готовят и продают паломникам сами
+      служители.
     en: >-
       CC Madhya 6.39–45, 6.224–234 (Sarvabhauma eats dry mahaprasada without waiting to bathe); CC Madhya 11.108–110.
       Outside the hagiographies: Ain-i Akbari (1590s) — each time great dishes of food are brought out 'so that 20,000
@@ -25,7 +31,13 @@
       description): pilgrims eat mahaprasada in the spacious bhoga-mandapa or buy it at a large market within the
       temple walls; also (p. 65) the temple still prepares *nala-paka*, 'fireless' food named after the legendary
       cook-king Nala. ⚠ His remark that the only tuber offered to Jagannatha is the sweet potato concerns the present:
-      the sweet potato itself is American.
+      the sweet potato itself is American. The rite after Tripathi (The Cult of Jagannath, 1978, pp. 286–287, 300–302;
+      present-day observation, the ritual code of the 15th c.): cooking starts only after a homa in the temple
+      kitchen; the bhoga is set on the sanctum floor in clay pots, a small part on a metal plate on the platform; the
+      early morning bhoga is uncooked (puffed rice, fruit, curd, butter); what is offered to Jagannatha is taken to
+      Vimala, and only then is it called mahaprasada and distributed; a pilgrim buys food for offering from the temple
+      storehouse — nothing from outside is brought in. Hein (p. 442, 20th c.): the servants themselves cook
+      mahaprasada and sell it to pilgrims.
   text:
     ru: >-
       Пищу, поднесённую Джаганнатхе, называют махапрасадом — «великой милостью». Её приносили из храма в глиняных
@@ -43,7 +55,9 @@
             "Hunter, Orissa I (1872), с. ≈ 145–146 (XIX в.)",
             "Hunter, Orissa (1872), т. I, с. 126–128, 147–148 (XIX в.)",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 68–69, s.v. festival and temple foods; p. 250–251, s.v. temple foods",
-            "Achaya, Indian Food: A Historical Companion (1994), p. 65, 68"]
+            "Achaya, Indian Food: A Historical Companion (1994), p. 65, 68",
+            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Tripathi, p. 286–287, 300–302",
+            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Hein, p. 442"]
   images: [{file: "material-culture/img/puri-painting-jagannath-temple-pilgrims.jpg", license: "PD (Public Domain Mark 1.0)", author: "живописец-читракар из Пури (патачитра, «карта храма»)", url: "https://wellcomecollection.org/works/ma8nvaca", note: "ок. 1880–1910.; Wellcome Collection — 45186i (b12029981), холст, темпера, 122 × 194,5 см."}]
   game: {model: "стопка новых глиняных горшков с рисом и овощами, перевязанных; корзины", where: ["puri/temple-kitchen"]}
 
@@ -59,7 +73,12 @@
       колёсах зовётся *ратх*; верят, что тянущий её очищается от греха (число колёс — для колесницы Джаганнатхи;
       размеры — только XIX в.). ⚠ Размеры — только XIX в. (Hunter 1872): колесница Джаганнатхи «по канону» 45 футов
       высотой (≈ 13,7 м), 16 колёс по 7 футов (≈ 2,1 м), основание 35 × 35 футов; колесницы брата и сестры на
-      несколько футов ниже. При Пратапарудре могли быть иными.
+      несколько футов ниже. При Пратапарудре могли быть иными. В сборнике The Cult of Jagannath (1978) размеров
+      колесниц нет. Tripathi (p. 55): уже Пурушоттама-махатмья (ок. 1300) велит освящать колесницу Субхадры на каждой
+      Ратха-ятре «Шри-суктой»; (p. 261, совр.) деревянные фигуры на колесницах — боковые божества, апсары, кони — при
+      Наваколеваре хоронят вместе с прежними телами и режут заново. Kulke (p. 330–331): ок. 1607–1610 раджпут Кешо Дас
+      Мару напал на Пури во время Ратха-ятры и сжёг колесницы; в 1633 г. Брутон видел на колеснице могольского
+      чиновника под навесом (XVII в.).
     en: >-
       CC Madhya 13.8–28: three chariots, silk cloth, mirrors, a canopy, a banner, gongs and bells; the dayitas carry
       the Deity on silk ropes over tuli cushions; the road is strewn with white sand; the chariot is pulled by gaudas.
@@ -67,7 +86,13 @@
       the chariot of 16 wheels is called *rath*; it is believed that whoever draws it is cleansed of sin (the wheel
       count is for Jagannatha's chariot; dimensions only from the 19th c.). ⚠ Dimensions only from the 19th c. (Hunter
       1872): Jagannatha's chariot 'by rule' 45 ft high (≈ 13.7 m), 16 wheels of 7 ft (≈ 2.1 m), base 35 × 35 ft; the
-      brother's and sister's chariots a few feet lower. Under Prataparudra they may have differed.
+      brother's and sister's chariots a few feet lower. Under Prataparudra they may have differed. The Cult of
+      Jagannath (1978) gives no chariot dimensions. Tripathi (p. 55): already the Purushottama-mahatmya (c. 1300)
+      prescribes consecrating Subhadra's chariot at every Ratha-yatra with the Shri-sukta; (p. 261, present day) the
+      wooden figures on the chariots — side deities, apsaras, horses — are buried with the former bodies at
+      Navakalevara and carved anew. Kulke (pp. 330–331): c. 1607–1610 the Rajput Kesho Das Maru attacked Puri during
+      Ratha-yatra and burnt the chariots; in 1633 Bruton saw a Mughal official sitting on the chariot under a canopy
+      (17th c.).
   text:
     ru: >-
       На Ратха-ятру Джаганнатха, Баладева и Субхадра выезжают на трёх огромных деревянных колесницах, «высоких, как гора
@@ -83,11 +108,13 @@
       chariot by ropes — yet it moved only by Jagannatha's own will.
   hagiography: ["ЧЧ Мадхья 13.8–28", "ЧЧ Мадхья 14 (Хера-панчами)"]
   sources: ["Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 128",
-            "Hunter, Orissa (1872), т. I, с. 132–133 (XIX в.)"]
+            "Hunter, Orissa (1872), т. I, с. 132–133 (XIX в.)",
+            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Tripathi, p. 55, 261",
+            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Kulke, p. 330–331"]
   images: [{file: "material-culture/img/puri-painting-jagannath-temple-pilgrims.jpg", license: "PD (Public Domain Mark 1.0)", author: "живописец-читракар из Пури (патачитра, «карта храма»)", url: "https://wellcomecollection.org/works/ma8nvaca", note: "ок. 1880–1910.; Wellcome Collection — 45186i (b12029981), холст, темпера, 122 × 194,5 см."}]
   game: {model: "три колесницы (размеры — по PD XIX в., ждут проверки), канаты, песок на Бада-данде",
          where: ["puri/bada-danda"], notes: "Божество — Сам Господь: никаких «статуй»; анимация — с благоговением"}
-  todo: "найти размеры колесниц до XIX в. (Мадала-панджи?)"
+  todo: "найти размеры колесниц до XIX в. (Мадала-панджи? свод «Нити» ок. 1640?); в The Cult of Jagannath (1978) их нет"
 
 - id: mc-king-sweeper
   title: {ru: "Царь с золотой метлой", en: "The king with a golden broom"}
@@ -97,11 +124,25 @@
     ru: >-
       ЧЧ Мадхья 13.15–18 (Пратапарудра подметает дорогу метлой с золотой рукоятью и кропит сандаловой водой). Позднее
       подтверждение обычая: по Hunter (1872), во главе 36 разрядов храмовых слуг (*чхаттиша нийога*) стоит раджа
-      Кхурды в должности подметальщика (*чхера-пахара*).
+      Кхурды в должности подметальщика (*чхера-пахара*). Исследования (The Cult of Jagannath, 1978): обряд зовётся
+      *чхера-панхара* (кропление водой и подметание) и доныне считается главной «службой Гаджапати Махараджи»; первое
+      свидетельство — легенда «Канчи-кавери» (царь Канчи отказал Пурушоттаме, назвав его подметальщиком перед
+      Джаганнатхой), известная уже поэту Бараме Дасе, современнику Пратапарудры; ЧЧ показывает обряд в 1512 г. как
+      привычный — вероятно, он сложился при Пурушоттаме (1467–1497); подробно описан в храмовом своде «Нити» ок. 1640
+      г. (Kulke, p. 207; Dash, p. 215). Цари с 1464 г. звали себя *севака*, «слуга» Джаганнатхи (Kulke, p. 205–206).
+      Спор о смысле обряда (смирение царя перед жрецами или укрепление царской власти в храме) — мнения авторов.
     en: >-
       CC Madhya 13.15–18 (Prataparudra sweeps the road with a gold-handled broom and sprinkles sandal water). A later
       confirmation of the custom: per Hunter (1872), at the head of the 36 orders of temple servants (*chhattisha
-      niyoga*) stands the Raja of Khurda as sweeper (*chhera-pahara*).
+      niyoga*) stands the Raja of Khurda as sweeper (*chhera-pahara*). Studies (The Cult of Jagannath, 1978): the rite
+      is called *chhera-panhara* (sprinkling with water and sweeping) and is still reckoned the chief 'service of the
+      Gajapati Maharaja'; its first witness is the Kanchi-Kaveri legend (the king of Kanchi refused Purushottama,
+      calling him a sweeper before Jagannatha), already known to the poet Balarama Dasa, a contemporary of
+      Prataparudra; CC shows the rite in 1512 as a familiar one — it probably took shape under Purushottama
+      (1467–1497); it is described in detail in the temple code Niti of c. 1640 (Kulke, p. 207; Dash, p. 215). From
+      1464 the kings styled themselves *sevaka*, 'servant' of Jagannatha (Kulke, pp. 205–206). The dispute over the
+      rite's meaning (the king's humbling before the priests or a strengthening of royal power in the temple) is the
+      authors' opinion.
   text:
     ru: >-
       Перед колесницей сам царь Ориссы Пратапарудра подметал дорогу метлой с золотой рукоятью и окроплял её ароматной
@@ -112,7 +153,9 @@
       sprinkled it with fragrant sandal water. The great monarch set aside his pride and took up the service of the
       lowliest servant — and this touched Mahaprabhu, who was happy to see such devotion.
   hagiography: ["ЧЧ Мадхья 13.15–18"]
-  sources: ["Hunter, Orissa I (1872), с. 138 (XIX в.)"]
+  sources: ["Hunter, Orissa I (1872), с. 138 (XIX в.)",
+            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Kulke, p. 205–207",
+            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Dash, p. 215, 217–218"]
   images: []
   game: {model: "метла из пальмовых волокон с золотой рукоятью; сосуд с сандаловой водой", where: ["puri/bada-danda"]}
 
@@ -121,8 +164,18 @@
   rubric: music
   era_evidence: hagiography
   evidence_note:
-    ru: "ЧЧ Мадхья 13.29–49 (по два мриданги в каждой группе, четырнадцать барабанов; ведущие певцы и танцоры поимённо)."
-    en: "CC Madhya 13.29–49 (two mridangas per party, fourteen drums; lead singers and dancers named)."
+    ru: >-
+      ЧЧ Мадхья 13.29–49 (по два мриданги в каждой группе, четырнадцать барабанов; ведущие певцы и танцоры поимённо).
+      Внежитийно: орисский поэт Ачьютананда (один из «панча-сакха») пишет, что он и его друзья пели в киртанах
+      Гауранги, и что Гаурачандра был на Бада-данде среди толпы вайшнавов; поздний «Чайтанья-бхагавата» Ишвары Даса
+      (XVII в.) называет в шествии киртана Нитьянанду, Рамананду, Балараму и Ачьютананду — Mukherjee (The Cult of
+      Jagannath, 1978, p. 314–315).
+    en: >-
+      CC Madhya 13.29–49 (two mridangas per party, fourteen drums; lead singers and dancers named). Outside the
+      hagiographies: the Oriya poet Achyutananda (one of the 'pancha-sakha') writes that he and his friends sang in
+      Gauranga's kirtans and that Gaurachandra was on the Bada-danda amid a crowd of Vaishnavas; the later
+      Chaitanya-bhagavata of Ishvara Dasa (17th c.) names Nityananda, Ramananda, Balarama and Achyutananda in the
+      kirtan procession — Mukherjee (The Cult of Jagannath, 1978, pp. 314–315).
   text:
     ru: >-
       Махапрабху сам распределил преданных: четыре группы по шесть певцов — ведущий и пятеро подпевающих, — с танцором и
@@ -135,7 +188,7 @@
       the chariot, two at its sides and one behind; fourteen mridangas thundered at once. Before the kirtan the Lord
       Himself adorned everyone with garlands and sandal paste.
   hagiography: ["ЧЧ Мадхья 13.29–49"]
-  sources: []
+  sources: ["Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Mukherjee, p. 314–315"]
   images: [{file: "material-culture/img/wellcome-chaitanya-followers-kirtan-procession-lithograph.jpg", license: "PD (Public Domain Mark 1.0)", author: "неизвестный бенгальский мастер (Калькутта, батталская литография).", url: "https://wellcomecollection.org/works/gjy4r854", note: "XIX в. (в каталоге без даты; стиль — 1870–1890-е).; Wellcome Collection, London — 26179i (Sierra b11840262; image L0079921)."},
            {file: "material-culture/img/calcutta-art-studio-chaitanya-devotees-kirtan-chromolitho.jpg", license: "PD (Public Domain Mark 1.0)", author: "Calcutta Art Studio (185 Bowbazar Street, Calcutta)", url: "https://wellcomecollection.org/works/cqkxvkhr", note: "ок. 1880-х (в каталоге без даты; студия работала с 1878).; Wellcome Collection — 26213i (b11840602; image V0045019)."}]
   game: {model: "7 групп по 6–8 человек; 14 кхолов, караталы", where: ["puri/bada-danda"]}
@@ -145,8 +198,14 @@
   rubric: puri
   era_evidence: hagiography
   evidence_note:
-    ru: "ЧЧ Мадхья 12.77–108 (сотня новых кувшинов, метёлки; вода, выплёскиваемая на потолок; Господь вытирает алтарь Своей одеждой)."
-    en: "CC Madhya 12.77–108 (a hundred new pots, brooms; water thrown onto the ceiling; the Lord polishes the altar with His own cloth)."
+    ru: >-
+      ЧЧ Мадхья 12.77–108 (сотня новых кувшинов, метёлки; вода, выплёскиваемая на потолок; Господь вытирает алтарь
+      Своей одеждой). Mukherjee (The Cult of Jagannath, 1978, p. 311) относит описанную в ЧЧ Ратха-ятру с уборкой
+      Гундичи к 1512 г.
+    en: >-
+      CC Madhya 12.77–108 (a hundred new pots, brooms; water thrown onto the ceiling; the Lord polishes the altar with
+      His own cloth). Mukherjee (The Cult of Jagannath, 1978, p. 311) dates the Ratha-yatra with the Gundicha cleaning
+      described in CC to 1512.
   text:
     ru: >-
       Накануне Ратха-ятры Махапрабху попросил у настоятеля сотню новых глиняных кувшинов и метёлки и вместе с преданными
@@ -159,7 +218,7 @@
       onto the walls and vault, washed the bhoga-mandir and the courtyard. Hundreds carried water from the tank; the
       Lord polished the altar with His own cloth — so is the heart cleansed for the Lord to sit there.
   hagiography: ["ЧЧ Мадхья 12.77–108"]
-  sources: []
+  sources: ["Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Mukherjee, p. 311"]
   images: []
   game: {model: "новые красные кувшины рядами; метёлки из прутьев/пальмовых жилок; лужи на каменном полу",
          where: ["puri/gundicha"]}
