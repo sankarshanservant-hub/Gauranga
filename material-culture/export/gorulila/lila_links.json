@@ -2730,6 +2730,183 @@
  "cc-4173": [
   "mc-shaka-era"
  ],
+ "lcm-0002": [
+  "mc-vaidya-physician"
+ ],
+ "lcm-0003": [
+  "mc-languages"
+ ],
+ "lcm-0014": [
+  "mc-jackal"
+ ],
+ "lcm-0035": [
+  "mc-jamun-jambu",
+  "mc-ulu-dhvani"
+ ],
+ "lcm-0036": [
+  "mc-ashta-kalai",
+  "mc-auspicious-gifts",
+  "mc-birth-music",
+  "mc-hl-baby-chooses-book",
+  "mc-hl-bitter-name",
+  "mc-name-nimai",
+  "mc-neem-tree",
+  "mc-oil-turmeric-kajal",
+  "mc-sindur-kunkuma",
+  "mc-tilak-shikha-thread"
+ ],
+ "lcm-0038": [
+  "mc-annaprashana",
+  "mc-child-ornaments",
+  "mc-namakarana"
+ ],
+ "lcm-0039": [
+  "mc-courtyard"
+ ],
+ "lcm-0040": [
+  "mc-ascetic-bed",
+  "mc-bed-cradle",
+  "mc-dairy",
+  "mc-silk-kinds"
+ ],
+ "lcm-0041": [
+  "mc-chala-hut",
+  "mc-conch-and-bells",
+  "mc-footwear",
+  "mc-homestead-quarters"
+ ],
+ "lcm-0044": [
+  "mc-hl-new-pot-every-time",
+  "mc-pot-heap"
+ ],
+ "lcm-0048": [
+  "mc-hl-unstitched-clothes",
+  "mc-sari"
+ ],
+ "lcm-0049": [
+  "mc-oil-before-bath",
+  "mc-puppy"
+ ],
+ "lcm-0051": [
+  "mc-banyan-shashthi",
+  "mc-cooking-for-vishnu",
+  "mc-dairy",
+  "mc-grass-in-teeth",
+  "mc-hl-unstitched-clothes",
+  "mc-sari",
+  "mc-women-modesty"
+ ],
+ "lcm-0052": [
+  "mc-child-dress",
+  "mc-homestead-quarters",
+  "mc-teasing-shrihatta"
+ ],
+ "lcm-0059": [
+  "mc-silk-kinds"
+ ],
+ "lcm-0061": [
+  "mc-cleansers",
+  "mc-hl-long-hair",
+  "mc-mens-hair",
+  "mc-oil-before-bath"
+ ],
+ "lcm-0063": [
+  "mc-ekadashi",
+  "mc-ekadashi-food"
+ ],
+ "lcm-0066": [
+  "mc-languages"
+ ],
+ "lcm-0072": [
+  "mc-sari-names",
+  "mc-silk-kinds",
+  "mc-sindur-kunkuma",
+  "mc-womens-festive-attire"
+ ],
+ "lcm-0073": [
+  "mc-hl-wedding-fireworks",
+  "mc-wedding-rite",
+  "mc-women-modesty"
+ ],
+ "lcm-0076": [
+  "mc-durva-blessing"
+ ],
+ "lcm-0079": [
+  "mc-ganga-fish"
+ ],
+ "lcm-0080": [
+  "mc-crocodiles",
+  "mc-turtles-dolphins"
+ ],
+ "lcm-0085": [
+  "mc-women-modesty"
+ ],
+ "lcm-0086": [
+  "mc-champaka",
+  "mc-pan"
+ ],
+ "lcm-0087": [
+  "mc-sari-names",
+  "mc-silk-kinds",
+  "mc-womens-festive-attire"
+ ],
+ "lcm-0088": [
+  "mc-silk-kinds",
+  "mc-wedding-rite",
+  "mc-womens-festive-attire"
+ ],
+ "lcm-0090": [
+  "mc-shraddha-gaya"
+ ],
+ "lcm-0106": [
+  "mc-cattle-buffalo",
+  "mc-water-birds"
+ ],
+ "lcm-0111": [
+  "mc-fruits-offering"
+ ],
+ "lcm-0117": [
+  "mc-parrots-mynas"
+ ],
+ "lcm-0133": [
+  "mc-kaupina-bahirvasa"
+ ],
+ "lcm-0149": [
+  "mc-colours",
+  "mc-hl-blue-cloth"
+ ],
+ "lcm-0172": [
+  "mc-ganga-puja"
+ ],
+ "lcm-0175": [
+  "mc-sannyasi-etiquette"
+ ],
+ "lcm-0180": [
+  "mc-sannyasa-katwa"
+ ],
+ "lcm-0197": [
+  "mc-festival-year"
+ ],
+ "lcm-0202": [
+  "mc-shraddha-gaya"
+ ],
+ "lcm-0212": [
+  "mc-jackal"
+ ],
+ "lcm-0213": [
+  "mc-arati"
+ ],
+ "lcm-0237": [
+  "mc-turban"
+ ],
+ "lcm-0240": [
+  "mc-ashoka-tree"
+ ],
+ "lcm-0241": [
+  "mc-bees",
+  "mc-koel",
+  "mc-spring-vasanta"
+ ],
  "mkc-0005": [
   "mc-hl-bitter-name",
   "mc-name-nimai"

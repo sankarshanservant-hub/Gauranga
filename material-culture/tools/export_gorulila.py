@@ -37,11 +37,21 @@ def parse_ref(r):
     if m:
         x = rng(m[3].strip())
         if x: return {'source': 'cc' if m[1] == 'ЧЧ' else 'cb', 'khanda': m[2], 'ch': x[0], 'from': x[1], 'to': x[2]}
+    m = re.match(r'Лочан,\s*([А-Яа-я-]+-кханда),\s*ч\.\s*(\d+),\s*ст\.\s*(\d+)(?:[–-](\d+))?', r)
+    if m and (m[1], int(m[2])) in LOCHANA_PORTION:
+        a = int(m[3])
+        return {'source': 'lochana-cm', 'khanda': LOCHANA_PORTION[(m[1], int(m[2]))], 'ch': 0, 'from': a, 'to': int(m[4] or a)}
     m = re.match(r'Мурари\s+(\d+),\s*сарга\s+(\d+)(?:,\s*ст\.\s*(\d+)(?:[–-](\d+))?)?', r)
     if m:
         a = int(m[3]) if m[3] else 1
         return {'source': 'murari-kcc', 'khanda': m[1], 'ch': int(m[2]), 'from': a, 'to': int(m[4]) if m[4] else (a if m[3] else 10 ** 6)}
     return None
+
+
+LOCHANA_PORTION = {}
+for _l in open(os.path.join(ROOT, 'lochana', 'Lochana-Chaitanya-Mangala-ru-full.md'), encoding='utf-8'):
+    _m = re.match(r'# (\S+-кханда), часть (\d+) \(порция (\d+)\)', _l)
+    if _m: LOCHANA_PORTION[(_m[1], int(_m[2]))] = f'lochana/ru/{_m[3]}.md'
 
 
 def lila_ranges(e):
@@ -55,6 +65,10 @@ def lila_ranges(e):
     elif src == 'cb':
         m = re.match(r'(Ади|Мадхья|Антья)\s+(\d+),\s*(\d+)(?:[–-](\d+))?', ref)
         if m: out.append((m[1], int(m[2]), int(m[3]), int(m[4] or m[3])))
+    elif src == 'lochana-cm':
+        for v in e.get('verses') or []:
+            try: out.append((v['file'], 0, int(v['from']), int(v.get('to') or v['from'])))
+            except (KeyError, ValueError, TypeError): pass
     elif src == 'murari-kcc':
         m = re.match(r'Пракрама\s+(\d+),\s*(.*)', ref)
         if m:
