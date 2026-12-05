@@ -1010,3 +1010,92 @@
     en: "The last Khilji sultan of Malwa; defeated and captured by Rana Sanga, he lost most of his lands. Babur mentions his dynasty as enfeebled."
   sources: ["Babur-nama, tr. Beveridge II (1922), p. 482"]
   events: [hv-1526-babur-rulers-of-hindustan]
+
+# ── Этап 2: португальцы и их бенгальские собеседники ──
+- id: hp-joao-coelho
+  ru: "Жуан Коэлью"
+  en: "João Coelho"
+  life: "в Бенгалии ок. 1516–1518"
+  role: {ru: "португальский посланец, первым достигший Читтагонга", en: "Portuguese envoy, first to reach Chittagong"}
+  summary:
+    ru: "Посланный Фернаном Пиришем ди Андраде, приплыл в Читтагонг на мусульманском судне раньше Силвейры. Наместник благоволил к нему как к настоящему посланцу и разрешил сойти на берег; Коэлью заступался за Силвейру, а затем ушёл в Китай."
+    en: "Sent by Fernão Peres de Andrade, he came to Chittagong on a Muslim vessel before Silveira. The governor favoured him as the genuine envoy and let him land; Coelho interceded for Silveira and then sailed on to China."
+  sources: ["Campos, History of the Portuguese in Bengal (1919), p. 27–29"]
+  events: [hv-1517-silveira-chittagong]
+
+- id: hp-lopo-soares
+  ru: "Лопу Соариш ди Албергария"
+  en: "Lopo Soares de Albergaria"
+  life: "губернатор Португальской Индии 1515–1518"
+  role: {ru: "губернатор, пославший Силвейру в Бенгалию", en: "governor who sent Silveira to Bengal"}
+  summary:
+    ru: "Преемник Албукерки. При нём португальцы снарядили первую официальную экспедицию в Бенгалию (Силвейра) и поставили форт на Цейлоне."
+    en: "Albuquerque's successor. Under him the Portuguese fitted out the first official expedition to Bengal (Silveira) and built a fort in Ceylon."
+  sources: ["Campos, History of the Portuguese in Bengal (1919), p. 27–29", "Sewell, A Forgotten Empire (1900), p. 410"]
+  events: [hv-1517-silveira-chittagong]
+
+- id: hp-ruy-vaz-pereira
+  ru: "Руй Ваш Перейра"
+  en: "Ruy Vaz Pereira"
+  life: "в Бенгалии 1526"
+  role: {ru: "капитан ежегодного корабля в Бенгалию", en: "captain of the annual ship to Bengal"}
+  summary:
+    ru: "Послан губернатором Лопу Вашем де Сампайю в 1526 г.; в Читтагонге захватил галеот персидского купца Шихаб-ад-дина, переделанный под португальский корабль."
+    en: "Sent by the governor Lopo Vaz de Sampaio in 1526; at Chittagong he seized the galleot of the Persian merchant Shihab-ud-din, disguised as a Portuguese vessel."
+  sources: ["Campos, History of the Portuguese in Bengal (1919), p. 29–31"]
+  events: [hv-1526-ruy-vaz-pereira]
+
+- id: hp-shihabuddin-merchant
+  ru: "Ходжа Шихаб-ад-дин"
+  en: "Khwaja Shihab-ud-din"
+  life: "в Бенгалии ок. 1526–1533"
+  role: {ru: "персидский купец Читтагонга", en: "Persian merchant of Chittagong"}
+  summary:
+    ru: "Богатый персидский купец; его галеот, переделанный под португальский, захватил Руй Ваш Перейра (1526). Чтобы вернуть имущество, он выкупил из плена у Худа-Бахш-хана Мартина Афонсу де Мелу и стал другом португальцев."
+    en: "A rich Persian merchant; his galleot, disguised as Portuguese, was seized by Ruy Vaz Pereira (1526). To recover his property he ransomed Martim Afonso de Melo from Khuda Bakhsh Khan and became a friend of the Portuguese."
+  sources: ["Campos, History of the Portuguese in Bengal (1919), p. 31–33"]
+  events: [hv-1526-ruy-vaz-pereira, hv-1528-melo-captivity]
+
+- id: hp-khuda-bakhsh-khan
+  ru: "Худа-Бахш-хан (Кодавашкан)"
+  en: "Khuda Bakhsh Khan (Codavascam)"
+  life: "наместник Чакарии ок. 1528"
+  role: {ru: "наместник Чакарии к югу от Читтагонга", en: "governor of Chakaria south of Chittagong"}
+  summary:
+    ru: "Вассал Махмуд-шаха, правивший Чакарией. Нанял потерпевших крушение португальцев Мелу воевать с соседом, затем заточил их и требовал выкуп."
+    en: "A vassal of Mahmud Shah who governed Chakaria. He hired Melo's shipwrecked Portuguese to fight a neighbour, then imprisoned them and demanded ransom."
+  sources: ["Campos, History of the Portuguese in Bengal (1919), p. 31–33"]
+  events: [hv-1528-melo-captivity]
+
+- id: hp-nuno-da-cunha
+  ru: "Нуну да Кунья"
+  en: "Nuno da Cunha"
+  life: "губернатор Португальской Индии 1529–1538"
+  role: {ru: "губернатор, при котором португальцы утвердились в Бенгалии", en: "governor under whom the Portuguese established themselves in Bengal"}
+  summary:
+    ru: "Слал в Бенгалию посольство Мелу (1533), карательный флот Менезеша (1534) и Диогу Ребелу (1535); при нём Махмуд-шах, теснимый Шер-ханом, впустил португальцев в Читтагонг и Саптаграм."
+    en: "He sent Melo's embassy to Bengal (1533), Menezes's punitive fleet (1534) and Diogo Rebelo (1535); under him Mahmud Shah, hard pressed by Sher Khan, admitted the Portuguese to Chittagong and Saptagrama."
+  sources: ["Campos, History of the Portuguese in Bengal (1919), p. 33–40"]
+  events: [hv-1533-melo-embassy-seized, hv-1534-chittagong-burned, hv-1535-teliagarhi-portuguese, hv-1536-portuguese-customs-houses]
+
+- id: hp-antonio-da-silva-menezes
+  ru: "Антониу да Силва Менезеш"
+  en: "António da Silva Menezes"
+  life: "в Бенгалии 1534"
+  role: {ru: "капитан карательного флота", en: "captain of the punitive fleet"}
+  summary:
+    ru: "Пришёл в Читтагонг с девятью кораблями требовать освобождения пленных; не получив их, сжёг большую часть города."
+    en: "Came to Chittagong with nine ships to demand the release of the captives; not receiving them, he burned most of the town."
+  sources: ["Campos, History of the Portuguese in Bengal (1919), p. 35–36"]
+  events: [hv-1534-chittagong-burned]
+
+- id: hp-diogo-rebelo
+  ru: "Диогу Ребелу"
+  en: "Diogo Rebelo"
+  life: "в Бенгалии 1535–36"
+  role: {ru: "португальский капитан, первым поднявшийся по Хугли", en: "Portuguese captain, first to sail up the Hooghly"}
+  summary:
+    ru: "Начальник жемчужных промыслов Коромандела; по поручению Нуну да Куньи пришёл в Саптаграм, прогнал оттуда суда из Камбея и через послов (своего племянника Диогу де Спинолу и Дуарте Диаша) потребовал у султана пленных. Махмуд-шах вернул двадцать два человека и стал искать союза с португальцами."
+    en: "Captain of the Coromandel pearl fisheries; on Nuno da Cunha's commission he came to Saptagrama, drove away ships from Cambay and through envoys (his nephew Diogo de Spindola and Duarte Dias) demanded the captives from the sultan. Mahmud Shah returned twenty-two men and sought alliance with the Portuguese."
+  sources: ["Campos, History of the Portuguese in Bengal (1919), p. 36–38"]
+  events: [hv-1535-teliagarhi-portuguese]

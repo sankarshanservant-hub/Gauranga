@@ -831,7 +831,7 @@
     en: "Portuguese had already visited Bengal as ordinary traders in other men's ships, but the first expedition sent by the governor was João da Silveira's. Arriving at Chittagong, the country's chief port, he found the Portuguese João Coelho there, who had come earlier in a Moorish vessel. The governor of Chittagong, a relative of a merchant whose ships Silveira had seized on the way, took him for a pirate: it came to gunfire, Silveira blockaded the port and starved in the bay all winter, but achieved nothing. Yet from then on a Portuguese ship with goods went to Bengal every year."
   kind: foreign
   region: [bengal, sea]
-  persons: [hp-joao-de-silveira]
+  persons: [hp-joao-de-silveira, hp-joao-coelho, hp-lopo-soares]
   places: ["#chattagrama"]
   sources: ["Campos, History of the Portuguese in Bengal (1919), p. 26–30"]
   hagiography: []
@@ -1026,7 +1026,7 @@
     en: "A storm cast the ships of the Portuguese captain Martim Afonso de Melo onto shoals off Arakan, and fishermen who promised to guide them to Chittagong led them instead to Chakaria — to the governor Khuda Bakhsh Khan. He hired the Portuguese to fight a neighbour and after the victory imprisoned them. It was said that local brahmanas sacrificed the captain's young nephew. In 1529 a rich Persian merchant, Khwaja Shihab-ud-din, whose ship the Portuguese had seized and returned, ransomed the prisoners for three thousand cruzados."
   kind: foreign
   region: [bengal, sea]
-  persons: [hp-martim-afonso-de-melo]
+  persons: [hp-martim-afonso-de-melo, hp-khuda-bakhsh-khan, hp-shihabuddin-merchant]
   places: ["#chattagrama"]
   sources: ["Campos, History of the Portuguese in Bengal (1919), p. 30–33"]
   hagiography: []
@@ -1151,7 +1151,7 @@
     en: "Martim Afonso de Melo arrives at Chittagong with five ships and sends an envoy to Gauda with gifts — horses, brocade and boxes of rose water. Mahmud Shah, gnawed, people said, by remorse for his nephew's murder, recognises among the gifts rose water plundered by a Portuguese corsair from a Muslim ship, and flies into a rage. His officer invites the captain and forty Portuguese to a feast in a courtyard ringed by verandas, leaves pleading illness, and the guests are met with arrows and gunfire. The survivors are led in chains to Gauda; the envoys are thrown into prison."
   kind: foreign
   region: [bengal, sea]
-  persons: [hp-martim-afonso-de-melo, hp-mahmud-shah-iii]
+  persons: [hp-martim-afonso-de-melo, hp-mahmud-shah-iii, hp-nuno-da-cunha]
   places: ["#chattagrama", "#gauda"]
   sources: ["Campos, History of the Portuguese in Bengal (1919), p. 33–35"]
   hagiography: []
@@ -1169,7 +1169,7 @@
     en: "The Governor of Goa, Nuno da Cunha, sends nine ships under António da Silva Menezes with a demand to free the prisoners within a month — or war 'with fire and blood'. Mahmud Shah does not release Melo but asks for Portuguese carpenters and jewellers. The month runs out, and Menezes burns most of Chittagong, killing and carrying off people. From then on the word 'firingi' sounds like a threat on the Bengal coast."
   kind: foreign
   region: [bengal, sea]
-  persons: [hp-mahmud-shah-iii, hp-martim-afonso-de-melo]
+  persons: [hp-mahmud-shah-iii, hp-martim-afonso-de-melo, hp-nuno-da-cunha, hp-antonio-da-silva-menezes]
   places: ["#chattagrama"]
   sources: ["Campos, History of the Portuguese in Bengal (1919), p. 35–36"]
   hagiography: []
@@ -1204,7 +1204,7 @@
     en: "The Portuguese captain Diogo Rebelo arrives at Saptagram and threatens to do to the port what was done to Chittagong; Mahmud Shah, pressed by Sher Khan, now seeks friendship himself, frees twenty-two prisoners and sends an envoy to Goa. For the first time a Portuguese vessel sails up the Hugli to Gauda itself. Portuguese with guns defend the passes of Teliagarhi and Sikrigali near Rajmahal — the 'gates of Bengal' between the Ganga and the hills; but Sher Khan goes round by another road, and the sultan buys him off with a huge sum."
   kind: war
   region: [bengal, sea]
-  persons: [hp-mahmud-shah-iii, hp-sher-shah, hp-martim-afonso-de-melo]
+  persons: [hp-mahmud-shah-iii, hp-sher-shah, hp-martim-afonso-de-melo, hp-diogo-rebelo, hp-nuno-da-cunha]
   places: ["#saptagrama", "#gauda"]
   sources: ["Campos, History of the Portuguese in Bengal (1919), p. 36–39", "Stewart, History of Bengal (1813), p. 120"]
   hagiography: []
@@ -1222,7 +1222,7 @@
     en: "In gratitude for their help Mahmud Shah does not let the Portuguese build forts but grants them factories and custom-houses: Nuno Fernandes Freire becomes chief of the Chittagong custom-house with land and houses and the right to collect rent from Muslims and Hindus, and João Correa receives the custom-house of Saptagram. The people marvel at the power given to foreigners. So arose the 'Great Haven' (Porto Grande, Chittagong) and the 'Little Haven' (Porto Pequeno, near Saptagram) — the beginning of Portuguese Bengal."
   kind: foreign
   region: [bengal, sea]
-  persons: [hp-mahmud-shah-iii, hp-martim-afonso-de-melo]
+  persons: [hp-mahmud-shah-iii, hp-martim-afonso-de-melo, hp-nuno-da-cunha]
   places: ["#chattagrama", "#saptagrama"]
   sources: ["Campos, History of the Portuguese in Bengal (1919), p. 39", "Bhaduri, Social Formation in Medieval Bengal (2001), p. 218–221"]
   hagiography: []
@@ -2361,3 +2361,21 @@
   period: P15
   evidence: scholarship
   disputed: {ru: "Сикхские источники дают 1538 или 1539 г. (Асу самвата 1595/1596).", en: "Sikh sources give 1538 or 1539 (Assu, Sambat 1595/1596)."}
+
+# ═════════════ Этап 2: португальцы в Бенгалии (Campos 1919) ═════════════
+- id: hv-1526-ruy-vaz-pereira
+  date: {year: 1526, precision: year}
+  title: {ru: "Ежегодный корабль в Бенгалию: Руй Ваш Перейра в Читтагонге", en: "The annual ship to Bengal: Ruy Vaz Pereira at Chittagong"}
+  text:
+    ru: "Со времён Силвейры у португальцев завёлся обычай ежегодно отправлять в Бенгалию корабль с товарами. В 1526 г. губернатор Лопу Ваш де Сампайю посылает Руя Ваша Перейру. В гавани Читтагонга тот видит галеот богатого персидского купца Ходжи Шихаб-ад-дина, построенный на португальский лад — чтобы грабить суда и сваливать вину на «фиринги», — и захватывает его со всем грузом. Этот захват через несколько лет поможет выкупить из плена Мартина Афонсу де Мелу."
+    en: "Since Silveira's time the Portuguese had made it a custom to send a ship with goods to Bengal every year. In 1526 the governor Lopo Vaz de Sampaio sends Ruy Vaz Pereira. In Chittagong harbour he sees a galleot of the rich Persian merchant Khwaja Shihab-ud-din, built in the Portuguese fashion — to plunder ships and lay the blame on the 'Feringhis' — and seizes it with all its cargo. A few years later this seizure would help ransom Martim Afonso de Melo from captivity."
+  kind: foreign
+  region: [bengal, sea]
+  persons: [hp-ruy-vaz-pereira, hp-shihabuddin-merchant]
+  places: ["#chattagrama"]
+  sources: ["Campos, History of the Portuguese in Bengal (1919), p. 29–31 (по де Барросу, Dec. IV, pt. II, p. 466–467)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P14
+  evidence: later-chronicle
