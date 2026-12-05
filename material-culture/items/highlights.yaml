@@ -1359,7 +1359,8 @@
       put his food in an earthen bowl, and he drank sour rice-water — seven pots at a go, as the poet jokes.
   hagiography: ["ЧБ Мадхья 9.45"]
   sources: ["Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 35–36",
-            "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 223–224"]
+            "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 223–224",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31; перевод — primary/chandimangal/02-market.md"]
   see: [mc-phullara-market, mc-hunters-supper, mc-chamara-chhatra, mc-hat-market, mc-kanji, mc-bari,
         mc-hl-cowrie-chicken]
   images: []
@@ -1399,7 +1400,8 @@
   hagiography: ["ЧЧ Мадхья 3.43–50", "ЧЧ Мадхья 15.54–55"]
   sources: ["Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141",
             "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 57",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 20–21, s.v. Bengali food"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 20–21, s.v. Bengali food",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
   see: [mc-khullana-kitchen, mc-shukta, mc-meal-serving, mc-vegetable-dishes, mc-bari, mc-dugdha-lau,
         mc-hl-pungency-without-chili, mc-eating-etiquette]
   images: []
@@ -1806,13 +1808,17 @@
       преданности Его спутников и воодушевлении последователей как о недавнем, лично пережитом — по Das Gupta (1914,
       с. 60), который видит в этом знак того, как глубоко учение Чайтаньи проникло в народ. Поэма написана по велению
       богини во сне, ради распространения её почитания (там же, с. 61–64). Почитание Чанди в житиях —
-      mc-chandi-worship.
+      mc-chandi-worship. Издание 1868 г.: поклонение Шри Чайтанье во вступлении — с. 2 (переведено полностью,
+      07-intro.md); купец Дханапати кланяется стопам Махапрабху в Навадвипе на пути по Ганге — с. 123.5
+      (05-voyage.md).
     en: >-
-      Mukundaram, Chandi-mangala (c. 1590): among the opening invocations is a salutation to Chaitanya; the poet speaks of
-      the devotion of His companions and the fervour of His followers as something recent and personally known — after
-      Das Gupta (1914, p. 60), who sees in it a sign of how deeply Chaitanya's teaching had entered the people. The poem
-      was written at the goddess's bidding in a dream, to spread her worship (ibid., p. 61–64). Worship of Chandi in the
-      hagiographies — mc-chandi-worship.
+      Mukundaram, Chandi-mangala (c. 1590): among the opening invocations is a salutation to Chaitanya; the poet
+      speaks of the devotion of His companions and the fervour of His followers as something recent and personally
+      known — after Das Gupta (1914, p. 60), who sees in it a sign of how deeply Chaitanya's teaching had entered the
+      people. The poem was written at the goddess's bidding in a dream, to spread her worship (ibid., p. 61–64).
+      Worship of Chandi in the hagiographies — mc-chandi-worship. 1868 ed.: the invocation of Sri Chaitanya in the
+      introduction is p. 2 (translated in full, 07-intro.md); the merchant Dhanapati bows at Mahaprabhu's feet in
+      Navadvipa on his Ganga voyage — p. 123.5 (05-voyage.md).
   text:
     ru: >-
       Около 1590 г. бедный брахман Мукундарам, бежавший от притеснений сборщиков подати, увидел во сне богиню Чанди, и
@@ -1827,7 +1833,9 @@
       of His companions and of His followers' kirtans as something he had seen himself. Half a century after
       Mahaprabhu's departure, even singers of another cult could not begin a song without remembering His name.
   hagiography: []
-  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 60–64"]
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 60–64",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 2, 123; перевод — primary/chandimangal/07-intro.md",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 123; перевод — primary/chandimangal/05-voyage.md"]
   see: [mc-chandi-worship, mc-sacred-books, mc-house-kirtan, mc-dreams, mc-peasant-revenue]
   images: []
   game: {model: "—", where: ["navadvipa"], notes: "сводная карточка «знаете ли вы»"}
@@ -1866,7 +1874,8 @@
       passing the 'land of the Firinghis', pull at the oars without a pause. Such ships were rowed by 'Bangal' sailors
       from Chittagong, and the poet merrily mimics their eastern speech, with 'h' for 's'.
   hagiography: []
-  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 188–189"]
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 188–189",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 149–150; перевод — primary/chandimangal/05-voyage.md"]
   see: [mc-foreign-merchants, mc-sea-trade-malacca, mc-bengal-neighbours, mc-languages, mc-boat-types]
   images: []
   game: {model: "—", where: ["ganga-ghat"], notes: "сводная карточка «знаете ли вы»"}

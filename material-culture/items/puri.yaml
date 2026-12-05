@@ -58,7 +58,8 @@
             "Achaya, Indian Food: A Historical Companion (1994), p. 65, 68",
             "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Tripathi, p. 286–287, 300–302",
             "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Hein, p. 442",
-            "Хари-бхакти-виласа 9.326–356 (санскр., ОД)"]
+            "Хари-бхакти-виласа 9.326–356 (санскр., ОД)",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 148–149; перевод — primary/chandimangal/05-voyage.md"]
   images: [{file: "material-culture/img/puri-painting-jagannath-temple-pilgrims.jpg", license: "PD (Public Domain Mark 1.0)", author: "живописец-читракар из Пури (патачитра, «карта храма»)", url: "https://wellcomecollection.org/works/ma8nvaca", note: "ок. 1880–1910.; Wellcome Collection — 45186i (b12029981), холст, темпера, 122 × 194,5 см."}]
   game: {model: "стопка новых глиняных горшков с рисом и овощами, перевязанных; корзины", where: ["puri/temple-kitchen"]}
 

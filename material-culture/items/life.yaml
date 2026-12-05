@@ -426,7 +426,8 @@
   sources: ["Hobson-Jobson, 1903, s.v. RUTTEE, SEER, MAUND",
             "J. Prinsep, Essays on Indian Antiquities… Useful Tables, 1858, vol. II, p. 96–97",
             "Tarafdar, Husain Shahi Bengal (1965), с. 133, 152–156",
-            "Pires, Suma Oriental (ed. Cortesão 1944), p. 95"]
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 95",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 45–46; перевод — primary/chandimangal/02-market.md"]
   images: []
   game: {model: "ювелирные весы-коромысло (бронза, чашки ⌀ 4 см) и горсть семян рати; базарные весы с чашами из
          бамбуковых корзин", where: ["navadvipa/market"], notes: "алое семя Abrus — заметная игровая мелочь"}
@@ -1004,7 +1005,8 @@
       but knows that a devotee's destiny is decided not by a planet but by Krishna's will.
   hagiography: ["ЧБ Ади 12.153–171", "ЧЧ Ади 17.103–112", "ЧБ Ади 6.2", "ЧБ Ади 10.79", "ЧБ Ади 10.90",
                 "ЧБ Ади 15.73", "ЧБ Ади 15.103", "ЧЧ Ади 14.18", "ЧБ Ади 14.155"]
-  sources: ["Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 438"]
+  sources: ["Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 438",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 54, 121, 133; перевод — primary/chandimangal/04-city.md"]
   images: []
   game: {model: "астролог на циновке: пальмовая рукопись-панджика, мел, доска с расчерченными домами гороскопа",
          where: ["navadvipa/lane"], notes: "NPC: «благой час» для квеста"}
@@ -1312,7 +1314,8 @@
             "Karim, Social History of the Muslims in Bengal (1959), с. 193",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 90–92, 164",
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 125–127, 214",
-            "Dimock, «Hinduism and Islam in Medieval Bengal», in Baumer (ed.), Aspects of Bengali History and Society (1975), p. 9"]
+            "Dimock, «Hinduism and Islam in Medieval Bengal», in Baumer (ed.), Aspects of Bengali History and Society (1975), p. 9",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 53–54; перевод — primary/chandimangal/04-city.md"]
   images: []
   game: {model: "дервиш: чёрная или латаная накидка, чётки-тасбих, посох; небольшая гробница-даргах с покрывалом",
          where: ["travel/prayaga-road"], notes: "почтительно; см. mc-muslims-in-the-lilas, mc-muslim-dress"}

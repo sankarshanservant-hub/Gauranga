@@ -122,7 +122,8 @@
       the rains; in the dry heat shallow dishes of water were set beneath the web.
   hagiography: ["ЧБ Ади 12.108–112 (ткач и Нимай; см. mc-weaver)"]
   sources: ["Taylor 1840, с. 172–174",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 169, 171"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 169, 171",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 53–55; перевод — primary/chandimangal/04-city.md"]
   images: []
   game: {model: "низкий горизонтальный станок над ямой (≈1×2 м), ткач сидит на краю ямы; бамбуковый навес-циновка; колья для основы во дворе",
          where: ["navadvipa/weavers"]}
@@ -258,7 +259,8 @@
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 103, 159",
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 177",
             "Bhushan, The Costumes and Textiles of India (1958), p. 87",
-            "Habib, An Atlas of the Mughal Empire (1982), листы 11B, 12B; Notes, с. 48–49, 51"]
+            "Habib, An Atlas of the Mughal Empire (1982), листы 11B, 12B; Notes, с. 48–49, 51",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 97, 98, 101; перевод — primary/chandimangal/06-rites.md"]
   images: []
   visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11B (PDF 38)", "shows": "значки шелководства, эри-шёлка (Гхорагхат) и тасара (Удайгандж, Касиари); «Major Silk Mart» у Касимбазара", "use": "слой «шёлк» на карте округов"}]
   game: {model: "три мотка: белый блестящий (пат), золотисто-бурый (тасар), жёлтый (мунга); сари гарад — белое с красной каймой",
@@ -741,7 +743,8 @@
             "Tarafdar, Husain Shahi Bengal (1965), с. 313, 316",
             "Karim, Social History of the Muslims in Bengal (1959), с. 192–193",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 91–92, 116",
-            "Bhushan, The Costumes and Textiles of India (1958), p. 28, 30"]
+            "Bhushan, The Costumes and Textiles of India (1958), p. 28, 30",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 53–54; перевод — primary/chandimangal/04-city.md"]
   images: []
   game: {model: "кази: белая длинная рубаха-джама до щиколоток, шёлковый кушак, кинжал, белая шапочка/малая чалма, кожаные туфли; слуга с павлиньим опахалом",
          where: ["navadvipa/kazi-house", "gauda/court"]}

@@ -191,7 +191,8 @@
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 141",
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 440",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 22, s.v. Bengali food (bell-metal thala and bowls)",
-            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 159–160, 181–182"]
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 159–160, 181–182",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 56; перевод — primary/chandimangal/04-city.md"]
   images: []
   game: {model: "кансовое блюдо Ø 30 см (золотисто-серое), латунная лота с узким горлом, медная чаша",
          where: ["mishra-house/kitchen", "mishra-house/thakur-ghar"], codex: hs_brass}
@@ -567,7 +568,8 @@
       Bengali village.
   hagiography: []
   sources: ["Day 1874, с. 29 (дхенки на веранде хижины-дхенкишалы)",
-            "Achaya, Indian Food: A Historical Companion (1994), p. 101"]
+            "Achaya, Indian Food: A Historical Companion (1994), p. 101",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 52; перевод — primary/chandimangal/04-city.md"]
   images: [{file: "material-culture/img/dhenki-rice-husker-assam-photo.jpg", license: "CC-BY-SA 3.0", author: "PranjalBorah / Wikimedia Commons, CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:Dhenki_(Side_view).jpg", note: "; Wikimedia Commons."}]
   game: {model: "бревно 2–2,5 м на развилке, пест с железным кольцом, ямка в полу под навесом",
          where: ["mishra-house/backyard"]}

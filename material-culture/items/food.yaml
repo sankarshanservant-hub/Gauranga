@@ -64,7 +64,8 @@
             "Амиш 1902, с. 21 (шуктани подают первой справа: «сначала горькое»)",
             "Sen 1911, с. 247–248 (Рамешвара: «Sukta (the first curry)»)",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 140–141",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 235, s.v. shukto; p. 21, s.v. Bengali food"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 235, s.v. shukto; p. 21, s.v. Bengali food",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
   images: []
   game: {model: "чашечка из банановой коры с желтоватым овощным рагу, листья нима сверху", where: ["mishra-house/kitchen"],
          notes: "первая чашка справа от горки риса"}
@@ -271,7 +272,8 @@
             "Пак-пранали, с. 34 (лау: не едят в навами и в бхадру)",
             "Амиш 1902, с. 322–323 (лау гханта)",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 29, s.v. bottlegourd"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 29, s.v. bottlegourd",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
   images: []
   game: {model: "бутылочная тыква на соломенной крыше; глиняный горшок с белым молочным рагу", where: ["mishra-house/backyard", "mishra-house/kitchen"]}
 
@@ -371,7 +373,8 @@
             "Пак-пранали, с. 116 (зимой ман-качу кубиками кладут в дал)",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36, 140–141",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 9–10, s.v. aroids",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 20, s.v. Bengali food"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 20, s.v. Bengali food",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
   images: []
   game: {model: "заросль гигантского таро у пруда (листья до 1,5 м); клубень на кухне", where: ["mishra-house/backyard", "mishra-house/pond"]}
 
@@ -434,7 +437,8 @@
             "Sen 1922, с. 120 (⚠ по «Кадче»: бетхо-шак, «пробуждающий аппетит запахом»)",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 140–141",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 20, s.v. Bengali food",
-            "Achaya, Indian Food: A Historical Companion (1994), p. 129–130"]
+            "Achaya, Indian Food: A Historical Companion (1994), p. 129–130",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
   images: []
   game: {model: "грядка зелени у пруда; на листе — 6–10 горок тёмно-зелёного шака разных оттенков", where: ["mishra-house/backyard", "mishra-house/kitchen"]}
   todo: "отождествить ачьюта, кала, салинча, хеленча (бенгальские словари XIX в., Hunter, Watt); Ачая (1998, с. 20) перечисляет ачьюта, салинча, хиланча среди овощей XVI в., но не отождествляет"
@@ -482,7 +486,8 @@
                 "Джаянанда, фр. 10, дв. 20"]
   sources: ["Пак-пранали, с. 116 (сонамуг, правила дала)",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 140–141",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 166–167, s.v. mung"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 166–167, s.v. mung",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
   images: []
   game: {model: "глиняные чашечки с жёлтым жидким далом вокруг горки риса", where: ["mishra-house/kitchen"]}
 
@@ -580,7 +585,8 @@
                 "ЧЧ Антья 12.126", "Джаянанда, фр. 10, дв. 22–24", "Джаянанда, барамасья (Васу 1897), строфа 1"]
   sources: ["Миштанна-пак 1898, с. 260–263 (сару-чакли, бхапа-пули, дудхе аотано пули)",
             "Миштанна-пак 1898, с. 230 (питха в определённые дни года — «часть дхармы»; женское искусство)",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 53–54, 140–141"]
+            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 53–54, 140–141",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
   images: []
   game: {model: "белые пули-полумесяцы 6–8 см в миске с молоком; стопка тонких блинчиков", where: ["mishra-house/kitchen"]}
 
@@ -1439,7 +1445,8 @@
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36",
             "Tarafdar, Husain Shahi Bengal (1965), с. 331",
             "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 223–224",
-            "Achaya, Indian Food: A Historical Companion (1994), p. 133"]
+            "Achaya, Indian Food: A Historical Companion (1994), p. 133",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 131; перевод — primary/chandimangal/01-kitchen.md"]
   images: []
   game: {model: "глубокий глиняный горшок с рисом под водой, накрытый тканью", where: ["mishra-house/kitchen"]}
 
@@ -1542,7 +1549,8 @@
             "Day 1874, с. 40–42 (слева — кувшин воды, справа — соль)",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 141",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 21–22, s.v. Bengali food",
-            "Achaya, Indian Food: A Historical Companion (1994), p. 129–130 (порядок бенгальского обеда, схема подачи)"]
+            "Achaya, Indian Food: A Historical Companion (1994), p. 129–130 (порядок бенгальского обеда, схема подачи)",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
   images: []
   game: {model: "раскладка на листе: горка риса в центре; 8–12 чашечек вокруг; кувшин слева; соль и лимон на краю",
          where: ["mishra-house/kitchen", "mishra-house/courtyard"], notes: "интерактивно: игрок «ест по порядку»"}
@@ -1638,7 +1646,8 @@
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36, 141",
             "Achaya, Indian Food: A Historical Companion (1994), p. 65–66 (eating rituals; Box 11: good host and honoured guest)",
-            "Хари-бхакти-виласа 9.357–387 (санскр., ОД)"]
+            "Хари-бхакти-виласа 9.357–387 (санскр., ОД)",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
   images: []
   game: {model: "ряды сидящих на полу с листами; хозяйка с корзиной и половником обходит ряд", where: ["mishra-house/courtyard"]}
   todo: "PD-цитата о еде правой рукой именно для Бенгалии (Ward 1817?); пока — общая норма по Achaya 1994, p. 66."
@@ -1753,7 +1762,8 @@
   hagiography: ["ЧЧ Мадхья 4.120–125", "ЧЧ Мадхья 15.205", "ЧЧ Мадхья 15.243", "ЧЧ Антья 6.284–325",
                 "ЧЧ Антья 10.140–141", "ЧЧ Антья 10.152–155", "ЧЧ Антья 12.122"]
   sources: ["«Амрита-праваха-бхашья» к ЧЧ Мадхья 4 (Господь по пути собирает подаяние)",
-            "«Анубхашья» к ЧЧ Антья 6.270 (аштапана — восемь пан = 640 каури)"]
+            "«Анубхашья» к ЧЧ Антья 6.270 (аштапана — восемь пан = 640 каури)",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 18; перевод — primary/chandimangal/01-kitchen.md"]
   images: []
   game: {model: "санньяси с водяным сосудом (карангой) у двери; отдельная комната для бхикши с двумя дверями",
          where: ["puri/sarvabhauma-house", "puri/lion-gate"]}
@@ -1903,7 +1913,8 @@
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 93",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 42–43, s.v. chilli",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 182, s.v. pepper, long; pepper, round",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 80, s.v. ginger; p. 56, s.v. cumin; p. 230, s.v. saunf; p. 37, s.v. cardamom; p. 10, s.v. asafoetida; p. 36, s.v. camphor"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 80, s.v. ginger; p. 56, s.v. cumin; p. 230, s.v. saunf; p. 37, s.v. cardamom; p. 10, s.v. asafoetida; p. 36, s.v. camphor",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
   images: []
   game: {model: "мешочки и плошки: чёрный перец, сухие стручки чаи, имбирь, куркума, тмин, кориандр; камфора — белые кристаллы",
          where: ["mishra-house/kitchen", "navadvipa/market"], notes: "никаких красных стручков чили"}

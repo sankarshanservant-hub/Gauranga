@@ -341,7 +341,8 @@
       price of goods brought in.
   hagiography: ["ЧБ Антья 5.443–468", "ЧЧ Антья 6.17"]
   sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 176, 180–183, 212, 217–223",
-            "Habib, An Atlas of the Mughal Empire (1982), листы 11A, 11B; Notes, с. 44–45, 47–48"]
+            "Habib, An Atlas of the Mughal Empire (1982), листы 11A, 11B; Notes, с. 44–45, 47–48",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 123–124; перевод — primary/chandimangal/05-voyage.md"]
   images: []
   visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11B (PDF 38)", "shows": "Сатгаон на Сарасвати у Тривени, Хугли, Чинсура; эстуарий Хугли, якорные стоянки у о. Сагар, опасные мели", "use": "расположение порта и устья для карты"}, {"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11A (PDF 37)", "shows": "саркары Сатгаон и Читтагонг; Читтагонг у Аракана", "use": "границы для политического слоя карты"}]
   game: {model: "речная пристань с навесами-складами; морская джонка у причала; лодки-перевозчики",

@@ -82,7 +82,8 @@
       by just such a kamar.
   hagiography: ["ЧЧ Мадхья 4.49", "ЧБ Антья 5.663"]
   sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 158",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 173, 228"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 173, 228",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 55–56; перевод — primary/chandimangal/04-city.md"]
   images: []
   game: {model: "кузня под соломенным навесом: горн в земле, кожаные мехи, каменная или железная наковальня, молот, клещи; ряд заступов и топоров",
          where: ["navadvipa/market"]}
@@ -119,7 +120,8 @@
       with special mercy and showed him His eternal form — and the tailor, dropping his needle, danced and cried: 'I
       see! I see!'. So a simple Muslim craftsman became one of the best of Vaishnavas.
   hagiography: ["ЧЧ Ади 17.231–232"]
-  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 159"]
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 159",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 55–56; перевод — primary/chandimangal/04-city.md"]
   images: []
   game: {model: "портной, сидящий на циновке: игла, ножницы, моток нити, отрез белой ткани на коленях",
          where: ["navadvipa/shrivasa-house"], notes: "NPC: портной Шриваса"}
@@ -134,18 +136,21 @@
       Мукундарам, «Чанди-мангал» (ок. 1590), по пересказу Das Gupta (1914, с. 178): отца незамужней 12-летней дочери
       порицают — счастлив и угоден богам тот, кто выдаст дочь на девятом году, а ещё лучше — на седьмом; герой второй
       повести женат в 11 лет; холостяк в 25 лет — предмет жалости. Фитч (1585–86) о людях по верхней Ганге: дочерей
-      выдают «в 10 лет или раньше» (Das Gupta, с. 131); в Бурханпуре — свадьбы мальчиков 8–10 и девочек 5–6 лет,
-      живут вместе лишь с 10 лет (с. 128). Жития возраста невест Господа прямо не называют; первая свадьба Нимая
-      завершила Его «школьные игры» (ЧЧ Ади 15.4, 15.30; ЧБ Ади 10.52 сл.). Мукундарам и Фитч — через 50–60 лет после Махапрабху.
+      выдают «в 10 лет или раньше» (Das Gupta, с. 131); в Бурханпуре — свадьбы мальчиков 8–10 и девочек 5–6 лет, живут
+      вместе лишь с 10 лет (с. 128). Жития возраста невест Господа прямо не называют; первая свадьба Нимая завершила
+      Его «школьные игры» (ЧЧ Ади 15.4, 15.30; ЧБ Ади 10.52 сл.). Мукундарам и Фитч — через 50–60 лет после
+      Махапрабху. Изд. 1868: купец велит выдать дочь замуж, «как минует ей шесть лет» (с. 121.2, 05-voyage.md); отец
+      Кхулланы торопится со свадьбой, пока дочь не «вошла в возраст» (с. 76.3, 06-rites.md).
     en: >-
       Mukundaram, Chandi-mangala (c. 1590), as retold by Das Gupta (1914, p. 178): the father of an unmarried
       twelve-year-old daughter is rebuked — lucky and favoured by the gods is he who marries his daughter in her ninth
       year, and better still in her seventh; the hero of the second tale is married at 11; a bachelor of 25 is pitied.
-      Fitch (1585–86) of people on the upper Ganges: daughters are married 'at or before the age of 10' (Das Gupta,
-      p. 131); at Burhanpur boys of 8–10 and girls of 5–6 are wed and live together only from 10 (p. 128). The
+      Fitch (1585–86) of people on the upper Ganges: daughters are married 'at or before the age of 10' (Das Gupta, p.
+      131); at Burhanpur boys of 8–10 and girls of 5–6 are wed and live together only from 10 (p. 128). The
       hagiographies do not state the age of the Lord's brides; Nimai's first marriage closed His 'school pastimes' (CC
-      Adi 15.4, 15.30; CB Adi 10.52 ff.). Mukundaram and
-      Fitch are 50–60 years after Mahaprabhu.
+      Adi 15.4, 15.30; CB Adi 10.52 ff.). Mukundaram and Fitch are 50–60 years after Mahaprabhu. 1868 ed.: the
+      merchant orders a daughter to be married 'once she is past six' (p. 121.2, 05-voyage.md); Khullana's father
+      hurries the wedding before she 'comes of age' (p. 76.3, 06-rites.md).
   text:
     ru: >-
       Дочь в Бенгалии старались выдать рано: счастливым и угодным богам считался отец, устроивший свадьбу дочери на
@@ -160,7 +165,9 @@
       later. Boys were married at about eleven to sixteen, and a bachelor of twenty-five seemed to everyone a poor
       wretch. Nimai married as a young scholar: the wedding with Lakshmipriya closed His school years.
   hagiography: ["ЧЧ Ади 15.4", "ЧЧ Ади 15.30", "ЧБ Ади 10.52–76"]
-  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 128, 131, 178"]
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 128, 131, 178",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 121, 76; перевод — primary/chandimangal/05-voyage.md",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 76; перевод — primary/chandimangal/06-rites.md"]
   images: []
   game: {model: "—", where: ["mishra-house/courtyard"], notes: "реплики соседок о засидевшейся дочери"}
   todo: "Возраст Лакшмиприи и Вишнуприи при свадьбе — проверить по ЧБ Ади 10, 15 и Лочану; обычай второго обряда (переезд к мужу) в XVI в."
@@ -174,13 +181,16 @@
       Мукундарам, «Чанди-мангал» (ок. 1590), по пересказу Das Gupta (1914, с. 159–160, 163): за городом живут
       «махратты», чьё занятие — прокалывать больную селезёнку и снимать катаракту; Das Gupta сравнивает их с
       «мадрасскими лекарями» на улицах Калькутты своего времени. Рядом — вайдьи-сословные врачи (mc-vaidya-physician).
-      Способы лечения — по поздним описаниям (XIX в.), реконструкция. В житиях бродячие лекари не упомянуты.
+      Способы лечения — по поздним описаниям (XIX в.), реконструкция. В житиях бродячие лекари не упомянуты. Изд.
+      1868, с. 56.15: на одной стороне города селятся *мархатта* (মরহাট্টা) — бродячие лекари, вскрывающие селезёнку
+      ланцетом и прокалывающие бельмо; слово стоит в тексте издания.
     en: >-
       Mukundaram, Chandi-mangala (c. 1590), as retold by Das Gupta (1914, p. 159–160, 163): outside the town live
       'Marathas' whose occupation is to pierce a diseased spleen and couch cataracts; Das Gupta compares them with the
       'Madrasi doctors' in the Calcutta streets of his day. Alongside them — the vaidya physicians of caste
       (mc-vaidya-physician). Methods of treatment — from later (19th-c.) descriptions, a reconstruction. The
-      hagiographies do not mention wandering healers.
+      hagiographies do not mention wandering healers. 1868 ed., p. 56.15: on one side of the town settle the
+      *marhattas* — itinerant healers who lance the spleen and pierce cataracts; the word is in the edition's text.
   text:
     ru: >-
       Кроме домашних врачей-вайдьев, по городам ходили пришлые лекари с запада, из страны маратхов. Жили они за
@@ -194,11 +204,12 @@
       aside with a fine needle. After such treatment, it was said, a blind man saw the light again. They were paid on
       the spot and moved on to the next town.
   hagiography: []
-  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 159–160, 163"]
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 159–160, 163",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 56; перевод — primary/chandimangal/04-city.md"]
   images: []
   game: {model: "лекарь в тюрбане с кожаной сумкой: тонкие иглы, медный ланцет, мазь в раковине",
          where: ["navadvipa/market"]}
-  todo: "Описание прокола селезёнки и кушинга катаракты в Бенгалии — Ward (1815), Wise (1883)? Почему «махратты» — проверить по изданию Мукундарама 1868."
+  todo: "Описание прокола селезёнки и кушинга катаракты в Бенгалии — Ward (1815), Wise (1883)? Почему мастеров зовут «маратхами» — по изданию 1868 слово подтверждено, объяснения нет."
 
 - id: mc-town-quarters
   title: {ru: "Город по кварталам: кто где жил", en: "A town by quarters: who lived where"}
@@ -217,7 +228,8 @@
       зажигают светильники в зале пира, сидят кружками и толкуют Коран, носят туго завязанные штаны и «десятиполосные»
       шапки; некоторые женятся по индусскому обычаю; обращённых из индусов зовут пренебрежительно *гарсал*. Bhaduri
       (2001, с. 169): у Мукундарама 15 мусульманских ремесленных «каст» — ткачи, мастера станков, портные, вязальщики
-      шнуров, красильщики, лучники, бумажники.
+      шнуров, красильщики, лучники, бумажники. Сверено с изд. 1868 (с. 53–55): мусульмане поселены на западе, каястхи
+      — на юге; полный перечень каст и ремёсел — 04-city.md.
     en: >-
       Mukundaram, Chandi-mangala (c. 1590), the founding of the town of Gujarat by the hunter Kalaketu — as retold by
       Das Gupta (1914, p. 89–93, 155–160, 167–168): Muslims at the west end with their Husain-bati and maktabs;
@@ -230,7 +242,8 @@
       times, tell beads, light evening lamps in the pir's hall, sit in circles discussing the Quran, wear tightly tied
       trousers and 'ten-striped' caps; some marry by Hindu custom; converts from Hinduism are scornfully called
       *garsal*. Bhaduri (2001, p. 169): Mukundaram lists 15 Muslim craft 'castes' — weavers, loom-makers, tailors,
-      cord-makers, dyers, bowyers, paper makers.
+      cord-makers, dyers, bowyers, paper makers. Checked against the 1868 ed. (pp. 53–55): the Muslims are settled in
+      the west, the Kayasthas in the south; the full list of castes and crafts is in 04-city.md.
   text:
     ru: >-
       Бенгальский город делился на кварталы — каждое сословие селилось своим рядом. В почётной части, Куластхане, жили
@@ -248,8 +261,10 @@
   hagiography: []
   sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 89–93, 155–160, 167–168",
             "Dimock, «Hinduism and Islam in Medieval Bengal», in Baumer (ed.), Aspects of Bengali History and Society (1975), p. 2",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 169"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 169",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 52–57; перевод — primary/chandimangal/04-city.md"]
   images: []
   game: {model: "схема-карта города: запад — мусульманская слобода, центр — Куластхан с храмом и толом, юг — кайастхи, восток — ремесленный ряд",
          where: ["navadvipa"], notes: "пригодно для планировки карты Навадвипы"}
-  todo: "Сверить с изданием Мукундарама 1868 (стороны света кварталов); бхатшала — «зал для трапез»?"
+  todo: "Бхатшала — «зал для трапез»? Стороны света остальных кварталов (брахманы, ремесленники) — в изд. 1868 не названы явно."
+

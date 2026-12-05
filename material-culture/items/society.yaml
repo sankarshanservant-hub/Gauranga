@@ -320,7 +320,8 @@
   sources: ["шкала: 1 кахан = 16 пан = 1280 каури (пословный ЧЧ Антья 9.19; ср. mc-cowrie-money)",
             "Banerji, History of Orissa (1930), т. I, с. 333",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 71–72",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 133–137"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 133–137",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 3; перевод — primary/chandimangal/07-intro.md"]
   images: []
   game: {model: "помост-чанга из брёвен высотой 3–4 м, внизу — вбитые остриём вверх мечи (событие)", where: ["puri/palace"]}
 
@@ -469,7 +470,8 @@
             "Ибн Баттута (1346), в: Yule–Cordier, Cathay and the Way Thither IV (1916), с. 81",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. I, пер. Blochmann (1873), Ain 27, с. 62–64 (⚠ цены Агры)",
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 92–94",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 152, 154, 181"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 152, 154, 181",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31, 45–46, 98–99; перевод — primary/chandimangal/02-market.md"]
   images: []
   game: {model: "лоток прасада у храма: горшочки, счёт каури на циновке; табличка цен для игрока (каури / пайса / тангка)",
          where: ["puri/market", "navadvipa/market"], notes: "шкала каури — mc-cowrie-money; серебро — mc-silver-taka"}
@@ -514,7 +516,8 @@
   hagiography: ["ЧЧ Мадхья 19.8–9", "ЧЧ Мадхья 19.34", "ЧЧ Мадхья 25.198"]
   sources: ["Sen 1911, с. 337, 353–357 (Мукундарам, «Чанди-мангал»: меняла Мурари, ростовщики)",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 61–62, 73",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 167, 230"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 167, 230",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 45–46, 3; перевод — primary/chandimangal/02-market.md"]
   images: []
   game: {model: "лавка менялы: низкий помост, коромысловые весы, гирьки-рати (семена абруса), мешочки каури, счётная книга",
          where: ["navadvipa/market"]}
@@ -572,7 +575,8 @@
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 35–36",
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 440–441",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 87, 106, 141",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 135, 207, 223, 228"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 135, 207, 223, 228",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31, 56, 98; перевод — primary/chandimangal/02-market.md"]
   images: [{file: "material-culture/img/solvyns-1799-market-scene-calcutta.jpg", license: "PD (Public Domain Mark 1.0)",
             author: "F. B. Solvyns, 1799 (Калькутта — позднее, для облика)", url: "https://wellcomecollection.org/works/sdf7rm8x"}]
   game: {model: "хат: навесы на четырёх бамбуковых столбах, товар на циновках и листьях, корзины на коромыслах; большой баньян посередине",
@@ -636,7 +640,8 @@
             "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 114",
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443–444",
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 88, 92–93",
-            "Habib, An Atlas of the Mughal Empire (1982), листы 10B, 11B; Notes, с. 41, 47–48"]
+            "Habib, An Atlas of the Mughal Empire (1982), листы 10B, 11B; Notes, с. 41, 47–48",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 121, 123–124, 128–129; перевод — primary/chandimangal/05-voyage.md"]
   images: []
   visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11B (PDF 38)", "shows": "«главный судоходный канал» Ганги: Раджмахал — Каурия-Ганга (Джаланги) — Надия — Хугли; Бхагиратхи — второстепенная", "use": "речные пути торговых барок на карте"}]
   game: {model: "грузовое речное судно 15–20 м: высокая корма с рулевым веслом, плетёная каюта-навес, прямой парус, гребцы",
@@ -725,7 +730,8 @@
       your patients. The sultan kept physicians too: he sent one to see whether Sanatana was really ill.
   hagiography: ["ЧЧ Ади 10.49–51", "Лочан, Сутра-кханда, ч. 1, ст. 48", "ЧБ Ади 10.21–22", "ЧЧ Ади 11.51", "ЧЧ Мадхья 19.20"]
   sources: ["Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 438",
-            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 157"]
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 157",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 54–55; перевод — primary/chandimangal/04-city.md"]
   images: []
   game: {model: "персонаж: Мурари Гупта с узелком трав и сосудиками масел; каменная ступка для лекарств",
          where: ["navadvipa/murari-house"]}
@@ -1258,7 +1264,9 @@
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 121–122",
             "Tarafdar, Husain Shahi Bengal (1965), с. 131–132, 136–138",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 61–63, 72",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 131–139, 147, 153–156"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 131–139, 147, 153–156",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 3, 52–53; перевод — primary/chandimangal/04-city.md",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 3; перевод — primary/chandimangal/07-intro.md"]
   images: []
   game: {model: "сцена: стражник у хижины, крестьянин с мотыгой-кодалом на продажу; землемер с мерной верёвкой",
          where: ["navadvipa/fields"], notes: "реалии конца XVI в. (Мукундарам) — переносить с пометкой"}

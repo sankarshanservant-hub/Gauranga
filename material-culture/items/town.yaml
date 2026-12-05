@@ -76,7 +76,8 @@
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 440",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 53–54",
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 151, 169, 171, 177, 185"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 151, 169, 171, 177, 185",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 55–56; перевод — primary/chandimangal/04-city.md"]
   images: [{file: "material-culture/img/devis-1797-bengal-spinning-and-weaving.jpg", license: "PD (Public Domain Mark 1.0)", author: "A. W. Devis, гравёр Peltro William Tomkins", url: "https://wellcomecollection.org/works/p42s3muw", note: "1797.; Wellcome Collection — 46141i (b12039536; image V0024688)."}]
   game: {model: "ямный ручной станок под навесом, мотки пряжи", where: ["navadvipa/market"]}
   todo: "тип станка в Бенгалии ок. 1500 (ямный?) — PD (Mukharji 1888)"
@@ -134,7 +135,8 @@
       pay whatever He liked; the florist put a garland on Him for nothing. No festival went without sandal paste and
       garlands: at the wedding every brahmin was given them.
   hagiography: ["ЧБ Ади 12.122–134", "ЧБ Ади 15.84–100"]
-  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 158–159"]
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 158–159",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 55–56; перевод — primary/chandimangal/04-city.md"]
   images: []
   game: {model: "лавка с сосудиками масел; корзины цветов (жасмин, бархатцы? — бархатцы новосветские, не ставить!)",
          where: ["navadvipa/market"], notes: "бархатцы (Tagetes) — американское растение; для гирлянд эпохи — жасмин, мальти, лотос"}
@@ -164,7 +166,8 @@
       and took no payment. Everyone chewed pan: Nimai walked the streets of Navadvipa with betel in His mouth, tilaka
       on His brow and books in His hands.
   hagiography: ["ЧБ Ади 12.135–142", "ЧБ Ади 12.243–245"]
-  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 158"]
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 158",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 55–56; перевод — primary/chandimangal/04-city.md"]
   images: []
   game: {model: "лоток с листьями бетеля во влажной ткани, орехи, известь в коробочке", where: ["navadvipa/market"]}
 
@@ -358,7 +361,8 @@
             "Tarafdar, Husain Shahi Bengal (1965), с. 151–152",
             "Banglapedia, ст. «Cowrie»",
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 93–95",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 187, 193, 196"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 187, 193, 196",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 98–99; перевод — primary/chandimangal/02-market.md"]
   images: []
   game: {model: "горсть белых раковин Cypraea moneta, нанизанных или в мешочке; счёт четвёрками",
          where: ["navadvipa/market"]}

@@ -84,7 +84,8 @@
   sources: ["Sen 1911, с. 59, ~302",
             "Taylor 1840, с. 333–334",
             "Martin 1838, т. III, с. 103 (стёганое покрывало, двойная простыня *dohar*)",
-            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 135"]
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 135",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 42–43; перевод — primary/chandimangal/03-baromasya.md"]
   images: []
   game: {model: "зимнее утро: туман над Гангой, люди в накидках на голове, костерок из соломы во дворе; у очага греют руки",
          where: ["mishra-house/courtyard", "ganga-ghat"]}
@@ -425,7 +426,8 @@
             "Bose 1881, с. 169",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 123",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 159",
-            "Bhushan, The Costumes and Textiles of India (1958), p. 24, 26, 68–69"]
+            "Bhushan, The Costumes and Textiles of India (1958), p. 24, 26, 68–69",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 55–56; перевод — primary/chandimangal/04-city.md"]
   images: []
   game: {model: "прачка у воды бьёт мокрым полотном о плоский камень; глиняный котёл на очаге; дхоти, развешанные на бамбуковой жерди",
          where: ["ganga-ghat"]}
