@@ -907,9 +907,13 @@
    "Stewart, History of Bengal (1813), p. 149–150",
    "Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 322–326"
   ],
+  "same_as": "@akbar",
   "events": [
    "hv-1556-akbar-accession",
-   "hv-1559-mukunda-deva"
+   "hv-1559-mukunda-deva",
+   "hv-1565-akbar-govinda-grants",
+   "hv-1590-govindadeva-temple",
+   "hv-1590-vira-hambira-akbarnama"
   ]
  },
  {
@@ -2416,6 +2420,188 @@
   ],
   "events": [
    "hv-1550-vijaya-manikya-tripura"
+  ]
+ },
+ {
+  "id": "hp-vira-hambira-hist",
+  "layer": "lila",
+  "ru": "Вира Хамбир (Харичарана Дас)",
+  "en": "Vira Hambira (Haricharana Dasa)",
+  "life": "правил ок. последнего десятилетия XVI — второго десятилетия XVII в.",
+  "role": {
+   "ru": "царь Малла в Вишнупуре (Маллабхум), ученик Шринивасы Ачарьи",
+   "en": "Malla king of Vishnupur (Mallabhum), disciple of Srinivasa Acharya"
+  },
+  "summary": {
+   "ru": "Сын Дхари Хамбира. Его люди похитили повозку с книгами Госвами; встретив Шринивасу, царь вернул книги и принял прибежище с семьёй и двором (имя Харичарана Дас). Единственный современник, назвавший его, — Абу-л Фазл: в 1590 г. он помог Джагат Сингху против Кутлу-хана. При Джахангире без боя признал власть Моголов (шейх Камал). Возможно, он же «Вир Сингх» — строитель Маллешвара (1622).",
+   "en": "Son of Dhari Hambira. His men seized the cart with the Gosvamis' books; meeting Srinivasa, the king returned the books and took shelter with his family and court (name Haricharana Dasa). The only contemporary who names him is Abu-l Fazl: in 1590 he helped Jagat Singh against Qutlu Khan. Under Jahangir he accepted Mughal authority without a fight (Shaikh Kamal). He may be the 'Vir Singh' who built the Malleshvar (1622)."
+  },
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 13, 91–92, 114 (через research/ghosh-facts.md, разд. 3, 5)"
+  ],
+  "same_as": "@vira-hambira",
+  "events": [
+   "hv-1580-books-stolen-vishnupura",
+   "hv-1590-vira-hambira-akbarnama",
+   "hv-1608-vira-hambira-submits",
+   "hv-1622-bishnupur-temples"
+  ]
+ },
+ {
+  "id": "hp-hemalata-hist",
+  "layer": "lila",
+  "ru": "Хемалата Тхакурани",
+  "en": "Hemalata Thakurani",
+  "life": "XVII в.",
+  "role": {
+   "ru": "дочь Шринивасы Ачарьи, глава его общины",
+   "en": "daughter of Srinivasa Acharya, head of his community"
+  },
+  "summary": {
+   "ru": "После Шринивасы руководила его последователями; по преданию, выбрала Божество Радха-рамана, полученное от Дживы Госвами. Её влияние в Бишнупуре Гхош связывает с храмами при Рагхунатхе Сингхе.",
+   "en": "After Srinivasa she led his followers; by tradition she chose the Deity Radha-ramana received from Jiva Gosvami. Ghosh connects her influence in Bishnupur with the temples under Raghunatha Singh."
+  },
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 191 (через research/ghosh-facts.md, разд. 7; устное предание)"
+  ],
+  "same_as": "@hemalata",
+  "events": [
+   "hv-1622-bishnupur-temples"
+  ]
+ },
+ {
+  "id": "hp-adi-malla",
+  "layer": "context",
+  "ru": "Ади Малла",
+  "en": "Adi Malla",
+  "life": "легендарный основатель (по преданию VII–VIII в.)",
+  "role": {
+   "ru": "родоначальник царей Малла",
+   "en": "founder of the Malla dynasty"
+  },
+  "summary": {
+   "ru": "По родовому преданию — царевич, оставленный в лесу и выращенный багди; силой и отвагой стал владыкой Маллабхума. Предание показывает Малла местными владыками лесного края, позднее принявшими брахманскую и вайшнавскую культуру.",
+   "en": "In the family tradition a prince left in the forest and raised by the Bagdis; by strength and courage he became lord of Mallabhum. The legend presents the Mallas as local lords of the forest country who later took up brahmanical and Vaishnava culture."
+  },
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 18 (через research/ghosh-facts.md, разд. 3)"
+  ],
+  "events": [
+   "hv-1622-bishnupur-temples"
+  ]
+ },
+ {
+  "id": "hp-raghunatha-singh-malla",
+  "layer": "context",
+  "ru": "Рагхунатх Сингх I",
+  "en": "Raghunatha Singh I",
+  "life": "правил ок. 1627–1656",
+  "role": {
+   "ru": "царь Малла, сын Виры Хамбира",
+   "en": "Malla king, son of Vira Hambira"
+  },
+  "summary": {
+   "ru": "Сын Виры Хамбира. Построил храм Шьяма-рая (1643) с надписью «для радости Шри Радхики и Кришны» и каменную ратху; при нём Бишнупур стал городом кирпичных храмов, украшенных терракотой на сюжеты лил Кришны.",
+   "en": "Son of Vira Hambira. He built the Shyama-raya temple (1643), inscribed 'for the joy of Sri Radhika and Krishna', and a stone ratha; under him Bishnupur became a city of brick temples adorned with terracottas of Krishna's lilas."
+  },
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 3, 41, 193 (через research/ghosh-facts.md, разд. 1, 7)"
+  ],
+  "lila_links": [
+   "ev-vira-hambira-conversion"
+  ],
+  "events": [
+   "hv-1622-bishnupur-temples"
+  ]
+ },
+ {
+  "id": "hp-gopala-singh-malla",
+  "layer": "context",
+  "ru": "Гопал Сингх",
+  "en": "Gopal Singh",
+  "life": "правил 1713–1752",
+  "role": {
+   "ru": "царь Малла, поэт-вайшнав",
+   "en": "Malla king, Vaishnava poet"
+  },
+  "summary": {
+   "ru": "Переписал «Чайтанья-чаритамриту», сложил «Кришна-мангал-кавью». Отразил войско Зафар-хана, затем признал власть наваба Шуджа-хана. При нём — набеги маратхов-барги и предание о Мадана-мохане и пушке «Дал-мадал».",
+   "en": "He copied the Chaitanya-charitamrita and composed the Krishna-mangal-kavya. He repelled Zafar Khan's army, then accepted Nawab Shuja Khan. In his time came the Maratha Bargi raids and the tradition of Madana-mohana and the cannon 'Dal-madal'."
+  },
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 92, 194, 196 (через research/ghosh-facts.md, разд. 3, 7)"
+  ],
+  "events": [
+   "hv-1694-bishnupur-temples-late",
+   "hv-1740-maratha-raids-bishnupur"
+  ]
+ },
+ {
+  "id": "hp-chaitanya-singh-malla",
+  "layer": "context",
+  "ru": "Чайтанья Сингх",
+  "en": "Chaitanya Singh",
+  "life": "правил 1752/53–1802",
+  "role": {
+   "ru": "царь Малла, сочинитель киртанов",
+   "en": "Malla king, composer of kirtans"
+  },
+  "summary": {
+   "ru": "Сын Гопала Сингха; слагал киртаны. При нём царство Малла пришло в упадок под властью Ост-Индской компании.",
+   "en": "Son of Gopal Singh; composed kirtans. In his time the Malla kingdom declined under the East India Company."
+  },
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 196 (через research/ghosh-facts.md, разд. 7)"
+  ],
+  "events": [
+   "hv-1694-bishnupur-temples-late"
+  ]
+ },
+ {
+  "id": "hp-man-singh",
+  "layer": "context",
+  "ru": "Ман Сингх I Качхваха",
+  "en": "Man Singh I Kachhwaha",
+  "life": "1550–1614",
+  "role": {
+   "ru": "раджа Амбера, военачальник Акбара",
+   "en": "Raja of Amber, Akbar's general"
+  },
+  "summary": {
+   "ru": "Раджпутский военачальник Акбара, наместник Бенгалии и покоритель Ориссы. В 1590 г. воздвиг каменный храм Говинда-девы во Вриндаване на месте, где Говинда явился Рупе Госвами; в том же году его сын Джагат Сингх, разбитый Кутлу-ханом, нашёл убежище у Виры Хамбира в Бишнупуре.",
+   "en": "Akbar's Rajput general, governor of Bengal and conqueror of Orissa. In 1590 he raised the stone temple of Govinda-deva in Vrindavana where Govinda revealed Himself to Rupa Gosvami; that same year his son Jagat Singh, defeated by Qutlu Khan, found refuge with Vira Hambira in Bishnupur."
+  },
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 91, 188 (через research/ghosh-facts.md, разд. 3, 7)",
+   "parshadas/facts/rupa-gosvami.md F240, F244 (B 327–328; T 161)"
+  ],
+  "lila_links": [
+   "ev-govinda-deva-appearance"
+  ],
+  "events": [
+   "hv-1590-govindadeva-temple",
+   "hv-1590-vira-hambira-akbarnama"
+  ]
+ },
+ {
+  "id": "hp-holwell",
+  "layer": "context",
+  "ru": "Джон Зефания Холвелл",
+  "en": "John Zephaniah Holwell",
+  "life": "1711–1798",
+  "role": {
+   "ru": "чиновник Ост-Индской компании, автор сочинений об индусах",
+   "en": "East India Company official, writer on the Hindus"
+  },
+  "summary": {
+   "ru": "В сочинении 1765 г. насчитал в округе Бишнупура «не менее 360 значительных пагод» — одно из первых европейских описаний храмового города Малла.",
+   "en": "In his work of 1765 he counted 'no fewer than 360 considerable pagodas' in the Bishnupur district — one of the first European descriptions of the Malla temple city."
+  },
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 190 (через research/ghosh-facts.md, разд. 7)"
+  ],
+  "events": [
+   "hv-1765-holwell-bishnupur"
   ]
  }
 ]

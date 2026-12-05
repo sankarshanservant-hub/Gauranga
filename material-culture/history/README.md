@@ -5,9 +5,9 @@
 и Его спутников. Исполнитель history, 2026-12-05 (этап 1, этап 2 — расширение, этап 3 — слои, затмения, календарь, теги lila-db). Журнал поиска, тупики и спорные даты — `LOG.md`.
 
 ## Файлы
-- `events.yaml` — события (`hv-…`), 146 записей (30 — слой `lila`, 116 — `context`); порядок — по ходу времени и
+- `events.yaml` — события (`hv-…`), 160 записей (36 — слой `lila`, 124 — `context`); порядок — по ходу времени и
   темам, сортировать по `date`.
-- `persons.yaml` — исторические лица (`hp-…`), 102 записи (14 — `lila`, 88 — `context`). Лица, которых нет в
+- `persons.yaml` — исторические лица (`hp-…`), 110 записи (16 — `lila`, 94 — `context`). Лица, которых нет в
   `lila-db/PERSONS.md`, — полные справки; лица с тегом — **исторические справки** со ссылкой `same_as: "@тег"` (житийная
   биография в них не повторяется: только должности, годы, надписи, хроники).
 - `rulers.md` — кто правил в каждой области пути Махапрабху по годам 1486–1534, прочие державы и места маршрута.
@@ -35,6 +35,7 @@
 ## Формат события
 ```yaml
 - id: hv-1509-ismail-gazi-raid      # hv-<год>-<латиница>; не меняется
+  layer: lila | context              # слой (см. «Слои»)
   layer: lila | context              # слой (см. «Слои»)
   date: {year: 1509, month: 7, day: 17, precision: exact|year|circa|range, to: 1510}
   title: {ru: "…", en: "…"}
@@ -102,7 +103,7 @@
 
 ## Указатель
 
-### События (146, по датам)
+### События (160, по датам)
 
 | Дата | id | Событие | Слой | Тип | Регион | Свид. |
 |---|---|---|---|---|---|---|
@@ -187,6 +188,7 @@
 | ок. 1517 | `hv-1517-silveira-chittagong` | Первый португальский флот у Читтагонга: Жуан да Силвейра | context | foreign | bengal, sea | scholarship |
 | ок. 1517 | `hv-1517-chittagong-recovered-paragal` | Нусрат и Парагал-хан возвращают Читтагонг; «Махабхарата» по-бенгальски | context | cultural | bengal | scholarship |
 | 1517–1519 | `hv-1517-krishnadeva-peace` | Кондапалле, столп в Симхачаламе и мир с Виджаянагарой | lila | war | south-india, orissa | epoch-source |
+| ок. 1517 | `hv-1517-rupa-vrindavana` | Рупа Госвами поселяется во Вриндаване | lila | religious | north-india | hagiography |
 | ок. 1518 | `hv-1518-kabir-maghar` | Кабир покидает мир в Магхаре | context | religious | north-india | scholarship |
 | ок. 1519 | `hv-1519-husain-shah-death` | Смерть Хусейн-шаха; на трон восходит Нусрат-шах | context | political | bengal | epoch-source |
 | ок. 1520 | `hv-1520-saptagrama-revenue-farm` | Откуп Саптаграма: двадцать лакхов, двенадцать — в казну | lila | economic | bengal | hagiography |
@@ -218,6 +220,7 @@
 | 1532–1533 | `hv-1532-turbak-invasion` | Поход Турбака в Ассам и его гибель | context | war | bengal, other | later-chronicle |
 | ок. 1533 | `hv-1533-melo-embassy-seized` | Посольство Мелу схвачено в Читтагонге | context | foreign | bengal, sea | scholarship |
 | ок. 1533 | `hv-1533-kalna-inscription` | Надпись Фируз-шаха III в Калне | context | building | bengal | epoch-source |
+| ок. 1533 | `hv-1533-govinda-first-temple` | Первый храм Говинды во Вриндаване | lila | building | north-india | scholarship |
 | ок. 1533 | `hv-1533-mahaprabhu-disappearance` | Сокрытие Махапрабху в Пури | lila | religious | orissa | hagiography |
 | ок. 1534 | `hv-1534-chittagong-burned` | Португальцы жгут Читтагонг | context | foreign | bengal, sea | scholarship |
 | ок. 1534 | `hv-1534-surajgarh` | Шер-хан громит бенгальское войско в Бихаре | context | war | bengal, north-india | later-chronicle |
@@ -241,6 +244,7 @@
 | ок. 1542 | `hv-1542-karnapura-mahakavya` | Кави Карнапура завершает «Чайтанья-чарита-махакавью» | context | cultural | bengal | epoch-source |
 | 1545–1546 | `hv-1545-golconda-orissa-raghu-bhanja` | Голконда на юге, мятеж Рагху Бханджи на севере | context | war | orissa, south-india | later-chronicle |
 | 1545.05 | `hv-1545-sher-shah-death` | Гибель Шер-шаха под Калинджаром | context | political | north-india | later-chronicle |
+| 1546 | `hv-1546-radha-kunda-excavation` | Радха-кунда и Шьяма-кунда обретают берега и воду | lila | building | north-india | scholarship |
 | 1549–1559 | `hv-1557-bhoi-strife` | Смуты династии Бхои: Чакрапратапа, Нарасимха и Рагхурама Джена | context | political | orissa | later-chronicle |
 | ок. 1550 | `hv-1550-ganga-shifts-east` | Ганга уходит на восток: мелеет Бхагиратхи, растёт Падма | context | natural | bengal | scholarship |
 | 1554 | `hv-1554-brihad-vaishnava-toshani` | Санатана завершает «Вайшнава-тошани» на Десятую песнь | lila | cultural | north-india | later-chronicle |
@@ -249,11 +253,22 @@
 | ок. 1559 | `hv-1559-mukunda-deva` | Мукунда-дева Харичандана — последний независимый царь Ориссы | context | political | orissa | epoch-source |
 | 1560 | `hv-1560-sur-jajpur-mint` | Суры Бенгалии доходят до Джаджпура; гхат Мукунды в Тривени | context | war | bengal, orissa | epoch-source |
 | 1565 | `hv-1565-kamakhya-rebuilt` | Храм Камакхьи на Нилачале восстановлен | context | building | other | epoch-source |
+| 1565–1568 | `hv-1565-akbar-govinda-grants` | Дары Акбара храму Говинды и фирман Дживе Госвами | lila | religious | north-india | scholarship |
 | 1565.01.23 | `hv-1565-talikota` | Битва при Талликоте и гибель Виджаянагары | context | war | south-india | later-chronicle |
 | 1568 | `hv-1568-kalapahar-orissa-falls` | Падение Ориссы; Калапахар в Пури | context | war | orissa | later-chronicle |
 | 1572 | `hv-1572-chaitanya-chandrodaya` | Кави Карнапура завершает драму «Чайтанья-чандродая» | context | cultural | bengal, orissa | epoch-source |
+| 1580–1600 | `hv-1580-books-stolen-vishnupura` | Книги Госвами похищены в Вишнупуре; царь Вира Хамбир становится вайшнавом | lila | religious | bengal | hagiography |
+| 1580–1600 | `hv-1580-kheturi-festival` | Великий праздник в Кхетури | lila | religious | bengal | hagiography |
+| 1590 | `hv-1590-govindadeva-temple` | Ман Сингх возводит храм Говинда-девы | context | building | north-india | epoch-source |
+| 1590 | `hv-1590-vira-hambira-akbarnama` | Вира Хамбир в «Акбар-наме» | context | war | bengal, orissa | epoch-source |
+| 1608–1613 | `hv-1608-vira-hambira-submits` | Вира Хамбир покоряется шейху Камалу | context | political | bengal | epoch-source |
+| 1622–1665 | `hv-1622-bishnupur-temples` | Храмы Бишнупура: от Маллешвара до Мадана-гопалы (1622–1665) | context | building | bengal | epoch-source |
+| 1669 | `hv-1669-govindadeva-leaves-vrindavana` | Говинда-дева покидает Вриндаван | context | religious | north-india | scholarship |
+| 1694–1758 | `hv-1694-bishnupur-temples-late` | Поздние храмы Бишнупура и цари-поэты (1694–1758) | context | building | bengal | epoch-source |
+| 1740–1749 | `hv-1740-maratha-raids-bishnupur` | Набеги маратхов-барги на Бишнупур; предание о Мадана-мохане | context | war | bengal | later-chronicle |
+| 1765 | `hv-1765-holwell-bishnupur` | Холвелл насчитывает 360 храмов Бишнупура | context | cultural | bengal | epoch-source |
 
-### Лица (102)
+### Лица (110)
 
 | id | Лицо | Годы | Роль | Слой | same_as |
 |---|---|---|---|---|---|
@@ -293,7 +308,7 @@
 | `hp-sher-shah` | Шер-шах Сур (Шер-хан) | ок. 1486–1545; падишах 1540–1545 | афганский правитель Бихара, завоеватель Бенгалии и Индостана | context |  |
 | `hp-martim-afonso-de-melo` | Мартин Афонсу де Мелу (Жузарте) | в Бенгалии 1528–1529 и 1533–1536 | португальский капитан, пленник и затем советник бенгальского султана | context |  |
 | `hp-islam-shah-sur` | Ислам-шах Сур (Салим-шах) | правил 1545–1553 | падишах из династии Суров, сын Шер-шаха | context |  |
-| `hp-akbar` | Джалал-ад-дин Акбар | 1542–1605; падишах с 1556 | третий Великий Могол | context |  |
+| `hp-akbar` | Джалал-ад-дин Акбар | 1542–1605; падишах с 1556 | третий Великий Могол | context | @akbar |
 | `hp-sulaiman-karrani` | Сулейман Каррани | правил Бенгалией 1563/65–1572 | афганский султан Бенгалии, завоеватель Ориссы | context |  |
 | `hp-kalapahar` | Калапахар | ум. ок. 1583 | афганский военачальник Сулеймана Каррани | context | @kalapahar |
 | `hp-mukunda-deva-harichandana` | Мукунда-дева Харичандана | правил ок. 1557/59–1568 | последний независимый царь Ориссы | context | @mukunda-deva-harichandana |
@@ -359,9 +374,17 @@
 | `hp-raghunandana-smarta` | Рагхунандана Бхаттачарья (смарта) | XVI в. | законовед Навадвипы, автор «Двадцати восьми таттв» | context | @raghunandana-smarta |
 | `hp-basoahpyu` | Басоахпью (Калима-шах) | правил Араканом с ок. 1459 | царь Аракана, захвативший Читтагонг | context |  |
 | `hp-vijaya-manikya` | Виджая Маникья | XVI в.; правил ок. 1532–1564 | царь Трипуры | context |  |
+| `hp-vira-hambira-hist` | Вира Хамбир (Харичарана Дас) | правил ок. последнего десятилетия XVI — второго десятилетия XVII в. | царь Малла в Вишнупуре (Маллабхум), ученик Шринивасы Ачарьи | lila | @vira-hambira |
+| `hp-hemalata-hist` | Хемалата Тхакурани | XVII в. | дочь Шринивасы Ачарьи, глава его общины | lila | @hemalata |
+| `hp-adi-malla` | Ади Малла | легендарный основатель (по преданию VII–VIII в.) | родоначальник царей Малла | context |  |
+| `hp-raghunatha-singh-malla` | Рагхунатх Сингх I | правил ок. 1627–1656 | царь Малла, сын Виры Хамбира | context |  |
+| `hp-gopala-singh-malla` | Гопал Сингх | правил 1713–1752 | царь Малла, поэт-вайшнав | context |  |
+| `hp-chaitanya-singh-malla` | Чайтанья Сингх | правил 1752/53–1802 | царь Малла, сочинитель киртанов | context |  |
+| `hp-man-singh` | Ман Сингх I Качхваха | 1550–1614 | раджа Амбера, военачальник Акбара | context |  |
+| `hp-holwell` | Джон Зефания Холвелл | 1711–1798 | чиновник Ост-Индской компании, автор сочинений об индусах | context |  |
 
-**Статистика:** слои — lila 30, context 116 (лица: lila 14, context 88); по типам — political 44, war 32, building 16, religious 16, foreign 13, cultural 13, natural 6, economic 6;
-по свидетельству — epoch-source 51, later-chronicle 45, scholarship 32, hagiography 17, computed 1;
-по регионам (событие может относиться к нескольким) — bengal 79, orissa 35, north-india 29, south-india 23, other 16, sea 14;
-по периодам — P01 14, P03 6, P04 8, P05 22, P07 3, P08 1, P09 2, P10 1, P11 3, P12 6, P13 8, P14 35, P15 37;
-41 событий со ссылками на стихи житий, 38 — со связями `lila_events`; лиц со `same_as` (историческая справка к тегу lila-db) — 38; лиц фона с `lila_links` — 15.
+**Статистика:** слои — lila 36, context 124 (лица: lila 16, context 94); по типам — political 45, war 34, building 21, religious 21, cultural 14, foreign 13, natural 6, economic 6;
+по свидетельству — epoch-source 57, later-chronicle 46, scholarship 36, hagiography 20, computed 1;
+по регионам (событие может относиться к нескольким) — bengal 87, orissa 36, north-india 35, south-india 23, other 16, sea 14;
+по периодам — P01 14, P03 6, P04 8, P05 22, P07 3, P08 1, P09 2, P10 1, P11 3, P12 6, P13 8, P14 37, P15 46, PX 3;
+47 событий со ссылками на стихи житий, 46 — со связями `lila_events`; лиц со `same_as` (историческая справка к тегу lila-db) — 41; лиц фона с `lila_links` — 17.

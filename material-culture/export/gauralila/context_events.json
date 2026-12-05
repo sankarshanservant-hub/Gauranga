@@ -4432,7 +4432,7 @@
   "kind": "political",
   "region": "north-india",
   "persons": [
-   "hp-akbar",
+   "@akbar",
    "hp-humayun"
   ],
   "places": [],
@@ -4468,7 +4468,7 @@
   "region": "orissa",
   "persons": [
    "@mukunda-deva-harichandana",
-   "hp-akbar",
+   "@akbar",
    "hp-sulaiman-karrani"
   ],
   "places": [

@@ -357,5 +357,52 @@
    "hv-1517-krishnadeva-peace",
    "hv-1540-prataparudra-death"
   ]
+ },
+ {
+  "id": "hp-vira-hambira-hist",
+  "layer": "lila",
+  "ru": "Вира Хамбир (Харичарана Дас)",
+  "en": "Vira Hambira (Haricharana Dasa)",
+  "life": "правил ок. последнего десятилетия XVI — второго десятилетия XVII в.",
+  "role": {
+   "ru": "царь Малла в Вишнупуре (Маллабхум), ученик Шринивасы Ачарьи",
+   "en": "Malla king of Vishnupur (Mallabhum), disciple of Srinivasa Acharya"
+  },
+  "summary": {
+   "ru": "Сын Дхари Хамбира. Его люди похитили повозку с книгами Госвами; встретив Шринивасу, царь вернул книги и принял прибежище с семьёй и двором (имя Харичарана Дас). Единственный современник, назвавший его, — Абу-л Фазл: в 1590 г. он помог Джагат Сингху против Кутлу-хана. При Джахангире без боя признал власть Моголов (шейх Камал). Возможно, он же «Вир Сингх» — строитель Маллешвара (1622).",
+   "en": "Son of Dhari Hambira. His men seized the cart with the Gosvamis' books; meeting Srinivasa, the king returned the books and took shelter with his family and court (name Haricharana Dasa). The only contemporary who names him is Abu-l Fazl: in 1590 he helped Jagat Singh against Qutlu Khan. Under Jahangir he accepted Mughal authority without a fight (Shaikh Kamal). He may be the 'Vir Singh' who built the Malleshvar (1622)."
+  },
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 13, 91–92, 114 (через research/ghosh-facts.md, разд. 3, 5)"
+  ],
+  "same_as": "@vira-hambira",
+  "events": [
+   "hv-1580-books-stolen-vishnupura",
+   "hv-1590-vira-hambira-akbarnama",
+   "hv-1608-vira-hambira-submits",
+   "hv-1622-bishnupur-temples"
+  ]
+ },
+ {
+  "id": "hp-hemalata-hist",
+  "layer": "lila",
+  "ru": "Хемалата Тхакурани",
+  "en": "Hemalata Thakurani",
+  "life": "XVII в.",
+  "role": {
+   "ru": "дочь Шринивасы Ачарьи, глава его общины",
+   "en": "daughter of Srinivasa Acharya, head of his community"
+  },
+  "summary": {
+   "ru": "После Шринивасы руководила его последователями; по преданию, выбрала Божество Радха-рамана, полученное от Дживы Госвами. Её влияние в Бишнупуре Гхош связывает с храмами при Рагхунатхе Сингхе.",
+   "en": "After Srinivasa she led his followers; by tradition she chose the Deity Radha-ramana received from Jiva Gosvami. Ghosh connects her influence in Bishnupur with the temples under Raghunatha Singh."
+  },
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 191 (через research/ghosh-facts.md, разд. 7; устное предание)"
+  ],
+  "same_as": "@hemalata",
+  "events": [
+   "hv-1622-bishnupur-temples"
+  ]
  }
 ]
