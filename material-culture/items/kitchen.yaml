@@ -210,10 +210,14 @@
   evidence_note:
     ru: >-
       ЧЧ Мадхья 3.43–44, 3.68; ЧЧ Ади 17.39; листья кетаки как тарелки — ЧЧ Мадхья 14.37. Смысл одноразового листа —
-      чистота: посуда не переносит осквернения от одного едока к другому (Achaya 1994, p. 63).
+      чистота: посуда не переносит осквернения от одного едока к другому (Achaya 1994, p. 63). Димок:
+      «тридцатидвухгроздный» банан — сорт атхия; на пиру у Адвайты Кришне подали на металлической посуде, а Господу и
+      Нитьянанде — на цельных листьях этого банана.
     en: >-
       CC Madhya 3.43–44, 3.68; CC Adi 17.39; ketaki leaves as plates — CC Madhya 14.37. The point of the disposable
-      leaf is purity: no vessel carries pollution from one eater to the next (Achaya 1994, p. 63).
+      leaf is purity: no vessel carries pollution from one eater to the next (Achaya 1994, p. 63). Dimock: the
+      'thirty-two-cluster' banana is the athiya variety; at Advaita's feast Krishna was served on a metal vessel, the
+      Lord and Nityananda on whole leaves of this banana.
   text:
     ru: >-
       Обычная тарелка Бенгалии — свежий банановый лист: его омывают водой, на середину кладут горкой рис, вокруг —
@@ -228,7 +232,8 @@
   hagiography: ["ЧЧ Мадхья 3.43–44", "ЧЧ Мадхья 3.68", "ЧЧ Ади 17.39", "ЧЧ Мадхья 14.37"]
   sources: ["Day 1874, с. 27, 40–42 (обед на куске бананового листа, латунный гхати с водой)",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 15, s.v. banana",
-            "Achaya, Indian Food: A Historical Companion (1994), p. 63"]
+            "Achaya, Indian Food: A Historical Companion (1994), p. 63",
+            "Dimock & Stewart 1999, p. 371 (к ЧЧ Мадхья 3.43: листья банана атхия, чьи плоды растут гроздью по 32; Кришне — на металле, Господу и Нитьянанде — на листьях)"]
   images: []
   game: {model: "плоский лист с лёгким изгибом, 40×25 см (для пира — целый лист до 1,5 м)",
          where: ["mishra-house/kitchen", "mishra-house/courtyard"]}

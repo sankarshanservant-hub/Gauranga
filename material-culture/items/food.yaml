@@ -19,7 +19,7 @@
       сладка» (с тыквой и баклажаном); у Кхулланы шукто обжаривают в гхи с асафетидой и тмином, и подают его первым
       (*суктар джхол*). Ачая (1998): шукто — горькое первое блюдо обеда (только днём), из горькой тыквы, листьев нима,
       баклажана, редьки, зелёного банана на пасте из куркумы, имбиря и горчицы; картофель в современном шукто ⚠ для
-      эпохи — анахронизм.
+      эпохи — анахронизм. Димок (HOS 56, 1999) поясняет сукхту в ЧЧ как горькое блюдо из листьев джута (налиты).
     en: >-
       CC Madhya 3.46 (chai-maricha-sukhta added to all fruits and roots, five kinds of bitter-pungent dishes; there is
       no "bitter melon" in the original); Madhya 15.210 (nimba-tikta-sukuta-jhola); Antya 10.15–20 (purana shukta —
@@ -28,7 +28,8 @@
       1590) — Shiva's *sukuta* 'is very sweet in winter' (with gourd and aubergine); at Khullana's the shukto is fried
       in ghee with asafoetida and cumin, and served first (*suktar jhol*). Achaya (1998): shukto is the bitter opening
       dish of the midday meal, of bitter gourd, neem leaves, brinjal, radish and green banana in a paste of turmeric,
-      ginger and mustard; the potato in today's shukto is ⚠ an anachronism for the period.
+      ginger and mustard; the potato in today's shukto is ⚠ an anachronism for the period. Dimock (HOS 56, 1999)
+      glosses sukhta in the CC as a bitter dish of jute (nalita) leaves.
   text:
     ru: >-
       Бенгальский обед начинается с горького: шукта — тушёные овощи и коренья с горькой зеленью или листьями нима,
@@ -65,7 +66,8 @@
             "Sen 1911, с. 247–248 (Рамешвара: «Sukta (the first curry)»)",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 140–141",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 235, s.v. shukto; p. 21, s.v. Bengali food",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md",
+            "Dimock & Stewart 1999, p. 371 (к ЧЧ Мадхья 3.46: сукхта — горькое блюдо из листьев джута-налиты), p. 896 (сукута — листья джута)"]
   images: []
   game: {model: "чашечка из банановой коры с желтоватым овощным рагу, листья нима сверху", where: ["mishra-house/kitchen"],
          notes: "первая чашка справа от горки риса"}
@@ -129,14 +131,16 @@
       329–330. «Кадча» Говинды Даса (⚠ подложна) называет мочар-гханту любимым блюдом Господа (Sen 1922, с. 120).
       Эпоха: Мукундарам (ок. 1590) — у Кхулланы таро (*кач*) с банановым соцветием (*моча*), загущённое пастой из
       бесана. Ачая (1998): оба санскритских имени банана — *моча* и *кадали* — считаются мундскими; бенгальцы едят
-      цветки банана и сердцевину ствола (*тхор*), зелёные бананы готовят с имбирём.
+      цветки банана и сердцевину ствола (*тхор*), зелёные бананы готовят с имбирём. Димок определяет гханту как
+      способ: продукты растирают и уваривают в густую массу на их собственном соку.
     en: >-
       mocha-ghanta — CC Madhya 3.48; Madhya 15.54–55 (Shachi offers the Shalagrama shak, mocha-ghanta, patol with neem
       — "Nimai loves these dishes"); Madhya 15.211 (mocha-ghanta, mocha-bhaja). Recipe — Amish 1902 pp. 329–330. The
       Kadcha of Govinda Das (⚠ spurious) calls it the Lord's favourite (Sen 1922 p. 120). Period: Mukundaram (c. 1590)
       — at Khullana's, taro (*kach*) with banana flower (*mocha*), thickened with gram-flour paste. Achaya (1998):
       both Sanskrit names of the banana, *mocha* and *kadali*, are thought to be Munda words; Bengalis eat banana
-      flowers and the stem core (*thor*), and cook green bananas with ginger.
+      flowers and the stem core (*thor*), and cook green bananas with ginger. Dimock defines ghanta as a method:
+      ingredients are ground and reduced to a thick mass bound by their own juice.
   text:
     ru: >-
       Моча — тёмно-лиловое соцветие банана. Его разбирают на «зубчики», из каждого цветка вынимают жёсткий пестик —
@@ -172,7 +176,8 @@
             "Sen 1922, с. 120 (⚠ по «Кадче» Говинды Даса: мочар-гханта и шукта — любимые блюда)",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 13–15, s.v. banana",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 21, s.v. Bengali food"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 21, s.v. Bengali food",
+            "Dimock & Stewart 1999, p. 371 (гханта — способ готовки: растёртое сводят в густую массу на собственном соку)"]
   images: []
   game: {model: "лиловое банановое соцветие на полу кухни, разобранные цветки в миске с водой; горшок с густым рагу",
          where: ["mishra-house/kitchen", "mishra-house/backyard"]}
@@ -1314,14 +1319,16 @@
   era_evidence: hagiography
   evidence_note:
     ru: >-
-      *дадхи, дугдха, ма̄т̣ха̄, ш́икхарин̣ӣ… матхани, сара* — ЧЧ Мадхья 4.74; *дадхи-дугдха, нанӣ, такра, раса̄ла̄, ш́икхарин̣ӣ* —
-      14.33 («Анубхашья»: такра — пахтанье, гхол; расала — шербет, пана); *гхола* — 15.210; *раса̄ла̄-матхита дадхи* — 15.218;
-      шикхарини как образ сладости — Антья 1.128. Пахта в джьяйштху — «Дак-вачана» (Sen 1911, с. 24). Свойства пахты (такра)
-      по «Бхава-пракаше» — Амиш 1902, с. 40.
+      *дадхи, дугдха, ма̄т̣ха̄, ш́икхарин̣ӣ… матхани, сара* — ЧЧ Мадхья 4.74; *дадхи-дугдха, нанӣ, такра, раса̄ла̄,
+      ш́икхарин̣ӣ* — 14.33 («Анубхашья»: такра — пахтанье, гхол; расала — шербет, пана); *гхола* — 15.210;
+      *раса̄ла̄-матхита дадхи* — 15.218; шикхарини как образ сладости — Антья 1.128. Пахта в джьяйштху — «Дак-вачана»
+      (Sen 1911, с. 24). Свойства пахты (такра) по «Бхава-пракаше» — Амиш 1902, с. 40. Димок понимает расалу иначе,
+      чем «Анубхашья»: как молоко, загущённое с сахаром, камфорой и другими добавками.
     en: >-
       dadhi, milk, matha, shikharini, mathani, sara — CC Madhya 4.74; takra, rasala, shikharini — 14.33 (Anubhashya:
       takra is buttermilk, ghol; rasala is sherbet, pana); ghola — 15.210; rasala-mathita dadhi — 15.218; shikharini —
-      Antya 1.128. Buttermilk in Jyaishtha — Dak-vachana (Sen 1911 p. 24).
+      Antya 1.128. Buttermilk in Jyaishtha — Dak-vachana (Sen 1911 p. 24). Dimock reads rasala differently from the
+      Anubhashya: as milk thickened with sugar, camphor and other additions.
   text:
     ru: >-
       Когда из простокваши сбивают масло, остаётся пахта — такра, гхол, матха: кисловатый, лёгкий напиток для жаркого
@@ -1344,8 +1351,10 @@
       PD cookbooks): strain thick curd through cloth, press through, beat with sugar or misri, add a pinch of camphor,
       small cardamom, ground black pepper. Ghol: churn curd with water, remove the butter, salt it.
   hagiography: ["ЧЧ Мадхья 4.74", "ЧЧ Мадхья 14.33", "ЧЧ Мадхья 15.210", "ЧЧ Мадхья 15.218", "ЧЧ Антья 1.128"]
-  sources: ["«Анубхашья» к ЧЧ Мадхья 14.33 (такра — гхол; расала — шербет, пана)", "Sen 1911, с. 24 («Дак-вачана»: пахта в джьяйштху)",
-            "Day 1874, с. 35 (при сбивании гхи остаётся пахта)"]
+  sources: ["«Анубхашья» к ЧЧ Мадхья 14.33 (такра — гхол; расала — шербет, пана)",
+            "Sen 1911, с. 24 («Дак-вачана»: пахта в джьяйштху)",
+            "Day 1874, с. 35 (при сбивании гхи остаётся пахта)",
+            "Dimock & Stewart 1999, p. 536 (к ЧЧ Мадхья 14.33: расала — молоко, загущённое с сахаром, камфорой и др.)"]
   images: []
   game: {model: "глиняный кувшин с мутовкой (деревянная мешалка со шнуром); чашки с белым напитком", where: ["mishra-house/kitchen"]}
   todo: "рецепт шикхарини в PD (Bhava-prakasha в пер. XIX в.; Hobson-Jobson?)"
@@ -1787,7 +1796,8 @@
       на троих за 8 дирхемов, 8 жирных кур за дирхем; Ван Даюань (1349) об Ориссе — корзина варёного риса за 250
       каури; Федеричи (1569) на Сандвипе — 4 диких кабана за ларин, курица — за мелкую монету; Линсхотен (1596) —
       корова 1 ларин (полгульдена), кандил риса (≈ 14 бушелей) — полгульдена. Пиреш (1512–15, по слухам): мясо, рыба,
-      пшеница в Бенгалии дёшевы; хорошая курица — ок. 448 каури (с. 88, 94).
+      пшеница в Бенгалии дёшевы; хорошая курица — ок. 448 каури (с. 88, 94). Те же соотношения (ганда — 4 каури, пана
+      — 20 ганд) даёт и Димок в примечании к цене кокосов.
     en: >-
       A coconut in the market — 5 gandas (20 cowries); Raghava's best — 4 panas (320 cowries) each — CC Madhya
       15.70–72 (the translation's "paise" is an anachronism); Jagannatha prasada for the Lord's meal — two panas of
@@ -1797,7 +1807,8 @@
       dirhams, 8 fat fowls for a dirham; Wang Dayuan (1349) on Orissa — a basket of cooked rice for 250 cowries;
       Federici (1569) at Sandwip — 4 wild boars for a larin, a fowl for a tiny coin; Linschoten (1596) — a cow for 1
       larin (half a guilder), a candil of rice (≈ 14 bushels) for half a guilder. Pires (1512–15, hearsay): meat, fish
-      and wheat are cheap in Bengal; a good chicken costs about 448 cowries (pp. 88, 94).
+      and wheat are cheap in Bengal; a good chicken costs about 448 cowries (pp. 88, 94). Dimock gives the same ratios
+      (ganda = 4 cowries, pana = 20 gandas) in his note on the coconut price.
   text:
     ru: >-
       Мелкие покупки на рынке считали раковинами-каури: четыре каури — «ганда», двадцать ганд — «пана» (80 каури). Обычный
@@ -1816,7 +1827,8 @@
             "Wang Dayuan, «Дао-и чжи-люэ» (1349), пер. Rockhill, T'oung Pao 16 (1915), с. 444–446",
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 436–437",
             "Linschoten (1596), Hakluyt Society 1885, т. I, с. 94–95",
-            "Pires, Suma Oriental (ed. Cortesão 1944), p. 88, 94"]
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 88, 94",
+            "Dimock & Stewart 1999, p. 554 (к ЧЧ Мадхья 15.70–72: ганда = 4 каури, пана = 20 ганд; крош ≈ 2 мили)"]
   images: []
   game: {model: "кучки каури по 4 (ганда) на тряпице у торговца кокосами", where: ["navadvipa/market", "puri/lion-gate"],
          notes: "игровой курс: кокос 20 каури; угощение прасадом 160 каури"}
@@ -1878,7 +1890,8 @@
       похожи на чили, что позднее и запутало названия; тмин и фенхель — средиземноморские, но давно в Индии (*аджаджи*
       у Чараки; *джирака* — от перс. *зира*); большой «бенгальский» кардамон растёт в Бенгалии и Ассаме; асафетида
       привозная; камфору, по Фитчу (1585), везли из Китая и с Борнео; до XVI в. остроту давали только перцы — чили в
-      индийских текстах раньше нет.
+      индийских текстах раньше нет. Чаи в ЧЧ Мадхья 3.46 Димок поясняет как вьющееся растение со съедобными
+      ягодами-пряностью.
     en: >-
       chai-maricha — CC Madhya 3.46; pepper-hot dishes — Madhya 15.210, Antya 10.135; fresh and dried ginger — Madhya
       14.33, 15.55, Antya 10.23, 10.135; coriander and fennel — Antya 10.22; camphor, pepper, clove, cardamom — Antya
@@ -1891,7 +1904,8 @@
       resembling chillies, which later blurred the names; cumin and fennel are Mediterranean but long grown in India
       (*ajaji* in Charaka; *jiraka* from Persian *zira*); the large 'Bengal' cardamom grows in Bengal and Assam;
       asafoetida was imported; camphor, per Fitch (1585), came from China and Borneo; before the 16th c. heat came
-      only from peppers — chilli is absent from earlier Indian texts.
+      only from peppers — chilli is absent from earlier Indian texts. Dimock glosses chai in CC Madhya 3.46 as a
+      creeper bearing edible spicy berries.
   text:
     ru: >-
       Острота кухни эпохи — от чёрного перца (марича) и «чаи», лесного длинного перца, а ещё от свежего и сушёного имбиря и
@@ -1918,7 +1932,8 @@
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 42–43, s.v. chilli",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 182, s.v. pepper, long; pepper, round",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 80, s.v. ginger; p. 56, s.v. cumin; p. 230, s.v. saunf; p. 37, s.v. cardamom; p. 10, s.v. asafoetida; p. 36, s.v. camphor",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md",
+            "Dimock & Stewart 1999, p. 371 (к ЧЧ Мадхья 3.46: чаи — лиана со съедобными ягодами, марича — чёрный перец)"]
   images: []
   game: {model: "мешочки и плошки: чёрный перец, сухие стручки чаи, имбирь, куркума, тмин, кориандр; камфора — белые кристаллы",
          where: ["mishra-house/kitchen", "navadvipa/market"], notes: "никаких красных стручков чили"}

@@ -239,13 +239,19 @@
   era_evidence: hagiography
   evidence_note:
     ru: >-
-      ЧЧ Антья 10.13–40: приправы из горьких овощей, сладости из аниса и кориандра в сахарном сиропе, имбирные горошины,
-      кокосовые шарики, долго хранящиеся *кш̣ӣраса̄ра* и *ман̣д̣а* (в переводе — «непортящийся сыр»: в оригинале —
-      уваренное молоко), рисовые хлопья шали, сладости с камфорой, глина Ганги с благовониями, сандал. Трое носильщиков.
+      ЧЧ Антья 10.13–40: приправы из горьких овощей, сладости из аниса и кориандра в сахарном сиропе, имбирные
+      горошины, кокосовые шарики, долго хранящиеся *кш̣ӣраса̄ра* и *ман̣д̣а* (в переводе — «непортящийся сыр»: в
+      оригинале — уваренное молоко), рисовые хлопья шали, сладости с камфорой, глина Ганги с благовониями, сандал.
+      Трое носильщиков. Димок отмечает, что джхали обычно значит плетёную корзину, но у Рагхавы это, судя по тексту,
+      матерчатые мешки, как нынешние бенгальские сумки того же названия; лепёшки из глины Ганги он толкует как
+      средство для чистки зубов (в этой карточке — для тилаки; трактовку Димока как факт не переносим).
     en: >-
       CC Antya 10.13–40: relishes of bitter vegetables, anise-and-coriander sweets in syrup, ginger pellets, coconut
       balls, long-keeping kshirasara and manda (rendered 'non-perishing cheese' in the translation; in the original —
-      reduced milk), shali rice flakes, camphor sweets, Ganga clay with perfumes, sandal. Three porters.
+      reduced milk), shali rice flakes, camphor sweets, Ganga clay with perfumes, sandal. Three porters. Dimock notes
+      that jhali usually means a wicker basket, but Raghava's were evidently cloth sacks like the Bengali bags of that
+      name today; he takes the Ganga-clay cakes as a tooth cleanser (this card has them for tilaka; Dimock's reading
+      is not adopted as fact).
   text:
     ru: >-
       Каждый год Рагхава Пандит вёз в Пури мешки угощений, которые с любовью готовила его сестра Дамаянти, — на целый год.
@@ -260,7 +266,7 @@
       sweets of reduced milk, rice flakes and puffed rice in ghee with camphor, and purified Ganga clay for tilaka.
       Everything was packed in cloth pouches and thin-walled pots, and three porters carried the big bags.
   hagiography: ["ЧЧ Антья 10.13–40"]
-  sources: []
+  sources: ["Dimock & Stewart 1999, p. 896–897 (к ЧЧ Антья 10: джхали — обычно плетёная корзина, но здесь, по тексту, матерчатые мешки; кширасара — сливочная масса; кхаи — воздушный рис, укхда — он же в сахаре)"]
   images: []
   game: {model: "тюки из новой ткани, перевязанные и запечатанные; внутри — мешочки и горшочки", where: ["puri/gambhira"],
          notes: "долго хранящиеся сладости — свидетельство молочно-сахарных (не творожных) сладостей эпохи"}

@@ -294,12 +294,13 @@
       В житиях — «сиденье» и «асана»; конкретные пиди и циновки (мадур, шитал-пати) — по этнографии; проверить. Мадур
       и шитал-пати описаны у Mukharji 1888 (шитал-пати — ремесло Силхета, родины семьи Мишры). Эпоха: «Айн-и Акбари» —
       бенгальские циновки, «похожие на тканый шёлк»; Мукундарам (ок. 1590) — охотник Калакету ест, сидя на оленьей
-      шкуре.
+      шкуре. Димок: словом пиди называют разные сиденья и подставку Божества; усадить на пиди — оказать почёт.
     en: >-
       The hagiographies speak of a 'seat' and 'asana'; the specific pidi and mats (madur, shital-pati) follow
       ethnography; to be checked. Madur and shital-pati are described by Mukharji 1888 (shital-pati is a Sylhet craft
       — Sylhet was the Mishra family's homeland). Period: Ain-i Akbari — Bengal mats 'like woven silk'; Mukundaram (c.
-      1590) — the hunter Kalaketu eats sitting on a deerskin.
+      1590) — the hunter Kalaketu eats sitting on a deerskin. Dimock: pidi names various seats and the Deity's
+      pedestal; to seat someone on a pidi is to honour him.
   text:
     ru: >-
       Стульев и столов в бенгальском доме не было: сидели на полу. Для почёта и для трапезы ставили пиди — низкую
@@ -314,7 +315,8 @@
             "Mukharji, Art-Manufactures of India (1888), с. 310–312 (мадур из осоки; шитал-пати — Силхет и Вост. Бенгалия)",
             "Hunter, Statistical Account of Bengal, т. 2 (1875), с. 240 (циновки, сундук, плетёные короба-петара)",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36"]
+            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36",
+            "Dimock & Stewart 1999, p. 372 (к ЧЧ Мадхья 3.69: пиди — разные сиденья, также подставка Божества; здесь — низкое сиденье-помост для почётного гостя)"]
   images: []
   game: {model: "пиди 40×25×8 см, тёмное дерево; циновка 180×90 см, тростник",
          where: ["mishra-house/courtyard", "mishra-house/kitchen"]}
