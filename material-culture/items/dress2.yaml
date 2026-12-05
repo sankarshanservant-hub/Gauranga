@@ -502,7 +502,7 @@
   todo: "Брили ли вдовы голову в Бенгалии XVI в.? (Сольвинс — кон. XVIII в.) Однократное питание и экадаши вдов — подтвердить ранним текстом."
 
 - id: mc-bhota-kambala
-  title: {ru: "Шерстяной плед за три золотых", en: "The woollen blanket worth three gold coins"}
+  title: {ru: "Шерстяной плед за три монеты", en: "The woollen blanket worth three coins"}
   rubric: dress
   era_evidence: hagiography
   evidence_note:
@@ -518,14 +518,14 @@
       Шерсть в жаркой Бенгалии была роскошью: тёплые пледы-*камбалы* привозили с гор, из «Бхота» — Тибета и Бутана.
       Когда бежавший из тюрьмы Санатана шёл в Каши, зять Шрикант подарил ему новый бхотский плед. Махапрабху ничего не
       сказал, но то и дело поглядывал на него; Санатана понял, пошёл к Ганге и выменял плед на старую, протёртую
-      накидку бенгальца, сушившего её на берегу. Тогда Господь объяснил: плед ценой в три золотых не к лицу тому, кто
+      накидку бенгальца, сушившего её на берегу. Тогда Господь объяснил: плед ценой в три монеты (*мудра̄*) не к лицу тому, кто
       живёт подаянием.
     en: >-
       Wool was a luxury in hot Bengal: warm *kambala* blankets came from the mountains, from "Bhota" — Tibet and Bhutan.
       When Sanatana, escaped from prison, was on his way to Kashi, his brother-in-law Shrikanta gave him a new Bhota
       blanket. Mahaprabhu said nothing but kept glancing at it; Sanatana understood, went to the Ganga and traded the
       blanket for the old, threadbare cloth of a Bengali who was drying it on the bank. Then the Lord explained: a
-      blanket worth three gold coins does not befit one who lives on alms.
+      blanket worth three coins (mudra) does not befit one who lives on alms.
   hagiography: ["ЧЧ Мадхья 20.36", "ЧЧ Мадхья 20.42–44", "ЧЧ Мадхья 20.82–92"]
   sources: []
   images: []
