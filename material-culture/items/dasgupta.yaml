@@ -96,16 +96,18 @@
   evidence_note:
     ru: >-
       Портной-мусульманин шил одежду для Шриваса Тхакура, и Махапрабху открыл ему Свой облик; он воскликнул «Вижу!
-      Вижу!» и стал великим вайшнавом — ЧЧ Ади 17.231–232. Мукундарам (ок. 1590), по Das Gupta (1914, с. 159):
-      портные в новом городе шьют сдельно или нанимаются на жалованье. Шитьё было в основном мусульманским ремеслом —
-      см. mc-muslim-dress. Большая часть одежды индусов (дхоти, сари, уттарья) была нешитой, так что портной шил
-      прежде всего для мусульман, знати и на заказ (рубахи, кафтаны, подушки, пологи).
+      Вижу!» и стал великим вайшнавом — ЧЧ Ади 17.231–232. Мукундарам (ок. 1590), по Das Gupta (1914, с. 159): портные
+      в новом городе шьют сдельно или нанимаются на жалованье. Шитьё было в основном мусульманским ремеслом — см.
+      mc-muslim-dress. Большая часть одежды индусов (дхоти, сари, уттарья) была нешитой, так что портной шил прежде
+      всего для мусульман, знати и на заказ (рубахи, кафтаны, подушки, пологи). «Чанди-мангал» (с. 56): в городе
+      Калакету портные живут своей платой за шитьё.
     en: >-
       A Muslim tailor sewed clothes for Shrivasa Thakura, and Mahaprabhu revealed His form to him; he cried 'I see! I
       see!' and became a great Vaishnava — CC Adi 17.231–232. Mukundaram (c. 1590), after Das Gupta (1914, p. 159):
       tailors in a new town sew by the piece or take service on a wage. Sewing was mostly a Muslim craft — see
-      mc-muslim-dress. Most Hindu dress (dhoti, sari, uttariya) was unstitched, so the tailor sewed chiefly for Muslims,
-      nobles and to order (shirts, coats, cushions, canopies).
+      mc-muslim-dress. Most Hindu dress (dhoti, sari, uttariya) was unstitched, so the tailor sewed chiefly for
+      Muslims, nobles and to order (shirts, coats, cushions, canopies). Chandi-mangal (p. 56): in Kalaketu's city
+      tailors live on their sewing fees.
   text:
     ru: >-
       Индус Навадвипы носил нешитые ткани — дхоти, сари, накидку, — поэтому игла была ремеслом особым, и держали её чаще
@@ -121,7 +123,8 @@
       see! I see!'. So a simple Muslim craftsman became one of the best of Vaishnavas.
   hagiography: ["ЧЧ Ади 17.231–232"]
   sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 159",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 55–56; перевод — primary/chandimangal/04-city.md"]
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 55–56; перевод — primary/chandimangal/04-city.md",
+            "Мукундарам, «Чанди-мангал» (ок. 1590-х), изд. 1868, с. 56 — портные (дарджи) в новом городе живут платой за шитьё; пер.: material-culture/primary/chandimangal/04-city.md"]
   images: []
   game: {model: "портной, сидящий на циновке: игла, ножницы, моток нити, отрез белой ткани на коленях",
          where: ["navadvipa/shrivasa-house"], notes: "NPC: портной Шриваса"}

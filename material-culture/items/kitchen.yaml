@@ -160,7 +160,9 @@
       чашами; Ма Хуань (1433) — лакированные чаши и миски; Мукундарам (ок. 1590) — рис на золотом блюде у богатого
       купца. «Рияз ас-салатин» (1788) — о золотых блюдах богачей Гауды при Хусейн-шахе (поздний рассказ). Медники у
       Мукундарама (ок. 1590, по Das Gupta 1914, с. 159): джхари, чашки, тхала, лота, сип, дабар, пандан, колокольчики,
-      симхасаны для Божеств и пятисвечники панча-прадип; купец ест с золотых блюд (с. 182).
+      симхасаны для Божеств и пятисвечники панча-прадип; купец ест с золотых блюд (с. 182). «Чанди-мангал» (с. 56.4):
+      медники делают кувшины-джхари, блюда-тхал, чаши-бати, подставки для светильников (пилсудж), колокола и
+      пятиогневые светильники (панча-прадипа).
     en: >-
       An offering to Krishna on a metal plate — CC Madhya 3.42; a copper jar of pan and water jars — CB Madhya 7.60,
       7.83; Shridhara's broken iron pot — CC Adi 10.68. Bell-metal (kansa) as an alloy and its value — later data, to
@@ -169,7 +171,9 @@
       and dishes; Mukundaram (c. 1590) — rice on a gold platter in a rich merchant's house. Riyaz-us-Salatin (1788) —
       on Gauda's rich eating from gold plates under Husain Shah (a late account). Mukundaram's braziers (c. 1590,
       after Das Gupta 1914, p. 159): jhari, cups, thala, lota, sip, dabar, pandan, bells, simhasanas for the Deities
-      and five-wick panch-pradip lamps; a merchant dines off gold plates (p. 182).
+      and five-wick panch-pradip lamps; a merchant dines off gold plates (p. 182). Chandi-mangal (p. 56.4):
+      coppersmiths make jhari pitchers, thal platters, bati bowls, lamp stands (pilsuj), bells and five-flame lamps
+      (pancha-pradipa).
   text:
     ru: >-
       Металлическая посуда была ценностью семьи: тарелки (тхала), чаши (бати), кувшины (гхати, лота) из колокольной
@@ -192,7 +196,8 @@
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 440",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 22, s.v. Bengali food (bell-metal thala and bowls)",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 159–160, 181–182",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 56; перевод — primary/chandimangal/04-city.md"]
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 56; перевод — primary/chandimangal/04-city.md",
+            "Мукундарам, «Чанди-мангал» (ок. 1590-х), изд. 1868, с. 56.4 — изделия медников; пер.: material-culture/primary/chandimangal/04-city.md"]
   images: []
   game: {model: "кансовое блюдо Ø 30 см (золотисто-серое), латунная лота с узким горлом, медная чаша",
          where: ["mishra-house/kitchen", "mishra-house/thakur-ghar"], codex: hs_brass}
@@ -551,11 +556,14 @@
     ru: >-
       В житиях пока не найдено; описание по этнографии XIX в. — нужен PD-источник и проверка для XV–XVI вв. Ачая
       (1994, p. 101): о древности дхенки Бенгалии и Гангской равнины сведений мало, но раз она — «ездовое животное»
-      мудреца Нарады, она достаточно стара.
+      мудреца Нарады, она достаточно стара. «Чанди-мангал» (с. 52): крестьянин, переселяясь в новый город, просит у
+      господина дхенки и веялку-кулу — оба предмета считались необходимыми для хозяйства.
     en: >-
       Not yet found in the hagiographies; described from 19th-c. ethnography — a PD source and a check for the
       15th–16th c. are needed. Achaya (1994, p. 101): little is known of the antiquity of the dhenki of Bengal and the
-      Gangetic plain, but as it is the 'vehicle' of the sage Narada it must be fairly old.
+      Gangetic plain, but as it is the 'vehicle' of the sage Narada it must be fairly old. Chandi-mangal (p. 52): a
+      peasant settling in the new city asks his lord for a dhenki and a kula winnowing fan — both counted as household
+      essentials.
   text:
     ru: >-
       Рис рушили в дхенки — длинном тяжёлом бревне на опоре, как качели: женщина ногой нажимает на короткий конец,
@@ -569,7 +577,8 @@
   hagiography: []
   sources: ["Day 1874, с. 29 (дхенки на веранде хижины-дхенкишалы)",
             "Achaya, Indian Food: A Historical Companion (1994), p. 101",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 52; перевод — primary/chandimangal/04-city.md"]
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 52; перевод — primary/chandimangal/04-city.md",
+            "Мукундарам, «Чанди-мангал» (ок. 1590-х), изд. 1868, с. 52 — крестьянин-поселенец просит у нового господина дхенки и кулу; пер.: material-culture/primary/chandimangal/04-city.md"]
   images: [{file: "material-culture/img/dhenki-rice-husker-assam-photo.jpg", license: "CC-BY-SA 3.0", author: "PranjalBorah / Wikimedia Commons, CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:Dhenki_(Side_view).jpg", note: "; Wikimedia Commons."}]
   game: {model: "бревно 2–2,5 м на развилке, пест с железным кольцом, ямка в полу под навесом",
          where: ["mishra-house/backyard"]}
