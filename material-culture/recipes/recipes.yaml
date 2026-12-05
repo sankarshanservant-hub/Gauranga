@@ -1,0 +1,288 @@
+# «Кухня Махапрабху» — рецепты блюд, которые подавали Господу и Его спутникам (исполнитель recipes).
+# Формат и правила — recipes/README.md. Количества — на 4 порции.
+# Единицы старых книг: тола ≈ 11,7 г; чхатак ≈ 58 г; пой ≈ 233 г; сер ≈ 933 г.
+# PD-книги: Пак-пранали (Бипрадас Мукхопадхьяй, изд. 1906, т. 1); Амиш о нирамиш ахар (Праджнасундари Деви, т. 1, 1902,
+# вегетарианский); Миштанна-пак (1898). Страницы — по нашим выпискам в items/food.yaml (поле recipe) и research/food-notes.md.
+
+# ───────────────────────── Порция 1: рис, горькое, овощи ─────────────────────────
+
+- id: rc-shali-anna
+  title: {ru: "Рис шали горой, политый гхи", en: "A mound of shali rice crowned with ghee"}
+  card: mc-rice-varieties
+  served:
+    - {ref: "ЧЧ Мадхья 3.44", ru: "Шантипур, дом Адвайты: посреди листа — гора риса, политая жёлтым гхи, вокруг чашечки с овощами", en: "Shantipur, Advaita’s house: a mound of rice with yellow ghee in the middle of the leaf, cups of vegetables around it"}
+    - {ref: "ЧЧ Мадхья 15.207–208", ru: "Пури, Сарвабхаума: на лист положили рис из трёх манов зерна, гхи растеклось по всему листу", en: "Puri, Sarvabhauma: rice from three mans of grain on one leaf, the ghee running all over it"}
+    - {ref: "ЧЧ Антья 12.125", ru: "Пури, Джагадананда после ссоры о масле: лучший рис горой с гхи", en: "Puri, Jagadananda after the quarrel over the oil: the finest rice heaped up with ghee"}
+  from_hagiography:
+    ru: "Рис — *ш́а̄лй-анна*, рис лучшего сорта шали; его выкладывают горой (*стӯпа*) на цельный банановый лист и поливают сверху *пӣта-сугандхи гхр̣та* — жёлтым душистым гхи, так что масло стекает во все стороны. На гору риса кладут цветы-манджари туласи."
+    en: "The rice is *shaly-anna*, the best shali rice; it is heaped (*stupa*) on a whole banana leaf and *pita-sugandhi ghrita* — yellow fragrant ghee — is poured over the top so that it runs down on all sides. Tulasi manjaris are laid on the mound."
+  ingredients:
+    - {ru: "рис шали (ароматный, непропаренный — атап; можно гобиндобхог)", en: "shali rice (fragrant, unparboiled — atap; gobindobhog will do)", qty: "400 г"}
+    - {ru: "вода", en: "water", qty: "3 л"}
+    - {ru: "гхи коровье, топлёное до золотистого", en: "cow’s ghee, clarified till golden", qty: "60–80 г"}
+    - {ru: "соль", en: "salt", qty: "щепоть / a pinch"}
+  method:
+    ru:
+      - "Рис перебери на веялке-куле, промой в трёх водах, пока вода не станет чистой."
+      - "Вскипяти воду в большом глиняном горшке-ханди, всыпь рис, посоли и вари на ровном огне, не мешая без нужды."
+      - "Когда зерно станет мягким, но целым, плесни горсть холодной воды, прикрой горшок крышкой и, наклонив, слей отвар (пхен) — его отдают корове."
+      - "Дай рису постоять под крышкой у края очага, чтобы обсох."
+      - "Выложи на банановый лист высокой горкой, сверху полей растопленным горячим гхи — пусть растечётся по склонам."
+    en:
+      - "Pick the rice over on the winnowing fan and wash it in three waters until the water runs clear."
+      - "Boil the water in a big clay handi, add the rice and salt, and cook over an even fire without needless stirring."
+      - "When the grains are soft but whole, throw in a handful of cold water, cover, tilt the pot and pour off the starch-water (phen) — it goes to the cow."
+      - "Let the rice stand covered at the edge of the hearth to dry."
+      - "Heap it high on a banana leaf and pour hot melted ghee over the top so that it runs down the slopes."
+  source_of_method: "Житие (подача); варка с отливом отвара — Амиш 1902, с. 39–40"
+  evidence: hagiography
+  offering:
+    ru: "Рис для Господа варят первым и никого не кормят из этого горшка, пока не поднесено. На вершину горы — лист или манджари туласи; рис ставят на целый лист посередине, а чашечки с овощами — кругом."
+    en: "The Lord’s rice is cooked first, and nobody is fed from that pot before it is offered. A tulasi leaf or manjari goes on the summit; the rice stands in the middle of a whole leaf, the vegetable cups in a ring around it."
+  notes:
+    ru: "Гора риса с гхи — знак щедрого пира. Сарвабхаума велел сварить три мана — гипербола любви. Отвар не пьют за трапезой: по Чараке, промытый и откинутый тёплый рис лёгок, а непромытый холодный — тяжёл (Амиш 1902, с. 40)."
+    en: "A ghee-crowned mound of rice is the mark of a generous feast. Sarvabhauma’s three mans are the hyperbole of love. The phen is not drunk at the meal: by Charaka, washed, drained, warm rice is light, unwashed cold rice heavy (Amish 1902, p. 40)."
+
+- id: rc-shukta
+  title: {ru: "Шукта — горькое первое блюдо", en: "Shukta — the bitter first course"}
+  card: mc-shukta
+  served:
+    - {ref: "ЧЧ Мадхья 3.46", ru: "Шантипур: пять видов *тикта-джха̄ла* — горьких блюд с *ча-и-марича*, «превосходящих нектар»", en: "Shantipur: five kinds of *tikta-jhala* — bitter dishes with *chai-maricha*, ‘surpassing nectar’"}
+    - {ref: "ЧЧ Мадхья 15.210", ru: "Пури, Сарвабхаума: *нимба-тикта-сукута-джхола* — горькая шукта с нимом, жидкая", en: "Puri, Sarvabhauma: *nimba-tikta-sukuta-jhola* — a thin bitter shukta with neem"}
+    - {ref: "ЧЧ Антья 10.136", ru: "Пури, обеды у Адвайты и других: *ш́укта̄ра джхола*", en: "Puri, dinners at Advaita’s and others’: *shuktara jhola*"}
+  from_hagiography:
+    ru: "Шукта — горькое жидкое блюдо (*джхол*) из овощей и кореньев (*пхала-мӯла*), острое от *чаи* и чёрного перца; с ней начинают трапезу. Состав по шагам в житии не дан."
+    en: "Shukta is a thin bitter dish (*jhol*) of vegetables and roots (*phala-mula*), hot with *chai* and black pepper; the meal begins with it. The hagiography gives no step-by-step method."
+  ingredients:
+    - {ru: "сырые зелёные бананы", en: "green cooking bananas", qty: "2 шт. (≈ 200 г)"}
+    - {ru: "баклажан", en: "aubergine", qty: "1 небольшой (≈ 150 г)"}
+    - {ru: "редька белая", en: "white radish", qty: "100 г"}
+    - {ru: "стебли моринги (сажна) или восковая тыква", en: "drumsticks (sajna) or ash gourd", qty: "100 г"}
+    - {ru: "горькая тыква-уччхе (каралла) или горькая зелень (хинче, палта)", en: "bitter gourd (uchchhe) or bitter greens (hinche, palta)", qty: "1 шт. / горсть"}
+    - {ru: "бади из урада", en: "urad bari", qty: "12–15 шт."}
+    - {ru: "горчичное масло", en: "mustard oil", qty: "3 ст. л. (45 мл)"}
+    - {ru: "паста куркумы и паста горчицы (растёртые на шил-норе)", en: "turmeric paste and mustard paste (ground on the shil-nora)", qty: "по 1 ч. л."}
+    - {ru: "паста тмина с чёрным перцем; по возможности длинный перец-чаи", en: "cumin and black-pepper paste; chai (long pepper) if you have it", qty: "1 ч. л."}
+    - {ru: "молоко", en: "milk", qty: "100 мл"}
+    - {ru: "гур (вместо сахара)", en: "gur (instead of sugar)", qty: "1 ч. л."}
+    - {ru: "гхи, лавровый лист, пять пряностей (пхорон: тмин, фенхель, пажитник, чёрный тмин, горчица)", en: "ghee, bay leaf, five-spice phoron (cumin, fennel, fenugreek, nigella, mustard)", qty: "1 ст. л. / 2 листа / 1 ч. л."}
+    - {ru: "соль", en: "salt", qty: "по вкусу / to taste"}
+  method:
+    ru:
+      - "Овощи очисти, нарежь брусочками и держи в холодной воде, чтобы не потемнели."
+      - "В горчичном масле обжарь бади до румянца и отложи."
+      - "В том же масле обжарь горькую тыкву кружочками, вынь; затем — остальные овощи с солью."
+      - "Влей разведённые в воде пасты куркумы и горчицы, накрой и туши, пока овощи не станут мягкими."
+      - "Верни горькую тыкву, добавь гур, молоко с пастой тмина и перца, положи бади; дай раз вскипеть."
+      - "В отдельной ложке гхи обжарь лавровый лист и пхорон и влей в шукту. Подавай жидкой, первой."
+    en:
+      - "Peel the vegetables, cut them into sticks and keep them in cold water so they do not darken."
+      - "Fry the bari in mustard oil till golden and set aside."
+      - "In the same oil fry the bitter gourd rounds and take them out; then the other vegetables with salt."
+      - "Pour in the turmeric and mustard pastes loosened in water, cover and stew till tender."
+      - "Return the bitter gourd, add the gur, the milk with cumin-pepper paste and the bari; let it boil up once."
+      - "In a spoon of ghee fry the bay leaf and phoron and pour it into the shukta. Serve thin, and first."
+  source_of_method: "Пак-пранали, с. 59–63 («сукта», «уччхер сукта»); Мукундарам, «Чанди-мангал», изд. 1868, с. 140 (шукто, обжаренное в гхи с хингом и тмином)"
+  evidence: later-reconstruction
+  offering:
+    ru: "Шукту ставят перед Господом в отдельной чашечке слева от риса, первой в ряду. Не пробуй на соль — соли клади меру, как учила мать. Сверху — лист туласи."
+    en: "The shukta is set before the Lord in its own cup to the left of the rice, first in the row. Do not taste it for salt — salt by measure, as your mother taught you. A tulasi leaf on top."
+  notes:
+    ru: "Горькое открывает трапезу: оно будит огонь пищеварения и очищает кровь. ⚠ В книгах XIX в. в шукту кладут картофель («вилати алу») и чили — их во времена Господа не было: берём сырой банан и чёрный перец. Маковую пасту (посто) опускаем как позднюю. В переводе ЧЧ Мадхья 3.46 «горькая дыня» — оригинал говорит о *чаи* и перце (см. research/translation-flags.md)."
+    en: "Bitterness opens the meal: it kindles digestion and cleans the blood. ⚠ 19th-c. books put potato (‘bilati alu’) and chilli into shukta — neither existed in the Lord’s time: use green banana and black pepper. Poppy paste (posto) is omitted as later. The Russian rendering of CC Madhya 3.46 has ‘bitter melon’ — the original speaks of *chai* and pepper."
+
+- id: rc-nimba-begun
+  title: {ru: "Баклажаны с молодыми листьями нима", en: "Aubergine fried with tender neem leaves"}
+  card: mc-nimba-begun
+  served:
+    - {ref: "ЧЧ Мадхья 3.47", ru: "Шантипур: *комала нимба-патра саха бха̄джа̄ ва̄рта̄кӣ*", en: "Shantipur: *komala nimba-patra saha bhaja vartaki*"}
+    - {ref: "ЧЧ Мадхья 15.55", ru: "Навадвипа: Шачи подносит Шалаграме *бхр̣ш̣т̣а пат̣ола-нимба-па̄та* — любимое Нимая", en: "Navadvipa: Shachi offers Shalagrama *bhrishta patola-nimba-pata* — Nimai’s favourite"}
+    - {ref: "ЧЧ Мадхья 15.213", ru: "Пури, Сарвабхаума: *нава-нимбапатра-саха бхр̣ш̣т̣а-ва̄рта̄кӣ*", en: "Puri, Sarvabhauma: *nava-nimbapatra-saha bhrishta-vartaki*"}
+    - {ref: "ЧЧ Антья 10.136", ru: "Пури, обеды у преданных: *нимба-ва̄рта̄кӣ*", en: "Puri, the devotees’ dinners: *nimba-vartaki*"}
+  from_hagiography:
+    ru: "Баклажан (*ва̄рта̄кӣ*) жарят вместе с нежными, только что распустившимися (*комала*, *нава*) листьями нима — горькая закуска к рису."
+    en: "Aubergine (*vartaki*) is fried together with soft, freshly opened (*komala*, *nava*) neem leaves — a bitter relish for rice."
+  ingredients:
+    - {ru: "баклажаны", en: "aubergines", qty: "2 шт. (≈ 400 г)"}
+    - {ru: "молодые листья нима (весенние, красноватые)", en: "young neem leaves (spring, reddish)", qty: "20–25 шт."}
+    - {ru: "горчичное масло", en: "mustard oil", qty: "2 ст. л. (≈ 20 г)"}
+    - {ru: "соль", en: "salt", qty: "2 щепоти"}
+    - {ru: "куркума (по желанию)", en: "turmeric (optional)", qty: "щепоть"}
+  method:
+    ru:
+      - "Баклажан нарежь на 6–8 долек или кубиками, посоли."
+      - "Листья нима промой и обсуши на ткани."
+      - "Разогрей масло, брось листья нима и жарь 2–3 минуты, пока не хрустнут."
+      - "Добавь баклажан и жарь 3–4 минуты, пока не станет тёмно-красным и мягким."
+    en:
+      - "Cut the aubergine into 6–8 wedges or cubes and salt them."
+      - "Wash the neem leaves and dry them on a cloth."
+      - "Heat the oil, drop in the neem leaves and fry 2–3 minutes till crisp."
+      - "Add the aubergine and fry 3–4 minutes until deep red and soft."
+  source_of_method: "Амиш 1902, с. 283 («ним-бегун чхечки»)"
+  evidence: later-reconstruction
+  offering:
+    ru: "Подаётся сразу после шукты, горсткой на краю листа. Листья нима для Господа рвут утром, с чистыми руками, не с земли."
+    en: "Served right after the shukta, a little heap at the edge of the leaf. Neem leaves for the Lord are picked in the morning with clean hands, never from the ground."
+  notes:
+    ru: "Ним едят весной (чайтра) — горечь гонит болезни жаркого сезона. В пхалгуне так же жарят с нимом плоские бобы-шим (Амиш, с. 283). Анахронизмов нет."
+    en: "Neem is eaten in spring (Chaitra) — its bitterness drives off the diseases of the hot season. In Phalguna flat shim beans are fried with neem the same way (Amish, p. 283). No anachronisms."
+
+- id: rc-patol-bhaja
+  title: {ru: "Жареные патолы с пхула-бади", en: "Fried patol with phula-bari"}
+  card: mc-patol
+  served:
+    - {ref: "ЧЧ Мадхья 3.47", ru: "Шантипур: *пат̣ола-пхула-бад̣и-бха̄джа̄*", en: "Shantipur: *patola-phula-badi-bhaja*"}
+    - {ref: "ЧЧ Мадхья 15.213", ru: "Пури, Сарвабхаума: *пхула-бад̣ӣ, пат̣ола-бха̄джа̄*", en: "Puri, Sarvabhauma: *phula-badi, patola-bhaja*"}
+    - {ref: "ЧЧ Антья 10.136–137", ru: "Пури: *бхр̣ш̣т̣а-пат̣ола*, *бхр̣ш̣т̣а пхула-бад̣ӣ* — «по вкусу Господа»", en: "Puri: *bhrishta-patola*, *bhrishta phula-badi* — ‘to the Lord’s liking’"}
+  from_hagiography:
+    ru: "Патол (бенгальский остроконечный огурчик) жарят, к нему — пышные бади (*пхула-бад̣и*), тоже жаренные. Это одно из блюд, которые жития прямо называют любимыми у Господа."
+    en: "Patol (the pointed gourd) is fried, and with it puffy bari (*phula-badi*), fried too. This is one of the dishes the hagiographies name outright as the Lord’s favourites."
+  ingredients:
+    - {ru: "патолы", en: "patols (pointed gourd)", qty: "10 шт. (≈ 350 г)"}
+    - {ru: "паста куркумы", en: "turmeric paste", qty: "щепоть / 1/2 ч. л."}
+    - {ru: "соль", en: "salt", qty: "щепоть"}
+    - {ru: "горчичное масло", en: "mustard oil", qty: "≈ 60 мл"}
+    - {ru: "пхула-бади (пышные шарики из урада)", en: "phula-bari (puffy urad drops)", qty: "16–20 шт."}
+  method:
+    ru:
+      - "Патолы очисти полосками, оставив часть кожицы; надрежь вдоль, не разрезая до конца."
+      - "Натри солью и пастой куркумы."
+      - "Раскали масло до дымка, жарь патолы 3–4 минуты, пока не станут «зелёными с румянцем»; вынь."
+      - "В том же масле на слабом огне обжарь пхула-бади до золотистого — они быстро темнеют."
+      - "Подай вместе."
+    en:
+      - "Peel the patols in stripes, leaving some skin; slit lengthwise without cutting through."
+      - "Rub with salt and turmeric paste."
+      - "Heat the oil till it smokes, fry the patols 3–4 minutes until ‘green with a blush’; lift out."
+      - "In the same oil over a low fire fry the phula-bari golden — they darken quickly."
+      - "Serve together."
+  source_of_method: "Амиш 1902, с. ~196 («патол бхаджа»); бади — с. 351–354"
+  evidence: later-reconstruction
+  offering:
+    ru: "Патолы — в чашечку из банановой коры (*кхола*) рядом с рисом; бади сверху. Лист туласи."
+    en: "The patols go into a banana-bark cup (*khola*) by the rice, the bari on top. A tulasi leaf."
+  notes:
+    ru: "Пословица (Пак-пранали, с. 63): у хорошего патола семена мягкие — твёрдые выскребают. Анахронизмов нет."
+    en: "A saying (Pak-pranali p. 63): a good patol has soft seeds — hard ones are scraped out. No anachronisms."
+
+- id: rc-shak
+  title: {ru: "Шак — тушёная зелень, любимое блюдо Господа", en: "Shak — stewed greens, the Lord’s favourite"}
+  card: mc-shak
+  served:
+    - {ref: "ЧБ Антья 4.279–299", ru: "Шантипур: Шачи готовит двадцать видов шака; Господь ест его не переставая и славит: ачьюта, патала, вастука, кала, салинча, хеленча", en: "Shantipur: Shachi cooks twenty kinds of shak; the Lord eats it without stopping and praises achyuta, patala, vastuka, kala, salincha, helencha"}
+    - {ref: "ЧЧ Мадхья 3.45", ru: "Шантипур: *са̄рдрака ва̄стука-ш́а̄ка* — вастука с имбирём", en: "Shantipur: *sardraka vastuka-shaka* — vastuka with ginger"}
+    - {ref: "ЧЧ Мадхья 15.55", ru: "Навадвипа: шак в подношении Шачи Шалаграме", en: "Navadvipa: shak in Shachi’s offering to Shalagrama"}
+    - {ref: "ЧЧ Мадхья 15.210", ru: "Пури, Сарвабхаума: *даш́а-прака̄ра ш́а̄ка* — десять видов", en: "Puri, Sarvabhauma: *dasha-prakara shaka* — ten kinds"}
+  from_hagiography:
+    ru: "Зелень разных видов, тушёная; вастуку готовят с имбирём (*са̄рдрака*). Господь говорит, что ачьюта-шак даёт привязанность к Кришне, а салинча и хеленча хранят от болезней (ЧБ Антья 4.296–298)."
+    en: "Greens of many kinds, stewed; vastuka is cooked with ginger (*sardraka*). The Lord says achyuta-shak gives attachment to Krishna, and salincha and helencha guard against illness (CB Antya 4.296–298)."
+  ingredients:
+    - {ru: "зелень: марь белая (вастука, бетхо), листья джута (пат), водяной шпинат (калми) или иная съедобная листва", en: "greens: lamb’s quarters (vastuka, betho), jute leaves (pat), water spinach (kalmi) or other edible leaves", qty: "600–700 г"}
+    - {ru: "горчичное масло", en: "mustard oil", qty: "2 ст. л."}
+    - {ru: "тмин или пять пряностей", en: "cumin or five-spice phoron", qty: "1/2 ч. л."}
+    - {ru: "свежий имбирь, тёртый (для вастуки)", en: "fresh ginger, grated (for vastuka)", qty: "1 ст. л."}
+    - {ru: "соль", en: "salt", qty: "по вкусу"}
+    - {ru: "для горького шака — бади и щепоть гура", en: "for bitter greens — bari and a pinch of gur", qty: "8 шт. / 1/2 ч. л."}
+  method:
+    ru:
+      - "Зелень перебери, отрежь грубые стебли, вымой в нескольких водах и мелко нарежь."
+      - "Разогрей масло, брось тмин или пхорон, затем имбирь."
+      - "Положи шак, посоли, накрой — зелень даст сок."
+      - "Томи без крышки, помешивая, пока вода не уйдёт и зелень не станет мягкой."
+      - "Горькую зелень (хинче, гиме) жарь с обжаренными бади и щепотью гура."
+    en:
+      - "Pick over the greens, cut off tough stalks, wash in several waters and chop fine."
+      - "Heat the oil, drop in cumin or phoron, then the ginger."
+      - "Add the shak and salt, cover — the greens will give up their juice."
+      - "Cook uncovered, stirring, until the water is gone and the greens are soft."
+      - "Bitter greens (hinche, gime) are fried with fried bari and a pinch of gur."
+  source_of_method: "Амиш 1902, с. 194 и сл. («шак бхаджа»; вастука — с имбирём; джутовый шак — с рисовой пастой, № 156); Пак-пранали (общее правило)"
+  evidence: later-reconstruction
+  offering:
+    ru: "Каждый вид шака — в своей чашечке; ставь их рядом, как ставила Шачи. Лист туласи на каждую."
+    en: "Each kind of shak in its own cup; set them side by side, as Shachi did. A tulasi leaf on each."
+  notes:
+    ru: "Названия трав житий отождествлены не все: ачьюта, кала, салинча — вопрос к ботанику (см. mc-shak). Анахронизмов нет."
+    en: "Not all the herbs of the hagiographies are identified: achyuta, kala, salincha remain for a botanist (see mc-shak). No anachronisms."
+
+- id: rc-mocha-ghanta
+  title: {ru: "Моча-гханта — банановое соцветие в гхи", en: "Mocha-ghanta — banana flower cooked in ghee"}
+  card: mc-mocha-ghanta
+  served:
+    - {ref: "ЧЧ Мадхья 3.48", ru: "Шантипур: *моча̄-гхан̣т̣а*", en: "Shantipur: *mocha-ghanta*"}
+    - {ref: "ЧЧ Мадхья 15.55", ru: "Навадвипа: в подношении Шачи — любимое Нимая", en: "Navadvipa: in Shachi’s offering — Nimai’s favourite"}
+    - {ref: "ЧЧ Мадхья 15.211", ru: "Пури, Сарвабхаума: *моча̄-гхан̣т̣а, моча̄-бха̄джа̄* — тушёное и жареное соцветие", en: "Puri, Sarvabhauma: *mocha-ghanta, mocha-bhaja* — stewed and fried flower"}
+  from_hagiography:
+    ru: "Из бананового соцветия (*моча̄*) делали два блюда: густое тушёное «гханта» и жареное «бхаджа». Способ не описан."
+    en: "Two dishes were made of the banana flower (*mocha*): a thick stew, ‘ghanta’, and a fry, ‘bhaja’. The method is not described."
+  ingredients:
+    - {ru: "банановое соцветие", en: "banana flower", qty: "1 крупное (≈ 450 г очищенных цветков)"}
+    - {ru: "паста тмина с чёрным перцем", en: "cumin and black-pepper paste", qty: "1 ч. л. (≈ 6 г)"}
+    - {ru: "паста кориандра", en: "coriander paste", qty: "1 ч. л."}
+    - {ru: "соль; гур или кханда", en: "salt; gur or khanda", qty: "по 1 ч. л."}
+    - {ru: "молоко", en: "milk", qty: "120 мл"}
+    - {ru: "гхи", en: "ghee", qty: "4 ст. л. (≈ 60 г)"}
+    - {ru: "хинг, лавровый лист, цельный тмин", en: "hing, bay leaf, whole cumin", qty: "щепоть / 1 / 1/2 ч. л."}
+    - {ru: "рисовая мука, подсушенная на сухой сковороде", en: "rice flour, toasted in a dry pan", qty: "1 ст. л."}
+    - {ru: "тёртый имбирь (вместо чили)", en: "grated ginger (instead of chilli)", qty: "1 ч. л."}
+  method:
+    ru:
+      - "Сними красные лепестки, вынь из каждого цветка жёсткую тычинку и прозрачную плёнку; мелко нарежь и сразу клади в воду с щепотью куркумы."
+      - "Вари в глиняном горшке (никогда не в железном — почернеет) около 20 минут, откинь, отожми и разомни руками."
+      - "Смешай с пастами, солью, гуром, имбирём и молоком."
+      - "Раскали гхи, брось лавровый лист, тмин и разведённый хинг — и сразу вывали мочу, накрой."
+      - "Помешивай, пока не загустеет и не начнёт отставать от стенок; посыпь поджаренной мукой."
+    en:
+      - "Strip off the red bracts, pull the hard stamen and clear sheath from each floret; chop fine and drop at once into water with a pinch of turmeric."
+      - "Boil in a clay pot (never iron — it blackens) about 20 minutes, drain, squeeze and mash by hand."
+      - "Mix with the pastes, salt, gur, ginger and milk."
+      - "Heat the ghee, drop in bay leaf, cumin and dissolved hing — and tip in the mocha at once; cover."
+      - "Stir until thick and leaving the sides; sprinkle with the toasted flour."
+  source_of_method: "Амиш 1902, с. 329–330 («мочар гханта»)"
+  evidence: later-reconstruction
+  offering:
+    ru: "Подаётся горячей, в чашечке из банановой коры — от того же дерева, что дало цветок. Лист туласи."
+    en: "Served hot, in a cup of banana bark — from the same tree that gave the flower. A tulasi leaf."
+  notes:
+    ru: "⚠ В книге — зелёный чили: заменён имбирём (можно длинным перцем). Чистить мочу — работа для всех женщин дома: руки смазывают маслом, иначе чернеют."
+    en: "⚠ The book has green chilli: replaced by ginger (or long pepper). Cleaning mocha is work for all the women of the house: hands are oiled first or they blacken."
+
+- id: rc-dugdha-lau
+  title: {ru: "Лау в молоке с чёрным перцем", en: "Lau gourd in milk with black pepper"}
+  card: mc-dugdha-lau
+  served:
+    - {ref: "ЧБ Ади 12.205", ru: "Навадвипа: тыкву-лау с крыши Шридхары Господь ел «сварив с молоком и чёрным перцем» (*дугдха-маричера джха̄ле*)", en: "Navadvipa: the lau from Shridhara’s roof the Lord ate ‘cooked with milk and black pepper’ (*dugdha-maricera jhale*)"}
+    - {ref: "ЧЧ Мадхья 3.48", ru: "Шантипур: *дугдха-куш̣ма̄н̣д̣а* — тыква в молоке", en: "Shantipur: *dugdha-kushmanda* — pumpkin in milk"}
+    - {ref: "ЧЧ Мадхья 15.211", ru: "Пури, Сарвабхаума: *дугдха-тумбӣ, дугдха-куш̣ма̄н̣д̣а*", en: "Puri, Sarvabhauma: *dugdha-tumbi, dugdha-kushmanda*"}
+  from_hagiography:
+    ru: "Тыкву-горлянку (*ла̄у*, *тумбӣ*) или тыкву-кушманду варят в молоке; острота — от чёрного перца. Это блюдо бедного Шридхары, которое Господь сам выбирал."
+    en: "The bottle gourd (*lau*, *tumbi*) or the kushmanda pumpkin is cooked in milk, made hot with black pepper. It is poor Shridhara’s dish, which the Lord chose for Himself."
+  ingredients:
+    - {ru: "молодая лау (горлянка)", en: "young lau (bottle gourd)", qty: "1 небольшая (≈ 700 г)"}
+    - {ru: "молоко", en: "milk", qty: "400 мл"}
+    - {ru: "гхи", en: "ghee", qty: "2 ст. л."}
+    - {ru: "лавровый лист, цельный тмин", en: "bay leaf, whole cumin", qty: "2 / 1/2 ч. л."}
+    - {ru: "свежемолотый чёрный перец", en: "freshly ground black pepper", qty: "1 ч. л."}
+    - {ru: "фенхель (маури)", en: "fennel (mauri)", qty: "1/2 ч. л."}
+    - {ru: "кханда или гур", en: "khanda or gur", qty: "1–2 ч. л."}
+    - {ru: "соль; рисовая мука", en: "salt; rice flour", qty: "по вкусу / 1 ч. л."}
+  method:
+    ru:
+      - "Лау очисти, удали семена, нарежь тонкой соломкой; отвари в воде несколько минут и откинь."
+      - "В гхи брось лавровый лист и тмин, затем лау; помешивай, пока не обсохнет."
+      - "Влей молоко, посоли, добавь кханду и фенхель; томи на тихом огне — у Кхулланы «на огне два данда», около часа, — пока молоко не загустеет."
+      - "Разведи рисовую муку в ложке молока и загусти; в конце щедро поперчи."
+    en:
+      - "Peel the lau, remove the seeds and cut it into fine shreds; boil a few minutes in water and drain."
+      - "Drop bay leaf and cumin into ghee, then the lau; stir until it dries."
+      - "Pour in the milk, salt, add khanda and fennel; simmer gently — with Khullana ‘two dandas on the fire’, about an hour — until the milk thickens."
+      - "Loosen the rice flour in a spoon of milk and thicken; pepper generously at the end."
+  source_of_method: "Пак-пранали, с. 78 («лауэр гханта», нирамиш); Амиш 1902, с. 322–323; Мукундарам, «Чанди-мангал», изд. 1868, с. 141 (лау в молоке с кхандой и фенхелем)"
+  evidence: hagiography
+  offering:
+    ru: "Лау для Господа срывают с плети, не давая ей коснуться земли; чашечку ставь рядом с рисом, перец — в самом блюде, не отдельно. Лист туласи."
+    en: "Lau for the Lord is cut from the vine without letting it touch the ground; set the cup beside the rice — the pepper goes in the dish, not on the side. A tulasi leaf."
+  notes:
+    ru: "Сочетание «молоко + чёрный перец» засвидетельствовано житием прямо; приёмы варки — из книг XIX в. ⚠ «Гарам масалу» (корица, гвоздика) в конце, которую дают книги, опускаем; чили — нет. Тот же способ годится для кушманды (восковой тыквы)."
+    en: "The pairing of milk and black pepper is attested by the hagiography itself; the cooking technique is from 19th-c. books. ⚠ The final ‘garam masala’ (cinnamon, clove) of the books is omitted; no chilli. The same method serves for kushmanda (ash gourd)."
