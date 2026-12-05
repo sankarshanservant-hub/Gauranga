@@ -11,14 +11,21 @@
       вкушают остатки»; Мукундарам (ок. 1590) — в Пури «рис продают на базаре», люди четырёх варн едят вместе, «прасад
       равен воде Ганги» (см. mc-prasad-bazar); Hunter (1872, XIX в.) — паломникам не готовят сами, пищу перед продажей
       предлагают Джаганнатхе в наружном зале. Hunter (1872): на Ратха-ятру храмовая кухня рассчитывает на 90 000
-      едоков; от храма кормятся ≈ 20 000 человек.
+      едоков; от храма кормятся ≈ 20 000 человек. Ачая (1994, p. 68; современное описание): паломники едят махапрасад
+      в просторной бхога-мандапе или покупают на большом рынке в стенах храма; там же (p. 65) — в храме и теперь
+      готовят *нала-паку*, пищу «без огня», по имени легендарного царя-повара Налы. ⚠ Его же замечание, что из клубней
+      Джаганнатхе подносят только батат, — о современности: батат сам американский.
     en: >-
       CC Madhya 6.39–45, 6.224–234 (Sarvabhauma eats dry mahaprasada without waiting to bathe); CC Madhya 11.108–110.
       Outside the hagiographies: Ain-i Akbari (1590s) — each time great dishes of food are brought out 'so that 20,000
       people partake of the remains'; Mukundaram (c. 1590) — in Puri 'rice is sold in the bazaar', people of the four
       varnas eat together, 'prasad equals Ganga water' (see mc-prasad-bazar); Hunter (1872, 19th c.) — pilgrims do not
       cook for themselves, food is offered to Jagannatha in the outer hall before sale. Hunter (1872): at Ratha-yatra
-      the temple kitchen reckons on 90,000 diners; ≈ 20,000 people live off the temple.
+      the temple kitchen reckons on 90,000 diners; ≈ 20,000 people live off the temple. Achaya (1994, p. 68; a modern
+      description): pilgrims eat mahaprasada in the spacious bhoga-mandapa or buy it at a large market within the
+      temple walls; also (p. 65) the temple still prepares *nala-paka*, 'fireless' food named after the legendary
+      cook-king Nala. ⚠ His remark that the only tuber offered to Jagannatha is the sweet potato concerns the present:
+      the sweet potato itself is American.
   text:
     ru: >-
       Пищу, поднесённую Джаганнатхе, называют махапрасадом — «великой милостью». Её приносили из храма в глиняных
@@ -35,7 +42,8 @@
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 149–150",
             "Hunter, Orissa I (1872), с. ≈ 145–146 (XIX в.)",
             "Hunter, Orissa (1872), т. I, с. 126–128, 147–148 (XIX в.)",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 68–69, s.v. festival and temple foods; p. 250–251, s.v. temple foods"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 68–69, s.v. festival and temple foods; p. 250–251, s.v. temple foods",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 65, 68"]
   images: [{file: "material-culture/img/puri-painting-jagannath-temple-pilgrims.jpg", license: "PD (Public Domain Mark 1.0)", author: "живописец-читракар из Пури (патачитра, «карта храма»)", url: "https://wellcomecollection.org/works/ma8nvaca", note: "ок. 1880–1910.; Wellcome Collection — 45186i (b12029981), холст, темпера, 122 × 194,5 см."}]
   game: {model: "стопка новых глиняных горшков с рисом и овощами, перевязанных; корзины", where: ["puri/temple-kitchen"]}
 

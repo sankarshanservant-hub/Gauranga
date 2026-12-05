@@ -13,7 +13,9 @@
       — ЧБ Мадхья 25.24–33; Лочан: Господь входит во внутренние покои Мурари Гупты, где тот ест. Деление дома на
       внешнюю и внутреннюю (женскую) часть, кухня во внутренней части — Bose 1881, с. 13–14 (XIX в., реконструкция).
       Исследования: части усадьбы — спальня с двориком, жилая комната с приподнятой верандой, кухня и чанди-мандапа; у
-      Чудамани Даса дом Махапрабху имел ворота на юг и на восток — Тарафдар 1965.
+      Чудамани Даса дом Махапрабху имел ворота на юг и на восток — Тарафдар 1965. Изречение из «Кханар бачан» (у Ачаи
+      — X–XI вв.; сборник поздний и пёстрый): к северу от усадьбы — плодовый сад, к востоку — пруд с утками, к западу
+      — бамбуковая роща, юг оставить открытым (Achaya 1994, p. 128).
     en: >-
       Separate rooms of Jagannatha and Shachi — Lochana, Adi-khanda, pt. 2, v. 126; the newly-weds are led 'into the
       inner rooms' — CB Adi 15.191; Shrivasa has inner rooms where the master goes while kirtan fills the courtyard —
@@ -21,7 +23,9 @@
       house into an outer and an inner (women's) part, with the kitchen inside — Bose 1881, pp. 13–14 (19th c.,
       reconstruction). Studies: parts of a homestead — a bedroom with a little court, a living room with a raised
       veranda, the kitchen and the chandi-mandapa; in Chudamani Das the Lord's house had gates to the south and east —
-      Tarafdar 1965.
+      Tarafdar 1965. A saying from the Khanar Vachan (dated by Achaya to the 10th–11th c.; the collection is late and
+      mixed): north of the homestead an orchard, east a pond with ducks, west a bamboo grove, the south left open
+      (Achaya 1994, p. 128).
   text:
     ru: >-
       Бенгальская усадьба делилась на две части. Во внешнюю, к воротам, приходили гости, ученики и соседи: здесь
@@ -39,7 +43,8 @@
                 "Лочан, Ади-кханда, ч. 4, ст. 392 (внутренние покои Мурари Гупты)"]
   sources: ["Bose 1881, с. 13–14 (кухня во внутренней половине) — через research/pd-texts.md",
             "Hunter 1875, т. 2, с. 240 (у крестьянина 3–4 «комнаты»-постройки) — через research/pd-texts.md",
-            "Tarafdar, Husain Shahi Bengal (1965), с. 330–331"]
+            "Tarafdar, Husain Shahi Bengal (1965), с. 330–331",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 128 (Khanar Vachan)"]
   images: []
   game: {model: "план усадьбы: ворота → внешний двор с чанди-мандапой и коровником → проход → внутренний двор с жилыми хижинами, кухней, кладовой, тхакур-гхаром → задний двор и пруд",
          where: ["mishra-house/courtyard", "mishra-house/backyard"], notes: "в доме Мишры — небольшая усадьба бедного брахмана; у Говардханы в Саптаграме — несколько дворов"}

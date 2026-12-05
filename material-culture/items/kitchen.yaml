@@ -8,12 +8,17 @@
     ru: >-
       Кухню моют и готовят к стряпне для Вишну — ЧБ Ади 5.29–30, 5.48–49, 5.112; Махапрабху выходит из кухни навстречу
       учителю — ЧБ Ади 17.83. Отдельная хижина-кухня — реконструкция по устройству усадьбы. Исследования: готовили
-      только женщины, с обрядностью; разжигание очага — с обходом огня — Тарафдар 1965.
+      только женщины, с обрядностью; разжигание очага — с обходом огня — Тарафдар 1965. Общая норма по Ачае (1994, p.
+      64; этнография и шастры): домашний очаг — место высокой чистоты рядом с местом поклонения, его закладывают в
+      благоприятный день, вдали от мест для нечистот и отдельно от мест сна и приёма гостей; повар входит, омывшись и
+      надев выстиранную несшитую одежду. См. mc-kitchen-purity.
     en: >-
       The kitchen is washed and made ready for cooking for Vishnu — CB Adi 5.29–30, 5.48–49, 5.112; Mahaprabhu steps
       out of the kitchen to greet His guru — CB Adi 17.83. A separate kitchen hut is reconstructed from homestead
       layout. Studies: only women cooked, with ritual care; the hearth was lit with a circling of the fire — Tarafdar
-      1965.
+      1965. General norm per Achaya (1994, p. 64; ethnography and shastras): the home hearth is a place of high purity
+      next to the place of worship, set up on an auspicious day, away from refuse and apart from sleeping and guest
+      areas; the cook enters after bathing, in washed unstitched cloth. See mc-kitchen-purity.
   text:
     ru: >-
       Кухня — самое чистое место дома после комнаты Божества, обычно отдельная хижина: огонь подальше от жилья, а
@@ -29,7 +34,8 @@
   sources: ["Day 1874, с. 29 (кухня pak-shala/rannaghar на веранде хижины в юго-восточном углу)",
             "Bose 1881, с. 13–15 (кухня во внутренней половине дома; отдельный очаг для «чистой» пищи)",
             "Sen 1911, с. 23 («Дак-вачана»: очаг — на кухне)",
-            "Tarafdar, Husain Shahi Bengal (1965), с. 331"]
+            "Tarafdar, Husain Shahi Bengal (1965), с. 331",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 64 (domestic cooking practices)"]
   images: []
   game: {model: "хижина-чала 4×3 м, низкий вход, дым уходит сквозь соломенную кровлю; внутри — чула, полка с ханди",
          where: ["mishra-house/kitchen"], codex: hs_kitchen,
@@ -43,10 +49,16 @@
   evidence_note:
     ru: >-
       В житиях по дому Мишры очаг не описан; «поставил горшок на очаг» — ЧЧ Антья 13.55 (Вриндаван). Форма —
-      этнография. Слово санскритское (chulli), образ закопчённого горшка — у Криттибаса (XV в.).
+      этнография. Слово санскритское (chulli), образ закопчённого горшка — у Криттибаса (XV в.). Глиняные очаги с
+      выступами под сосуд, с одним–тремя отверстиями, круглые и квадратные, известны с 1500–1000 гг. до н. э.; кухня с
+      такими очагами изображена на фресках Аджанты (VII в.) — Achaya 1994, p. 101: форма чулы почти не менялась
+      тысячелетиями.
     en: >-
       The hearth in Mishra's house is not described; 'set the pot on the hearth' — CC Antya 13.55 (Vrindavana). The
       form follows ethnography. The word is Sanskrit (chulli); the image of the sooty pot is in Krittibasa (15th c.).
+      Clay hearths with knobs to hold the pot, with one to three openings, round and square, are known from 1500–1000
+      BC; a kitchen with such hearths appears in the Ajanta frescoes (7th c.) — Achaya 1994, p. 101: the chula's form
+      hardly changed over millennia.
   text:
     ru: >-
       Бенгальский очаг лепят из глины прямо в полу кухни: подковообразная выемка с отверстием для топлива спереди и
@@ -61,7 +73,8 @@
             "Sen, Bengali Ramayanas (1920), с. 96 (горшок чернеет от огня очага — образ у Криттибаса, XV в.)",
             "Sen 1911, с. 266 (очаг из трёх кокосов — «Манаса-мангал»)",
             "Risley, Tribes and Castes of Bengal (1891), т. 1, с. 312 (святость домашнего очага)",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 45, s.v. chulah"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 45, s.v. chulah",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 101"]
   images: []
   game: {model: "глиняная чула 45×35 см, высота 20 см, три выступа; красноватые угли; над ней ханди",
          where: ["mishra-house/kitchen"], codex: hs_kitchen}
@@ -184,8 +197,12 @@
   rubric: kitchen
   era_evidence: hagiography
   evidence_note:
-    ru: "ЧЧ Мадхья 3.43–44, 3.68; ЧЧ Ади 17.39; листья кетаки как тарелки — ЧЧ Мадхья 14.37."
-    en: "CC Madhya 3.43–44, 3.68; CC Adi 17.39; ketaki leaves as plates — CC Madhya 14.37."
+    ru: >-
+      ЧЧ Мадхья 3.43–44, 3.68; ЧЧ Ади 17.39; листья кетаки как тарелки — ЧЧ Мадхья 14.37. Смысл одноразового листа —
+      чистота: посуда не переносит осквернения от одного едока к другому (Achaya 1994, p. 63).
+    en: >-
+      CC Madhya 3.43–44, 3.68; CC Adi 17.39; ketaki leaves as plates — CC Madhya 14.37. The point of the disposable
+      leaf is purity: no vessel carries pollution from one eater to the next (Achaya 1994, p. 63).
   text:
     ru: >-
       Обычная тарелка Бенгалии — свежий банановый лист: его омывают водой, на середину кладут горкой рис, вокруг —
@@ -199,7 +216,8 @@
       asked, "Bring Us rice and vegetables on two banana leaves." At the feasts in Puri stitched ketaki leaves were also used.
   hagiography: ["ЧЧ Мадхья 3.43–44", "ЧЧ Мадхья 3.68", "ЧЧ Ади 17.39", "ЧЧ Мадхья 14.37"]
   sources: ["Day 1874, с. 27, 40–42 (обед на куске бананового листа, латунный гхати с водой)",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 15, s.v. banana"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 15, s.v. banana",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 63"]
   images: []
   game: {model: "плоский лист с лёгким изгибом, 40×25 см (для пира — целый лист до 1,5 м)",
          where: ["mishra-house/kitchen", "mishra-house/courtyard"]}
@@ -209,8 +227,14 @@
   rubric: kitchen
   era_evidence: hagiography
   evidence_note:
-    ru: "ЧЧ Мадхья 3.51–52, 15.209; Шридхар продаёт чашки из банановых листьев — ЧБ Ади 12.195, 12.202."
-    en: "CC Madhya 3.51–52, 15.209; Shridhara sells banana-leaf cups — CB Adi 12.195, 12.202."
+    ru: >-
+      ЧЧ Мадхья 3.51–52, 15.209; Шридхар продаёт чашки из банановых листьев — ЧБ Ади 12.195, 12.202. Тарелки и чашки
+      из листьев палаша и баньяна, сшитых щепочками или соломинками, — общеиндийский обычай ради чистоты; на миниатюре
+      у Ачаи Кришна и Баларама едят на пикнике из чашек и тарелок из листьев палаша (Achaya 1994, p. 63).
+    en: >-
+      CC Madhya 3.51–52, 15.209; Shridhara sells banana-leaf cups — CB Adi 12.195, 12.202. Plates and cups of palash
+      and banyan leaves stitched with slivers or straws are a pan-Indian custom for purity; a miniature in Achaya
+      shows Krishna and Balarama at a picnic eating from palash-leaf cups and plates (Achaya 1994, p. 63).
   text:
     ru: >-
       Жидкие блюда — дал, супы, сладкий рис — подают в чашечках, сложенных из листьев или вырезанных из плотной
@@ -223,7 +247,8 @@
       his living selling such cups. At Shantipur a hundred roomy, sturdy cups of vegetables stood round each heap of
       rice; after the meal they are thrown away, like the leaves.
   hagiography: ["ЧЧ Мадхья 3.51–52", "ЧЧ Мадхья 15.209", "ЧБ Ади 12.195", "ЧБ Ади 12.202"]
-  sources: ["Risley 1891, т. 1, с. 68–69 (каста бари делает тарелки и чашечки из листьев — Бихар)"]
+  sources: ["Risley 1891, т. 1, с. 68–69 (каста бари делает тарелки и чашечки из листьев — Бихар)",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 63"]
   images: []
   game: {model: "чашечка Ø 8–10 см из сложенного листа/коры, сколота щепкой", where: ["mishra-house/kitchen"]}
 
@@ -345,11 +370,15 @@
     ru: >-
       ЧБ Ади 4.30–34, 4.101; Лочан, Ади-кханда, ч. 2, ст. 121; ч. 4, ст. 367; ЧЧ Мадхья 3.53–54; ЧЧ Антья 6.57–58.
       Молочницы с простоквашей на рынке — у Мукундарама (XVI в.). Эпоха: Мукундарам (ок. 1590) — простокваша и *кшира*
-      в конце обеда Шивы и у Кхулланы.
+      в конце обеда Шивы и у Кхулланы. Пахтанье: в глиняном горшке мутовку вращают верёвкой, обмотанной вокруг неё, —
+      так изображено на рельефе храма Лакшманы в Кхаджурахо (X в.); закваска — кусочек простокваши (Achaya 1994, p.
+      102).
     en: >-
       CB Adi 4.30–34, 4.101; Lochana, Adi-khanda pt. 2 v. 121; pt. 4 v. 367; CC Madhya 3.53–54; CC Antya 6.57–58.
       Dairy-women taking curd to market — in Mukundaram (16th c.). Period: Mukundaram (c. 1590) — curd and *kshira* at
-      the end of Shiva's and Khullana's meals.
+      the end of Shiva's and Khullana's meals. Churning: in an earthen pot the churning stick is spun by a rope wound
+      round it — as shown on the Lakshmana temple relief at Khajuraho (10th c.); the starter is a pat of curd (Achaya
+      1994, p. 102).
   text:
     ru: >-
       Молочное — главная роскошь вайшнавского стола. Молоко кипятят и уваривают до густой кхиры (сгущённого молока),
@@ -366,7 +395,8 @@
   sources: ["Sen 1911, с. 299 (Мукундарам, XVI в.: молочницы несут простоквашу на рынок в кувшинах)",
             "Day 1874, с. 35 (молоко → сливки, гхи, простокваша, пахта)",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 36, 140–141",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 57, s.v. curd; p. 79, s.v. ghee; p. 130, s.v. khoa"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 57, s.v. curd; p. 79, s.v. ghee; p. 130, s.v. khoa",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 102 (churning)"]
   images: [{file: "material-culture/img/kalighat-1890-yashoda-and-krishna-cma.jpg", license: "CC0 1.0", author: "художник Калигхата", url: "https://clevelandart.org/art/2003.159", note: "ок. 1890.; The Cleveland Museum of Art — 2003.159; 42 × 26 см."}]
   game: {model: "горшки с молоком/дадхи, подвешенные в верёвочных сетках (шика) от кошек — проверить; маслобойка-мешалка",
          where: ["mishra-house/kitchen"]}
@@ -385,7 +415,10 @@
       сладости из уваренного молока — *кш̣ӣраса̄ра, ман̣д̣а* (ЧЧ Антья 10.26). Ачая (1998): тексты XVI в. называют
       сандеш наряду с кхаджей, джилипи, модаком, малпо, ситамисри и *чханаборой*; сладости «Чанди-мангала» и Чандидаса
       (манда, кханда, наду, сандеш) он считает сделанными, вероятно, из кхоа (уваренного молока), а сандеш до расцвета
-      чханы — возможно, кхоа-сладостью. Фигурный сандеш из чханы в формах, расагулла (1868) — поздние.
+      чханы — возможно, кхоа-сладостью. Фигурный сандеш из чханы в формах, расагулла (1868) — поздние. Ачая (1994, p.
+      132) сам приводит ЧЧ Ади 14.24 (*кхаи-сандеш* от Шачи) как бенгальское упоминание сандеша и считает, что ранний
+      сандеш был из простокваши или кхоа, а не из чханы; португальцев у Хугли (ок. 20 000) он относит ко второй
+      половине XVII в.
     en: >-
       The word sandesha occurs in CB Adi 4.96 (sandesha-kala), 4.116. Chhana (curd from split milk) does occur in the
       hagiographies: chhana, sharkara — CC Madhya 3.48 (rendered 'curd' in our translation), chhana — CC Madhya 14.26,
@@ -394,7 +427,9 @@
       — kshirasara, manda (CC Antya 10.26). Achaya (1998): 16th-c. texts name sandesh alongside khaja, jilipi, modak,
       malpo, sitamisri and *chhanabora*; the sweets of the Chandimangal and Chandidas (manda, khanda, nadu, sandesh)
       he takes to be probably khoa-based (milk boiled down), and pre-chhana sandesh possibly a khoa sweet. Moulded
-      chhana sandesh and rasagolla (1868) are late.
+      chhana sandesh and rasagolla (1868) are late. Achaya (1994, p. 132) himself cites CC Adi 14.24 (*khai-sandesh*
+      from Shachi) as a Bengali mention of sandesh and holds that early sandesh was of curd solids or khoa, not
+      chhana; he places the Portuguese at Hughli (c. 20,000) in the second half of the 17th c.
   text:
     ru: >-
       Прохожие на улицах Навадвипы дарили малышу Нимаю бананы и сандеш, а Он раздавал угощение женщинам, которые пели
@@ -412,7 +447,8 @@
                 "ЧЧ Антья 10.25–26 (*кш̣ӣраса̄ра, ман̣д̣а* — долго хранящиеся сладости из уваренного молока)"]
   sources: ["Bose 1881, с. 23 (sundesh и batasha на хари-лут — творожный сандеш XIX в., не для эпохи)",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 22–23, s.v. Bengali sweets",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 130, s.v. khoa"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 130, s.v. khoa",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 132"]
   images: []
   game: {model: "светлые шарики и плоские лепёшки на листе; без «современного» прессованного сандеша с узором",
          where: ["mishra-house/courtyard", "navadvipa/lane"]}
@@ -423,8 +459,14 @@
   rubric: kitchen
   era_evidence: hagiography
   evidence_note:
-    ru: "ЧБ Ади 5.18–31, 5.47–62; ЧЧ Мадхья 3.41–42, 3.56; Лочан, Ади-кханда, ч. 4, ст. 359."
-    en: "CB Adi 5.18–31, 5.47–62; CC Madhya 3.41–42, 3.56; Lochana, Adi-khanda pt. 4 v. 359."
+    ru: >-
+      ЧБ Ади 5.18–31, 5.47–62; ЧЧ Мадхья 3.41–42, 3.56; Лочан, Ади-кханда, ч. 4, ст. 359. Что повар не пробует блюд во
+      время готовки — общеиндусское правило (Achaya 1994, p. 63); в житиях — Мадхавендра Пури (ЧЧ Мадхья 4.119–121),
+      см. mc-kitchen-purity.
+    en: >-
+      CB Adi 5.18–31, 5.47–62; CC Madhya 3.41–42, 3.56; Lochana, Adi-khanda pt. 4 v. 359. That the cook never tastes
+      during cooking is a general Hindu rule (Achaya 1994, p. 63); in the hagiographies — Madhavendra Puri (CC Madhya
+      4.119–121), see mc-kitchen-purity.
   text:
     ru: >-
       В вайшнавском доме пищу готовят не для себя, а для Господа: ничего не пробуют во время стряпни, готовое ставят
@@ -441,7 +483,7 @@
       carried hers under the end of her sari.
   hagiography: ["ЧБ Ади 5.18–31", "ЧБ Ади 5.47–62", "ЧЧ Мадхья 3.41–42", "ЧЧ Мадхья 3.56",
                 "Лочан, Ади-кханда, ч. 4, ст. 359"]
-  sources: []
+  sources: ["Achaya, Indian Food: A Historical Companion (1994), p. 63 (pollution and food: the cook never tastes)"]
   images: []
   game: {model: "блюдо с бхогой перед алтарём, лист туласи на каждом блюде, колокольчик",
          where: ["mishra-house/thakur-ghar", "mishra-house/kitchen"]}
@@ -489,8 +531,14 @@
   rubric: kitchen
   era_evidence: later-reconstruction
   evidence_note:
-    ru: "В житиях пока не найдено; описание по этнографии XIX в. — нужен PD-источник и проверка для XV–XVI вв."
-    en: "Not yet found in the hagiographies; described from 19th-c. ethnography — a PD source and a check for the 15th–16th c. are needed."
+    ru: >-
+      В житиях пока не найдено; описание по этнографии XIX в. — нужен PD-источник и проверка для XV–XVI вв. Ачая
+      (1994, p. 101): о древности дхенки Бенгалии и Гангской равнины сведений мало, но раз она — «ездовое животное»
+      мудреца Нарады, она достаточно стара.
+    en: >-
+      Not yet found in the hagiographies; described from 19th-c. ethnography — a PD source and a check for the
+      15th–16th c. are needed. Achaya (1994, p. 101): little is known of the antiquity of the dhenki of Bengal and the
+      Gangetic plain, but as it is the 'vehicle' of the sage Narada it must be fairly old.
   text:
     ru: >-
       Рис рушили в дхенки — длинном тяжёлом бревне на опоре, как качели: женщина ногой нажимает на короткий конец,
@@ -502,7 +550,8 @@
       together: one treads, the other stirs the grain by hand. The measured thud of the dhenki is the sound of a
       Bengali village.
   hagiography: []
-  sources: ["Day 1874, с. 29 (дхенки на веранде хижины-дхенкишалы)"]
+  sources: ["Day 1874, с. 29 (дхенки на веранде хижины-дхенкишалы)",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 101"]
   images: [{file: "material-culture/img/dhenki-rice-husker-assam-photo.jpg", license: "CC-BY-SA 3.0", author: "PranjalBorah / Wikimedia Commons, CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:Dhenki_(Side_view).jpg", note: "; Wikimedia Commons."}]
   game: {model: "бревно 2–2,5 м на развилке, пест с железным кольцом, ямка в полу под навесом",
          where: ["mishra-house/backyard"]}
@@ -535,8 +584,14 @@
   rubric: kitchen
   era_evidence: later-reconstruction
   evidence_note:
-    ru: "В житиях не найдено; кула — также ритуальный предмет (свадьба, рождение) по этнографии — проверить."
-    en: "Not found in the hagiographies; the kula is also a ritual object (weddings, births) in ethnography — to check."
+    ru: >-
+      В житиях не найдено; кула — также ритуальный предмет (свадьба, рождение) по этнографии — проверить. Санскр.
+      *шурпа* — веялка, тот же предмет с ведийских времён; много зерна после дхенки провеивали иначе — сыпали с высоты
+      на ветерке, отделяя лёгкие отруби (Achaya 1994, p. 101).
+    en: >-
+      Not found in the hagiographies; the kula is also a ritual object (weddings, births) in ethnography — to check.
+      Skt. *shurpa* — the winnowing tray, the same object since Vedic times; large quantities after the dhenki were
+      winnowed differently — poured from a height in a breeze so the light bran blew aside (Achaya 1994, p. 101).
   text:
     ru: >-
       Плоская плетёная из бамбука веялка с одним открытым краем: подбрасывая на ней рис, женщины отвеивают шелуху и
@@ -545,7 +600,8 @@
       A flat winnowing fan woven of bamboo, open at one edge: tossing rice on it, women winnow away husk and dust. In
       rites auspicious things — rice, durva, a lamp — are presented on a kula.
   hagiography: []
-  sources: ["Bose 1881, с. 25–26 (стук по куле на 8-й день), 63, 70–71 (кула на свадьбе)"]
+  sources: ["Bose 1881, с. 25–26 (стук по куле на 8-й день), 63, 70–71 (кула на свадьбе)",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 101"]
   images: []
   game: {model: "плетёная веялка 50×45 см, совкообразная", where: ["mishra-house/kitchen", "mishra-house/courtyard"]}
   todo: "PD-подтверждение ритуального употребления куле для эпохи"

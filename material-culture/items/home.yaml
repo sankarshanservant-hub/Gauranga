@@ -216,11 +216,15 @@
     ru: >-
       ЧБ Ади 5.22–31 — подробный рассказ о приёме странствующего брахмана. Исследования: гостя-гуру или санньяси
       хозяин встречает земным поклоном, хозяйка омывает ему стопы, усадив на пиди, и стелет коврик во внешних покоях —
-      Тарафдар 1965.
+      Тарафдар 1965. Древняя норма (Ману, по Achaya 1994, p. 66): гость по чести ниже лишь отца, матери и учителя; его
+      встречают водой для омовения и *мадхупаркой* (гхи, простокваша, молоко, мёд, сахар); за едой хозяин потчует,
+      расхваливая каждое блюдо, и ест после гостей.
     en: >-
       CB Adi 5.22–31 is a detailed account of receiving a wandering brahmin. Studies: the host greets a guru or
       sannyasi guest with a prostration, the housewife washes his feet seating him on a *pidi*, and spreads a rug in
-      the outer rooms — Tarafdar 1965.
+      the outer rooms — Tarafdar 1965. The ancient norm (Manu, per Achaya 1994, p. 66): a guest ranks below only
+      father, mother and teacher; he is received with water for washing and *madhuparka* (ghee, curd, milk, honey,
+      sugar); at the meal the host urges him on, praising each dish, and eats after the guests.
   text:
     ru: >-
       Гость в бенгальском доме — посланник Бога. Когда к дому подошёл странствующий брахман, Джаганнатха Мишра встал,
@@ -233,7 +237,8 @@
       Vaishnava ate only what he himself had cooked and offered to his Gopala, so Mishra had the kitchen washed and the
       best provisions made ready for him. Guests sat on a low wooden stool (pidi) or on a mat.
   hagiography: ["ЧБ Ади 5.22–31", "ЧЧ Мадхья 3.40 (Адвайта омыл стопы Махапрабху)", "ЧБ Ади 17.83"]
-  sources: ["Tarafdar, Husain Shahi Bengal (1965), с. 329–330"]
+  sources: ["Tarafdar, Husain Shahi Bengal (1965), с. 329–330",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 66 (Box 11: good host and honoured guest)"]
   images: []
   game: {model: "латунный кувшин-гхати и широкая чаша для омовения стоп; пиди — доска 40×25 см на коротких ножках",
          where: ["mishra-house/courtyard"], codex: hs_stool}
@@ -313,8 +318,12 @@
   rubric: home
   era_evidence: hagiography
   evidence_note:
-    ru: "ЧЧ Ади 14.32 — Шачи объясняет: в глиняном кувшине легко носить воду."
-    en: "CC Adi 14.32 — Shachi explains that water is easily carried in a clay pot."
+    ru: >-
+      ЧЧ Ади 14.32 — Шачи объясняет: в глиняном кувшине легко носить воду. Пористый глиняный кувшин охлаждает воду
+      испарением — старинный способ (Achaya 1994, p. 115).
+    en: >-
+      CC Adi 14.32 — Shachi explains that water is easily carried in a clay pot. A porous clay jar cools water by
+      evaporation — the time-honoured method (Achaya 1994, p. 115).
   text:
     ru: >-
       Воду носили из Ганги и пруда в круглобоких глиняных кувшинах — на бедре или на голове. Этим кувшином Шачи-мата
@@ -327,7 +336,7 @@
       become food nourishes, as clay that has become a pot holds water, while water poured on the ground just soaks
       away. In a temper Nimai would smash the pots and jars at home.
   hagiography: ["ЧЧ Ади 14.25–35", "ЧЧ Ади 14.43", "ЧЧ Ади 10.68 (разбитый железный кувшин Шридхара)"]
-  sources: []
+  sources: ["Achaya, Indian Food: A Historical Companion (1994), p. 115"]
   images: [{file: "material-culture/img/devis-1797-bengal-potter-and-wares.jpg", license: "PD (Public Domain Mark 1.0)", author: "Arthur William Devis (1762–1822), гравёр John Wright", url: "https://wellcomecollection.org/works/ck4y7dp4", note: "ок. 1797 (по рисункам, сделанным в Бенгалии в 1790-е).; Wellcome Collection — 580109i (b15801093; image V0046114)."}]
   game: {model: "кувшин Ø 30 см, узкое горло, красно-коричневая обожжённая глина; ряд кувшинов у кухни",
          where: ["mishra-house/kitchen", "ganga-ghat"]}

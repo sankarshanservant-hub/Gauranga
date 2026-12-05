@@ -147,11 +147,16 @@
     ru: >-
       ЧЧ Ади 13.104, 13.108–110; ЧБ Ади 3.32–33. Исследования (по житиям и поэмам): младенца обмывают водой Ганги,
       мажут голову маслом, трубят в раковину; на 6-й день — Шаштхи, затем гороскоп; через месяц мать купается в Ганге;
-      имя — около второго месяца; аннапрашана в 6 месяцев — Тарафдар 1965.
+      имя — около второго месяца; аннапрашана в 6 месяцев — Тарафдар 1965. Общая норма (Achaya 1994, p. 67, не
+      свидетельство эпохи): после родов дом 12 дней нечист и чужих не угощают; на шестой день готовят праздничные
+      блюда; мать ещё долго не входит в кухню, но может чистить и резать плоды вне её.
     en: >-
       CC Adi 13.104, 13.108–110; CB Adi 3.32–33. Studies (after hagiographies and poems): the baby is washed with
       Ganga water, its head oiled, conches blown; Shashthi on the 6th day, then the horoscope; after a month the
-      mother bathes in the Ganga; naming around the second month; annaprashana at 6 months — Tarafdar 1965.
+      mother bathes in the Ganga; naming around the second month; annaprashana at 6 months — Tarafdar 1965. General
+      norm (Achaya 1994, p. 67, not period evidence): after a birth the house is impure for 12 days and outsiders are
+      not fed; on the sixth day festive dishes are made; the mother does not enter the kitchen for a long time, though
+      she may peel and cut fruit outside it.
   text:
     ru: >-
       Шривас Тхакур и Чандрашекхар Ачарья совершили по шастрам обряд по случаю рождения ребёнка. Брахманы, почтенные
@@ -164,7 +169,8 @@
       poor brahmin, cheerfully gave away to brahmins, singers, dancers and the poor everything he had received — no one
       left without a gift.
   hagiography: ["ЧЧ Ади 13.104", "ЧЧ Ади 13.108–110", "ЧБ Ади 3.32–33"]
-  sources: ["Tarafdar, Husain Shahi Bengal (1965), с. 321"]
+  sources: ["Tarafdar, Husain Shahi Bengal (1965), с. 321",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 67"]
   images: [{file: "material-culture/img/kalighat-1890-worship-of-infant-krishna-cma.jpg", license: "CC0 1.0", author: "художник Калигхата", url: "https://clevelandart.org/art/2003.128", note: "ок. 1890.; The Cleveland Museum of Art — 2003.128; 29 × 25 см."}]
   game: {model: "плетёные подносы с дарами у сутика-гхара", where: ["mishra-house/courtyard"]}
 

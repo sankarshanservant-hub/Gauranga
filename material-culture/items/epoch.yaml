@@ -293,18 +293,25 @@
   evidence_note:
     ru: >-
       «Айн-и Акбари» (1590-е) об Ориссе: едят рис, рыбу, баклажан и овощи; «сварив рис, заливают холодной водой и едят
-      на второй день» (пер. Jarrett, т. II, 1891, с. 126). Ория-названия: *пакхал* — варёный рис, оставленный закисать в
-      воде, *торани* — сама эта вода; там же *кхаи, мури, чура, питха, кхечури, кхири, джау, уккхуда, чхату* — Hunter,
-      Orissa II (1872), с. 45–46 (XIX в.). В Бенгалии то же — *панта-бхат*, вода от него — *амани* (Мукундарам;
-      Тарафдар 1965, с. 331; mc-kanji). Что пакхала входит в подношения Джаганнатхе — современная традиция, не по
-      источникам эпохи.
+      на второй день» (пер. Jarrett, т. II, 1891, с. 126). Ория-названия: *пакхал* — варёный рис, оставленный закисать
+      в воде, *торани* — сама эта вода; там же *кхаи, мури, чура, питха, кхечури, кхири, джау, уккхуда, чхату* —
+      Hunter, Orissa II (1872), с. 45–46 (XIX в.). В Бенгалии то же — *панта-бхат*, вода от него — *амани*
+      (Мукундарам; Тарафдар 1965, с. 331; mc-kanji). Что пакхала входит в подношения Джаганнатхе — современная
+      традиция, не по источникам эпохи. Ачая (1994, p. 133) приводит «Шрирам-бхагавату» Шанкарадевы (1449–1568): рис,
+      залитый водой на ночь, едят утром с карри из баклажана или с рыбой, — и добавляет, что так же ели в Бенгалии.
+      Шанкарадева — ассамский поэт, а Ачая ошибочно поместил это в раздел «Орисса»; для Ориссы это не довод, но обычай
+      засвидетельствован у современника Махапрабху в соседнем Ассаме.
     en: >-
-      Ain-i Akbari (1590s) on Orissa: they eat rice, fish, aubergine and vegetables; 'having boiled the rice, they steep
-      it in cold water and eat it the next day' (tr. Jarrett, vol. II, 1891, p. 126). Oriya names: *pakhal* — cooked
-      rice left to sour in water, *torani* — that water itself; also *khai, muri, chura, pitha, khechuri, khiri, jau,
-      ukkhuda, chhatu* — Hunter, Orissa II (1872), pp. 45–46 (19th c.). In Bengal the same is *panta-bhat*, its water
-      *amani* (Mukundaram; Tarafdar 1965, p. 331; mc-kanji). That pakhala is among the offerings to Jagannatha is
-      present-day tradition, not from period sources.
+      Ain-i Akbari (1590s) on Orissa: they eat rice, fish, aubergine and vegetables; 'having boiled the rice, they
+      steep it in cold water and eat it the next day' (tr. Jarrett, vol. II, 1891, p. 126). Oriya names: *pakhal* —
+      cooked rice left to sour in water, *torani* — that water itself; also *khai, muri, chura, pitha, khechuri,
+      khiri, jau, ukkhuda, chhatu* — Hunter, Orissa II (1872), pp. 45–46 (19th c.). In Bengal the same is
+      *panta-bhat*, its water *amani* (Mukundaram; Tarafdar 1965, p. 331; mc-kanji). That pakhala is among the
+      offerings to Jagannatha is present-day tradition, not from period sources. Achaya (1994, p. 133) cites the
+      Shriram-bhagavata of Shankaradeva (1449–1568): rice covered with water overnight is eaten next morning with
+      aubergine curry or fish, and adds that Bengal did the same. Shankaradeva was an Assamese poet, and Achaya
+      mistakenly placed this under Orissa; it proves nothing for Orissa, but the custom is attested by a contemporary
+      of Mahaprabhu in neighbouring Assam.
   text:
     ru: >-
       В жаркой Ориссе рис варили с запасом, а остаток заливали холодной водой и оставляли до утра: за ночь он слегка
@@ -320,7 +327,8 @@
   hagiography: []
   sources: ["Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 126",
             "Hunter, Orissa (1872), т. II, с. 45–46 (ория-названия рисовых блюд, XIX в.)",
-            "Tarafdar, Husain Shahi Bengal (1965), с. 331 (панта-бхат на завтрак)"]
+            "Tarafdar, Husain Shahi Bengal (1965), с. 331 (панта-бхат на завтрак)",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 133"]
   images: []
   game: {model: "глиняная миска с рисом в мутноватой воде, рядом соль, жареный баклажан и зелёный лук",
          where: ["puri/house", "travel/orissa-village"]}

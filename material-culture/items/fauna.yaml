@@ -546,11 +546,18 @@
     ru: >-
       Река «прекрасна рыбами» — Лочан, Ади 12.88; «как рыба без воды» — частое сравнение (ЧЧ Антья 17.59, ЧБ Антья
       8.156, Лочан Ади 12.69); рыбак в Пури вытаскивает сетью Господа — ЧЧ Антья 18.44–60 (эпизод и рыбаки — см.
-      mc-fisherman). Виды рыб в житиях не названы — по общим сведениям.
+      mc-fisherman). Виды рыб в житиях не названы — по общим сведениям. Бенгальские брахманы издавна оправдывали рыбу:
+      Бхатта Бхавадева (XI–XII в.) относил запреты лишь к особым дням, «Брихаддхарма-пурана» рекомендует рохиту,
+      шакулу, шапхару, Шринатхачарья разрешал рыбу кроме дней парвана; лук, чеснок, грибы и вяленое мясо брахманам
+      запрещались; вайшнавы Навадвипы рыбы не ели вовсе (Achaya 1994, p. 128).
     en: >-
-      The river "beautiful with fish" — Lochana, Adi 12.88; "like a fish without water" — a common comparison (CC Antya
-      17.59, CB Antya 8.156, Lochana Adi 12.69); the fisherman in Puri hauls up the Lord in his net — CC Antya 18.44–60
-      (the episode and fishermen — see mc-fisherman). Fish species are not named in the texts — general knowledge.
+      The river "beautiful with fish" — Lochana, Adi 12.88; "like a fish without water" — a common comparison (CC
+      Antya 17.59, CB Antya 8.156, Lochana Adi 12.69); the fisherman in Puri hauls up the Lord in his net — CC Antya
+      18.44–60 (the episode and fishermen — see mc-fisherman). Fish species are not named in the texts — general
+      knowledge. Bengali brahmins long justified eating fish: Bhatta Bhavadeva (11th–12th c.) confined the bans to
+      special days, the Brihaddharma Purana recommends rohita, shakula, saphara, Shrinathacharya allowed fish except
+      on parvan days; onions, garlic, mushrooms and dried meat were forbidden to brahmins; the Vaishnavas of Navadvipa
+      ate no fish at all (Achaya 1994, p. 128).
   text:
     ru: >-
       Ганга, её старицы и пруды полны рыбы: крупные карпы руи и катла, мригал, сомы, змееголовы, живущие даже в
@@ -565,7 +572,7 @@
       but Vaishnavas do not eat it or offer it to the Lord. For the hagiographies the fish is above all an image: "like a
       fish without water" the devotee cannot live without Krishna.
   hagiography: ["Лочан, Ади-кханда, ч. 12, ст. 69, 88", "ЧЧ Антья 17.59", "ЧБ Антья 8.156", "ЧЧ Антья 18.44–60"]
-  sources: []
+  sources: ["Achaya, Indian Food: A Historical Companion (1994), p. 128"]
   images: []
   game: {model: "карп руи 60–90 см; серебристая илиш 40 см; змееголов в луже", where: ["ganga-ghat", "mishra-house/pond"]}
 

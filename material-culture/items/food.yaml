@@ -386,14 +386,19 @@
       Гададхары, «рос сам»); ЧБ Антья 9.23, 9.56; ЧЧ Мадхья 3.45 (*ва̄стука-ш́а̄ка вивидха*), 15.210 (*даш́а-прака̄ра
       ш́а̄ка*), 15.54, Антья 10.136 («шак, два-четыре вида»). Отождествления видов — по Амиш 1902 и словарям;
       уточнить. Эпоха: Мукундарам (ок. 1590) — листья нута с сахаром-кханда, листья горчицы в горчичном масле, шпинат
-      с амрой; у Кхулланы — листья джута (*налита шак*) в горчичном масле.
+      с амрой; у Кхулланы — листья джута (*налита шак*) в горчичном масле. Ещё Сушрута (нач. н. э.) называет блюдо из
+      области нынешней Бенгалии: нежные листья отваривают, отжимают и приправляют — прообраз шака (Achaya 1994, p.
+      130); среди шаков в текстах XVI в. — бетхуа (марь), каччу, кумра (ботва тыквы) и др. (p. 129, по Sahu 1973).
     en: >-
       CB Antya 4.279–299 (Shachi cooks 20 kinds of shak; the Lord names achyuta, patala, vastuka, kala, salincha,
       helencha); CB Antya 5.88–90 and Jayananda fr. 15 vv. 34–38 (Raghava's shak at Panihati); CB Antya 7.137–154
       (Gadadhara's self-sown shak); CB Antya 9.23, 9.56; CC Madhya 3.45, 15.210 (ten kinds of shak), 15.54, Antya
       10.136. Identification of species after Amish 1902 and dictionaries — to be checked. Period: Mukundaram (c.
       1590) — chickpea leaves with *khanda* sugar, mustard greens in mustard oil, spinach with hog-plum; at
-      Khullana's, jute leaves (*nalita shak*) in mustard oil.
+      Khullana's, jute leaves (*nalita shak*) in mustard oil. Already Sushruta (early centuries AD) names a dish of
+      the present Bengal region: tender leaves boiled, squeezed out and spiced — a forerunner of shak (Achaya 1994, p.
+      130); among the greens in 16th-c. texts are bethua (goosefoot), kachu, kumra (pumpkin greens) and others (p.
+      129, after Sahu 1973).
   text:
     ru: >-
       Шак — листовая зелень, тушённая или обжаренная с маслом и пряностями. Все жития сходятся: больше всего Господь
@@ -428,7 +433,8 @@
   sources: ["Амиш 1902, с. 194 и сл. (шак бхаджа; бетхо-шак, хинче, гиме, пат-шак)",
             "Sen 1922, с. 120 (⚠ по «Кадче»: бетхо-шак, «пробуждающий аппетит запахом»)",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 140–141",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 20, s.v. Bengali food"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 20, s.v. Bengali food",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 129–130"]
   images: []
   game: {model: "грядка зелени у пруда; на листе — 6–10 горок тёмно-зелёного шака разных оттенков", where: ["mishra-house/backyard", "mishra-house/kitchen"]}
   todo: "отождествить ачьюта, кала, салинча, хеленча (бенгальские словари XIX в., Hunter, Watt); Ачая (1998, с. 20) перечисляет ачьюта, салинча, хиланча среди овощей XVI в., но не отождествляет"
@@ -849,15 +855,21 @@
   era_evidence: hagiography
   evidence_note:
     ru: >-
-      *ла̄д̣у* — ЧЧ Мадхья 14.28, *д̣а̄ли-марича-ла̄д̣у* — 14.30; *на̄д̣у* Дамаянти — Антья 10.22 (*дханийа̄-маухарӣ* —
-      кориандр и фенхель; в переводе «анис»), 10.23 (*ш́ун̣т̣хӣ-кхан̣д̣а на̄д̣у* — имбирные), 10.25 (кокосовые и «ганга-джали»),
-      10.28–30 (из рисовых хлопьев и жареного риса с камфорой, перцем, гвоздикой, кардамоном), 10.32 (из гороха); *на̄д̣у* от
-      преданных — Антья 10.109; «сахарные ладду» — Джаянанда, фр. 10, дв. 21. Рецепт — Миштанна-пак 1898, с. 70–71.
+      *ла̄д̣у* — ЧЧ Мадхья 14.28, *д̣а̄ли-марича-ла̄д̣у* — 14.30; *на̄д̣у* Дамаянти — Антья 10.22 (*дханийа̄-маухарӣ*
+      — кориандр и фенхель; в переводе «анис»), 10.23 (*ш́ун̣т̣хӣ-кхан̣д̣а на̄д̣у* — имбирные), 10.25 (кокосовые и
+      «ганга-джали»), 10.28–30 (из рисовых хлопьев и жареного риса с камфорой, перцем, гвоздикой, кардамоном), 10.32
+      (из гороха); *на̄д̣у* от преданных — Антья 10.109; «сахарные ладду» — Джаянанда, фр. 10, дв. 21. Рецепт —
+      Миштанна-пак 1898, с. 70–71. В «Чанди-мангале» Мукундарама (ок. 1590) Вишну подают круглые молочные сладости —
+      *манда, кханду, наду*, — и поэт объясняет: они круглы, как земной шар, которым Он правит; наду, шарик в руке
+      младенца Кришны, делают главным образом из кокоса и уваренного молока (Achaya 1994, p. 131–133).
     en: >-
       ladu — CC Madhya 14.28, dali-maricha-ladu — 14.30; Damayanti's nadu — Antya 10.22 (coriander and fennel; the
-      translation says "anise"), 10.23 (ginger), 10.25 (coconut and "ganga-jali"), 10.28–30 (of rice flakes and roasted
-      rice with camphor, pepper, clove, cardamom), 10.32 (of peas); nadu from the devotees — Antya 10.109; sugar ladus —
-      Jayananda fr. 10 v. 21. Recipe — Mishtanna-pak 1898 pp. 70–71.
+      translation says "anise"), 10.23 (ginger), 10.25 (coconut and "ganga-jali"), 10.28–30 (of rice flakes and
+      roasted rice with camphor, pepper, clove, cardamom), 10.32 (of peas); nadu from the devotees — Antya 10.109;
+      sugar ladus — Jayananda fr. 10 v. 21. Recipe — Mishtanna-pak 1898 pp. 70–71. In Mukundaram's Chandi-mangala (c.
+      1590) Vishnu is served round milk sweets — *manda, khandu, nadu* — and the poet explains: they are round like
+      the earthly globe He rules; nadu, the ball in the infant Krishna's hand, is made mostly of coconut and thickened
+      milk (Achaya 1994, pp. 131–133).
   text:
     ru: >-
       Наду — шарики размером с крупный орех, скатанные из чего угодно сухого, сваренного в сахарном сиропе или гуре:
@@ -886,7 +898,8 @@
   hagiography: ["ЧЧ Мадхья 14.28–30", "ЧЧ Антья 10.22–32", "ЧЧ Антья 10.109", "Джаянанда, фр. 10, дв. 21"]
   sources: ["Миштанна-пак 1898, с. 70–71 (ананда-ладу)",
             "«Амрита-праваха-бхашья» к ЧЧ Антья 10.24 (кола-шунтхи — сушёные ягоды кул)",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 132, s.v. laddu"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 132, s.v. laddu",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 131–133"]
   images: []
   game: {model: "плетёная корзинка с шариками 3–4 см: белыми (кокос), бурыми (гур), пёстрыми (кунжут)",
          where: ["mishra-house/kitchen", "puri/gambhira"]}
@@ -1386,13 +1399,16 @@
       Пханта-бхат и амани — Амиш 1902, с. 45–47 (поздн., но приём старинный). Эпоха: Мукундарам (ок. 1590) — охотник
       Калакету за ужином пьёт *амани* «семь горшков разом» (см. mc-hunters-supper). Исследования: вчерашний рис в воде
       (панта-бхат) ели на завтрак и бедные, и богатые (Тарафдар 1965); для амани в глиняном полу выкапывали ямки-чашки
-      (Raychaudhuri 1953, по «Чанди-мангалу»).
+      (Raychaudhuri 1953, по «Чанди-мангалу»). Рис, залитый водой на ночь и съеденный утром, — у ассамского поэта
+      Шанкарадевы (1449–1568), по Ачае (1994, p. 133), так же ели и в Бенгалии.
     en: >-
       kanji-bada — CC Madhya 15.216; kanji-bara — Jayananda (fr. 10 v. 21; kanji is sour rice water); Dak-vachana:
       kanji in Pausha (Sen 1911 p. 24). Panta-bhat and amani — Amish 1902 pp. 45–47. Period: Mukundaram (c. 1590) —
       the hunter Kalaketu drinks *amani* 'seven pots at once' at supper (see mc-hunters-supper). Studies: yesterday's
       rice in water (panta-bhat) was breakfast for poor and rich alike (Tarafdar 1965); for amani little cup-hollows
-      were dug in the clay floor (Raychaudhuri 1953, after the Chandi-mangala).
+      were dug in the clay floor (Raychaudhuri 1953, after the Chandi-mangala). Rice covered with water overnight and
+      eaten in the morning appears in the Assamese poet Shankaradeva (1449–1568); per Achaya (1994, p. 133) Bengal did
+      the same.
   text:
     ru: >-
       Варёный рис, залитый водой и простоявший ночь-другую, слегка закисает: сам рис — «пханта-бхат», а кисловатая вода —
@@ -1422,7 +1438,8 @@
             "Sen 1911, с. 24 («Дак-вачана»: пауш — канджи)",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36",
             "Tarafdar, Husain Shahi Bengal (1965), с. 331",
-            "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 223–224"]
+            "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 223–224",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 133"]
   images: []
   game: {model: "глубокий глиняный горшок с рисом под водой, накрытый тканью", where: ["mishra-house/kitchen"]}
 
@@ -1524,7 +1541,8 @@
             "Sen 1911, с. 247–248 (порядок трапезы по Рамешваре)",
             "Day 1874, с. 40–42 (слева — кувшин воды, справа — соль)",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 141",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 21–22, s.v. Bengali food"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 21–22, s.v. Bengali food",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 129–130 (порядок бенгальского обеда, схема подачи)"]
   images: []
   game: {model: "раскладка на листе: горка риса в центре; 8–12 чашечек вокруг; кувшин слева; соль и лимон на краю",
          where: ["mishra-house/kitchen", "mishra-house/courtyard"], notes: "интерактивно: игрок «ест по порядку»"}
@@ -1579,7 +1597,10 @@
       гирлянда, сандал — Антья 12.140; бетель — ЧБ Ади 14.170. Хозяйка ест последней — Sen 1911, с. 246. Правая рука —
       общее правило; прямой PD-цитаты пока нет (Day 1874, с. 40–42: кувшин воды слева от листа). Эпоха: Фэй Синь
       (1436) об индусах Бенгалии — мужчины и женщины едят не в одном месте; Мукундарам (ок. 1590) — перед едой
-      Дханапати пьёт воду омовения шалаграмы, после еды — полоскание рта (*ачаман*).
+      Дханапати пьёт воду омовения шалаграмы, после еды — полоскание рта (*ачаман*). Общие нормы смрити по обзору Ачаи
+      (1994, p. 65–66), не свидетельство эпохи: есть сидя на земле, лицом на восток или север, молча; лист кропят
+      водой, на рис — несколько капель гхи; у каждого блюда на листе своё место; едят только правой рукой, левая — для
+      нечистых дел; хозяин кормит гостей, детей, беременных и стариков прежде себя, а сам ест позже.
     en: >-
       Washing the guest's feet before the meal — CC Madhya 15.223, Antya 12.124; rows — Madhya 14.39, Antya 6.60–70;
       no one starts before the Lord — Madhya 14.40–41; the Lord will not eat without Jagadananda — Antya 12.127–129;
@@ -1587,7 +1608,11 @@
       5.91; mukhavasa, garland, sandal — Antya 12.140; betel — CB Adi 14.170. The housewife eats last — Sen 1911 p.
       246. The right hand — a general rule; no direct PD quote yet. Period: Fei Xin (1436) on Bengal's Hindus — men
       and women do not eat in the same place; Mukundaram (c. 1590) — before eating Dhanapati sips the bathing water of
-      the shalagrama, after it rinses the mouth (*achaman*).
+      the shalagrama, after it rinses the mouth (*achaman*). General smriti norms per Achaya's survey (1994, pp.
+      65–66), not period evidence: eat seated on the ground, facing east or north, in silence; the leaf is sprinkled
+      with water and a few drops of ghee go on the rice; every item has its place on the leaf; only the right hand is
+      used, the left being for unclean tasks; the host feeds guests, children, pregnant women and the old before
+      himself and eats later.
   text:
     ru: >-
       Гостю сперва омывают стопы и усаживают на пиди или циновку; едят, сидя на полу рядами или кругом, перед каждым — свой
@@ -1607,10 +1632,11 @@
   sources: ["Sen 1911, с. 246 (хозяйка ест последней)",
             "Day 1874, с. 40–42 (ряды на веранде, лист, кувшин, полоскание у пруда, пан)",
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36, 141"]
+            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36, 141",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 65–66 (eating rituals; Box 11: good host and honoured guest)"]
   images: []
   game: {model: "ряды сидящих на полу с листами; хозяйка с корзиной и половником обходит ряд", where: ["mishra-house/courtyard"]}
-  todo: "PD-цитата о еде правой рукой и запрете левой (Ward 1817? Dubois 1817 — Южная Индия)"
+  todo: "PD-цитата о еде правой рукой именно для Бенгалии (Ward 1817?); пока — общая норма по Achaya 1994, p. 66."
 
 - id: mc-shesha-prasad
   title: {ru: "Шеша — остатки трапезы Господа", en: "Shesha — the remnants of the Lord's meal"}
@@ -1651,16 +1677,23 @@
   era_evidence: hagiography
   evidence_note:
     ru: >-
-      ЧЧ Ади 15.9–10 (Нимай просит мать не есть зерна в экадаши — с тех пор она постится), Ади 14.39 и ЧБ Ади 6.21–29 (в
-      экадаши Джагадиша и Хиранья постятся, но готовят зерновую бхогу Вишну; Нимай «болеет» и просит её); ЧБ Ади 16.261
-      (в экадаши не спят и поют имена); Лочан, Ади ч. 8, ст. 618; ЧЧ Мадхья 24.335–337 (Санатане велено описать соблюдение
-      экадаши; не поститься в «смешанный» экадаши); «хавишья» в магх — барамасья Джаянанды (строфа 12). Вдовий пост в
-      экадаши — Bose 1881, с. 237 (XIX в.). О самом посте и бдении — см. также mc-ekadashi (worship.yaml); здесь — что едят.
+      ЧЧ Ади 15.9–10 (Нимай просит мать не есть зерна в экадаши — с тех пор она постится), Ади 14.39 и ЧБ Ади 6.21–29
+      (в экадаши Джагадиша и Хиранья постятся, но готовят зерновую бхогу Вишну; Нимай «болеет» и просит её); ЧБ Ади
+      16.261 (в экадаши не спят и поют имена); Лочан, Ади ч. 8, ст. 618; ЧЧ Мадхья 24.335–337 (Санатане велено описать
+      соблюдение экадаши; не поститься в «смешанный» экадаши); «хавишья» в магх — барамасья Джаянанды (строфа 12).
+      Вдовий пост в экадаши — Bose 1881, с. 237 (XIX в.). О самом посте и бдении — см. также mc-ekadashi
+      (worship.yaml); здесь — что едят. Общие виды постов (Achaya 1994, p. 69–70): по дням недели, по лунным дням
+      (экадаши, Джанмаштами), по накшатрам, по месяцам (Карттика) и годовые; пост — не полный отказ, а ограничения:
+      чистое гхи, каменная соль вместо морской, дикий рис вместо пахотного, «только плоды», еда лишь после заката и т.
+      п.
     en: >-
       CC Adi 15.9–10 (Nimai asks His mother not to eat grain on Ekadashi), Adi 14.39 and CB Adi 6.21–29 (Jagadisha and
       Hiranya fast but cook grain bhoga for Vishnu; Nimai "falls ill" and asks for it); CB Adi 16.261 (night-long
       kirtan); Lochana Adi pt. 8 v. 618; CC Madhya 24.335–337; havishya in Magha — Jayananda's baramasya (st. 12).
-      Widows' fast on Ekadashi — Bose 1881 p. 237. See also mc-ekadashi (worship.yaml) for the fast itself; this card covers what is eaten.
+      Widows' fast on Ekadashi — Bose 1881 p. 237. See also mc-ekadashi (worship.yaml) for the fast itself; this card
+      covers what is eaten. General kinds of fast (Achaya 1994, pp. 69–70): by weekday, by lunar day (Ekadashi,
+      Janmashtami), by nakshatra, by month (Kartika) and yearly; a fast is not total abstention but restriction: pure
+      ghee, rock salt instead of sea salt, wild rice instead of ploughed, 'fruit only', eating only after sunset, etc.
   text:
     ru: >-
       Дважды в месяц, на одиннадцатый лунный день, вайшнавы не едят зерна — риса, пшеницы, бобовых: едят плоды, молоко,
@@ -1676,7 +1709,8 @@
       ate it. The next morning, on Dvadashi, the fast is broken at the proper hour.
   hagiography: ["ЧЧ Ади 14.39", "ЧЧ Ади 15.9–10", "ЧБ Ади 6.21–29", "ЧБ Ади 16.261", "Лочан, Ади-кханда, ч. 8, ст. 618",
                 "ЧЧ Мадхья 24.335–337", "Джаянанда, барамасья (Васу 1897), строфа 12"]
-  sources: ["Bose 1881, с. 237 (вдовы постятся в экадаши)"]
+  sources: ["Bose 1881, с. 237 (вдовы постятся в экадаши)",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 69–70 (fasts)"]
   images: []
   game: {model: "в день экадаши на листе — только фрукты, молоко, коренья; ночной киртан", where: ["mishra-house/courtyard"]}
 
