@@ -102,6 +102,21 @@ For the game the Vrindavana of 1515 is silence. There are no temples of Govindaj
 they will be built by the disciples the Lord will send here later — Rupa, Sanatana and the other Gosvamis. There is
 forest, the Yamuna, cows, cowherds, the tamarind at Imli-tala and a hill one may not step on.
 
+## Kashi again
+
+On the way back the Lord stayed again in Kashi — at Chandrashekhara's house, eating with Tapana Mishra. Here, having
+escaped from the sultan's prison, came Sanatana Gosvami, a former minister of Husain Shah, and sat down at the gate.
+"There is a Vaishnava at your gate," the Lord told Chandrashekhara. "Call him in." He went out and came back: "There is
+no Vaishnava, only some dervish." The Lord embraced this "dervish", told him to shave and bathe in the Ganga, and
+Tapana Mishra gave him an old dhoti[^23]. On Sanatana's shoulders there remained a costly woollen blanket, and the Lord
+kept glancing at it. Sanatana understood: he went to the Ganga, found a Bengali pilgrim drying a torn wrap on the bank
+and persuaded him to exchange. "This blanket worth three gold coins does not suit the life of an ascetic who lives by
+begging," said the Lord[^24].
+
+For two months the Lord instructed Sanatana in Kashi, and Paramananda Kirtaniya, a friend of Chandrashekhara, sang for
+Him[^25]. Here too He won over the Mayavadi sannyasis headed by Prakashananda Sarasvati[^26]. For the game the Kashi of
+1516 is a city where two worlds meet: solemn learned monks at the ghats and poor Bengali Vaishnavas in small houses.
+
 ## Did you know?
 
 - The Lord went to Vrindavana not by the main road but through the forests of Jharikhanda, where tigers and deer chanted
@@ -137,3 +152,7 @@ mc-govardhana-gopala, mc-prayaga, mc-peacock, mc-parrots-mynas
 [^20]: CC Madhya 18.141–146; card `mc-prayaga`.
 [^21]: CC Madhya 18.222; 19.38–50; card `mc-prayaga`.
 [^22]: CC Madhya 19.44–80.
+[^23]: CC Madhya 20.45–78.
+[^24]: CC Madhya 20.82–92.
+[^25]: CC Madhya 25.3–4.
+[^26]: CC Madhya 25.1–5; CC Adi 7.40–150; card `mc-varanasi`.
