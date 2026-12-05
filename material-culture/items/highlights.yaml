@@ -1313,3 +1313,319 @@
         mc-hl-rose-water-embassy]
   images: []
   game: {model: "—", where: ["navadvipa"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-yak-tail-for-four-panas
+  kind: highlight
+  title: {ru: "Хвост яка за четыре паны: рынок жены охотника", en: "A yak's tail for four panas: the hunter's wife at market"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 35–36: товар и цены Пхуллары, покупки на каури, ужин
+      Калакету (кокосовая скорлупа, земляная миска, *амани*). Это поэма через полвека после Махапрабху; цены —
+      поэтические, но бытовые. Чамара в служении — жития (ЧБ Мадхья 9.45 и др.).
+    en: >-
+      Mukundaram, Chandi-mangal (c. 1590), ed. 1868, p. 35–36: Phullara's goods and prices, purchases in cowries,
+      Kalaketu's supper (coconut shell, earthen bowl, amani). This is a poem half a century after Mahaprabhu; the prices
+      are poetic but drawn from daily life. The chamara in worship — the hagiographies (CB Madhya 9.45 etc.).
+  text:
+    ru: >-
+      Поэт Мукундарам показал бенгальский рынок глазами бедной жены охотника. Пхуллара приходит на хат с ношей на голове
+      и на бедре, продаёт добычу, уносит горсть каури и покупает на них рис, дал, бади, масло, соль, баклажаны и зелёные
+      бананы. Белые хвосты яков для опахал-чамар — тех самых, которыми обмахивают Божество и царя, — шли по четыре паны;
+      пару буйволиных рогов за пану разбирали трубачи, тигровые шкуры брали санньяси для сидения, а рог носорога —
+      брахманы для обряда возлияния предкам. Дома охотник ужинал, сидя на оленьей шкуре: воду жена наливала ему в
+      половинку кокосовой скорлупы, еду клала в земляную миску, а пил он кислую воду из-под замоченного риса — по семь
+      горшков разом, как смеётся поэт.
+    en: >-
+      The poet Mukundaram showed the Bengali market through the eyes of a poor hunter's wife. Phullara comes to the hat
+      with a load on her head and hip, sells the game, carries off a handful of cowries and buys rice, dal, badi, oil,
+      salt, aubergines and green bananas with them. White yak tails for chamara whisks — the very ones waved before the
+      Deity and the king — went for four panas; a pair of buffalo horns for a pana was snapped up by trumpeters, tiger
+      skins were bought by sannyasis to sit on, and rhinoceros horn by brahmins for the rite of libations to the
+      ancestors. At home the hunter supped sitting on a deerskin: his wife poured his water into half a coconut shell,
+      put his food in an earthen bowl, and he drank sour rice-water — seven pots at a go, as the poet jokes.
+  hagiography: ["ЧБ Мадхья 9.45"]
+  sources: ["Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 35–36",
+            "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 223–224"]
+  see: [mc-phullara-market, mc-hunters-supper, mc-chamara-chhatra, mc-hat-market, mc-kanji, mc-bari,
+        mc-hl-cowrie-chicken]
+  images: []
+  game: {model: "—", where: ["navadvipa/market"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-fifty-dishes
+  kind: highlight
+  title: {ru: "Пятьдесят блюд, и первое — горькое", en: "Fifty dishes, and the first one bitter"}
+  rubric: kitchen
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Обед Кхулланы — Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141; перечни угощения Господа — ЧЧ
+      Мадхья 3.43–50 (Шантипур), 15.54–55; подача и гора риса — см. mc-meal-serving. Сходство перечней отмечено в
+      mc-khullana-kitchen.
+    en: >-
+      Khullana's meal — Mukundaram, Chandi-mangal (c. 1590), ed. 1868, p. 140–141; lists of the Lord's feasts — CC Madhya
+      3.43–50 (Shantipur), 15.54–55; serving and the mound of rice — see mc-meal-serving. The similarity of the lists is
+      noted in mc-khullana-kitchen.
+  text:
+    ru: >-
+      В богатом бенгальском доме обед был целым шествием блюд. Героиня поэмы Мукундарама Кхуллана кормит мужа-купца
+      «пятьюдесятью видами»: тут таро с банановым соцветием, бобовые шарики-бари, листья джута в горчичном масле, тыква
+      в молоке с сахаром и анисом, супы из мунга и маша, сладкий рис и пирожки. Подавали строго по порядку: рис, затем
+      первым — горькое шукто, обжаренное в гхи с хингом и тмином, потом овощи и зелень, а в конце — сладкое. Горечь в
+      начале обеда, считали, будит пищеварение и бережёт здоровье. Купеческая семья ела и рыбу, но в вайшнавском доме те же
+      овощные блюда подносили Господу без неё — перечень угощения, которое Адвайта поднёс Махапрабху в Шантипуре,
+      удивительно похож на меню Кхулланы.
+    en: >-
+      In a wealthy Bengali house dinner was a whole procession of dishes. Mukundaram's heroine Khullana feeds her
+      merchant husband 'fifty kinds': taro with banana flower, lentil badi balls, jute leaves in mustard oil, gourd in milk
+      with sugar and aniseed, soups of mung and urad, sweet rice and dumplings. They were served in strict order: rice,
+      then first of all bitter shukta fried in ghee with asafoetida and cumin, then vegetables and greens, and sweets at
+      the end. Bitterness at the start of a meal, people held, wakes the digestion and guards health. A merchant family ate
+      fish as well, but in a Vaishnava house the same vegetable dishes were offered to the Lord without it — the list of
+      the feast Advaita offered Mahaprabhu at Shantipur is strikingly like Khullana's menu.
+  hagiography: ["ЧЧ Мадхья 3.43–50", "ЧЧ Мадхья 15.54–55"]
+  sources: ["Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141",
+            "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 57",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 20–21, s.v. Bengali food"]
+  see: [mc-khullana-kitchen, mc-shukta, mc-meal-serving, mc-vegetable-dishes, mc-bari, mc-dugdha-lau,
+        mc-hl-pungency-without-chili, mc-eating-etiquette]
+  images: []
+  game: {model: "—", where: ["mishra-house/kitchen"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-rice-not-bread
+  kind: highlight
+  title: {ru: "Хлеб — диковинка: Бенгалия ест рис", en: "Bread a rarity: Bengal eats rice"}
+  rubric: kitchen
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Рути горами на Аннакуте Гопалы — ЧЧ Мадхья 4.67–75; бенгальские перечни (Мадхья 3, 15; Антья 10) рути не называют;
+      кхаджа из муки — Мадхья 14.31. Пшеница и рис у Пиреша (с. 88) и в «Айн-и Акбари»; «хиндустанцы живут далом и
+      рути» — Пак-пранали (XIX в.). Рис на вывоз — Пиреш (pires-facts № 39). См. mc-ruti-wheat, mc-rice-varieties.
+    en: >-
+      Rotis in heaps at Gopala's Annakuta — CC Madhya 4.67–75; the Bengali lists (Madhya 3, 15; Antya 10) do not name
+      roti; khaja of flour — Madhya 14.31. Wheat and rice in Pires (p. 88) and the Ain-i Akbari; 'Hindustanis live on dal
+      and roti' — Pak-pranali (19th c.). Rice for export — Pires (pires-facts no. 39). See mc-ruti-wheat,
+      mc-rice-varieties.
+  text:
+    ru: >-
+      Бенгалия ела рис — утром, в полдень и вечером; пшеница здесь была привозной и праздничной. В длинных перечнях
+      угощений, которые подносили Махапрабху в Шантипуре и Пури, нет ни одной лепёшки: гора риса посередине листа, а
+      вокруг — десятки чашечек с овощами, далом и сладким. Пшеничная мука шла больше на жаренные в гхи слоёные сладости
+      вроде кхаджи. Зато во Врадже всё иначе: когда Мадхавендра Пури открыл Божество Гопала, крестьяне принесли рис, дал и
+      пшеничную муку, и семеро поваров напекли пресных лепёшек-рути «горами» вокруг горы риса. Риса же в Бенгалии было так
+      много, что его везли за море — до самого Адена.
+    en: >-
+      Bengal ate rice — morning, noon and night; wheat here was imported and festive. In the long lists of feasts offered
+      to Mahaprabhu at Shantipur and Puri there is not a single flatbread: a mound of rice in the middle of the leaf and
+      dozens of little cups of vegetables, dal and sweets around it. Wheat flour went mostly into flaky sweets fried in
+      ghee, like khaja. In Vraja things were different: when Madhavendra Puri revealed the Deity Gopala, the villagers
+      brought rice, dal and wheat flour, and seven cooks baked unleavened rotis 'in mountains' around a mountain of rice.
+      And Bengal had so much rice that it was shipped overseas — as far as Aden.
+  hagiography: ["ЧЧ Мадхья 4.67–75", "ЧЧ Мадхья 14.31", "ЧЧ Мадхья 3.43–57", "ЧЧ Мадхья 15.207–220"]
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 17, 88",
+            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122",
+            "Пак-пранали, с. 112",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 218, s.v. roti"]
+  see: [mc-ruti-wheat, mc-rice-varieties, mc-rice-dal, mc-khaja, mc-meal-serving, mc-govardhana-gopala, mc-rice-year]
+  images: []
+  game: {model: "—", where: ["mishra-house/kitchen"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-no-soap
+  kind: highlight
+  title: {ru: "Без мыла и зубной щётки", en: "Without soap or toothbrush"}
+  rubric: home
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Масло перед омовением, «сухие волосы», масло торговца — ЧБ Ади 6.114, 6.131, 12.126–127; амалаки — ЧБ Мадхья 7.64;
+      глина Ганги Дамаянти — ЧЧ Антья 10.35 (назначение в тексте не названо); где полоскать рот — ЧБ Мадхья 7.26;
+      Сарвабхаума — ЧЧ Мадхья 6.223. Веточка нима, мыло как нечистое — Bose (1881, XIX в.), Das Gupta (1935).
+    en: >-
+      Oil before bathing, 'dry hair', the perfumer's oil — CB Adi 6.114, 6.131, 12.126–127; amalaki — CB Madhya 7.64;
+      Damayanti's Ganges clay — CC Antya 10.35 (its purpose is not stated in the text); where to rinse the mouth — CB
+      Madhya 7.26; Sarvabhauma — CC Madhya 6.223. The neem twig, soap as impure — Bose (1881, 19th c.), Das Gupta (1935).
+  text:
+    ru: >-
+      Утро начиналось с веточки нима: её конец разжёвывали в кисточку и тёрли зубы, а расщеплённым прутиком чистили язык.
+      Полоскать рот полагалось не в самой Ганге, а в стороне, набрав воды в сосуд, — небрежность у святой реки считалась
+      неуважением. Перед купанием тело натирали горчичным маслом, волосы мыли отваром плодов амалаки, а руки и посуду
+      оттирали глиной и золой; мыла индусы для тела почти не знали, а позже считали его нечистым. Маленький Нимай,
+      наигравшись, кричал: «Мама, дай масла — пойду купаться!» — а торговец ароматами, натерев юного учителя своим маслом,
+      предложил: если завтра после омовения запах останется, заплатишь сколько захочешь. Сестра Рагхавы Пандита даже
+      возила Господу в Пури глину Ганги, процеженную через ткань и смешанную с благовониями.
+    en: >-
+      The morning began with a neem twig: its end was chewed into a brush to scrub the teeth, and a split twig cleaned the
+      tongue. One was to rinse the mouth not in the Ganges itself but to one side, drawing water into a vessel —
+      carelessness at the holy river was thought disrespectful. Before bathing the body was rubbed with mustard oil, hair
+      was washed with a decoction of amalaki fruit, and hands and pots were scoured with clay and ash; Hindus hardly knew
+      soap for the body, and later held it impure. Little Nimai, done with play, would shout, 'Mother, give Me oil — I'm
+      going to bathe!' — and a perfume-seller, having rubbed the young teacher with his oil, proposed: if the scent is
+      still there tomorrow after Your bath, pay whatever You like. Raghava Pandita's sister even sent the Lord in Puri
+      Ganges clay strained through cloth and mixed with fragrances.
+  hagiography: ["ЧБ Ади 6.114", "ЧБ Ади 6.131", "ЧБ Ади 12.126–127", "ЧБ Мадхья 7.26", "ЧБ Мадхья 7.64",
+                "ЧЧ Антья 10.35", "ЧЧ Мадхья 6.223"]
+  sources: ["Bose 1881, с. 16, 133",
+            "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 48–50",
+            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 126"]
+  see: [mc-cleansers, mc-teeth-cleaning, mc-oil-before-bath, mc-neem-tree, mc-amalaki, mc-perfumer-florist,
+        mc-pond-and-ghat, mc-hl-long-hair]
+  images: []
+  game: {model: "—", where: ["ganga-ghat", "mishra-house/pond"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-lord-in-hiding
+  kind: highlight
+  title: {ru: "Когда Господа прятали от набегов", en: "When the Lord was hidden from raiders"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Гопала, унесённый с Говардхана из-за вести о «турках», — ЧЧ Мадхья 18.15–54; Гопинатха и Сакши-Гопал — см.
+      связанные карточки. Калапахар (1568) и скитания Джаганнатхи до ок. 1590 г. — Kulke, The Cult of Jagannath (1978),
+      p. 321–326. Гаудия-вайшнавский взгляд: Божество — Сам Господь, скрывающий Себя по Своей воле.
+    en: >-
+      Gopala carried down from Govardhana at news of 'Turks' — CC Madhya 18.15–54; Gopinatha and Sakshi-Gopala — see the
+      linked cards. Kalapahar (1568) and Jagannatha's wanderings until c. 1590 — Kulke, The Cult of Jagannath (1978),
+      p. 321–326. The Gaudiya Vaishnava view: the Deity is the Lord Himself, who hides Himself by His own will.
+  text:
+    ru: >-
+      Божество для вайшнава — Сам Господь, и в неспокойные времена слуги уносили Его от опасности, как уносят царя. Когда
+      Махапрабху пришёл к Говардхану, Он не захотел ступать на холм — ведь холм есть Сам Кришна. Но как тогда увидеть
+      Гопалу на вершине? Гопала Сам нашёл способ: в деревню пришла весть, что «турки» собираются напасть, и жители ночью
+      унесли Божество вниз и спрятали в доме брахмана, не прерывая поклонения, — так Господь три дня созерцал Гопалу у
+      подножия. Такие ночные «бегства» были во Врадже тех лет обычным делом. А через тридцать пять лет после ухода
+      Махапрабху, в 1568 г., пал Пури: афганский полководец Калапахар осквернил храм, и служители много раз уносили
+      Джаганнатху в горы и на острова озера Чилика, пока около 1590 г. царь Кхурды не вернул Господа на Его трон.
+    en: >-
+      For a Vaishnava the Deity is the Lord Himself, and in troubled times His servants carried Him away from danger as
+      one carries away a king. When Mahaprabhu came to Govardhana He would not set foot on the hill — for the hill is
+      Krishna Himself. But how then to see Gopala on its summit? Gopala Himself found a way: word came to the village
+      that 'Turks' were about to attack, and the villagers carried the Deity down by night and hid Him in a brahmin's
+      house without interrupting His worship — and so the Lord beheld Gopala for three days at the foot of the hill. Such
+      night 'flights' were common in Vraja in those years. And thirty-five years after Mahaprabhu's departure, in 1568,
+      Puri fell: the Afghan general Kalapahar defiled the temple, and the servants carried Jagannatha again and again to
+      the hills and to the islands of Lake Chilika, until around 1590 the king of Khurda restored the Lord to His throne.
+  hagiography: ["ЧЧ Мадхья 18.15–54"]
+  sources: ["Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Kulke, p. 321–326"]
+  see: [mc-govardhana-gopala, mc-kalapahar-1568, mc-gopinatha-remuna, mc-sakshi-gopala, mc-vraja-forests,
+        mc-muslims-in-the-lilas]
+  images: []
+  game: {model: "—", where: ["vraja", "puri"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-three-fruits
+  kind: highlight
+  title: {ru: "Три плода и три жгучих: аптека вайдьи", en: "Three fruits and three pungents: the vaidya's pharmacy"}
+  rubric: town
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Нимай и Мурари Гупта — ЧБ Ади 10.21–23; Харидас и змея в пещере — ЧБ Ади 16.183–185.
+      Составы, растения и способы лечения — по санскритским медицинским трактатам в изложении U. C. Dutt (1877), т. е.
+      реконструкция для XVI в.; оджха и молочай Манасы — там же и этнография.
+    en: >-
+      Nimai and Murari Gupta — CB Adi 10.21–23; Haridasa and the snake in the cave — CB Adi 16.183–185. Compounds, plants and treatments — from Sanskrit medical treatises as set out by U. C. Dutt
+      (1877), i.e. a reconstruction for the 16th c.; the ojha and Manasa's spurge — ibid. and ethnography.
+  text:
+    ru: >-
+      В доме вайдьи на полках стояли горшочки с сушёными плодами, корнями и корой, а на каменной плите их растирали в
+      порошки и пасты. Самые ходовые составы — трипхала, «три плода»: харитаки, бибхитаки и амалаки — для очищения и
+      пищеварения, и трикату, «три жгучих»: сушёный имбирь, чёрный и длинный перец, — разжигающие пищеварительный огонь.
+      Вайдья слушал пульс и определял, какая из трёх основ тела расстроена — ветер, желчь или слизь; юный Нимай поддевал
+      врача Мурари Гупту: в грамматике, мол, ничего нет о слизи, желчи и несварении. От змеиного укуса звали
+      знахаря-оджху, который заговорами «выгонял» яд, а у домов сажали колючий молочай, посвящённый богине змей. Вайшнавы
+      же верили, что от любой беды хранит святое имя: Харидас жил в пещере рядом с огромной змеёй и не боялся её.
+    en: >-
+      In a vaidya's house pots of dried fruits, roots and bark stood on the shelves, and on a stone slab they were ground
+      into powders and pastes. The commonest compounds were triphala, 'three fruits' — haritaki, bibhitaki and amalaki —
+      for cleansing and digestion, and trikatu, 'three pungents' — dry ginger, black and long pepper — which kindle the
+      digestive fire. The vaidya felt the pulse and determined which of the body's three bases was disturbed — wind, bile
+      or phlegm; young Nimai teased the physician Murari Gupta that grammar has nothing to say about phlegm, bile and
+      indigestion. For snakebite an ojha was called, who 'drove out' the poison with spells, and thorny spurge sacred to
+      the snake goddess was planted by houses. Vaishnavas, though, trusted that the holy name protects from every
+      calamity: Haridasa lived in a cave beside a huge snake and was not afraid of it.
+  hagiography: ["ЧБ Ади 10.21–23", "ЧБ Ади 16.183–185"]
+  sources: ["Dutt, The Materia Medica of the Hindus (1877), Введение с. 4–5; с. 136–137, 161, 225–226, 233–234, 241, 253–256, 278"]
+  see: [mc-vaidya-pharmacy, mc-vaidya-physician, mc-snakebite-cure, mc-amalaki, mc-fever-jvara, mc-manasa-vishahari,
+        mc-spices, mc-snakes]
+  images: []
+  game: {model: "—", where: ["navadvipa"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-dying-by-the-ganga
+  kind: highlight
+  title: {ru: "Хижина умирающего у Ганги", en: "The dying man's hut by the Ganges"}
+  rubric: rites
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Соломенная хижина у реки для больного и ежедневное омовение — Федеричи (1569, Сатгаон); Фитч (1586). Порядок
+      обрядов (погружение по пояс, рис и головня, гхи, прах в реку, касание огня и листья нима) — Ward (1863, Бенгалия
+      ок. 1810), реконструкция. Уход Джаганнатхи Мишры — ЧБ Ади 8.109–121 (без обрядовых подробностей); Анупама —
+      ЧЧ Антья 1.37.
+    en: >-
+      A straw hut by the river for the sick and the daily bathing — Federici (1569, Satgaon); Fitch (1586). The order of
+      rites (immersion to the waist, rice and firebrand, ghee, ashes into the river, touching fire and neem leaves) — Ward
+      (1863, Bengal c. 1810), a reconstruction. Jagannatha Mishra's passing — CB Adi 8.109–121 (no ritual details);
+      Anupama — CC Antya 1.37.
+  text:
+    ru: >-
+      Умирать бенгальцы хотели у Ганги. Итальянский купец Федеричи, живший в Сатгаоне в 1560-х, видел это постоянно:
+      тяжелобольного приносили из глубины страны на берег, ставили ему у самой воды маленькую соломенную хижину и каждый
+      день омывали водой Ганги. В последний миг умирающего погружали по пояс в реку и помогали громко произносить имена
+      Господа. На прибрежном месте сожжения старший сын подносил к устам умершего шарик риса и горящую головню и поджигал
+      костёр, подливая гхи; прах смывали в реку, а вернувшись, все касались огня и жевали горькие листья нима. Брат Рупы
+      и Санатаны, Анупама, оставил мир на берегу Ганги. А когда ушёл Джаганнатха Мишра, юный Нимай плакал о нём, как
+      Рама о Дашаратхе, и утешал мать: «Пока Я с тобой, ты ни в чём не будешь нуждаться».
+    en: >-
+      Bengalis wished to die by the Ganges. The Italian merchant Federici, who lived at Satgaon in the 1560s, saw it
+      constantly: a gravely ill person was brought from the interior to the bank, a little straw hut was put up for him
+      right at the water's edge, and every day he was bathed in Ganges water. At the last moment the dying man was
+      immersed to the waist in the river and helped to call aloud the names of the Lord. At the riverside burning ground
+      the eldest son touched a ball of rice and a burning brand to the lips of the dead and lit the pyre, pouring on ghee;
+      the ashes were washed into the river, and on returning everyone touched fire and chewed bitter neem leaves. Rupa and
+      Sanatana's brother Anupama left this world on the bank of the Ganges. And when Jagannatha Mishra passed away, young
+      Nimai wept for him as Rama wept for Dasharatha, and consoled His mother: 'While I am with you, you will want for
+      nothing.'
+  hagiography: ["ЧБ Ади 8.109–121", "ЧЧ Антья 1.37"]
+  sources: ["Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 411–412",
+            "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 106–107",
+            "Ward 1863, p. 260–261"]
+  see: [mc-death-by-the-ganga, mc-shraddha-gaya, mc-pond-and-ghat, mc-neem-tree, mc-ganga-puja, mc-haridasa-samadhi]
+  images: []
+  game: {model: "—", where: ["ganga-ghat"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-victory-scroll
+  kind: highlight
+  title: {ru: "«Свиток победы»: учёные бои у Ганги", en: "The 'scroll of victory': scholarly bouts by the Ganges"}
+  rubric: town
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Споры школьников у гхатов и драки — ЧБ Ади 8.40–64; дигвиджайи с *джая-патрой*, в паланкине, со слонами и конями —
+      ЧБ Ади 13.35–41, 13.189–190; Кешава Кашмири — ЧЧ Ади 16.25–100. Звания — см. mc-scholar-titles.
+    en: >-
+      Schoolboys' debates at the ghats and fights — CB Adi 8.40–64; the digvijayi with a jaya-patra, in a palanquin, with
+      elephants and horses — CB Adi 13.35–41, 13.189–190; Keshava Kashmiri — CC Adi 16.25–100. Titles — see
+      mc-scholar-titles.
+  text:
+    ru: >-
+      Навадвипа была городом учёных, и учёность здесь проверяли в бою. В полдень школьники разных учителей сходились к
+      гхатам Ганги и вызывали друг друга объяснить сутру — дело кончалось то похвалой, то потасовкой в грязи. По стране
+      разъезжали победители-дигвиджайи: в паланкине, со свитой, слонами и конями, они требовали от каждого города либо
+      соперника, либо «свиток победы» — джая-патру с признанием поражения. Победы приносили звания, которые становились
+      частью имени: Бхаттачарья, Видьявачаспати, Видьянидхи, а Сарвабхаума значит «владыка всей земли». Юный Нимай-пандит
+      одолел такого знаменитого дигвиджайи, Кешаву Кашмири, на берегу Ганги — и тот, смирившись, раздал свиту и богатства.
+    en: >-
+      Navadvipa was a city of scholars, and learning here was tested in combat. At noon the pupils of different teachers
+      gathered at the Ganges ghats and challenged one another to explain a sutra — it ended now in praise, now in a
+      scuffle in the mud. Conquering scholars, digvijayis, toured the land: in a palanquin, with retinue, elephants and
+      horses, they demanded of every town either an opponent or a 'scroll of victory', a jaya-patra admitting defeat.
+      Victories brought titles that became part of one's name: Bhattacharya, Vidyavachaspati, Vidyanidhi — and
+      Sarvabhauma means 'lord of the whole earth'. Young Nimai Pandita defeated one such famous digvijayi, Keshava
+      Kashmiri, on the bank of the Ganges — and he, humbled, gave away his retinue and riches.
+  hagiography: ["ЧБ Ади 8.40–64", "ЧБ Ади 13.35–41", "ЧБ Ади 13.189–190", "ЧЧ Ади 16.25–100"]
+  sources: []
+  see: [mc-scholars-debate, mc-scholar-titles, mc-schoolboy-disputes, mc-tol-school, mc-navadvipa-city,
+        mc-sastra-subjects, mc-palanquin-rank]
+  images: []
+  game: {model: "—", where: ["ganga-ghat", "navadvipa"], notes: "сводная карточка «знаете ли вы»"}

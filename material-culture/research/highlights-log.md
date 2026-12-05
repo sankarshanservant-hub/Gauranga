@@ -34,3 +34,9 @@
   mc-hl-sugar-in-leather, mc-hl-born-in-eclipse, mc-hl-baby-chooses-book, mc-hl-dawn-music-and-the-poor.
 - Отброшено: факт № 116 research/primary-facts.md (хижины, переезд, пожар) — он из «Рияз ас-салатин» (1788, быт
   XVIII в.), для эпохи не годится; в mc-hl-burned-straw-village заменён житийным материалом (хижина Шридхара).
+
+## Порция 5 (2026-12-05)
+- mc-hl-yak-tail-for-four-panas, mc-hl-fifty-dishes, mc-hl-rice-not-bread, mc-hl-no-soap, mc-hl-lord-in-hiding,
+  mc-hl-three-fruits, mc-hl-dying-by-the-ganga, mc-hl-victory-scroll.
+- Уточнено по исходным карточкам: змея в пещере Харидаса — ЧБ Ади 16.183–185 (не ЧЧ). Неподтверждённая фраза о
+  Шачи, кормящей всех у дверей, в черновике mc-hl-dawn-music-and-the-poor удалена до коммита.
