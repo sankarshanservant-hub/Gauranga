@@ -51,7 +51,7 @@ Mahaprabhu carrying it on his head as a sign of grace[^12].
 Ordinary clothing was white or unbleached. Colour came from plants and earth: blue from indigo, red from the *al*
 root and lac, scarlet from safflower, yellow from turmeric, red-brown from *geri* ochre[^13]. So colour in the
 biographies always means something. When Sita Thakurani came to see the newborn, she brought, among other things,
-"beautifully embroidered saris" and silk clothes for the baby[^14]: the gift of a wealthy house.
+"beautifully embroidered saris" and silk clothes for the baby[^14], the gift of a wealthy house.
 
 ## Nimai Pandit
 
