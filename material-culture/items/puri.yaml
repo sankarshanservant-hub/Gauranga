@@ -264,12 +264,14 @@
       Шивананда Сен ведёт паломников и платит за всех — ЧЧ Антья 1.18–20 (лодочник не пускает собаку; Шивананду
       задержал сборщик пошлин), Антья 10.12; путь Господа в Пури — ЧЧ Мадхья 5, 16 (следующая порция). Пиреш (1512–15,
       по слухам): пошлины в Бенгалии собирают 10–12 сборщиков, каждый свою долю, и притесняют купцов; общая пошлина —
-      «три с восьми» (с. 93, 95).
+      «три с восьми» (с. 93, 95). У Мукундарама (ок. 1590) перевозчики-патни берут за переправу царскую пошлину; налог
+      с паломников «карми» Акбар отменил в 1563 г. (Das Gupta 1914, с. 159, 48).
     en: >-
       Shivananda Sena leads the pilgrims and pays for everyone — CC Antya 1.18–20 (a boatman refuses the dog; a
       toll-collector detains Shivananda), Antya 10.12; the Lord's road to Puri — CC Madhya 5, 16 (next portion). Pires
       (1512–15, hearsay): in Bengal dues are collected by 10–12 officials, each his own share, who oppress the
-      merchants; the total levy is 'three in eight' (pp. 93, 95).
+      merchants; the total levy is 'three in eight' (pp. 93, 95). In Mukundaram (c. 1590) Patni ferrymen collect the
+      royal due for the crossing; the pilgrim tax karmi was abolished by Akbar in 1563 (Das Gupta 1914, p. 159, 48).
   text:
     ru: >-
       Путь из Бенгалии в Пури шёл через множество рек; их пересекали на лодках-паромах, а на границах земель и у
@@ -282,7 +284,8 @@
       tolls, found lodgings and fed the party. Once an Oriya boatman refused to let into the boat a dog Shivananda had
       taken along, and another time Shivananda was detained by a toll-collector.
   hagiography: ["ЧБ Антья 2.164–185 (сборщик пошлин не пропускает спутников Господа: «вы не санньяси»; тронут плачем — отпускает)", "ЧЧ Антья 1.18–20", "ЧЧ Антья 10.12"]
-  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 93, 95"]
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 93, 95",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 48, 159"]
   images: [{file: "material-culture/img/solvyns-1811-dingi-boat.jpg", license: "PD (по сроку охраны)", author: "F. B. Solvyns", url: "https://archive.org/details/plate-7.-dingee", note: "1811.; Internet Archive, item `plate-7.-dingee`."},
            {file: "material-culture/img/solvyns-1811-pansi-passenger-boat.jpg", license: "PD (по сроку охраны)", author: "F. B. Solvyns", url: "https://archive.org/details/plate-5.-pansway", note: "1811.; Internet Archive, item `plate-5.-pansway`."}]
   game: {model: "плоскодонная лодка с бамбуковым навесом, шест; будка сборщика у переправы", where: ["road-to-puri/ferry"]}

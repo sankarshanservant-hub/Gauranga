@@ -147,15 +147,19 @@
     ru: >-
       Ма Хуань (1433): бенгальская бумага белая, из коры дерева, «гладкая и блестящая, как оленья кожа» (пер. Rockhill
       1915, с. 440; по другому китайскому источнику — из коры шелковицы); Мукундарам (ок. 1590, изд. 1868, с. 53–54):
-      бумажники-*кагаджи* среди мусульманских ремесленников города (то же — Eaton 1993, гл. 4; Raychaudhuri 1953,
-      с. 199–200); Тарафдар (1965, с. 150). В Ориссе, по «Айн-и Акбари» (Jarrett II, с. 126), писали стилом на
-      пальмовых листьях. На чём писали рукописи в Надии — жития не уточняют (mc-manuscript-ink).
+      бумажники-*кагаджи* среди мусульманских ремесленников города (то же — Eaton 1993, гл. 4; Raychaudhuri 1953, с.
+      199–200); Тарафдар (1965, с. 150). В Ориссе, по «Айн-и Акбари» (Jarrett II, с. 126), писали стилом на пальмовых
+      листьях. На чём писали рукописи в Надии — жития не уточняют (mc-manuscript-ink). У Мукундарама (ок. 1590, по Das
+      Gupta 1914, с. 92) среди мусульманских ремёсел — кагоджи, «делающие бумагу»: бумажное ремесло в Бенгалии конца
+      XVI в.
     en: >-
       Ma Huan (1433): Bengal paper is white, made of tree bark, 'smooth and glossy like deerskin' (tr. Rockhill 1915,
       p. 440; another Chinese source says mulberry bark); Mukundaram (c. 1590, ed. 1868, pp. 53–54): *kagaji*
       paper-makers among the town's Muslim craftsmen (likewise Eaton 1993, ch. 4; Raychaudhuri 1953, pp. 199–200);
       Tarafdar (1965, p. 150). In Orissa, per the Ain-i Akbari (Jarrett II, p. 126), one wrote with a stylus on palm
-      leaves. What the Nadia manuscripts were written on the hagiographies do not say (mc-manuscript-ink).
+      leaves. What the Nadia manuscripts were written on the hagiographies do not say (mc-manuscript-ink). Among
+      Muslim crafts in Mukundaram (c. 1590, after Das Gupta 1914, p. 92) are the kagozi, 'who make paper': papermaking
+      in late-16th-c. Bengal.
   text:
     ru: >-
       Бумагу в Бенгалии уже знали: китайский путешественник 1430-х писал, что её делают из коры дерева и она белая,
@@ -173,7 +177,8 @@
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 126",
             "Tarafdar, Husain Shahi Bengal (1965), с. 150",
             "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 199–200",
-            "Eaton, The Rise of Islam and the Bengal Frontier (1993), гл. 4"]
+            "Eaton, The Rise of Islam and the Bengal Frontier (1993), гл. 4",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 92"]
   images: []
   game: {model: "стопка белых глянцевых листов ≈ 30 × 40 см; рядом — пальмовые листья ≈ 4 × 40 см и железное стило",
          where: ["navadvipa/market", "gauda/palace"]}
@@ -206,7 +211,8 @@
       and shops selling rice, cloth and everything seamen needed. When the ships left, everyone set fire to his little
       house, and only ashes were left on the bank — until the next year.
   hagiography: []
-  sources: ["Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 410–411"]
+  sources: ["Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 410–411",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 103–104"]
   images: []
   game: {model: "ряд лёгких соломенных лавок на бамбуковых шестах у воды; вдали — большие корабли на якоре",
          where: ["travel/ganga-bank"]}
@@ -244,7 +250,8 @@
             "Varthema (ок. 1505), пер. Jones–Badger 1863, с. 212",
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 411",
             "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 110",
-            "Tarafdar, Husain Shahi Bengal (1965), с. 148–149"]
+            "Tarafdar, Husain Shahi Bengal (1965), с. 148–149",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 106, 115"]
   images: []
   game: {model: "тюк ≈ 60 × 40 × 30 см: ткань, обтянутая сыромятной кожей, грубый шов; рядом — горка белого сахара-порошка",
          where: ["travel/ganga-bank", "navadvipa/market"]}
@@ -283,7 +290,8 @@
   sources: ["Barbosa (ок. 1516), пер. Stanley 1866, с. 180",
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409–410",
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 92",
-            "Pires, Suma Oriental (ed. Cortesão 1944), vol. II, p. 514 (письмо 1516 г.)"]
+            "Pires, Suma Oriental (ed. Cortesão 1944), vol. II, p. 514 (письмо 1516 г.)",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 103, 115"]
   images: []
   game: {model: "глиняные горшочки с завязанной тканью горловиной: имбирь и дольки цитрусов в густом сиропе; сушёные миробаланы в корзинке",
          where: ["mishra-house/kitchen", "navadvipa/market"]}
@@ -642,7 +650,8 @@
   sources: ["Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409–410",
             "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 113–114",
             "Linschoten (1596), Hakluyt Society 1885, т. I, с. 96",
-            "Tarafdar, Husain Shahi Bengal (1965), с. 147–148"]
+            "Tarafdar, Husain Shahi Bengal (1965), с. 147–148",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 103, 141"]
   images: []
   game: {model: "отрез золотисто-жёлтой блестящей ткани с вышитыми цветами; покрывало-полог",
          where: ["navadvipa/market"]}
@@ -718,7 +727,10 @@
       34). Облик улиц по Баррошу (до 1540): широкие прямые улицы с рядами деревьев, толпы, кирпичные здания, город на
       три лиги — Tarafdar 1965, с. 127–128. Жития: Господь в Рамакели у столицы — ЧЧ Мадхья 1.166–181. Пиреш (1512–15,
       по слухам): «Город Бенгалия» (по ред. — Гауда) — два дня вверх по реке от устья, ок. 40 000 жителей, резиденция
-      царя; жилища — хижины из пальмовых листьев, а дом царя — из сырцового кирпича, хорошо построен (с. 90–91).
+      царя; жилища — хижины из пальмовых листьев, а дом царя — из сырцового кирпича, хорошо построен (с. 90–91). Das
+      Gupta (1914): Гаур строился из кирпича, изогнутые карнизы его зданий — от бамбуковых хижин (по Havell, с.
+      166–167); Сона-масджид — при Хусейн-шахе и Нусрат-шахе; «нездоровый воздух» и мор 1575 г. (Акбар-наме, с. 43);
+      позже руины разбирали на кирпич для Дакки, Муршидабада и Калькутты (с. 23).
     en: >-
       Measurements of the ruins — Abid Ali, Memoirs of Gaur and Pandua, ed. Stapleton (1931): the citadel on the bank
       of the old Ganga — about a mile north–south and up to half a mile wide, an earthen rampart over 30 ft high and
@@ -730,7 +742,10 @@
       with trees, crowds, brick buildings, a city three leagues long — Tarafdar 1965, pp. 127–128. Hagiographies: the
       Lord at Ramakeli by the capital — CC Madhya 1.166–181. Pires (1512–15, hearsay): the 'City of Bengal' (Gauda,
       per the editor) lies two days up river from the mouth, c. 40,000 inhabitants, the king's residence; dwellings
-      are palm-leaf huts, but the king's house is of adobe and well built (pp. 90–91).
+      are palm-leaf huts, but the king's house is of adobe and well built (pp. 90–91). Das Gupta (1914): Gaur was
+      built of brick, the curved cornices of its buildings derive from bamboo huts (after Havell, p. 166–167); the
+      Sona Masjid dates from Husain Shah and Nusrat Shah; its 'unhealthy air' and the plague of 1575 (Akbarnama, p.
+      43); later the ruins were quarried for bricks for Dacca, Murshidabad and Calcutta (p. 23).
   text:
     ru: >-
       Столица султанов Гауда тянулась вдоль Ганги на три лиги. Широкие прямые улицы обсаживали деревьями для тени, и в
@@ -750,7 +765,8 @@
   sources: ["Abid Ali, Memoirs of Gaur and Pandua, ed. Stapleton (1931), с. 34–35, 45–46, 50–53, 75–76, 79–80",
             "Tarafdar, Husain Shahi Bengal (1965), с. 127–128 (Гауда по Баррошу)",
             "Баррош (1530-е), по прим. Бадджера в Varthema (1863), с. 211",
-            "Pires, Suma Oriental (ed. Cortesão 1944), p. 90–91"]
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 90–91",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 23, 43, 165–167"]
   images: []
   game: {model: "земляной вал ~9 м и ров ~60 м; ворота Дакхил: проход 4,3 × 34,6 м, красный кирпич с рельефом; Фируз-минар ~25,6 м",
          where: ["gauda/citadel", "ramakeli"]}

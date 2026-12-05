@@ -129,7 +129,8 @@
       Эпоха: Ма Хуань (1433) и Барбоза (ок. 1516) — из сока пальм в Бенгалии делают хмельное; сахар из пальм —
       Барбоза. Ачая (1998): пальмовый гур Бенгалии — сок пальмиры из надрезов ствола собирали в глиняные горшки,
       обмазанные известью (чтобы не забродил), уваривали в котлах, мешая деревянными мешалками, и разливали в малые
-      сосуды застывать; такой гур даёт особый вкус сандешу и сладкой простокваше (без даты — реконструкция).
+      сосуды застывать; такой гур даёт особый вкус сандешу и сладкой простокваше (без даты — реконструкция). Шиули у
+      Мукундарама (ок. 1590, по Das Gupta 1914, с. 159) подсекают финиковые пальмы и варят из сока патоку.
     en: >-
       "Palm seeds" (tal pulp) among the dishes — CC Madhya 14.26; dates — CC Antya 18.104; betel nut constantly (CC
       Antya 6.97–98 etc.). Household uses (sap, gur, beams, leaves) — after Dutt 1877, pp. 249–250, and Day 1874, p.
@@ -137,7 +138,8 @@
       (c. 1516) — an intoxicant is made in Bengal from palm sap; palm sugar — Barbosa. Achaya (1998): Bengal palm
       jaggery — palmyra sap from trunk incisions was caught in clay pots smeared with lime (against fermentation),
       boiled down in cauldrons stirred with wooden ladles and poured into small vessels to set; it flavours sandesh
-      and sweet curd (undated — reconstruction).
+      and sweet curd (undated — reconstruction). Mukundaram's shiulis (c. 1590, after Das Gupta 1914, p. 159) tap date
+      palms and boil the juice into molasses.
   text:
     ru: >-
       Над бенгальской деревней стоят три пальмы, и у каждой своё дело. Тал, или пальмира (Borassus), — высокая, с
@@ -156,7 +158,8 @@
             "Day 1874, с. 28",
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 439",
             "Barbosa (ок. 1516), пер. Stanley 1866, с. 180–181",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 19, s.v. Bengali food"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 19, s.v. Bengali food",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 126, 159"]
   images: []
   game: {model: "тал 15–20 м с круглой кроной веерных листьев; кхеджур 8–10 м с надрезом и глиняным горшком под кроной; арека 10–15 м, тонкий кольчатый ствол",
          where: ["mishra-house/fence", "navadvipa/lane"]}
@@ -679,7 +682,8 @@
       hand and dried on bamboo poles in golden hanks. Jute makes ropes, sacking, mats and coarse cloth (chot), and its
       young leaves (nalte shak) are eaten as a slightly bitter green.
   hagiography: []
-  sources: ["Watt, A Dictionary of the Economic Products of India, т. II (1889), s.v. Corchorus (Jute), §1839–1848 сл. (archive.org DictionaryOfTheEconomicProductsOfIndia2)"]
+  sources: ["Watt, A Dictionary of the Economic Products of India, т. II (1889), s.v. Corchorus (Jute), §1839–1848 сл. (archive.org DictionaryOfTheEconomicProductsOfIndia2)",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 104–105"]
   images: []
   game: {model: "поле высоких стеблей 3 м; снопы в пруду; золотистые пряди волокна на жердях", where: ["navadvipa/fields", "mishra-house/pond"]}
   todo: "найти джут/верёвки из пата в житиях или в «Манаса-мангале» — подтвердить, что культура была в XVI в."
@@ -698,7 +702,9 @@
       но не в Бенгалии времён Махапрабху. Табак — с конца XVI в. (Гуджарат, Андхра; вывоз 1619–1622); ананас — «Айн-и
       Акбари» 1590, в Бенгалии — Бернье ок. 1665; папайя — 1598; кешью — Кочин 1578; гуава — 1673; анона — 1672;
       картофель — Калькутта ок. 1780; томат — для индийцев лишь к 1880; арахис — XIX в.; кукуруза — доколумбовы следы
-      спорны, в Бенгалии не засвидетельствована (сад Сибпура, 1787).
+      спорны, в Бенгалии не засвидетельствована (сад Сибпура, 1787). Табак привёз ко двору Акбара Асад-бек в начале
+      XVII в.; у путешественников XVI в. его нет, а в XVII в. дурманом простых людей была конопля-бханг (Das Gupta
+      1914, с. 105, 121–122).
     en: >-
       Chilli, tobacco, potato, tomato, maize, pineapple, papaya, guava, cashew and marigolds come from the Americas
       and reached India through the Portuguese no earlier than the 16th century (most in the later 16th–17th c.). The
@@ -709,7 +715,9 @@
       Mahaprabhu's Bengal. Tobacco — from the late 16th c. (Gujarat, Andhra; exports 1619–1622); pineapple — Ain-i
       Akbari 1590, in Bengal Bernier c. 1665; papaya — 1598; cashew — Cochin 1578; guava — 1673; custard apple — 1672;
       potato — Calcutta c. 1780; tomato — taken up by Indians only by 1880; groundnut — 19th c.; maize — pre-Columbian
-      traces disputed, unattested in Bengal (Sibpur garden, 1787).
+      traces disputed, unattested in Bengal (Sibpur garden, 1787). Tobacco was brought to Akbar's court by Asad Beg in
+      the early 17th c.; 16th-c. travellers do not mention it, and in the 17th c. the common intoxicant was hemp,
+      bhang (Das Gupta 1914, p. 105, 121–122).
   text:
     ru: >-
       Многое, без чего сегодня трудно представить Индию, во времена Махапрабху ещё не росло в Бенгалии. Не было
@@ -732,7 +740,8 @@
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 37–38, s.v. cashew",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 138, s.v. maize",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 235, s.v. sitaphal",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 19–20, s.v. Bengali food"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 19–20, s.v. Bengali food",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 105, 121–122"]
   images: []
   game: {model: "—", where: [], notes: "правило для художников: не ставить эти растения в сцены эпохи"}
   todo: "уточнить страницы Watt о Capsicum и Nicotiana (PD-подтверждение к датам Ачаи)"

@@ -10,13 +10,17 @@
       цветочник, продавец бетеля, продавец раковин); касты-ремёсла Надии в XIX в. — Hunter 1875, т. 2, с. 47–48 (см.
       research/pd-texts.md). Исследования: касты-ремёсла эпохи — гандхабаник (благовония, пряности), тантубай,
       кумбхакар, кармакар, тамбули, малакар, шанкхабаник, кансакар и др. (Тарафдар 1965); по «Чанди-мангалу» — также
-      бумажники, красильщики, маслоделы, кондитеры, пирожники, бродячие художники-патуа (Raychaudhuri 1953).
+      бумажники, красильщики, маслоделы, кондитеры, пирожники, бродячие художники-патуа (Raychaudhuri 1953). Das Gupta
+      (1914, с. 162) сопоставил обход ремесленников в ЧБ Ади 12.108 сл. с перечнем ремёсел нового города у Мукундарама
+      (ок. 1590; с. 158–159): ткачи, молочники, гандха-баники, цветочники, тамбули, шанкха-баники совпадают.
     en: >-
       The Lord's walk through the craftsmen's houses — CB Adi 12.106–145 (weaver, cowherds, perfumer, florist,
       betel-seller, conch-seller); craft castes of Nadia in the 19th c. — Hunter 1875, vol. 2, pp. 47–48 (see
       research/pd-texts.md). Studies: craft castes of the period — gandhabanik (perfumes, spices), tantubay,
       kumbhakar, karmakar, tambuli, malakar, shankhabanik, kansakar and others (Tarafdar 1965); in the Chandi-mangala
-      also paper-makers, dyers, oilmen, confectioners, cake-sellers, wandering patua painters (Raychaudhuri 1953).
+      also paper-makers, dyers, oilmen, confectioners, cake-sellers, wandering patua painters (Raychaudhuri 1953). Das
+      Gupta (1914, p. 162) set the tour of craftsmen in CB Adi 12.108 ff. beside Mukundaram's list of crafts in a new
+      town (c. 1590; p. 158–159): weavers, milkmen, gandha-baniks, florists, tambulis, shankha-baniks all recur.
   text:
     ru: >-
       Навадвипа была огромным городом, где жили люди всех сословий, и каждое ремесло держалось своей общины. Юный
@@ -32,7 +36,8 @@
   hagiography: ["ЧБ Ади 12.106–145"]
   sources: ["Hunter, Statistical Account of Bengal, т. 2 (1875), с. 47–48 — касты Надии (через research/pd-texts.md)",
             "Tarafdar, Husain Shahi Bengal (1965), с. 320",
-            "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 199–200"]
+            "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 199–200",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 158–159, 162"]
   images: [{file: "material-culture/img/solvyns-1799-market-scene-calcutta.jpg", license: "PD (Public Domain Mark 1.0)", author: "F. B. Solvyns", url: "https://wellcomecollection.org/works/sdf7rm8x", note: "1799.; Wellcome Collection — 31452i (b11892900; image V0050403)."}]
   game: {model: "улица ремесленников: навесы-лавки перед хижинами; ткацкий станок, горшки с молоком, гирлянды, бетель",
          where: ["navadvipa/market"]}
@@ -102,8 +107,14 @@
   rubric: town
   era_evidence: hagiography
   evidence_note:
-    ru: "ЧБ Ади 12.122–134; сандал, агуру, гирлянды на свадьбе — ЧБ Ади 15.84–100."
-    en: "CB Adi 12.122–134; sandal, aguru and garlands at the wedding — CB Adi 15.84–100."
+    ru: >-
+      ЧБ Ади 12.122–134; сандал, агуру, гирлянды на свадьбе — ЧБ Ади 15.84–100. Мали у Мукундарама (ок. 1590) плетёт
+      гирлянды и игрушечные «цветочные домики» и разносит корзины цветов; гандха-баники идут на рынок с корзинами
+      пряностей и благовоний (Das Gupta 1914, с. 158–159).
+    en: >-
+      CB Adi 12.122–134; sandal, aguru and garlands at the wedding — CB Adi 15.84–100. Mukundaram's mali (c. 1590)
+      makes garlands and toy 'flower houses' and hawks baskets of flowers; gandha-baniks go to market with baskets of
+      spices and scents (Das Gupta 1914, p. 158–159).
   text:
     ru: >-
       Гандхабаники торговали благовониями, ароматическими маслами, сандалом и агуру; малакары растили цветы и плели
@@ -116,7 +127,7 @@
       pay whatever He liked; the florist put a garland on Him for nothing. No festival went without sandal paste and
       garlands: at the wedding every brahmin was given them.
   hagiography: ["ЧБ Ади 12.122–134", "ЧБ Ади 15.84–100"]
-  sources: []
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 158–159"]
   images: []
   game: {model: "лавка с сосудиками масел; корзины цветов (жасмин, бархатцы? — бархатцы новосветские, не ставить!)",
          where: ["navadvipa/market"], notes: "бархатцы (Tagetes) — американское растение; для гирлянд эпохи — жасмин, мальти, лотос"}
@@ -127,8 +138,14 @@
   rubric: town
   era_evidence: hagiography
   evidence_note:
-    ru: "ЧБ Ади 12.135–142 (орехи, пан, камфора); Нимай жуёт бетель на улице — ЧБ Ади 12.244."
-    en: "CB Adi 12.135–142 (nuts, pan, camphor); Nimai chewing betel in the street — CB Adi 12.244."
+    ru: >-
+      ЧБ Ади 12.135–142 (орехи, пан, камфора); Нимай жуёт бетель на улице — ЧБ Ади 12.244. Баруи у Мукундарама (ок.
+      1590, по Das Gupta 1914, с. 158): если кто силой отнимет их товар, они лишь кричат «Дохаи!» — взывают к царю
+      (ср. ЧБ Ади 8.47).
+    en: >-
+      CB Adi 12.135–142 (nuts, pan, camphor); Nimai chewing betel in the street — CB Adi 12.244. Mukundaram's barui
+      (c. 1590, after Das Gupta 1914, p. 158): if anyone seizes their goods, their only resistance is to cry 'Dohai!'
+      — an appeal to the king (cf. CB Adi 8.47).
   text:
     ru: >-
       Баруи выращивали лиану бетеля в тенистых крытых садах, а тамбули продавали листья и пан. Продавец бетеля, приняв
@@ -140,7 +157,7 @@
       and took no payment. Everyone chewed pan: Nimai walked the streets of Navadvipa with betel in His mouth, tilaka
       on His brow and books in His hands.
   hagiography: ["ЧБ Ади 12.135–142", "ЧБ Ади 12.243–245"]
-  sources: []
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 158"]
   images: []
   game: {model: "лоток с листьями бетеля во влажной ткани, орехи, известь в коробочке", where: ["navadvipa/market"]}
 
@@ -217,13 +234,15 @@
       (пальмовый лист или бумага) в Бенгалии ок. 1500 г. — проверить. Бумага в Бенгалии эпохи засвидетельствована: Ма
       Хуань (1433) — белая бумага из коры дерева, «гладкая и блестящая, как оленья кожа»; Мукундарам (ок. 1590) —
       бумажники-*кагаджи* среди городских ремесленников; в Ориссе же, по «Айн-и Акбари», писали стилом на пальмовых
-      листьях (см. mc-bark-paper).
+      листьях (см. mc-bark-paper). Мукундарам (ок. 1590, по Das Gupta 1914, с. 64): «я взял лист и чернила, и Чанди
+      села на моё тростниковое перо».
     en: >-
       Books in Nimai's hands — CB Adi 6.112, 12.2, 12.245; drops of ink (likhana-kali) — CB Adi 6.46, 6.113. The
       writing material (palm leaf or paper) in Bengal c. 1500 — to check. Paper is attested in Bengal for the period:
       Ma Huan (1433) — white paper of tree bark, 'smooth and glossy like deerskin'; Mukundaram (c. 1590) — *kagaji*
       paper-makers among town craftsmen; in Orissa, per the Ain-i Akbari, one wrote with a stylus on palm leaves (see
-      mc-bark-paper).
+      mc-bark-paper). Mukundaram (c. 1590, after Das Gupta 1914, p. 64): 'I took the leaf and the ink, and Chandi sat
+      on my reed pen'.
   text:
     ru: >-
       «Книга» той эпохи — рукопись (пунтхи): стопка длинных узких листов между двумя дощечками, перевязанная шнуром и
@@ -238,7 +257,8 @@
   hagiography: ["ЧБ Ади 6.46", "ЧБ Ади 6.112–113", "ЧБ Ади 12.2", "ЧБ Ади 12.245", "ЧБ Ади 4.53–55"]
   sources: ["Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 440",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 53–54",
-            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 126"]
+            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 126",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 64"]
   images: [{file: "material-culture/img/vikramashila-1119-palm-leaf-manuscript-folio-cma.jpg", license: "CC0 1.0", author: "писец монастыря Викрамашила (Бихар); живопись — Катманду", url: "https://clevelandart.org/art/1938.301.4.a", note: "воскресенье, 14 сентября 1119 г. (239 г. эры Невар).; The Cleveland Museum of Art — 1938.301.4.a (J. H. Wade Fund). Гуммитемпера и тушь на пальмовом листе, 5,4 × 56,2 см."},
            {file: "material-culture/img/odisha-1700s-palm-leaf-chandrabhanu-incised-cma.jpg", license: "CC0 1.0", author: "ориcсский мастер-писец", url: "https://clevelandart.org/art/1979.21", note: "конец XVIII в.; The Cleveland Museum of Art — 1979.21 (Edward L. Whittemore Fund). Уголь на пальмовом листе, 4,8 × 40,2 см."}]
   game: {model: "связка листов 40×8 см между дощечками, шнур; глиняная чернильница, тростниковое перо",

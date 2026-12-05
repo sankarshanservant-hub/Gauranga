@@ -47,10 +47,12 @@
   evidence_note:
     ru: >-
       Мриданга и караталы в житиях — постоянно (ЧБ Ади 8.10, 15.80; киртан — ЧБ Мадхья). Глиняный корпус бенгальского
-      кхола — по позднейшим данным и изображениям; для XVI в. проверить.
+      кхола — по позднейшим данным и изображениям; для XVI в. проверить. У Мукундарама (ок. 1590, по Das Gupta 1914,
+      с. 158) гончары делают глиняные корпуса мриданги — барабан был глиняным.
     en: >-
       Mridanga and karatalas appear constantly in the hagiographies (CB Adi 8.10, 15.80; kirtan — CB Madhya). The clay
-      body of the Bengali khol follows later data and images; to be checked for the 16th c.
+      body of the Bengali khol follows later data and images; to be checked for the 16th c. In Mukundaram (c. 1590,
+      after Das Gupta 1914, p. 158) potters make the clay shells of the mridanga — the drum was of clay.
   text:
     ru: >-
       Мриданга бенгальского киртана (кхол) — длинный барабан с двумя кожаными мембранами разного размера: широкая даёт
@@ -63,7 +65,7 @@
       bronze hand-cymbals on a cord that keep the rhythm. Together with the chanting of the holy names they are the
       sound of the sankirtana Mahaprabhu began in Navadvipa.
   hagiography: ["ЧБ Ади 8.10", "ЧБ Ади 15.80", "ЧБ Ади 15.148–149"]
-  sources: []
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 158"]
   images: [{file: "material-culture/img/khol-shrikhol-player-patua-photo.jpg", license: "CC-BY-SA 3.0", author: "Rajendersinghkain / Wikimedia Commons, CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:Arun_Patua_is_playing_Shrikhol_or_Mrudung.jpg", note: "; Wikimedia Commons."},
            {file: "material-culture/img/khol-clay-drum-photo.jpg", license: "CC-BY-SA 4.0", author: "পাপৰি বৰা / Wikimedia Commons, CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Khol(%E0%A6%96%E0%A7%8B%E0%A6%B2).jpg", note: "; Wikimedia Commons."},
            {file: "material-culture/img/solvyns-1810-kartal-player.jpg", license: "PD (по сроку охраны)", author: "F. Balthazar Solvyns", url: "https://archive.org/details/24.-kartal", note: "1810 (по калькуттским рисункам 1790-х).; Internet Archive, item `24.-kartal` (коллекция opensource_image, пользовательская загрузка скана 2023 г.; оригинал-держатель не указан)."},

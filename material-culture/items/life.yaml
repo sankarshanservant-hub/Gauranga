@@ -647,7 +647,8 @@
       singing Krishna's names — so Nityananda guarded the house that sheltered Him.
   hagiography: ["ЧБ Ади 16.101–128", "ЧЧ Ади 17.190", "ЧБ Антья 3.195–202", "ЧЧ Мадхья 16.229",
                 "ЧБ Антья 5.571–579", "ЧБ Антья 5.664–668", "ЧЧ Мадхья 16.156–161"]
-  sources: ["Hobson-Jobson, 1903, s.v. PYKE, CHOKIDAR"]
+  sources: ["Hobson-Jobson, 1903, s.v. PYKE, CHOKIDAR",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 159"]
   images: []
   game: {model: "пайк: дхоти, повязка на голове, бамбуковая палка-латхи 1,8 м или копьё, круглый щит из кожи ⌀ 45 см",
          where: ["navadvipa/lane", "puri/temple"], notes: "NPC-патруль ночью с факелом"}
@@ -666,8 +667,9 @@
       5.526–600 (особенно 5.537–544, 5.565–570). Разбойники на речном пути в Ориссу — ЧБ Антья 2.135–136; на дорогах
       за Варанаси одинокого бенгальца ловят и заставляют работать — ЧЧ Антья 13.34–35; совет брать спутников «от воров
       и грабителей» — ЧЧ Мадхья 7.16; воры-похитители ребёнка — mc-child-thieves. Отравление путников дурманом
-      *дхатура* — ЧЧ Мадхья 18.164–165, 18.181–182 (подозрение патанов); дурман дхатура у воров Индии — Гарсиа да
-      Орта (1563), по HJ 1903, s.v. DATURA.
+      *дхатура* — ЧЧ Мадхья 18.164–165, 18.181–182 (подозрение патанов); дурман дхатура у воров Индии — Гарсиа да Орта
+      (1563), по HJ 1903, s.v. DATURA. Das Gupta (1914, с. 37) по ЧБ Антья 5.551–571: даже в Навадвипе шайки с
+      главарём, мечами, копьями и топорами сговаривались заранее; соседи знали их, но не смели вмешаться.
     en: >-
       The gang of a brahmin robber in Navadvipa: it stalks Nityananda's ornaments, waits for night; weapons — swords,
       shields, knives, tridents; before the 'job' they worship Chandi with wine and meat; the second time they set out
@@ -675,7 +677,9 @@
       Antya 2.135–136; on the roads beyond Varanasi a lone Bengali is caught and made to work — CC Antya 13.34–35;
       advice to take companions 'because of thieves and robbers' — CC Madhya 7.16; child-snatching thieves —
       mc-child-thieves. Poisoning travellers with *dhatura* — CC Madhya 18.164–165, 18.181–182 (the Pathans'
-      suspicion); dhatura used by Indian thieves — Garcia da Orta (1563), via HJ 1903, s.v. DATURA.
+      suspicion); dhatura used by Indian thieves — Garcia da Orta (1563), via HJ 1903, s.v. DATURA. Das Gupta (1914,
+      p. 37), after CB Antya 5.551–571: even in Navadvipa gangs with a leader, swords, spears and axes planned raids
+      together; neighbours knew them but dared not interfere.
   text:
     ru: >-
       Дороги и даже улицы были небезопасны. В Навадвипе жил брахман по рождению, глава шайки: заметив на Нитьянанде
@@ -693,7 +697,8 @@
       dhatura and robbed; so the Lord is advised not to walk alone, and pilgrims travel in large parties.
   hagiography: ["ЧБ Антья 5.526–600", "ЧБ Антья 2.135–136", "ЧЧ Антья 13.34–35", "ЧЧ Мадхья 7.16",
                 "ЧЧ Мадхья 18.164–182"]
-  sources: ["Hobson-Jobson, 1903, s.v. DATURA (Garcia da Orta, 1563)"]
+  sources: ["Hobson-Jobson, 1903, s.v. DATURA (Garcia da Orta, 1563)",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 37, 49–53"]
   images: []
   game: {model: "разбойники в тёмно-синих дхоти и повязках, мечи-кхарга, круглые щиты, ножи, трезубцы; цветок и
          коробочка дхатуры", where: ["navadvipa/lane"], notes: "сцена «ночной набег» — неудачный; без крови"}
@@ -734,7 +739,7 @@
       hundred armed 'Turks' would come running. But when Mahaprabhu came to with a loud 'Hari!', the Pathans
       themselves fell at His feet, and their young leader Vijali Khan became a great devotee.
   hagiography: ["ЧЧ Мадхья 18.163–212", "ЧБ Антья 5.542–544", "ЧБ Антья 5.569", "ЧЧ Ади 17.13"]
-  sources: []
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 38"]
   images: []
   game: {model: "всадник-патан: тюрбан, длинная рубаха, кривая сабля, круглый щит, конь; рожок-синга",
          where: ["travel/prayaga-road"], notes: "одежда патанов XVI в. — реконструкция, сверить по миниатюрам"}
@@ -1003,7 +1008,9 @@
       примета для всех сословий Бенгалии — Day 1874, p. 8–9 **[поздн.]**. Обереги младенца — mc-protective-mantras,
       mc-tiger-claw, mc-name-nimai. Исследования: дурные знаки в поэзии эпохи — разбитый кувшин у двери в дорогу, удар
       головой о притолоку, щебет ящерицы слева, змея справа, вой шакалов, упавшая киноварь, треснувшая шанкха
-      (Тарафдар 1965); коршун над головой, ворона на сухой ветке; добрая встреча — цветочник (Raychaudhuri 1953).
+      (Тарафдар 1965); коршун над головой, ворона на сухой ветке; добрая встреча — цветочник (Raychaudhuri 1953). У
+      Мукундарама (ок. 1590, по Das Gupta 1914, с. 184–185) — средство, дающее бездетной детей, и приворотный отвар,
+      чтобы привязать мужа и одолеть соперниц.
     en: >-
       Mishra fears his son's beauty will draw the evil eye or harm from evil spirits, and prays to Krishna; 'only
       those places are unclean where You are not remembered: there spirits, witches and demons dwell' — CB Adi
@@ -1015,7 +1022,8 @@
       mc-name-nimai. Studies: ill omens in period poetry — a pot broken at the door on setting out, knocking one's
       head on the lintel, a lizard chirping on the left, a snake on the right, jackals howling, spilt vermilion, a
       cracked conch bangle (Tarafdar 1965); a kite overhead, a crow on a dry branch; a good meeting — a flower-seller
-      (Raychaudhuri 1953).
+      (Raychaudhuri 1953). Mukundaram (c. 1590, after Das Gupta 1914, p. 184–185) mentions a medicine to give a
+      childless woman children and a love-decoction to bind a husband and defeat rival wives.
   text:
     ru: >-
       Мир бенгальской деревни полон невидимых обитателей: бхуты и преты бродят у воды и на пустырях, ведьма-даини может
@@ -1036,7 +1044,8 @@
                 "Карнапура, сарга 3, ст. 52"]
   sources: ["Lal Behari Day, Bengal Peasant Life, 1874/1916, p. 8–9",
             "Tarafdar, Husain Shahi Bengal (1965), с. 333",
-            "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 216–217"]
+            "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 216–217",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 184–185"]
   images: []
   game: {model: "ящерица-геккон на стропилах (звук «тик-тик-тик»); тёмный пустырь у воды", where: ["mishra-house/courtyard"],
          notes: "без хоррора; страх снимается именем Хари"}
@@ -1087,7 +1096,8 @@
       Rukmini and at last the Lord Himself in the guise of Lakshmi, so that the mothers and wives of the Vaishnavas who
       had come to watch did not recognise Him and wept with love.
   hagiography: ["ЧБ Мадхья 18.6–101", "ЧЧ Ади 10.13", "ЧЧ Ади 17.241", "ЧЧ Ади 11.17"]
-  sources: ["Tarafdar, Husain Shahi Bengal (1965), с. 332"]
+  sources: ["Tarafdar, Husain Shahi Bengal (1965), с. 332",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 187"]
   images: []
   game: {model: "навес-шамиана над двором, факел, костюмы: накладная борода, тюрбан стража, шёлковые сари",
          where: ["chandrashekhara-house/courtyard"], notes: "сцена-спектакль; см. mc-pretend-lila-games"}
@@ -1241,7 +1251,9 @@
       Гробницы пиров в Бенгалии XVI в. — по житиям не засвидетельствованы (todo). Эпоха: Мукундарам (ок. 1590) — на
       рынке раздают *ширни* (сладкое подношение пиру); Ибн Баттута (1346) — к шейху Джалал ад-Дину приходили с дарами
       и мусульмане, и индусы; султан велел перевозить факиров даром. Исследования: вечером у гробниц пиров зажигали
-      светильники и приносили сладости (Тарафдар 1965); пир-факиры носили чёрное (Karim 1959).
+      светильники и приносили сладости (Тарафдар 1965); пир-факиры носили чёрное (Karim 1959). Мукундарам (ок. 1590,
+      по Das Gupta 1914, с. 90–92): на рынке раздают пир-ширни, бьют в барабан и поднимают флаг; бродячие каландары;
+      Das Gupta (с. 164) называет культ Сатья-пира знамением эпохи.
     en: >-
       Sanatana flatters the jailer: 'you are a *jinda-pir*, a living saint, learned in the Quran' — CC Madhya 20.5;
       among the Pathan horsemen is a man in black whom 'ordinary people called a saint', learned in the Quran, who
@@ -1251,7 +1263,9 @@
       FAKEER. Tombs of pirs in 16th-c. Bengal are not attested in the hagiographies (todo). Period: Mukundaram (c.
       1590) — *shirni* (a sweet offering to a pir) handed out at market; Ibn Battuta (1346) — both Muslims and Hindus
       brought gifts to Shaikh Jalal al-Din; the sultan had fakirs ferried free. Studies: in the evening lamps were lit
-      and sweets brought to the pirs' tombs (Tarafdar 1965); pir-fakirs wore black (Karim 1959).
+      and sweets brought to the pirs' tombs (Tarafdar 1965); pir-fakirs wore black (Karim 1959). Mukundaram (c. 1590,
+      after Das Gupta 1914, p. 90–92): pir-shirni is handed out in the market with drumming and a raised flag;
+      wandering kalandars; Das Gupta (p. 164) calls the cult of Satya Pir a sign of the age.
   text:
     ru: >-
       У мусульман Бенгалии были свои святые: пир — наставник и чудотворец, к чьей гробнице после смерти ходят с
@@ -1273,7 +1287,8 @@
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 53–54",
             "Ибн Баттута (1346), в: Yule–Cordier, Cathay and the Way Thither IV (1916), с. 87–88, 91",
             "Tarafdar, Husain Shahi Bengal (1965), с. 316",
-            "Karim, Social History of the Muslims in Bengal (1959), с. 193"]
+            "Karim, Social History of the Muslims in Bengal (1959), с. 193",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 90–92, 164"]
   images: []
   game: {model: "дервиш: чёрная или латаная накидка, чётки-тасбих, посох; небольшая гробница-даргах с покрывалом",
          where: ["travel/prayaga-road"], notes: "почтительно; см. mc-muslims-in-the-lilas, mc-muslim-dress"}

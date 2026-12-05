@@ -316,7 +316,8 @@
             "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 115",
             "Linschoten (1596), Hakluyt Society 1885, т. I, с. 93",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 120–121",
-            "Pires, Suma Oriental (ed. Cortesão 1944), p. 91"]
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 91",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 113, 141"]
   images: []
   game: {model: "гирлянда, плывущая по воде; глиняный кувшин с водой Ганги в доме", where: ["ganga-ghat"]}
 
@@ -472,7 +473,8 @@
       servant, but do not worship her for worldly gain: to ask her for wealth is to miss Krishna Himself.
   hagiography: ["ЧБ Ади 2.64", "ЧБ Антья 4.413", "ЧБ Ади 12.187", "ЧБ Мадхья 13.165–171", "ЧБ Антья 5.538–568",
                 "ЧБ Ади 10.40", "ЧБ Ади 12.91", "ЧБ Ади 15.7", "ЧБ Мадхья 1.126"]
-  sources: ["Ward 1863, p. 87 (Чанди почитают перед металлической чашей с водой Ганги; обеты женщин о выздоровлении детей; поэма Кавиканканы «Чанди»)"]
+  sources: ["Ward 1863, p. 87 (Чанди почитают перед металлической чашей с водой Ганги; обеты женщин о выздоровлении детей; поэма Кавиканканы «Чанди»)",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 60–64"]
   images: []
   game: {model: "Чанди-мандапа: открытый навес на столбах с глиняным помостом во дворе богатого дома",
          where: ["navadvipa/mukunda-sanjaya-house"], notes: "школа Нимая проходит в Чанди-мандапе"}
@@ -599,7 +601,8 @@
       Мукундарам (ок. 1590) — мусульманский квартал города: пятикратная молитва на красной циновке, чётки, Коран,
       ширни пирам, кази разбирает тяжбы, ремёсла (ткачи, возчики, бумажники). Eaton (1993): у Мукундарама — 15
       мусульманских ремесленных групп (ткачи, возчики, пирожники, рыботорговцы, бумажники, портные, красильщики и
-      др.).
+      др.). Мукундарам (ок. 1590, по Das Gupta 1914, с. 90–93): мусульмане живут своим кварталом на западе города,
+      молятся пять раз на красной циновке, мулла за забой курицы берёт 10 ганд каури, при мечети — мактаб.
     en: >-
       The trial of Haridasa and the beating in 22 markets — CB Adi 16.96–117; Shrivasa's Muslim tailor — CC Adi
       17.231; an official at Saptagram — CC Antya 6.17–34; a Muslim ruler at the Orissa border — CC Madhya 16.158–200;
@@ -608,7 +611,9 @@
       Mukundaram (c. 1590) — the Muslim quarter of a town: prayer five times on a red mat, rosaries, the Quran,
       *shirni* for the pirs, the qazi judging suits, crafts (weavers, carters, paper-makers). Eaton (1993): Mukundaram
       lists 15 Muslim craft groups (weavers, carters, cake-sellers, fishmongers, paper-makers, tailors, dyers and
-      others).
+      others). Mukundaram (c. 1590, after Das Gupta 1914, p. 90–93): Muslims live in their own quarter at the west end
+      of town, pray five times on a red mat, the mulla takes 10 gandas of cowries for killing a fowl, and there is a
+      maktab school.
   text:
     ru: >-
       Бенгалией правил мусульманский султан Гауды, и мусульмане — судьи, сборщики налогов, воины, ремесленники — были
@@ -628,7 +633,8 @@
   hagiography: ["ЧБ Ади 16.96–117", "ЧЧ Ади 17.231", "ЧЧ Антья 6.17–34", "ЧЧ Мадхья 16.158–200", "ЧЧ Мадхья 18.24–47"]
   sources: ["Barbosa (ок. 1516), пер. Stanley 1866, с. 181",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 53–54",
-            "Eaton, The Rise of Islam and the Bengal Frontier (1993), гл. 4"]
+            "Eaton, The Rise of Islam and the Bengal Frontier (1993), гл. 4",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 31, 90–93"]
   images: []
   game: {model: "персонажи: кази в тюрбане и длинной одежде, сборщик налогов, портной", where: ["navadvipa/lane"],
          notes: "без карикатуры; одежда мусульман эпохи — у исполнителя dress"}
@@ -1025,7 +1031,8 @@
       Ганги, ставят ему маленькую соломенную хижину и каждый день омывают речной водой; многие там умирают; тело
       сжигают на костре из сучьев и опускают в реку — он видел это каждую ночь два месяца; Фитч (1586, Бенарас) —
       умирающего, если не полегчало, несут к реке. Raychaudhuri (1953) приводит свидетельство Федеричи как
-      общебенгальский обычай кон. XVI в.
+      общебенгальский обычай кон. XVI в. Мукундарам (ок. 1590, по Das Gupta 1914, с. 157): брахманы-аградани берут
+      корову, которую умирающий отдаёт ради переправы через Вайтарани, и дар кунжута с золотом.
     en: >-
       The hagiographies describe Jagannatha Mishra's passing briefly, without ritual detail (CB Adi 8.109–121; cf. CB
       Adi 1.105); Anupama "left the world on the bank of the Ganga" — CC Antya 1.37. The order of rites follows Ward
@@ -1033,7 +1040,9 @@
       inland is carried to the Ganga bank, given a little straw hut and washed daily with river water; many die there;
       the body is burnt on a pyre of brushwood and committed to the river — he saw it every night for two months;
       Fitch (1586, Benares) — the dying man, if no better, is carried to the river. Raychaudhuri (1953) cites
-      Federici's account as a general Bengal custom of the late 16th c.
+      Federici's account as a general Bengal custom of the late 16th c. Mukundaram (c. 1590, after Das Gupta 1914, p.
+      157): Agradani brahmins take the cow a dying man gives for crossing the Vaitarani, and the gift of sesame with
+      gold.
   text:
     ru: >-
       Умирать хотели у Ганги: тяжелобольного переносили на берег, а в последний миг погружали по пояс в воду и
@@ -1057,7 +1066,8 @@
   sources: ["Ward 1863, p. 260–261 (умирающего погружают по пояс в реку; омовение и умащение тела; рис и головня; костёр с гхи; прах в реку; касание огня и горькие листья)",
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 411–412",
             "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 106–107",
-            "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 216–217"]
+            "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 216–217",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 106, 157"]
   images: []
   game: {model: "место сожжения на берегу (шмашана): поленница, глиняный горшок для воды, факел",
          where: ["ganga-ghat"], notes: "показывать сдержанно; эпизод — уход Джаганнатхи Мишры"}

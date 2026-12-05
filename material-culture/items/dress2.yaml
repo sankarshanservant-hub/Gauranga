@@ -162,7 +162,8 @@
             "Varthema (ок. 1505), пер. Jones–Badger 1863, с. 212, 214",
             "Linschoten (1596), Hakluyt Society 1885, т. I, с. 95",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 123",
-            "Pires, Suma Oriental (ed. Cortesão 1944), p. 92, 111–114, 179–181, 207"]
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 92, 111–114, 179–181, 207",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 114–115, 145"]
   images: []
   game: {model: "полупрозрачное белое полотно, сквозь которое видна ладонь; в лавке — свёрнутые отрезы 20 локтей",
          where: ["navadvipa/market"]}
@@ -177,13 +178,17 @@
       Ади ч. 2.123), шёлковое дхоти в подарок (Лочан Ади ч. 6.500), шёлковые верёвки Ратха-ятры. Сорта и места —
       Mukharji 1888, с. 332 (XIX в.); Малда 1577 г. — по Бёрдвуду (там же). Ма Хуань (1433): в Бенгалии ткут шёлковые
       вышитые платки и парчовую тафту; Федеричи (1569) из Ориссы — «ткань из трав», род шёлка, что растёт в лесах без
-      труда человека (вероятно, тасар; см. mc-grass-cloth).
+      труда человека (вероятно, тасар; см. mc-grass-cloth). Мукундарам (ок. 1590, по Das Gupta 1914, с. 159):
+      шелкомотальщикам давали землю без подати, а правитель радовался первому красному пат-сари, сотканному в его
+      городе.
     en: >-
       Silk in the hagiographies: silk saris at the wedding (Lochana, Adi pt. 10.84, pt. 14.135–148), a silk bedspread
       (Lochana Adi pt. 2.123), a silk dhoti as a gift (Lochana Adi pt. 6.500), the silk ropes of Ratha-yatra. Kinds
       and places — Mukharji 1888, p. 332 (19th c.); Malda 1577 — after Birdwood (ibid.). Ma Huan (1433): Bengal weaves
       embroidered silk kerchiefs and brocaded taffeta; Federici (1569) from Orissa — 'cloth of herbs', a kind of silk
-      growing in the woods without human labour (probably tasar; see mc-grass-cloth).
+      growing in the woods without human labour (probably tasar; see mc-grass-cloth). Mukundaram (c. 1590, after Das
+      Gupta 1914, p. 159): silk-reelers were given rent-free land, and the ruler rejoiced at the first red pat-sari
+      woven in his town.
   text:
     ru: >-
       Шёлк в Бенгалии был трёх главных родов. *Пат* — шёлк тутового шелкопряда из долины Ганга (Малда, Муршидабад,
@@ -202,7 +207,8 @@
   sources: ["Mukharji 1888, с. 332",
             "Taylor 1840, с. 176 (вышивка мунгой и тасаром)",
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 440",
-            "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409–410"]
+            "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409–410",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 103, 159"]
   images: []
   game: {model: "три мотка: белый блестящий (пат), золотисто-бурый (тасар), жёлтый (мунга); сари гарад — белое с красной каймой",
          where: ["navadvipa/market"]}
@@ -621,7 +627,9 @@
       овечьей кожи с золотой нитью. Исследования: знатные мусульмане Гауды (по Барбозе) — длинные тонкие белые одежды
       до щиколоток, пояса, шёлковые шарфы, перстни, тюрбаны, кинжал; простые горожане — короткие белые рубахи до
       середины бедра, маленький тюрбан в 3–4 витка, золочёные сандалии; портные — по преимуществу мусульмане (Тарафдар
-      1965); простой народ в грязи дождей обуви и изара не носил (Karim 1959).
+      1965); простой народ в грязи дождей обуви и изара не носил (Karim 1959). Мукундарам (ок. 1590, по Das Gupta
+      1914, с. 91–92): шапка о десяти гранях, туго завязанный иджар, бритая голова и борода до груди; с непокрытой
+      головой не ходят.
     en: >-
       Period: Barbosa (c. 1514–1518), tr. Stanley 1866, p. 180 — Bengal's Muslim nobles and common people (in detail).
       Hagiographies: at the sultan's court — the physician Mukunda and a servant with a peacock fan behind the sultan
@@ -632,7 +640,8 @@
       with gold thread. Studies: Gauda's Muslim nobles (after Barbosa) — long fine white robes to the ankle, girdles,
       silk scarves, rings, turbans, a dagger; ordinary townsmen — short white shirts to mid-thigh, a small turban of
       3–4 turns, gilded sandals; tailors mostly Muslims (Tarafdar 1965); common folk in the rainy mud wore neither
-      shoes nor izar (Karim 1959).
+      shoes nor izar (Karim 1959). Mukundaram (c. 1590, after Das Gupta 1914, p. 91–92): a ten-sided cap, a tightly
+      tied ijar, shaven head and a beard to the chest; never bareheaded.
   text:
     ru: >-
       Мусульмане, в отличие от индусов, носили шитую одежду. Знатный мусульманин Бенгалии в дни Махапрабху ходил в
@@ -651,7 +660,8 @@
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 437",
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 442–443",
             "Tarafdar, Husain Shahi Bengal (1965), с. 313, 316",
-            "Karim, Social History of the Muslims in Bengal (1959), с. 192–193"]
+            "Karim, Social History of the Muslims in Bengal (1959), с. 192–193",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 91–92, 116"]
   images: []
   game: {model: "кази: белая длинная рубаха-джама до щиколоток, шёлковый кушак, кинжал, белая шапочка/малая чалма, кожаные туфли; слуга с павлиньим опахалом",
          where: ["navadvipa/kazi-house", "gauda/court"]}
@@ -755,7 +765,10 @@
       руках, на ногах — кольца из серебра, меди и слоновой кости. Исследования: убор женщины в поэзии эпохи — кольцо,
       ожерелье, украшение в нос, золотые браслеты, шанкха, кольца на пальцы ног *пашули*, сурьма, алта, киноварь,
       мускус с сандалом, узел и коса с цветами (Тарафдар 1965; Raychaudhuri 1953; Das Gupta 1935 — названия украшений
-      по падам и мангала-кавьям XV–XVIII вв., вперемешку).
+      по падам и мангала-кавьям XV–XVIII вв., вперемешку). Мукундарам (ок. 1590, по Das Gupta 1914, с. 184):
+      серебряная бала, золотой канкан с шишечками, ожерелье в 5 или 7 нитей, серьги, кольца на все десять пальцев,
+      звенящие серебряные ножные браслеты; Das Gupta отмечает, что список ЧБ Антья 5.334–353 «читается как опись» тех
+      же вещей.
     en: >-
       Lochana, Adi-khanda pt. 10.84–86 (silk saris, kajal, necklaces, bangles, belts with bells, sindur with a dot of
       sandal, betel in hand) and pt. 14.135–148 (bodices of fine cloth, the *kanada* knot, pearls set in gold, scarlet
@@ -765,7 +778,10 @@
       silver hoops on neck and arms, rings of silver, copper and ivory on the legs. Studies: a woman's adornment in
       the poetry of the period — ring, necklace, nose ornament, gold bangles, conch bangle, *pashuli* toe rings, kohl,
       alta, vermilion, musk with sandal, a knot and braid with flowers (Tarafdar 1965; Raychaudhuri 1953; Das Gupta
-      1935 — ornament names from padas and mangal-kavyas of the 15th–18th c., mixed).
+      1935 — ornament names from padas and mangal-kavyas of the 15th–18th c., mixed). Mukundaram (c. 1590, after Das
+      Gupta 1914, p. 184): a silver bala, a gold kankan with knobs, a necklace of 5 or 7 strings, earrings, rings for
+      all ten fingers, tinkling silver anklets; Das Gupta notes that the list in CB Antya 5.334–353 'reads like an
+      inventory' of the same things.
   text:
     ru: >-
       Когда по Надии разнеслась весть о свадьбе Вишвамбхары, горожанки спешно наряжались: шёлковые сари и лифы из
@@ -786,7 +802,8 @@
             "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 118",
             "Tarafdar, Husain Shahi Bengal (1965), с. 327",
             "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 221",
-            "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 41–56"]
+            "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 41–56",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 184"]
   images: []
   game: {model: "горожанка: шёлковое сари, лиф-канчули, узел на затылке с жемчужной нитью и алыми кистями, цветок чампаки за ухом, каджал",
          where: ["navadvipa/lane"]}
@@ -837,14 +854,16 @@
       233). Описание кхарам с колышком — Solvyns 1804, pl. XLIV; деревянная обувь в деревне, кожаная лишь в городе —
       Taylor 1840, с. 265; кожаная расшитая обувь мусульман — Barbosa, Stanley 1866, с. 180 (эпоха). Эпоха: Ма Хуань
       (1433) и Фэй Синь (1436) — у горожан (прежде всего мусульман) кожаные туфли, низкие, из овечьей кожи с золотой
-      нитью, у щёголей — с узором.
+      нитью, у щёголей — с узором. У Мукундарама (ок. 1590, по Das Gupta 1914, с. 183) низшие касты на окраине делают
+      моджа и панаи (чулки и башмаки).
     en: >-
       Hagiographies: the baby's bare feet (Lochana Adi pt. 2.136–148; Murari 1.6.34–35; Karnapura 2.88); "sandals"
       only as Ananta's service (CC Adi 5.123; CB Adi 1.46); Mahaprabhu's sandals at Baranagar — later tradition (Sen
       1922, p. 233). The pegged kharam — Solvyns 1804, pl. XLIV; wooden footwear in the village, leather only in town
       — Taylor 1840, p. 265; embroidered leather shoes of Muslims — Barbosa, Stanley 1866, p. 180 (period). Period: Ma
       Huan (1433) and Fei Xin (1436) — townsmen (chiefly Muslims) wear low leather shoes of sheepskin worked with gold
-      thread, the dandies' patterned.
+      thread, the dandies' patterned. In Mukundaram (c. 1590, after Das Gupta 1914, p. 183) low castes on the
+      outskirts make moja and panai (stockings and shoes).
   text:
     ru: >-
       Большинство людей ходили босиком, а женщины из приличных семей обуви почти не носили. Брахманы и почтенные
@@ -865,7 +884,8 @@
             "Sen 1922, с. 233",
             "Bose 1881, с. 59–62 (кхарам в дар жениху)",
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 437",
-            "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 442"]
+            "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 442",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 116, 183"]
   images: []
   game: {model: "кхарам: деревянная подошва по форме стопы ≈26×9 см, толщина 2–3 см, колышок-грибок ≈4 см; пара у порога",
          where: ["mishra-house/courtyard", "mishra-house/thakur-ghar"]}

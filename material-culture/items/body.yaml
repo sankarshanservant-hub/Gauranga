@@ -71,7 +71,10 @@
       People warmed themselves at the hearth and at a little straw fire in the yard, and came out into the morning sun;
       a woollen blanket from the hills was a costly rarity. Dawn bathing in the Ganga went on even in winter.
   hagiography: ["ЧЧ Мадхья 20.44", "ЧЧ Антья 19.72", "ЧБ Антья 5.611–615"]
-  sources: ["Sen 1911, с. 59, ~302", "Taylor 1840, с. 333–334", "Martin 1838, т. III, с. 103 (стёганое покрывало, двойная простыня *dohar*)"]
+  sources: ["Sen 1911, с. 59, ~302",
+            "Taylor 1840, с. 333–334",
+            "Martin 1838, т. III, с. 103 (стёганое покрывало, двойная простыня *dohar*)",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 135"]
   images: []
   game: {model: "зимнее утро: туман над Гангой, люди в накидках на голове, костерок из соломы во дворе; у очага греют руки",
          where: ["mishra-house/courtyard", "ganga-ghat"]}
@@ -237,7 +240,8 @@
       Акбари» — мужчины Ориссы натираются сандаловым маслом; «Рияз ас-салатин» (1788) — бенгальцы ежедневно натираются
       горчичным маслом и купаются в прудах и реках (поздн.). Исследования: знатные женщины перед омовением натирались
       маслом «нараяна», голову мыли амалаки; воду для омовения приносили — роскошь, обычно купались в реке или пруду
-      (Raychaudhuri 1953).
+      (Raychaudhuri 1953). Мукундарам (ок. 1590, по Das Gupta 1914, с. 63), описывая бегство и нужду, первым называет
+      «омовение без масла».
     en: >-
       CB Adi 6.114 ("Mother, give Me fragrant oil — I am going to bathe"), 6.131 (dry hair — had not bathed),
       12.126–127 (oil from the perfumer: fragrance "after the bath"); Lochana Adi pt. 3.305 (the mother anoints the
@@ -246,7 +250,8 @@
       [19th c.]. Period: Ain-i Akbari — the men of Orissa rub themselves with sandal oil; Riyaz-us-Salatin (1788) —
       Bengalis daily rub on mustard oil and bathe in tanks and rivers (late). Studies: noblewomen rubbed on 'narayana'
       oil before bathing and washed their hair with amalaki; water fetched for bathing was a luxury, people usually
-      bathed in river or tank (Raychaudhuri 1953).
+      bathed in river or tank (Raychaudhuri 1953). Mukundaram (c. 1590, after Das Gupta 1914, p. 63), describing
+      flight and want, names first 'a bath without oil'.
   text:
     ru: >-
       Перед купанием тело натирали маслом — чаще всего горчичным, а волосы смазывали отдельно, у богатых душистым маслом
@@ -263,7 +268,8 @@
   sources: ["Bose 1881, с. 16 (сноска)",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 126",
             "Riyaz-us-Salatin (1788), пер. Abdus Salam 1902, с. 22 (⚠ XVIII в.)",
-            "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 221"]
+            "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 221",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 63"]
   images: []
   game: {model: "глиняная/латунная плошка с горчичным маслом у двери; человек натирает плечи перед спуском к гхату",
          where: ["mishra-house/courtyard", "ganga-ghat"]}
@@ -359,6 +365,7 @@
       Лочан, Шеша ч. 3.101). Отбеливание: мыльная вода, кипячение в глиняном котле, битьё о доску, сушка на траве, сок
       лайма — Taylor 1840, с. 178; прачка в свадебной смете — с. 260; лишить прачки — кастовое наказание (Bose 1881,
       с. 169). Эпоха: «Айн-и Акбари» — в Атьяра-Сундаре есть водоём, придающий особую белизну стираемым в нём тканям.
+      У Мукундарама (ок. 1590, по Das Gupta 1914, с. 159) прачки сушат бельё на верёвках, натянутых между шестами.
     en: >-
       Hagiographies: the Lord wrings out a devotee's wet cloth and hangs someone's dhoti to dry (CB Madhya 2.44);
       changing from wet cloth into dry (CB Madhya 17.55, CC Antya 18.73); Govinda brings freshly washed clothes
@@ -366,7 +373,8 @@
       Mathura (Murari 4.4.12, Lochana, Shesha pt. 3.101). Bleaching: soapy water, boiling in an earthen pot, beating
       on a board, drying on grass, lime juice — Taylor 1840, p. 178; the washerman in a wedding budget — p. 260;
       deprivation of the washerman as caste punishment (Bose 1881, p. 169). Period: Ain-i Akbari — at Atyara-Sundar
-      there is a tank that gives special whiteness to cloth washed in it.
+      there is a tank that gives special whiteness to cloth washed in it. In Mukundaram (c. 1590, after Das Gupta
+      1914, p. 159) washermen dry clothes on ropes strung between poles.
   text:
     ru: >-
       Дхоти и сари носили несшитыми, и после каждого омовения их меняли: мокрую ткань выжимали и сушили на верёвке или
@@ -384,7 +392,8 @@
   hagiography: ["ЧБ Мадхья 2.44", "ЧБ Мадхья 17.55", "ЧЧ Антья 18.73", "Карнапура, сарга 17, ст. 50", "ЧЧ Мадхья 24.328"]
   sources: ["Taylor 1840, с. 178, 260",
             "Bose 1881, с. 169",
-            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 123"]
+            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 123",
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 159"]
   images: []
   game: {model: "прачка у воды бьёт мокрым полотном о плоский камень; глиняный котёл на очаге; дхоти, развешанные на бамбуковой жерди",
          where: ["ganga-ghat"]}
