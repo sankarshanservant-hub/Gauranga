@@ -1,0 +1,203 @@
+# Терракотовые сцены и смежные искусства Бенгалии (исполнитель michell). Формат — material-culture/README.md.
+# Источник: Michell (ed.), Brick Temples of Bengal (1983) — под охраной, только факты своими словами со страницей;
+# изображения в репозиторий не кладутся. Выписки — research/michell-facts.md, каталог образцов — research/michell-visual.md.
+
+- id: mc-terracotta-secular-friezes
+  title: {ru: "Терракотовые сцены на цоколе: шествия, охота, лодки", en: "Terracotta scenes on the temple base: processions, hunts, boats"}
+  rubric: rites
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Michell (1983): светские фризы — шествия знати, охота, лодки — идут по цоколю храма; если цоколь в два ряда
+      (XVII–XVIII вв.), нижний ряд всегда отдан им (p. 151). На Шьяма-рае в Бишнупуре (1643) знатные едут в хаудах на
+      слонах, женщин несут в паланкинах; в Бансберии (1679), Дигнагаре (1669), Гуптипаре — паланкины с горбатой
+      жердью, колесницы, всадники, собаки, акробаты, музыканты (p. 151–152); охота с копьями, луками, собаками — уже
+      на цоколях XVI–XVII вв. (p. 152–153); длинные лодки с носом-макарой и каютами (p. 154). Сюжетных фризов эпохи
+      Махапрабху не сохранилось: самый ранний датированный храм с фигурками — Байдьяпур, 1598, где их ещё очень мало
+      (p. 89–91). Европейцы с ружьями, кальяны, галеры — XVII–XIX вв.
+    en: >-
+      Michell (1983): secular friezes — processions of nobles, hunts, boats — run along the temple base; where the
+      base has two rows (17th–18th c.), the lower row is always given to them (p. 151). On the Shyama Raya at Bishnupur
+      (1643) nobles ride in howdahs on elephants and women are carried in palanquins; at Bansberia (1679), Dignagar
+      (1669) and Guptipara there are palanquins with humped poles, chariots, riders, dogs, acrobats and musicians
+      (p. 151–152); hunts with spears, bows and dogs already appear on 16th–17th-c. bases (p. 152–153); long boats
+      with makara prows and cabins (p. 154). No narrative friezes survive from Mahaprabhu's time: the earliest dated
+      temple with figures, Baidyapur (1598), still has very few (p. 89–91). Europeans with guns, hookahs and galleys
+      are 17th–19th c.
+  text:
+    ru: >-
+      Обходя кирпичный храм, человек видел у самых своих ног целую улицу из обожжённой глины. Вот плывёт длинная лодка
+      с носом в виде морского чудища макары, гребцы налегают на вёсла, а знатный сидит под навесом. Вот несут паланкин:
+      жердь выгнута горбом над седоком, а он полулежит на подушке. Дальше — слоны в попонах, всадники с копьями гонят
+      тигра, бьют в барабаны музыканты, кувыркаются акробаты. Над этой «мирской» лентой, выше, — рассказ о Раме и
+      Кришне: жизнь и служение Господу шли на стене храма рядом.
+    en: >-
+      Walking round a brick temple, a person saw a whole street of fired clay right at his feet. Here a long boat sails
+      with its prow shaped like the sea-monster makara; rowers strain at the oars while a nobleman sits under an awning.
+      Here a palanquin is carried: the pole arches in a hump over the rider, who reclines on a cushion. Further on —
+      elephants in caparisons, riders with spears chasing a tiger, drummers, tumbling acrobats. Above this 'worldly'
+      band runs the story of Rama and Krishna: daily life and service to the Lord stood side by side on the temple
+      wall.
+  hagiography: []
+  sources: ["Michell (ed.), Brick Temples of Bengal (1983), p. 89–91, 151–154; fig. 360, 404, 505, 615, 617, 619"]
+  images: []
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 404 (таблицы после p. 184; PDF 275)", "shows": "Бишнупур, Кешта-рай, 1655: три яруса цокольного фриза — шествие, лодки с носом-макарой и гребцами, охота", "use": "композиция и ритм фриза; ⚠ стрелки с ружьями — XVII в."},
+                {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 505 (PDF 298)", "shows": "Гуптипара, Рама-чандра, XVII в.: паланкин с горбатой жердью, носильщики в коротких кафтанах и тюрбанах, всадник", "use": "сцена шествия знати"},
+                {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 323 (PDF 256)", "shows": "Байдьяпур, 1598: почти голый кирпич, тонкие тяги, розетки-лотосы, редкие узкие фризы", "use": "как выглядел храм ближе всего к эпохе — без сюжетных панелей"}]
+  game: {model: "фриз из плит ≈20×20 см в 1–3 ряда по цоколю (высота ряда 20–25 см), кирпично-красный рельеф 1–3 см; для 1500 г. — только лотосы и лоза, сюжетный фриз — как образец XVII в. с пометкой",
+         where: ["navadvipa/lane"], notes: "в сценах эпохи сюжетных терракот не ставить; можно в разделе «как было потом»"}
+
+- id: mc-shadbhuja-terracotta
+  title: {ru: "Шадбхуджа на терракоте: Махапрабху в храмовом искусстве", en: "Shadbhuja in terracotta: Mahaprabhu in temple art"}
+  rubric: rites
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Michell (1983, p. 138): шестирукий образ — лук и стрелы, чаша для подаяния и посох, флейта — встречается на задней
+      стене святилища Шьяма-рая в Бишнупуре (1643) и над арками храмов в Баданганже, Бхаттамати (нач. XIX в., fig. 391)
+      и Хадал-Нараянпуре (XIX в., fig. 517), иногда с танцорами и музыкантами; автор называет его «Sharabhuja» и
+      толкует как соединение Рамы, Чайтаньи-странника и Кришны с флейтой. Шестирукий облик Господа засвидетельствован в житиях (ЧБ Антья 3 —
+      Сарвабхауме; ЧЧ Ади 17.13 — Нитьянанде, но с раковиной, диском, булавой, лотосом, луком и флейтой); набор
+      «лук — флейта — данда с камандалу» — поздняя устойчивая иконография. На крышках рукописей XVI–XVIII вв., в т. ч. «Чайтанья-чаритамриты», изображали «Кришну или
+      Чайтанью с танцорами и музыкантами» (p. 180). Изображений эпохи нет; самое раннее упоминание — 1643 г.
+    en: >-
+      Michell (1983, p. 138): a six-armed figure — bow and arrows, begging bowl and staff, flute — appears on the rear
+      sanctum wall of the Shyama Raya at Bishnupur (1643) and above the arches of temples at Badanganj, Bhattamati
+      (early 19th c., fig. 391) and Hadal-Narayanpur (19th c., fig. 517), sometimes with dancers and musicians; the
+      author calls it 'Sharabhuja' and reads it as Rama, Chaitanya the wandering ascetic and the flute-playing Krishna
+      combined. The six-armed form is attested in the hagiographies (CB Antya 3 — to
+      Sarvabhauma; CC Adi 17.13 — to Nityananda, but with conch, disc, club, lotus, bow and flute); the set 'bow —
+      flute — staff and water-pot' is the later standard iconography. Manuscript covers of the
+      16th–18th c., including of the Chaitanya-charitamrita, showed 'Krishna or Chaitanya with dancers and musicians'
+      (p. 180). No images from the period itself; the earliest mention is 1643.
+  text:
+    ru: >-
+      Спустя век с небольшим после ухода Махапрабху бенгальские мастера стали лепить Его на храмах в образе Шадбхуджи —
+      с шестью руками. На терракоте две руки держат лук Рамы, две — флейту Кришны, а две — посох и сосуд санньяси,
+      каким Его знала Бенгалия. Он танцует, перекрестив ноги, а рядом пляшут спутники: один звенит караталами, другой бьёт в длинный
+      кхол, подвешенный поперёк живота, третьи стоят, сложив ладони. Так храмовая стена хранила память о киртане, который
+      когда-то шёл по улицам Навадвипы.
+    en: >-
+      A little over a century after Mahaprabhu's departure, Bengal's craftsmen began to model Him on temples as
+      Shadbhuja, with six arms. In terracotta two hands hold Rama's bow, two Krishna's flute, and two the staff and
+      water-pot of the sannyasi Bengal had known. He dances with crossed legs while His companions dance beside Him: one rings
+      kartals, another beats a long khol slung across his waist, others stand with joined palms. So the temple wall
+      kept the memory of the kirtan that once moved through the streets of Navadvipa.
+  hagiography: ["ЧБ Антья 3.100–108 (шестирукий облик — Сарвабхауме)", "ЧЧ Ади 17.12–13 (Нитьянанде)", "Лочан Мадхья-кханда, часть 22, 243"]
+  sources: ["Michell (ed.), Brick Temples of Bengal (1983), p. 138, 180; fig. 391, 517"]
+  images: []
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 517 (PDF 301)", "shows": "Хадал-Нараянпур, Радха-Дамодара (Межа-тараф), XIX в.: шестирукий с поднятым луком, за ним пляшущие — с караталами, с кувшином, барабанщик с кхолом поперёк живота", "use": "поза киртана: согнутые колени, поднятые руки; как держат кхол и караталы"},
+                {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 391 (PDF 272)", "shows": "Бхаттамати, Ратнешвара, нач. XIX в.: шестирукий танцует (нога перекрещена), камандалу и данда в нижних руках; по сторонам спутники со сложенными ладонями", "use": "иконография Шадбхуджи, поза, ожерелья, поясная одежда до икр"}]
+  game: {model: "рельеф-панель ≈60×40 см (терракота XIX в.) для раздела «как помнили потом»; иконография терракот: шесть рук — лук и стрела, флейта, данда и камандалу",
+         where: ["puri/sarvabhauma-house"], notes: "облик — из житий; терракоты — поздние (1643 — упоминание, фото — XIX в.)"}
+  todo: "найти фото панели Шьяма-рая 1643 г. (в книге не воспроизведена); с какого времени устойчив набор «лук — флейта — данда/камандалу»"
+
+- id: mc-manuscript-covers
+  title: {ru: "Расписные крышки рукописей (пата)", en: "Painted manuscript covers (pata)"}
+  rubric: town
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Michell (1983, p. 180): крышки (*пата*) — длинные плоские деревянные доски, отсюда вытянутая роспись; расписывали
+      крышки «Рамаяны», «Хариваншы», «Кришна-киртана», «Гита-говинды», «Чайтанья-чаритамриты». Охра, коричневый,
+      зелёный по плоскому красному фону; ранние, XVI в., — жёсткий контур, лица в профиль, один вытянутый глаз,
+      угловатые тела в ряд; XVII–XVIII вв. — плавнее. Сюжеты — Кришна или Чайтанья с танцорами и музыкантами, Кришна с
+      флейтой под деревом, отъезд в Матхуру. Образцы — Asutosh Museum (fig. 791–794, XVII–XVIII вв.). Что крышки
+      расписывали уже в 1500 г. — вероятно (стиль XVI в. описан), но конкретных датированных досок эпохи в книге нет.
+    en: >-
+      Michell (1983, p. 180): covers (*pata*) are long flat wooden boards, hence the elongated paintings; covers were
+      painted for the Ramayana, Harivamsha, Krishna-kirtan, Gita-govinda and Chaitanya-charitamrita. Ochre, brown and
+      green on a flat red ground; early (16th-c.) ones have bold outlines, profile faces with one elongated eye, angular
+      bodies in a row; 17th–18th-c. ones are softer. Subjects: Krishna or Chaitanya with dancers and musicians, Krishna
+      fluting under a tree, the departure for Mathura. Examples in the Asutosh Museum (fig. 791–794, 17th–18th c.).
+      That covers were painted by 1500 is likely (a 16th-c. style is described), but the book shows no dated board of
+      the period.
+  text:
+    ru: >-
+      Рукопись — стопка длинных узких листов — хранится между двумя деревянными дощечками, перевязанными шнуром. Эти
+      дощечки в Бенгалии расписывали: на красном фоне шествуют фигурки охряного, бурого и зелёного цвета, все в
+      профиль, с одним большим вытянутым глазом. Кришна играет на флейте под деревом, пастушки пляшут, колесница
+      катится в Матхуру — а позже на крышках «Чайтанья-чаритамриты» плясал и сам Гауранга со спутниками. Открывая
+      книгу, читатель сперва видел картинку — как вход в храм.
+    en: >-
+      A manuscript — a stack of long narrow leaves — is kept between two wooden boards tied with a cord. In Bengal these
+      boards were painted: on a red ground walk little figures in ochre, brown and green, all in profile with one large
+      elongated eye. Krishna plays the flute under a tree, the gopis dance, the chariot rolls to Mathura — and later, on
+      covers of the Chaitanya-charitamrita, Gauranga Himself danced with His companions. Opening the book, the reader
+      first saw a picture, like the gateway of a temple.
+  hagiography: []
+  sources: ["Michell (ed.), Brick Temples of Bengal (1983), p. 180–181; fig. 791–794 (Asutosh Museum, Калькутта)"]
+  images: []
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 791–794 (PDF 364)", "shows": "четыре крышки XVII–XVIII вв.: колесница как ряд колёс с конём; Кришна-Баларама на колеснице под куполом; пляска с длинным барабаном у пояса (793); сцена с лучниками", "use": "формат доски (≈ 1:4–1:5), палитра охра/коричневый/зелёный по красному, профильные лица"}]
+  game: {model: "две доски ≈40×8×1 см (по размеру листа, см. mc-manuscript-ink), роспись охрой, бурым и зелёным по красному; шнур через отверстие",
+         where: ["mishra-house/thakur-ghar"], notes: "крышки — у книг пандитов и в доме; узор — в стиле XVI в.: жёсткий контур, профиль"}
+
+- id: mc-panchali-singer
+  title: {ru: "Певец панчали: опахало, кимвалы и бубенцы", en: "The panchali singer: whisk, cymbals and ankle bells"}
+  rubric: music
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Michell (1983; гл. 8, Z. Haque): «Рамаяну» Криттибаса (конец XV в.) пели на деревенских сходах в форме *панчали*:
+      главный певец-*гайен* держал опахало-чамару в правой руке, пару кимвал в левой, на щиколотках — бубенцы;
+      подпевалы-*дохары* играли на длинном барабане (p. 171–172). Так же разносили Кришна-катху чтецы-*катхаки*
+      (p. 171). Описание — по традиции, без даты; для эпохи Махапрабху — реконструкция (сам Криттибас и
+      «Шрикришна-виджая» Малдхара Басу, 1480, — эпоха).
+    en: >-
+      Michell (1983; ch. 8, Z. Haque): Krittivasa's Ramayana (late 15th c.) was sung at village gatherings as
+      *panchali*: the lead singer (*gayen*) held a fly-whisk in his right hand and a pair of cymbals in his left, with
+      bells on his ankles; the accompanists (*dohars*) played the long drum (p. 171–172). Reciters (*kathakas*) spread
+      the Krishna story the same way (p. 171). The description is from tradition, undated; for Mahaprabhu's time it is a
+      reconstruction (Krittivasa himself and Maladhar Basu's Shrikrishna-vijaya, 1480, are of the period).
+  text:
+    ru: >-
+      Вечером на деревенском сходе поют «Рамаяну» Криттибаса. Главный певец стоит в кругу: в правой руке у него белое
+      опахало-чамара, которым он то машет, то указывает, в левой — пара маленьких кимвал, а на щиколотках звенят
+      бубенцы при каждом шаге. Быстрые описательные места он почти выговаривает скороговоркой, а подпевалы отвечают
+      хором и бьют в длинный барабан. Так простые люди, не знавшие санскрита, слушали о Раме и Кришне.
+    en: >-
+      In the evening, at a village gathering, Krittivasa's Ramayana is sung. The lead singer stands in the circle: in
+      his right hand a white chamara whisk, which he waves or points with, in his left a pair of small cymbals, and on
+      his ankles bells that ring at every step. The quick descriptive passages he almost patters, while the
+      accompanists answer in chorus and beat a long drum. So ordinary people who knew no Sanskrit heard of Rama and
+      Krishna.
+  hagiography: []
+  sources: ["Michell (ed.), Brick Temples of Bengal (1983), p. 171–172 (гл. 8, Zulekha Haque)"]
+  images: []
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 793 (PDF 364)", "shows": "крышка рукописи, Банкура, XVII в.: пляшущие в полосатых юбках колоколом, музыкант с длинным барабаном у пояса", "use": "поза и одежда исполнителей, барабан у дохара"}]
+  game: {model: "гайен: белая чамара ≈45 см в правой руке, кимвалы Ø 5–7 см в левой, бубенцы-нупур на щиколотках; 1–2 дохара с длинным барабаном (как кхол, см. mc-mridanga-kartal)",
+         where: ["navadvipa/lane"], notes: "вечерний сход под деревом или в чанди-мандапе"}
+
+- id: mc-shell-lime
+  title: {ru: "Известь из раковин и штукатурка панкха", en: "Shell lime and pankha plaster"}
+  rubric: town
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Michell (1983, p. 64): кирпич кладут на раствор из толчёного кирпича с известью; известь получают пережиганием
+      раковин улиток; тонкая и очень твёрдая штукатурка *панкха* для кровель, сводов и стен — та же известь с речным
+      песком. Размер кирпича колеблется даже в одной постройке: в Кодле от 24×20×4 до 17×13×4 см (p. 64); стены обычно
+      75–125 см (p. 65). Описание — по храмам XVI–XIX вв.; для эпохи (мечети Гауды) — вероятно, но в книге отдельно не
+      засвидетельствовано.
+    en: >-
+      Michell (1983, p. 64): bricks are laid in a mortar of powdered brick and lime; the lime is obtained by burning
+      snail shells; the fine, very hard *pankha* plaster on roofs, vaults and walls is the same lime with river sand.
+      Brick sizes vary even within one building: at Kodla from 24×20×4 to 17×13×4 cm (p. 64); walls are usually
+      75–125 cm thick (p. 65). Based on temples of the 16th–19th c.; for the period (Gauda mosques) likely, but not
+      separately attested in the book.
+  text:
+    ru: >-
+      В Бенгалии нет известняка — зато в прудах и болотах полно улиток. Их раковины пережигали, и получалась белая
+      известь. Её смешивали с толчёным кирпичом — это раствор для кладки, а с речным песком — гладкая и очень твёрдая
+      штукатурка панкха, которой покрывали кровли, своды и стены. Кирпичи при этом были тонкие, плоские, разного
+      размера даже в одной стене.
+    en: >-
+      Bengal has no limestone — but its ponds and marshes teem with snails. Their shells were burned to make white
+      lime. Mixed with crushed brick it gave the mortar for laying bricks; mixed with river sand, the smooth and very
+      hard pankha plaster that covered roofs, vaults and walls. The bricks themselves were thin and flat, of different
+      sizes even in one wall.
+  hagiography: []
+  sources: ["Michell (ed.), Brick Temples of Bengal (1983), p. 64–65"]
+  images: []
+  game: {model: "куча белых раковин улиток у печи-ямы; корзина извести; раствор красноватый (толчёный кирпич); кирпич 17–24 × 13–20 × 4 см; стена 75–125 см",
+         where: ["gauda/city"], notes: "стройка мечети или богатого дома; связь с mc-building-materials, mc-masons-terracotta"}
