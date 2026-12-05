@@ -52,6 +52,7 @@ cowshed|backyard|pond|fence|lane`, `ganga-ghat`, `navadvipa/...`).
 «Знаете ли вы?» (`items/highlights.yaml`). Сборник рецептов «Кухня Махапрабху» — 40 рецептов (`recipes/`). Справочник мер
 и денег с калькулятором — `units.yaml`, `UNITS.md`. Разобраны книги: Пиреш т. I–II, Ачая (оба), «The Cult of Jagannath»,
 Das Gupta 1914 (`research/<код>-facts.md`); первоисточники эпохи — `research/epoch-log.md`.
+Выгрузка для сайта и приложения — `export/gorulila/` (`tools/export_gorulila.py`, формат — `export/gorulila/FORMAT.md`).
 Рубрикатор того, что должно быть кликабельно, и степень покрытия — `TOPICS.md`.
 
 | Рубрика | Карточек | epoch / hagiography / later-reconstruction | Файлы |

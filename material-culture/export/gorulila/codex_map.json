@@ -1,0 +1,52 @@
+{
+ "hs_sari": [
+  "mc-sari"
+ ],
+ "hs_chala": [
+  "mc-chala-hut"
+ ],
+ "hs_tulasi": [
+  "mc-tulasi-mancha",
+  "mc-tulasi-in-worship"
+ ],
+ "hs_alpana": [
+  "mc-alpana"
+ ],
+ "hs_diya": [
+  "mc-clay-lamp"
+ ],
+ "hs_stool": [
+  "mc-guest-reception"
+ ],
+ "hs_pond": [
+  "mc-pond-and-ghat"
+ ],
+ "hs_dung": [
+  "mc-cowdung-plaster"
+ ],
+ "hs_shed": [
+  "mc-cowshed"
+ ],
+ "hs_kitchen": [
+  "mc-rannaghar",
+  "mc-chula"
+ ],
+ "hs_woodpile": [
+  "mc-fuel"
+ ],
+ "hs_handi": [
+  "mc-handi"
+ ],
+ "hs_brass": [
+  "mc-metal-ware"
+ ],
+ "hs_banana": [
+  "mc-banana-tree"
+ ],
+ "hs_palm": [
+  "mc-coconut-palm"
+ ],
+ "hs_bamboo": [
+  "mc-bamboo"
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "money": {
+  "base": "kauri",
+  "units": [
+   {
+    "id": "kauri",
+    "ru": "каури (раковина)",
+    "en": "cowrie",
+    "base": 1,
+    "card": "mc-cowrie-money",
+    "era": "XIII–XIX вв.",
+    "source": "Hobson-Jobson 1903, s.v. Cowry; Pires (ed. 1944) p. 93–95"
+   },
+   {
+    "id": "ganda",
+    "ru": "ганда",
+    "en": "ganda",
+    "base": 4,
+    "card": "mc-cowrie-money",
+    "era": "XVI в.",
+    "source": "ЧЧ Антья 9.40, Мадхья 15.70; Тарафдар 1965; «Айн-и Акбари»"
+   },
+   {
+    "id": "budi",
+    "ru": "буди (бури)",
+    "en": "budi",
+    "base": 20,
+    "card": "mc-cowrie-money",
+    "era": "XVI в.",
+    "source": "Тарафдар 1965; «Айн-и Акбари» т. II"
+   },
+   {
+    "id": "pana",
+    "ru": "пана (пан)",
+    "en": "pan",
+    "base": 80,
+    "card": "mc-cowrie-money",
+    "era": "XVI в.",
+    "source": "ЧЧ Антья 10.155; Pires p. 93; Тарафдар 1965"
+   },
+   {
+    "id": "kahan",
+    "ru": "кахан",
+    "en": "kahan",
+    "base": 1280,
+    "range": [
+     1280,
+     1600
+    ],
+    "card": "mc-cowrie-money",
+    "era": "XVI в.",
+    "note": "16 пан (Пиреш, Тарафдар); «16 или 20 пан» — «Айн-и Акбари» (Орисса)"
+   },
+   {
+    "id": "tanka",
+    "ru": "серебряная тангка (така)",
+    "en": "silver tanka",
+    "base": 8960,
+    "range": [
+     8960,
+     12800
+    ],
+    "card": "mc-silver-taka",
+    "era": "1512–15 (Пиреш); XIV в. — 10 520 (Ван Даюань)",
+    "note": "7 каханов по Пирешу; 10 520 у Ван Даюаня (1349), 11 520 в Ориссе; 10 каханов = рупия в 1590-е («Айн-и Акбари»)",
+    "silver_g": 10.4,
+    "silver_g_note": "полновесная тангка ≈ 10,4 г (≈160 гран) — Тарафдар 1965; Ма Хуань и Пиреш дают иные веса"
+   }
+  ],
+  "anchors": [
+   {
+    "id": "chicken",
+    "ru": "хорошая (деревенская) курица",
+    "en": "a good (country) chicken",
+    "kauri": 448,
+    "modern_inr": 400,
+    "source": "Pires (ed. 1944) p. 94 (по слухам, 1512–15)"
+   },
+   {
+    "id": "coconut",
+    "ru": "кокос на рынке",
+    "en": "a coconut at market",
+    "kauri": 20,
+    "modern_inr": 50,
+    "source": "ЧЧ Мадхья 15.70–72 (*па̄̐ча ган̣д̣а̄*)"
+   },
+   {
+    "id": "best-coconut",
+    "ru": "отборный кокос (у Рагхавы)",
+    "en": "a choice coconut (Raghava's)",
+    "kauri": 320,
+    "modern_inr": 120,
+    "source": "ЧЧ Мадхья 15.70–72 (*ча̄ри пан̣а*)"
+   },
+   {
+    "id": "prasad-meal",
+    "ru": "прасад Джаганнатхи на обед для 2–3 человек",
+    "en": "Jagannatha prasada for a meal for 2–3",
+    "kauri": 160,
+    "modern_inr": 300,
+    "source": "ЧЧ Антья 10.155; 8.38, 8.85–86"
+   },
+   {
+    "id": "alms",
+    "ru": "милостыня санньяси",
+    "en": "alms to a sannyasi",
+    "kauri": 20,
+    "rate": false,
+    "source": "ЧЧ Антья 9.40 (пять ганд)",
+    "note": "не рыночная цена — в курс не входит, только для «в вещах эпохи»"
+   }
+  ],
+  "fx": {
+   "provider": "https://open.er-api.com/v6/latest/INR",
+   "note": "бесплатно, без ключа; указывать атрибуцию ExchangeRate-API"
+  }
+ },
+ "weight": {
+  "base": "g",
+  "units": [
+   {
+    "id": "rati",
+    "ru": "рати (семя гунджи)",
+    "en": "rati",
+    "base": 0.12,
+    "range": [
+     0.11,
+     0.125
+    ],
+    "card": "mc-weights-scales",
+    "source": "Prinsep 1858, II, p. 96–97; HJ 1903, s.v. Ruttee"
+   },
+   {
+    "id": "masha",
+    "ru": "маша",
+    "en": "masha",
+    "base": 0.97,
+    "range": [
+     0.9,
+     1.0
+    ],
+    "note": "8 рати",
+    "card": "mc-weights-scales"
+   },
+   {
+    "id": "tola",
+    "ru": "тола",
+    "en": "tola",
+    "base": 11.66,
+    "range": [
+     11.0,
+     12.0
+    ],
+    "note": "≈96 рати; 180 гран — стандарт 1833 г.",
+    "card": "mc-weights-scales",
+    "source": "Prinsep 1858, II, p. 96–97"
+   },
+   {
+    "id": "chhatak",
+    "ru": "чхатак",
+    "en": "chhatak",
+    "base": 58.3,
+    "note": "5 тол (стандарт XIX в.)",
+    "card": "mc-weights-scales"
+   },
+   {
+    "id": "ser",
+    "ru": "сер",
+    "en": "seer",
+    "base": 933,
+    "range": [
+     600,
+     1000
+    ],
+    "note": "80 тол — базарный стандарт 1833 г.; в XVI в. разнился по рынкам и товарам",
+    "card": "mc-weights-scales",
+    "source": "Prinsep 1858, II, p. 96–97"
+   },
+   {
+    "id": "man",
+    "ru": "ман",
+    "en": "maund",
+    "base": 37324,
+    "range": [
+     25000,
+     40000
+    ],
+    "note": "40 сер; для XVI в. — реконструкция",
+    "card": "mc-weights-scales"
+   }
+  ]
+ },
+ "length": {
+  "base": "m",
+  "units": [
+   {
+    "id": "angula",
+    "ru": "ангула (ширина пальца)",
+    "en": "angula",
+    "base": 0.019,
+    "card": "mc-length-distance",
+    "source": "Prinsep 1858, II, p. 122"
+   },
+   {
+    "id": "vitasti",
+    "ru": "витасти (пядь)",
+    "en": "vitasti (span)",
+    "base": 0.23,
+    "card": "mc-length-distance"
+   },
+   {
+    "id": "hasta",
+    "ru": "хаста (локоть)",
+    "en": "hasta (cubit)",
+    "base": 0.457,
+    "range": [
+     0.42,
+     0.5
+    ],
+    "card": "mc-length-distance"
+   },
+   {
+    "id": "danda-len",
+    "ru": "данда (4 локтя)",
+    "en": "danda (4 cubits)",
+    "base": 1.83,
+    "card": "mc-length-distance"
+   },
+   {
+    "id": "krosha",
+    "ru": "крош (кош)",
+    "en": "krosha (kos)",
+    "base": 3660,
+    "range": [
+     3000,
+     4000
+    ],
+    "note": "2000 данд; на деле разнился по областям",
+    "card": "mc-length-distance",
+    "source": "Prinsep 1858, II, p. 122; HJ 1903, s.v. Coss"
+   },
+   {
+    "id": "yojana",
+    "ru": "йоджана",
+    "en": "yojana",
+    "base": 14630,
+    "range": [
+     12000,
+     16000
+    ],
+    "note": "4 кроша",
+    "card": "mc-length-distance"
+   }
+  ]
+ },
+ "time": {
+  "base": "min",
+  "units": [
+   {
+    "id": "pala",
+    "ru": "пала",
+    "en": "pala",
+    "base": 0.4,
+    "card": "mc-danda-prahara",
+    "source": "ЧЧ Мадхья 20.386–388; Prinsep 1858, II, p. 151"
+   },
+   {
+    "id": "danda",
+    "ru": "данда (гхати)",
+    "en": "danda (ghati)",
+    "base": 24,
+    "card": "mc-danda-prahara"
+   },
+   {
+    "id": "muhurta",
+    "ru": "мухурта",
+    "en": "muhurta",
+    "base": 48,
+    "card": "mc-danda-prahara"
+   },
+   {
+    "id": "prahara",
+    "ru": "прахара",
+    "en": "prahara (watch)",
+    "base": 180,
+    "note": "7½ данд; 4 днём и 4 ночью",
+    "card": "mc-danda-prahara"
+   }
+  ]
+ }
+}

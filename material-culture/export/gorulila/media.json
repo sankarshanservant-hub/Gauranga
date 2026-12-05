@@ -1,0 +1,642 @@
+[
+ {
+  "type": "image",
+  "file": "material-culture/img/bengal-1770-radha-krishna-storm-villagers-cma.jpg",
+  "license": "CC0 1.0",
+  "author": "бенгальский художник, ок. 1770; Cleveland Museum of Art 2013.352",
+  "url": "https://clevelandart.org/art/2013.352",
+  "note": null,
+  "item": "mc-monsoon"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/kalighat-1890-yashoda-and-krishna-cma.jpg",
+  "license": "CC0 1.0",
+  "author": "художник Калигхата",
+  "url": "https://clevelandart.org/art/2003.159",
+  "note": "ок. 1890.; The Cleveland Museum of Art — 2003.159; 42 × 26 см.",
+  "item": "mc-sari"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/kalighat-1890-nitai-and-gaur-cma.jpg",
+  "license": "CC0 1.0",
+  "author": "художник-патуа Калигхата",
+  "url": "https://clevelandart.org/art/2003.154",
+  "note": "ок. 1890.; The Cleveland Museum of Art — 2003.154 (Gift of William E. Ward in memory of his wife, Evelyn Svec Ward). Гуммитемпера, графит, тушь, олово на бумаге; 45,4 × 27,8 см.",
+  "item": "mc-dhoti-uttariya"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/calcutta-art-studio-chaitanya-devotees-kirtan-chromolitho.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "Calcutta Art Studio (185 Bowbazar Street, Calcutta)",
+  "url": "https://wellcomecollection.org/works/cqkxvkhr",
+  "note": "ок. 1880-х (в каталоге без даты; студия работала с 1878).; Wellcome Collection — 26213i (b11840602; image V0045019).",
+  "item": "mc-dhoti-uttariya"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/belnos-1851-tilaka-signs-of-brahmins.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "Sophie Charlotte Belnos",
+  "url": "https://wellcomecollection.org/works/f2877av8",
+  "note": "1851 (London: Day & Son).; Wellcome Collection — 580611i (b1580611x; image V0046127).",
+  "item": "mc-tilak-shikha-thread"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/company-brahmin-japa-beads.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "неизвестный индийский художник",
+  "url": "https://wellcomecollection.org/works/k2zgf6ww",
+  "note": "XIX в. (1800–1899?).; Wellcome Collection — 576052i (b15760522; image V0045540).",
+  "item": "mc-tilak-shikha-thread"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/shankha-conch-bangles-kolkata-photo.jpg",
+  "license": "CC-BY 3.0",
+  "author": "Biswarup Ganguly / Wikimedia Commons, CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Shankha_-_Conch_Bangles_-_Kolkata_2014-10-03_9326.JPG",
+  "note": "; Wikimedia Commons.",
+  "item": "mc-shankha-bangles"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/shankhari-carving-conch-bracelet-photo.jpg",
+  "license": "CC-BY-SA 3.0",
+  "author": "Nasir Khan Saikat / Wikimedia Commons, CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Designing_the_conch_bracelet_(%E0%A6%B6%E0%A6%BE%E0%A6%81%E0%A6%96%E0%A6%BE_%E0%A6%A4%E0%A7%88%E0%A6%B0%E0%A7%80).jpg",
+  "note": "; Wikimedia Commons.",
+  "item": "mc-shankha-bangles"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/shankha-pola-bengali-bride-hands-photo.jpg",
+  "license": "CC-BY-SA 4.0",
+  "author": "AnkitaaDeb / Wikimedia Commons, CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bride_wearing_Shankha_Pola_at_a_Bengali_Wedding.jpg",
+  "note": "; Wikimedia Commons.",
+  "item": "mc-shankha-bangles"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/devis-1797-bengal-spinning-and-weaving.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "A. W. Devis, грав. P. W. Tomkins (1797); Wellcome Collection 46141i",
+  "url": "https://wellcomecollection.org/works/p42s3muw",
+  "note": null,
+  "item": "mc-spinning"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/tayler-1842-village-bengal-barber.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "William Tayler, лит. O. Bouvier (1842); Wellcome Collection 37172i",
+  "url": "https://wellcomecollection.org/works/xdevqe2e",
+  "note": null,
+  "item": "mc-sannyasa-shaving"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/company-brahmin-japa-beads.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "неизв. индийский художник, XIX в.; Wellcome Collection 576052i",
+  "url": "https://wellcomecollection.org/works/k2zgf6ww",
+  "note": null,
+  "item": "mc-tulasi-mala"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/kalighat-1890-yashoda-and-krishna-cma.jpg",
+  "license": "CC0 1.0",
+  "author": "художник Калигхата, ок. 1890; Cleveland Museum of Art 2003.159",
+  "url": "https://clevelandart.org/art/2003.159",
+  "note": null,
+  "item": "mc-child-dress"
+ },
+ {
+  "type": "audio",
+  "file": "material-culture/audio/peafowl-pavo-cristatus-call.ogg",
+  "license": "PD",
+  "author": "Gypsypkd (Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Indian_Peafowl.ogg",
+  "item": "mc-peacock"
+ },
+ {
+  "type": "audio",
+  "file": "material-culture/audio/common-mynas-evening-roost-delhi.ogg",
+  "license": "PD",
+  "author": "Piotrek Zyla (radio aporee)",
+  "url": "https://archive.org/details/aporee_51429_58684",
+  "item": "mc-parrots-mynas"
+ },
+ {
+  "type": "audio",
+  "file": "material-culture/audio/monsoon-night-pond-frogs-crickets-bankura.ogg",
+  "license": "PD",
+  "author": "prabuddhamukhopadhyay (radio aporee)",
+  "url": "https://archive.org/details/aporee_64030_73837",
+  "item": "mc-night-insects"
+ },
+ {
+  "type": "audio",
+  "file": "material-culture/audio/evening-crickets-frog-sea-roar-coxs-bazar.ogg",
+  "license": "PD",
+  "author": "Sukanta Majumdar (radio aporee)",
+  "url": "https://archive.org/details/aporee_55132_63019",
+  "item": "mc-night-insects"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/hodges-1786-farmyard-bengal-huts.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "William Hodges (1744–1797).",
+  "url": "https://wellcomecollection.org/works/xrs5r8g9",
+  "note": "1 августа 1786 (London: J. Wells), мягкий лак с акватинтой, сепия.; Wellcome Collection — 26670i (Sierra b11845168; image V0050414).",
+  "item": "mc-chala-hut"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/bengal-thatched-huts-dog-etching.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "неизвестен (подписи по-французски; вероятно, из французского издания Сольвинса «Les Hindoûs», 1808–1812, или естественно-исторической серии).",
+  "url": "https://wellcomecollection.org/works/kmqst6k6",
+  "note": "нач. XIX в. (в каталоге без даты).; Wellcome Collection — 42184i (Sierra b12000036; image V0022885).",
+  "item": "mc-chala-hut"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/solvyns-1799-man-outside-hut.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "François Balthazar Solvyns (1760–1824).",
+  "url": "https://wellcomecollection.org/works/kh93xg86",
+  "note": "1799 (Калькутта, серия «A Collection of Two Hundred and Fifty Coloured Etchings…»).; Wellcome Collection — 30574i (Sierra b11884149; image V0050381EL).",
+  "item": "mc-chala-hut"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/bishnupur-1655-jor-bangla-temple-chala-roof.jpg",
+  "license": "CC-BY-SA 4.0",
+  "author": "SuvadipSanyal / Wikimedia Commons, CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Jor_Bangla_or_Keshta_Raya_temple_of_Bishnupur._Built_by_Raghunath_Singha_in_1655_AD._21.jpg",
+  "note": "; Wikimedia Commons (памятник: храм Кешта-рай / Джор-бангла, Бишнупур, Банкура, Зап. Бенгалия; охраняется ASI).",
+  "item": "mc-chala-hut"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/hodges-1786-farmyard-bengal-huts.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "William Hodges (1744–1797).",
+  "url": "https://wellcomecollection.org/works/xrs5r8g9",
+  "note": "1 августа 1786 (London: J. Wells), мягкий лак с акватинтой, сепия.; Wellcome Collection — 26670i (Sierra b11845168; image V0050414).",
+  "item": "mc-courtyard"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/tayler-1842-village-bengal-barber.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "William Tayler (1808–1892), литограф O. Bouvier",
+  "url": "https://wellcomecollection.org/works/xdevqe2e",
+  "note": "1 февраля 1842 (London: T. McLean).; Wellcome Collection — 37172i (b11950006; image V0019798).",
+  "item": "mc-courtyard"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/tulasi-mancha-gour-nitai-temple-tejpal-bankura.jpg",
+  "license": "CC-BY 4.0",
+  "author": "Amitabha Gupta / Wikimedia Commons, CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Tulsi-Mancha-of-Gour-Nitai-Temple-Tejpal-Bankura.jpg",
+  "note": "; Wikimedia Commons; памятник под охраной ASI (храм Гаура-Нитай, Теджпал, округ Банкура).",
+  "item": "mc-tulasi-mancha"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/belnos-1851-brahmin-worship-shalagram.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "Sophie Charlotte Belnos (1795–1865), из альбома «The Sundhya, or the Daily Prayers of the Brahmins» (London: Day & Son, 1851; рисовано в Бенгалии).",
+  "url": "https://wellcomecollection.org/works/nuh7qmdb",
+  "note": "1851.; Wellcome Collection — 580425i (b15804252; image V0046126).",
+  "item": "mc-thakur-ghar"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/devis-1797-bengal-potter-and-wares.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "Arthur William Devis (1762–1822), гравёр John Wright",
+  "url": "https://wellcomecollection.org/works/ck4y7dp4",
+  "note": "ок. 1797 (по рисункам, сделанным в Бенгалии в 1790-е).; Wellcome Collection — 580109i (b15801093; image V0046114).",
+  "item": "mc-clay-lamp"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/devis-1797-bengal-potter-and-wares.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "Arthur William Devis (1762–1822), гравёр John Wright",
+  "url": "https://wellcomecollection.org/works/ck4y7dp4",
+  "note": "ок. 1797 (по рисункам, сделанным в Бенгалии в 1790-е).; Wellcome Collection — 580109i (b15801093; image V0046114).",
+  "item": "mc-water-jar"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/belnos-1851-brahmin-bathing-ganges.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "S. C. Belnos («The Sundhya…»)",
+  "url": "https://wellcomecollection.org/works/vx4mta93",
+  "note": "1851.; Wellcome Collection — 587478i (b15874783).",
+  "item": "mc-pond-and-ghat"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/hodges-1786-farmyard-bengal-huts.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "William Hodges (1744–1797).",
+  "url": "https://wellcomecollection.org/works/xrs5r8g9",
+  "note": "1 августа 1786 (London: J. Wells), мягкий лак с акватинтой, сепия.; Wellcome Collection — 26670i (Sierra b11845168; image V0050414).",
+  "item": "mc-cowshed"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/devis-1797-bengal-potter-and-wares.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "Arthur William Devis (1762–1822), гравёр John Wright",
+  "url": "https://wellcomecollection.org/works/ck4y7dp4",
+  "note": "ок. 1797 (по рисункам, сделанным в Бенгалии в 1790-е).; Wellcome Collection — 580109i (b15801093; image V0046114).",
+  "item": "mc-handi"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/kalighat-1890-yashoda-and-krishna-cma.jpg",
+  "license": "CC0 1.0",
+  "author": "художник Калигхата",
+  "url": "https://clevelandart.org/art/2003.159",
+  "note": "ок. 1890.; The Cleveland Museum of Art — 2003.159; 42 × 26 см.",
+  "item": "mc-dairy"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/dhenki-rice-husker-assam-photo.jpg",
+  "license": "CC-BY-SA 3.0",
+  "author": "PranjalBorah / Wikimedia Commons, CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Dhenki_(Side_view).jpg",
+  "note": "; Wikimedia Commons.",
+  "item": "mc-dhenki"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/shil-nora-grinding-stone-bengal-photo.jpg",
+  "license": "CC0 1.0",
+  "author": "Anusandhani Pabna Folk (Wikimedia Commons, own work)",
+  "url": "https://commons.wikimedia.org/wiki/File:Heritage_Shil_Nora.jpg",
+  "note": "; Wikimedia Commons.",
+  "item": "mc-shil-nora"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/solvyns-1799-dhak-drummer.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "F. B. Solvyns",
+  "url": "https://wellcomecollection.org/works/nxyv2vxz",
+  "note": "1799.; Wellcome Collection — 31269i (b11891087; image V0050396ER).",
+  "item": "mc-wedding-instruments"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/solvyns-1810-pakhavaj-drummer.jpg",
+  "license": "PD (по сроку охраны)",
+  "author": "F. B. Solvyns",
+  "url": "https://archive.org/details/16.-pakhavaj",
+  "note": "1810.; Internet Archive, item `16.-pakhavaj`.",
+  "item": "mc-wedding-instruments"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/khol-shrikhol-player-patua-photo.jpg",
+  "license": "CC-BY-SA 3.0",
+  "author": "Rajendersinghkain / Wikimedia Commons, CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Arun_Patua_is_playing_Shrikhol_or_Mrudung.jpg",
+  "note": "; Wikimedia Commons.",
+  "item": "mc-mridanga-kartal"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/khol-clay-drum-photo.jpg",
+  "license": "CC-BY-SA 4.0",
+  "author": "পাপৰি বৰা / Wikimedia Commons, CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Khol(%E0%A6%96%E0%A7%8B%E0%A6%B2).jpg",
+  "note": "; Wikimedia Commons.",
+  "item": "mc-mridanga-kartal"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/solvyns-1810-kartal-player.jpg",
+  "license": "PD (по сроку охраны)",
+  "author": "F. Balthazar Solvyns",
+  "url": "https://archive.org/details/24.-kartal",
+  "note": "1810 (по калькуттским рисункам 1790-х).; Internet Archive, item `24.-kartal` (коллекция opensource_image, пользовательская загрузка скана 2023 г.; оригинал-держатель не указан).",
+  "item": "mc-mridanga-kartal"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/kartal-cymbals-photo.jpg",
+  "license": "CC-BY 4.0",
+  "author": "নৰুনা বৰুৱা / Wikimedia Commons, CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kartal_,a_kind_of_cymbal.jpg",
+  "note": "; Wikimedia Commons (музейная витрина в Ассаме, подпись «Kartal, a kind of cymbal»).",
+  "item": "mc-mridanga-kartal"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/puri-painting-jagannath-temple-pilgrims.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "живописец-читракар из Пури (патачитра, «карта храма»)",
+  "url": "https://wellcomecollection.org/works/ma8nvaca",
+  "note": "ок. 1880–1910.; Wellcome Collection — 45186i (b12029981), холст, темпера, 122 × 194,5 см.",
+  "item": "mc-mahaprasad"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/puri-painting-jagannath-temple-pilgrims.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "живописец-читракар из Пури (патачитра, «карта храма»)",
+  "url": "https://wellcomecollection.org/works/ma8nvaca",
+  "note": "ок. 1880–1910.; Wellcome Collection — 45186i (b12029981), холст, темпера, 122 × 194,5 см.",
+  "item": "mc-rathayatra-chariots"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/wellcome-chaitanya-followers-kirtan-procession-lithograph.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "неизвестный бенгальский мастер (Калькутта, батталская литография).",
+  "url": "https://wellcomecollection.org/works/gjy4r854",
+  "note": "XIX в. (в каталоге без даты; стиль — 1870–1890-е).; Wellcome Collection, London — 26179i (Sierra b11840262; image L0079921).",
+  "item": "mc-kirtan-groups"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/calcutta-art-studio-chaitanya-devotees-kirtan-chromolitho.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "Calcutta Art Studio (185 Bowbazar Street, Calcutta)",
+  "url": "https://wellcomecollection.org/works/cqkxvkhr",
+  "note": "ок. 1880-х (в каталоге без даты; студия работала с 1878).; Wellcome Collection — 26213i (b11840602; image V0045019).",
+  "item": "mc-kirtan-groups"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/solvyns-1811-dingi-boat.jpg",
+  "license": "PD (по сроку охраны)",
+  "author": "F. B. Solvyns",
+  "url": "https://archive.org/details/plate-7.-dingee",
+  "note": "1811.; Internet Archive, item `plate-7.-dingee`.",
+  "item": "mc-ferries-tolls"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/solvyns-1811-pansi-passenger-boat.jpg",
+  "license": "PD (по сроку охраны)",
+  "author": "F. B. Solvyns",
+  "url": "https://archive.org/details/plate-5.-pansway",
+  "note": "1811.; Internet Archive, item `plate-5.-pansway`.",
+  "item": "mc-ferries-tolls"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/belnos-1851-brahmin-bathing-ganges.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "S. C. Belnos («The Sundhya…»)",
+  "url": "https://wellcomecollection.org/works/vx4mta93",
+  "note": "1851.; Wellcome Collection — 587478i (b15874783).",
+  "item": "mc-eclipse-bath"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/solvyns-1799-brahmin-conch-and-bell.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "François Balthazar Solvyns",
+  "url": "https://wellcomecollection.org/works/c7q2nna4",
+  "note": "1799.; Wellcome Collection — 31179i (b11890186; image V0050393ER).",
+  "item": "mc-conch-and-bells"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/solvyns-1799-dhak-drummer.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "F. B. Solvyns",
+  "url": "https://wellcomecollection.org/works/nxyv2vxz",
+  "note": "1799.; Wellcome Collection — 31269i (b11891087; image V0050396ER).",
+  "item": "mc-birth-music"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/kalighat-1890-worship-of-infant-krishna-cma.jpg",
+  "license": "CC0 1.0",
+  "author": "художник Калигхата",
+  "url": "https://clevelandart.org/art/2003.128",
+  "note": "ок. 1890.; The Cleveland Museum of Art — 2003.128; 29 × 25 см.",
+  "item": "mc-jatakarma"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/kalighat-1890-worship-of-infant-krishna-cma.jpg",
+  "license": "CC0 1.0",
+  "author": "художник Калигхата",
+  "url": "https://clevelandart.org/art/2003.128",
+  "note": "ок. 1890.; The Cleveland Museum of Art — 2003.128; 29 × 25 см.",
+  "item": "mc-sita-gifts"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/aic-odisha-15c-narasimha-bronze.jpg",
+  "license": "CC0 1.0",
+  "author": "ориcсский литейщик",
+  "url": "https://www.artic.edu/artworks/144964",
+  "note": "ок. XV в.; Art Institute of Chicago — 1996.88 (Kate S. Buckingham Fund). Бронза с серебряной инкрустацией и следами пигмента, 38,5 × 29,1 × 21 см.",
+  "item": "mc-protective-mantras"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/palki-old-palanquin-bankura-photo.jpg",
+  "license": "CC-BY-SA 3.0",
+  "author": "Jonoikobangali / Wikimedia Commons, CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:PalkiBankura.JPG",
+  "note": "; Wikimedia Commons; предмет — семья Датта, Рамсагар, округ Банкура.",
+  "item": "mc-wedding-procession"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/shankha-pola-bengali-bride-hands-photo.jpg",
+  "license": "CC-BY-SA 4.0",
+  "author": "AnkitaaDeb / Wikimedia Commons, CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bride_wearing_Shankha_Pola_at_a_Bengali_Wedding.jpg",
+  "note": "; Wikimedia Commons.",
+  "item": "mc-wedding-rite"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/creighton-1808-gaur-gateway-tomb-husain-shah.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "James Moffat по рисунку Henry Creighton, ок. 1808",
+  "url": "https://wellcomecollection.org/works/s4ad6rk9",
+  "note": null,
+  "item": "mc-sultan-gauda"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/solvyns-1799-market-scene-calcutta.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "F. B. Solvyns, 1799 (Калькутта — позднее, для облика)",
+  "url": "https://wellcomecollection.org/works/sdf7rm8x",
+  "note": null,
+  "item": "mc-hat-market"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/devis-1797-bengal-potter-and-wares.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "Arthur William Devis, гравёр John Wright, ок. 1797 (позднее, для облика)",
+  "url": "https://wellcomecollection.org/works/ck4y7dp4",
+  "note": null,
+  "item": "mc-potter-wheel"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/vikramashila-1119-palm-leaf-manuscript-folio-cma.jpg",
+  "license": "CC0 1.0",
+  "author": "писец Викрамашилы, 1119 г. (пальмовая рукопись — для облика)",
+  "url": "https://clevelandart.org/art/1938.301.4.a",
+  "note": null,
+  "item": "mc-brahma-samhita-manuscript"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/odisha-1700s-palm-leaf-chandrabhanu-incised-cma.jpg",
+  "license": "CC0 1.0",
+  "author": "ориcсский мастер-писец, кон. XVIII в. (позднее, для облика)",
+  "url": "https://clevelandart.org/art/1979.21",
+  "note": null,
+  "item": "mc-palm-leaf-notes"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/solvyns-1799-market-scene-calcutta.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "F. B. Solvyns",
+  "url": "https://wellcomecollection.org/works/sdf7rm8x",
+  "note": "1799.; Wellcome Collection — 31452i (b11892900; image V0050403).",
+  "item": "mc-navadvipa-crafts"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/devis-1797-bengal-spinning-and-weaving.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "A. W. Devis, гравёр Peltro William Tomkins",
+  "url": "https://wellcomecollection.org/works/p42s3muw",
+  "note": "1797.; Wellcome Collection — 46141i (b12039536; image V0024688).",
+  "item": "mc-weaver"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/solvyns-1799-recital-of-mahabharata-katha.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "F. B. Solvyns",
+  "url": "https://wellcomecollection.org/works/wuevghch",
+  "note": "1799.; Wellcome Collection — 31376i (b11892146; image V0050400).",
+  "item": "mc-tol-school"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/solvyns-1799-brahmin-singers-kirtan-audience.jpg",
+  "license": "PD (Public Domain Mark 1.0)",
+  "author": "F. B. Solvyns",
+  "url": "https://wellcomecollection.org/works/tggqxjus",
+  "note": "1799.; Wellcome Collection — 31414i (b11892523; image V0050401).",
+  "item": "mc-tol-school"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/vikramashila-1119-palm-leaf-manuscript-folio-cma.jpg",
+  "license": "CC0 1.0",
+  "author": "писец монастыря Викрамашила (Бихар); живопись — Катманду",
+  "url": "https://clevelandart.org/art/1938.301.4.a",
+  "note": "воскресенье, 14 сентября 1119 г. (239 г. эры Невар).; The Cleveland Museum of Art — 1938.301.4.a (J. H. Wade Fund). Гуммитемпера и тушь на пальмовом листе, 5,4 × 56,2 см.",
+  "item": "mc-manuscript-ink"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/odisha-1700s-palm-leaf-chandrabhanu-incised-cma.jpg",
+  "license": "CC0 1.0",
+  "author": "ориcсский мастер-писец",
+  "url": "https://clevelandart.org/art/1979.21",
+  "note": "конец XVIII в.; The Cleveland Museum of Art — 1979.21 (Edward L. Whittemore Fund). Уголь на пальмовом листе, 4,8 × 40,2 см.",
+  "item": "mc-manuscript-ink"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/solvyns-1811-dingi-boat.jpg",
+  "license": "PD (по сроку)",
+  "author": "F. B. Solvyns, 1811",
+  "url": "https://archive.org/details/plate-7.-dingee",
+  "note": null,
+  "item": "mc-boat-types"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/solvyns-1811-pansi-passenger-boat.jpg",
+  "license": "PD (по сроку)",
+  "author": "F. B. Solvyns, 1811",
+  "url": "https://archive.org/details/plate-5.-pansway",
+  "note": null,
+  "item": "mc-boat-types"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/gujarat-16c-wood-frieze-palanquin-bullock-cart-cma.jpg",
+  "license": "CC0 1.0",
+  "author": "резчик из Гуджарата",
+  "url": "https://clevelandart.org/art/1963.676",
+  "note": "XVI–XVII вв.; The Cleveland Museum of Art — 1963.676 (Gift of George P. Bickford). Дерево со следами краски, 20,4 × 257,7 × 12,8 см.",
+  "item": "mc-palanquin"
+ },
+ {
+  "type": "image",
+  "file": "material-culture/img/palki-old-palanquin-bankura-photo.jpg",
+  "license": "CC-BY-SA 3.0",
+  "author": "Jonoikobangali / Wikimedia Commons, CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:PalkiBankura.JPG",
+  "note": "; Wikimedia Commons; предмет — семья Датта, Рамсагар, округ Банкура.",
+  "item": "mc-palanquin"
+ },
+ {
+  "type": "audio",
+  "file": "material-culture/audio/monsoon-night-pond-frogs-crickets-bankura.ogg",
+  "license": "PD",
+  "author": "prabuddhamukhopadhyay (radio aporee)",
+  "url": "https://archive.org/details/aporee_64030_73837",
+  "item": "mc-six-seasons"
+ },
+ {
+  "type": "audio",
+  "file": "material-culture/audio/summer-storm-rain-kolkata.ogg",
+  "license": "PD",
+  "author": "Sukanta Majumdar (radio aporee)",
+  "url": "https://archive.org/details/aporee_55111_63012",
+  "item": "mc-storms-hail"
+ },
+ {
+  "type": "audio",
+  "file": "material-culture/audio/bay-of-bengal-surf-coxs-bazar.ogg",
+  "license": "PD",
+  "author": "Sukanta Majumdar (radio aporee)",
+  "url": "https://archive.org/details/aporee_55131_63018",
+  "item": "mc-puri-sea-climate"
+ },
+ {
+  "type": "audio",
+  "file": "material-culture/audio/evening-crickets-frog-sea-roar-coxs-bazar.ogg",
+  "license": "PD",
+  "author": "Sukanta Majumdar (radio aporee)",
+  "url": "https://archive.org/details/aporee_55132_63019",
+  "item": "mc-puri-sea-climate"
+ }
+]
