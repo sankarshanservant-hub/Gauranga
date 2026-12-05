@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05",
- "items": 575,
+ "items": 581,
  "highlights": 60,
  "recipes": 40,
  "images": 64,
@@ -9,22 +9,22 @@
  "lilas_with_items": 601,
  "rubrics": {
   "dress": {
-   "count": 48,
+   "count": 49,
    "ru": "Одежда и облик",
    "en": "Dress"
   },
   "home": {
-   "count": 56,
+   "count": 57,
    "ru": "Дом",
    "en": "Home"
   },
   "kitchen": {
-   "count": 81,
+   "count": 82,
    "ru": "Кухня и еда",
    "en": "Kitchen and food"
   },
   "music": {
-   "count": 6,
+   "count": 7,
    "ru": "Музыка и киртан",
    "en": "Music and kirtan"
   },
@@ -39,7 +39,7 @@
    "en": "Puri"
   },
   "rites": {
-   "count": 142,
+   "count": 144,
    "ru": "Обряды и поклонение",
    "en": "Rites and worship"
   },
