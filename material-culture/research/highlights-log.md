@@ -28,3 +28,9 @@
 - Расхождение в исходных карточках: цена бхотского пледа — «три золотых» (mc-bhota-kambala, заголовок) и «три
   серебряные монеты» (mc-prices); в оригинале ЧЧ Мадхья 20.92 — «три *мудра̄*», металл не назван (mc-silver-taka).
   В highlight — нейтрально «три монеты». Предложение: выровнять заголовок mc-bhota-kambala.
+
+## Порция 4 (2026-12-05)
+- mc-hl-lord-takes-ill, mc-hl-decree-on-the-gate, mc-hl-nine-storey-palace, mc-hl-burned-straw-village,
+  mc-hl-sugar-in-leather, mc-hl-born-in-eclipse, mc-hl-baby-chooses-book, mc-hl-dawn-music-and-the-poor.
+- Отброшено: факт № 116 research/primary-facts.md (хижины, переезд, пожар) — он из «Рияз ас-салатин» (1788, быт
+  XVIII в.), для эпохи не годится; в mc-hl-burned-straw-village заменён житийным материалом (хижина Шридхара).

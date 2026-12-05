@@ -1008,3 +1008,308 @@
         mc-foreign-merchants, mc-spices, mc-hl-running-water-muslin]
   images: []
   game: {model: "—", where: ["navadvipa/ganga-ghat"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-lord-takes-ill
+  kind: highlight
+  title: {ru: "Господь, Который «болеет» после купания", en: "The Lord who 'falls ill' after His bath"}
+  rubric: puri
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Снана-ятра и удаление Джаганнатхи, уход Махапрабху в Алаланатху — ЧЧ Мадхья 11.60–63, 1.122; 52 трапезы — Мадхья
+      15.239. Шесть омовений и переодеваний, 50–60 жрецов, 20 000 вкушающих — «Айн-и Акбари» (1590-е). Подробности
+      обряда анавасары — The Cult of Jagannath (1978, наблюдения XX в.).
+    en: >-
+      The Snana-yatra and Jagannatha's withdrawal, Mahaprabhu's departure to Alalanatha — CC Madhya 11.60–63, 1.122; 52
+      meals — Madhya 15.239. Six baths and changes of dress, 50–60 priests, 20,000 partakers — the Ain-i Akbari (1590s).
+      Details of the anavasara rite — The Cult of Jagannath (1978, 20th-c. observations).
+  text:
+    ru: >-
+      В Пури Джаганнатхе служат как царю — весь день. «Чайтанья-чаритамрита» говорит, что Он вкушает пятьдесят два раза
+      в сутки, а при дворе Акбара записали, что Господа, Баладеву и Субхадру шесть раз в день омывают и облачают заново
+      и всякий раз выносят огромные блюда с пищей. Но раз в год, в полнолуние джйештхи, Их выносят на высокий помост и
+      омывают множеством кувшинов воды — и после этого, как говорят в Пури, Господь «заболевает». Двери святилища
+      закрываются на две недели, никто не видит Его, пока служители-дайты втайне подновляют Его облик. Для Махапрабху
+      эти дни были невыносимой разлукой: Он уходил к морю, в Алаланатху, и плакал там, пока Джаганнатха не открывал Свой
+      лик накануне Ратха-ятры.
+    en: >-
+      In Puri Jagannatha is served like a king — all day long. The Chaitanya-charitamrita says He eats fifty-two times a
+      day, and at Akbar's court it was recorded that the Lord, Baladeva and Subhadra are bathed and dressed anew six
+      times a day, and each time huge platters of food are brought out. But once a year, on the full moon of Jyeshtha,
+      They are carried onto a high platform and bathed with many pitchers of water — and after that, as they say in
+      Puri, the Lord 'falls ill'. The sanctuary doors are closed for two weeks and no one sees Him while the daita
+      servants secretly renew His form. For Mahaprabhu these days were unbearable separation: He went away to the sea,
+      to Alalanatha, and wept there until Jagannatha showed His face again on the eve of the Ratha-yatra.
+  hagiography: ["ЧЧ Мадхья 11.60–63", "ЧЧ Мадхья 1.122", "ЧЧ Мадхья 15.239"]
+  sources: ["Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 128",
+            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Tripathi, p. 223–224, 285–288"]
+  see: [mc-snana-anavasara, mc-jagannatha-six-baths, mc-dayitas, mc-navakalevara, mc-meal-times, mc-mahaprasad,
+        mc-jagannatha-darshan]
+  images: []
+  game: {model: "—", where: ["puri"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-decree-on-the-gate
+  kind: highlight
+  title: {ru: "Указ, высеченный для Самого Господа", en: "A decree carved for the Lord Himself"}
+  rubric: puri
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Надпись Пратапарудры у врат Джая-Виджая (17 июля 1499 г.) — Banerji (1930), Dash и Mukherjee в The Cult of
+      Jagannath (1978); указы на вратах, в т. ч. Капилендры (ок. 1438) об отмене налога на соль и каури, — Kulke (1978).
+      Махапрабху и певица — ЧЧ Антья 13.78–87.
+    en: >-
+      Prataparudra's inscription at the Jaya-Vijaya gate (17 July 1499) — Banerji (1930), Dash and Mukherjee in The
+      Cult of Jagannath (1978); decrees on the gate, including Kapilendra's (c. 1438) abolishing the tax on salt and
+      cowries — Kulke (1978). Mahaprabhu and the singer — CC Antya 13.78–87.
+  text:
+    ru: >-
+      Цари Ориссы высекали свои указы на вратах Джая-Виджая — у входа в святилище, через который проходит каждый
+      паломник, словно докладывая их Самому Джаганнатхе. Указ кончался грозно: кто его нарушит, тот восстаёт против
+      Господа. Так царь Капилендра около 1438 г. отменил налог на соль и на каури. А летом 1499 г., за одиннадцать лет до
+      прихода Махапрабху в Пури, Пратапарудра повелел: на вечерних подношениях храмовые танцовщицы поют только песни
+      «Гита-говинды» Джаядевы и никакие другие. Потому стихи Джаядевы звучали в Пури каждый вечер — и однажды, услышав
+      издали, как певица поёт «Гита-говинду» на мелодию гуджари, Махапрабху в экстазе бросился на голос сквозь колючие
+      кусты, и лишь Говинда успел Его удержать.
+    en: >-
+      The kings of Orissa carved their decrees on the Jaya-Vijaya gate — the entrance to the sanctuary through which
+      every pilgrim passes — as if reporting them to Jagannatha Himself. A decree ended with a threat: whoever breaks it
+      rebels against the Lord. Thus King Kapilendra around 1438 abolished the tax on salt and on cowries. And in the
+      summer of 1499, eleven years before Mahaprabhu came to Puri, Prataparudra ordained that at the evening offerings
+      the temple dancers should sing only the songs of Jayadeva's Gita-govinda and no others. So Jayadeva's verses
+      sounded in Puri every evening — and once, hearing from afar a singer chant the Gita-govinda in the gurjari mode,
+      Mahaprabhu in ecstasy rushed towards the voice through thorny bushes, and only Govinda managed to hold Him back.
+  hagiography: ["ЧЧ Антья 13.78–87"]
+  sources: ["Banerji, History of Orissa (1930), т. I, с. 334, 336",
+            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Kulke, p. 204–208",
+            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Dash, p. 220",
+            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Mukherjee, p. 317"]
+  see: [mc-gita-govinda-decree, mc-jaya-vijaya-gate, mc-sacred-books, mc-gajapati-court, mc-cowrie-money,
+        mc-jagannatha-darshan]
+  images: []
+  game: {model: "—", where: ["puri"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-nine-storey-palace
+  kind: highlight
+  title: {ru: "Дворец в девять ярусов: слоны внизу, царь наверху", en: "A nine-storey palace: elephants below, the king on top"}
+  rubric: travel
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Девятиэтажный дворец Мукунда-девы и крепость Катака — «Айн-и Акбари» (1590-е), т. II, с. 127; Катак у Федеричи
+      (1569). Это через ~30 лет после Махапрабху; дворец Пратапарудры не описан. Махапрабху в Катаке, Сакши-Гопал —
+      ЧЧ Мадхья 5.5–8, 5.123–133, 12.5.
+    en: >-
+      Mukunda-deva's nine-storey palace and the Cuttack fort — the Ain-i Akbari (1590s), vol. II, p. 127; Cuttack in
+      Federici (1569). This is ~30 years after Mahaprabhu; Prataparudra's palace is not described. Mahaprabhu at
+      Cuttack, Sakshi-Gopala — CC Madhya 5.5–8, 5.123–133, 12.5.
+  text:
+    ru: >-
+      Катак, столица царей Ориссы, стоял на мысу, где река Маханади раздваивается, и был обнесён каменной крепостью.
+      Через тридцать лет после Махапрабху последний независимый царь Ориссы Мукунда-дева выстроил здесь дворец в девять
+      ярусов, и описание его попало ко двору Акбара. На нижнем ярусе стояли слоны и кони, выше жили стража и привратники,
+      ещё выше — мастерские, кухня, приёмные залы, личные покои и женская половина, а на самом верху — царская
+      опочивальня. Дворец Пратапарудры, которого знал Господь, до нас не дошёл, но стоял он в той же крепости. А здесь же,
+      в Катаке, Махапрабху приходил к Сакши-Гопалу — Господу, Который Сам пришёл свидетельствовать за бедного брахмана.
+    en: >-
+      Cuttack, the capital of the kings of Orissa, stood on a spit where the Mahanadi river divides, and was ringed by a
+      stone fort. Thirty years after Mahaprabhu the last independent king of Orissa, Mukunda-deva, built a palace here
+      in nine storeys, and its description reached Akbar's court. On the lowest storey stood the elephants and horses;
+      above lived the guards and gatekeepers; higher still were the workshops, the kitchen, the audience halls, the
+      private apartments and the women's quarters, and at the very top the royal bedchamber. Prataparudra's palace, which
+      the Lord knew, has not come down to us, but it stood in the same fort. And here, in Cuttack, Mahaprabhu visited
+      Sakshi-Gopala — the Lord who Himself came to bear witness for a poor brahmin.
+  hagiography: ["ЧЧ Мадхья 5.5–8", "ЧЧ Мадхья 5.123–133", "ЧЧ Мадхья 12.5"]
+  sources: ["Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 127",
+            "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409"]
+  see: [mc-cuttack-palace, mc-orissa-towns, mc-sakshi-gopala, mc-gajapati-court, mc-elephants-horses, mc-road-to-puri]
+  images: []
+  game: {model: "—", where: ["cuttack"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-burned-straw-village
+  kind: highlight
+  title: {ru: "Деревня, которую сжигали каждый год", en: "A village burned down every year"}
+  rubric: travel
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Соломенная деревня у кораблей в Бетор (Butor) — Федеричи (1569), Hakluyt V, с. 410–411 (через 35 лет после
+      Махапрабху); пальмовые хижины Гауды — Пиреш, с. 91. Хижина Шридхара и слетевшая солома — ЧБ Ади 12.184–205.
+    en: >-
+      The straw village by the ships at Betor/Butor — Federici (1569), Hakluyt V, p. 410–411 (35 years after
+      Mahaprabhu); Gauda's palm huts — Pires, p. 91. Shridhara's hut and its blown-off thatch — CB Adi 12.184–205.
+  text:
+    ru: >-
+      Солома и бамбук в Бенгалии так дёшевы, что дом можно было поставить за день. Ниже Сатгаона, там, куда по Ганге
+      поднимались большие морские корабли, каждый год на время стоянки вырастала целая деревня — соломенные дома и
+      лавки, где торговали рисом, тканями и всем, что нужно мореходам. Когда корабли уходили, каждый поджигал свой
+      домик, и на берегу оставались лишь пепелища — до следующего сезона. Даже в столице султана, по слухам, дошедшим до
+      португальцев, почти все жилища были хижинами из пальмовых листьев. В соломенной хижине жил и бедный Шридхар,
+      продавец банановых листьев и чашечек из коры; юный Нимай поддразнивал его: с крыши слетела вся солома, — а на
+      этой кровле росла тыква, которую Господь забирал себе.
+    en: >-
+      Straw and bamboo were so cheap in Bengal that a house could be put up in a day. Below Satgaon, where the great
+      sea-going ships came up the Ganges, a whole village sprang up every year for the trading season — straw houses and
+      shops selling rice, cloth and everything sailors need. When the ships left, each man set fire to his little house,
+      and only ashes remained on the bank until the next season. Even in the sultan's capital, by reports that reached the
+      Portuguese, nearly all dwellings were huts of palm leaves. Poor Shridhara, a seller of banana leaves and bark cups,
+      lived in a straw hut; young Nimai teased him that all the thatch had blown off his roof — and on that roof grew a
+      gourd that the Lord took for Himself.
+  hagiography: ["ЧБ Ади 12.184–205", "ЧЧ Ади 10.67–68"]
+  sources: ["Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 410–411",
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 91"]
+  see: [mc-straw-village, mc-chala-hut, mc-bamboo, mc-shridhar-hut, mc-river-trade, mc-merchants-saptagram,
+        mc-hl-gauda-palm-huts]
+  images: []
+  game: {model: "—", where: ["navadvipa/ganga-ghat"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-sugar-in-leather
+  kind: highlight
+  title: {ru: "Сахар в кожаных мешках", en: "Sugar in leather sacks"}
+  rubric: kitchen
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Сахар-порошок в ткани, обтянутой сыромятной кожей, вывоз кораблями — Барбоза (ок. 1516); сахар Бенгалии — также
+      Вартема (ок. 1505), Федеричи (1569), Фитч (1586), Тарафдар (1965). Сахарные сладости в житиях — ЧЧ Антья 6.56–58,
+      10.13–40, Мадхья 14.25–34 (падма-чини).
+    en: >-
+      Powdered sugar in cloth covered with rawhide, shipped by the boatload — Barbosa (c. 1516); Bengal sugar — also
+      Varthema (c. 1505), Federici (1569), Fitch (1586), Tarafdar (1965). Sugar sweets in the hagiographies — CC Antya
+      6.56–58, 10.13–40, Madhya 14.25–34 (padma-chini).
+  text:
+    ru: >-
+      Бенгалия была одной из сахарниц Азии. Белый сахар здесь делали отменный, но, как удивлялся португалец Барбоза, не
+      отливали его в твёрдые головы, как в Европе, а оставляли рассыпчатым порошком. Его насыпали в мешки из ткани,
+      обтягивали сыромятной кожей и плотно зашивали — такими тюками грузили целые корабли в Малабар, Камбей и дальше. В
+      лавках продавали всё — от тёмного тростникового гура до кханды и белого сахара. Из него пекли и варили угощения
+      для Господа: сладкие шарики из аниса и кориандра в сахарном сиропе, которые Дамаянти отправляла в Пури, а в самом
+      Пури — сахар, отлитый в форме лотоса, *падма-чини*.
+    en: >-
+      Bengal was one of the sugar bowls of Asia. Its white sugar was excellent, but, as the Portuguese Barbosa noted with
+      surprise, it was not cast into hard loaves as in Europe but left as a loose powder. It was poured into cloth sacks
+      covered with rawhide and sewn up tight — whole ships were loaded with such bales for Malabar, Cambay and beyond. In
+      the shops everything was sold, from dark cane gur to khanda and white sugar. From it treats were made for the Lord:
+      balls of anise and coriander in sugar syrup that Damayanti sent to Puri, and in Puri itself sugar moulded in the
+      shape of a lotus, padma-chini.
+  hagiography: ["ЧЧ Антья 10.13–40", "ЧЧ Мадхья 14.25–34"]
+  sources: ["Barbosa (ок. 1516), пер. Stanley 1866, с. 179",
+            "Varthema (ок. 1505), пер. Jones–Badger 1863, с. 212",
+            "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 411",
+            "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 110",
+            "Tarafdar, Husain Shahi Bengal (1965), с. 148–149"]
+  see: [mc-sugar-trade, mc-sugar, mc-sugarcane-gur, mc-raghava-jhali, mc-jagannatha-sweets, mc-sea-trade-malacca,
+        mc-ukhda-khaichur]
+  images: []
+  game: {model: "—", where: ["navadvipa/market"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-born-in-eclipse
+  kind: highlight
+  title: {ru: "Явление под крики «Хари!»: затмение и дождь", en: "Born to cries of 'Hari!': an eclipse and rain"}
+  rubric: rites
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Затмение в ночь пхалгуна-пурнимы 1486 г. (1407 Шака), толпы у Ганги — ЧЧ Ади 13.89–103, ЧБ Ади 3.2–5; конец голода
+      и дожди как объяснение имени Вишвамбхара — ЧБ Ади 4.47 («засуха» в переводе — пояснение по смыслу), ЧЧ Ади 3.33.
+    en: >-
+      The eclipse on the night of Phalguna Purnima 1486 (1407 Shaka), crowds at the Ganges — CC Adi 13.89–103, CB Adi
+      3.2–5; the end of famine and the rains as the explanation of the name Vishvambhara — CB Adi 4.47 ('drought' in the
+      translation is an explanatory gloss), CC Adi 3.33.
+  text:
+    ru: >-
+      Во время затмения, по обычаю, бежали к Ганге омыться, повторяли имена Бога и раздавали дары брахманам и бедным.
+      В весеннее полнолуние 1486 г. луну закрыл Раху, и вся Надия устремилась к реке с криками «Хари!» — даже те, кто
+      прежде никогда не произносил святого имени; мусульмане передразнивали поющих — и тоже повторяли имя. Адвайта и
+      Харидас, Шривас и Чандрашекхар омылись в Ганге и мысленно раздавали дары, ещё не понимая, отчего так ликует сердце.
+      В эту ночь в доме Джаганнатхи Мишры явился Господь. А жители Навадвипы потом говорили, что как только родился этот
+      ребёнок, кончился голод и крестьяне получили долгожданный дождь, — потому Его и назвали Вишвамбхарой, «Питающим
+      мир».
+    en: >-
+      During an eclipse, by custom, people ran to the Ganges to bathe, repeated the names of God and gave gifts to
+      brahmins and the poor. On the spring full moon of 1486 Rahu covered the moon, and all Nadia rushed to the river
+      crying 'Hari!' — even those who had never before uttered the holy name; Muslims mimicked the singers — and repeated
+      the name too. Advaita and Haridasa, Shrivasa and Chandrashekhara bathed in the Ganges and gave gifts in their
+      minds, not yet understanding why their hearts rejoiced so. On that night the Lord appeared in Jagannatha Mishra's
+      house. And the people of Navadvipa said afterwards that as soon as this child was born, the famine ended and the
+      farmers received long-awaited rain — that is why He was named Vishvambhara, 'Sustainer of the world'.
+  hagiography: ["ЧЧ Ади 13.89–103", "ЧБ Ади 3.2–5", "ЧБ Ади 4.47", "ЧЧ Ади 3.33"]
+  sources: []
+  see: [mc-eclipse-bath, mc-rain-at-birth, mc-ganga-puja, mc-hari-bol, mc-shaka-era, mc-lunar-calendar, mc-hl-bitter-name]
+  images: []
+  game: {model: "—", where: ["ganga-ghat"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-baby-chooses-book
+  kind: highlight
+  title: {ru: "Младенец выбирает книгу, школьник — мел", en: "The baby chooses a book, the schoolboy a piece of chalk"}
+  rubric: rites
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Выбор предмета — ЧБ Ади 4.53–57; восьмой день и «восемь бобов» — Лочан, Ади ч. 1, ст. 84 (подробности обряда —
+      этнография XIX в., Bose 1881); мел в руку — ЧЧ Ади 14.94, ЧБ Ади 6.2 (обряд *хате-кхади* — Тарафдар 1965); буквы и
+      лигатуры, «ка, кха, га, гха» — ЧБ Ади 6.1–8; капли чернил — ЧБ Ади 6.46.
+    en: >-
+      The choice of objects — CB Adi 4.53–57; the eighth day and 'eight beans' — Lochana, Adi ch. 1, v. 84 (rite details
+      from 19th-c. ethnography, Bose 1881); chalk in the hand — CC Adi 14.94, CB Adi 6.2 (the hate-khadi rite — Tarafdar
+      1965); letters and ligatures, 'ka, kha, ga, gha' — CB Adi 6.1–8; ink drops — CB Adi 6.46.
+  text:
+    ru: >-
+      Чтобы угадать склонности ребёнка, перед ним раскладывали рис, зерно, книги, монеты, золото и серебро. «Вишвамбхара,
+      выбери, что Тебе по душе», — сказал Джаганнатха Мишра, и малыш, не взглянув на остальное, обнял «Шримад-Бхагаватам».
+      Женщины закричали «Джая!»: будет великим учёным, — а кто-то сказал: «Он станет великим вайшнавом». Ещё раньше, на
+      восьмой день после рождения, детям на радость раздавали «восемь видов бобов». Учёбу начинали обрядом «мел в руку»:
+      в благой день отец вкладывал сыну кусочек мела, и тот выводил первые буквы. Нимай запоминал букву с одного взгляда,
+      хором с другими твердил «ка, кха, га, гха» и за несколько дней прошёл все лигатуры, а домой возвращался в пыли и в
+      каплях чернил.
+    en: >-
+      To divine a child's inclinations, rice, grain, books, coins, gold and silver were laid out before him.
+      'Vishvambhara, choose what pleases You,' said Jagannatha Mishra, and the baby, without a glance at the rest,
+      embraced the Shrimad-Bhagavatam. The women cried 'Jaya!' — He will be a great scholar — and someone said, 'He will
+      be a great Vaishnava.' Earlier still, on the eighth day after birth, 'eight kinds of beans' were handed out for the
+      children's delight. Schooling began with the 'chalk in the hand' rite: on an auspicious day the father put a piece
+      of chalk in his son's hand, and the boy traced his first letters. Nimai remembered a letter at a single glance,
+      chanted 'ka, kha, ga, gha' in chorus with the others, mastered all the ligatures in a few days, and came home dusty
+      and spattered with ink.
+  hagiography: ["ЧБ Ади 4.53–57", "Лочан, Ади-кханда, ч. 1, ст. 84", "ЧЧ Ади 14.94", "ЧБ Ади 6.1–8", "ЧБ Ади 6.46"]
+  sources: ["Tarafdar, Husain Shahi Bengal (1965), с. 335", "Bose 1881, с. 25–26"]
+  see: [mc-object-choice, mc-ashta-kalai, mc-vidyarambha, mc-pathshala, mc-manuscript-ink, mc-sacred-books,
+        mc-namakarana]
+  images: []
+  game: {model: "—", where: ["mishra-house/courtyard"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-dawn-music-and-the-poor
+  kind: highlight
+  title: {ru: "Музыка до рассвета и бедняк, которого кормит деревня", en: "Music before dawn and a poor man fed by his village"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Утренние музыканты — Ма Хуань (1433), с. 438; бедных кормят семьи деревни по очереди, женщины без косметики с узлом
+      на затылке — Фэй Синь (1436), с. 443; оба — по посольству 1415 г., за 70 лет до Махапрабху.
+    en: >-
+      Morning musicians — Ma Huan (1433), p. 438; the poor fed in turn by village families, women without cosmetics with
+      a knot at the nape — Fei Xin (1436), p. 443; both from the 1415 embassy, 70 years before Mahaprabhu.
+  text:
+    ru: >-
+      Китайских гостей Бенгалии больше всего удивляли не дворцы, а будни. Ещё до рассвета у ворот знатных домов
+      появлялись музыканты с зурной и барабаном: начинали тихо, потом звук нарастал и ускорялся — и, отыграв, они шли к
+      следующим воротам, а к завтраку обходили дома снова, и им давали еду или монету. Если в деревне был человек,
+      которому совсем нечего есть, его кормили семьи этой деревни — каждая в свой день, по очереди; ходить с протянутой
+      рукой по чужим деревням ему не позволяли. Женщины, заметил Фэй Синь, косметикой не пользовались и собирали волосы
+      узлом на затылке. Накормить голодного и гостя считалось долгом домохозяина.
+    en: >-
+      What most surprised Bengal's Chinese visitors was not the palaces but everyday life. Before dawn musicians with
+      shawm and drum appeared at the gates of noble houses: they began softly, then the sound swelled and quickened —
+      and, having played, they moved on to the next gate, and by breakfast went round the houses again and were given
+      food or a coin. If a village had someone with nothing at all to eat, the village families fed him — each on its
+      own day, in turn; he was not allowed to go begging in other villages. Women, Fei Xin noticed, used no cosmetics and
+      gathered their hair in a knot at the nape. To feed the hungry and the guest was a householder's duty.
+  hagiography: []
+  sources: ["Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 438",
+            "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443",
+            "Tarafdar, Husain Shahi Bengal (1965), с. 294–295"]
+  see: [mc-dawn-musicians, mc-village-feeds-poor, mc-sari, mc-guest-reception, mc-wedding-instruments,
+        mc-hl-rose-water-embassy]
+  images: []
+  game: {model: "—", where: ["navadvipa"], notes: "сводная карточка «знаете ли вы»"}
