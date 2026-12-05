@@ -46,3 +46,334 @@
         mc-new-world-plants-absent, mc-vaidya-pharmacy]
   images: []
   game: {model: "—", where: ["mishra-house/kitchen"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-cowrie-chicken
+  kind: highlight
+  title: {ru: "Курица за 448 ракушек", en: "A chicken for 448 shells"}
+  rubric: town
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Каури как деньги Бенгалии и Ориссы, привоз с Мальдив, счёт и курица ≈ 448 каури — Пиреш (1512–15, со слов купцов),
+      Ван Даюань (1349), Ма Хуань (1433), «Айн-и Акбари» (см. mc-cowrie-money). Цены кокоса, прасада и милостыни —
+      жития: ЧЧ Мадхья 15.70–72, Антья 9.40, 10.154–156 (в переводе ЧЧ «пайсы» — анахронизм, в оригинале ганды и паны).
+      Счёт ганда/пана у разных авторов немного расходится.
+    en: >-
+      Cowries as the money of Bengal and Orissa, their import from the Maldives, the reckoning and a chicken at ≈ 448
+      cowries — Pires (1512–15, from merchants' reports), Wang Dayuan (1349), Ma Huan (1433), the Ain-i Akbari (see
+      mc-cowrie-money). Prices of coconuts, prasada and alms — the hagiographies: CC Madhya 15.70–72, Antya 9.40,
+      10.154–156 (the CC translation's 'paisa' is an anachronism; the original has gandas and panas). Authors differ
+      slightly on the ganda/pana reckoning.
+  text:
+    ru: >-
+      В кошельке бенгальца звенело не серебро, а ракушки: мелкие белые каури, которые корабли везли с Мальдивских
+      островов в обмен на рис. Их считали четвёрками — четыре каури составляли ганду, двадцать ганд — пану, то есть
+      восемьдесят раковин. По словам португальца Пиреша, хорошая курица стоила около 448 каури, а за одну серебряную
+      тангку давали почти девять тысяч раковин — простой человек мог за всю жизнь не держать в руках столько серебра.
+      Кокос на рынке Пури стоил пять ганд, двадцать раковин; Рагхава Пандит за самые сладкие кокосы для Господа платил
+      в шестнадцать раз дороже. Милостыня санньяси — те же двадцать каури, а прасада Джаганнатхи на две паны хватало,
+      чтобы угостить Махапрабху обедом.
+    en: >-
+      What jingled in a Bengali's purse was not silver but shells: little white cowries that ships brought from the
+      Maldive Islands in exchange for rice. They were counted in fours — four cowries made a ganda, twenty gandas a pana,
+      that is, eighty shells. According to the Portuguese Pires, a good chicken cost about 448 cowries, and one silver
+      tanka fetched nearly nine thousand shells — an ordinary man might never in his life hold so much silver. A coconut
+      in the Puri market cost five gandas, twenty shells; Raghava Pandita paid sixteen times as much for the sweetest
+      coconuts for the Lord. Alms for a sannyasi were the same twenty cowries, and two panas' worth of Jagannatha's
+      prasada was enough to treat Mahaprabhu to a meal.
+  hagiography: ["ЧЧ Мадхья 15.70–72 (кокос — 5 ганд; у Рагхавы — 4 паны)", "ЧЧ Антья 9.40 (подаяние — 5 ганд)",
+                "ЧЧ Антья 10.154–156 (прасад на 2 паны)", "ЧБ Ади 12.111, 12.147 (Нимай берёт ткань и раковины в долг)"]
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 93–95",
+            "Wang Dayuan, «Дао-и чжи-люэ» (1349), пер. Rockhill, T'oung Pao 16 (1915), с. 435–436",
+            "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 437",
+            "Hobson-Jobson (1903), s.v. Cowry, с. 269–270",
+            "Tarafdar, Husain Shahi Bengal (1965), с. 151–152"]
+  see: [mc-cowrie-money, mc-food-prices, mc-prices, mc-silver-taka, mc-gold-mohur, mc-phullara-market, mc-hat-market,
+        mc-coconut-water]
+  images: []
+  game: {model: "—", where: ["navadvipa/market"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-sixty-dandas
+  kind: highlight
+  title: {ru: "Сутки из шестидесяти данд", en: "A day of sixty dandas"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Счёт времени — ЧЧ Мадхья 20.386–388 и употребление в житиях (ЧЧ Антья 6.160, Мадхья 1.56; ЧБ Ади 6.135, Мадхья
+      9.9, 28.46); тот же счёт у Бабура (1526) и водяные часы с плавающей чашей — Hobson-Jobson (1903), s.v. GHURRY,
+      PUHUR; данда = 24 мин — Prinsep (1858). См. mc-danda-prahara.
+    en: >-
+      The reckoning — CC Madhya 20.386–388 and its use in the hagiographies (CC Antya 6.160, Madhya 1.56; CB Adi 6.135,
+      Madhya 9.9, 28.46); the same reckoning in Babur (1526) and the water-clock with a floating bowl — Hobson-Jobson
+      (1903), s.v. GHURRY, PUHUR; danda = 24 min — Prinsep (1858). See mc-danda-prahara.
+  text:
+    ru: >-
+      Часов со стрелками в Навадвипе не знали, и сутки делили не на 24 часа, а на 60 данд — по 24 минуты каждая.
+      В храмах и при дворах время отмеряла медная чаша с крошечным отверстием в дне: поставленная в кадку с водой,
+      она тонула ровно за одну данду, и сторож ударял в гонг. Дни и ночи делили на восемь «страж»-прахар, по четыре
+      на свет и на тьму, поэтому жития говорят: «танцевал всю вторую прахару», «за четыре данды до рассвета»,
+      «школьник Нимай проводит в учёбе две прахары». Две данды составляли мухурту, а брахма-мухурта перед рассветом
+      считалась лучшим временем, чтобы помнить о Господе. Даже о великом отречении Рагхунатхи даса говорили этой
+      мерой: на еду и сон он оставлял себе не больше четырёх данд в сутки.
+    en: >-
+      Nobody in Navadvipa knew clocks with hands, and the day was divided not into 24 hours but into 60 dandas of 24
+      minutes each. In temples and at court time was measured by a copper bowl with a tiny hole in its bottom: set in a
+      tub of water, it sank in exactly one danda, and the watchman struck a gong. Day and night were each divided into
+      four 'watches', praharas — eight in all — so the hagiographies say 'He danced through the whole second prahara',
+      'four dandas before dawn', 'the schoolboy Nimai spends two praharas at his studies'. Two dandas made a muhurta,
+      and the brahma-muhurta before dawn was held the best time for remembering the Lord. Even Raghunatha Dasa's great
+      renunciation was told in this measure: for food and sleep he allowed himself no more than four dandas a day.
+  hagiography: ["ЧЧ Мадхья 20.386–388", "ЧЧ Антья 6.160", "ЧЧ Антья 6.310", "ЧЧ Мадхья 1.56", "ЧБ Ади 6.135",
+                "ЧБ Мадхья 9.9", "ЧБ Мадхья 28.46"]
+  sources: ["H. Yule, A. C. Burnell, Hobson-Jobson, 1903, s.v. GHURRY, PUHUR (Бабур, 1526)",
+            "J. Prinsep, Essays on Indian Antiquities… Useful Tables, 1858, vol. II, p. 151"]
+  see: [mc-danda-prahara, mc-meal-times, mc-night, mc-lunar-calendar, mc-shaka-era, mc-astrologer]
+  images: []
+  game: {model: "—", where: ["navadvipa"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-no-tea-no-tobacco
+  kind: highlight
+  title: {ru: "Ни чая, ни табака, ни картошки", en: "No tea, no tobacco, no potatoes"}
+  rubric: kitchen
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Позднее появление американских растений — Achaya (1998), Watt (1889–96), см. mc-new-world-plants-absent; бетель
+      вместо чая для гостей — Ма Хуань (1433); табак в бетельной жвачке лишь после конца XVI в. — Achaya (1998), s.v.
+      tobacco. Гирлянды и пан в житиях — ЧБ Ади 4.21, 10.87; ЧЧ Мадхья 3.43–50.
+    en: >-
+      The late arrival of American plants — Achaya (1998), Watt (1889–96), see mc-new-world-plants-absent; betel
+      instead of tea for guests — Ma Huan (1433); tobacco in the betel quid only after the late 16th c. — Achaya (1998),
+      s.v. tobacco. Garlands and pan in the hagiographies — CB Adi 4.21, 10.87; CC Madhya 3.43–50.
+  text:
+    ru: >-
+      Загляните на кухню Шачи-маты — и не найдёте там ни картофеля, ни томатов, ни кукурузы: эти растения пришли из
+      Америки, а до Бенгалии добрались много позже Махапрабху. Не было ни ананасов, ни папайи, ни гуавы, ни кешью.
+      Гостя не угощали чаем — китайский посол Ма Хуань в 1433 г. с удивлением записал, что в Бенгалии вместо чая
+      подносят бетель. Пан с арекой и известью жевали все, но табака в нём не было: табак ввезли лишь в конце XVI в.,
+      и никто тогда не курил. А гирлянды для Господа плели не из оранжевых бархатцев, привычных нам по храмам, а из
+      жасмина, чампаки, бакулы, кадамбы, лотосов и туласи.
+    en: >-
+      Look into Mother Shachi's kitchen and you will find no potatoes, tomatoes or maize: these plants came from America
+      and reached Bengal long after Mahaprabhu. There were no pineapples, papayas, guavas or cashews. A guest was not
+      offered tea — the Chinese envoy Ma Huan noted with surprise in 1433 that in Bengal betel is served instead of tea.
+      Everyone chewed pan with areca and lime, but there was no tobacco in it: tobacco was brought in only at the end of
+      the 16th century, and nobody smoked then. And garlands for the Lord were woven not of the orange marigolds we know
+      from temples today but of jasmine, champaka, bakula, kadamba, lotuses and tulasi.
+  hagiography: ["ЧЧ Мадхья 3.43–50", "ЧЧ Антья 10.136", "ЧБ Ади 4.21", "ЧБ Ади 10.87"]
+  sources: ["Achaya, A Historical Dictionary of Indian Food (1998), s.v. chilli, potato, tobacco, tomato, pineapple, papaya, guava, cashew, maize",
+            "Watt, Dictionary of the Economic Products of India (1889–96): Capsicum, Nicotiana",
+            "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 439"]
+  see: [mc-new-world-plants-absent, mc-pan, mc-betel-seller, mc-jasmines, mc-champaka, mc-hl-pungency-without-chili,
+        mc-guest-reception]
+  images: []
+  game: {model: "—", where: ["mishra-house/kitchen"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-gauda-palm-huts
+  kind: highlight
+  title: {ru: "Столица из пальмовых хижин", en: "A capital of palm-leaf huts"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Хижины из пальмовых листьев, кирпичный дом царя, ок. 40 000 жителей — Пиреш (1512–15, со слов купцов), с. 90–91;
+      улицы с деревьями и толпы — Баррош (1530-е); вал, ров, ворота и Фируз-минар (1489) — промеры руин (Abid Ali, 1931);
+      «Ганг течёт с неба» — Пиреш, с. 91. Рамакели — ЧЧ Мадхья 1.166–181, ЧБ Антья 4.5.
+    en: >-
+      Palm-leaf huts, the king's brick house, about 40,000 inhabitants — Pires (1512–15, from merchants' reports),
+      p. 90–91; tree-lined streets and crowds — Barros (1530s); rampart, moat, gates and the Firuz Minar (1489) — survey
+      of the ruins (Abid Ali, 1931); 'the Ganges flows from heaven' — Pires, p. 91. Ramakeli — CC Madhya 1.166–181,
+      CB Antya 4.5.
+  text:
+    ru: >-
+      Гауда, столица султана, тянулась вдоль Ганги на несколько миль, а широкие улицы обсаживали деревьями ради тени.
+      Португальцы слышали, что жилища там почти все — хижины из пальмовых листьев, и лишь дом царя сложен из кирпича;
+      жителей — около сорока тысяч. Зато цитадель окружал земляной вал высотой с трёхэтажный дом и ров шириной с реку,
+      в город входили через длинные кирпичные ворота с узорами из красного кирпича, а над крышами поднималась башня
+      Фируз-минар, построенная за три года до явления Махапрабху. Бенгальцы, говорил Пиреш, верят, что их Ганга течёт
+      с неба. В нескольких милях от столицы, в брахманской деревне Рамакели, жили министры султана — будущие Рупа и
+      Санатана, к которым однажды ночью пришёл Господь.
+    en: >-
+      Gauda, the sultan's capital, stretched for several miles along the Ganges, and its broad streets were planted
+      with trees for shade. The Portuguese heard that nearly all its dwellings were huts of palm leaves and only the
+      king's house was built of brick; it had some forty thousand inhabitants. Yet the citadel was ringed by an earthen
+      rampart as high as a three-storey house and a moat as wide as a river; one entered through long brick gateways
+      patterned in red brick, and above the roofs rose the Firuz Minar, built three years before Mahaprabhu's
+      appearance. The Bengalis, Pires said, believe their Ganges flows down from heaven. A few miles from the capital,
+      in the brahmin village of Ramakeli, lived the sultan's ministers — the future Rupa and Sanatana, whom the Lord
+      once visited by night.
+  hagiography: ["ЧЧ Мадхья 1.166–181", "ЧБ Антья 4.5–35"]
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 90–91",
+            "Abid Ali, Memoirs of Gaur and Pandua, ed. Stapleton (1931), с. 34, 50–53",
+            "Баррош (1530-е), по прим. Бадджера в Varthema (1863), с. 211",
+            "Tarafdar, Husain Shahi Bengal (1965), с. 127–128"]
+  see: [mc-gauda-citadel, mc-ramakeli, mc-sultan-gauda, mc-habshi-court, mc-royal-ministers, mc-embassy-pandua-1415,
+        mc-chala-hut]
+  images: []
+  game: {model: "—", where: ["gauda"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-who-kills-the-king
+  kind: highlight
+  title: {ru: "«Кто убьёт царя — тот и царь»", en: "'Whoever kills the king is king'"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Абиссинский период (1487–1493), евнухи и обычай престолонаследия — Пиреш (1512–15, со слов купцов), с. 8, 88–89;
+      тот же обычай у Бабура (Babur-nama, пер. Beveridge 1922, II, с. 482–483). ⚠ Пиреш, вероятно, повторяет устаревшие
+      к его времени сведения. Прошлое Хусейн-шаха и его слова о Господе — ЧЧ Мадхья 25.180–186, 1.168–181; ЧБ Антья
+      4.55–66.
+    en: >-
+      The Abyssinian period (1487–1493), the eunuchs and the custom of succession — Pires (1512–15, from merchants'
+      reports), p. 8, 88–89; the same custom in Babur (Babur-nama, tr. Beveridge 1922, II, p. 482–483). ⚠ Pires
+      probably repeats information already out of date in his time. Husain Shah's past and his words about the Lord —
+      CC Madhya 25.180–186, 1.168–181; CB Antya 4.55–66.
+  text:
+    ru: >-
+      Вскоре после явления Махапрабху, в 1487 г., трон Гауды захватили абиссинцы-хабши — привезённые некогда рабами и
+      ставшие дворцовой стражей. Шесть лет султаны сменяли друг друга через убийство, и в Бенгалии говорили: кто убьёт
+      царя, тот и станет царём, — ведь без воли Бога царя не убить; купцы же торговали спокойно, смена правителя не
+      вызывала смуты. Евнухи из хабши служили в покоях и становились вельможами, а слава «страны евнухов» ещё долго
+      ходила среди заморских купцов. Конец этому положил Хусейн-шах, который, по житиям, когда-то служил у землевладельца
+      Субуддхи Рая. Услышав о Шри Чайтанье в Рамакели, этот султан рассудил: за кем без жалованья идут тысячи — тот не
+      простой человек, — и велел никому не чинить Ему помех.
+    en: >-
+      Soon after Mahaprabhu's appearance, in 1487, the throne of Gauda was seized by Abyssinians (habshis) — once
+      brought in as slaves and risen to be the palace guard. For six years sultans followed one another by murder, and
+      in Bengal people said that whoever kills the king becomes king, since without God's will no king can be slain;
+      merchants meanwhile traded in peace, for a change of ruler caused no turmoil. Habshi eunuchs served in the inner
+      apartments and rose to be nobles, and the fame of 'the land of eunuchs' long circulated among merchants overseas.
+      Husain Shah put an end to this — the man who, by the hagiographies, had once served the landholder Subuddhi Raya.
+      Hearing of Shri Chaitanya at Ramakeli, this sultan reasoned that one whom thousands follow without wages is no
+      ordinary man, and ordered that no one hinder Him.
+  hagiography: ["ЧЧ Мадхья 1.168–181", "ЧЧ Мадхья 25.180–186", "ЧБ Антья 4.55–66"]
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 8, 88–89",
+            "Babur-nama, пер. Beveridge 1922, т. II, с. 482–483",
+            "Sarkar (ed.), History of Bengal II (1948), гл. VII (Habibullah), с. 143–160"]
+  see: [mc-habshi-court, mc-sultan-gauda, mc-gauda-citadel, mc-royal-ministers, mc-ramakeli, mc-muslims-in-the-lilas]
+  images: []
+  game: {model: "—", where: ["gauda"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-rose-water-embassy
+  kind: highlight
+  title: {ru: "Розовая вода вместо вина: китайские послы у султана", en: "Rose water instead of wine: Chinese envoys at the sultan's court"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Посольство 1415 г. — Фэй Синь (1436) и Ма Хуань (1433), пер. Rockhill (1915); это за 70 лет до явления
+      Махапрабху, и столица была ещё в Пандуа (см. mc-embassy-pandua-1415). Бетель вместо чая — Ма Хуань, с. 439;
+      бумага из коры — там же, с. 440. Жития о посольствах не говорят.
+    en: >-
+      The 1415 embassy — Fei Xin (1436) and Ma Huan (1433), tr. Rockhill (1915); this was 70 years before Mahaprabhu's
+      appearance, and the capital was still at Pandua (see mc-embassy-pandua-1415). Betel instead of tea — Ma Huan,
+      p. 439; bark paper — ibid., p. 440. The hagiographies say nothing of embassies.
+  text:
+    ru: >-
+      За семьдесят лет до явления Махапрабху в Бенгалию приплыли послы китайского императора. В Читтагонге их встретили
+      тысяча людей и коней, дальше путь шёл шестнадцать переходов со слонами до Сонаргаона и ещё двадцать — до столицы
+      Пандуа с мощными стенами и рядами лавок. Колонны приёмного зала были обиты латунью с резными цветами и зверями,
+      по сторонам стояли сотни зонтов из павлиньих перьев и воины на слонах, а султан сидел, скрестив ноги, с мечом на
+      коленях. На пиру вина не подавали — пили подслащённую розовую воду, — и одарили послов золотыми тазами, кувшинами
+      и чашами. Китайцев поразили и другие мелочи: гостей тут угощают бетелем вместо чая, а бумагу делают из коры
+      дерева — белую и гладкую, «как оленья кожа».
+    en: >-
+      Seventy years before Mahaprabhu's appearance, envoys of the Chinese emperor sailed to Bengal. At Chittagong a
+      thousand men and horses met them; the road ran sixteen stages with elephants to Sonargaon and twenty more to the
+      capital Pandua with its mighty walls and rows of shops. The pillars of the audience hall were sheathed in brass
+      carved with flowers and beasts, hundreds of peacock-feather parasols and warriors on elephants stood on either
+      side, and the sultan sat cross-legged with a sword across his knees. At the feast no wine was served — they drank
+      sweetened rose water — and the envoys were presented with golden basins, ewers and cups. Small things struck the
+      Chinese too: here guests are offered betel instead of tea, and paper is made from tree bark — white and smooth
+      'like deerskin'.
+  hagiography: []
+  sources: ["Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 440–442",
+            "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 436–440",
+            "Tarafdar, Husain Shahi Bengal (1965), с. 129"]
+  see: [mc-embassy-pandua-1415, mc-sultan-gauda, mc-bark-paper, mc-pan, mc-chamara-chhatra, mc-elephants-horses,
+        mc-hl-gauda-palm-huts]
+  images: []
+  game: {model: "—", where: ["gauda"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-long-hair
+  kind: highlight
+  title: {ru: "Нимай с длинными кудрями", en: "Nimai of the long curls"}
+  rubric: dress
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Кудри Нимая, узел на макушке, масло амалаки, «сухие волосы», печаль о локонах — ЧБ Ади 6.131, 8.185, 13.63;
+      Мадхья 3.185, 7.64, 9.122; ЧЧ Мадхья 3.152; Лочан, Ади ч. 7.531. Общая картина «до XVI в. бенгальцы носили длинные
+      умащённые волосы» — Sen (1911), с. 389; стрижка «бабри» при мусульманах — Das Gupta (1935). Бритьё в Катве —
+      см. mc-sannyasa-shaving.
+    en: >-
+      Nimai's curls, the topknot, amalaki oil, 'dry hair', the grief over the locks — CB Adi 6.131, 8.185, 13.63;
+      Madhya 3.185, 7.64, 9.122; CC Madhya 3.152; Lochana, Adi ch. 7.531. The general picture 'before the 16th c.
+      Bengalis wore long, oiled hair' — Sen (1911), p. 389; the shoulder-length 'babri' cut under Muslim rule — Das
+      Gupta (1935). The shaving at Katwa — see mc-sannyasa-shaving.
+  text:
+    ru: >-
+      Бенгальцы времён Махапрабху не стриглись коротко: мужчины отпускали длинные волосы, умащали их душистым маслом и
+      собирали в узел на макушке. У юного Нимая были чёрные вьющиеся кудри; их мыли отваром плодов амалаки и смазывали
+      маслом, и если у кого-то волосы оставались сухими, все понимали: сегодня он не купался в Ганге. Преданные порой
+      сами расчёсывали Господу волосы. Поэтому день санньясы в Катве стал днём плача: цирюльник, сбривая эти локоны,
+      рыдал вместе со всеми — и лишь увидев новый облик Господа, преданные утешились. Позже, при мусульманских
+      правителях, мужчины-индусы стали стричь волосы до плеч, но в юности Нимая длинные волосы были привычны всем.
+    en: >-
+      Bengalis of Mahaprabhu's time did not cut their hair short: men let it grow long, anointed it with fragrant oil
+      and gathered it in a knot on top of the head. Young Nimai had black curly locks; they were washed with a decoction
+      of amalaki fruit and oiled, and if someone's hair stayed dry, everyone knew he had not bathed in the Ganges that
+      day. Devotees sometimes combed the Lord's hair themselves. That is why the day of sannyasa at Katwa became a day of
+      weeping: the barber wept with everyone as he shaved those locks — and only on seeing the Lord's new form were the
+      devotees consoled. Later, under Muslim rulers, Hindu men began to wear their hair to the shoulder, but in Nimai's
+      youth long hair was usual for all.
+  hagiography: ["ЧБ Ади 6.131", "ЧБ Ади 8.185", "ЧБ Ади 13.63", "ЧБ Мадхья 3.185", "ЧБ Мадхья 7.64",
+                "ЧБ Мадхья 9.122", "ЧБ Мадхья 28.139–153 (цирюльник в Катве)", "ЧЧ Мадхья 3.152",
+                "Лочан, Ади-кханда, ч. 7, ст. 531"]
+  sources: ["Sen 1911, с. 389",
+            "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 10–12"]
+  see: [mc-mens-hair, mc-sannyasa-shaving, mc-oil-before-bath, mc-cleansers, mc-amalaki, mc-tilak-shikha-thread,
+        mc-sannyasa-katwa]
+  images: []
+  game: {model: "—", where: ["ganga-ghat", "mishra-house/courtyard"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-bitter-name
+  kind: highlight
+  title: {ru: "Горькое имя от злых духов", en: "A bitter name against evil spirits"}
+  rubric: rites
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Имя «Нимай» как защита — ЧЧ Ади 13.117; ЧБ Ади 4.44–50; Лочан, Ади ч. 1, ст. 82–83; Мурари 1.2.5; тигриный коготь
+      в золоте — ЧЧ Ади 13.113. Обычай отвращающих имён — Bose (1881), с. 28 (XIX в.); значение когтя-оберега —
+      народное поверье (по карточке mc-tiger-claw — проверить для XVI в.).
+    en: >-
+      The name 'Nimai' as protection — CC Adi 13.117; CB Adi 4.44–50; Lochana, Adi ch. 1, v. 82–83; Murari 1.2.5; the
+      gold-set tiger claw — CC Adi 13.113. The custom of averting names — Bose (1881), p. 28 (19th c.); the meaning of the
+      claw amulet — folk belief (per mc-tiger-claw, to be checked for the 16th c.).
+  text:
+    ru: >-
+      У Шачи и Джаганнатхи Мишры одна за другой умирали дочери — Мурари Гупта пишет, что их было восемь. Поэтому, когда
+      родился долгожданный сын, женщины посоветовали дать Ему «горькое» имя — Нимай, от горького дерева ним: злые духи и
+      ведьмы не позарятся на то, что горько. Так поступали в бенгальских семьях, терявших детей: давали нарочно
+      неприглядные имена, чтобы беда прошла мимо. Шачи, по Лочану, просила женщин: «Мальчик не мой — назовите Его своим
+      и благословите». Сита Тхакурани принесла младенцу тигриный коготь в золотой оправе — его вешали на шею, чтобы
+      придать силу и отогнать злых духов и дурной глаз. А брахманы нарекли ребёнка истинным именем — Вишвамбхара,
+      «Питающий мир».
+    en: >-
+      Shachi and Jagannatha Mishra lost one daughter after another — Murari Gupta says there were eight. So when the
+      long-awaited son was born, the women advised giving Him a 'bitter' name — Nimai, after the bitter neem tree: evil
+      spirits and witches will not covet what is bitter. Bengali families who had lost children did this: they gave
+      deliberately unattractive names so that misfortune would pass them by. Shachi, according to Lochana, begged the
+      women: 'The boy is not mine — call Him your own and bless Him.' Sita Thakurani brought the infant a tiger's claw
+      set in gold — it was hung round the neck to give strength and drive away evil spirits and the evil eye. And the
+      brahmins gave the child His true name — Vishvambhara, 'Sustainer of the world'.
+  hagiography: ["ЧЧ Ади 13.113", "ЧЧ Ади 13.117", "ЧБ Ади 4.44–50", "Лочан, Ади-кханда, ч. 1, ст. 82–83",
+                "Мурари 1, сарга 2, ст. 5"]
+  sources: ["Sen, Chaitanya and His Age (1922), с. 109–110",
+            "Bose 1881, с. 28 (отвращающие имена: Нафар, Тинкори, Дукхи…)"]
+  see: [mc-name-nimai, mc-neem-tree, mc-tiger-claw, mc-protective-mantras, mc-namakarana, mc-sita-gifts,
+        mc-spirits-omens, mc-sutika-ghar]
+  images: []
+  game: {model: "—", where: ["mishra-house/sutika-ghar"], notes: "сводная карточка «знаете ли вы»"}
