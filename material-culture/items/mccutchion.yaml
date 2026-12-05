@@ -204,3 +204,126 @@
   game: {model: "кирпич тонкий (ок. 20×15×5 см, см. mc-masons-terracotta), блок латерита красно-бурый пористый, столб чёрного базальта гранёный",
          where: ["gauda/city", "navadvipa/lane"], notes: "в Навадвипе — кирпич у богатых и в святилищах, глина у прочих"}
   todo: "«латерит легко резать, пока сырой» — общеизвестное свойство, не из McCutchion; проверить по PD-геологии (Buchanan 1807)"
+
+- id: mc-rasa-dol-mancha
+  title: {ru: "Раса-манча и дол-манча — помосты для праздников", en: "Rasa-mancha and dol-mancha — festival platforms"}
+  rubric: rites
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      McCutchion (1972, с. 73–74): раса-манча обычно восьмигранная, дол-манча и туласи-манча — квадратные; назначение —
+      чтобы Божество было видно со всех сторон: высокий цоколь, арки на 4 или 8 сторон; дол-манчи чаще всего строили
+      в XVIII в., раса-манчи — в XIX в., по всей Бенгалии. Изначальная дол-манча (образцы ещё видны в глине) — пирамида
+      ступеней-площадок. Огромная раса-манча Бишнупура (80′3″ кв., пирамидальная) построена раджой Бир Хамбиром в конце
+      XVI в. (с. 8, 74, 77). Дола-ятра при Махапрабху — в Пури (ЧЧ); вид бенгальского помоста в 1500 г. —
+      реконструкция (глиняная ступенчатая площадка).
+    en: >-
+      McCutchion (1972, p. 73–74): a rasa-mancha is usually octagonal, the dol-mancha and tulasi-mancha square; their
+      purpose is to let the Deity be seen from all sides: a high plinth with arches on 4 or 8 sides; dol-manchas were
+      mostly built in the 18th c., rasa-manchas in the 19th, all over Bengal. The original dol-mancha (examples can still
+      be seen in mud) was a pyramid of stepped platforms. The huge rasa-mancha of Bishnupur (80 ft 3 in square,
+      pyramidal) was built by Raja Bir Hambir at the end of the 16th c. (p. 8, 74, 77). Dola-yatra in Mahaprabhu's time
+      is in Puri (CC); the look of a Bengal platform in 1500 is a reconstruction (stepped mud platform).
+  text:
+    ru: >-
+      На праздник качелей, Дола-ятру, и на Раса-ятру Божество выносят из храма и ставят на высокий помост, чтобы все
+      могли видеть Его со всех сторон. Самый простой помост — глиняная пирамида из нескольких ступеней-площадок; в
+      деревнях такие лепили каждый год. Позже стали строить кирпичные дол-манчи — квадратные беседки на четырёх
+      столбах — и восьмигранные раса-манчи с арками и башенками. Царь Бишнупура Бир Хамбир в конце XVI в. возвёл
+      огромную раса-манчу — ступенчатую пирамиду почти в 25 м шириной. В Пури Махапрабху в конце пхалгуны созерцал
+      Дола-ятру, пел и танцевал.
+    en: >-
+      For the swing festival, Dola-yatra, and for Rasa-yatra the Deity is carried out of the temple and set on a high
+      platform so that everyone can see Him from every side. The simplest platform is a mud pyramid of several stepped
+      tiers; villages made them anew each year. Later, brick dol-manchas were built — square pavilions on four pillars —
+      and octagonal rasa-manchas with arches and turrets. At the end of the 16th century King Bir Hambir of Bishnupur
+      raised a huge rasa-mancha, a stepped pyramid nearly 25 m across. In Puri Mahaprabhu watched Dola-yatra at the end
+      of Phalguna, singing and dancing.
+  hagiography: ["ЧЧ Мадхья 7.5", "ЧЧ Антья 1.215–216", "ЧЧ Антья 4.114"]
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 8, 73–74, 77"]
+  images: []
+  game: {model: "глиняная ступенчатая площадка 3–4 яруса, нижний ок. 3×3 м, верх — 1×1 м с навесом; поздний вариант — дол-манча на 4 столбах",
+         where: ["puri/jagannatha-temple"], notes: "в Навадвипе 1500 г. — только глиняный помост; кирпичные манчи — XVIII в."}
+  todo: "«каждый год лепили» — вывод из «образцы ещё видны в глине»; проверить по этнографии"
+
+- id: mc-nata-mandapa
+  title: {ru: "Ната-мандапа — навес для песнопений", en: "Nata-mandapa — the shelter for singing"}
+  rubric: rites
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      McCutchion (1972, с. 68): в Бенгалии *ната-мандапа*, где поют *мангала* и где селяне отдыхают в тени, строится
+      отдельно от храма; по традиции — из бамбуковых шестов и соломы, ныне — открытый кирпичный зал на столбах;
+      *бхога-мандапа* (для приготовления подношений) — обычно неприметная глиняная хижина. В Ориссе зал перед храмом —
+      джагамохан (ЧЧ Антья 10.68: «зал для киртанов»). Бамбуковый навес в Навадвипе 1500 г. — реконструкция.
+    en: >-
+      McCutchion (1972, p. 68): in Bengal the *nata-mandapa*, where *mangala* songs are sung and villagers rest in the
+      shade, stands apart from the temple; traditionally of bamboo poles and thatch, now an open brick hall on pillars;
+      the *bhoga-mandapa* (for cooking offerings) is usually an inconspicuous mud hut. In Orissa the hall before the
+      temple is the jagamohana (CC Antya 10.68: 'the kirtan hall'). A bamboo shelter in Navadvipa in 1500 is a
+      reconstruction.
+  text:
+    ru: >-
+      Перед деревенским святилищем ставят открытый навес — ната-мандапу: несколько бамбуковых шестов и соломенная
+      кровля, без стен. Здесь поют сказания-мангалы, собираются на праздник, а в полдень сидят в тени. Рядом — простая
+      глиняная хижина-кухня, где готовят подношение Божеству. В Пури такое место — каменный джагамохан перед алтарём;
+      Махапрабху в «Чаритамрите» молится, чтобы его голова склонилась именно там, в зале для киртанов.
+    en: >-
+      Before a village shrine stands an open shelter, the nata-mandapa: a few bamboo poles and a thatched roof, no walls.
+      Here mangala tales are sung, people gather for festivals and sit in the shade at noon. Beside it is a plain mud
+      hut, the kitchen where the offering for the Deity is cooked. In Puri the equivalent is the stone jagamohana before
+      the altar; in the Charitamrita one prays that his head may bow there, in the kirtan hall.
+  hagiography: ["ЧЧ Антья 10.68"]
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 68"]
+  images: []
+  game: {model: "навес 6×4 м на 6–8 бамбуковых шестах, кровля чала из соломы, земляной пол, без стен",
+         where: ["navadvipa/lane"], notes: "место для сельского сказа-мангалы и праздника"}
+
+- id: mc-chaitanya-temples
+  title: {ru: "Первые храмы Чайтаньи и вайшнавское храмостроение", en: "The first Chaitanya temples and Vaishnava temple-building"}
+  rubric: rites
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      McCutchion (1972): главный толчок индусскому возрождению XVI в. дал Шри Чайтанья; почти все сохранившиеся богато
+      украшенные храмы XVI–XVII вв. — храмы Радхи-Кришны (с. 1). Самый ранний стоящий храм-бангла — вероятно, джор-бангла
+      Чайтаньядевы в Гуптипаре (Хугли): предание — время Акбара, терракота в стиле конца XVI в., в таблице — нач. XVII в.,
+      23′×22′ (с. 7, 28). В Бишнупуре — храм «Махапрабху», джор-бангла с башней ат-чала, ныне рухнувший (таблица, с. 29;
+      дата 1734 в OCR неотчётлива). Храмы Кришны в Бишнупуре — после обращения раджи Бир Хамбира (с. 2, прим.); его
+      обращение Шринивасой Ачарьей — БР 7. Поздние храмы в местах спутников (по таблицам): Шантипур — Шьяма-чанд 1726;
+      Кхардаха — Шьяма-сундара, XVIII в.?; Махеш — Радха-Баллабха 1764; Кална — Ананта-Васудева 1754; Гарбета — самадхи-
+      мандир Кану Тхакура (с. 26, 33). Предание относит первый храм Радха-Баллабхи в Шрирампуре ко времени Хусейн-шаха
+      (с. 5). Все стоящие храмы — после ухода Махапрабху.
+    en: >-
+      McCutchion (1972): the chief impetus of the 16th-c. Hindu revival came from Sri Chaitanya; nearly all surviving
+      richly decorated 16th–17th-c. temples are Radha-Krishna temples (p. 1). The earliest standing bangla temple is
+      probably the jor-bangla of Chaitanyadeva at Guptipara (Hooghly): tradition says Akbar's time, terracotta of
+      late-16th-c. style, the table gives early 17th c., 23 × 22 ft (p. 7, 28). At Bishnupur there is a 'Mahaprabhu'
+      temple, a jor-bangla with an at-chala tower, now fallen (table, p. 29; the date 1734 is unclear in the OCR). The
+      Krishna temples of Bishnupur follow the conversion of Raja Bir Hambir (p. 2, note); his conversion by Srinivasa
+      Acharya — BR 7. Later temples at associates' places (tables): Shantipur — Shyama Chand 1726; Khardaha — Shyama
+      Sundara, 18th c.?; Mahesh — Radha-Ballabha 1764; Kalna — Ananta-Vasudeva 1754; Garhbeta — samadhi-mandir of Kanu
+      Thakur (p. 26, 33). Tradition places the first Radha-Ballabha temple at Shrirampur in Husain Shah's time (p. 5).
+      All standing temples postdate Mahaprabhu.
+  text:
+    ru: >-
+      В житиях Навадвипы Божествам служат прежде всего в домах преданных — в святилище-тхакур-гхаре, а не в больших храмах. Но
+      когда волна санкиртаны разлилась по Бенгалии, по всей стране стали строить храмы Радхи и Кришны: почти все
+      богато украшенные храмы XVI–XVII вв. посвящены Им. Один из самых старых храмов-бангла, что стоят до сих пор, —
+      храм Чайтаньядевы в Гуптипаре, двойная «хижина» из кирпича конца XVI или начала XVII в. Цари Бишнупура, приняв
+      милость Шринивасы Ачарьи, покрыли свой город кирпичными и латеритовыми храмами Кришны. Позже большие храмы
+      появились и в местах спутников Господа — в Шантипуре, Кхардахе, Кальне.
+    en: >-
+      In the Navadvipa of the hagiographies the Deities are served above all in devotees' homes, in the thakur-ghar
+      shrine, not in great temples. But when the wave of sankirtana spread over Bengal, temples of Radha and Krishna began to rise all over
+      the land: nearly all richly decorated temples of the 16th–17th centuries are dedicated to Them. One of the oldest
+      bangla temples still standing is the temple of Chaitanyadeva at Guptipara, a double brick 'hut' of the late 16th
+      or early 17th century. The kings of Bishnupur, having received the mercy of Srinivasa Acharya, covered their town
+      with brick and laterite temples of Krishna. Later great temples appeared at the places of the Lord's associates —
+      Shantipur, Khardaha, Kalna.
+  hagiography: ["БР 7.153–155 (Вира Хамбир у стоп Шринивасы)"]
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 1–2, 5, 7, 26, 28–29, 33"]
+  images: []
+  game: {model: "джор-бангла Гуптипары 7×6,7 м (23×22 фута), кирпич, три арки крыльца, по 3 навершия на кровлях",
+         where: ["mishra-house/thakur-ghar"], notes: "контекст: в 1486–1534 больших вайшнавских храмов в Навадвипе нет — служение в домашних святилищах"}
+  todo: "проверить дату храма «Махапрабху» в Бишнупуре по печатному изданию (с. 29); год постройки храма в Гуптипаре по местной надписи"
