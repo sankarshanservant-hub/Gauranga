@@ -221,7 +221,8 @@
    "Sen 1911, с. 59, ~302",
    "Taylor 1840, с. 333–334",
    "Martin 1838, т. III, с. 103 (стёганое покрывало, двойная простыня *dohar*)",
-   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 135"
+   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 135",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 42–43; перевод — primary/chandimangal/03-baromasya.md"
   ],
   "lilas": [
    "cb-3087",
@@ -717,7 +718,8 @@
    "Bose 1881, с. 169",
    "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 123",
    "Das Gupta, Bengal in the Sixteenth Century (1914), p. 159",
-   "Bhushan, The Costumes and Textiles of India (1958), p. 24, 26, 68–69"
+   "Bhushan, The Costumes and Textiles of India (1958), p. 24, 26, 68–69",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 55–56; перевод — primary/chandimangal/04-city.md"
   ],
   "lilas": [
    "cb-1015",
@@ -820,6 +822,890 @@
    "visual_refs": [],
    "todo": "«Сушили над очагом» — этнография, не из житий.",
    "file": "body.yaml"
+  }
+ },
+ {
+  "id": "mc-cm-durbala-shopping",
+  "kind": "item",
+  "title": {
+   "ru": "Поход служанки на рынок: счёт Дурбалы",
+   "en": "A maid goes to market: Durbala's account"
+  },
+  "text": {
+   "ru": "Для большого пира служанка взяла у хозяйки пятьдесят каханов каури и наняла десять носильщиков. Холощёный козёл обошёлся в восемь каханов (10 240 раковин), масло — по десять буди за сер, живых зайца и черепаху взяли за десять пана; камфары на все деньги вышло лишь четыре толы. Звездочёту заплатили кахан, знахарю-оджхе — десять пана, носильщикам — десять пана, себе служанка взяла четыре пана, а семь пана, по её словам, ушло на «плохие» раковины, которые не взял торговец. Хозяйка, проверив счёт, грозит ей: «отрежу нос!».",
+   "en": "For a great feast the maid took fifty kahans of cowries from her mistress and hired ten porters. A gelded goat cost eight kahans (10,240 shells), oil ten budis a ser, a live hare and turtle ten panas together; for all that money only four tolas of camphor were had. The astrologer was paid a kahan, the ojha ten panas, the porters ten panas; the maid kept four panas for herself, and seven panas, she says, went on 'bad' cowries the trader refused. Checking the account, the mistress threatens her: 'I'll cut off your nose!'"
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Поэма ок. 1590-х: Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 98–99 (перевод — primary/chandimangal/02-market.md). Служанка Дурбала берёт 50 кахан на пир по случаю возвращения хозяина и отчитывается по статьям. Цены поэтичны и местами завышены ради сатиры (служанка обсчитывает хозяйку), но соотношения правдоподобны. Чхана в списке — ⚠ вероятная поздняя вставка или иной смысл слова.",
+    "en": "Poem of c. 1590s: Mukundaram, Kavikankan Chandi, ed. 1868, pp. 98–99 (translation in primary/chandimangal/02-market.md). The maid Durbala takes 50 kahans for a homecoming feast and accounts item by item. The prices are poetic and partly inflated for satire (the maid cheats her mistress), but the proportions are plausible. Chhana in the list is ⚠ a probable later insertion or a different sense of the word."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), с. 98–99; перевод — primary/chandimangal/02-market.md",
+   "Пересчёт денег — material-culture/units.yaml (кахан = 1280 каури, пана = 80, буди = 20)"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [
+   {
+    "lang": "ru",
+    "match": "восемь каханов",
+    "value": 8,
+    "unit": "kahan"
+   },
+   {
+    "lang": "ru",
+    "match": "10 240 раковин",
+    "value": 10240.0,
+    "unit": "kauri"
+   },
+   {
+    "lang": "ru",
+    "match": "десять пана",
+    "value": 10,
+    "unit": "pana"
+   },
+   {
+    "lang": "ru",
+    "match": "четыре толы",
+    "value": 4,
+    "unit": "tola"
+   },
+   {
+    "lang": "ru",
+    "match": "десять пана",
+    "value": 10,
+    "unit": "pana"
+   },
+   {
+    "lang": "ru",
+    "match": "десять пана",
+    "value": 10,
+    "unit": "pana"
+   },
+   {
+    "lang": "en",
+    "match": "ten panas",
+    "value": 10,
+    "unit": "pana"
+   },
+   {
+    "lang": "en",
+    "match": "ten panas",
+    "value": 10,
+    "unit": "pana"
+   }
+  ],
+  "game": {
+   "model": "диалог-счёт: корзина покупок с ценами в каури; мини-игра «проверь служанку»",
+   "where": [
+    "navadvipa/market"
+   ],
+   "notes": "цены — только как ориентир ок. 1590; см. mc-prices, mc-cowrie-money, mc-hat-market"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "chandimangal.yaml"
+  }
+ },
+ {
+  "id": "mc-cm-gold-to-moneychanger",
+  "kind": "item",
+  "title": {
+   "ru": "Продажа перстня меняле: вес на рати, проба на камне",
+   "en": "Selling a ring to the money-changer: weight in ratis, test on the stone"
+  },
+  "text": {
+   "ru": "Меняла (*сараф*, *поддар*) сидит с маленькими весами и чёрным пробирным камнем. Принесённое золото он трёт о камень и по цвету черты судит о пробе, а вес считает в рати — семенах гунджи — и в зёрнах риса. Перстень в шестнадцать рати и два зерна он оценивает по десять ганд за рати и сразу начинает сбивать цену: «Откуда у охотника золото?» Серебряные танки у богатого менялы хранятся в сундуке, а на рынок их везут на быках мешками.",
+   "en": "The money-changer (*saraf*, *poddar*) sits with small scales and a black touchstone. He rubs the gold brought to him on the stone, judges its fineness by the colour of the streak, and reckons the weight in ratis — gunja seeds — and in grains of rice. A ring of sixteen ratis and two grains he values at ten gandas a rati, and at once begins to beat the price down: 'Where would a hunter get gold?' A rich changer keeps his silver tankas in a chest, and they go to market in sacks on bullocks."
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 45–46 (перевод — 02-market.md). Меняла Мурари Шил взвешивает перстень охотника на весах, трёт о пробирный камень, считает вес в рати и «дхан» (зёрнах) и цену в пана и буди; торгуется, обвиняя продавца. Арифметика в тексте (8 пана 2½ буди) расходится с пересчётом (8 пана 1 буди) — вероятно, порча текста. Среди торговцев, пришедших с меняльным товаром, — люди с вайшнавскими именами (Нитьянанда, Адвайта, Гададхара).",
+    "en": "Poem of c. 1590s: Mukundaram, ed. 1868, pp. 45–46 (translation in 02-market.md). The money-changer Murari Shil weighs the hunter's ring on his scales, rubs it on the touchstone, reckons the weight in ratis and 'dhan' (grains) and the price in panas and budis, and haggles by accusing the seller. The text's arithmetic (8 panas 2½ budis) differs from the recalculation (8 panas 1 budi) — probably textual corruption. Among the traders who come are men with Vaishnava names (Nityananda, Advaita, Gadadhara)."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 45–46; перевод — primary/chandimangal/02-market.md",
+   "Меры — units.yaml (рати ≈ 0,12 г; ганда = 4 каури)"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [
+   {
+    "lang": "ru",
+    "match": "шестнадцать рати",
+    "value": 16,
+    "unit": "rati"
+   },
+   {
+    "lang": "ru",
+    "match": "десять ганд",
+    "value": 10,
+    "unit": "ganda"
+   }
+  ],
+  "game": {
+   "model": "лавка менялы: весы-коромысло, пробирный камень, гири-семена гунджи",
+   "where": [
+    "navadvipa/market"
+   ],
+   "notes": "см. mc-weights-scales, mc-moneylender, mc-silver-taka"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "chandimangal.yaml"
+  }
+ },
+ {
+  "id": "mc-cm-settler-lease",
+  "kind": "item",
+  "title": {
+   "ru": "Как заселяли новый город: льготы поселенцам",
+   "en": "Settling a new town: terms for settlers"
+  },
+  "text": {
+   "ru": "Чтобы на новые земли пришли пахари, владелец обещал им три года не брать податей, а потом — лишь по одной серебряной танке с плуга. Каждому выдавали грамоту-*патту* с печатью, чтобы ни сборщик, ни писарь не могли потребовать лишнего: ни подарка при вводе во владение, ни платы за бамбук, ни прочих поборов. Зерно в городе не облагали пошлиной, а брахманы жили вовсе без податей. Крестьянин просил у нового господина рисовую рушку-*дхенки* и веялку-*кулу* — без них нет хозяйства.",
+   "en": "To draw ploughmen to new land, the owner promised three years free of tax, and after that only one silver tanka per plough. Each received a sealed *patta*, so that neither collector nor clerk could demand more: no fee on taking possession, no bamboo money, no other levies. Grain in the town paid no toll, and brahmins lived free of tax altogether. The peasant asked the new lord for a husking lever (*dhenki*) and a winnowing fan (*kula*) — without them there is no household."
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 52–53, 56–57 (перевод — 04-city.md). Охотник Калакету основывает город Гуджарат и через крестьянина Булана объявляет условия: три года без податей, потом по одной танке с плуга, грамота (*патта*) с печатью, без сборов *дихидара*, *салами*, платы за бамбук и прочих *абваб*, без пошлины на зерно; брахманы — без податей. Хитрый Бхаду Датта советует «выжимать» доход и грабит рынок. Отражает практику могольской Бенгалии конца XVI в.",
+    "en": "Poem of c. 1590s: Mukundaram, ed. 1868, pp. 52–53, 56–57 (translation in 04-city.md). The hunter Kalaketu founds the town of Gujarat and through the peasant Bulan announces his terms: three years tax-free, then one tanka per plough, a deed (*patta*) under seal, no dihidar's dues, *salami*, bamboo fee or other *abwab*, no toll on grain; brahmins pay nothing. The sly Bhadu Datta advises 'squeezing' revenue and plunders the market. Reflects the practice of Mughal Bengal in the late 16th century."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 52–53, 56–57; перевод — primary/chandimangal/04-city.md"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "квест «основать деревню»: условия патты, торг с поселенцами",
+   "where": [
+    "map/villages"
+   ],
+   "notes": "см. mc-peasant-revenue, mc-revenue-collector, mc-dhenki"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "chandimangal.yaml"
+  }
+ },
+ {
+  "id": "mc-cm-mulla-and-maktab",
+  "kind": "item",
+  "title": {
+   "ru": "Мусульманский квартал: мулла, забой, мактаб",
+   "en": "The Muslim quarter: the mulla, slaughter fees, the maktab"
+  },
+  "text": {
+   "ru": "Мусульмане жили своим кварталом, на западной стороне города. На рассвете они расстилали красные циновки и совершали намаз, пять раз в день; читали Коран, носили шапки с десятью клиньями, штаны-*изар* и бороды. Курицу или козу сами не резали — звали муллу: за курицу ему давали десять ганд каури, за козу — шесть буди и голову. Мулла же учил мальчиков в школе-*мактабе*. Здесь жили ткачи-*джола*, торговцы зерном, мастера луков и стрел, бумажники.",
+   "en": "Muslims lived in their own quarter on the western side of the town. At dawn they spread red mats and prayed, five times a day; they read the Koran and wore ten-gored caps, *izar* trousers and beards. They did not kill a chicken or goat themselves but called the mulla: for a chicken he got ten gandas of cowries, for a goat six budis and the head. The mulla also taught boys in the *maktab*. Here lived *jola* weavers, grain-dealers, bow- and arrow-makers and paper-makers."
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 53–54 (перевод — 04-city.md). Западный квартал нового города отведён мусульманам: сайиды, моголы, пуштунские роды, кази на конях; намаз пять раз, Коран, ширни пирам, никах. Мулла режет птицу и скот за плату (курица — 10 ганд, коза — 6 буди и голова) и учит детей в мактабе. Мукундарам пишет как индус-наблюдатель, без вражды. Квартал — на западе (подтверждает todo в mc-town-quarters).",
+    "en": "Poem of c. 1590s: Mukundaram, ed. 1868, pp. 53–54 (translation in 04-city.md). The western quarter of the new town is given to Muslims: Sayyids, Mughals, Pathan clans, qazis on horseback; namaz five times, the Koran, shirni to the pirs, nikah. The mulla slaughters fowl and beasts for a fee (a chicken 10 gandas, a goat 6 budis and the head) and teaches children in the maktab. Mukundaram writes as a Hindu observer, without hostility. The quarter is in the west (confirms the todo in mc-town-quarters)."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 53–54; перевод — primary/chandimangal/04-city.md"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [
+   {
+    "lang": "ru",
+    "match": "десять ганд",
+    "value": 10,
+    "unit": "ganda"
+   }
+  ],
+  "game": {
+   "model": "квартал на западе карты города: мечеть, циновки, лавка муллы",
+   "where": [
+    "navadvipa/muslim-quarter"
+   ],
+   "notes": "см. mc-muslim-dress, mc-pirs-fakirs, mc-town-quarters"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "chandimangal.yaml"
+  }
+ },
+ {
+  "id": "mc-cm-pregnancy-cravings",
+  "kind": "item",
+  "title": {
+   "ru": "Беременность по месяцам и прихоти (садх)",
+   "en": "Pregnancy month by month and its cravings (sadh)"
+  },
+  "text": {
+   "ru": "Беременность считали по месяцам: в первый — лёгкая слабость, к пятому — тяга к кислому и необычной еде, к девятому — тяжесть, когда «ни сесть, ни встать». Желания беременной исполняли непременно: на седьмом месяце женщины дома устраивали ей *садх* — угощение из всего, чего ей хочется. Богатая купчиха просила вчерашнего риса в воде с кислой подливой, плодов, кислого молока, сладостей и тыквы-лау в молоке; бедная — того, что знала с детства.",
+   "en": "Pregnancy was counted by months: a slight weakness in the first, a longing for sour and unusual food by the fifth, by the ninth the heaviness when one 'can neither sit nor rise'. A pregnant woman's wishes were always fulfilled: in the seventh month the women of the house gave her a *sadh* — a meal of everything she craved. A rich merchant's wife asked for yesterday's rice in water with a sour relish, fruit, curd, sweets and lau gourd in milk; a poor woman for what she had known from childhood."
+  },
+  "rubric": "home",
+  "rubric_title": {
+   "ru": "Дом",
+   "en": "Home"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 27–28 (беременность Нидаи, жены охотника) и с. 131 (*садх* купчихи Кхулланы); перевод — 01-kitchen.md. Два сословия — два меню: охотница хочет жареного мангуста и ящерицу, купчиха — панту, кислое молоко буйволицы, бананы чампа, *ичли*-рыбу с фигами, пиху и сладкий лау. Обряд *садх* («исполнение желаний» на седьмом месяце) упомянут и в житиях (см. rites.yaml).",
+    "en": "Poem of c. 1590s: Mukundaram, ed. 1868, pp. 27–28 (pregnancy of Nidaya, a hunter's wife) and p. 131 (the *sadh* of the merchant's wife Khullana); translation in 01-kitchen.md. Two classes, two menus: the hunter's wife longs for roast mongoose and lizard, the merchant's wife for panta, buffalo curd, champa bananas, *ichli* fish with figs, pitha and sweet lau. The *sadh* rite ('fulfilling wishes' in the seventh month) is also in the hagiographies (see rites.yaml)."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 27–28, 131; перевод — primary/chandimangal/01-kitchen.md"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "событие «садх»: женщины несут блюда беременной",
+   "where": [
+    "mishra-house/courtyard"
+   ],
+   "notes": "см. mc-sutika-ghar; Шачи-мата ждёт Нимая — эпизод садх в житиях"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "chandimangal.yaml"
+  }
+ },
+ {
+  "id": "mc-cm-ganga-route",
+  "kind": "item",
+  "title": {
+   "ru": "Путь купца по Ганге: от Навадвипы до Калигхата",
+   "en": "A merchant's way down the Ganga: from Navadvipa to Kalighat"
+  },
+  "text": {
+   "ru": "Из глубины Бенгалии купеческие корабли спускались к морю по Ганге, останавливаясь у святых мест. У Навадвипы купец сходит на берег поклониться Шри Чайтанье, дальше проходит Шантипур и Пхулию, у Тривени совершает омовение и обряды, видит купцов разных земель. Ниже по реке — Махеш, Кхардаха, Читпур и Калката, у Бетора — царские гуси и голуби, у Калигхата — поклонение Кали. За Чхатрабхогой река расходится протоками, и начинается путь к морю.",
+   "en": "From the heart of Bengal merchant ships went down the Ganga to the sea, halting at holy places. At Navadvipa the merchant goes ashore to bow to Sri Chaitanya; then he passes Shantipur and Phuliya, bathes and performs rites at Triveni and sees merchants of many lands. Further down are Mahesh, Khardaha, Chitpur and Kalikata; at Betor the royal geese and pigeons; at Kalighat the worship of Kali. Beyond Chhatrabhog the river splits into channels, and the way to the sea begins."
+  },
+  "rubric": "travel",
+  "rubric_title": {
+   "ru": "Путь и края",
+   "en": "Roads and lands"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 123–124 (перевод — 05-voyage.md). Купец Дханапати плывёт из Уджани (р. Аджай) вниз по Ганге; в Навадвипе он кланяется стопам Шри Чайтаньи (с. 123.5) — анахронизм поэта: по сюжету купец — современник Махапрабху. Список селений: Шантипур, Гуптипара, Пхулия, Халишахар, Тривени (купцы Саптаграма уже не плавают), Ичхапур, Махеш, Кхардаха, Читпур, Калката, Бетор, Калигхат, Чхатрабхог. Одно из ранних упоминаний Калькутты. Многие названия по OCR искажены.",
+    "en": "Poem of c. 1590s: Mukundaram, ed. 1868, pp. 123–124 (translation in 05-voyage.md). The merchant Dhanapati sails from Ujani (on the Ajay) down the Ganga; at Navadvipa he bows to Sri Chaitanya's feet (p. 123.5) — the poet's anachronism: in the story the merchant is Mahaprabhu's contemporary. Places: Shantipur, Guptipara, Phuliya, Halisahar, Triveni (the Saptagram merchants no longer sail), Ichhapur, Mahesh, Khardaha, Chitpur, Kalikata, Betor, Kalighat, Chhatrabhog. One of the early mentions of Calcutta. Many names are garbled in the OCR."
+   }
+  },
+  "hagiography": [
+   "ЧБ Антья 5.444–449 (Тривени)",
+   "ЧБ Антья 2.61–62 (Чхатрабхога)"
+  ],
+  "sources": [
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 123–124; перевод — primary/chandimangal/05-voyage.md"
+  ],
+  "lilas": [
+   "cb-3083"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "маршрут по реке на карте: остановки-гхаты с краткой справкой",
+   "where": [
+    "map/rivers",
+    "ganga-ghat"
+   ],
+   "notes": "см. mc-bengal-rivers, mc-triveni, mc-river-trade, mc-hl-chandi-poet-bows-to-chaitanya"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "chandimangal.yaml"
+  }
+ },
+ {
+  "id": "mc-cm-sea-ships",
+  "kind": "item",
+  "title": {
+   "ru": "Морские корабли купца: семь «динга»",
+   "en": "The merchant's sea-going ships: the seven dingas"
+  },
+  "text": {
+   "ru": "Купец, собравшись за море, снаряжал не один корабль, а целый караван — семь судов, и у каждого было своё имя. В сезон без плаваний корабли держали затопленными в реке, а перед походом их поднимали ныряльщики, конопатили воском и смолой, привязывали железными цепями. На носу — резная голова *макары*, посреди — каюта хозяина, по бортам — ряды гребцов, есть и мачта с парусом. Перед отплытием звездочёт выбирал благоприятный день, а богатство отмеряли мерой, как зерно.",
+   "en": "A merchant bound overseas fitted out not one ship but a whole fleet — seven vessels, each with its own name. In the off-season the ships were kept sunk in the river; before a voyage divers raised them, and they were caulked with wax and resin and fastened with iron chains. At the prow a carved *makara* head, amidships the owner's cabin, along the sides rows of oarsmen, and a mast with a sail. Before sailing the astrologer chose an auspicious day, and treasure was measured out like grain."
+  },
+  "rubric": "travel",
+  "rubric_title": {
+   "ru": "Путь и края",
+   "en": "Roads and lands"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 121 и 139–140 (перевод — 05-voyage.md). Корабли Дханапати поднимают ныряльщики со дна реки, конопатят воском и *дхуной* (смолой), крепят железными цепями к сваям; у каждого имя («Пчела», «Танцевальный зал», «Гребень раковины»…), золочёная каюта, ряды гребцов, груз риса. Корабли Шриманты (по чуду их строит Вишвакарма) — 100 гаджей в длину и 20 в ширину, с носом-макарой с рубиновыми глазами, мачтой, казной. Размеры поэтичны.",
+    "en": "Poem of c. 1590s: Mukundaram, ed. 1868, p. 121 and pp. 139–140 (translation in 05-voyage.md). Dhanapati's ships are raised from the river bed by divers, caulked with wax and *dhuna* resin, chained with iron to piles; each has a name ('Bee', 'Dancing Hall', 'Conch Crest'…), a gilded cabin, rows of oarsmen, a cargo of rice. Shrimanta's ships (miraculously built by Vishvakarma) are 100 gaj long and 20 wide, with a makara prow with ruby eyes, a mast and a treasury. The dimensions are poetic."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 121, 139–140; перевод — primary/chandimangal/05-voyage.md"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "морской корабль-дингá: нос-макара, каюта, гребцы, мачта",
+   "where": [
+    "ganga-ghat"
+   ],
+   "notes": "см. mc-boat-types, mc-river-trade, mc-hl-harmad-armada"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "chandimangal.yaml"
+  }
+ },
+ {
+  "id": "mc-cm-simhala-barter",
+  "kind": "item",
+  "title": {
+   "ru": "Обмен «одно на другое»: товары купца на Ланке",
+   "en": "Barter 'this for that': the merchant's goods in Lanka"
+  },
+  "text": {
+   "ru": "За море бенгальский купец вёз то, чем богата его земля: рис и бобовые, масло и гхи в кувшинах, сахар, куркуму, сушёный имбирь, джут и циновки. Назад он надеялся привезти то, чего в Бенгалии нет, — коней, слонов, сандал, жемчуг, камфору, белые опахала из хвостов яка, драгоценные камни. Торговали не столько на деньги, сколько обменом «одно на другое», и в поэме купец торгуется рифмованными парами, как на ярмарке. Пока шёл торг, царь страны давал гостю содержание на стол.",
+   "en": "Across the sea a Bengal merchant carried what his land was rich in: rice and pulses, oil and ghee in jars, sugar, turmeric, dried ginger, jute and mats. He hoped to bring back what Bengal lacked — horses, elephants, sandalwood, pearls, camphor, white yak-tail whisks, precious stones. Trade went less by money than by barter, 'this for that', and in the poem the merchant bargains in rhyming pairs as at a fair. While the bargaining lasted, the king of the country gave his guest an allowance for his table."
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 128–129 (перевод — 05-voyage.md). Купец Дханапати перечисляет царю Симхалы, что он даст в обмен: за оленей — коней, за кокосы — раковины-*шанкха*, за сушёный имбирь — танки, за джут и *шон* — белые опахала, за стекло — сапфир, за куркуму — *горочану*, за сахар — камфору и т. д. Это поэтическая шутка: купец везёт дешёвое и требует драгоценное, рифмуя пары; правдоподобен лишь сам перечень бенгальских товаров вывоза (зерно, бобовые, гхи и масло в кувшинах, джут, сахар, куркума, имбирь). Царь даёт 100 кахан «на стряпню».",
+    "en": "Poem of c. 1590s: Mukundaram, ed. 1868, pp. 128–129 (translation in 05-voyage.md). The merchant Dhanapati lists to the king of Simhala what he will give in exchange: deer for horses, coconuts for conch shells, dried ginger for tankas, jute and *shon* for white yak-tail whisks, glass for sapphire, turmeric for *gorochana*, sugar for camphor, etc. It is a poetic joke: the merchant brings the cheap and demands the precious in rhyming pairs; only the list of Bengal's exports is credible (grain, pulses, ghee and oil in jars, jute, sugar, turmeric, ginger). The king gives 100 kahans 'for cooking'."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 128–129; перевод — primary/chandimangal/05-voyage.md"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "диалог обмена: таблица «что везём — что хотим»",
+   "where": [
+    "ganga-ghat"
+   ],
+   "notes": "см. mc-river-trade, mc-ports-chittagong-satgaon, mc-hl-yak-tail-for-four-panas"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "chandimangal.yaml"
+  }
+ },
+ {
+  "id": "mc-cm-poor-hunters-year",
+  "kind": "item",
+  "title": {
+   "ru": "Год бедной охотницы (бāромāсья Пхуллары)",
+   "en": "A poor huntress's year (Phullara's baromasya)"
+  },
+  "text": {
+   "ru": "Бедные жили в хижине из листьев, где крышу подпирал шест из клещевины. В жару торговать на рынке тяжко, в дожди хижина течёт, ноги в пиявках, а река заливает тропы. Зимой греются у костра из хвороста, «колени к солнцу и огню», укрываясь старым ватным одеялом; богатому же, говорили, нужны «пять т» — вата, подушка, масло, бетель и жаровня. Весной, в Чайтре, до нового урожая наступал голод: глиняную миску закладывали за малую меру риса, а рисовую воду хранили в ямке в полу.",
+   "en": "The poor lived in a hut of leaves whose roof was propped by a castor-wood pole. In the heat it is hard to sell at market; in the rains the hut leaks, leeches cling to the legs, and the river floods the paths. In winter they warm themselves at a fire of sticks, 'knees to sun and fire', under an old cotton quilt — while the rich, people said, need 'the five t's': cotton, pillow, oil, betel and brazier. In spring, in Chaitra, before the new harvest came hunger: the earthen bowl was pawned for a small measure of rice, and rice-water was kept in a hole in the floor."
+  },
+  "rubric": "home",
+  "rubric_title": {
+   "ru": "Дом",
+   "en": "Home"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 42–43 (перевод — 03-baromasya.md). Жанр «двенадцати месяцев»: Пхуллара рассказывает, как живёт бедная семья: хижина из листьев с подпорой из клещевины, протекающая в дожди, пиявки, голод в Чайтре, рваное *допатта* вместо одеяла, старое ватное *кхуна* в пыли, заложенная за малый сер глиняная миска, *амани* в ямке в полу. Зима — «пять т»: *тула* (вата), *тули*, *тайла* (масло), *тамбула*, *тапана* (огонь).",
+    "en": "Poem of c. 1590s: Mukundaram, ed. 1868, pp. 42–43 (translation in 03-baromasya.md). In the 'twelve months' genre Phullara tells how a poor family lives: a leaf hut with a castor-wood post that leaks in the rains, leeches, hunger in Chaitra, a torn *dopatta* instead of a blanket, an old cotton *khuna* quilt full of dust, an earthen bowl pawned for a small ser, *amani* kept in a hole in the floor. Winter needs 'the five t's': *tula* (cotton), *tuli*, *taila* (oil), *tambula* (betel), *tapana* (fire)."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 42–43; перевод — primary/chandimangal/03-baromasya.md"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "хижина бедняков по сезонам: протечки, костёр, пустые горшки",
+   "where": [
+    "map/villages"
+   ],
+   "notes": "см. mc-chala-hut, mc-cold-season, mc-poor-brahmin-life"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "chandimangal.yaml"
+  }
+ },
+ {
+  "id": "mc-cm-poet-flight-tax",
+  "kind": "item",
+  "title": {
+   "ru": "Как поэт бежал от сборщиков податей (ок. 1590)",
+   "en": "How the poet fled the tax-gatherers (c. 1590)"
+  },
+  "text": {
+   "ru": "Сборщики податей мерили поле укороченной верёвкой, и крестьянин платил за землю, которой у него не было; пустоши записывали как пашню. Меняла при размене серебряной танки удерживал часть и каждый день брал проценты, а зерно и коров, которые все бросились продавать, никто не покупал. Чтобы крестьяне не разбежались, у дверей ставили стражу. Семья поэта всё же ушла ночью, по рекам, без масла для омовения, с плачущим от голода ребёнком; у пруда поэт поднёс богине стебли кувшинки — и во сне получил повеление слагать песнь.",
+   "en": "Tax-gatherers measured fields with a shortened rope, so the peasant paid for land he did not have; waste land was recorded as tilled. The money-changer kept back part of every silver tanka he changed and took interest daily, and the grain and cattle everyone rushed to sell found no buyers. To stop the peasants running away, guards were posted at their doors. The poet's family fled all the same, by the rivers, without oil to bathe with, the child crying with hunger; by a pond the poet offered water-lily stalks to the goddess — and in a dream was bidden to compose a song."
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 3–4, «Причина создания книги» (перевод — 07-intro.md). Автобиография поэта: при Ман Сингхе местным правителем стал Мамуд Шариф; землю мерили укороченной верёвкой (15 *катха* за *куда*), пустошь записывали как пашню, меняла давал за танку на 2½ аны меньше и брал ежедневный процент, танка шла за 10 ан; господина Гопинатху Нанди заточили, стражники стерегли двери крестьян. Семья поэта бежала из Дамуньи, жила подаянием маслодела Джаду Кунду, пока не нашла покровителя — раджу Арады. Это свидетельство конца XVI в., не эпохи Махапрабху.",
+    "en": "Poem of c. 1590s: Mukundaram, ed. 1868, pp. 3–4, 'Why this book was made' (translation in 07-intro.md). The poet's autobiography: under Man Singh, Mamud Sharif became local ruler; land was measured with a shortened rope (15 kathas to the kuda), waste land was recorded as tilled, the money-changer gave 2½ annas less per tanka and took daily interest, a tanka fetched 10 annas; the lord Gopinatha Nandi was imprisoned, guards watched the peasants' doors. The poet's family fled Damunya, lived on the alms of the oilman Jadu Kundu until it found a patron, the raja of Arada. This is evidence of the late 16th century, not of Mahaprabhu's time."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 3–4; перевод — primary/chandimangal/07-intro.md"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "фоновая история для кодекса: «век спустя»",
+   "where": [
+    "map/villages"
+   ],
+   "notes": "см. mc-revenue-collector, mc-peasant-revenue, mc-moneylender, mc-silver-taka"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "chandimangal.yaml"
+  }
+ },
+ {
+  "id": "mc-cm-stri-achar",
+  "kind": "item",
+  "title": {
+   "ru": "Женские свадебные обряды: нить, драка у ворот, «плата за подъём»",
+   "en": "Women's wedding customs: the thread, the gate brawl, the 'bed-rising money'"
+  },
+  "text": {
+   "ru": "Кроме брахманского обряда, у свадьбы была своя, женская половина. Когда жених подъезжал к дому невесты со светильниками и музыкой, у ворот затевалась шуточная потасовка двух партий — с толкотнёй, бранью и комьями земли. Потом мать невесты встречала зятя: омывала ему ноги, давала воду и кислое молоко, мерила нитью его губы и руки и привязывала эту нить к дочери — «чтобы муж никогда не открыл рта для брани». Замужние женщины семь раз обвивали жениха благой нитью. А наутро шутники не выпускали молодых, пока не получали «плату за подъём с постели».",
+   "en": "Besides the brahminical rite, a wedding had its women's half. When the groom arrived at the bride's house with lamps and music, a mock scuffle broke out at the gate between the two parties — shoving, abuse and clods of earth. Then the bride's mother received her son-in-law: she washed his feet, gave him water and curd, measured his lips and hands with a thread and tied the thread to her daughter — 'so that the husband never opens his mouth to scold'. The married women wound an auspicious thread round the groom seven times. And next morning jesters would not let the couple out until they got their 'bed-rising money'."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 77–78 (перевод — 06-rites.md). На свадьбе Дханапати и Кхулланы: мать невесты собирает «снадобья», чтобы зять был покорен (верёвка из носа буйвола, желчь рыбы кой, коровий череп, кислое молоко из ослиного молока) — поэт пишет это с иронией; партии жениха и невесты дерутся у ворот, пока тесть не разнимет; тёща совершает *стри-ачара*: измеряет нитью губы и руки жениха и привязывает её к невесте, обвивает жениха семь раз «нитью *айо*» с веретеном и завязывает на краю сари невесты; наутро шутники требуют «плату за подъём с постели» (50 кахан).",
+    "en": "Poem of c. 1590s: Mukundaram, ed. 1868, pp. 77–78 (translation in 06-rites.md). At the wedding of Dhanapati and Khullana: the bride's mother collects 'charms' to make the groom docile (a buffalo's nose-rope, koi-fish gall, a cow's skull, curd of donkey's milk) — the poet writes this ironically; the groom's and bride's parties brawl at the gate until the father-in-law parts them; the mother-in-law performs the *stri-achara*: she measures the groom's lips and hands with a thread and ties it to the bride, winds the 'aio thread' round the groom seven times with its spindle and knots it to the end of the bride's sari; next morning jesters demand 'bed-rising money' (50 kahans)."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 77–78; перевод — primary/chandimangal/06-rites.md"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "свадебная сцена: ворота, светильники, тёща с подносом и нитью",
+   "where": [
+    "mishra-house/courtyard"
+   ],
+   "notes": "см. mc-wedding-rite, mc-wedding-procession, mc-adhivasa"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "chandimangal.yaml"
+  }
+ },
+ {
+  "id": "mc-cm-hunters-wedding",
+  "kind": "item",
+  "title": {
+   "ru": "Свадьба охотников: выкуп и лук в приданое",
+   "en": "A hunters' wedding: bride-price and a bow for dowry"
+  },
+  "text": {
+   "ru": "Даже у лесных охотников свадьба шла по брахманскому образцу: родовой пурохит находил невесту, читал альманах, ставил навес и кувшин, совершал *адхивасу* с куркумой. Но были и свои черты: у низших каст семья жениха платила за невесту выкуп — двенадцать каханов каури, — а сваху награждали патокой и орехами. Невесту сажали на свадебную доску поверх тигровой шкуры, а в приданое отец давал лук и три острых стрелы. Вечером молодые вкушали рыбу и мясо, и пять ночей жених жил в доме тестя.",
+   "en": "Even among forest hunters a wedding followed the brahminical pattern: the family purohit found the bride, read the almanac, set up the canopy and the pot, and performed the *adhivasa* with turmeric. But it had its own features: among the lower castes the groom's family paid a bride-price — twelve kahans of cowries — and the match-maker was rewarded with molasses and areca nuts. The bride was seated on the wedding plank over a tiger-skin, and as dowry her father gave a bow and three sharp arrows. In the evening the couple ate fish and meat, and for five nights the groom lived in his father-in-law's house."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 29–30 (перевод — 06-rites.md). Сватает брахман-пурохит охотников; выкуп (*пан*) за невесту — 12 кахан, плата свахе — 12 пана, пять орехов и два сера патоки; лагна — воскресенье, 13-я титхи, Ревати; *гандха-адхиваса*, навес-*чхадна*, *алипана*, 16 матрик, носилки несут *багди*; невесту сажают на доску поверх тигровой шкуры, приданое — лук и три стрелы; Арундхати и *ладжа-хома*; вечером молодые едят рыбу и мясо. Жёны охотников кричат «Хари!».",
+    "en": "Poem of c. 1590s: Mukundaram, ed. 1868, pp. 29–30 (translation in 06-rites.md). The hunters' brahmin purohit is the match-maker; the bride-price (*pan*) is 12 kahans, the match-maker's fee 12 panas, five areca nuts and two sers of gur; the lagna is Sunday, the 13th tithi, Revati; the *gandha-adhivasa*, the *chhadna* canopy, *alipana*, the 16 Mothers, a palanquin carried by Bagdis; the bride sits on a plank over a tiger-skin, the dowry is a bow and three arrows; Arundhati and the *laja-homa*; in the evening the couple eat fish and meat. The hunters' wives cry 'Hari!'."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 29–30; перевод — primary/chandimangal/06-rites.md"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [
+   {
+    "lang": "ru",
+    "match": "двенадцать каханов",
+    "value": 12,
+    "unit": "kahan"
+   }
+  ],
+  "game": {
+   "model": "вариант свадебной сцены для деревни низших каст",
+   "where": [
+    "map/villages"
+   ],
+   "notes": "см. mc-wedding-rite, mc-marriage-age, mc-adhivasa"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "chandimangal.yaml"
+  }
+ },
+ {
+  "id": "mc-cm-birth-days",
+  "kind": "item",
+  "title": {
+   "ru": "Дни после родов: отвар, Шаштхи, «восемь бобов»",
+   "en": "The days after birth: the decoction, Shashthi, the 'eight pulses'"
+  },
+  "text": {
+   "ru": "Когда младенец рождался, служанка бежала с вестью, а у входа в родильную хижину вешали обереги — сеть, тростник и сандалию. Огонь в хижине разжигали соломой, выдернутой из кровли, и поддерживали всё время. Три дня мать пила варёный лечебный отвар; на шестую ночь чтили богиню Шаштхи, охранительницу детей, и не спали до утра. На восьмой день раздавали детям восемь видов жареных бобов, а через месяц, на тридцать первый день, снова чтили Шаштхи. Звездочёты тем временем составляли по книгам гороскоп и предсказывали ребёнку судьбу.",
+   "en": "When a child was born, the maid ran with the news, and charms were hung at the entrance of the lying-in hut — a net, a cane and a sandal. The fire in the hut was lit with straw pulled from the thatch and kept burning all the time. For three days the mother drank a boiled medicinal decoction; on the sixth night Shashthi, the guardian of children, was worshipped and no one slept till morning. On the eighth day eight kinds of parched pulses were given out to the children, and after a month, on the thirty-first day, Shashthi was worshipped again. Meanwhile astrologers cast the horoscope from their books and foretold the child's fate."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 132–133 (перевод — 06-rites.md). Роды Кхулланы: подруги ведут её в родильную, растирают маслом, кладут в рот *кхаи*; зовут повитуху; у дверей вешают сеть, тростник и сандалию; огонь зажигают соломой из кровли; у двери — Шаштхи и коровий череп; три дня — лечебный отвар, на 6-й день — Шаштхи с ночным бдением, на 8-й — *ат-калаи* («восемь бобовых»), на 9-й — неясный обряд, на 31-й — снова Шаштхи; звездочёты по «Дипике» и «Бхасвати» составляют гороскоп. Подтверждает и уточняет mc-sutika-ghar.",
+    "en": "Poem of c. 1590s: Mukundaram, ed. 1868, pp. 132–133 (translation in 06-rites.md). Khullana's childbirth: friends lead her to the birth-room, rub her with oil, put *khai* in her mouth; a midwife is called; a net, a cane and a sandal are hung at the door; the fire is lit with straw from the thatch; at the door Shashthi and a cow's skull; three days of medicinal decoction, on the 6th day Shashthi with a night vigil, on the 8th the *at-kalai* ('eight pulses'), on the 9th an unclear rite, on the 31st Shashthi again; astrologers cast the horoscope from the Dipika and Bhasvati. Confirms and refines mc-sutika-ghar."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 132–133; перевод — primary/chandimangal/06-rites.md"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "сутика-гхар: обереги у входа, огонь, события 6-го и 8-го дня",
+   "where": [
+    "mishra-house/sutika-ghar"
+   ],
+   "notes": "см. mc-sutika-ghar, mc-horoscope, mc-banyan-shashthi, mc-birth-music"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "chandimangal.yaml"
+  }
+ },
+ {
+  "id": "mc-cm-womans-toilette",
+  "kind": "item",
+  "title": {
+   "ru": "Туалет знатной женщины: гребень, зеркало с ручкой, цирюльница",
+   "en": "A lady's toilette: comb, handled mirror, the barber-woman"
+  },
+  "text": {
+   "ru": "Наряжаясь к приходу мужа, хозяйка дома велела служанке принести из кладовой ларец с украшениями. Волосы расчёсывали гребнем, умащали душистым маслом и собирали в узел, глядясь в зеркало с ручкой. Приходила жена цирюльника и расписывала ступни красной краской, цветочница приносила гирлянду. Затем — сурьма для глаз, *синдур* в проборе (знак замужней), серьги, ожерелья, золотые браслеты рядом с раковинными, ножные браслеты со звоном. Сари надевали шёлковое, а в руки брали кувшин с водой и коробочку с бетелем.",
+   "en": "Dressing for her husband's coming, the lady of the house had the maid bring the ornament-box from the store-room. The hair was combed, oiled with scented oil and gathered in a knot before a handled mirror. The barber's wife came and painted the feet with red dye, the flower-woman brought a garland. Then kohl for the eyes, *sindur* in the parting (the sign of a married woman), ear-rings, necklaces, gold bangles beside the conch-shell ones, chiming anklets. The sari was silk, and in her hands she took a water-jug and a little betel-box."
+  },
+  "rubric": "dress",
+  "rubric_title": {
+   "ru": "Одежда и облик",
+   "en": "Dress"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 97 (Лахана) и с. 101 (Кхуллана); перевод — 06-rites.md. Служанка приносит из кладовой ларец украшений; гребень, зеркало с ручкой; волосы в душистом масле, узел «клюв попугая»; *напитини* (жена цирюльника) убирает ступни (алта), *малини* приносит гирлянду; *каджал*, *синдур*, серьги, пояс-цепь, лиф-*канчули*; золотые *кундалики*, цветы *бакула* в волосах, серебряные *пашули*, *тулакоти*, наручья, шёлковое сари, золотые *чуди* и запирающиеся раковинные браслеты, ожерелья из алмаза, сапфира, жемчуга, коралла; кувшин и коробка для бетеля в руках, *нупуры* на ногах.",
+    "en": "Poem of c. 1590s: Mukundaram, ed. 1868, p. 97 (Lahana) and p. 101 (Khullana); translation in 06-rites.md. The maid brings the ornament-box from the store-room; comb, handled mirror; hair in scented oil, the 'parrot's beak' knot; the *napitini* (barber's wife) adorns the feet (alta), the *malini* brings a garland; *kajal*, *sindur*, ear-rings, a waist-chain, a *kanchuli* bodice; gold *kundalikas*, *bakula* flowers in the hair, silver *pashulis*, *tulakotis*, armlets, a silk sari, gold *churis* and locked conch-shell bangles, necklaces of diamond, sapphire, pearl and coral; a water-jug and a betel-box in the hands, *nupuras* on the feet."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 97, 101; перевод — primary/chandimangal/06-rites.md"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "женский набор: ларец, гребень, зеркало с ручкой, раковинные браслеты",
+   "where": [
+    "mishra-house/courtyard"
+   ],
+   "notes": "см. mc-silk-kinds, mc-child-ornaments; для Шачи и Вишнуприи — скромный вариант"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "chandimangal.yaml"
+  }
+ },
+ {
+  "id": "mc-cm-wedding-gifts",
+  "kind": "item",
+  "title": {
+   "ru": "Свадебные дары и приданое купцов",
+   "en": "Merchants' wedding gifts and dowry"
+  },
+  "text": {
+   "ru": "Перед свадьбой из дома жениха в дом невесты шла целая процессия носильщиков с коромыслами: масло и *синдур*, бетель и орехи, фрукты, воздушный рис, кувшины гхи и кислого молока, сладости, вода Ганги, рис и бобовые, рыба, козы, крашеные ткани, зеркало и сурьма. Всё это несли рядами под пение, а впереди шёл сваха-брахман. Отец невесты, в свою очередь, одаривал зятя, а на прощанье мать вкладывала дочери в руку «пять драгоценностей». Подруги дарили молодым сари и шкатулку, полную каури.",
+   "en": "Before the wedding a whole procession of porters with carrying-poles went from the groom's house to the bride's: oil and *sindur*, betel and areca, fruit, puffed rice, pots of ghee and curd, sweets, Ganga water, rice and pulses, fish, goats, dyed cloth, a mirror and kohl. It was all carried in rows to singing, with the brahmin match-maker in front. The bride's father in turn gave gifts to his son-in-law, and at parting the mother placed 'the five gems' in her daughter's hand. Friends gave the couple saris and a box full of cowries."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 76–78 (перевод — 06-rites.md). Сваха Джанардана несёт от жениха на коромыслах: масло, *синдур*, бетель и арека, чашу душистого порошка, манго, гранаты, *кхаи*, кувшины гхи и кислого молока, *кшира-пури*, воду Ганги, кокосы, сахар, рис и дал, попарно холощёных козлов, рыбу, крашеные ткани, *горочану*, раковину, опахало, сандал, *каджал*, зеркало. Отец невесты даёт колесницу, слона, коня, носилки, золотое ожерелье, наутро — камни и десять *бхаров* раковин *дакшинаварта*; женщины — сари (белые, *нет*, шёлковые) и шкатулку каури; тёща — *панча-ратну*. Размеры богатства поэтичны.",
+    "en": "Poem of c. 1590s: Mukundaram, ed. 1868, pp. 76–78 (translation in 06-rites.md). The match-maker Janardana carries from the groom on poles: oil, *sindur*, betel and areca, a bowl of scented powder, mangoes, pomegranates, *khai*, pots of ghee and curd, *kshira-puri*, Ganga water, coconuts, sugar, rice and dal, gelded goats in pairs, fish, dyed cloth, *gorochana*, a conch, a whisk, sandal, *kajal*, a mirror. The bride's father gives a chariot, an elephant, a horse, a palanquin, a gold necklace, next morning gems and ten *bhars* of *dakshinavarta* conches; the women give saris (white, *net*, silk) and a box of cowries; the mother-in-law gives the *pancharatna*. The scale is poetic."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 76–78; перевод — primary/chandimangal/06-rites.md"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "процессия даров (таттва): носильщики с коромыслами",
+   "where": [
+    "navadvipa/lanes"
+   ],
+   "notes": "см. mc-wedding-rite, mc-wedding-procession, mc-adhivasa"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "chandimangal.yaml"
+  }
+ },
+ {
+  "id": "mc-cm-lullaby",
+  "kind": "item",
+  "title": {
+   "ru": "Колыбельная матери",
+   "en": "A mother's lullaby"
+  },
+  "text": {
+   "ru": "Укачивая сына, мать пела ему: «Иди, дитятко, иди ко мне! О чём ты плачешь? Сорву тебе небесный цветок, сплету ожерелье, накормлю сладким молоком, умащу благовониями, а вырастешь — женю на царской дочери». Ребёнка натирали шафраном, мускусом и сандалом, клали спать на подушку и обмахивали опахалом. Такие колыбельные — с обещаниями сладостей и свадьбы — пели в Бенгалии из поколения в поколение.",
+   "en": "Rocking her son, the mother sang: 'Come, little one, come to me! Why are you crying? I'll pluck you a flower from the sky, string you a necklace, feed you sweet milk, anoint you with perfumes, and when you grow up I'll marry you to a king's daughter.' The child was rubbed with saffron, musk and sandal, laid to sleep on a pillow and fanned with a whisk. Such lullabies — promising sweets and a wedding — were sung in Bengal from generation to generation."
+  },
+  "rubric": "home",
+  "rubric_title": {
+   "ru": "Дом",
+   "en": "Home"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 133 (перевод — 06-rites.md, с. 133.3–4): колыбельная Кхулланы «Иди, дитятко, иди ко мне» (*ай ре ай бачха*) — небесные цветы, ожерелье, *кшира-кханда*, *чуа*, бетель с камфарой, женитьба на царевне; ребёнок спит на подушке, его обмахивают опахалом. Форма близка к бенгальским народным колыбельным (*гхумпарани*).",
+    "en": "Poem of c. 1590s: Mukundaram, ed. 1868, p. 133 (translation in 06-rites.md, p. 133.3–4): Khullana's lullaby 'Come, little one, come to me' — sky-flowers, a necklace, *kshira-khanda*, *chua*, betel with camphor, marriage to a princess; the child sleeps on a pillow and is fanned with a whisk. The form is close to Bengali folk lullabies (*ghumparani*)."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 133; перевод — primary/chandimangal/06-rites.md"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "звуковой фон двора: колыбельная (текст — наш перевод)",
+   "where": [
+    "mishra-house/courtyard"
+   ],
+   "notes": "Шачи укачивает Нимая — см. детские лилы в житиях"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "chandimangal.yaml"
   }
  },
  {
@@ -1356,7 +2242,8 @@
   ],
   "sources": [
    "Das Gupta, Bengal in the Sixteenth Century (1914), p. 158",
-   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 173, 228"
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 173, 228",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 55–56; перевод — primary/chandimangal/04-city.md"
   ],
   "lilas": [
    "cb-3087",
@@ -1410,7 +2297,8 @@
    "ЧЧ Ади 17.231–232"
   ],
   "sources": [
-   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 159"
+   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 159",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 55–56; перевод — primary/chandimangal/04-city.md"
   ],
   "lilas": [
    "cc-0278"
@@ -1456,8 +2344,8 @@
     "en": "evidence of the period"
    },
    "note": {
-    "ru": "Мукундарам, «Чанди-мангал» (ок. 1590), по пересказу Das Gupta (1914, с. 178): отца незамужней 12-летней дочери порицают — счастлив и угоден богам тот, кто выдаст дочь на девятом году, а ещё лучше — на седьмом; герой второй повести женат в 11 лет; холостяк в 25 лет — предмет жалости. Фитч (1585–86) о людях по верхней Ганге: дочерей выдают «в 10 лет или раньше» (Das Gupta, с. 131); в Бурханпуре — свадьбы мальчиков 8–10 и девочек 5–6 лет, живут вместе лишь с 10 лет (с. 128). Жития возраста невест Господа прямо не называют; первая свадьба Нимая завершила Его «школьные игры» (ЧЧ Ади 15.4, 15.30; ЧБ Ади 10.52 сл.). Мукундарам и Фитч — через 50–60 лет после Махапрабху.",
-    "en": "Mukundaram, Chandi-mangala (c. 1590), as retold by Das Gupta (1914, p. 178): the father of an unmarried twelve-year-old daughter is rebuked — lucky and favoured by the gods is he who marries his daughter in her ninth year, and better still in her seventh; the hero of the second tale is married at 11; a bachelor of 25 is pitied. Fitch (1585–86) of people on the upper Ganges: daughters are married 'at or before the age of 10' (Das Gupta, p. 131); at Burhanpur boys of 8–10 and girls of 5–6 are wed and live together only from 10 (p. 128). The hagiographies do not state the age of the Lord's brides; Nimai's first marriage closed His 'school pastimes' (CC Adi 15.4, 15.30; CB Adi 10.52 ff.). Mukundaram and Fitch are 50–60 years after Mahaprabhu."
+    "ru": "Мукундарам, «Чанди-мангал» (ок. 1590), по пересказу Das Gupta (1914, с. 178): отца незамужней 12-летней дочери порицают — счастлив и угоден богам тот, кто выдаст дочь на девятом году, а ещё лучше — на седьмом; герой второй повести женат в 11 лет; холостяк в 25 лет — предмет жалости. Фитч (1585–86) о людях по верхней Ганге: дочерей выдают «в 10 лет или раньше» (Das Gupta, с. 131); в Бурханпуре — свадьбы мальчиков 8–10 и девочек 5–6 лет, живут вместе лишь с 10 лет (с. 128). Жития возраста невест Господа прямо не называют; первая свадьба Нимая завершила Его «школьные игры» (ЧЧ Ади 15.4, 15.30; ЧБ Ади 10.52 сл.). Мукундарам и Фитч — через 50–60 лет после Махапрабху. Изд. 1868: купец велит выдать дочь замуж, «как минует ей шесть лет» (с. 121.2, 05-voyage.md); отец Кхулланы торопится со свадьбой, пока дочь не «вошла в возраст» (с. 76.3, 06-rites.md).",
+    "en": "Mukundaram, Chandi-mangala (c. 1590), as retold by Das Gupta (1914, p. 178): the father of an unmarried twelve-year-old daughter is rebuked — lucky and favoured by the gods is he who marries his daughter in her ninth year, and better still in her seventh; the hero of the second tale is married at 11; a bachelor of 25 is pitied. Fitch (1585–86) of people on the upper Ganges: daughters are married 'at or before the age of 10' (Das Gupta, p. 131); at Burhanpur boys of 8–10 and girls of 5–6 are wed and live together only from 10 (p. 128). The hagiographies do not state the age of the Lord's brides; Nimai's first marriage closed His 'school pastimes' (CC Adi 15.4, 15.30; CB Adi 10.52 ff.). Mukundaram and Fitch are 50–60 years after Mahaprabhu. 1868 ed.: the merchant orders a daughter to be married 'once she is past six' (p. 121.2, 05-voyage.md); Khullana's father hurries the wedding before she 'comes of age' (p. 76.3, 06-rites.md)."
    }
   },
   "hagiography": [
@@ -1466,7 +2354,9 @@
    "ЧБ Ади 10.52–76"
   ],
   "sources": [
-   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 128, 131, 178"
+   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 128, 131, 178",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 121, 76; перевод — primary/chandimangal/05-voyage.md",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 76; перевод — primary/chandimangal/06-rites.md"
   ],
   "lilas": [
    "cb-0077",
@@ -1514,13 +2404,14 @@
     "en": "evidence of the period"
    },
    "note": {
-    "ru": "Мукундарам, «Чанди-мангал» (ок. 1590), по пересказу Das Gupta (1914, с. 159–160, 163): за городом живут «махратты», чьё занятие — прокалывать больную селезёнку и снимать катаракту; Das Gupta сравнивает их с «мадрасскими лекарями» на улицах Калькутты своего времени. Рядом — вайдьи-сословные врачи (mc-vaidya-physician). Способы лечения — по поздним описаниям (XIX в.), реконструкция. В житиях бродячие лекари не упомянуты.",
-    "en": "Mukundaram, Chandi-mangala (c. 1590), as retold by Das Gupta (1914, p. 159–160, 163): outside the town live 'Marathas' whose occupation is to pierce a diseased spleen and couch cataracts; Das Gupta compares them with the 'Madrasi doctors' in the Calcutta streets of his day. Alongside them — the vaidya physicians of caste (mc-vaidya-physician). Methods of treatment — from later (19th-c.) descriptions, a reconstruction. The hagiographies do not mention wandering healers."
+    "ru": "Мукундарам, «Чанди-мангал» (ок. 1590), по пересказу Das Gupta (1914, с. 159–160, 163): за городом живут «махратты», чьё занятие — прокалывать больную селезёнку и снимать катаракту; Das Gupta сравнивает их с «мадрасскими лекарями» на улицах Калькутты своего времени. Рядом — вайдьи-сословные врачи (mc-vaidya-physician). Способы лечения — по поздним описаниям (XIX в.), реконструкция. В житиях бродячие лекари не упомянуты. Изд. 1868, с. 56.15: на одной стороне города селятся *мархатта* (মরহাট্টা) — бродячие лекари, вскрывающие селезёнку ланцетом и прокалывающие бельмо; слово стоит в тексте издания.",
+    "en": "Mukundaram, Chandi-mangala (c. 1590), as retold by Das Gupta (1914, p. 159–160, 163): outside the town live 'Marathas' whose occupation is to pierce a diseased spleen and couch cataracts; Das Gupta compares them with the 'Madrasi doctors' in the Calcutta streets of his day. Alongside them — the vaidya physicians of caste (mc-vaidya-physician). Methods of treatment — from later (19th-c.) descriptions, a reconstruction. The hagiographies do not mention wandering healers. 1868 ed., p. 56.15: on one side of the town settle the *marhattas* — itinerant healers who lance the spleen and pierce cataracts; the word is in the edition's text."
    }
   },
   "hagiography": [],
   "sources": [
-   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 159–160, 163"
+   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 159–160, 163",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 56; перевод — primary/chandimangal/04-city.md"
   ],
   "lilas": [],
   "see": [],
@@ -1536,7 +2427,7 @@
   },
   "internal": {
    "visual_refs": [],
-   "todo": "Описание прокола селезёнки и кушинга катаракты в Бенгалии — Ward (1815), Wise (1883)? Почему «махратты» — проверить по изданию Мукундарама 1868.",
+   "todo": "Описание прокола селезёнки и кушинга катаракты в Бенгалии — Ward (1815), Wise (1883)? Почему мастеров зовут «маратхами» — по изданию 1868 слово подтверждено, объяснения нет.",
    "file": "dasgupta.yaml"
   }
  },
@@ -1563,15 +2454,16 @@
     "en": "evidence of the period"
    },
    "note": {
-    "ru": "Мукундарам, «Чанди-мангал» (ок. 1590), описание основания города Гуджарат охотником Калакету — по пересказу Das Gupta (1914, с. 89–93, 155–160, 167–168): мусульмане — на западном конце, со своей Хосейн-бати и мактабами; *Куластхан* — брахманы-рархи и варендра с храмами и толами, рядом вайдьи и аградани; кайастхи — на южной стороне; ремесленники и земледельцы — на восточном конце; «махратты», колы и др. — за городом. В городе — храм Шивы, *натшала* (зал для танца и действ), сады, *бхатшала*, *патшала* (школа), дом для путников. Кабака нет (с. 163). Деление Навадвипы на кварталы в житиях — mc-navadvipa-city, mc-navadvipa-crafts. Мукундарам описывает идеальный город полвека спустя после Махапрабху. Dimock (1975, с. 2), по Мукундараму: мусульманам отведён западный квартал; встают на заре, расстилают красные коврики и кланяются пять раз, перебирают чётки, вечером зажигают светильники в зале пира, сидят кружками и толкуют Коран, носят туго завязанные штаны и «десятиполосные» шапки; некоторые женятся по индусскому обычаю; обращённых из индусов зовут пренебрежительно *гарсал*. Bhaduri (2001, с. 169): у Мукундарама 15 мусульманских ремесленных «каст» — ткачи, мастера станков, портные, вязальщики шнуров, красильщики, лучники, бумажники.",
-    "en": "Mukundaram, Chandi-mangala (c. 1590), the founding of the town of Gujarat by the hunter Kalaketu — as retold by Das Gupta (1914, p. 89–93, 155–160, 167–168): Muslims at the west end with their Husain-bati and maktabs; *Kulasthan* — Rarhi and Varendra brahmins with temples and tols, vaidyas and agradanis beside them; kayasthas on the south side; craftsmen and farmers at the east end; 'Marathas', Kols and others outside the town. In the town — a Shiva temple, a *natshala* (hall for dance and plays), gardens, a *bhatshala*, a *patshala* (school), a house for travellers. No tavern (p. 163). The quarters of Navadvipa in the hagiographies — mc-navadvipa-city, mc-navadvipa-crafts. Mukundaram describes an ideal town half a century after Mahaprabhu. Dimock (1975, p. 2), after Mukundaram: the Muslims are given the western quarter; they rise at dawn, spread red mats and bow five times, tell beads, light evening lamps in the pir's hall, sit in circles discussing the Quran, wear tightly tied trousers and 'ten-striped' caps; some marry by Hindu custom; converts from Hinduism are scornfully called *garsal*. Bhaduri (2001, p. 169): Mukundaram lists 15 Muslim craft 'castes' — weavers, loom-makers, tailors, cord-makers, dyers, bowyers, paper makers."
+    "ru": "Мукундарам, «Чанди-мангал» (ок. 1590), описание основания города Гуджарат охотником Калакету — по пересказу Das Gupta (1914, с. 89–93, 155–160, 167–168): мусульмане — на западном конце, со своей Хосейн-бати и мактабами; *Куластхан* — брахманы-рархи и варендра с храмами и толами, рядом вайдьи и аградани; кайастхи — на южной стороне; ремесленники и земледельцы — на восточном конце; «махратты», колы и др. — за городом. В городе — храм Шивы, *натшала* (зал для танца и действ), сады, *бхатшала*, *патшала* (школа), дом для путников. Кабака нет (с. 163). Деление Навадвипы на кварталы в житиях — mc-navadvipa-city, mc-navadvipa-crafts. Мукундарам описывает идеальный город полвека спустя после Махапрабху. Dimock (1975, с. 2), по Мукундараму: мусульманам отведён западный квартал; встают на заре, расстилают красные коврики и кланяются пять раз, перебирают чётки, вечером зажигают светильники в зале пира, сидят кружками и толкуют Коран, носят туго завязанные штаны и «десятиполосные» шапки; некоторые женятся по индусскому обычаю; обращённых из индусов зовут пренебрежительно *гарсал*. Bhaduri (2001, с. 169): у Мукундарама 15 мусульманских ремесленных «каст» — ткачи, мастера станков, портные, вязальщики шнуров, красильщики, лучники, бумажники. Сверено с изд. 1868 (с. 53–55): мусульмане поселены на западе, каястхи — на юге; полный перечень каст и ремёсел — 04-city.md.",
+    "en": "Mukundaram, Chandi-mangala (c. 1590), the founding of the town of Gujarat by the hunter Kalaketu — as retold by Das Gupta (1914, p. 89–93, 155–160, 167–168): Muslims at the west end with their Husain-bati and maktabs; *Kulasthan* — Rarhi and Varendra brahmins with temples and tols, vaidyas and agradanis beside them; kayasthas on the south side; craftsmen and farmers at the east end; 'Marathas', Kols and others outside the town. In the town — a Shiva temple, a *natshala* (hall for dance and plays), gardens, a *bhatshala*, a *patshala* (school), a house for travellers. No tavern (p. 163). The quarters of Navadvipa in the hagiographies — mc-navadvipa-city, mc-navadvipa-crafts. Mukundaram describes an ideal town half a century after Mahaprabhu. Dimock (1975, p. 2), after Mukundaram: the Muslims are given the western quarter; they rise at dawn, spread red mats and bow five times, tell beads, light evening lamps in the pir's hall, sit in circles discussing the Quran, wear tightly tied trousers and 'ten-striped' caps; some marry by Hindu custom; converts from Hinduism are scornfully called *garsal*. Bhaduri (2001, p. 169): Mukundaram lists 15 Muslim craft 'castes' — weavers, loom-makers, tailors, cord-makers, dyers, bowyers, paper makers. Checked against the 1868 ed. (pp. 53–55): the Muslims are settled in the west, the Kayasthas in the south; the full list of castes and crafts is in 04-city.md."
    }
   },
   "hagiography": [],
   "sources": [
    "Das Gupta, Bengal in the Sixteenth Century (1914), p. 89–93, 155–160, 167–168",
    "Dimock, «Hinduism and Islam in Medieval Bengal», in Baumer (ed.), Aspects of Bengali History and Society (1975), p. 2",
-   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 169"
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 169",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 52–57; перевод — primary/chandimangal/04-city.md"
   ],
   "lilas": [],
   "see": [],
@@ -1588,7 +2480,7 @@
   },
   "internal": {
    "visual_refs": [],
-   "todo": "Сверить с изданием Мукундарама 1868 (стороны света кварталов); бхатшала — «зал для трапез»?",
+   "todo": "Бхатшала — «зал для трапез»? Стороны света остальных кварталов (брахманы, ремесленники) — в изд. 1868 не названы явно.",
    "file": "dasgupta.yaml"
   }
  },
@@ -2213,7 +3105,8 @@
   ],
   "sources": [
    "Taylor 1840, с. 172–174",
-   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 169, 171"
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 169, 171",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 53–55; перевод — primary/chandimangal/04-city.md"
   ],
   "lilas": [
    "cb-0089"
@@ -2368,7 +3261,8 @@
    "Das Gupta, Bengal in the Sixteenth Century (1914), p. 103, 159",
    "Bhaduri, Social Formation in Medieval Bengal (2001), p. 177",
    "Bhushan, The Costumes and Textiles of India (1958), p. 87",
-   "Habib, An Atlas of the Mughal Empire (1982), листы 11B, 12B; Notes, с. 48–49, 51"
+   "Habib, An Atlas of the Mughal Empire (1982), листы 11B, 12B; Notes, с. 48–49, 51",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 97, 98, 101; перевод — primary/chandimangal/06-rites.md"
   ],
   "lilas": [
    "cc-2072",
@@ -3125,7 +4019,8 @@
    "Tarafdar, Husain Shahi Bengal (1965), с. 313, 316",
    "Karim, Social History of the Muslims in Bengal (1959), с. 192–193",
    "Das Gupta, Bengal in the Sixteenth Century (1914), p. 91–92, 116",
-   "Bhushan, The Costumes and Textiles of India (1958), p. 28, 30"
+   "Bhushan, The Costumes and Textiles of India (1958), p. 28, 30",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 53–54; перевод — primary/chandimangal/04-city.md"
   ],
   "lilas": [
    "cb-2046",
@@ -4357,13 +5252,14 @@
     "en": "evidence of the period"
    },
    "note": {
-    "ru": "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 35–36: жена охотника Пхуллара каждый день несёт добычу на рынок (*хат*) — на голове и на бедре; продав, берёт каури и покупает рис, дал, бади, масло, соль, зелень, баклажан, редьку, стебель банана (*тхор*), зелёные бананы; цены охотничьего товара — хвосты яков (*чамар*) по 4 пана; пара буйволиных рогов — пан (берут трубачи-*шингадар*); тигровые шкуры берут санньяси; тигровые когти дети покупают за горсть рисовой сечки (*кхуд*); рог носорога (*кхадга*) — пан, его берут брахманы для *тарпаны*. Перевод выписки — исполнителя primary. Счёт каури — mc-cowrie-money.",
-    "en": "Mukundaram, Chandi-mangala (c. 1590), ed. 1868, pp. 35–36: the hunter's wife Phullara carries the catch to market (*hat*) every day — on her head and on her hip; having sold it she takes cowries and buys rice, dal, badi, oil, salt, greens, aubergine, radish, banana stem (*thor*), green bananas; prices of the hunter's wares — yak tails (*chamar*) at 4 pan; a pair of buffalo horns for a pan (bought by horn-blowers, *shingadar*); tiger skins are bought by sannyasis; tiger claws children buy for a handful of broken rice (*khud*); rhinoceros horn (*khadga*) for a pan, bought by brahmins for *tarpana*. Translation of the extract by the primary worker. Cowrie reckoning — mc-cowrie-money."
+    "ru": "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 35–36: жена охотника Пхуллара каждый день несёт добычу на рынок (*хат*) — на голове и на бедре; продав, берёт каури и покупает рис, дал, бади, масло, соль, зелень, баклажан, редьку, стебель банана (*тхор*), зелёные бананы; цены охотничьего товара — хвосты яков (*чамар*) по 4 пана; пара буйволиных рогов — пан (берут трубачи-*шингадар*); тигровые шкуры берут санньяси; тигровые когти дети покупают за горсть рисовой сечки (*кхуд*); рог носорога (*кхадга*) — пан, его берут брахманы для *тарпаны*. Перевод выписки — исполнителя primary. Счёт каури — mc-cowrie-money. По печатной нумерации изд. 1868 г. (перевод — material-culture/primary/chandimangal/): рынок Пхуллары — с. 31, она же берёт в долг — с. 38 (прежние ссылки «с. 35–36», «140–141», «149–150» — по иной нумерации, см. README перевода).",
+    "en": "Mukundaram, Chandi-mangala (c. 1590), ed. 1868, pp. 35–36: the hunter's wife Phullara carries the catch to market (*hat*) every day — on her head and on her hip; having sold it she takes cowries and buys rice, dal, badi, oil, salt, greens, aubergine, radish, banana stem (*thor*), green bananas; prices of the hunter's wares — yak tails (*chamar*) at 4 pan; a pair of buffalo horns for a pan (bought by horn-blowers, *shingadar*); tiger skins are bought by sannyasis; tiger claws children buy for a handful of broken rice (*khud*); rhinoceros horn (*khadga*) for a pan, bought by brahmins for *tarpana*. Translation of the extract by the primary worker. Cowrie reckoning — mc-cowrie-money. By the printed page numbers of the 1868 ed. (translation in material-culture/primary/chandimangal/): Phullara's market is p. 31, her borrowing p. 38 (earlier references 'pp. 35–36', '140–141', '149–150' follow a different numbering; see the translation README)."
    }
   },
   "hagiography": [],
   "sources": [
-   "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 35–36"
+   "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 35–36",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31; перевод — primary/chandimangal/02-market.md"
   ],
   "lilas": [],
   "see": [],
@@ -4406,8 +5302,8 @@
     "en": "evidence of the period"
    },
    "note": {
-    "ru": "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141: Кхуллана готовит мужу Дханапати — баклажан, тыква, таро с банановым соцветием, загущённые пастой бесана; обжаривание в гхи с асафетидой и тмином — «шукто отменное»; *пхул-бари* в гхи; листья джута в горчичном масле; молоко с тыквой-лау и сахаром «на огне два данда» с анисом; суп из мунга на соке тростника; суп из маша; рыбы (кои с молотым перцем *марич* — чёрным! — и соком имбиря, читал, рохú в соусе, шол, угорь с тамариндом), вада из креветок; *кшира*, *калā-бада*, *кшира-пули*, рисовые лепёшки; «пятьдесят видов». Подача (с. 141): рис на золотом блюде, первым — шукто, затем гханта и зелень; перед едой Дханапати пьёт воду омовения шалаграмы; родичи едят вместе, хозяин — последним. Дас Гупта (1935, с. 57): Кхуллана, как и Санака у Бамшидаса, готовит по сотне блюд.",
-    "en": "Mukundaram, Chandi-mangala (c. 1590), ed. 1868, pp. 140–141: Khullana cooks for her husband Dhanapati — aubergine, gourd, taro with banana flower thickened with gram-flour paste; frying in ghee with asafoetida and cumin — 'a superb shukto'; *phul-bari* in ghee; jute leaves in mustard oil; milk with lau gourd and sugar 'on the fire two dandas' with anise; mung soup on sugarcane juice; mash soup; fish (koi with ground *marich* — black pepper! — and ginger juice, chital, rohu in gravy, shol, eel with tamarind), prawn vadas; *kshira*, *kala-bada*, *kshira-puli*, rice cakes; 'fifty kinds'. Serving (p. 141): rice on a gold platter, shukto first, then ghanta and greens; before eating Dhanapati sips the bathing water of the shalagrama; kin eat together, the master last. Das Gupta (1935, p. 57): Khullana, like Sanaka in Bamshidas, cooks a hundred dishes."
+    "ru": "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141: Кхуллана готовит мужу Дханапати — баклажан, тыква, таро с банановым соцветием, загущённые пастой бесана; обжаривание в гхи с асафетидой и тмином — «шукто отменное»; *пхул-бари* в гхи; листья джута в горчичном масле; молоко с тыквой-лау и сахаром «на огне два данда» с анисом; суп из мунга на соке тростника; суп из маша; рыбы (кои с молотым перцем *марич* — чёрным! — и соком имбиря, читал, рохú в соусе, шол, угорь с тамариндом), вада из креветок; *кшира*, *калā-бада*, *кшира-пули*, рисовые лепёшки; «пятьдесят видов». Подача (с. 141): рис на золотом блюде, первым — шукто, затем гханта и зелень; перед едой Дханапати пьёт воду омовения шалаграмы; родичи едят вместе, хозяин — последним. Дас Гупта (1935, с. 57): Кхуллана, как и Санака у Бамшидаса, готовит по сотне блюд. По печатной нумерации изд. 1868 г. (перевод — material-culture/primary/chandimangal/): стряпня и трапеза Кхулланы — с. 100–101; садх — с. 131 (прежние ссылки «с. 35–36», «140–141», «149–150» — по иной нумерации, см. README перевода).",
+    "en": "Mukundaram, Chandi-mangala (c. 1590), ed. 1868, pp. 140–141: Khullana cooks for her husband Dhanapati — aubergine, gourd, taro with banana flower thickened with gram-flour paste; frying in ghee with asafoetida and cumin — 'a superb shukto'; *phul-bari* in ghee; jute leaves in mustard oil; milk with lau gourd and sugar 'on the fire two dandas' with anise; mung soup on sugarcane juice; mash soup; fish (koi with ground *marich* — black pepper! — and ginger juice, chital, rohu in gravy, shol, eel with tamarind), prawn vadas; *kshira*, *kala-bada*, *kshira-puli*, rice cakes; 'fifty kinds'. Serving (p. 141): rice on a gold platter, shukto first, then ghanta and greens; before eating Dhanapati sips the bathing water of the shalagrama; kin eat together, the master last. Das Gupta (1935, p. 57): Khullana, like Sanaka in Bamshidas, cooks a hundred dishes. By the printed page numbers of the 1868 ed. (translation in material-culture/primary/chandimangal/): Khullana's cooking and feast are pp. 100–101; the sadh p. 131 (earlier references 'pp. 35–36', '140–141', '149–150' follow a different numbering; see the translation README)."
    }
   },
   "hagiography": [
@@ -4417,7 +5313,8 @@
   "sources": [
    "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141",
    "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 57",
-   "Achaya, A Historical Dictionary of Indian Food (1998), p. 20–21, s.v. Bengali food"
+   "Achaya, A Historical Dictionary of Indian Food (1998), p. 20–21, s.v. Bengali food",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"
   ],
   "lilas": [
    "cc-1018",
@@ -4464,15 +5361,16 @@
     "en": "evidence of the period"
    },
    "note": {
-    "ru": "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36: охотник Калакету сидит на оленьей шкуре; воду Пхуллара наливает в скорлупу кокоса; ест из земляной миски-*патхры* и нового глиняного *кхабры*; пьёт *амани* — 7 горшков разом; 4 горшка каши из рисовой сечки (*кхудер джау*); суп с тыквой-лау; печёные клубни (*алу*, *ол*) корзинами (⚠ *алу* — местные ямсы, не картофель); водяной шпинат *калми*, кислое из амры; рис «три кади горшков» (гипербола), затем полоскание рта. Еда бедных по «Чанди-мангалу» — Raychaudhuri 1953, с. 223–224.",
-    "en": "Mukundaram, Chandi-mangala (c. 1590), ed. 1868, p. 36: the hunter Kalaketu sits on a deerskin; Phullara pours his water into a coconut shell; he eats from an earthen *pathra* bowl and a new clay *khabra*; drinks *amani* — 7 pots at once; 4 pots of broken-rice gruel (*khuder jau*); soup with lau gourd; roasted tubers (*alu*, *ol*) by the basket (⚠ *alu* here are local yams, not potato); water spinach *kalmi*, sour hog-plum; rice 'three kadi of pots' (hyperbole), then rinsing of the mouth. The food of the poor in the Chandi-mangala — Raychaudhuri 1953, pp. 223–224."
+    "ru": "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36: охотник Калакету сидит на оленьей шкуре; воду Пхуллара наливает в скорлупу кокоса; ест из земляной миски-*патхры* и нового глиняного *кхабры*; пьёт *амани* — 7 горшков разом; 4 горшка каши из рисовой сечки (*кхудер джау*); суп с тыквой-лау; печёные клубни (*алу*, *ол*) корзинами (⚠ *алу* — местные ямсы, не картофель); водяной шпинат *калми*, кислое из амры; рис «три кади горшков» (гипербола), затем полоскание рта. Еда бедных по «Чанди-мангалу» — Raychaudhuri 1953, с. 223–224. По печатной нумерации изд. 1868 г. (перевод — material-culture/primary/chandimangal/): ужин Калакету — с. 31 (прежние ссылки «с. 35–36», «140–141», «149–150» — по иной нумерации, см. README перевода).",
+    "en": "Mukundaram, Chandi-mangala (c. 1590), ed. 1868, p. 36: the hunter Kalaketu sits on a deerskin; Phullara pours his water into a coconut shell; he eats from an earthen *pathra* bowl and a new clay *khabra*; drinks *amani* — 7 pots at once; 4 pots of broken-rice gruel (*khuder jau*); soup with lau gourd; roasted tubers (*alu*, *ol*) by the basket (⚠ *alu* here are local yams, not potato); water spinach *kalmi*, sour hog-plum; rice 'three kadi of pots' (hyperbole), then rinsing of the mouth. The food of the poor in the Chandi-mangala — Raychaudhuri 1953, pp. 223–224. By the printed page numbers of the 1868 ed. (translation in material-culture/primary/chandimangal/): Kalaketu's supper is p. 31 (earlier references 'pp. 35–36', '140–141', '149–150' follow a different numbering; see the translation README)."
    }
   },
   "hagiography": [],
   "sources": [
    "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36",
    "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 223–224",
-   "Achaya, A Historical Dictionary of Indian Food (1998), p. 20–21, s.v. Bengali food"
+   "Achaya, A Historical Dictionary of Indian Food (1998), p. 20–21, s.v. Bengali food",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31; перевод — primary/chandimangal/01-kitchen.md"
   ],
   "lilas": [],
   "see": [],
@@ -4515,8 +5413,8 @@
     "en": "evidence of the period"
    },
    "note": {
-    "ru": "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 149–150 (путь купца через Пури): рядом с Джаганнатхой — Вимала-деви, Субхадра и Балай, напротив — Гаруда; пруд Индрадьюмны, Рохини-кунда, Шветаганга; «рис продают на базаре», люди четырёх варн едят вместе, «прасад равен воде Ганги»; на базаре — *супа*, *кханда*, *аду-бада*, *джхол* из суджи, *кшира-кханда*, *пури*, *кшира-пули*, *падма-чини*, *папра*, *манда*, *кшира-ладу*, *кала-бада*, *кхаста*, имбирное *джхал*, *лабра*; играют «15 видов инструментов»; продают жасмин-маллику в листовых чашках и бусы из туласи. ⚠ *чхена-ладу*, *чхена-пана* в изд. 1868 — вероятно, поздняя вставка (mc-chhana). В житиях — продажа прасада лавочниками у Львиных ворот (ЧЧ Антья 6.315, 10.146). Hein (The Cult of Jagannath, 1978, p. 442; XX в.): махапрасад готовят и продают сами храмовые служители; часы рынка у храма зависят от храмового распорядка.",
-    "en": "Mukundaram, Chandi-mangala (c. 1590), ed. 1868, pp. 149–150 (a merchant's journey through Puri): beside Jagannatha — Vimala-devi, Subhadra and Balai, Garuda opposite; Indradyumna's tank, Rohini-kunda, Shvetaganga; 'rice is sold in the bazaar', people of the four varnas eat together, 'prasada equals Ganga water'; in the bazaar — *supa*, *khanda*, *adu-bada*, *jhol* of semolina, *kshira-khanda*, *puri*, *kshira-puli*, *padma-chini*, *papra*, *manda*, *kshira-ladu*, *kala-bada*, *khasta*, ginger *jhal*, *labra*; '15 kinds of instruments' play; jasmine (mallika) is sold in leaf cups, and tulasi beads. ⚠ *chhena-ladu*, *chhena-pana* in the 1868 edition are probably a later interpolation (mc-chhana). In the hagiographies — shopkeepers selling prasada at the Lion Gate (CC Antya 6.315, 10.146). Hein (The Cult of Jagannath, 1978, p. 442; 20th c.): mahaprasada is cooked and sold by the temple servants themselves; the market's hours by the temple follow the temple routine."
+    "ru": "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 149–150 (путь купца через Пури): рядом с Джаганнатхой — Вимала-деви, Субхадра и Балай, напротив — Гаруда; пруд Индрадьюмны, Рохини-кунда, Шветаганга; «рис продают на базаре», люди четырёх варн едят вместе, «прасад равен воде Ганги»; на базаре — *супа*, *кханда*, *аду-бада*, *джхол* из суджи, *кшира-кханда*, *пури*, *кшира-пули*, *падма-чини*, *папра*, *манда*, *кшира-ладу*, *кала-бада*, *кхаста*, имбирное *джхал*, *лабра*; играют «15 видов инструментов»; продают жасмин-маллику в листовых чашках и бусы из туласи. ⚠ *чхена-ладу*, *чхена-пана* в изд. 1868 — вероятно, поздняя вставка (mc-chhana). В житиях — продажа прасада лавочниками у Львиных ворот (ЧЧ Антья 6.315, 10.146). Hein (The Cult of Jagannath, 1978, p. 442; XX в.): махапрасад готовят и продают сами храмовые служители; часы рынка у храма зависят от храмового распорядка. По печатной нумерации изд. 1868 г. (перевод — material-culture/primary/chandimangal/): Пури, продажа варёного прасада на базаре, еда без различия каст — с. 148–149 (прежние ссылки «с. 35–36», «140–141», «149–150» — по иной нумерации, см. README перевода).",
+    "en": "Mukundaram, Chandi-mangala (c. 1590), ed. 1868, pp. 149–150 (a merchant's journey through Puri): beside Jagannatha — Vimala-devi, Subhadra and Balai, Garuda opposite; Indradyumna's tank, Rohini-kunda, Shvetaganga; 'rice is sold in the bazaar', people of the four varnas eat together, 'prasada equals Ganga water'; in the bazaar — *supa*, *khanda*, *adu-bada*, *jhol* of semolina, *kshira-khanda*, *puri*, *kshira-puli*, *padma-chini*, *papra*, *manda*, *kshira-ladu*, *kala-bada*, *khasta*, ginger *jhal*, *labra*; '15 kinds of instruments' play; jasmine (mallika) is sold in leaf cups, and tulasi beads. ⚠ *chhena-ladu*, *chhena-pana* in the 1868 edition are probably a later interpolation (mc-chhana). In the hagiographies — shopkeepers selling prasada at the Lion Gate (CC Antya 6.315, 10.146). Hein (The Cult of Jagannath, 1978, p. 442; 20th c.): mahaprasada is cooked and sold by the temple servants themselves; the market's hours by the temple follow the temple routine. By the printed page numbers of the 1868 ed. (translation in material-culture/primary/chandimangal/): Puri, cooked prasada sold in the bazaar, eating without caste distinction — pp. 148–149 (earlier references 'pp. 35–36', '140–141', '149–150' follow a different numbering; see the translation README)."
    }
   },
   "hagiography": [
@@ -4525,7 +5423,8 @@
   ],
   "sources": [
    "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 149–150",
-   "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Hein, p. 442 (XX в.)"
+   "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Hein, p. 442 (XX в.)",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 148–149; перевод — primary/chandimangal/05-voyage.md"
   ],
   "lilas": [
    "cc-4074",
@@ -8267,7 +9166,8 @@
    "Амиш 1902, с. 21 (шуктани подают первой справа: «сначала горькое»)",
    "Sen 1911, с. 247–248 (Рамешвара: «Sukta (the first curry)»)",
    "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 140–141",
-   "Achaya, A Historical Dictionary of Indian Food (1998), p. 235, s.v. shukto; p. 21, s.v. Bengali food"
+   "Achaya, A Historical Dictionary of Indian Food (1998), p. 235, s.v. shukto; p. 21, s.v. Bengali food",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"
   ],
   "lilas": [
    "cc-1018",
@@ -8529,7 +9429,8 @@
    "Пак-пранали, с. 34 (лау: не едят в навами и в бхадру)",
    "Амиш 1902, с. 322–323 (лау гханта)",
    "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141",
-   "Achaya, A Historical Dictionary of Indian Food (1998), p. 29, s.v. bottlegourd"
+   "Achaya, A Historical Dictionary of Indian Food (1998), p. 29, s.v. bottlegourd",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"
   ],
   "lilas": [
    "cb-0091",
@@ -8661,7 +9562,8 @@
    "Пак-пранали, с. 116 (зимой ман-качу кубиками кладут в дал)",
    "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36, 140–141",
    "Achaya, A Historical Dictionary of Indian Food (1998), p. 9–10, s.v. aroids",
-   "Achaya, A Historical Dictionary of Indian Food (1998), p. 20, s.v. Bengali food"
+   "Achaya, A Historical Dictionary of Indian Food (1998), p. 20, s.v. Bengali food",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"
   ],
   "lilas": [
    "cb-3067",
@@ -8733,7 +9635,8 @@
    "Sen 1922, с. 120 (⚠ по «Кадче»: бетхо-шак, «пробуждающий аппетит запахом»)",
    "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 140–141",
    "Achaya, A Historical Dictionary of Indian Food (1998), p. 20, s.v. Bengali food",
-   "Achaya, Indian Food: A Historical Companion (1994), p. 129–130"
+   "Achaya, Indian Food: A Historical Companion (1994), p. 129–130",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"
   ],
   "lilas": [
    "cb-3063",
@@ -8804,7 +9707,8 @@
   "sources": [
    "Пак-пранали, с. 116 (сонамуг, правила дала)",
    "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 140–141",
-   "Achaya, A Historical Dictionary of Indian Food (1998), p. 166–167, s.v. mung"
+   "Achaya, A Historical Dictionary of Indian Food (1998), p. 166–167, s.v. mung",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"
   ],
   "lilas": [
    "cb-0034",
@@ -8939,7 +9843,8 @@
   "sources": [
    "Миштанна-пак 1898, с. 260–263 (сару-чакли, бхапа-пули, дудхе аотано пули)",
    "Миштанна-пак 1898, с. 230 (питха в определённые дни года — «часть дхармы»; женское искусство)",
-   "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 53–54, 140–141"
+   "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 53–54, 140–141",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"
   ],
   "lilas": [
    "cc-1018",
@@ -10155,7 +11060,8 @@
    "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36",
    "Tarafdar, Husain Shahi Bengal (1965), с. 331",
    "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 223–224",
-   "Achaya, Indian Food: A Historical Companion (1994), p. 133"
+   "Achaya, Indian Food: A Historical Companion (1994), p. 133",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 131; перевод — primary/chandimangal/01-kitchen.md"
   ],
   "lilas": [
    "cc-2089"
@@ -10290,7 +11196,8 @@
    "Day 1874, с. 40–42 (слева — кувшин воды, справа — соль)",
    "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 141",
    "Achaya, A Historical Dictionary of Indian Food (1998), p. 21–22, s.v. Bengali food",
-   "Achaya, Indian Food: A Historical Companion (1994), p. 129–130 (порядок бенгальского обеда, схема подачи)"
+   "Achaya, Indian Food: A Historical Companion (1994), p. 129–130 (порядок бенгальского обеда, схема подачи)",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"
   ],
   "lilas": [
    "cb-3063",
@@ -10425,7 +11332,8 @@
    "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443",
    "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36, 141",
    "Achaya, Indian Food: A Historical Companion (1994), p. 65–66 (eating rituals; Box 11: good host and honoured guest)",
-   "Хари-бхакти-виласа 9.357–387 (санскр., ОД)"
+   "Хари-бхакти-виласа 9.357–387 (санскр., ОД)",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"
   ],
   "lilas": [
    "cb-0062",
@@ -10617,7 +11525,8 @@
   ],
   "sources": [
    "«Амрита-праваха-бхашья» к ЧЧ Мадхья 4 (Господь по пути собирает подаяние)",
-   "«Анубхашья» к ЧЧ Антья 6.270 (аштапана — восемь пан = 640 каури)"
+   "«Анубхашья» к ЧЧ Антья 6.270 (аштапана — восемь пан = 640 каури)",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 18; перевод — primary/chandimangal/01-kitchen.md"
   ],
   "lilas": [
    "cc-1030",
@@ -10886,7 +11795,8 @@
    "Pires, Suma Oriental (ed. Cortesão 1944), p. 93",
    "Achaya, A Historical Dictionary of Indian Food (1998), p. 42–43, s.v. chilli",
    "Achaya, A Historical Dictionary of Indian Food (1998), p. 182, s.v. pepper, long; pepper, round",
-   "Achaya, A Historical Dictionary of Indian Food (1998), p. 80, s.v. ginger; p. 56, s.v. cumin; p. 230, s.v. saunf; p. 37, s.v. cardamom; p. 10, s.v. asafoetida; p. 36, s.v. camphor"
+   "Achaya, A Historical Dictionary of Indian Food (1998), p. 80, s.v. ginger; p. 56, s.v. cumin; p. 230, s.v. saunf; p. 37, s.v. cardamom; p. 10, s.v. asafoetida; p. 36, s.v. camphor",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"
   ],
   "lilas": [
    "cc-1018",
@@ -15808,7 +16718,8 @@
   ],
   "sources": [
    "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 35–36",
-   "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 223–224"
+   "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 223–224",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31; перевод — primary/chandimangal/02-market.md"
   ],
   "lilas": [
    "cb-1062"
@@ -15886,7 +16797,8 @@
   "sources": [
    "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141",
    "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 57",
-   "Achaya, A Historical Dictionary of Indian Food (1998), p. 20–21, s.v. Bengali food"
+   "Achaya, A Historical Dictionary of Indian Food (1998), p. 20–21, s.v. Bengali food",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"
   ],
   "lilas": [
    "cc-1018",
@@ -16618,13 +17530,15 @@
     "en": "evidence of the period"
    },
    "note": {
-    "ru": "Мукундарам, «Чанди-мангал» (ок. 1590): среди вступительных славословий — поклон Чайтанье; поэт говорит о преданности Его спутников и воодушевлении последователей как о недавнем, лично пережитом — по Das Gupta (1914, с. 60), который видит в этом знак того, как глубоко учение Чайтаньи проникло в народ. Поэма написана по велению богини во сне, ради распространения её почитания (там же, с. 61–64). Почитание Чанди в житиях — mc-chandi-worship.",
-    "en": "Mukundaram, Chandi-mangala (c. 1590): among the opening invocations is a salutation to Chaitanya; the poet speaks of the devotion of His companions and the fervour of His followers as something recent and personally known — after Das Gupta (1914, p. 60), who sees in it a sign of how deeply Chaitanya's teaching had entered the people. The poem was written at the goddess's bidding in a dream, to spread her worship (ibid., p. 61–64). Worship of Chandi in the hagiographies — mc-chandi-worship."
+    "ru": "Мукундарам, «Чанди-мангал» (ок. 1590): среди вступительных славословий — поклон Чайтанье; поэт говорит о преданности Его спутников и воодушевлении последователей как о недавнем, лично пережитом — по Das Gupta (1914, с. 60), который видит в этом знак того, как глубоко учение Чайтаньи проникло в народ. Поэма написана по велению богини во сне, ради распространения её почитания (там же, с. 61–64). Почитание Чанди в житиях — mc-chandi-worship. Издание 1868 г.: поклонение Шри Чайтанье во вступлении — с. 2 (переведено полностью, 07-intro.md); купец Дханапати кланяется стопам Махапрабху в Навадвипе на пути по Ганге — с. 123.5 (05-voyage.md).",
+    "en": "Mukundaram, Chandi-mangala (c. 1590): among the opening invocations is a salutation to Chaitanya; the poet speaks of the devotion of His companions and the fervour of His followers as something recent and personally known — after Das Gupta (1914, p. 60), who sees in it a sign of how deeply Chaitanya's teaching had entered the people. The poem was written at the goddess's bidding in a dream, to spread her worship (ibid., p. 61–64). Worship of Chandi in the hagiographies — mc-chandi-worship. 1868 ed.: the invocation of Sri Chaitanya in the introduction is p. 2 (translated in full, 07-intro.md); the merchant Dhanapati bows at Mahaprabhu's feet in Navadvipa on his Ganga voyage — p. 123.5 (05-voyage.md)."
    }
   },
   "hagiography": [],
   "sources": [
-   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 60–64"
+   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 60–64",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 2, 123; перевод — primary/chandimangal/07-intro.md",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 123; перевод — primary/chandimangal/05-voyage.md"
   ],
   "lilas": [],
   "see": [
@@ -16680,7 +17594,8 @@
   },
   "hagiography": [],
   "sources": [
-   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 188–189"
+   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 188–189",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 149–150; перевод — primary/chandimangal/05-voyage.md"
   ],
   "lilas": [],
   "see": [
@@ -17216,7 +18131,8 @@
    "Pires, Suma Oriental (ed. Cortesão 1944), p. 91",
    "Das Gupta, Bengal in the Sixteenth Century (1914), p. 145, 165–166",
    "McCutchion, Late Mediaeval Temples of Bengal (1972), p. 4–6 (до-чала, чар-чала, ат-чала; хижина Вост. Бенгалии), p. 5 (храм-чар-чала в Гхатале, 1490), p. 9, 28, 45 (Шьяма-рай 1643, Кешта-рай 1655 — даты подтверждены)",
-   "Michell (ed.), Brick Temples of Bengal (1983), p. 6, 66; fig. 29"
+   "Michell (ed.), Brick Temples of Bengal (1983), p. 6, 66; fig. 29",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 42; перевод — primary/chandimangal/03-baromasya.md"
   ],
   "lilas": [
    "cb-0039",
@@ -19186,7 +20102,8 @@
    "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 141",
    "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 440",
    "Achaya, A Historical Dictionary of Indian Food (1998), p. 22, s.v. Bengali food (bell-metal thala and bowls)",
-   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 159–160, 181–182"
+   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 159–160, 181–182",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 56; перевод — primary/chandimangal/04-city.md"
   ],
   "lilas": [
    "cb-1048",
@@ -19820,7 +20737,8 @@
   "hagiography": [],
   "sources": [
    "Day 1874, с. 29 (дхенки на веранде хижины-дхенкишалы)",
-   "Achaya, Indian Food: A Historical Companion (1994), p. 101"
+   "Achaya, Indian Food: A Historical Companion (1994), p. 101",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 52; перевод — primary/chandimangal/04-city.md"
   ],
   "lilas": [],
   "see": [],
@@ -20650,7 +21568,8 @@
    "Hobson-Jobson, 1903, s.v. RUTTEE, SEER, MAUND",
    "J. Prinsep, Essays on Indian Antiquities… Useful Tables, 1858, vol. II, p. 96–97",
    "Tarafdar, Husain Shahi Bengal (1965), с. 133, 152–156",
-   "Pires, Suma Oriental (ed. Cortesão 1944), p. 95"
+   "Pires, Suma Oriental (ed. Cortesão 1944), p. 95",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 45–46; перевод — primary/chandimangal/02-market.md"
   ],
   "lilas": [
    "cc-4067"
@@ -21440,7 +22359,8 @@
    "ЧБ Ади 14.155"
   ],
   "sources": [
-   "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 438"
+   "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 438",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 54, 121, 133; перевод — primary/chandimangal/04-city.md"
   ],
   "lilas": [
    "cb-0045",
@@ -21838,7 +22758,8 @@
    "Karim, Social History of the Muslims in Bengal (1959), с. 193",
    "Das Gupta, Bengal in the Sixteenth Century (1914), p. 90–92, 164",
    "Bhaduri, Social Formation in Medieval Bengal (2001), p. 125–127, 214",
-   "Dimock, «Hinduism and Islam in Medieval Bengal», in Baumer (ed.), Aspects of Bengali History and Society (1975), p. 9"
+   "Dimock, «Hinduism and Islam in Medieval Bengal», in Baumer (ed.), Aspects of Bengali History and Society (1975), p. 9",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 53–54; перевод — primary/chandimangal/04-city.md"
   ],
   "lilas": [
    "cc-3017",
@@ -22983,7 +23904,8 @@
    "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 438",
    "Barbosa (ок. 1516), пер. Stanley 1866, с. 180–181",
    "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 149–150",
-   "Michell (ed.), Brick Temples of Bengal (1983), p. 151, 155–156 (длинные барабаны, кимвалы, вина, дудки; длинные трубы — Маланча, XVIII в.)"
+   "Michell (ed.), Brick Temples of Bengal (1983), p. 151, 155–156 (длинные барабаны, кимвалы, вина, дудки; длинные трубы — Маланча, XVIII в.)",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 29–30, 76–78; перевод — primary/chandimangal/06-rites.md"
   ],
   "lilas": [
    "cb-0027",
@@ -24019,7 +24941,8 @@
    "Achaya, Indian Food: A Historical Companion (1994), p. 65, 68",
    "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Tripathi, p. 286–287, 300–302",
    "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Hein, p. 442",
-   "Хари-бхакти-виласа 9.326–356 (санскр., ОД)"
+   "Хари-бхакти-виласа 9.326–356 (санскр., ОД)",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 148–149; перевод — primary/chandimangal/05-voyage.md"
   ],
   "lilas": [
    "cc-1047",
@@ -25398,8 +26321,8 @@
     "en": "reconstructed from later data"
    },
    "note": {
-    "ru": "Сам факт — ЧБ Ади 4.18 (время «впервые покинуть комнату матери» через месяц) и ЧЧ Ади 13.118 (первый выход и омовение после родов). Устройство (отдельная хижина, огонь у входа, железо, срок нечистоты) — по этнографии, проверить по PD. Отдельная временная хижина для родов — по Сену (1920), обычай «более шестисот лет»; железо у входа — Risley 1891 (Орисса). Исследования (по поэмам кон. XVI в.): в родильной хижине разжигают огонь соломой, выдернутой из кровли, у двери кладут коровий череп от сглаза; Шаштхи — при родах и на 6-й день — Raychaudhuri 1953. Тот же набор оберегов (пест у двери, огонь, светильник, меч, горчица, образ Шаштхи) ХБВ 15.416–431 предписывает для «родильной комнаты» Джанмаштами — см. mc-hbv-janmashtami-sutika.",
-    "en": "The fact itself — CB Adi 4.18 (the time to 'leave the mother's room for the first time' after a month) and CC Adi 13.118 (first outing and bath after childbirth). The arrangement (a separate hut, fire at the door, iron, the period of impurity) follows ethnography — to verify in PD sources. A separate temporary hut for childbirth — per Sen (1920), a custom 'for over six hundred years'; iron at the door — Risley 1891 (Orissa). Studies (after late-16th-c. poems): in the birth hut a fire is lit with straw pulled from the roof, and a cow's skull is laid at the door against the evil eye; Shashthi at birth and on the 6th day — Raychaudhuri 1953. HBV 15.416–431 prescribes the same guards (pestle at the door, fire, lamp, sword, mustard, Shashthi image) for the Janmashtami 'birth room'."
+    "ru": "Сам факт — ЧБ Ади 4.18 (время «впервые покинуть комнату матери» через месяц) и ЧЧ Ади 13.118 (первый выход и омовение после родов). Устройство (отдельная хижина, огонь у входа, железо, срок нечистоты) — по этнографии, проверить по PD. Отдельная временная хижина для родов — по Сену (1920), обычай «более шестисот лет»; железо у входа — Risley 1891 (Орисса). Исследования (по поэмам кон. XVI в.): в родильной хижине разжигают огонь соломой, выдернутой из кровли, у двери кладут коровий череп от сглаза; Шаштхи — при родах и на 6-й день — Raychaudhuri 1953. Тот же набор оберегов (пест у двери, огонь, светильник, меч, горчица, образ Шаштхи) ХБВ 15.416–431 предписывает для «родильной комнаты» Джанмаштами — см. mc-hbv-janmashtami-sutika. Изд. 1868, с. 132 (06-rites.md): подтверждено по тексту поэмы — сеть, тростник и сандалия у входа, огонь соломой из кровли, Шаштхи с коровьим черепом у двери, отвар три дня, Шаштхи на 6-й и 31-й день, *ат-калаи* на 8-й; подробнее — mc-cm-birth-days.",
+    "en": "The fact itself — CB Adi 4.18 (the time to 'leave the mother's room for the first time' after a month) and CC Adi 13.118 (first outing and bath after childbirth). The arrangement (a separate hut, fire at the door, iron, the period of impurity) follows ethnography — to verify in PD sources. A separate temporary hut for childbirth — per Sen (1920), a custom 'for over six hundred years'; iron at the door — Risley 1891 (Orissa). Studies (after late-16th-c. poems): in the birth hut a fire is lit with straw pulled from the roof, and a cow's skull is laid at the door against the evil eye; Shashthi at birth and on the 6th day — Raychaudhuri 1953. HBV 15.416–431 prescribes the same guards (pestle at the door, fire, lamp, sword, mustard, Shashthi image) for the Janmashtami 'birth room'. 1868 ed., p. 132 (06-rites.md): confirmed from the poem's text — net, cane and sandal at the door, fire lit with thatch straw, Shashthi with a cow's skull at the door, a decoction for three days, Shashthi on the 6th and 31st day, *at-kalai* on the 8th; see mc-cm-birth-days."
    }
   },
   "hagiography": [
@@ -25412,7 +26335,8 @@
    "Risley 1891, т. 1, с. 289 (Орисса: отдельный дом, тепло, железные гвозди в косяках, ветви у двери, 21 день)",
    "Day 1874, с. 29 (родильная — в хижине с дхенки)",
    "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 213",
-   "Хари-бхакти-виласа 15.416–431 (изд. 1891, ОД)"
+   "Хари-бхакти-виласа 15.416–431 (изд. 1891, ОД)",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 132; перевод — primary/chandimangal/06-rites.md"
   ],
   "lilas": [
    "cb-0031",
@@ -25998,7 +26922,9 @@
    "ЧЧ Ади 14.12–19",
    "Мурари 1, сарга 5, ст. 23–25"
   ],
-  "sources": [],
+  "sources": [
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 133; перевод — primary/chandimangal/06-rites.md"
+  ],
   "lilas": [
    "cb-0025",
    "cb-0026",
@@ -26386,7 +27312,8 @@
   ],
   "sources": [
    "Tarafdar, Husain Shahi Bengal (1965), с. 324",
-   "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 214–215"
+   "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 214–215",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 29–30, 76–78; перевод — primary/chandimangal/06-rites.md"
   ],
   "lilas": [
    "cb-0108"
@@ -26544,7 +27471,9 @@
   "hagiography": [
    "ЧБ Ади 15.135–166"
   ],
-  "sources": [],
+  "sources": [
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 29–30, 76–78; перевод — primary/chandimangal/06-rites.md"
+  ],
   "lilas": [
    "cb-0109"
   ],
@@ -26608,7 +27537,8 @@
   ],
   "sources": [
    "Tarafdar, Husain Shahi Bengal (1965), с. 324–325",
-   "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 214–215"
+   "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 214–215",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 29–30, 76–78; перевод — primary/chandimangal/06-rites.md"
   ],
   "lilas": [
    "cb-0109",
@@ -27008,7 +27938,8 @@
   ],
   "sources": [
    "Bhaduri, Social Formation in Medieval Bengal (2001), p. 176, 180–183, 212, 217–223",
-   "Habib, An Atlas of the Mughal Empire (1982), листы 11A, 11B; Notes, с. 44–45, 47–48"
+   "Habib, An Atlas of the Mughal Empire (1982), листы 11A, 11B; Notes, с. 44–45, 47–48",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 123–124; перевод — primary/chandimangal/05-voyage.md"
   ],
   "lilas": [
    "cb-3083",
@@ -27421,7 +28352,8 @@
    "шкала: 1 кахан = 16 пан = 1280 каури (пословный ЧЧ Антья 9.19; ср. mc-cowrie-money)",
    "Banerji, History of Orissa (1930), т. I, с. 333",
    "Das Gupta, Bengal in the Sixteenth Century (1914), p. 71–72",
-   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 133–137"
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 133–137",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 3; перевод — primary/chandimangal/07-intro.md"
   ],
   "lilas": [
    "cc-4033",
@@ -27621,7 +28553,8 @@
    "Ибн Баттута (1346), в: Yule–Cordier, Cathay and the Way Thither IV (1916), с. 81",
    "Ain-i Akbari (1590-е), пер. Jarrett, т. I, пер. Blochmann (1873), Ain 27, с. 62–64 (⚠ цены Агры)",
    "Pires, Suma Oriental (ed. Cortesão 1944), p. 92–94",
-   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 152, 154, 181"
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 152, 154, 181",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31, 45–46, 98–99; перевод — primary/chandimangal/02-market.md"
   ],
   "lilas": [
    "cc-3048",
@@ -27717,7 +28650,8 @@
   "sources": [
    "Sen 1911, с. 337, 353–357 (Мукундарам, «Чанди-мангал»: меняла Мурари, ростовщики)",
    "Das Gupta, Bengal in the Sixteenth Century (1914), p. 61–62, 73",
-   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 167, 230"
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 167, 230",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 45–46, 3; перевод — primary/chandimangal/02-market.md"
   ],
   "lilas": [
    "cc-3021",
@@ -27781,7 +28715,8 @@
    "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 35–36",
    "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 440–441",
    "Das Gupta, Bengal in the Sixteenth Century (1914), p. 87, 106, 141",
-   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 135, 207, 223, 228"
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 135, 207, 223, 228",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31, 56, 98; перевод — primary/chandimangal/02-market.md"
   ],
   "lilas": [
    "cc-1030",
@@ -27852,7 +28787,8 @@
    "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 114",
    "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443–444",
    "Pires, Suma Oriental (ed. Cortesão 1944), p. 88, 92–93",
-   "Habib, An Atlas of the Mughal Empire (1982), листы 10B, 11B; Notes, с. 41, 47–48"
+   "Habib, An Atlas of the Mughal Empire (1982), листы 10B, 11B; Notes, с. 41, 47–48",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 121, 123–124, 128–129; перевод — primary/chandimangal/05-voyage.md"
   ],
   "lilas": [
    "cc-2106",
@@ -27988,7 +28924,8 @@
   ],
   "sources": [
    "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 438",
-   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 157"
+   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 157",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 54–55; перевод — primary/chandimangal/04-city.md"
   ],
   "lilas": [
    "cb-0074",
@@ -28778,7 +29715,9 @@
    "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 121–122",
    "Tarafdar, Husain Shahi Bengal (1965), с. 131–132, 136–138",
    "Das Gupta, Bengal in the Sixteenth Century (1914), p. 61–63, 72",
-   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 131–139, 147, 153–156"
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 131–139, 147, 153–156",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 3, 52–53; перевод — primary/chandimangal/04-city.md",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 3; перевод — primary/chandimangal/07-intro.md"
   ],
   "lilas": [
    "cc-0271",
@@ -28905,7 +29844,8 @@
    "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 440",
    "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 53–54",
    "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443",
-   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 151, 169, 171, 177, 185"
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 151, 169, 171, 177, 185",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 55–56; перевод — primary/chandimangal/04-city.md"
   ],
   "lilas": [
    "cb-0087",
@@ -29022,7 +29962,8 @@
    "ЧБ Ади 15.84–100"
   ],
   "sources": [
-   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 158–159"
+   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 158–159",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 55–56; перевод — primary/chandimangal/04-city.md"
   ],
   "lilas": [
    "cb-0089",
@@ -29078,7 +30019,8 @@
    "ЧБ Ади 12.243–245"
   ],
   "sources": [
-   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 158"
+   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 158",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 55–56; перевод — primary/chandimangal/04-city.md"
   ],
   "lilas": [
    "cb-0089",
@@ -29414,7 +30356,8 @@
    "Tarafdar, Husain Shahi Bengal (1965), с. 151–152",
    "Banglapedia, ст. «Cowrie»",
    "Pires, Suma Oriental (ed. Cortesão 1944), p. 93–95",
-   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 187, 193, 196"
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 187, 193, 196",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 98–99; перевод — primary/chandimangal/02-market.md"
   ],
   "lilas": [
    "cb-0089"
@@ -29618,7 +30561,8 @@
    "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122, 129",
    "Das Gupta, Bengal in the Sixteenth Century (1914), p. 103–104, 141",
    "Bhaduri, Social Formation in Medieval Bengal (2001), p. 175–176",
-   "Michell (ed.), Brick Temples of Bengal (1983), p. 144, 154, 178; fig. 360, 404, 603, 619–620"
+   "Michell (ed.), Brick Temples of Bengal (1983), p. 144, 154, 178; fig. 360, 404, 603, 619–620",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 121, 139–140; перевод — primary/chandimangal/05-voyage.md"
   ],
   "lilas": [
    "cb-3022",
@@ -31315,7 +32259,8 @@
   ],
   "sources": [
    "Ward 1863, p. 87 (Чанди почитают перед металлической чашей с водой Ганги; обеты женщин о выздоровлении детей; поэма Кавиканканы «Чанди»)",
-   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 60–64"
+   "Das Gupta, Bengal in the Sixteenth Century (1914), p. 60–64",
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 3, 77; перевод — primary/chandimangal/07-intro.md"
   ],
   "lilas": [
    "cb-0014",
