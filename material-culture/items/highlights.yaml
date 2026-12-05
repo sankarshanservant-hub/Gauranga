@@ -748,11 +748,15 @@
     ru: >-
       Кантха Господа — ЧЧ Антья 19.72; имущество Госвами — ЧЧ Мадхья 19.129, ЧБ Антья 9.261; бхотский плед — ЧЧ Мадхья
       20.36–92 («три *мудра̄*», металл не назван); зимний холод — ЧБ Антья 5.611–615. Пхуллара и зимний огонь —
-      Мукундарам, по Sen (1911), с. ~302; одеяла лишь у богатых — Taylor (1840, XIX в.).
+      Мукундарам, по Sen (1911), с. ~302; одеяла лишь у богатых — Taylor (1840, XIX в.). Bhushan 1958, с. 34:
+      путешественники Могольской эпохи почти не видели простых людей в шерсти — зимой носили стёганое на вате; шерсть
+      и алое сукно — у знати и напоказ.
     en: >-
       The Lord's kantha — CC Antya 19.72; the Gosvamis' possessions — CC Madhya 19.129, CB Antya 9.261; the Bhota
-      blanket — CC Madhya 20.36–92 ('three mudras', metal not named); winter cold — CB Antya 5.611–615. Phullara and the
-      winter fire — Mukundaram, after Sen (1911), p. ~302; blankets only for the rich — Taylor (1840, 19th c.).
+      blanket — CC Madhya 20.36–92 ('three mudras', metal not named); winter cold — CB Antya 5.611–615. Phullara and
+      the winter fire — Mukundaram, after Sen (1911), p. ~302; blankets only for the rich — Taylor (1840, 19th c.).
+      Bhushan 1958, p. 34: travellers of the Mughal period hardly ever saw common people in wool — in winter they wore
+      cotton-padded clothes; wool and scarlet broadcloth were for the nobility and for show.
   text:
     ru: >-
       Зимние месяцы в Бенгалии сырые и зябкие, особенно по утрам над рекой, — а шерсть была роскошью: тёплые пледы
@@ -774,7 +778,10 @@
       gives almost no warmth. Dawn baths in the Ganges did not stop even in winter.
   hagiography: ["ЧЧ Антья 19.71–73", "ЧЧ Мадхья 19.129", "ЧБ Антья 9.261", "ЧЧ Мадхья 20.36", "ЧЧ Мадхья 20.82–92",
                 "ЧБ Антья 5.611–615"]
-  sources: ["Sen 1911, с. 59, ~302", "Taylor 1840, с. 333–334", "Martin 1838, т. III, с. 102–103"]
+  sources: ["Sen 1911, с. 59, ~302",
+            "Taylor 1840, с. 333–334",
+            "Martin 1838, т. III, с. 102–103",
+            "Bhushan, The Costumes and Textiles of India (1958), p. 34"]
   see: [mc-kantha, mc-cold-season, mc-bhota-kambala, mc-fuel, mc-six-seasons, mc-kaupina-bahirvasa]
   images: []
   game: {model: "—", where: ["mishra-house/courtyard"], notes: "сводная карточка «знаете ли вы»"}
@@ -2019,3 +2026,75 @@
   see: [mc-muslims-in-the-lilas, mc-kazi-nagar-kirtan, mc-kazi, mc-town-quarters]
   images: []
   game: {model: "—", where: ["navadvipa/lanes"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-temple-of-1490
+  kind: highlight
+  title: {ru: "Храм, который младше Нимая на четыре года", en: "A temple four years younger than Nimai"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      McCutchion (1972): самый ранний датированный храм-хижина Бенгалии — Симхавахини в Гхатале (Мединипур), джьяйштха
+      1412 шака = 1490 г., малая чар-чала с крыльцом-чар-чалой, основание ок. 13 футов (с. 5, 71); надпись о постройке
+      храма «на берегу Ганги» 7 января 1496 г. (найдена на мечети в округе Патна, изд. Д. Ч. Саркар) (с. 2); три дэула
+      Баракара — 1461 г. (с. 2, 22). Большинство храмов той поры исчезли без следа (с. 3).
+    en: >-
+      McCutchion (1972): the earliest dated hut temple in Bengal is that of Simhavahini at Ghatal (Midnapore), Jyaishtha
+      1412 Shaka = 1490, a small char-chala with a char-chala porch, base about 13 ft (p. 5, 71); an inscription on the
+      building of a temple 'on the bank of the Ganges', 7 January 1496 (found on a mosque in Patna district, ed. D. C.
+      Sircar) (p. 2); the three Barakar deuls — 1461 (p. 2, 22). Most temples of that time vanished without trace (p. 3).
+  text:
+    ru: >-
+      Весной 1490 г., когда маленькому Нимаю шёл пятый год, в Гхатале, в двух-трёх днях пути от Навадвипы, достроили
+      крохотный кирпичный храм богини — квадрат чуть больше четырёх метров с четырёхскатной кровлей, как у хижины, и
+      таким же «хижинным» крыльцом. Он стоит до сих пор и считается самым старым датированным храмом-хижиной Бенгалии.
+      А в январе 1496 г. кто-то выбил на камне, что поставил храм «на берегу Ганги», — камень потом вмуровали в мечеть.
+      Почти все остальные святилища тех лет исчезли: кирпич и глина в Бенгалии живут недолго.
+    en: >-
+      In spring 1490, when little Nimai was in his fifth year, a tiny brick temple of the Goddess was finished at Ghatal,
+      two or three days' journey from Navadvipa — a square just over four metres across with a four-sloped roof like a
+      hut's, and a porch of the same hut shape. It still stands and is reckoned the oldest dated hut temple of Bengal.
+      In January 1496 someone carved on a stone that he had raised a temple 'on the bank of the Ganges' — the stone was
+      later built into a mosque. Almost all other shrines of those years have vanished: brick and clay do not last long
+      in Bengal.
+  hagiography: []
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 2–3, 5, 22, 71"]
+  see: [mc-hut-temples, mc-rekha-deul, mc-chala-hut]
+  images: []
+  game: {model: "—", where: ["navadvipa/lane"], notes: "сводная карточка «знаете ли вы»"}
+  todo: "«два-три дня пути» от Навадвипы до Гхатала — оценка по карте (≈ 130 км), уточнить"
+
+- id: mc-hl-krishna-bedroom
+  kind: highlight
+  title: {ru: "В храме Кришны есть спальня и гардероб", en: "Krishna's temple has a bedroom and a wardrobe"}
+  rubric: rites
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      McCutchion (1972, с. 32): большие храмы ат-чала внутри — либо одна вытянутая камера (чаще для Шивы), либо
+      центральная камера с боковыми, «особенно для Кришны: спальня и хранилище одежд». Почти все богато украшенные
+      храмы XVI–XVII вв. — храмы Радхи-Кришны (с. 1). Храмы — XVII–XVIII вв.; распорядок дня Божества в тексте — по обычаю
+      храмового служения (реконструкция).
+    en: >-
+      McCutchion (1972, p. 32): inside, large at-chala temples are either one long chamber (more often for Shiva) or a
+      central chamber with side rooms, 'especially for Krishna: sleeping room and clothes store'. Nearly all richly
+      decorated 16th–17th-c. temples are Radha-Krishna temples (p. 1). The temples are 17th–18th c.; the Deity's daily
+      routine in the text follows temple custom (reconstruction).
+  text:
+    ru: >-
+      Для бенгальского вайшнава Божество — не изображение, а Сам Господь, живущий в доме. Поэтому в больших храмах Кришны
+      рядом с главным покоем строили ещё два: спальню, куда Его укладывают на ночь, и кладовую для Его одежд и
+      украшений. Утром Господа будят, омывают, одевают, кормят, днём дают отдохнуть, вечером снова переодевают — и всё
+      это требует места, как в доме знатного хозяина. Храм Шивы такой спальни обычно не имеет: у него одна вытянутая
+      камера.
+    en: >-
+      For a Bengal Vaishnava the Deity is not an image but the Lord Himself, living in His house. So in large Krishna
+      temples two more rooms were built beside the main chamber: a bedroom where He is laid to rest at night, and a store
+      for His clothes and ornaments. In the morning the Lord is woken, bathed, dressed and fed, at midday allowed to
+      rest, in the evening dressed again — and all this needs space, as in a noble master's house. A Shiva temple
+      usually has no such bedroom: it is a single long chamber.
+  hagiography: []
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 1, 32"]
+  see: [mc-hut-temples, mc-chaitanya-temples, mc-thakur-ghar]
+  images: []
+  game: {model: "—", where: ["mishra-house/thakur-ghar"], notes: "сводная карточка «знаете ли вы»"}
