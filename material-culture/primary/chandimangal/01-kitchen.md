@@ -284,9 +284,9 @@ asafoetida, cumin and [fenugreek] — the shukta is flawlessly made.*
 *In ghee she fries *palakadi*; into amaranth greens go phul-bari, with prawns and jackfruit seeds; [into the
 shukta] jute leaves; she stews bathua in mustard oil; frying bari, she dropped them into sugar.*
 
-**с. 100.4** Молоко с тыквой-*лау* и сахаром кипятила два данда и заправила ароматом аниса (*маури*). В суп из
+**с. 100.4** Молоко с тыквой-*лау* и сахаром кипятила два данда и заправила ароматом фенхеля (*маури*). В суп из
 мунга — сок сахарного тростника; жарит сорок рыбок *кои*[^koi], натерев их молотым перцем и имбирным соком.
-*Milk with *lau* gourd and sugar she boiled two dandas and tempered with the scent of anise. Into the mung soup
+*Milk with *lau* gourd and sugar she boiled two dandas and tempered with the scent of fennel. Into the mung soup
 — sugar-cane juice; she fries forty *koi* fish rubbed with ground pepper and ginger juice.*
 
 **с. 100.5** Чистый[^nirbut] *маш* — варит душистый, сочный суп, благоухающий асафетидой и тмином. Жарит брюшко
