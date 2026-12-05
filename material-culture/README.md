@@ -48,8 +48,10 @@ cowshed|backyard|pond|fence|lane`, `ganga-ghat`, `navadvipa/...`).
 
 ## Отчёт (на 2026-11-23)
 
-**Карточек — 379** (из них 18 — по первоисточникам эпохи, `items/epoch.yaml`; ещё 132 карточки дополнены ссылками на
-первоисточники и исследования, 9 переведены в `epoch`; журнал — `research/epoch-log.md`) (`python3 material-culture/tools/check.py`; 0 ошибок, все карточки со ссылками на источник).
+**Карточек — 450** (`python3 material-culture/tools/check.py`; 0 ошибок, все со ссылками на источник), из них 49 сводных
+«Знаете ли вы?» (`items/highlights.yaml`). Сборник рецептов «Кухня Махапрабху» — 40 рецептов (`recipes/`). Справочник мер
+и денег с калькулятором — `units.yaml`, `UNITS.md`. Разобраны книги: Пиреш т. I–II, Ачая (оба), «The Cult of Jagannath»,
+Das Gupta 1914 (`research/<код>-facts.md`); первоисточники эпохи — `research/epoch-log.md`.
 Рубрикатор того, что должно быть кликабельно, и степень покрытия — `TOPICS.md`.
 
 | Рубрика | Карточек | epoch / hagiography / later-reconstruction | Файлы |
