@@ -141,9 +141,14 @@ in *both* halves of the month, bright and dark[^32]. Mahaprabhu specially charge
 not fast on a "mixed" Ekadashi (when its morning is still held by the tenth lunar day), but only on a pure one:
 "whoever does not keep this strays from bhakti"[^33].
 
-<!-- TODO: expand from smriti-facts.md — Raghunandana's Ekadashi-tattva: who fasts on which Ekadashis among the
-smartas (householder with sons, widow, dark fortnight), the smarta rule on "mixed" Ekadashi vs the HBV; from the
-smriti-facts.md section on the Ekadashi-tattva (ed. 1894, with Radhamohana Gosvami's commentary) once it exists. -->
+What did Raghunandana himself say? His *Ekadashi-tattva* distinguishes between people. A Vaishnava — one who
+"honours both halves of the month equally" — fasts on every Ekadashi, even as a householder with sons. But for a
+non-Vaishnava householder with sons, the dark-fortnight fast is binding only during Hari's four months of sleep;
+otherwise the bright fortnight suffices — fasting in both halves the smarta assigns to the hermit's duty. The
+childless and widows fast always[^66]. They differed in reckoning too: the smarta judges whether Ekadashi is
+"pierced" by the tenth day by sunrise, while for the Vaishnava Raghunandana himself records the stricter rule of
+*arunodaya*, dawn, about four dandas before sunrise. So neighbours in Nadia often fasted on different days: the
+smarta on the first, the Vaishnava on the second[^67].
 
 ### Prasada, remnants and purity
 
@@ -237,9 +242,12 @@ Some curious echoes. According to Bhaktisiddhanta, Raghunandana's code appeared 
 the *Anubhashya*, Srila Bhaktisiddhanta calmly quotes Raghunandana's *Tithi-tattva* as evidence of householders'
 custom[^53]. And Sen notes that Mahaprabhu's biographer Jayananda came of the same family as Raghunandana[^54].
 
-<!-- TODO: expand from smriti-facts.md — specific rulings of Raghunandana that clashed with Vaishnava practice
-(Ekadashi, shraddha with prasada, "purity" of food from a non-brahmana's hands), once the notes on the
-Ekadashi-tattva and Shraddha-tattva are ready. -->
+One more surprise: in the same *Ekadashi-tattva* the smarta Raghunandana himself collects verses on food
+offered to Vishnu — "what is not offered to Vasudeva: rice is like filth, milk like urine"; quotes Uddhava's words in
+the *Bhagavatam* about the servants who eat the Lord's remnants and so conquer His maya; and gives the mantra for
+the water that has bathed the Lord's feet[^68]. The teaching on prasada for whose sake Mahaprabhu placed mahaprasada
+in Sarvabhauma's palms was written down in the smartas' chief code too — the difference lay less in the words of
+scripture than in what one sets at the centre of life.
 
 ## 6. What changed afterwards
 
@@ -292,6 +300,8 @@ by birth alone[^65].
   bathing — and the Lord said that today He had conquered the whole world[^35].
 - **Pumpkin forbidden.** By Raghunandana's code one may not eat pumpkin on the second lunar tithi, patol on the
   fourth, neem on the sixth[^30].
+- **Fasting on different days.** Smarta and Vaishnava reckoned a "pierced" Ekadashi differently — by sunrise or by
+  dawn — so Navadvipa neighbours often fasted on different days[^67].
 - **Only brahmanas and shudras.** By the Bengali smarta rule there are no kshatriyas or vaishyas in Kali-yuga Bengal:
   all non-brahmanas, even the sultan's minister Sanatana, count as shudras for ritual[^22].
 - **Four classmates.** By a tradition recorded in 1810, Chaitanya, the logician Raghunatha Shiromani, the lawgiver
@@ -399,3 +409,8 @@ by birth alone[^65].
 [^63]: *Charitavali*, p. 1124, 1128; Tirtha 2001, p. 251 (F60, F219, F225).
 [^64]: *Charitavali*, p. 1126 (F203).
 [^65]: `parshadas/ru/bhaktisiddhanta.md`, section "Vaishnava and brahmana"; cf. CC Antya 4.66–69.
+[^66]: Raghunandana, *Ekadashi-tattva*, in *Smṛititattva*, ed. Jivananda Vidyasagara, Calcutta, 1895, vol. II, c.
+    p. 36–42 — via `material-culture/research/smriti-facts.md`, section 2 (page numbers approximate). Cf.
+    *Hari-bhakti-vilasa* 12.31 (both halves of the month, for everyone).
+[^67]: Ibid., vol. II, c. p. 47–55; on the danda see `material-culture/units.yaml`.
+[^68]: Ibid., vol. II, c. p. 73–80 (Bhag. 11.6.46 and others).
