@@ -17,7 +17,8 @@
    "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 43–44 n."
   ],
   "events": [
-   "hv-1459-barbak-shah"
+   "hv-1459-barbak-shah",
+   "hv-1459-arakan-chittagong"
   ]
  },
  {
@@ -294,7 +295,10 @@
   ],
   "events": [
    "hv-1489-sikandar-lodi",
-   "hv-1495-sharqi-refuge-barh-treaty"
+   "hv-1495-sharqi-refuge-barh-treaty",
+   "hv-1476-jaunpur-bahlul",
+   "hv-1495-sikandar-jaunpur-kabir",
+   "hv-1505-kabul-agra-earthquake"
   ]
  },
  {
@@ -315,7 +319,8 @@
    "Sarkar (ed.), History of Bengal II (1948), p. 145"
   ],
   "events": [
-   "hv-1495-sharqi-refuge-barh-treaty"
+   "hv-1495-sharqi-refuge-barh-treaty",
+   "hv-1476-jaunpur-bahlul"
   ]
  },
  {
@@ -356,6 +361,7 @@
   ],
   "events": [
    "hv-1510-goa-taken",
+   "hv-1510-horses-for-vijayanagara",
    "hv-1511-malacca-taken"
   ]
  },
@@ -440,7 +446,9 @@
   ],
   "events": [
    "hv-1510-mandaran-siege",
-   "hv-1541-govinda-vidyadhara-usurps"
+   "hv-1541-govinda-vidyadhara-usurps",
+   "hv-1545-golconda-orissa-raghu-bhanja",
+   "hv-1557-bhoi-strife"
   ]
  },
  {
@@ -494,7 +502,8 @@
    "hv-1530-kadam-rasul",
    "hv-1530-saptagram-mosque",
    "hv-1530-babur-death",
-   "hv-1532-nusrat-death"
+   "hv-1532-nusrat-death",
+   "hv-1526-babur-rulers-of-hindustan"
   ]
  },
  {
@@ -671,7 +680,12 @@
   "events": [
    "hv-1526-panipat",
    "hv-1529-ghaghra",
-   "hv-1530-babur-death"
+   "hv-1530-babur-death",
+   "hv-1505-kabul-agra-earthquake",
+   "hv-1520-saiyidpur",
+   "hv-1526-babur-rulers-of-hindustan",
+   "hv-1526-afghans-around-mathura",
+   "hv-1527-khanwa"
   ]
  },
  {
@@ -740,7 +754,8 @@
   "events": [
    "hv-1526-panipat",
    "hv-1529-ghaghra",
-   "hv-1530-babur-death"
+   "hv-1530-babur-death",
+   "hv-1527-khanwa"
   ]
  },
  {
@@ -767,7 +782,8 @@
    "hv-1538-gauda-falls",
    "hv-1538-humayun-jannatabad",
    "hv-1539-chausa",
-   "hv-1545-sher-shah-death"
+   "hv-1545-sher-shah-death",
+   "hv-1541-sher-shah-road"
   ]
  },
  {
@@ -855,7 +871,9 @@
    "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 16–17 n."
   ],
   "events": [
+   "hv-1557-bhoi-strife",
    "hv-1559-mukunda-deva",
+   "hv-1560-sur-jajpur-mint",
    "hv-1568-kalapahar-orissa-falls"
   ]
  },
@@ -898,8 +916,1335 @@
    "J. N. Das Gupta, Bengal in the Sixteenth Century (1914), p. 103"
   ],
   "events": [
+   "hv-1557-bhoi-strife",
    "hv-1559-mukunda-deva",
+   "hv-1560-sur-jajpur-mint",
    "hv-1568-kalapahar-orissa-falls"
+  ]
+ },
+ {
+  "id": "hp-rupa-dabir-khas",
+  "ru": "Рупа (Дабир Кхас, «личный секретарь»)",
+  "en": "Rupa (Dabir Khas, 'private secretary')",
+  "life": "ок. 1489/93 – ок. 1564 (по преданию); на службе в Гауде до 1514",
+  "role": {
+   "ru": "дабир-и-хас — личный секретарь султана Хусейн-шаха; позднее Рупа Госвами",
+   "en": "dabir-i-khas — private secretary of Sultan Husain Shah; later Rupa Gosvami"
+  },
+  "summary": {
+   "ru": "Брахман из рода карнатских переселенцев, живших в Бенгалии; вместе с братом служил султану под персидским титулом дабир-и-хас — «личный писец, секретарь». Жил в Рамакели у самой столицы, где поныне показывают пруд «Рупа-сагар». По ЧЧ, султан советовался с ним наедине о Шри Чайтанье; после встречи с Господом в Рамакели (осень 1513) Рупа оставил службу, разделил богатство и ушёл к Нему. Историки (Саркар) называют братьев среди индусских сановников Хусейн-шаха.",
+   "en": "A brahmana of a family of Karnatic settlers in Bengal; with his brother he served the sultan under the Persian title dabir-i-khas, 'private scribe, secretary'. He lived at Ramakeli close to the capital, where the 'Rupa-sagar' tank is still shown. By the CC, the sultan consulted him privately about Sri Chaitanya; after meeting the Lord at Ramakeli (autumn 1513) Rupa left the service, divided his wealth and went to Him. Historians (Sarkar) count the brothers among Husain Shah's Hindu dignitaries."
+  },
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 151–152 (через scholarship-facts № 96)",
+   "ЧЧ Мадхья 1.175–181, 1.207"
+  ],
+  "same_as": "@rupa-gosvami",
+  "events": [
+   "hv-1500-hindu-officials-court",
+   "hv-1513-ramakeli-sultan-order",
+   "hv-1514-sanatana-imprisoned"
+  ]
+ },
+ {
+  "id": "hp-sanatana-sakar-mallik",
+  "ru": "Санатана (Сакар Маллик)",
+  "en": "Sanatana (Sakar Mallik)",
+  "life": "ок. 1488 – ок. 1558 (по преданию); на службе в Гауде до 1514",
+  "role": {
+   "ru": "сановник Хусейн-шаха с титулом «сакар маллик»; позднее Санатана Госвами",
+   "en": "Husain Shah's dignitary titled 'Sakar Mallik'; later Sanatana Gosvami"
+  },
+  "summary": {
+   "ru": "Старший брат Рупы, служил при дворе Гауды под титулом «Сакар Маллик» (значение титула спорно — «малый владыка» или глава ведомства). По ЧЧ, в 1514 г. он перестал являться на службу и сидел дома над «Бхагаватой»; султан сам пришёл к нему и, не уговорив идти в поход на Ориссу, заключил в темницу. Санатана подкупил тюремщика и бежал через Хаджипур в Каши к Господу. Его искусство в делах управления видно и по тому, что султан не хотел отпускать его ни под каким предлогом.",
+   "en": "Rupa's elder brother, served at the court of Gauda under the title 'Sakar Mallik' (the meaning is disputed — 'lesser lord' or head of a department). By the CC, in 1514 he stopped attending and sat at home over the Bhagavata; the sultan came to him in person and, failing to persuade him to join the campaign against Orissa, imprisoned him. Sanatana bribed the jailer and escaped through Hajipur to the Lord in Kashi. His standing in affairs of state shows in the sultan's refusal to let him go on any account."
+  },
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 151–152",
+   "ЧЧ Мадхья 19.17–31, 20.1–36",
+   "QUESTIONS.md (значение «Сакар Маллик» — открытый вопрос)"
+  ],
+  "same_as": "@sanatana-gosvami",
+  "events": [
+   "hv-1500-hindu-officials-court",
+   "hv-1513-ramakeli-sultan-order",
+   "hv-1514-sanatana-imprisoned",
+   "hv-1514-hajipur-horse-trade"
+  ]
+ },
+ {
+  "id": "hp-mukunda-physician",
+  "ru": "Мукунда Дас — лекарь султана",
+  "en": "Mukunda Dasa, the sultan's physician",
+  "life": "кон. XV — нач. XVI в.",
+  "role": {
+   "ru": "личный лекарь (вайдья) Хусейн-шаха из Шрикханды",
+   "en": "Husain Shah's personal physician (vaidya) from Shrikhanda"
+  },
+  "summary": {
+   "ru": "Вайдья из Шрикханды, отец Рагхунанданы и брат Нарахари Саркара. Историки называют его личным лекарем Хусейн-шаха. ЧЧ рассказывает, как, беседуя с «мусульманским царём» о лечении на высоком помосте, он увидел опахало из павлиньих перьев, вспомнил Кришну и упал без чувств; царь сам заботился о нём и понял, что перед ним чистый преданный. Пример того, как вайшнавы-вайдьи служили при дворе, не скрывая веры.",
+   "en": "A vaidya of Shrikhanda, father of Raghunandana and brother of Narahari Sarakara. Historians name him as Husain Shah's personal physician. The CC tells how, talking with 'the Muslim king' about treatment on a high platform, he saw a fan of peacock feathers, remembered Krishna and fell unconscious; the king himself tended him and understood that he was a pure devotee. An example of how Vaishnava vaidyas served at court without hiding their faith."
+  },
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 151–152 (через scholarship-facts № 96)",
+   "ЧЧ Мадхья 15.119–127"
+  ],
+  "same_as": "@mukunda-dasa",
+  "events": [
+   "hv-1500-hindu-officials-court"
+  ]
+ },
+ {
+  "id": "hp-keshava-chhatri",
+  "ru": "Кешава Чхатри (Кешава Хан)",
+  "en": "Keshava Chhatri (Keshava Khan)",
+  "life": "кон. XV — нач. XVI в.",
+  "role": {
+   "ru": "начальник телохранителей Хусейн-шаха",
+   "en": "head of Husain Shah's bodyguard"
+  },
+  "summary": {
+   "ru": "Каястх из рода Басу, начальник личной стражи султана (чхатри — «держатель зонта», знак близости к государю). По ЧЧ, когда султан спросил его о Шри Чайтанье, пришедшем в Рамакели, Кешава, боясь за Господа, нарочно умалил Его — «простой странствующий санньяси» — и тайно послал брахмана просить Его поскорее уйти. Позднее он упоминается среди преданных Господа.",
+   "en": "A kayastha of the Basu family, head of the sultan's personal guard (chhatri — 'umbrella-bearer', a mark of nearness to the ruler). By the CC, when the sultan asked him about Sri Chaitanya, who had come to Ramakeli, Keshava, fearing for the Lord, deliberately belittled Him — 'just a wandering sannyasi' — and secretly sent a brahmana to beg Him to leave soon. Later he is counted among the Lord's devotees."
+  },
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 151–152",
+   "ЧЧ Мадхья 1.171–174"
+  ],
+  "same_as": "@keshava-vasu",
+  "events": [
+   "hv-1500-hindu-officials-court",
+   "hv-1513-ramakeli-sultan-order"
+  ]
+ },
+ {
+  "id": "hp-anup-mint",
+  "ru": "Ануп — глава монетного двора",
+  "en": "Anup, master of the mint",
+  "life": "нач. XVI в.",
+  "role": {
+   "ru": "индус, ведавший монетным двором Хусейн-шаха",
+   "en": "a Hindu in charge of Husain Shah's mint"
+  },
+  "summary": {
+   "ru": "Историки называют Анупа среди индусских сановников Хусейн-шаха: он ведал чеканкой серебряных танок, которые расходились по всей Бенгалии и за её пределы. При Хусейн-шахах монеты чеканили не только в Гауде, но и в Фатхабаде, Хусейнабаде, Халифатабаде; каждое завоевание давало всплеск чеканки из захваченного серебра.",
+   "en": "Historians name Anup among Husain Shah's Hindu dignitaries: he was in charge of striking the silver tankas that circulated throughout Bengal and beyond. Under the Husain Shahis coins were struck not only at Gauda but at Fathabad, Husainabad and Khalifatabad; every conquest brought a burst of minting from captured silver."
+  },
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 151–152 (через scholarship-facts № 96)",
+   "Eaton (1993), ch. 4 (через scholarship-facts № 118)",
+   "Blochmann 1873, p. 84–89 (монетные дворы Хусейн-шахов)"
+  ],
+  "events": [
+   "hv-1500-hindu-officials-court"
+  ]
+ },
+ {
+  "id": "hp-gaur-mallik",
+  "ru": "Гаур Маллик",
+  "en": "Gaur Mallik",
+  "life": "нач. XVI в.",
+  "role": {
+   "ru": "полководец Хусейн-шаха, индус",
+   "en": "Husain Shah's general, a Hindu"
+  },
+  "summary": {
+   "ru": "Один из индусских военачальников султана, которого историки называют вместе с визирем Пурандар-ханом и начальником стражи Кешавой Чхатри. Подробности его походов неизвестны; само имя показывает, что и войска Гауды водили не только мусульмане.",
+   "en": "One of the sultan's Hindu commanders, named by historians together with the vizier Purandar Khan and the guard commander Keshava Chhatri. The details of his campaigns are unknown; the name itself shows that the armies of Gauda were not led by Muslims alone."
+  },
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 151–152 (через scholarship-facts № 96)"
+  ],
+  "events": [
+   "hv-1500-hindu-officials-court"
+  ]
+ },
+ {
+  "id": "hp-ismail-gazi",
+  "ru": "Исмаил Гази («Сурастхана» орийской хроники)",
+  "en": "Ismail Ghazi ('Surasthana' of the Oriya chronicle)",
+  "life": "нач. XVI в.; набег на Пури — 1509",
+  "role": {
+   "ru": "полководец Хусейн-шаха, разоритель Пури",
+   "en": "Husain Shah's general who sacked Puri"
+  },
+  "summary": {
+   "ru": "Бенгальский полководец, которого храмовая хроника Пури «Мадала-панджи» зовёт «Сурастхана» (искажённое «султан»). В 1509 г., когда Пратапарудра воевал на юге, он дошёл до Пури, разграбил город и повредил храмы; Божества заранее укрыли за Чиликой. Пратапарудра гнал его до Ганги и осадил в Мандаране, но снял осаду из-за измены Говинды Видьядхары. Позднее бенгальское предание чтит Исмаила Гази как святого-воителя.",
+   "en": "A Bengal general whom the Puri temple chronicle Madala Panji calls 'Surasthana' (a corruption of 'sultan'). In 1509, while Prataparudra was at war in the south, he reached Puri, sacked the town and damaged temples; the Deities had been hidden beyond the Chilika beforehand. Prataparudra pursued him to the Ganga and besieged him in Mandaran, but lifted the siege through Govinda Vidyadhara's treachery. Later Bengali tradition honours Ismail Ghazi as a warrior saint."
+  },
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 327–328",
+   "Sarkar (ed.), History of Bengal II (1948), p. 147–148"
+  ],
+  "same_as": "@ismail-gazi",
+  "events": [
+   "hv-1509-ismail-gazi-raid",
+   "hv-1510-mandaran-siege"
+  ]
+ },
+ {
+  "id": "hp-khan-jahan-ali",
+  "ru": "Хан Джахан (Хан Джахан Али)",
+  "en": "Khan Jahan (Khan Jahan Ali)",
+  "life": "ум. 1459",
+  "role": {
+   "ru": "воин-подвижник, расчиститель Сундарбанов, святой Багерхата",
+   "en": "warrior-ascetic, clearer of the Sundarbans, saint of Bagerhat"
+  },
+  "summary": {
+   "ru": "По преданию, первым стал расчищать джунгли южной дельты (Джессор, Хулна) под поселения; его «расчистки» помнят по названиям сёл. Мечеть и гробница у Багерхата, на реке Бхайрав, — центр округа Халифатабад. Для эпохи Махапрабху — уже почитаемый святой, к гробнице которого шли паломники.",
+   "en": "By tradition he was the first to clear the jungles of the southern delta (Jessore, Khulna) for settlement; his 'clearances' are remembered in village names. His mosque and tomb at Bagerhat on the Bhairab river are the centre of the Khalifatabad district. For Mahaprabhu's time he was already a venerated saint whose tomb drew pilgrims."
+  },
+  "sources": [
+   "Blochmann 1873, p. 19"
+  ],
+  "events": [
+   "hv-1459-khan-jahan-bagerhat"
+  ]
+ },
+ {
+  "id": "hp-khalis-khan",
+  "ru": "Халис-хан",
+  "en": "Khalis Khan",
+  "life": "нач. XVI в.; надпись 1505",
+  "role": {
+   "ru": "хранитель гардероба султана, полководец и вазир Муаззамабада (Силхет)",
+   "en": "the sultan's keeper of the wardrobe, commander and vizier of Muazzamabad (Sylhet)"
+  },
+  "summary": {
+   "ru": "Наместник восточной области Муаззамабад при Хусейн-шахе; в 1505 г. построил здание при святилище шейха Джалала в Силхете. Его титулы показывают, как придворные должности (хранитель одежд) совмещались с военным и гражданским управлением провинцией.",
+   "en": "Governor of the eastern district of Muazzamabad under Husain Shah; in 1505 he built a structure at the shrine of Shaikh Jalal in Sylhet. His titles show how court offices (keeper of the wardrobe) were combined with military and civil government of a province."
+  },
+  "sources": [
+   "Blochmann 1873, p. 85–86 (надпись № 26)"
+  ],
+  "events": [
+   "hv-1505-shah-jalal-sylhet"
+  ]
+ },
+ {
+  "id": "hp-taj-khan-hijli",
+  "ru": "Тадж-хан Маснад-и-Али",
+  "en": "Taj Khan Masnad-i-Ali",
+  "life": "ок. 1505",
+  "role": {
+   "ru": "основатель мусульманского владения в Хиджли",
+   "en": "founder of the Muslim lordship of Hijli"
+  },
+  "summary": {
+   "ru": "По местному преданию, при Хусейн-шахе вместе с братом Сикандаром Пахлаваном обосновался у устья реки Расулпур напротив острова Сагар и подчинил Хиджли (Малджхатту); его род держал край около восьмидесяти лет.",
+   "en": "By local tradition, under Husain Shah he and his brother Sikandar Pahlawan settled at the mouth of the Rasulpur river opposite Sagar Island and subdued Hijli (Maljhatta); his family held the tract for some eighty years."
+  },
+  "sources": [
+   "Blochmann 1873, p. 17"
+  ],
+  "events": [
+   "hv-1505-hijli-taj-khan"
+  ]
+ },
+ {
+  "id": "hp-chand-kazi-hist",
+  "ru": "Чанд Кази — кази Навадвипы",
+  "en": "Chand Kazi, the qazi of Navadvipa",
+  "life": "кон. XV — нач. XVI в.",
+  "role": {
+   "ru": "кази (судья и блюститель порядка) Навадвипы при Хусейн-шахе",
+   "en": "qazi (judge and keeper of order) of Navadvipa under Husain Shah"
+  },
+  "summary": {
+   "ru": "Кази в султанате отвечали не только за суд по шариату, но и за общественный порядок, в том числе среди индусов. Когда громкий киртан вызвал жалобы, кази Навадвипы разбил мриданги и пригрозил отнять имущество; после ночного шествия Господа он склонился перед Ним и обещал, что его потомки не будут мешать санкиртане. По ЧЧ, его называли родственником (по преданию — учителем) султана Гауды; гаудия-вайшнавы чтут его могилу в Навадвипе.",
+   "en": "In the sultanate qazis were responsible not only for sharia justice but for public order, including among Hindus. When loud kirtan drew complaints, the qazi of Navadvipa broke the mridangas and threatened confiscation of property; after the Lord's night procession he bowed to Him and promised that his descendants would never obstruct sankirtana. By the CC he was said to be a relative (by tradition, a teacher) of the sultan of Gauda; Gaudiya Vaishnavas honour his grave in Navadvipa."
+  },
+  "sources": [
+   "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 4 (через scholarship-facts № 119)",
+   "ЧЧ Ади 17.121–226",
+   "ЧБ Мадхья 23.101–420"
+  ],
+  "same_as": "@chand-kazi",
+  "events": [
+   "hv-1509-chand-kazi-kirtan"
+  ]
+ },
+ {
+  "id": "hp-hiranya-majumdar",
+  "ru": "Хиранья Маджумдар",
+  "en": "Hiranya Majumdar",
+  "life": "кон. XV — сер. XVI в.",
+  "role": {
+   "ru": "откупщик податей Саптаграма (маджумдар), дядя Рагхунатхи Даса",
+   "en": "revenue farmer (majumdar) of Saptagrama, uncle of Raghunatha Dasa"
+  },
+  "summary": {
+   "ru": "Вместе с младшим братом Говардханой держал на откупе подати Саптаграма: по ЧЧ, собирали двадцать лакхов, двенадцать отдавали в казну султана. Богатство и власть семьи вызвали зависть: прежний откупщик-мусульманин донёс на них, и братьям пришлось скрываться, а юный Рагхунатха мудро уладил дело. Титул «маджумдар» (перс. «счетовод») показывает, что индусская знать вела налоговое дело султаната.",
+   "en": "With his younger brother Govardhana he held the revenue farm of Saptagrama: by the CC they collected twenty lakhs and paid twelve into the sultan's treasury. The family's wealth and power drew envy: the previous Muslim revenue farmer denounced them, the brothers had to hide, and young Raghunatha wisely settled the affair. The title 'majumdar' (Persian 'accountant') shows that Hindu gentry ran the sultanate's revenue business."
+  },
+  "sources": [
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 136–137 (через socform-facts)",
+   "ЧЧ Антья 6.16–41",
+   "ЧЧ Мадхья 16.217"
+  ],
+  "same_as": "@hiranya-majumdar",
+  "events": [
+   "hv-1520-saptagrama-revenue-farm"
+  ]
+ },
+ {
+  "id": "hp-govardhana-majumdar",
+  "ru": "Говардхана Маджумдар",
+  "en": "Govardhana Majumdar",
+  "life": "кон. XV — сер. XVI в.",
+  "role": {
+   "ru": "откупщик податей Саптаграма, отец Рагхунатхи Даса Госвами",
+   "en": "revenue farmer of Saptagrama, father of Raghunatha Dasa Gosvami"
+  },
+  "summary": {
+   "ru": "Младший из братьев-откупщиков Саптаграма; их доход, по ЧЧ, превышал миллион в год. Отец Рагхунатхи, который оставил это богатство ради Господа. Через семейного жреца Баларама Ачарью братья принимали у себя Харидаса Тхакура.",
+   "en": "The younger of the revenue-farmer brothers of Saptagrama; their income, by the CC, exceeded a million a year. Father of Raghunatha, who left all this wealth for the Lord. Through their family priest Balarama Acharya the brothers received Haridasa Thakura."
+  },
+  "sources": [
+   "ЧЧ Мадхья 16.217",
+   "ЧЧ Антья 3.165–167",
+   "ЧЧ Антья 6.16–41"
+  ],
+  "same_as": "@govardhana-majumdar",
+  "events": [
+   "hv-1520-saptagrama-revenue-farm"
+  ]
+ },
+ {
+  "id": "hp-buddhimanta-khan",
+  "ru": "Буддхиманта Кхан",
+  "en": "Buddhimanta Khan",
+  "life": "кон. XV — нач. XVI в.",
+  "role": {
+   "ru": "богатый горожанин Навадвипы с султанским титулом «хан»",
+   "en": "a wealthy townsman of Navadvipa with a sultanate title 'Khan'"
+  },
+  "summary": {
+   "ru": "Титул «хан» в Бенгалии Хусейн-шахи жаловали и индусам — землевладельцам, чиновникам, откупщикам. По ЧБ, Буддхиманта Кхан взял на себя все расходы на вторую свадьбу Господа (с Вишнуприей) и устроил её с царской пышностью, прислав паланкин; ЧЧ числит его тридцать шестой ветвью древа Чайтаньи. Его фигура показывает зажиточную верхушку Навадвипы, связанную с султанской службой.",
+   "en": "In Husain Shahi Bengal the title 'khan' was given to Hindus as well — landholders, officials, revenue farmers. By the CB, Buddhimanta Khan took on all the expenses of the Lord's second wedding (to Vishnupriya) and arranged it with royal splendour, sending a palanquin; the CC counts him the thirty-sixth branch of the Chaitanya tree. He represents the prosperous upper stratum of Navadvipa connected with the sultan's service."
+  },
+  "sources": [
+   "ЧБ Ади 15.69–71, 15.137",
+   "ЧЧ Ади 10.74",
+   "Bhaduri, Social Formation in Medieval Bengal (2001) (титулы «хан» у индусской знати; через socform-facts)"
+  ],
+  "same_as": "@buddhimanta-khan",
+  "events": [
+   "hv-1500-hindu-officials-court"
+  ]
+ },
+ {
+  "id": "hp-ramachandra-khan-chhatrabhoga-hist",
+  "ru": "Рамачандра Хан — правитель Чхатрабхоги",
+  "en": "Ramachandra Khan, governor of Chhatrabhoga",
+  "life": "нач. XVI в.; встреча с Господом — 1510",
+  "role": {
+   "ru": "индус-наместник султана на пограничной переправе Чхатрабхога",
+   "en": "the sultan's Hindu governor at the frontier crossing of Chhatrabhoga"
+  },
+  "summary": {
+   "ru": "Держал от имени Гауды пограничный край у устья Ганги (ныне у Даймонд-Харбора), где из-за войны с Ориссой путников не пропускали. По ЧБ, увидев Шри Чайтанью, он, рискуя головой, тайно ночью переправил Его на лодке в орийские земли. Историки (Саркар) приводят этот рассказ как свидетельство закрытой военной границы.",
+   "en": "Held for Gauda the frontier tract at the mouth of the Ganga (near present Diamond Harbour), where because of the war with Orissa travellers were not allowed through. By the CB, on seeing Sri Chaitanya he risked his life and secretly ferried Him by boat at night into Oriya territory. Historians (Sarkar) cite this account as evidence of a closed military frontier."
+  },
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 148 n., 151 n. (через scholarship-facts № 94)",
+   "ЧБ Антья 2.82–149"
+  ],
+  "same_as": "@ramachandra-khan-chhatrabhoga",
+  "events": [
+   "hv-1510-chhatrabhoga-border"
+  ]
+ },
+ {
+  "id": "hp-ramachandra-khan-benapol",
+  "ru": "Рамачандра Хан из Бенапола",
+  "en": "Ramachandra Khan of Benapol",
+  "life": "нач. XVI в.",
+  "role": {
+   "ru": "заминдар Бенапола (Джессор), разорённый за недоимку",
+   "en": "zamindar of Benapol (Jessore), ruined for arrears"
+  },
+  "summary": {
+   "ru": "Землевладелец, оскорбивший Харидаса Тхакура и позднее грубо отказавший в приёме Нитьянанде. По ЧЧ, за недоплаченные подати в его дом вошли люди султанского вазира: семью и слуг взяли под стражу, имущество отобрали, а деревню на три дня отдали на разграбление. Историки приводят эпизод как пример того, как взыскивали недоимки с заминдаров султаната.",
+   "en": "A landholder who offended Haridasa Thakura and later rudely refused to receive Nityananda. By the CC, for unpaid revenue the men of the sultan's vizier entered his house: family and servants were arrested, his property seized and the village given over to plunder for three days. Historians cite the episode as an example of how arrears were exacted from the sultanate's zamindars."
+  },
+  "sources": [
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 136–137 (через socform-facts)",
+   "ЧЧ Антья 3.143–163"
+  ],
+  "same_as": "@ramachandra-khan",
+  "events": [
+   "hv-1525-ramachandra-khan-ruined"
+  ]
+ },
+ {
+  "id": "hp-pichhalda-governor",
+  "ru": "Мусульманский правитель пограничья (до Пичхалды)",
+  "en": "The Muslim frontier governor (up to Pichhalda)",
+  "life": "ок. 1513",
+  "role": {
+   "ru": "наместник Гауды на южной границе с Ориссой",
+   "en": "the Gauda governor of the southern frontier with Orissa"
+  },
+  "summary": {
+   "ru": "Безымянный в ЧЧ мусульманский правитель пограничной области, враждовавший с орийским наместником. По ЧЧ, услышав о Господе, он пришёл к Нему, стал преданным, дал десять лодок и сам с войском проводил Господа по реке до Пичхалды. Историки видят в рассказе картину перемирия на фронте затяжной войны Гауды с Ориссой осенью 1513 г.",
+   "en": "A Muslim governor of the frontier, unnamed in the CC, at enmity with the Oriya governor. By the CC, hearing of the Lord he came to Him, became a devotee, provided ten boats and with his troops escorted the Lord by river as far as Pichhalda. Historians see in the account a picture of a truce on the front of the long war between Gauda and Orissa in autumn 1513."
+  },
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 148 n., 151 n.",
+   "ЧЧ Мадхья 16.156–200"
+  ],
+  "same_as": "@yavana-governor-pichhalda",
+  "events": [
+   "hv-1513-pichhalda-truce"
+  ]
+ },
+ {
+  "id": "hp-suhungmung",
+  "ru": "Сухунгмунг (Сварга-Нараяна, «Дихингия-раджа»)",
+  "en": "Suhungmung (Svarga-Narayana, 'the Dihingia Raja')",
+  "life": "правил 1497–1539",
+  "role": {
+   "ru": "царь ахомов (Верхний Ассам)",
+   "en": "king of the Ahoms (Upper Assam)"
+  },
+  "summary": {
+   "ru": "Первый ахомский царь с индусским именем. Перенёс столицу в Бакату на Дихинге, провёл перепись подданных, покорил чутиев (к 1523) и качари (1526), отбил все походы войск Гауды (1527–1533), в том числе армию Турбака. Убит в 1539 г. в результате заговора. Его правление совпало почти точно с годами Пратапарудры в Ориссе и с жизнью Махапрабху.",
+   "en": "The first Ahom king with a Hindu name. He moved the capital to Bakata on the Dihing, held a census of his subjects, subdued the Chutiyas (by 1523) and the Kacharis (1526), and beat back every expedition from Gauda (1527–1533), including Turbak's army. Killed in 1539 in a conspiracy. His reign coincided almost exactly with Prataparudra's years in Orissa and with Mahaprabhu's life."
+  },
+  "sources": [
+   "Gait, A History of Assam (1906), p. 84–98"
+  ],
+  "events": [
+   "hv-1497-suhungmung-accession",
+   "hv-1513-ahom-chutiya-war",
+   "hv-1526-ahom-kachari-dimapur",
+   "hv-1527-ahom-gauda-war",
+   "hv-1532-turbak-invasion"
+  ]
+ },
+ {
+  "id": "hp-suklenmung",
+  "ru": "Суклен (Сукленмунг)",
+  "en": "Suklen (Suklenmung)",
+  "life": "царевич при Сухунгмунге; царь ахомов 1539–1552",
+  "role": {
+   "ru": "сын и преемник Сухунгмунга, полководец",
+   "en": "son and successor of Suhungmung, a commander"
+  },
+  "summary": {
+   "ru": "В войне с Турбаком (1532) вопреки советам астрологов переправился через Брахмапутру и был тяжело ранен, но, оправившись, снова командовал под Салой. После гибели отца стал царём; при нём начались войны ахомов с Кочем Нара-Нараяны.",
+   "en": "In the war with Turbak (1532) he crossed the Brahmaputra against his astrologers' advice and was badly wounded, but on recovering again commanded at Sala. After his father's death he became king; under him the Ahom wars with Nara-Narayana's Koch began."
+  },
+  "sources": [
+   "Gait, A History of Assam (1906), p. 89–92, 48–49"
+  ],
+  "events": [
+   "hv-1532-turbak-invasion"
+  ]
+ },
+ {
+  "id": "hp-turbak",
+  "ru": "Турбак",
+  "en": "Turbak",
+  "life": "ум. 1533",
+  "role": {
+   "ru": "полководец Гауды, вторгшийся в землю ахомов",
+   "en": "the Gauda general who invaded the Ahom country"
+  },
+  "summary": {
+   "ru": "Известен только по ахомским хроникам: в апреле 1532 г. с слонами, конницей и артиллерией вторгся в Ассам, разбил царевича Суклена, зимовал у Колиабара, но в 1533 г. после поражения на реке погиб от копья в бою у Бхарали. Его имя не найдено в мусульманских летописях.",
+   "en": "Known only from the Ahom chronicles: in April 1532 he invaded Assam with elephants, cavalry and artillery, defeated prince Suklen and wintered at Koliabar, but in 1533, after a defeat on the river, he fell to a spear in battle near the Bharali. His name is not found in Muslim chronicles."
+  },
+  "sources": [
+   "Gait, A History of Assam (1906), p. 89–92"
+  ],
+  "events": [
+   "hv-1532-turbak-invasion"
+  ]
+ },
+ {
+  "id": "hp-biswa-singha",
+  "ru": "Бишва Сингха (Бишу)",
+  "en": "Bishva Singha (Bisu)",
+  "life": "правил ок. 1515 – ок. 1540",
+  "role": {
+   "ru": "основатель царства Коч (Коч-Бихар)",
+   "en": "founder of the Koch kingdom (Koch Bihar)"
+  },
+  "summary": {
+   "ru": "Вождь коч, после разрушения Каматы Хусейн-шахом подчинивший бхуянов от Каратои до Бар-Нади. Принял индусское имя и покровительствовал брахманам, перенёс столицу в Коч-Бихар, устроил войско по десяткам, сотням и тысячам. Сыновей отправил учиться в Бенарес.",
+   "en": "A Koch chief who, after Husain Shah destroyed Kamata, subdued the bhuiyas from the Karatoya to the Bar Nadi. He took a Hindu name and patronised brahmanas, moved the capital to Koch Bihar and organised his army in tens, hundreds and thousands. He sent his sons to study in Benares."
+  },
+  "sources": [
+   "Gait, A History of Assam (1906), p. 45–48"
+  ],
+  "events": [
+   "hv-1515-biswa-singha-koch",
+   "hv-1540-naranarayana-koch"
+  ]
+ },
+ {
+  "id": "hp-naranarayana",
+  "ru": "Нара-Нараяна (Малла-дев)",
+  "en": "Nara-Narayana (Malla-deva)",
+  "life": "правил ок. 1540–1587",
+  "role": {
+   "ru": "царь Коча, покровитель учёных и Шанкарадевы",
+   "en": "king of Koch, patron of scholars and of Shankaradeva"
+  },
+  "summary": {
+   "ru": "Старший сын Бишва Сингхи, учившийся в Бенаресе. Вместе с братом Чилараем превратил Коч в сильнейшую державу северо-востока. Восстановил храм Камакхьи, приглашал брахманов из Бенгалии, по преданию беседовал с Шанкарадевой, нашедшим в его землях убежище от гонений.",
+   "en": "Bishva Singha's eldest son, educated in Benares. With his brother Chilarai he made Koch the strongest power of the north-east. He rebuilt the Kamakhya temple, invited brahmanas from Bengal and, by tradition, conversed with Shankaradeva, who found refuge from persecution in his lands."
+  },
+  "sources": [
+   "Gait, A History of Assam (1906), p. 48–58"
+  ],
+  "events": [
+   "hv-1540-naranarayana-koch",
+   "hv-1550-shankaradeva-barpeta",
+   "hv-1565-kamakhya-rebuilt"
+  ]
+ },
+ {
+  "id": "hp-chilarai",
+  "ru": "Чиларай (Шукладхваджа)",
+  "en": "Chilarai (Shukladhvaja)",
+  "life": "ум. ок. 1571",
+  "role": {
+   "ru": "главнокомандующий Коча, брат Нара-Нараяны",
+   "en": "commander-in-chief of Koch, brother of Nara-Narayana"
+  },
+  "summary": {
+   "ru": "Прозван «царём-коршуном» за быстроту походов; воевал с ахомами, качари, Манипуром и бенгальскими афганцами. По храмовой надписи, построил заново храм Камакхьи на Нилачале (1565). Умер от оспы в походе.",
+   "en": "Nicknamed 'the kite king' for the speed of his campaigns; he fought the Ahoms, the Kacharis, Manipur and the Afghans of Bengal. By the temple inscription, he rebuilt the Kamakhya temple on Nilachal (1565). He died of smallpox on campaign."
+  },
+  "sources": [
+   "Gait, A History of Assam (1906), p. 48–56"
+  ],
+  "events": [
+   "hv-1540-naranarayana-koch",
+   "hv-1565-kamakhya-rebuilt"
+  ]
+ },
+ {
+  "id": "hp-shankaradeva",
+  "ru": "Шанкарадева",
+  "en": "Shankaradeva",
+  "life": "по преданию 1449–1569",
+  "role": {
+   "ru": "вайшнавский проповедник и поэт Ассама",
+   "en": "Vaishnava preacher and poet of Assam"
+  },
+  "summary": {
+   "ru": "Каястх из Бардовы (Ногаон), из рода бхуянов-переселенцев. Учил поклонению Вишну-Кришне верой, молитвой и пением имён, отвергая жертвоприношения; гонимый при дворе ахомов, нашёл приют у Нара-Нараяны в Барпете. Его преемник — Мадхавадева; от него идут сатры Ассама. Старший современник Махапрабху; гаудия-жития о нём не упоминают.",
+   "en": "A kayastha of Bardowa (Nowgong), of a family of settler bhuiyas. He taught the worship of Vishnu-Krishna through faith, prayer and the singing of names, rejecting sacrifices; persecuted at the Ahom court, he found refuge with Nara-Narayana at Barpeta. His successor was Madhavadeva; the satras of Assam descend from him. An elder contemporary of Mahaprabhu; the Gaudiya hagiographies do not mention him."
+  },
+  "sources": [
+   "Gait, A History of Assam (1906), p. 37–38, 57–58"
+  ],
+  "events": [
+   "hv-1550-shankaradeva-barpeta"
+  ]
+ },
+ {
+  "id": "hp-min-bin",
+  "ru": "Мин Бин (Мен Бенг)",
+  "en": "Min Bin (Meng Beng)",
+  "life": "правил 1531–1554",
+  "role": {
+   "ru": "царь Аракана в Мраук-У",
+   "en": "king of Arakan at Mrauk-U"
+  },
+  "summary": {
+   "ru": "Молодой и даровитый царь, при котором к берегам Аракана впервые пришли португальцы. Укрепил столицу валами и рвом и выдержал поход бирманского царя Табиншветхи (1544–46). Араканские цари его времени носили и мусульманские титулы и держали Читтагонг, споря за него с Гаудой.",
+   "en": "A young and able king in whose reign the Portuguese first came to the coast of Arakan. He fortified his capital with ramparts and a moat and withstood the campaign of the Burmese king Tabinshwehti (1544–46). The Arakanese kings of his day also bore Muslim titles and held Chittagong, disputing it with Gauda."
+  },
+  "sources": [
+   "Phayre, History of Burma (1883), p. 78–79, 172"
+  ],
+  "events": [
+   "hv-1531-min-bin-arakan"
+  ]
+ },
+ {
+  "id": "hp-kapilendra-hist",
+  "ru": "Капилендра-дева (Капилешвара)",
+  "en": "Kapilendra-deva (Kapileshvara)",
+  "life": "правил ок. 1435–1467",
+  "role": {
+   "ru": "основатель династии Сурьяванши в Ориссе",
+   "en": "founder of the Suryavamsha dynasty of Orissa"
+  },
+  "summary": {
+   "ru": "Историческая справка (житийный образ — в базе лил). Военачальник, занявший трон Ориссы и раздвинувший её от Ганги до Кавери. На вратах Джая-Виджая в Пури сохранились его указы: об освобождении от налогов на соль и раковины-каури (1436), о танцах и пении «Гита-говинды» перед Джаганнатхой (1450), о дарах утвари и украшений Господу (1466). Дед Пратапарудры.",
+   "en": "Historical note (his hagiographic portrait is in the lila database). A general who took the throne of Orissa and extended it from the Ganga to the Kaveri. His orders survive on the Jaya-Vijaya gate at Puri: remission of the salt and cowrie taxes (1436), dances and the singing of the Gita-govinda before Jagannatha (1450), gifts of vessels and ornaments to the Lord (1466). Prataparudra's grandfather."
+  },
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 289–301"
+  ],
+  "same_as": "@kapilendra",
+  "events": [
+   "hv-1450-kapilendra-gita-govinda-order",
+   "hv-1466-kapilendra-ornaments",
+   "hv-1467-purushottama-accession"
+  ]
+ },
+ {
+  "id": "hp-prataparudra-hist",
+  "ru": "Пратапарудра-дева",
+  "en": "Prataparudra-deva",
+  "life": "правил 1497–1540",
+  "role": {
+   "ru": "гаджапати Ориссы",
+   "en": "Gajapati of Orissa"
+  },
+  "summary": {
+   "ru": "Историческая справка; о нём как о преданном Махапрабху — в базе лил. Его правление прошло в войнах на два фронта: с Бенгалией Хусейн-шаха на севере и с Виджаянагарой Кришнадевы на юге. Грамота из Кавали (1510–11) величает его «победителем царя Гауды»; в 1513–1519 гг. он потерял земли южнее Годавари и заключил мир, выдав дочь за Кришнадеву. В 1499 г. подтвердил указ о пении в храме одной лишь «Гита-говинды». Умер на рубеже 1539–1540 гг.; вскоре его род был истреблён министром Говиндой Видьядхарой.",
+   "en": "Historical note; as Mahaprabhu's devotee he is in the lila database. His reign was spent in wars on two fronts: with Husain Shah's Bengal in the north and Krishnadeva's Vijayanagara in the south. The Kavali charter (1510–11) styles him 'victor over the king of Gauda'; in 1513–1519 he lost the lands south of the Godavari and made peace, giving his daughter to Krishnadeva. In 1499 he confirmed the order that only the Gita-govinda be sung in the temple. He died at the turn of 1539–1540; soon afterwards his line was destroyed by the minister Govinda Vidyadhara."
+  },
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 318–338",
+   "Sewell, A Forgotten Empire (1900), p. 130–132"
+  ],
+  "same_as": "@prataparudra",
+  "events": [
+   "hv-1497-prataparudra-accession",
+   "hv-1499-gita-govinda-decree",
+   "hv-1510-kavali-plates",
+   "hv-1517-krishnadeva-peace",
+   "hv-1540-prataparudra-death"
+  ]
+ },
+ {
+  "id": "hp-sarala-dasa",
+  "ru": "Сарала Дас",
+  "en": "Sarala Dasa",
+  "life": "сер. XV в.",
+  "role": {
+   "ru": "поэт, автор орийской «Махабхараты»",
+   "en": "poet, author of the Oriya Mahabharata"
+  },
+  "summary": {
+   "ru": "Поэт из Канакпура близ Джханкада, почитатель богини Сарала; по преданию — простой земледелец. При Капилендре сложил на ория «Махабхарату», «Виланка-Рамаяну» и «Чанди-пурану», положив начало орийской литературе. Его «Махабхарата» вольно пересказывает эпос, вплетая в него жизнь Ориссы своего века.",
+   "en": "A poet from Kanakpur near Jhankad, devotee of the goddess Sarala; by tradition a simple farmer. Under Kapilendra he composed in Oriya the Mahabharata, the Vilanka-Ramayana and the Chandi-purana, beginning Oriya literature. His Mahabharata retells the epic freely, weaving in the Orissan life of his age."
+  },
+  "sources": [
+   "material-culture/research/primary-sources.md, P30"
+  ],
+  "events": [
+   "hv-1450-sarala-mahabharata"
+  ]
+ },
+ {
+  "id": "hp-chakrapratapa",
+  "ru": "Чакрапратапа",
+  "en": "Chakrapratapa",
+  "life": "правил ок. 1549–1557",
+  "role": {
+   "ru": "второй царь Ориссы из династии Бхои",
+   "en": "second Bhoi king of Orissa"
+  },
+  "summary": {
+   "ru": "Сын Говинды Видьядхары. Храмовая хроника помнит его тираном; по «Акбар-наме», убит собственным сыном. После него трон на полтора месяца занял Нарасимха Рая Джена, вскоре убитый Мукундой Харичанданой.",
+   "en": "Son of Govinda Vidyadhara. The temple chronicle remembers him as a tyrant; by the Akbar-nama he was killed by his own son. After him Narasimha Raya Jena held the throne for a month and a half, soon killed by Mukunda Harichandana."
+  },
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 340–341"
+  ],
+  "events": [
+   "hv-1557-bhoi-strife"
+  ]
+ },
+ {
+  "id": "hp-raghu-bhanja",
+  "ru": "Рагху Бханджа Чхота Рая",
+  "en": "Raghu Bhanja Chhota Raya",
+  "life": "сер. XVI в.",
+  "role": {
+   "ru": "князь из рода Бханджа, мятежник",
+   "en": "prince of the Bhanja house, rebel"
+  },
+  "summary": {
+   "ru": "Племянник Говинды Видьядхары, князь гористых владений Бханджа на севере Ориссы. Около 1545–46 гг., пока царь отражал Голконду, поднял мятеж с помощью мусульманских соседей; был усмирён.",
+   "en": "Govinda Vidyadhara's nephew, a prince of the hilly Bhanja lands in northern Orissa. Around 1545–46, while the king was repelling Golconda, he rebelled with the help of Muslim neighbours; he was subdued."
+  },
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 338–339"
+  ],
+  "events": [
+   "hv-1545-golconda-orissa-raghu-bhanja"
+  ]
+ },
+ {
+  "id": "hp-ghiyasuddin-jalal-shah-sur",
+  "ru": "Гияс-ад-дин Джалал-шах Сур",
+  "en": "Ghiyas-ud-din Jalal Shah Sur",
+  "life": "правил Бенгалией ок. 1560–1563",
+  "role": {
+   "ru": "султан Бенгалии из афганского рода Суров",
+   "en": "sultan of Bengal of the Afghan Sur line"
+  },
+  "summary": {
+   "ru": "Один из последних бенгальских Суров. Около 1560 г. захватил северную Ориссу до Джаджпура и чеканил там монету; Мукунда-дева отбросил его к Бхагиратхи.",
+   "en": "One of the last Bengal Surs. Around 1560 he took northern Orissa as far as Jajpur and struck coin there; Mukunda-deva drove him back to the Bhagirathi."
+  },
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 341–342"
+  ],
+  "events": [
+   "hv-1560-sur-jajpur-mint"
+  ]
+ },
+ {
+  "id": "hp-krishnadeva-hist",
+  "ru": "Кришнадева Рая",
+  "en": "Krishnadeva Raya",
+  "life": "правил 1509–1529/30",
+  "role": {
+   "ru": "царь Виджаянагары из династии Тулува",
+   "en": "king of Vijayanagara of the Tuluva dynasty"
+  },
+  "summary": {
+   "ru": "Историческая справка (в житиях — в базе лил). Величайший государь Виджаянагары. Отнял у Ориссы Удаягири (1513), Кондавиду (1515), Кондапалле, дошёл до Раджамахендри и Симхачалама; мир скрепил браком с дочерью Пратапарудры. В 1520 г. разбил Биджапур при Райчуре. Перенёс в столицу Божество Бала-Кришны из Удаягири и построил для Него храм; покровительствовал поэтам и сам писал на телугу и санскрите. Его описали португальцы Паиш и Нуниш.",
+   "en": "Historical note (as in the hagiographies — in the lila database). The greatest sovereign of Vijayanagara. He took Udayagiri (1513), Kondavidu (1515) and Kondapalle from Orissa and reached Rajamahendri and Simhachalam; he sealed peace by marrying Prataparudra's daughter. In 1520 he defeated Bijapur at Raichur. He brought the Bala-Krishna Deity from Udayagiri to his capital and built a temple for Him; he patronised poets and wrote in Telugu and Sanskrit himself. The Portuguese Paes and Nuniz described him."
+  },
+  "sources": [
+   "Sewell, A Forgotten Empire (1900), p. 112–165, 236–290"
+  ],
+  "same_as": "@krishnadeva-raya",
+  "events": [
+   "hv-1509-krishnadeva-accession",
+   "hv-1513-udayagiri-balakrishna",
+   "hv-1517-krishnadeva-peace",
+   "hv-1520-raichur",
+   "hv-1530-achyuta-accession",
+   "hv-1520-vitthala-temple-hampi"
+  ]
+ },
+ {
+  "id": "hp-saluva-narasimha-hist",
+  "ru": "Салува Нарасимха",
+  "en": "Saluva Narasimha",
+  "life": "ум. ок. 1490–93",
+  "role": {
+   "ru": "правитель Виджаянагары, основатель династии Салува",
+   "en": "ruler of Vijayanagara, founder of the Saluva dynasty"
+  },
+  "summary": {
+   "ru": "Наместник Чандрагири, взявший власть в Виджаянагаре у слабых наследников прежней династии (Нуниш называет его узурпатором). Воевал с Ориссой Пурушоттамы за побережье. После его смерти власть перешла к министру Нарасе Наяку и его сыновьям из рода Тулува.",
+   "en": "Governor of Chandragiri who took power in Vijayanagara from the weak heirs of the old dynasty (Nuniz calls him a usurper). He fought Purushottama's Orissa for the coast. After his death power passed to his minister Narasa Nayaka and his Tuluva sons."
+  },
+  "sources": [
+   "Sewell, A Forgotten Empire (1900), p. 99–110"
+  ],
+  "same_as": "@saluva-narasimha",
+  "events": [
+   "hv-1505-vira-narasimha-tuluva"
+  ]
+ },
+ {
+  "id": "hp-vira-narasimha",
+  "ru": "Вира Нарасимха (Тулува)",
+  "en": "Vira Narasimha (Tuluva)",
+  "life": "правил ок. 1503–1509",
+  "role": {
+   "ru": "царь Виджаянагары, старший брат Кришнадевы",
+   "en": "king of Vijayanagara, elder brother of Krishnadeva"
+  },
+  "summary": {
+   "ru": "Сын Нарасы Наяка; у Нуниша — «Бусбалрао». Около шести лет воевал с Биджапуром и мятежными наместниками. Перед смертью, по Нунишу, хотел оставить трон сыну, но власть перешла к брату Кришнадеве.",
+   "en": "Son of Narasa Nayaka; Nuniz's 'Busbalrao'. For about six years he fought Bijapur and rebellious governors. Before his death, by Nuniz, he wished to leave the throne to his son, but power passed to his brother Krishnadeva."
+  },
+  "sources": [
+   "Sewell, A Forgotten Empire (1900), p. 109–112"
+  ],
+  "events": [
+   "hv-1505-vira-narasimha-tuluva"
+  ]
+ },
+ {
+  "id": "hp-achyuta-raya",
+  "ru": "Ачьюта Рая",
+  "en": "Achyuta Raya",
+  "life": "правил 1529/30–1542",
+  "role": {
+   "ru": "царь Виджаянагары, брат Кришнадевы",
+   "en": "king of Vijayanagara, brother of Krishnadeva"
+  },
+  "summary": {
+   "ru": "Наследовал Кришнадеве. Хронист Нуниш, писавший при нём, рисует его слабым и жестоким; при нём Биджапур вернул Райчур, а придворные Рама Рая и его братья набрали силу.",
+   "en": "Succeeded Krishnadeva. The chronicler Nuniz, writing in his reign, paints him as weak and cruel; under him Bijapur regained Raichur, and the courtiers Rama Raya and his brothers grew powerful."
+  },
+  "sources": [
+   "Sewell, A Forgotten Empire (1900), p. 165–180"
+  ],
+  "events": [
+   "hv-1530-achyuta-accession",
+   "hv-1542-sadashiva-rama-raya",
+   "hv-1520-vitthala-temple-hampi"
+  ]
+ },
+ {
+  "id": "hp-rama-raya",
+  "ru": "Рама Рая (Арвиду)",
+  "en": "Rama Raya (Aravidu)",
+  "life": "ум. 23 января 1565",
+  "role": {
+   "ru": "фактический правитель Виджаянагары при Садашиве",
+   "en": "de facto ruler of Vijayanagara under Sadashiva"
+  },
+  "summary": {
+   "ru": "Зять Кришнадевы, державший царя Садашиву в почётном плену. Ловко играл на вражде султанов Деккана, пока те не объединились; погиб в битве при Талликоте, после которой столица была разрушена.",
+   "en": "Son-in-law of Krishnadeva, who kept King Sadashiva in honourable captivity. He played skilfully on the feuds of the Deccan sultans until they united; he died at the battle of Talikota, after which the capital was destroyed."
+  },
+  "sources": [
+   "Sewell, A Forgotten Empire (1900), p. 180–207"
+  ],
+  "events": [
+   "hv-1542-sadashiva-rama-raya",
+   "hv-1565-talikota"
+  ]
+ },
+ {
+  "id": "hp-yusuf-adil-shah",
+  "ru": "Юсуф Адил-шах",
+  "en": "Yusuf Adil Shah",
+  "life": "правил Биджапуром 1489–1510",
+  "role": {
+   "ru": "основатель султаната Биджапур",
+   "en": "founder of the Bijapur sultanate"
+  },
+  "summary": {
+   "ru": "Наместник Бахмани, объявивший себя независимым в Биджапуре. При нём португальцы взяли у Биджапура Гоа (1510); он умер в том же году.",
+   "en": "A Bahmani governor who declared himself independent at Bijapur. In his time the Portuguese took Goa from Bijapur (1510); he died the same year."
+  },
+  "sources": [
+   "Sewell, A Forgotten Empire (1900), p. 408"
+  ],
+  "events": [
+   "hv-1490-deccan-sultanates"
+  ]
+ },
+ {
+  "id": "hp-ismail-adil-shah",
+  "ru": "Исмаил Адил-шах",
+  "en": "Ismail Adil Shah",
+  "life": "правил Биджапуром 1510–1534",
+  "role": {
+   "ru": "султан Биджапура",
+   "en": "sultan of Bijapur"
+  },
+  "summary": {
+   "ru": "Сын Юсуфа. Главный противник Кришнадевы; разбит им при Райчуре 19 мая 1520 г., но при Ачьюте вернул Райчур. Соперник португальцев за Гоа и торговлю конями.",
+   "en": "Son of Yusuf. Krishnadeva's chief opponent; defeated by him at Raichur on 19 May 1520, but under Achyuta regained Raichur. A rival of the Portuguese for Goa and the horse trade."
+  },
+  "sources": [
+   "Sewell, A Forgotten Empire (1900), p. 137–149, 408"
+  ],
+  "events": [
+   "hv-1510-horses-for-vijayanagara",
+   "hv-1520-raichur"
+  ]
+ },
+ {
+  "id": "hp-mahmud-shah-bahmani",
+  "ru": "Махмуд-шах II Бахмани",
+  "en": "Mahmud Shah II Bahmani",
+  "life": "правил 1482/83–1518",
+  "role": {
+   "ru": "последний значимый султан Бахмани",
+   "en": "last significant Bahmani sultan"
+  },
+  "summary": {
+   "ru": "При нём держава Бахмани распалась на пять султанатов; сам он оставался в Бидаре пленником вельмож. Бабур в 1526 г. отмечает, что у Бахмани «не осталось власти».",
+   "en": "Under him the Bahmani realm broke into five sultanates; he himself remained at Bidar a prisoner of his nobles. In 1526 Babur notes that the Bahmanis 'had no power left'."
+  },
+  "sources": [
+   "Sewell, A Forgotten Empire (1900), p. 407",
+   "Babur-nama, tr. Beveridge II (1922), p. 482"
+  ],
+  "events": [
+   "hv-1490-deccan-sultanates"
+  ]
+ },
+ {
+  "id": "hp-ahmad-nizam-shah",
+  "ru": "Ахмад Низам-шах",
+  "en": "Ahmad Nizam Shah",
+  "life": "правил Ахмаднагаром 1490–1508",
+  "role": {
+   "ru": "основатель султаната Ахмаднагар",
+   "en": "founder of the Ahmadnagar sultanate"
+  },
+  "summary": {
+   "ru": "Наместник Бахмани, основавший Ахмаднагар (1490). Его сын Бурхан Низам-шах I (1508–1553) правил северо-западным Деканом в годы, когда Махапрабху проходил через Насик и Пандарпур.",
+   "en": "A Bahmani governor who founded Ahmadnagar (1490). His son Burhan Nizam Shah I (1508–1553) ruled the north-western Deccan in the years when Mahaprabhu passed through Nasik and Pandharpur."
+  },
+  "sources": [
+   "Sewell, A Forgotten Empire (1900), p. 409"
+  ],
+  "events": [
+   "hv-1490-deccan-sultanates"
+  ]
+ },
+ {
+  "id": "hp-domingos-paes",
+  "ru": "Домингуш Паиш",
+  "en": "Domingos Paes",
+  "life": "в Виджаянагаре ок. 1520–22",
+  "role": {
+   "ru": "португальский путешественник",
+   "en": "Portuguese traveller"
+  },
+  "summary": {
+   "ru": "Пришёл в Виджаянагару с посольством Кришташана ди Фигейреду и оставил восторженное описание столицы, двора Кришнадевы и праздника Маханавами.",
+   "en": "Came to Vijayanagara with the embassy of Cristovão de Figueiredo and left an enthusiastic description of the capital, Krishnadeva's court and the Mahanavami festival."
+  },
+  "sources": [
+   "Sewell, A Forgotten Empire (1900), p. 236–290"
+  ],
+  "events": [
+   "hv-1520-paes-vijayanagara"
+  ]
+ },
+ {
+  "id": "hp-fernao-nuniz",
+  "ru": "Фернан Нуниш",
+  "en": "Fernão Nuniz",
+  "life": "в Виджаянагаре ок. 1535–37",
+  "role": {
+   "ru": "португальский торговец конями, хронист Виджаянагары",
+   "en": "Portuguese horse-trader, chronicler of Vijayanagara"
+  },
+  "summary": {
+   "ru": "Прожил в столице три года при Ачьюте и записал по местным преданиям историю царей Виджаянагары от основания до своего времени, включая подробный рассказ о битве при Райчуре.",
+   "en": "Lived three years in the capital under Achyuta and wrote down from local tradition the history of the Vijayanagara kings from the foundation to his own day, including a detailed account of the battle of Raichur."
+  },
+  "sources": [
+   "Sewell, A Forgotten Empire (1900), p. 291–395"
+  ],
+  "events": [
+   "hv-1520-raichur",
+   "hv-1530-achyuta-accession"
+  ]
+ },
+ {
+  "id": "hp-bahlul-lodi",
+  "ru": "Бахлул Лоди",
+  "en": "Bahlul Lodi",
+  "life": "правил Дели 1451–1489",
+  "role": {
+   "ru": "султан Дели, основатель династии Лоди",
+   "en": "sultan of Delhi, founder of the Lodi dynasty"
+  },
+  "summary": {
+   "ru": "Афганский военачальник, занявший трон Дели после Сайидов. Отнял Джаунпур у Хусейна Шарки и соединил долину Ганги до Бихара под властью Лоди. Отец Сикандара Лоди.",
+   "en": "An Afghan commander who took the throne of Delhi after the Sayyids. He took Jaunpur from Husain Sharqi and united the Ganga valley as far as Bihar under Lodi rule. Father of Sikandar Lodi."
+  },
+  "sources": [
+   "Babur-nama, tr. Beveridge II (1922), p. 481"
+  ],
+  "events": [
+   "hv-1476-jaunpur-bahlul"
+  ]
+ },
+ {
+  "id": "hp-kabir-hist",
+  "ru": "Кабир",
+  "en": "Kabir",
+  "life": "ок. 1440 – ок. 1518 (по Уэсткотту)",
+  "role": {
+   "ru": "святой-поэт из Каши, ткач",
+   "en": "saint-poet of Kashi, a weaver"
+  },
+  "summary": {
+   "ru": "Историческая справка (о его встрече с Джаганнатхой Дасом — в базе лил). Ткач из мусульманской семьи, по преданию ученик Рамананды; пел о Раме-Хари и Его Имени, обличая и обрядоверие брахманов, и мусульманских законников. По преданию, был приведён на суд Сикандара Лоди; умер в Магхаре. Его последователи держали матх в Пури.",
+   "en": "Historical note (his meeting with Jagannatha Dasa is in the lila database). A weaver of a Muslim family, by tradition a disciple of Ramananda; he sang of Rama-Hari and His Name, denouncing both brahmanical formalism and the Muslim legalists. By tradition he was brought before Sikandar Lodi; he died at Maghar. His followers kept a math in Puri."
+  },
+  "sources": [
+   "Westcott, Kabir and the Kabir Panth (1907), p. 22–34, 97"
+  ],
+  "same_as": "@kabir",
+  "events": [
+   "hv-1495-sikandar-jaunpur-kabir",
+   "hv-1518-kabir-maghar"
+  ]
+ },
+ {
+  "id": "hp-bodhan",
+  "ru": "Бодхан (Джодхан), пандит",
+  "en": "Bodhan (Jodhan), the pandit",
+  "life": "казнён ок. 1490-х",
+  "role": {
+   "ru": "брахман, казнённый Сикандаром Лоди",
+   "en": "brahmana executed by Sikandar Lodi"
+  },
+  "summary": {
+   "ru": "Брахман, утверждавший, по мусульманским хроникам, что вера индусов не менее истинна, чем ислам; за это Сикандар Лоди велел его казнить. Его судьба показывает, чем грозил отказ подчиниться законникам при дворе Лоди.",
+   "en": "A brahmana who, by the Muslim chronicles, held that the Hindus' faith was no less true than Islam; for this Sikandar Lodi had him executed. His fate shows what refusing the legalists at the Lodi court could cost."
+  },
+  "sources": [
+   "Westcott, Kabir and the Kabir Panth (1907), p. 33"
+  ],
+  "events": [
+   "hv-1495-sikandar-jaunpur-kabir"
+  ]
+ },
+ {
+  "id": "hp-nanak",
+  "ru": "Гуру Нанак",
+  "en": "Guru Nanak",
+  "life": "1469 – 1538/39",
+  "role": {
+   "ru": "основатель сикхской традиции",
+   "en": "founder of the Sikh tradition"
+  },
+  "summary": {
+   "ru": "Уроженец Пенджаба, проповедник единого Бога и памятования Его Имени. По сикхским житиям, обошёл Индию; в восточном странствии побывал в Бенаресе, Гае, Камарупе и Пури, где пел гимн-арати. Пережил разорение Сайидпура Бабуром; умер в Картарпуре.",
+   "en": "A native of the Panjab, preacher of the one God and remembrance of His Name. By the Sikh lives he travelled across India; on his eastern journey he visited Benares, Gaya, Kamarupa and Puri, where he sang his arati hymn. He lived through Babur's sack of Saiyidpur and died at Kartarpur."
+  },
+  "sources": [
+   "Macauliffe, The Sikh Religion I (1909), p. 1–191"
+  ],
+  "events": [
+   "hv-1506-nanak-at-puri",
+   "hv-1520-saiyidpur",
+   "hv-1539-nanak-death"
+  ]
+ },
+ {
+  "id": "hp-rana-sanga",
+  "ru": "Рана Санга (Санграма Сингх)",
+  "en": "Rana Sanga (Sangram Singh)",
+  "life": "правил Меваром 1508–1528",
+  "role": {
+   "ru": "раджпутский государь Читора",
+   "en": "Rajput ruler of Chitor"
+  },
+  "summary": {
+   "ru": "Сильнейший индусский государь севера в 1520-е гг.: разбил Махмуда Хилджи Малвского и отнял его земли. Бабур считал его вторым из двух великих индусских царей после раджи Виджаянагары. Возглавил союз раджпутов против Бабура и был разбит при Кханве (1527).",
+   "en": "The strongest Hindu ruler of the north in the 1520s: he defeated Mahmud Khilji of Malwa and took his lands. Babur counted him the second of the two great Hindu kings after the raja of Vijayanagara. He led the Rajput alliance against Babur and was defeated at Khanwa (1527)."
+  },
+  "sources": [
+   "Babur-nama, tr. Beveridge II (1922), p. 482–483, 557–576"
+  ],
+  "events": [
+   "hv-1526-babur-rulers-of-hindustan",
+   "hv-1527-khanwa"
+  ]
+ },
+ {
+  "id": "hp-muzaffar-shah-gujarat",
+  "ru": "Музаффар-шах II Гуджаратский",
+  "en": "Muzaffar Shah II of Gujarat",
+  "life": "правил 1511–1526",
+  "role": {
+   "ru": "султан Гуджарата",
+   "en": "sultan of Gujarat"
+  },
+  "summary": {
+   "ru": "Султан приморского Гуджарата, соперника португальцев на западном море. Бабур хвалит его учёность в законе и благочестие: он сам переписывал Коран. Умер за несколько дней до Панипата.",
+   "en": "Sultan of maritime Gujarat, a rival of the Portuguese on the western sea. Babur praises his learning in the law and his piety: he copied the Quran himself. He died a few days before Panipat."
+  },
+  "sources": [
+   "Babur-nama, tr. Beveridge II (1922), p. 481–482"
+  ],
+  "events": [
+   "hv-1526-babur-rulers-of-hindustan"
+  ]
+ },
+ {
+  "id": "hp-mahmud-khilji-malwa",
+  "ru": "Махмуд II Хилджи Малвский",
+  "en": "Mahmud II Khilji of Malwa",
+  "life": "правил 1511–1531",
+  "role": {
+   "ru": "султан Малвы (Манду)",
+   "en": "sultan of Malwa (Mandu)"
+  },
+  "summary": {
+   "ru": "Последний султан Малвы из рода Хилджи; разбит и пленён Раной Сангой, потерял большую часть земель. Бабур упоминает его династию как ослабевшую.",
+   "en": "The last Khilji sultan of Malwa; defeated and captured by Rana Sanga, he lost most of his lands. Babur mentions his dynasty as enfeebled."
+  },
+  "sources": [
+   "Babur-nama, tr. Beveridge II (1922), p. 482"
+  ],
+  "events": [
+   "hv-1526-babur-rulers-of-hindustan"
+  ]
+ },
+ {
+  "id": "hp-joao-coelho",
+  "ru": "Жуан Коэлью",
+  "en": "João Coelho",
+  "life": "в Бенгалии ок. 1516–1518",
+  "role": {
+   "ru": "португальский посланец, первым достигший Читтагонга",
+   "en": "Portuguese envoy, first to reach Chittagong"
+  },
+  "summary": {
+   "ru": "Посланный Фернаном Пиришем ди Андраде, приплыл в Читтагонг на мусульманском судне раньше Силвейры. Наместник благоволил к нему как к настоящему посланцу и разрешил сойти на берег; Коэлью заступался за Силвейру, а затем ушёл в Китай.",
+   "en": "Sent by Fernão Peres de Andrade, he came to Chittagong on a Muslim vessel before Silveira. The governor favoured him as the genuine envoy and let him land; Coelho interceded for Silveira and then sailed on to China."
+  },
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 27–29"
+  ],
+  "events": [
+   "hv-1517-silveira-chittagong"
+  ]
+ },
+ {
+  "id": "hp-lopo-soares",
+  "ru": "Лопу Соариш ди Албергария",
+  "en": "Lopo Soares de Albergaria",
+  "life": "губернатор Португальской Индии 1515–1518",
+  "role": {
+   "ru": "губернатор, пославший Силвейру в Бенгалию",
+   "en": "governor who sent Silveira to Bengal"
+  },
+  "summary": {
+   "ru": "Преемник Албукерки. При нём португальцы снарядили первую официальную экспедицию в Бенгалию (Силвейра) и поставили форт на Цейлоне.",
+   "en": "Albuquerque's successor. Under him the Portuguese fitted out the first official expedition to Bengal (Silveira) and built a fort in Ceylon."
+  },
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 27–29",
+   "Sewell, A Forgotten Empire (1900), p. 410"
+  ],
+  "events": [
+   "hv-1517-silveira-chittagong"
+  ]
+ },
+ {
+  "id": "hp-ruy-vaz-pereira",
+  "ru": "Руй Ваш Перейра",
+  "en": "Ruy Vaz Pereira",
+  "life": "в Бенгалии 1526",
+  "role": {
+   "ru": "капитан ежегодного корабля в Бенгалию",
+   "en": "captain of the annual ship to Bengal"
+  },
+  "summary": {
+   "ru": "Послан губернатором Лопу Вашем де Сампайю в 1526 г.; в Читтагонге захватил галеот персидского купца Шихаб-ад-дина, переделанный под португальский корабль.",
+   "en": "Sent by the governor Lopo Vaz de Sampaio in 1526; at Chittagong he seized the galleot of the Persian merchant Shihab-ud-din, disguised as a Portuguese vessel."
+  },
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 29–31"
+  ],
+  "events": [
+   "hv-1526-ruy-vaz-pereira"
+  ]
+ },
+ {
+  "id": "hp-shihabuddin-merchant",
+  "ru": "Ходжа Шихаб-ад-дин",
+  "en": "Khwaja Shihab-ud-din",
+  "life": "в Бенгалии ок. 1526–1533",
+  "role": {
+   "ru": "персидский купец Читтагонга",
+   "en": "Persian merchant of Chittagong"
+  },
+  "summary": {
+   "ru": "Богатый персидский купец; его галеот, переделанный под португальский, захватил Руй Ваш Перейра (1526). Чтобы вернуть имущество, он выкупил из плена у Худа-Бахш-хана Мартина Афонсу де Мелу и стал другом португальцев.",
+   "en": "A rich Persian merchant; his galleot, disguised as Portuguese, was seized by Ruy Vaz Pereira (1526). To recover his property he ransomed Martim Afonso de Melo from Khuda Bakhsh Khan and became a friend of the Portuguese."
+  },
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 31–33"
+  ],
+  "events": [
+   "hv-1526-ruy-vaz-pereira",
+   "hv-1528-melo-captivity"
+  ]
+ },
+ {
+  "id": "hp-khuda-bakhsh-khan",
+  "ru": "Худа-Бахш-хан (Кодавашкан)",
+  "en": "Khuda Bakhsh Khan (Codavascam)",
+  "life": "наместник Чакарии ок. 1528",
+  "role": {
+   "ru": "наместник Чакарии к югу от Читтагонга",
+   "en": "governor of Chakaria south of Chittagong"
+  },
+  "summary": {
+   "ru": "Вассал Махмуд-шаха, правивший Чакарией. Нанял потерпевших крушение португальцев Мелу воевать с соседом, затем заточил их и требовал выкуп.",
+   "en": "A vassal of Mahmud Shah who governed Chakaria. He hired Melo's shipwrecked Portuguese to fight a neighbour, then imprisoned them and demanded ransom."
+  },
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 31–33"
+  ],
+  "events": [
+   "hv-1528-melo-captivity"
+  ]
+ },
+ {
+  "id": "hp-nuno-da-cunha",
+  "ru": "Нуну да Кунья",
+  "en": "Nuno da Cunha",
+  "life": "губернатор Португальской Индии 1529–1538",
+  "role": {
+   "ru": "губернатор, при котором португальцы утвердились в Бенгалии",
+   "en": "governor under whom the Portuguese established themselves in Bengal"
+  },
+  "summary": {
+   "ru": "Слал в Бенгалию посольство Мелу (1533), карательный флот Менезеша (1534) и Диогу Ребелу (1535); при нём Махмуд-шах, теснимый Шер-ханом, впустил португальцев в Читтагонг и Саптаграм.",
+   "en": "He sent Melo's embassy to Bengal (1533), Menezes's punitive fleet (1534) and Diogo Rebelo (1535); under him Mahmud Shah, hard pressed by Sher Khan, admitted the Portuguese to Chittagong and Saptagrama."
+  },
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 33–40"
+  ],
+  "events": [
+   "hv-1533-melo-embassy-seized",
+   "hv-1534-chittagong-burned",
+   "hv-1535-teliagarhi-portuguese",
+   "hv-1536-portuguese-customs-houses"
+  ]
+ },
+ {
+  "id": "hp-antonio-da-silva-menezes",
+  "ru": "Антониу да Силва Менезеш",
+  "en": "António da Silva Menezes",
+  "life": "в Бенгалии 1534",
+  "role": {
+   "ru": "капитан карательного флота",
+   "en": "captain of the punitive fleet"
+  },
+  "summary": {
+   "ru": "Пришёл в Читтагонг с девятью кораблями требовать освобождения пленных; не получив их, сжёг большую часть города.",
+   "en": "Came to Chittagong with nine ships to demand the release of the captives; not receiving them, he burned most of the town."
+  },
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 35–36"
+  ],
+  "events": [
+   "hv-1534-chittagong-burned"
+  ]
+ },
+ {
+  "id": "hp-diogo-rebelo",
+  "ru": "Диогу Ребелу",
+  "en": "Diogo Rebelo",
+  "life": "в Бенгалии 1535–36",
+  "role": {
+   "ru": "португальский капитан, первым поднявшийся по Хугли",
+   "en": "Portuguese captain, first to sail up the Hooghly"
+  },
+  "summary": {
+   "ru": "Начальник жемчужных промыслов Коромандела; по поручению Нуну да Куньи пришёл в Саптаграм, прогнал оттуда суда из Камбея и через послов (своего племянника Диогу де Спинолу и Дуарте Диаша) потребовал у султана пленных. Махмуд-шах вернул двадцать два человека и стал искать союза с португальцами.",
+   "en": "Captain of the Coromandel pearl fisheries; on Nuno da Cunha's commission he came to Saptagrama, drove away ships from Cambay and through envoys (his nephew Diogo de Spindola and Duarte Dias) demanded the captives from the sultan. Mahmud Shah returned twenty-two men and sought alliance with the Portuguese."
+  },
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 36–38"
+  ],
+  "events": [
+   "hv-1535-teliagarhi-portuguese"
+  ]
+ },
+ {
+  "id": "hp-maladhar-basu",
+  "ru": "Малладхар Басу (Гунараджа-хан)",
+  "en": "Maladhar Basu (Gunaraja Khan)",
+  "life": "XV в.; поэма — 1473–1480",
+  "role": {
+   "ru": "поэт из Кулинаграмы, автор «Шри Кришна-виджаи»",
+   "en": "poet of Kulinagrama, author of the Shri Krishna-vijaya"
+  },
+  "summary": {
+   "ru": "Историческая справка (о нём в житиях — в базе лил). Каястха из Кулинаграмы, получивший от султана Гауды титул «Гунараджа-хан». В 1473–1480 гг. переложил по-бенгальски Десятую и Одиннадцатую песни «Бхагаваты» — первый бенгальский пересказ «Бхагаваты». Махапрабху хвалил его книгу и род Басу из Кулинаграмы.",
+   "en": "Historical note (as in the hagiographies — in the lila database). A kayastha of Kulinagrama who received from the sultan of Gauda the title 'Gunaraja Khan'. In 1473–1480 he rendered in Bengali the Tenth and Eleventh Cantos of the Bhagavata — the first Bengali retelling of the Bhagavata. Mahaprabhu praised his book and the Basu family of Kulinagrama."
+  },
+  "sources": [
+   "material-culture/research/primary-sources.md, P21",
+   "Stewart, History of Bengal (1813), p. 101–102"
+  ],
+  "same_as": "@gunaraja-khan",
+  "events": [
+   "hv-1474-yusuf-shah",
+   "hv-1500-hindu-officials-court"
+  ]
+ },
+ {
+  "id": "hp-raghunatha-shiromani-hist",
+  "ru": "Рагхунатха Широмани",
+  "en": "Raghunatha Shiromani",
+  "life": "кон. XV – XVI в.",
+  "role": {
+   "ru": "логик Навадвипы, автор «Дидхити»",
+   "en": "logician of Navadvipa, author of the Didhiti"
+  },
+  "summary": {
+   "ru": "Историческая справка. По преданию, ученик Васудевы Сарвабхаумы; его «Дидхити» — комментарий к «Таттва-чинтамани» Гангеши — сделал Навадвипу главной школой навья-ньяи и затмил Митхилу. Поздние предания связывают его юность с Нимаем Пандитом.",
+   "en": "Historical note. By tradition a pupil of Vasudeva Sarvabhauma; his Didhiti, a commentary on Gangesha's Tattva-chintamani, made Navadvipa the chief school of navya-nyaya and eclipsed Mithila. Later legends link his youth with Nimai Pandita."
+  },
+  "sources": [
+   "D. C. Sen, Chaitanya and His Age (1922), p. 100",
+   "«Шри Гаура-паршада…» (Майяпур, 2019), с. 1018"
+  ],
+  "same_as": "@raghunatha-shiromani",
+  "events": [
+   "hv-1505-navya-nyaya-didhiti",
+   "hv-1555-raghunandana-tattva"
+  ]
+ },
+ {
+  "id": "hp-raghunandana-smarta",
+  "ru": "Рагхунандана Бхаттачарья (смарта)",
+  "en": "Raghunandana Bhattacharya (the smarta)",
+  "life": "XVI в.",
+  "role": {
+   "ru": "законовед Навадвипы, автор «Двадцати восьми таттв»",
+   "en": "jurist of Navadvipa, author of the Twenty-eight Tattvas"
+  },
+  "summary": {
+   "ru": "Навадвипский смарта, сведший в «Аштавимшати-таттву» правила календаря, чистоты, брака, шраддхи и наследства; его свод стал законом бенгальских индусов на века. Не путать с Рагхунанданой Тхакуром из Шрикханды. Предание о его учёбе у Сарвабхаумы вместе с Чайтаньей житиями не подтверждается.",
+   "en": "A smarta of Navadvipa who gathered into the Ashtavimshati-tattva the rules of the calendar, purity, marriage, shraddha and inheritance; his code became the law of Bengali Hindus for centuries. Not to be confused with Raghunandana Thakura of Shrikhanda. The tradition of his studying under Sarvabhauma together with Chaitanya is not confirmed by the hagiographies."
+  },
+  "sources": [
+   "D. C. Sen, History of Bengali Language and Literature (1911), p. 74–75",
+   "material-culture/research/smriti-facts.md"
+  ],
+  "events": [
+   "hv-1555-raghunandana-tattva"
+  ]
+ },
+ {
+  "id": "hp-basoahpyu",
+  "ru": "Басоахпью (Калима-шах)",
+  "en": "Basoahpyu (Kalima Shah)",
+  "life": "правил Араканом с ок. 1459",
+  "role": {
+   "ru": "царь Аракана, захвативший Читтагонг",
+   "en": "king of Arakan who took Chittagong"
+  },
+  "summary": {
+   "ru": "Сын Менг Кхари (Али-хана). Около 1459 г. занял Читтагонг, воспользовавшись слабостью Барбак-шаха; чеканил монету с мусульманским символом веры и потому известен в араканских хрониках как «Калима». Погиб при мятеже собственного сына.",
+   "en": "Son of Meng Khari (Ali Khan). Around 1459 he took Chittagong, exploiting Barbak Shah's weakness; he struck coins with the Muslim creed and is therefore known in Arakanese chronicles as 'Kalima'. He died in a rebellion by his own son."
+  },
+  "sources": [
+   "Phayre, History of Burma (1883), p. 78–79"
+  ],
+  "events": [
+   "hv-1459-arakan-chittagong"
+  ]
+ },
+ {
+  "id": "hp-vijaya-manikya",
+  "ru": "Виджая Маникья",
+  "en": "Vijaya Manikya",
+  "life": "XVI в.; правил ок. 1532–1564",
+  "role": {
+   "ru": "царь Трипуры",
+   "en": "king of Tripura"
+  },
+  "summary": {
+   "ru": "Царь независимой Трипуры, названный в «Айн-и Акбари» с огромным войском пехоты и слонов; столица — Удайпур на Гумти. Трипурские раджи при нём и его предшественниках совершали набеги на Силхет и Сонаргаон и спорили с Гаудой и Араканом за Читтагонг.",
+   "en": "King of independent Tripura, credited in the Ain-i Akbari with a huge army of foot and elephants; capital Udaipur on the Gumti. The Tripura rajas in his and his predecessors' time raided Sylhet and Sonargaon and contended with Gauda and Arakan for Chittagong."
+  },
+  "sources": [
+   "Blochmann 1873, p. 28–29"
+  ],
+  "events": [
+   "hv-1550-vijaya-manikya-tripura"
   ]
  }
 ]
