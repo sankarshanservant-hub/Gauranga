@@ -1037,7 +1037,7 @@
             "«Чаритавали», с. 620 (о ХБВ 9 и «Сат-крия-сара-дипике») — по mc-shraddha-patra"]
   images: []
   game: {model: "два двора рядом: у смарты — поминальные блюда с рыбой; у вайшнава — прасад на банановых листьях",
-         where: ["navadvipa/lane"], see: "mc-shraddha-patra"}
+         where: ["navadvipa/lane"], notes: "см. mc-shraddha-patra"}
 
 - id: mc-st-shraddha-serving
   title: {ru: "Как кормили брахманов на шраддхе", en: "How the brahmins were fed at a shraddha"}
@@ -1076,3 +1076,113 @@
   images: []
   game: {model: "брахманы на земле в ряд, перед каждым банановый лист; хозяин подаёт обеими руками из горшка,
            поставленного на землю", where: ["mishra-house/courtyard"], notes: "тишина за едой: «не хвалить блюда»"}
+
+- id: mc-st-vrata-rules
+  title: {ru: "Обет можно сдержать за другого: правила врат", en: "A vow kept for another: the rules of vratas"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ II, Врата-таттва, ок. с. 153–156 (Девала — начинать натощак, утром; целомудрие, чистота, отказ от мяса;
+      «Матсья-пурана» — беременная, родильница, девочка, женщина в месячных: обряд — через другого, пост — сама;
+      «Гаруда-пурана» — жена за мужа, муж за жену, затем сестра, брат, брахман; «Падма-пурана» — нарушенный обет:
+      три дня поста или бритьё; женщинам — отрезать два пальца волос; «Девипурана» — змея, болезнь, приказ гуру обета
+      не нарушают; *врата-пратиштха* — огонь в кансовой чаше, чару из ячменя на молоке рыжей коровы, ложка в
+      *прадешу*, 108 поленьев палаши, дар — сосуд с кунжутом и золотом, ткань, корова). Отдельного свода женских врат
+      нет — они в Титхи-таттве (см. `mc-st-savitri-vrata`).
+    en: >-
+      Smṛititattva II, Vrata-tattva, c. pp. 153–156: begin fasting, in the morning; chastity, purity, no meat; a pregnant
+      woman, new mother, girl or menstruating woman — the rite through another, the fast herself; wife for husband and
+      vice versa; a broken vow — three days' fast or shaving, women cut two finger-breadths of hair; consecrating a vow
+      — fire in a bronze bowl, barley porridge, 108 palasha sticks, a gift of a sesame vessel with gold, cloth and a cow.
+  text:
+    ru: >-
+      Врата — обет: пост, бдение, особое поклонение в назначенный день. Начинали его утром, натощак, после омовения,
+      поднеся воду Солнцу; на время обета — целомудрие, чистота и никакого мяса. Беременная, только что родившая,
+      девочка или женщина в нечистые дни просили провести обряд другого человека, но пост держали сами, а кто не мог
+      голодать, ел один раз — ночью. Жена могла держать обет за мужа, муж — за жену. Нарушивший обет постился три
+      дня или брил голову; женщинам голову не брили — отрезали прядь в два пальца. Змея на пути, болезнь или приказ
+      гуру обета не нарушали.
+    en: >-
+      A vrata is a vow: a fast, a vigil, a special worship on an appointed day. It began in the morning, fasting, after a
+      bath and an offering of water to the Sun; for the vow's duration — chastity, purity and no meat. A pregnant woman,
+      a new mother, a girl or a woman in her impure days asked someone else to perform the rite but kept the fast
+      herself, and one who could not go hungry ate once — at night. A wife could keep a vow for her husband, a husband
+      for his wife. One who broke a vow fasted three days or shaved the head; women's heads were not shaved — a lock two
+      fingers long was cut. A snake on the road, illness or a guru's order did not break a vow.
+  hagiography: []
+  sources: ["Smṛititattva, Calcutta 1895, vol. II, Vrata-tattva, c. pp. 153–156 — ОД"]
+  images: []
+  game: {model: "кансовая чаша с огнём, горсть кунжута в медном сосуде, связка палочек палаши", where: ["mishra-house/thakur-ghar"]}
+
+- id: mc-st-savitri-vrata
+  title: {ru: "Савитри-врата: жёны у корней баньяна", en: "Savitri-vrata: wives at the foot of the banyan"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ I, Титхи-таттва, ок. с. 121–122: 14-я титхи тёмной половины джьяйштхи (сливается с новолунием); «Раджа-
+      мартанда» — чтут Савитри у корней баньяна с постом — «не знают вдовства»; «женщины держат ради нерушимости
+      мужа»; по образцу обета Ананта-тритии; молитва Савитри с Сатьяваном; при совпадении с 13-й — вечером
+      (*прадоша*); «Матсья-пурана» — нечистая женщина поручает обряд другому. Обряд у баньяна — данные XVI в. из
+      свода, а не описание очевидца.
+    en: >-
+      Smṛititattva I, Tithi-tattva, c. pp. 121–122: the dark fourteenth of Jyaishtha; Raja-martanda — women fasting worship
+      Savitri at the root of a banyan "and are not widowed"; kept for the husband's long life; prayer to Savitri with
+      Satyavan; if joined with the thirteenth — in the evening.
+  text:
+    ru: >-
+      В душный день перед новолунием месяца джьяйштха (май — июнь) женщины Надии постились и шли к старому баньяну.
+      У его корней они чтили Савитри — царевну, которая упорством и верностью вернула мужа Сатьявана от самого Ямы, — и
+      молились, чтобы не знать вдовства. Обет держали «ради долгой жизни мужа», по образцу других женских обетов;
+      если нужный лунный день начинался к вечеру, поклонялись в сумерках. Нечистая в эти дни женщина просила провести
+      обряд другую, но пост держала сама.
+    en: >-
+      On a sultry day before the new moon of Jyaishtha (May–June) the women of Nadia fasted and went to an old banyan.
+      At its roots they worshipped Savitri — the princess who by steadfastness and fidelity won back her husband
+      Satyavan from Yama himself — and prayed never to be widowed. The vow was kept "for the husband's long life", on the
+      pattern of other women's vows; if the proper lunar day began towards evening, they worshipped at dusk. A woman
+      impure in those days asked another to perform the rite but kept the fast herself.
+  hagiography: []
+  sources: ["Smṛititattva, Calcutta 1895, vol. I, Tithi-tattva, c. pp. 121–122 — ОД"]
+  images: []
+  game: {model: "женщины в белых сари с красной каймой у корней баньяна, нити, обмотанные вокруг ствола (⚠ обмотка нитью —
+           поздний обычай, в своде не упомянута), глиняные плошки с водой и цветами", where: ["navadvipa/banyan"]}
+
+- id: mc-st-court
+  title: {ru: "Суд по Рагхунандане: судья, заседатели и часы суда", en: "A court by Raghunandana: judge, assessors and court hours"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ II, Вьявахара-таттва, ок. с. 197–201 (Брихаспати, Катьяяна — *праḍвивака*, брахман, не шудра; Вьяса — штраф
+      шудре-толкователю; Яджнавалкья — три заседателя; Ману — *сабха*; Нарада — «обычай сильнее»; Катьяяна — часы суда;
+      Нарада — кого нельзя вызывать). Отд. изд.: *Vyavahāra-tattva*, Calcutta, Education Press, 1828 (archive.org
+      in.ernet.dli.2015.311993). Местные авторитеты — Шулапани, майтхилы. Это норма индусского права; при Хуссейн-шахе
+      уголовные дела вёл кази (см. `mc-kazi`) — свод показывает суд брахманов, касты и деревни. Прахара = 3 ч
+      (`units.yaml`).
+    en: >-
+      Smṛititattva II, Vyavahara-tattva, c. pp. 197–201; separate ed. Calcutta 1828. Under Husain Shah criminal cases went
+      to the qazi (see mc-kazi); the digest describes the brahmin, caste and village court.
+  text:
+    ru: >-
+      Судить — долг царя, а если он занят, его место занимает судья-*праḍвивака*, «тот, кто спрашивает и различает»:
+      учёный брахман, на худой конец — кшатрий или вайшья, знающий законы, но не шудра. С ним сидят трое заседателей —
+      знатоки писания, «родовитые и правдивые»; купцов судят купцы. Суд открывался утром, в начале второй восьмой части
+      дня, и шёл до полудня. Не вызывали пастуха, пока скот на выпасе, пахаря в пору сева, ремесленника за работой,
+      жениха перед свадьбой и мальчика до шестнадцати лет. А правило над правилами — «где книга спорит, решает разумный
+      довод: обычай сильнее».
+    en: >-
+      To judge is the king's duty, and when he is busy his place is taken by the prāḍvivāka judge, "the one who asks and
+      discerns": a learned brahmin, failing that a kshatriya or vaishya who knows the law, but never a shudra. Beside
+      him sit three assessors — men versed in scripture, "well-born and truthful"; merchants are judged by merchants.
+      Court opened in the morning, at the start of the second eighth of the day, and sat until noon. No one summoned a
+      herdsman while the cattle were at pasture, a ploughman at sowing time, an artisan at his work, a bridegroom before
+      his wedding or a boy under sixteen. And the rule above the rules: "where the book conflicts, sound reason decides —
+      custom is stronger".
+  hagiography: []
+  sources: ["Smṛititattva, Calcutta 1895, vol. II, Vyavahāra-tattva, c. pp. 197–201 — ОД",
+            "Raghunandana, Vyavahāra Tatwa, Calcutta, Education Press, 1828 (archive.org in.ernet.dli.2015.311993) — ОД"]
+  images: []
+  game: {model: "навес у дома старосты: судья-брахман на возвышении, трое заседателей на циновках, стороны стоят",
+         where: ["navadvipa/lane"]}
