@@ -259,13 +259,15 @@
       (пер. Stanley 1866, с. 180); Федеричи (1569): из Ориссы вывозят миробаланы сушёные и в варенье (Hakluyt V, с.
       409–410). Рецепты не описаны; соленья и кашанди — mc-kasundi-achar. Пиреш (видел в Малакке, 1512–15):
       бенгальские сахарные варенья в большом изобилии — из всех миробаланов, имбиря, апельсинов, огурцов, моркови,
-      репы, лимонов, айвы, инжира, тыкв и «индийских тыкв» и многих других плодов; часть — в уксусе (с. 92).
+      репы, лимонов, айвы, инжира, тыкв и «индийских тыкв» и многих других плодов; часть — в уксусе (с. 92). Пиреш
+      (1516): миробалан-хебула (харитаки) растёт в Бенгалии, Малакке и на Борнео (с. 514).
     en: >-
       Barbosa (c. 1516): Bengal makes many preserves — of ginger, oranges, lemons and other local fruits (tr. Stanley
       1866, p. 180); Federici (1569): myrobalans dried and preserved are shipped from Orissa (Hakluyt V, pp. 409–410).
       No recipes are given; pickles and kasundi — mc-kasundi-achar. Pires (seen in Malacca, 1512–15): Bengal sugar
       preserves in great plenty — of all the myrobalans, ginger, oranges, cucumbers, carrots, turnips, lemons,
-      quinces, figs, pumpkins and 'Indian gourds' and many other fruits; some in vinegar (p. 92).
+      quinces, figs, pumpkins and 'Indian gourds' and many other fruits; some in vinegar (p. 92). Pires (1516): the
+      chebulic myrobalan (haritaki) grows in Bengal, Malacca and Borneo (p. 514).
   text:
     ru: >-
       Сахара в Бенгалии было много, и в нём варили впрок плоды: молодой имбирь, апельсины, лимоны и другие местные
@@ -280,7 +282,8 @@
   hagiography: []
   sources: ["Barbosa (ок. 1516), пер. Stanley 1866, с. 180",
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409–410",
-            "Pires, Suma Oriental (ed. Cortesão 1944), p. 92"]
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 92",
+            "Pires, Suma Oriental (ed. Cortesão 1944), vol. II, p. 514 (письмо 1516 г.)"]
   images: []
   game: {model: "глиняные горшочки с завязанной тканью горловиной: имбирь и дольки цитрусов в густом сиропе; сушёные миробаланы в корзинке",
          where: ["mishra-house/kitchen", "navadvipa/market"]}

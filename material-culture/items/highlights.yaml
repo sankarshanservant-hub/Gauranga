@@ -978,13 +978,17 @@
   era_evidence: epoch
   evidence_note:
     ru: >-
-      Пиреш (1512–15; груз в Малакке видел сам): джонка на 80–90 тыс. крузадо, ткани, пологи, сталь, варенья, благоуханные
-      сосуды; обратный груз; муссонный календарь (с. 92–93); бенгальцы в Малакке — рыбаки и портные (с. 93). Камфора в
-      житиях — сладости с камфорой (ЧЧ Антья 6.56–58, 10.13–40).
+      Пиреш (1512–15; груз в Малакке видел сам): джонка на 80–90 тыс. крузадо, ткани, пологи, сталь, варенья,
+      благоуханные сосуды; обратный груз; муссонный календарь (с. 92–93); бенгальцы в Малакке — рыбаки и портные (с.
+      93). Камфора в житиях — сладости с камфорой (ЧЧ Антья 6.56–58, 10.13–40). Т. II: в Малакке бенгальцев принимал
+      общий с коромандельцами, пегуанцами и пасейцами шахбандар; пошлина 6 % + подарки; пай в бенгальской джонке —
+      80–100 % прибыли (с. 265, 272–273, 284).
     en: >-
       Pires (1512–15; saw the cargo at Malacca himself): a junk worth 80–90,000 cruzados, cloths, bed-hangings, steel,
       preserves, fragrant vessels; the return cargo; the monsoon calendar (p. 92–93); Bengalis at Malacca as fishermen
-      and tailors (p. 93). Camphor in the hagiographies — sweets with camphor (CC Antya 6.56–58, 10.13–40).
+      and tailors (p. 93). Camphor in the hagiographies — sweets with camphor (CC Antya 6.56–58, 10.13–40). Vol. II:
+      at Malacca Bengalis were received by a shahbandar shared with the Coromandel men, Pegu and Pase; 6% duty plus
+      presents; a share in a Bengal junk — 80–100% profit (pp. 265, 272–273, 284).
   text:
     ru: >-
       Бенгальские купцы ходили не только по Ганге: каждый год в Малакку, главный рынок Востока, уходили их джонки, и одна
@@ -1003,7 +1007,8 @@
       pepper, cloves, sandalwood, white and green porcelain and caps of scarlet broadcloth. Camphor also
       perfumed the sweets prepared for Mahaprabhu. Many Bengalis lived in Malacca — mostly fishermen and tailors.
   hagiography: ["ЧЧ Антья 6.56–58", "ЧЧ Антья 10.13–40"]
-  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 88, 92–93"]
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 88, 92–93",
+            "Pires, Suma Oriental (ed. Cortesão 1944), vol. II, p. 265, 272–273, 284"]
   see: [mc-sea-trade-malacca, mc-imports-bengal, mc-preserves, mc-scented-clay-vessels, mc-bed-canopies,
         mc-foreign-merchants, mc-spices, mc-hl-running-water-muslin]
   images: []

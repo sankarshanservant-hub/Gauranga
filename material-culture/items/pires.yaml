@@ -8,16 +8,24 @@
   evidence_note:
     ru: >-
       Пиреш (Малакка, 1512–15; груз и пошлины видел сам, о Бенгалии — со слов купцов): бенгальские купцы с большими
-      состояниями сами ходят на джонках; в Малакку раз-два в год приходит джонка с грузом на 80–90 тыс. крузадо, всего в
-      Малакку и Пасе — 4–5 кораблей и джонок в год; пошлина в Малакке 6 %, в Бенгалии — «три с восьми», прибыль в
+      состояниями сами ходят на джонках; в Малакку раз-два в год приходит джонка с грузом на 80–90 тыс. крузадо, всего
+      в Малакку и Пасе — 4–5 кораблей и джонок в год; пошлина в Малакке 6 %, в Бенгалии — «три с восьми», прибыль в
       2,5–3 раза; из Малакки выходят в начале августа, 30 дней пути, обратно — с 1 февраля (с. 88, 92–93). Бенгальские
-      суда ходят и в Педир (с. 139). Речная торговля и корабли «Манаса-мангала» — mc-river-trade.
+      суда ходят и в Педир (с. 139). Речная торговля и корабли «Манаса-мангала» — mc-river-trade. Т. II (Малакка):
+      купцы из Чаула, Дабхола и Гоа складываются в «компании» в Бенгалии и оттуда идут в Малакку (с. 270–271);
+      бенгальцы, келинги, Пегу и Пасе — под одним шахбандаром (с. 265); ввозная пошлина 6 % + подарки 1–2 % (с.
+      272–273); пай в джонке на бенгальский рейс приносит 80–100 %, а то и втрое, рейс ежегодный (с. 284–285) — см.
+      mc-malacca-shahbandar, mc-junk-share.
     en: >-
-      Pires (Malacca, 1512–15; cargo and dues seen himself, Bengal itself from merchants' reports): Bengali merchants of
-      large fortune sail in junks themselves; a junk with 80–90,000 cruzados' worth reaches Malacca once or twice a
+      Pires (Malacca, 1512–15; cargo and dues seen himself, Bengal itself from merchants' reports): Bengali merchants
+      of large fortune sail in junks themselves; a junk with 80–90,000 cruzados' worth reaches Malacca once or twice a
       year, 4–5 ships and junks a year in all to Malacca and Pase; duty in Malacca is 6%, in Bengal 'three in eight',
       profit 2.5–3-fold; they leave Malacca in early August, 30 days' sailing, and return from 1 February (pp. 88,
       92–93). Bengal ships also go to Pedir (p. 139). River trade and the ships of the Manasa-mangal — mc-river-trade.
+      Vol. II (Malacca): merchants of Chaul, Dabhol and Goa form their 'companies' in Bengal and sail from there to
+      Malacca (pp. 270–271); Bengalis, Klings, Pegu and Pase come under one shahbandar (p. 265); 6% import duty plus
+      1–2% in presents (pp. 272–273); a share in a junk on the Bengal run returns 80–100%, sometimes threefold, the
+      voyage being yearly (pp. 284–285) — see mc-malacca-shahbandar, mc-junk-share.
   text:
     ru: >-
       Бенгальские купцы ходили не только по Ганге. Каждый год из Бенгалии в Малакку — главный рынок Востока у
@@ -33,11 +41,12 @@
       the goods sold for three times their cost. This is the world of the Saptagram merchants among whom Uddharana
       Datta lived.
   hagiography: []
-  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 88, 92–93, 139"]
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 88, 92–93, 139",
+            "Pires, Suma Oriental (ed. Cortesão 1944), vol. II, p. 265, 270–273, 284–285"]
   images: []
   game: {model: "бенгальская морская джонка: высокий корпус, циновочные паруса, тюки ткани и кувшины с вареньем на палубе",
          where: ["travel/ganga-bank"], notes: "календарь: отплытие из Малакки — август, из Бенгалии — 1 февраля"}
-  todo: "Найти т. II «Сумы» (Малакка: бенгальский квартал, корабли, рис); облик бенгальской джонки — по Барбозе/иконографии."
+  todo: "Облик бенгальской джонки — по Барбозе/иконографии (в т. II «Сумы» описания бенгальских судов нет)."
 
 - id: mc-imports-bengal
   title: {ru: "Заморские товары: камфора, гвоздика, фарфор, алое сукно", en: "Goods from overseas: camphor, cloves, porcelain, scarlet cloth"}
@@ -220,13 +229,19 @@
       Дабхола и Гоа (с. 88); у гуджаратцев — постоянные фактории (с. 42, 45). Бенгальцы — мужчины и женщины — живут в
       Малакке, большей частью рыбаки и портные (с. 93, видел сам); в Сиаме (с. 104); население Пасе на Суматре в
       основном бенгальского происхождения (с. 142). Отзывы Пиреша о бенгальцах (сметливы, но «коварны»; «бенгалец» —
-      ругательство в Малакке) — его пристрастие и предубеждение малаккцев, не факт быта.
+      ругательство в Малакке) — его пристрастие и предубеждение малаккцев, не факт быта. Т. II: богатые бенгальские
+      купцы вместе с парсами и арабами переселились в Малакку из Пасе ещё при первых её правителях (с. 240); в 1509 г.
+      гуджаратцев, парсов, бенгальцев и арабов в Малакке было больше 4000 (с. 254–255); после 1511 г. бенгальцы
+      вернулись, но их «немного» (с. 283); в порту слышали 84 языка (с. 269).
     en: >-
-      Pires (1512–15): many Persians, 'Rumes' (Ottoman subjects), Turks, Arabs and merchants from Chaul, Dabhol and Goa
-      live in Bengal (p. 88); the Gujaratis keep permanent factors there (pp. 42, 45). Bengalis, men and women, live in
-      Malacca, mostly as fishermen and tailors (p. 93, seen himself); in Siam (p. 104); the people of Pase in Sumatra
-      are mostly of Bengali descent (p. 142). Pires' opinions of Bengalis (sharp-witted but 'treacherous'; 'Bengali'
-      as an insult in Malacca) are his bias and Malaccan prejudice, not a fact of daily life.
+      Pires (1512–15): many Persians, 'Rumes' (Ottoman subjects), Turks, Arabs and merchants from Chaul, Dabhol and
+      Goa live in Bengal (p. 88); the Gujaratis keep permanent factors there (pp. 42, 45). Bengalis, men and women,
+      live in Malacca, mostly as fishermen and tailors (p. 93, seen himself); in Siam (p. 104); the people of Pase in
+      Sumatra are mostly of Bengali descent (p. 142). Pires' opinions of Bengalis (sharp-witted but 'treacherous';
+      'Bengali' as an insult in Malacca) are his bias and Malaccan prejudice, not a fact of daily life. Vol. II: rich
+      Bengali merchants, with Parsees and Arabs, moved to Malacca from Pase under its first rulers (p. 240); in 1509
+      Gujaratis, Parsees, Bengalis and Arabs at Malacca numbered over 4,000 (pp. 254–255); after 1511 Bengalis came
+      back, but 'some' only (p. 283); 84 languages were heard in the port (p. 269).
   text:
     ru: >-
       Порты Бенгалии были многоязыкими. На пристанях Гауды и Саптаграма можно было встретить персидского купца,
@@ -241,6 +256,126 @@
       the hagiographies travel so readily, and why 'yavana' covers not just 'the Turk' but a whole motley world of
       foreigners.
   hagiography: []
-  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 42, 45, 88, 93, 104, 142"]
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 42, 45, 88, 93, 104, 142",
+            "Pires, Suma Oriental (ed. Cortesão 1944), vol. II, p. 240, 254–255, 268, 283"]
   images: []
   game: {model: "пристань Саптаграма: персидский купец, араб, гуджаратец, бенгальский лодочник", where: ["travel/ganga-bank"]}
+
+- id: mc-malacca-shahbandar
+  title: {ru: "Шахбандар и пошлины: бенгальский купец в Малакке", en: "The shahbandar and the dues: a Bengali merchant at Malacca"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Пиреш, т. II (Малакка, 1512–15; порядок до 1511 г. — со слов малаккцев): четыре шахбандара по народам, один —
+      для Коромандели, Бенгалии, Пегу и Пасе; шахбандар встречает капитанов, представляет бендахаре, отводит склады и
+      постой, распоряжается слонами (с. 265). Пошлина «западных» купцов, в том числе из Ориссы и Бенгалии, — 6 %, плюс
+      подарки царю, бендахаре, тумунгу и шахбандару ≈ 1–2 %; большой корабль могли оценить целиком десять купцов перед
+      судьёй таможни (с. 270, 272–273); цену груза назначали вскладчину 10–20 местных купцов (с. 273–274). «Купцы из
+      Ориссы» — в перечне народов Малакки (с. 268). О четырёх шахбандарах и бенгальском среди них — и «Комментарии»
+      Албукерки (1557), прив. в прим. ред., с. 244.
+    en: >-
+      Pires, vol. II (Malacca, 1512–15; the pre-1511 order from Malaccan informants): four shahbandars by nation, one
+      for Coromandel, Bengal, Pegu and Pase; he receives the captains, presents them to the bendahara, allots
+      warehouses and lodging, and orders the elephants (p. 265). Western merchants, those of Orissa and Bengal
+      included, pay 6% plus presents to the king, bendahara, tumunggung and shahbandar of about 1–2%; a large ship
+      could be valued whole by ten merchants before the customs judge (pp. 270, 272–273); the cargo's price was set by
+      10–20 local merchants buying jointly (pp. 273–274). 'Merchants from Orissa' appear in the list of Malacca's
+      nations (p. 268). The four shahbandars, one of them Bengali, are also in Albuquerque's Commentaries (1557),
+      quoted in the editor's note, p. 244.
+  text:
+    ru: >-
+      Когда бенгальская джонка бросала якорь у Малакки, первым на борт поднимался шахбандар — «начальник пристани».
+      Свой для каждой группы народов: бенгальцы делили его с купцами Коромандели, Пегу и Пасе, и он обычно был им
+      сродни и держал их сторону. Он вёл капитана к первому министру, отводил склад и жильё, присылал слонов для
+      тюков. С товара брали шесть долей из ста да подарки вельможам. Потом десять-двадцать местных купцов садились с
+      хозяином груза, сообща назначали цену и покупали всё разом — так приезжий быстро получал расчёт и успевал
+      уйти с попутным муссоном.
+    en: >-
+      When a Bengal junk dropped anchor at Malacca, the first man aboard was the shahbandar, the 'harbour master'. Each
+      group of nations had its own: Bengalis shared theirs with the merchants of Coromandel, Pegu and Pase, and he was
+      usually of their kind and took their side. He brought the captain to the chief minister, found a warehouse and
+      lodging, and sent elephants for the bales. Six parts in a hundred went in duty, plus presents to the great men.
+      Then ten or twenty local merchants sat down with the owner, fixed a price together and bought the whole cargo —
+      so the visitor was paid quickly and could catch the returning monsoon.
+  hagiography: []
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), vol. II, p. 244 (прим. ред.: Comentários de Afonso de Albuquerque, 1557), 265, 268, 270, 272–274"]
+  images: []
+  game: {model: "пристань Малакки: шахбандар в тюрбане, бенгальский капитан, слон с тюками, склад", where: ["travel/ganga-bank"],
+         notes: "мини-сцена «за морем»; пошлина 6 % + подарки"}
+
+- id: mc-junk-share
+  title: {ru: "Пай в джонке: сколько приносил рейс в Бенгалию", en: "A share in a junk: what a voyage to Bengal paid"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Пиреш, т. II, с. 283–285 (малаккское «уложение», 1512–15, очевидец): хозяин джонки сдаёт места в трюме
+      (*пейтака*); купец, давший товар на чужой рейс на свой риск, получает по возвращении условленную долю: Ява — 40 %,
+      Сунда, Сиам и Пегу — 50 %, **Бенгалия и Пуликат — «один к одному» или 80–90 %**, а кто сам грузится туда —
+      иногда втрое; расчёт — через 44 дня после прихода джонки; рейс в Бенгалию — ежегодный, по муссону. Пиреш
+      советует посылать каждый год джонку в Китай, Бенгалию, Пуликат и Пегу (с. 285). Сами бенгальские условия
+      займа в Бенгалии не описаны.
+    en: >-
+      Pires, vol. II, pp. 283–285 (the Malacca ordinance, 1512–15, eyewitness): the junk owner lets out hold
+      compartments (*peitaca*); a merchant who puts goods on another's voyage at his own risk gets an agreed return:
+      Java 40%, Sunda, Siam and Pegu 50%, **Bengal and Pulicat 'one for one' or 80–90%**, and one who loads up for
+      there himself sometimes threefold; payment 44 days after the junk's arrival; the Bengal voyage is yearly, by the
+      monsoon. Pires advises sending a junk yearly to China, Bengal, Pulicat and Pegu (p. 285). Terms of credit inside
+      Bengal itself are not described.
+  text:
+    ru: >-
+      Чтобы торговать за морем, не обязательно было иметь свой корабль. В Малакке хозяин джонки сдавал места в трюме,
+      а купец мог отдать свой товар на чужой рейс и ждать. Рейс в Бенгалию считался одним из самых выгодных: вложивший
+      сто золотых получал назад двести или около того, а удачливый — и втрое. Расчёт по обычаю — через сорок четыре
+      дня после прихода джонки. На таких паях и держалось богатство портовых купцов по обе стороны Бенгальского
+      залива.
+    en: >-
+      To trade overseas one did not need a ship of one's own. At Malacca a junk owner let out space in the hold, and a
+      merchant could put his goods on another man's voyage and wait. The run to Bengal was one of the most profitable:
+      whoever put in a hundred gold pieces got about two hundred back, and a lucky one three times as much. By custom
+      the reckoning came forty-four days after the junk returned. On such shares rested the wealth of port merchants on
+      both sides of the Bay of Bengal.
+  hagiography: []
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), vol. II, p. 283–285"]
+  images: []
+  game: {model: "трюм джонки, разделённый на отсеки с тюками разных купцов, бирки с именами", where: ["travel/ganga-bank"]}
+
+- id: mc-opium-epoch
+  title: {ru: "Опий: дорогое зелье вельмож", en: "Opium: the costly drug of the great"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Пиреш: в царстве «Кус» (Куч/Кох, по отождествлению редактора) на бенгальском материке много опия (т. I, с. 89;
+      т. II, с. 513, письмо 1516 г.); опий везут в Бенгалию и из Адена (т. I, с. 93). Как его ели «в этих краях»:
+      вельможи — кусочком с лесной орех, простые люди меньше, ибо дорог; считали смертельным запить его кислым,
+      горячительным, маслом или кокосовой водой; от привычки — сонливость, рассеянность, красные глаза (т. II, с. 513).
+      Малаккский султан Махмуд, по Пирешу, был пристрастен к опию (т. II, с. 251–254). Сведения общие для Индии, не
+      только Бенгалии. В житиях Махапрабху опий не упоминается (не найдено).
+    en: >-
+      Pires: the kingdom of 'Cous' (Kuch/Koch, per the editor) on the Bengal mainland has much opium (vol. I, p. 89;
+      vol. II, p. 513, letter of 1516); opium also comes to Bengal from Aden (vol. I, p. 93). How it was eaten 'in
+      these parts': lords in a piece the size of a hazelnut, common people less, as it was dear; drinking anything
+      sour, heating, oil or coconut water after it was held to kill at once; habitual eaters grow drowsy and confused,
+      with red eyes (vol. II, p. 513). Sultan Mahmud of Malacca, per Pires, was given to opium (vol. II, pp. 251–254).
+      The account is general for India, not Bengal alone. Opium is not mentioned in the lives of Mahaprabhu (not
+      found).
+  text:
+    ru: >-
+      Опий — сок мака — был в ту пору дорогим заморским и горным товаром: его везли из Адена и с северных гор, из
+      царства Кох. Вельможи ели его кусочками с лесной орех, бедные — меньше, потому что не по карману. Верили, что
+      если запить опий кислым, маслом или кокосовой водой — человек тут же умрёт. Кто привыкал, ходил сонный, с
+      красными глазами. Для вайшнавов дурманящее — помеха памяти о Господе; в мире же купцов и дворов это был ходкий
+      и дорогой товар.
+    en: >-
+      Opium, the juice of the poppy, was then a costly product of distant lands and northern hills: it came from Aden
+      and from the kingdom of Koch. Lords ate it in pieces the size of a hazelnut, the poor less, for it was dear.
+      People believed that washing it down with something sour, with oil or coconut water meant instant death. Those
+      used to it went about drowsy and red-eyed. For Vaishnavas intoxicants hinder remembrance of the Lord; but in the
+      world of merchants and courts it was a ready and costly ware.
+  hagiography: []
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 89, 93; vol. II, p. 251–254, 513"]
+  images: []
+  game: {model: "маленький медный ларчик с тёмными шариками опия у купца", where: ["navadvipa/market"],
+         notes: "только как предмет мира купцов/двора; в доме Мишры не размещать"}

@@ -499,14 +499,20 @@
       Акбари» — бенгальский бетель окрашивает губы в красный, в Ориссе — разные сорта бетеля. Конусик *хили* из двух
       листьев — «Песнь о Маникчандре» (запись 1870-х, Grierson 1878). Ачая (1998): бетель и арека — растения
       юго-восточноазиатские, пришли в Индию, видимо, парой; табак в бетельной жвачке появился лишь после его ввоза в
-      конце XVI в. — в пане эпохи табака нет ⚠.
+      конце XVI в. — в пане эпохи табака нет ⚠. Пиреш (1516): бетель с арекой и известью жуют от Чаула до Камбоджи;
+      свежий лист сытен, сухой бесполезен; на одном бетеле держатся три-четыре дня; считалось, что он помогает
+      пищеварению, «укрепляет мозг» и зубы (у жующих и в 80 лет зубы целы), освежает дыхание — «здесь это вид пищи»
+      (с. 516).
     en: >-
       guya, pana — CB Adi 4.21; CB Adi 10.87; a copper jar of pan — CB Madhya 7.60; betel for brahmins — Lochana,
       Adi-khanda pt. 14 v. 89. Period: Ma Huan (1433) — in Bengal guests are offered betel instead of tea; Ain-i
       Akbari — Bengal betel reddens the lips, Orissa has several kinds. The *khili* cone of two leaves — 'Song of
       Manikchandra' (recorded 1870s, Grierson 1878). Achaya (1998): betel and areca are Southeast Asian plants that
       probably came to India together; tobacco in the quid appears only after its introduction in the late 16th c. —
-      the pan of the period has no tobacco ⚠.
+      the pan of the period has no tobacco ⚠. Pires (1516): betel with areca and lime is chewed from Chaul to
+      Cambodia; the fresh leaf is nourishing, the dry one worthless; people can go three or four days on betel alone;
+      it was held to aid digestion, 'comfort the brain' and strengthen the teeth (chewers keep all their teeth at
+      eighty), and to sweeten the breath — 'here it is a form of nourishment' (p. 516).
   text:
     ru: >-
       Лист бетеля, свёрнутый с кусочками ореха арека (гуя) и известью, — знак гостеприимства и благой дар: им
@@ -522,7 +528,8 @@
   sources: ["Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 439",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122, 126",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 6–7, s.v. areca nut",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 252–253, s.v. tobacco"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 252–253, s.v. tobacco",
+            "Pires, Suma Oriental (ed. Cortesão 1944), vol. II, p. 516 (письмо 1516 г.)"]
   images: []
   game: {model: "свёрнутые листья бетеля на подносе, орехи арека", where: ["mishra-house/courtyard"]}
 
