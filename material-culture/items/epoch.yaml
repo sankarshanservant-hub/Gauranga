@@ -739,7 +739,13 @@
       царя; жилища — хижины из пальмовых листьев, а дом царя — из сырцового кирпича, хорошо построен (с. 90–91). Das
       Gupta (1914): Гаур строился из кирпича, изогнутые карнизы его зданий — от бамбуковых хижин (по Havell, с.
       166–167); Сона-масджид — при Хусейн-шахе и Нусрат-шахе; «нездоровый воздух» и мор 1575 г. (Акбар-наме, с. 43);
-      позже руины разбирали на кирпич для Дакки, Муршидабада и Калькутты (с. 23).
+      позже руины разбирали на кирпич для Дакки, Муршидабада и Калькутты (с. 23). Bhaduri (2001): крепость Гаура —
+      высокий вал с угловыми башнями и воротами, глубокий ров, ворота Дакхил-дарваза; в городе — дворцы, соборные
+      мечети, минареты, караван-сараи, бани, пруды, площадь-*чаук*, широкие улицы, рынки, главный монетный двор и
+      казна (с. 205, 208–210); Ганга текла у самого города, и лодки с товаром входили прямо в него; из-за ежегодных
+      разливов Хусейн-шах держал ставку в Экдале (с. 215–216); Пиреш и Барбоза — ≈ 40 тыс. жителей, большей частью в
+      соломенных хижинах, Баррош — ≈ 200 тыс. (с. 226–227); Хумаюн (1538) — дворцы с фонтанами, садами с каменными
+      канальцами и китайскими изразцами (с. 216).
     en: >-
       Measurements of the ruins — Abid Ali, Memoirs of Gaur and Pandua, ed. Stapleton (1931): the citadel on the bank
       of the old Ganga — about a mile north–south and up to half a mile wide, an earthen rampart over 30 ft high and
@@ -754,7 +760,13 @@
       are palm-leaf huts, but the king's house is of adobe and well built (pp. 90–91). Das Gupta (1914): Gaur was
       built of brick, the curved cornices of its buildings derive from bamboo huts (after Havell, p. 166–167); the
       Sona Masjid dates from Husain Shah and Nusrat Shah; its 'unhealthy air' and the plague of 1575 (Akbarnama, p.
-      43); later the ruins were quarried for bricks for Dacca, Murshidabad and Calcutta (p. 23).
+      43); later the ruins were quarried for bricks for Dacca, Murshidabad and Calcutta (p. 23). Bhaduri (2001): the
+      Gaur fort — a high rampart with corner towers and gates, a deep moat, the Dakhil Darwaza gate; in the city —
+      palaces, congregational mosques, minarets, caravanserais, baths, tanks, a *chowk* square, broad streets,
+      markets, the chief mint and treasury (p. 205, 208–210); the Ganga ran by the city and boats with goods came
+      right in; because of yearly floods Husain Shah kept his seat at Ekdala (p. 215–216); Pires and Barbosa — ≈
+      40,000 people, mostly in thatched huts, Barros — ≈ 200,000 (p. 226–227); Humayun (1538) — palaces with
+      fountains, gardens with stone water channels and Chinese tiles (p. 216).
   text:
     ru: >-
       Столица султанов Гауда тянулась вдоль Ганги на три лиги. Широкие прямые улицы обсаживали деревьями для тени, и в
@@ -775,7 +787,8 @@
             "Tarafdar, Husain Shahi Bengal (1965), с. 127–128 (Гауда по Баррошу)",
             "Баррош (1530-е), по прим. Бадджера в Varthema (1863), с. 211",
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 90–91",
-            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 23, 43, 165–167"]
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 23, 43, 165–167",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 205, 208–210, 215–216, 226–227"]
   images: []
   game: {model: "земляной вал ~9 м и ров ~60 м; ворота Дакхил: проход 4,3 × 34,6 м, красный кирпич с рельефом; Фируз-минар ~25,6 м",
          where: ["gauda/citadel", "ramakeli"]}

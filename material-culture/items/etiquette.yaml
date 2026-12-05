@@ -348,11 +348,14 @@
       Кази о Ниламбаре Чакраварти: «был мне как дядя… такие отношения сильнее кровного родства»; Нимай ему как
       племянник — ЧЧ Ади 17.148–150; мусульманин-чиновник Рагхунатхе: «с этого дня ты мне как сын» — ЧЧ Антья 6.30;
       «Шачи-аи» — ЧБ; Махапрабху почитает Канаи Кхутию и Джаганнатху Махити «как отца и мать» — ЧЧ Мадхья 15.30.
+      Dimock (1975, с. 3–4) приводит слова кази (ЧЧ Ади 17.148 сл.) как пример того, что и мусульманские чиновники
+      держались деревенского родства с соседями-индусами.
     en: >-
-      The Kazi on Nilambara Chakravarti: "he was like an uncle to me… such ties are stronger than blood"; Nimai is as a
-      nephew to him — CC Adi 17.148–150; the Muslim official to Raghunatha: "from today you are like a son to me" — CC
-      Antya 6.30; "Shachi-ai" — CB; Mahaprabhu honours Kanai Khutiya and Jagannatha Mahiti "as father and mother" —
-      CC Madhya 15.30.
+      The Kazi on Nilambara Chakravarti: "he was like an uncle to me… such ties are stronger than blood"; Nimai is as
+      a nephew to him — CC Adi 17.148–150; the Muslim official to Raghunatha: "from today you are like a son to me" —
+      CC Antya 6.30; "Shachi-ai" — CB; Mahaprabhu honours Kanai Khutiya and Jagannatha Mahiti "as father and mother" —
+      CC Madhya 15.30. Dimock (1975, p. 3–4) cites the kazi's words (CC Adi 17.148 ff.) as an example of Muslim
+      officials, too, keeping village kinship with their Hindu neighbours.
   text:
     ru: >-
       В бенгальской деревне все друг другу «родня»: старших соседей зовут «дядя», «тётя», «бабушка», сверстников —
@@ -367,7 +370,7 @@
       stronger than blood" — and so Nimai was as a nephew to him: "If the nephew is angry, the uncle bears it." The
       Muslim official at Saptagram, moved by young Raghunatha's words, said, "From today you are like a son to me."
   hagiography: ["ЧЧ Ади 17.148–150", "ЧЧ Антья 6.29–30", "ЧЧ Мадхья 15.30"]
-  sources: []
+  sources: ["Dimock, «Hinduism and Islam in Medieval Bengal», in Baumer (ed.), Aspects of Bengali History and Society (1975), p. 3–4"]
   images: []
   game: {model: "в диалогах: обращения «чача», «маши», «ди-ма» по возрасту NPC", where: ["navadvipa/lane"]}
   todo: "бенгальские термины деревенского родства (*гра̄ма-самбандха*, «чача») — сверить по бенгальскому тексту ЧЧ Ади 17.148"

@@ -208,19 +208,29 @@
     ru: >-
       Мукундарам, «Чанди-мангал» (ок. 1590), описание основания города Гуджарат охотником Калакету — по пересказу Das
       Gupta (1914, с. 89–93, 155–160, 167–168): мусульмане — на западном конце, со своей Хосейн-бати и мактабами;
-      *Куластхан* — брахманы-рархи и варендра с храмами и толами, рядом вайдьи и аградани; кайастхи — на южной стороне;
-      ремесленники и земледельцы — на восточном конце; «махратты», колы и др. — за городом. В городе — храм Шивы,
-      *натшала* (зал для танца и действ), сады, *бхатшала*, *патшала* (школа), дом для путников. Кабака нет (с. 163).
-      Деление Навадвипы на кварталы в житиях — mc-navadvipa-city, mc-navadvipa-crafts. Мукундарам описывает идеальный
-      город полвека спустя после Махапрабху.
+      *Куластхан* — брахманы-рархи и варендра с храмами и толами, рядом вайдьи и аградани; кайастхи — на южной
+      стороне; ремесленники и земледельцы — на восточном конце; «махратты», колы и др. — за городом. В городе — храм
+      Шивы, *натшала* (зал для танца и действ), сады, *бхатшала*, *патшала* (школа), дом для путников. Кабака нет (с.
+      163). Деление Навадвипы на кварталы в житиях — mc-navadvipa-city, mc-navadvipa-crafts. Мукундарам описывает
+      идеальный город полвека спустя после Махапрабху. Dimock (1975, с. 2), по Мукундараму: мусульманам отведён
+      западный квартал; встают на заре, расстилают красные коврики и кланяются пять раз, перебирают чётки, вечером
+      зажигают светильники в зале пира, сидят кружками и толкуют Коран, носят туго завязанные штаны и «десятиполосные»
+      шапки; некоторые женятся по индусскому обычаю; обращённых из индусов зовут пренебрежительно *гарсал*. Bhaduri
+      (2001, с. 169): у Мукундарама 15 мусульманских ремесленных «каст» — ткачи, мастера станков, портные, вязальщики
+      шнуров, красильщики, лучники, бумажники.
     en: >-
       Mukundaram, Chandi-mangala (c. 1590), the founding of the town of Gujarat by the hunter Kalaketu — as retold by
       Das Gupta (1914, p. 89–93, 155–160, 167–168): Muslims at the west end with their Husain-bati and maktabs;
-      *Kulasthan* — Rarhi and Varendra brahmins with temples and tols, vaidyas and agradanis beside them; kayasthas on the
-      south side; craftsmen and farmers at the east end; 'Marathas', Kols and others outside the town. In the town — a
-      Shiva temple, a *natshala* (hall for dance and plays), gardens, a *bhatshala*, a *patshala* (school), a house for
-      travellers. No tavern (p. 163). The quarters of Navadvipa in the hagiographies — mc-navadvipa-city,
-      mc-navadvipa-crafts. Mukundaram describes an ideal town half a century after Mahaprabhu.
+      *Kulasthan* — Rarhi and Varendra brahmins with temples and tols, vaidyas and agradanis beside them; kayasthas on
+      the south side; craftsmen and farmers at the east end; 'Marathas', Kols and others outside the town. In the town
+      — a Shiva temple, a *natshala* (hall for dance and plays), gardens, a *bhatshala*, a *patshala* (school), a
+      house for travellers. No tavern (p. 163). The quarters of Navadvipa in the hagiographies — mc-navadvipa-city,
+      mc-navadvipa-crafts. Mukundaram describes an ideal town half a century after Mahaprabhu. Dimock (1975, p. 2),
+      after Mukundaram: the Muslims are given the western quarter; they rise at dawn, spread red mats and bow five
+      times, tell beads, light evening lamps in the pir's hall, sit in circles discussing the Quran, wear tightly tied
+      trousers and 'ten-striped' caps; some marry by Hindu custom; converts from Hinduism are scornfully called
+      *garsal*. Bhaduri (2001, p. 169): Mukundaram lists 15 Muslim craft 'castes' — weavers, loom-makers, tailors,
+      cord-makers, dyers, bowyers, paper makers.
   text:
     ru: >-
       Бенгальский город делился на кварталы — каждое сословие селилось своим рядом. В почётной части, Куластхане, жили
@@ -236,7 +246,9 @@
       washermen. Muslims lived in their own quarter to the west. A new town began with a temple, a hall for festivals
       and plays, gardens, a school and a house for travellers.
   hagiography: []
-  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 89–93, 155–160, 167–168"]
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 89–93, 155–160, 167–168",
+            "Dimock, «Hinduism and Islam in Medieval Bengal», in Baumer (ed.), Aspects of Bengali History and Society (1975), p. 2",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 169"]
   images: []
   game: {model: "схема-карта города: запад — мусульманская слобода, центр — Куластхан с храмом и толом, юг — кайастхи, восток — ремесленный ряд",
          where: ["navadvipa"], notes: "пригодно для планировки карты Навадвипы"}

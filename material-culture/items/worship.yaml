@@ -557,12 +557,18 @@
   evidence_note:
     ru: >-
       ЧЧ Ади 17.121–226 (подробный рассказ; отсылка к ЧБ Мадхья 23); «деревенское родство» Кази с Ниламбарой
-      Чакраварти — ЧЧ Ади 17.148–150; лампады и факелы в каждом доме — ЧЧ Ади 17.134; благие предметы у порогов —
-      ЧБ Мадхья 23.190, 23.251, 23.303.
+      Чакраварти — ЧЧ Ади 17.148–150; лампады и факелы в каждом доме — ЧЧ Ади 17.134; благие предметы у порогов — ЧБ
+      Мадхья 23.190, 23.251, 23.303. Dimock (1975, с. 5–6): Махапрабху говорит кази, что тот вправе запретить
+      индусские обряды, но не делает этого (ЧЧ Ади 17.174), а мусульмане жалуются, что «религия индусов обрела силу»
+      (Ади 17.193) — одно из немногих мест, где жития называют веру словом «хинду»; настоящими противниками киртана,
+      по житиям, были индусы-*пашанди*, доносившие властям.
     en: >-
       CC Adi 17.121–226 (a detailed account; referring to CB Madhya 23); the Kazi's "village kinship" with Nilambara
       Chakravarti — CC Adi 17.148–150; lamps and torches in every house — CC Adi 17.134; auspicious items at the
-      doorsteps — CB Madhya 23.190, 23.251, 23.303.
+      doorsteps — CB Madhya 23.190, 23.251, 23.303. Dimock (1975, p. 5–6): Mahaprabhu tells the kazi he has power to
+      forbid Hindu rites yet does not use it (CC Adi 17.174), and the Muslims complain that 'the Hindu religion has
+      grown strong' (Adi 17.193) — one of the few places the hagiographies name the faith 'Hindu'; the real opponents
+      of kirtan, in the hagiographies, were Hindu *pashandis* who informed the authorities.
   text:
     ru: >-
       Кази — мусульманский судья и наместник султана Гауды — правил Навадвипой. Когда по всему городу зазвучали
@@ -582,7 +588,8 @@
       the Lord's grandfather, Nilambara Chakravarti, "uncle" — so Nimai was as a nephew to him — and promised that
       no one of his line would hinder kirtan.
   hagiography: ["ЧЧ Ади 17.121–150", "ЧЧ Ади 17.174–226", "ЧБ Мадхья 23.190", "ЧБ Мадхья 23.251", "ЧБ Мадхья 23.303"]
-  sources: []
+  sources: ["Dimock, «Hinduism and Islam in Medieval Bengal», in Baumer (ed.), Aspects of Bengali History and Society (1975), p. 3, 5–6",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 237–238"]
   images: []
   game: {model: "дом Кази с садом; факелы (масляная пакля на бамбуке), лампады у порогов; разбитая глиняная мриданга",
          where: ["navadvipa/kazi-house", "navadvipa/lane"]}
@@ -602,7 +609,12 @@
       ширни пирам, кази разбирает тяжбы, ремёсла (ткачи, возчики, бумажники). Eaton (1993): у Мукундарама — 15
       мусульманских ремесленных групп (ткачи, возчики, пирожники, рыботорговцы, бумажники, портные, красильщики и
       др.). Мукундарам (ок. 1590, по Das Gupta 1914, с. 90–93): мусульмане живут своим кварталом на западе города,
-      молятся пять раз на красной циновке, мулла за забой курицы берёт 10 ганд каури, при мечети — мактаб.
+      молятся пять раз на красной циновке, мулла за забой курицы берёт 10 ганд каури, при мечети — мактаб. Dimock
+      (1975, с. 3–5): в вайшнавских текстах враждебность к мусульманам случайна, и на каждый случай вражды есть
+      обратный; мусульман называют *явана* и *млеччха* и говорят о них как об одной из каст со своим платьем; слово
+      «мусульман» в вайшнавских текстах появляется лишь в XVIII–XIX вв.; споря с пиром-патаном (ЧЧ Мадхья 18.177–188),
+      Махапрабху не отвергает его писание, а показывает, что оно прочитано неверно. Bhaduri (2001, с. 237–240): в
+      житиях споры решают местные кази и *мулукпати*, двор султана в них не вмешивается.
     en: >-
       The trial of Haridasa and the beating in 22 markets — CB Adi 16.96–117; Shrivasa's Muslim tailor — CC Adi
       17.231; an official at Saptagram — CC Antya 6.17–34; a Muslim ruler at the Orissa border — CC Madhya 16.158–200;
@@ -613,7 +625,12 @@
       lists 15 Muslim craft groups (weavers, carters, cake-sellers, fishmongers, paper-makers, tailors, dyers and
       others). Mukundaram (c. 1590, after Das Gupta 1914, p. 90–93): Muslims live in their own quarter at the west end
       of town, pray five times on a red mat, the mulla takes 10 gandas of cowries for killing a fowl, and there is a
-      maktab school.
+      maktab school. Dimock (1975, p. 3–5): hostility to Muslims in Vaishnava texts is occasional, and for every
+      instance of hostility there is one the other way; Muslims are called *yavana* and *mleccha* and treated as one
+      caste among many with its own dress; the word 'Musalman' appears in Vaishnava texts only in the 18th–19th c.;
+      arguing with the Pathan pir (CC Madhya 18.177–188), Mahaprabhu does not reject his scripture but shows it has
+      been misread. Bhaduri (2001, p. 237–240): in the hagiographies disputes are settled by local kazis and
+      *mulukpatis*; the sultan's court does not intervene.
   text:
     ru: >-
       Бенгалией правил мусульманский султан Гауды, и мусульмане — судьи, сборщики налогов, воины, ремесленники — были
@@ -634,7 +651,9 @@
   sources: ["Barbosa (ок. 1516), пер. Stanley 1866, с. 181",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 53–54",
             "Eaton, The Rise of Islam and the Bengal Frontier (1993), гл. 4",
-            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 31, 90–93"]
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 31, 90–93",
+            "Dimock, «Hinduism and Islam in Medieval Bengal», in Baumer (ed.), Aspects of Bengali History and Society (1975), p. 2–6",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 237–240"]
   images: []
   game: {model: "персонажи: кази в тюрбане и длинной одежде, сборщик налогов, портной", where: ["navadvipa/lane"],
          notes: "без карикатуры; одежда мусульман эпохи — у исполнителя dress"}

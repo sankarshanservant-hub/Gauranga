@@ -15,7 +15,9 @@
       купцы из Чаула, Дабхола и Гоа складываются в «компании» в Бенгалии и оттуда идут в Малакку (с. 270–271);
       бенгальцы, келинги, Пегу и Пасе — под одним шахбандаром (с. 265); ввозная пошлина 6 % + подарки 1–2 % (с.
       272–273); пай в джонке на бенгальский рейс приносит 80–100 %, а то и втрое, рейс ежегодный (с. 284–285) — см.
-      mc-malacca-shahbandar, mc-junk-share.
+      mc-malacca-shahbandar, mc-junk-share. Bhaduri (2001, с. 180–181) по Пирешу: из Бенгалии в Малакку — ткани,
+      сахар, рис, сушёная солёная рыба и мясо, соленья, имбирь, апельсины; пошлина в Малакке 3¼ %, на ввоз в Бенгалии
+      35 %, а прибыль всё равно 200–300 %; золото в Бенгалии дороже малаккского на 1/6.
     en: >-
       Pires (Malacca, 1512–15; cargo and dues seen himself, Bengal itself from merchants' reports): Bengali merchants
       of large fortune sail in junks themselves; a junk with 80–90,000 cruzados' worth reaches Malacca once or twice a
@@ -25,7 +27,10 @@
       Vol. II (Malacca): merchants of Chaul, Dabhol and Goa form their 'companies' in Bengal and sail from there to
       Malacca (pp. 270–271); Bengalis, Klings, Pegu and Pase come under one shahbandar (p. 265); 6% import duty plus
       1–2% in presents (pp. 272–273); a share in a junk on the Bengal run returns 80–100%, sometimes threefold, the
-      voyage being yearly (pp. 284–285) — see mc-malacca-shahbandar, mc-junk-share.
+      voyage being yearly (pp. 284–285) — see mc-malacca-shahbandar, mc-junk-share. Bhaduri (2001, p. 180–181) after
+      Pires: from Bengal to Malacca — cloth, sugar, rice, dried salted fish and meat, pickles, ginger, oranges; duty
+      at Malacca 3¼ %, import duty in Bengal 35 %, yet profit still 200–300 %; gold was dearer in Bengal than in
+      Malacca by 1/6.
   text:
     ru: >-
       Бенгальские купцы ходили не только по Ганге. Каждый год из Бенгалии в Малакку — главный рынок Востока у
@@ -43,7 +48,8 @@
   hagiography: []
   sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 88, 92–93, 139",
             "Pires, Suma Oriental (ed. Cortesão 1944), vol. II, p. 265, 270–273, 284–285",
-            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 114"]
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 114",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 180–181"]
   images: []
   game: {model: "бенгальская морская джонка: высокий корпус, циновочные паруса, тюки ткани и кувшины с вареньем на палубе",
          where: ["travel/ganga-bank"], notes: "календарь: отплытие из Малакки — август, из Бенгалии — 1 февраля"}
