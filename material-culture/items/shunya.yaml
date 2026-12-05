@@ -1,0 +1,168 @@
+# Карточки по первоисточнику: «Шунья-пурана» (приписывается Рамаи Пандиту; культ Дхармы, Рарх), изд. Нагендранатха
+# Васу, Калькутта 1907 (ОД), archive.org in.ernet.dli.2015.351781. Переводы — primary/shunya-purana/01–03, журнал —
+# research/shunya-log.md. «с. N.k» — печатная страница издания и номер двустишия/строфы по изданию.
+# Все карточки — era_evidence: later-reconstruction: текст многослойный — ядро до XV в., окончательный вид XVII–XVIII вв.;
+# «Гнев Ниранджана» (с. 140–142) и с. 132–140 — поздняя рукопись (вероятно XVIII в.).
+
+- id: mc-sp-rice-names
+  title: {ru: "Сто двадцать имён риса: перечень «Шунья-пураны»", en: "A hundred and twenty names of rice: the Shunya Purana list"}
+  rubric: kitchen
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      «Шунья-пурана», изд. Васу 1907, с. 113.56–115.79 (перевод — primary/shunya-purana/01-rice.md). Язык главы Васу
+      считал одним из древнейших в книге (ок. XIV в.), но рукописи поздние, и перечень мог пополняться переписчиками
+      (есть сорт, названный по царю Махипале). Самый ранний бенгальский перечень сортов риса; о большинстве сортов
+      известно лишь имя — словарь Васу пишет «вид риса». Пометы о цвете, аромате, сезоне — только из текста.
+    en: >-
+      Shunya Purana, ed. Vasu 1907, pp. 113.56–115.79 (translation in primary/shunya-purana/01-rice.md). Vasu thought
+      the chapter's language among the oldest in the book (c. 14th c.), but the manuscripts are late and the list may
+      have grown under copyists (one rice is named after King Mahipala). The earliest Bengali list of rice kinds; for
+      most only the name is known — Vasu's glossary says just "a kind of rice". Notes on colour, scent and season are
+      only those in the text.
+  text:
+    ru: >-
+      Когда Шива-пахарь сеет рис, певец перечисляет около ста двадцати сортов — и это лишь те, что «нужны для обряда».
+      Есть чёрные на вид (*алачит*, *пхепхери*), красный (*ракта-шали*), «с хлопком на теле» (*тула-шали*), с тонким
+      колосом, дающий «двойной урожай», благоуханные (*гандха-туласи*, *гандха-малати*, *басмати*, *канакачур*,
+      *гопал-бхог*, «молочный царь» *дудхрадж*). Одни сеют на высоком поле, другие — в мелкой воде, болотный *банкуи*
+      полегает на воду; *бхадоли* убирают уже в бхадре. Имена — как у людей и вещей: «пища Дурги», «пища царевича»,
+      «муравей», «баклажанное семечко», «гроздь фиников», «Махипал».
+    en: >-
+      As Shiva the ploughman sows, the singer lists some hundred and twenty kinds of rice — and only those "needed for
+      the rite". Some look black (alachit, phepheri), one is red (rakta-shali), one has "cotton on its body"
+      (tula-shali), one a slender ear, one gives "double yield", others are fragrant (gandha-tulasi, gandha-malati,
+      basmati, kanakachur, gopal-bhog, dudhraj the "milk king"). Some are sown on high ground, some in shallow water;
+      the marsh rice bankui lies down on the water; bhadoli is reaped already in Bhadra. The names are like people's
+      and things': "Durga's fare", "the prince's fare", "ant", "aubergine seed", "date cluster", "Mahipal".
+  hagiography: []
+  sources: ["«Шунья-пурана», изд. Н. Васу, Калькутта 1907 (archive.org in.ernet.dli.2015.351781), с. 113–115; словарь, с. 145–163; перевод — primary/shunya-purana/01-rice.md"]
+  images: []
+  game: {model: "кодекс-список: мешочки риса разных цветов (белый, красный, чёрный) с подписями; мини-игра «узнай сорт по описанию»",
+         where: ["mishra-house/kitchen", "navadvipa/market"], notes: "см. mc-rice-varieties, mc-rice-year, mc-sp-muktahar, mc-sp-fragrant-rice"}
+
+- id: mc-sp-muktahar
+  title: {ru: "«Жемчужное ожерелье»: ритуальный рис муктахар", en: "The 'pearl necklace': muktahar, the ritual rice"}
+  rubric: rites
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      «Шунья-пурана», изд. Васу 1907: с. 113.56 («прежде всего нужен муктахар»), 113.58 (*ас-муктахар* — двойной
+      урожай), 114.71 (*мула-муктахар*), 77.2 и 78.8–79.9 (в «Дхенки-мангале» муктахар рушат на дхенки и «делают
+      жемчуг»). Сорт культа Дхармы; был ли он известен в Навадвипе — неизвестно.
+    en: >-
+      Shunya Purana, ed. Vasu 1907: pp. 113.56 ("above all muktahar is needed"), 113.58 (as-muktahar, double yield),
+      114.71 (mula-muktahar), 77.2 and 78.8–79.9 (in the Dhenki-mangala muktahar is pounded on the dhenki and "made
+      into pearls"). A Dharma-cult rice; whether it was known in Navadvipa is unknown.
+  text:
+    ru: >-
+      Для главного обряда культа Дхармы нужен рис *муктахар* — «жемчужное ожерелье». Его приносят «как жемчуг и
+      коралл, редкость в мире», под барабаны и звонкое *улу* женщин засыпают в яму *дхенки* и, нажимая ногой на балку,
+      рушат, пока белые зёрна не станут «жемчугом». Сорт бывает нескольких видов: «ранний» с двойным урожаем и
+      «коренной» (*мула*). Так у бенгальцев чистый белый рис для подношения — словно драгоценность.
+    en: >-
+      The chief rite of the Dharma cult needs muktahar rice — the "pearl necklace". It is brought in "like pearl and
+      coral, rare in the world", and to drums and the women's ringing ululation it is poured into the dhenki's pit and
+      pounded with the foot on the beam until the white grains become "pearls". There are several kinds: an "early"
+      one with double yield and a "root" (mula) one. For Bengalis clean white rice for an offering is like a jewel.
+  hagiography: []
+  sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 77–79, 113–114; перевод — primary/shunya-purana/01-rice.md, 02-dharma-rites.md §10"]
+  images: []
+  game: {model: "горсть белого риса как жемчуг на банановом листе", where: ["mishra-house/kitchen"], notes: "см. mc-dhenki, mc-sp-dhenki-mangala"}
+
+- id: mc-sp-fragrant-rice
+  title: {ru: "Благоуханные сорта: канакачур, гопал-бхог, басмати, дудхрадж", en: "Fragrant rices: kanakachur, gopal-bhog, basmati, dudhraj"}
+  rubric: kitchen
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      «Шунья-пурана», изд. Васу 1907, с. 113.58 (*дургабхог*), 113.60 (*астир* «разносит благоухание»), 113.62 и 114.71
+      (*дудхрао*, *кхудда-дудхрадж*), 113.65 (*гандха-туласи*), 114.73 (*конгар-бхог*, *канакачур*), 114.74
+      (*лал-камини*, *гопал-бхог*), 114.75 (*басмати*, *гандха-малати*). Свойства сортов — по названию и по позднейшей
+      бенгальской традиции (эти имена носят ароматные сорта и сегодня); тождество со старыми сортами не доказано.
+    en: >-
+      Shunya Purana, ed. Vasu 1907, pp. 113.58, 113.60 (astir "spreads fragrance"), 113.62, 114.71 (dudhrao, little
+      dudhraj), 113.65 (gandha-tulasi), 114.73 (kongar-bhog, kanakachur), 114.74 (lal-kamini, gopal-bhog), 114.75
+      (basmati, gandha-malati). Qualities inferred from the names and later Bengali tradition (fragrant rices bear these
+      names today); identity with the old kinds is unproven.
+  text:
+    ru: >-
+      Лучшие рисы Бенгалии — мелкие, белые и душистые; их берегут для Божества, гостей и праздничного *пайаса*. Их
+      имена говорят сами: «пища Гопалы» (*гопал-бхог*), «пища Дурги», «пища царевича» (*конгар-бхог*), «золотой хохолок»
+      (*канакачур* — из него лучшие воздушные *кхаи*), «молочный царь» (*дудхрадж*), «благоуханная туласи»,
+      «благоуханный жасмин», *басмати* — «пахучий», красная «камини». Такой рис варят с гхи и молоком; сваренный, он
+      наполняет дом ароматом.
+    en: >-
+      Bengal's finest rices are small, white and scented; they are kept for the Deity, for guests and festive payasa.
+      Their names speak for themselves: "Gopala's fare" (gopal-bhog), "Durga's fare", "the prince's fare"
+      (kongar-bhog), "golden crest" (kanakachur — the best puffed khai is made of it), "milk king" (dudhraj), "fragrant
+      tulasi", "fragrant jasmine", basmati — "the scented one", red kamini. Such rice is cooked with ghee and milk, and
+      fills the house with its fragrance.
+  hagiography: []
+  sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 113–114; перевод — primary/shunya-purana/01-rice.md"]
+  images: []
+  game: {model: "глиняный горшок с ароматным рисом; пар", where: ["mishra-house/kitchen"], notes: "см. mc-rice-varieties, mc-sp-rice-names"}
+
+- id: mc-sp-rice-by-land
+  title: {ru: "Рис для высокой земли и для воды: ранний, зимний, болотный", en: "Rice for high land and for water: early, winter, marsh"}
+  rubric: nature
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      «Шунья-пурана», изд. Васу 1907: с. 110.27 (низины *дахар* и высокие поля *дангар*), 111.41 (низинные поля *джоли*),
+      113.59 (*нагар-джуан* — на высоком поле), 113.62 (*бхаддамукхи*), 114.68 (*бхадоли*), 114.69 (*кала-каттик*),
+      114.70 (*камад* — в мелкой воде), 114.73 (*бор* — вероятно, *боро*), 115.79 (болотный *банкуи* полегает).
+      Толкования *бхадоли* = *аус*, *бор* = *боро* — наши, по позднейшей терминологии.
+    en: >-
+      Shunya Purana, ed. Vasu 1907: pp. 110.27 (low dahar and high dangar fields), 111.41 (low joli fields), 113.59
+      (nagar-juan on high ground), 113.62, 114.68 (bhadoli), 114.69 (kala-kattik), 114.70 (kamad in shallow water),
+      114.73 (bor — probably boro), 115.79 (the marsh rice bankui lodges). Equating bhadoli with aus and bor with boro is
+      ours, from later usage.
+  text:
+    ru: >-
+      Бенгальский крестьянин знает: каждому полю — свой рис. На высоких «сухих» полях (*дангар*) сеют одни сорта, в
+      низинах (*дахар*, *джоли*) — другие; *камад* растёт в мелкой воде, а высокий болотный *банкуи* так тянется за
+      паводком, что стебли ложатся на воду. «Бхадовые» сорта (*бхадоли*) созревают уже к бхадре (август — сентябрь),
+      «чёрный карттиковый» — в карттике, а главный урожай жнут в агрохаяне. Так в одном году — несколько жатв.
+    en: >-
+      The Bengali peasant knows: each field has its rice. On high "dry" fields (dangar) one kind is sown, in the lowlands
+      (dahar, joli) another; kamad grows in shallow water, and the tall marsh rice bankui follows the flood so far that
+      its stems lie on the water. The "Bhadra" kinds (bhadoli) ripen by Bhadra (August–September), "black Karttik" in
+      Karttik, and the main crop is reaped in Agrahayan. So there are several harvests a year.
+  hagiography: []
+  sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 110–115; перевод — primary/shunya-purana/01-rice.md"]
+  images: []
+  game: {model: "поля разной высоты: сухое, мокрое, затопленное; рис разной высоты", where: ["navadvipa/fields"], notes: "см. mc-rice-year"}
+
+- id: mc-sp-plough-tackle
+  title: {ru: "Снасть пахаря: соха, лемех, ярмо, борона-маи, погонная палка", en: "The ploughman's tackle: plough, share, yoke, mai harrow, goad"}
+  rubric: nature
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      «Шунья-пурана», изд. Васу 1907, с. 109.14–18 (перевод — 01-rice.md): у Шивы плуг «золотой», лемех «серебряный»
+      (сказочно), но снасть — деревенская: клинья, ремни-*джоти*, два штыря в ярме, борона-лестница *маи* «из десятка
+      перекладин» (сл. Васу: «бамбуковая»), погонная палка. Часть терминов неясна (см. сноски). Размеры — по этнографии
+      XIX в. (не из текста).
+    en: >-
+      Shunya Purana, ed. Vasu 1907, pp. 109.14–18 (translation in 01-rice.md): Shiva's plough is "golden" and the share
+      "silver" (a fairy-tale touch), but the tackle is a village one: wedges, joti cords, two pins in the yoke, the
+      ladder-harrow mai "of some ten rungs" (Vasu: of bamboo), the goad. Some terms are unclear (see notes). Dimensions
+      are from 19th-c. ethnography, not the text.
+  text:
+    ru: >-
+      Бенгальская соха (*лангал*) — деревянная: изогнутый полоз с рукоятью, железный наконечник-лемех (*пхал*), длинное
+      дышло к ярму (*джоял*). В ярмо по обе стороны шеи каждого быка вставлены штыри, ярмо привязано к дышлу ремнями.
+      После вспашки поле «боронят» *маи* — бамбуковой лестницей, которую тащат быки, а пахарь стоит на ней для веса,
+      разбивая комья. Быков подгоняют палкой *пачан*. Пашут в мāгхе, когда земля после жатвы просохла.
+    en: >-
+      The Bengali plough (langal) is wooden: a curved sole with a handle, an iron share-tip (phal), and a long pole to
+      the yoke (joyal). Pins are set in the yoke on either side of each ox's neck, and the yoke is tied to the pole
+      with cords. After ploughing the field is levelled with the mai — a bamboo ladder dragged by the oxen, with the
+      ploughman standing on it for weight to break the clods. The oxen are driven with a stick, the pachan. Ploughing
+      is done in Magh, when the soil has dried after harvest.
+  hagiography: []
+  sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 108–109; словарь (*мои*, *дусали*, *сали*); перевод — primary/shunya-purana/01-rice.md"]
+  images: []
+  game: {model: "соха ок. 1,5–2 м (полоз+рукоять), дышло ок. 2,5 м, ярмо на двух быков с 4 штырями; маи — бамбуковая лестница ок. 2,5×0,6 м",
+         where: ["navadvipa/fields"], notes: "размеры — ориентировочно по этнографии XIX в.; см. mc-plough-bullocks"}
