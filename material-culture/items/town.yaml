@@ -282,7 +282,10 @@
       вместо монеты; «Айн-и Акбари» (1590-е) об Ориссе: 4 каури = ганда, 5 ганд = бури, 4 бури = пан, 16 (или 20)
       панов = кахан, 10 каханов = рупия. Тарафдар (1965): 4 каури = ганда, 5 ганд = буди, 4 буди = пана, 16 пан =
       кахан; «ана» — счётная единица; Banglapedia приводит и другой счёт: 4 каури = ганда, 20 ганд = пан, 4 пана =
-      ана, 4 аны = кахан, 4 кахана = рупия.
+      ана, 4 аны = кахан, 4 кахана = рупия. Пиреш (1512–15): в Бенгалии каури зовут *кури*; 80 каури = пан, 16 панов =
+      кахан (1280 каури), 7 каханов = серебряная танка (8960 каури); хорошая курица — ок. 448 каури; бенгальские каури
+      крупнее, с жёлтой полоской, привозятся с Мальдив, ходят только в Бенгалии и Ориссе (а также в Аракане и
+      Мартабане) и принимаются «как золото» (с. 93–95).
     en: >-
       Cowries as Bengal's money are attested c. 1240 (Tabaqat-i-Nasiri), c. 1350 (Ibn Battuta), in 1561 and 1586
       (Portuguese and Italian writers) — Hobson-Jobson 1903, pp. 269–270; reckoning in cowries in Mukundaram (c.
@@ -292,7 +295,10 @@
       instead of coin; Ain-i Akbari (1590s) on Orissa: 4 cowries = 1 ganda, 5 gandas = 1 buri, 4 buris = 1 pan, 16 (or
       20) pans = 1 kahan, 10 kahans = 1 rupee. Tarafdar (1965): 4 cowries = ganda, 5 gandas = budi, 4 budis = pana, 16
       panas = kahan; the 'ana' was a unit of account; Banglapedia gives another reckoning too: 4 cowries = ganda, 20
-      gandas = pan, 4 pans = ana, 4 anas = kahan, 4 kahans = rupee.
+      gandas = pan, 4 pans = ana, 4 anas = kahan, 4 kahans = rupee. Pires (1512–15): in Bengal cowries are called
+      *cury*; 80 cowries = pan, 16 pans = kahan (1,280 cowries), 7 kahans = a silver tanka (8,960 cowries); a good
+      chicken costs about 448 cowries; Bengal cowries are larger, with a yellow stripe, come from the Maldives, are
+      current only in Bengal and Orissa (also Arakan and Martaban) and are accepted 'as gold' (pp. 93–95).
   text:
     ru: >-
       Мелкой монетой Бенгалии были маленькие белые раковины каури, которые привозили с Мальдивских островов в обмен на
@@ -314,7 +320,8 @@
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 126",
             "Tarafdar, Husain Shahi Bengal (1965), с. 151–152",
-            "Banglapedia, ст. «Cowrie»"]
+            "Banglapedia, ст. «Cowrie»",
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 93–95"]
   images: []
   game: {model: "горсть белых раковин Cypraea moneta, нанизанных или в мешочке; счёт четвёрками",
          where: ["navadvipa/market"]}

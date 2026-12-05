@@ -678,12 +678,14 @@
       Аннакута Гопала на Говардхане, Врадж). Бенгальские перечни (Мадхья 3, 15; Антья 10) рути не называют. Кхаджа из
       муки — ЧЧ Мадхья 14.31. Наблюдение Пак-пранали (с. 112): на северо-западе едят дал с рути — для Бенгалии это
       чужое. Эпоха: «Айн-и Акбари» (1590-е) — бенгальцы пшеницу, ячмень и т. п. «не считают здоровыми»; «Рияз
-      ас-салатин» (1788) — пшеничного хлеба не едят вовсе.
+      ас-салатин» (1788) — пшеничного хлеба не едят вовсе. Пиреш (1512–15, по слухам) называет пшеницу среди дешёвых
+      продуктов Бенгалии (с. 88).
     en: >-
       CC Madhya 4.67 (godhuma-churna — wheat flour brought by villagers), 4.71–73 (heaps of ruti — Gopala's Annakuta
       at Govardhana, Vraja). The Bengali lists (Madhya 3, 15; Antya 10) do not name ruti. Pak-pranali notes that
       people of the north-west live on dal and ruti — foreign to Bengal. Period: Ain-i Akbari (1590s) — Bengalis 'do
       not consider wheat, barley and the like wholesome'; Riyaz-us-Salatin (1788) — they eat no wheaten bread at all.
+      Pires (1512–15, hearsay) lists wheat among Bengal's cheap foodstuffs (p. 88).
   text:
     ru: >-
       Бенгалия ест рис; пшеница здесь — привозная и праздничная. Зато во Врадже, когда Мадхавендра Пури открыл Божество
@@ -698,7 +700,8 @@
       like khaja.
   hagiography: ["ЧЧ Мадхья 4.67–75", "ЧЧ Мадхья 14.31"]
   sources: ["Пак-пранали, с. 112 (хиндустанцы живут далом и рути; в Бенгалии гхи в дал кладут редко — от бедности)",
-            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122"]
+            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122",
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 88"]
   images: []
   game: {model: "стопки круглых пресных лепёшек (15–18 см) на листьях палаша", where: ["vraja/govardhana"]}
 
@@ -1098,15 +1101,18 @@
   era_evidence: hagiography
   evidence_note:
     ru: >-
-      ЧЧ Антья 10.15–16 (*а̄мра-ка̄ш́анди, а̄да̄-джха̄ла-ка̄ш́анди, нембу-а̄да̄, а̄мра-кали, а̄мси, а̄ма-кхан̣д̣а, таила̄мра, а̄ма-сатта̄*),
-      10.18 (*ш́укта̄-па̄та̄-ка̄ш́анди*), 10.24 («сто видов ачара»); Мадхья 14.34 (*лембу-кула-а̄ди… а̄ча̄ра* — лимонные и ююбовые
-      соленья, «Анубхашья»); Мадхья 15.90 (*ка̄ш́амр̣ди, а̄ча̄ра* — у Рагхавы). «Анубхашья» к Антья 10.16: тайламра — манговый
-      ачар в горчичном масле. Рецепты — Пак-пранали, с. 441–443; ама-сатта — Миштанна-пак, с. ~278.
+      ЧЧ Антья 10.15–16 (*а̄мра-ка̄ш́анди, а̄да̄-джха̄ла-ка̄ш́анди, нембу-а̄да̄, а̄мра-кали, а̄мси, а̄ма-кхан̣д̣а,
+      таила̄мра, а̄ма-сатта̄*), 10.18 (*ш́укта̄-па̄та̄-ка̄ш́анди*), 10.24 («сто видов ачара»); Мадхья 14.34
+      (*лембу-кула-а̄ди… а̄ча̄ра* — лимонные и ююбовые соленья, «Анубхашья»); Мадхья 15.90 (*ка̄ш́амр̣ди, а̄ча̄ра* — у
+      Рагхавы). «Анубхашья» к Антья 10.16: тайламра — манговый ачар в горчичном масле. Рецепты — Пак-пранали, с.
+      441–443; ама-сатта — Миштанна-пак, с. ~278. Пиреш (1512–15): среди бенгальских заготовок на вывоз — плоды и
+      овощи в уксусе (с. 92).
     en: >-
       CC Antya 10.15–16 (mango kasundi, ginger kasundi, lemon-ginger, mango buds, amsi, mango pieces, tailamra,
       ama-satta), 10.18, 10.24 ("a hundred kinds of achar"); Madhya 14.34 (lemon and jujube pickles); Madhya 15.90
       (kashamdi and achar at Raghava's). Anubhashya on Antya 10.16: tailamra — mango pickle in mustard oil. Recipes —
-      Pak-pranali pp. 441–443.
+      Pak-pranali pp. 441–443. Pires (1512–15): among Bengal's exported conserves are fruits and vegetables in vinegar
+      (p. 92).
   text:
     ru: >-
       Кашанди — острый бенгальский соус из молотой и выдержанной на солнце горчицы, часто с зелёным манго; ачар — соленья
@@ -1135,8 +1141,10 @@
       pure mustard oil. Keep, sunning it now and then. Lebu-jara (pp. 441–442): whole lemons cured with a quarter of
       their weight in salt. Ama-satta: ripe mango juice sun-dried layer upon layer.
   hagiography: ["ЧЧ Мадхья 14.34", "ЧЧ Мадхья 15.90", "ЧЧ Антья 10.15–24"]
-  sources: ["Пак-пранали, с. 441–443 (джхал-кашанди, тетул-кашанди, лебу-джара)", "«Анубхашья» к ЧЧ Мадхья 14.34, Антья 10.16",
-            "Миштанна-пак 1898, с. ~278 (амсаттвер шарбат — ама-сатта)"]
+  sources: ["Пак-пранали, с. 441–443 (джхал-кашанди, тетул-кашанди, лебу-джара)",
+            "«Анубхашья» к ЧЧ Мадхья 14.34, Антья 10.16",
+            "Миштанна-пак 1898, с. ~278 (амсаттвер шарбат — ама-сатта)",
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 92"]
   images: []
   game: {model: "глиняные кувшины с горловиной под тканью на солнце; плитки оранжевой манговой пастилы на циновке",
          where: ["mishra-house/courtyard", "mishra-house/storeroom"]}
@@ -1657,7 +1665,8 @@
       mc-cowrie-money. Иностранцы эпохи в один голос говорят о дешевизне еды: Ибн Баттута (1346) — годовой запас еды
       на троих за 8 дирхемов, 8 жирных кур за дирхем; Ван Даюань (1349) об Ориссе — корзина варёного риса за 250
       каури; Федеричи (1569) на Сандвипе — 4 диких кабана за ларин, курица — за мелкую монету; Линсхотен (1596) —
-      корова 1 ларин (полгульдена), кандил риса (≈ 14 бушелей) — полгульдена.
+      корова 1 ларин (полгульдена), кандил риса (≈ 14 бушелей) — полгульдена. Пиреш (1512–15, по слухам): мясо, рыба,
+      пшеница в Бенгалии дёшевы; хорошая курица — ок. 448 каури (с. 88, 94).
     en: >-
       A coconut in the market — 5 gandas (20 cowries); Raghava's best — 4 panas (320 cowries) each — CC Madhya
       15.70–72 (the translation's "paise" is an anachronism); Jagannatha prasada for the Lord's meal — two panas of
@@ -1666,7 +1675,8 @@
       Foreigners of the period agree on the cheapness of food: Ibn Battuta (1346) — a year's food for three for 8
       dirhams, 8 fat fowls for a dirham; Wang Dayuan (1349) on Orissa — a basket of cooked rice for 250 cowries;
       Federici (1569) at Sandwip — 4 wild boars for a larin, a fowl for a tiny coin; Linschoten (1596) — a cow for 1
-      larin (half a guilder), a candil of rice (≈ 14 bushels) for half a guilder.
+      larin (half a guilder), a candil of rice (≈ 14 bushels) for half a guilder. Pires (1512–15, hearsay): meat, fish
+      and wheat are cheap in Bengal; a good chicken costs about 448 cowries (pp. 88, 94).
   text:
     ru: >-
       Мелкие покупки на рынке считали раковинами-каури: четыре каури — «ганда», двадцать ганд — «пана» (80 каури). Обычный
@@ -1684,7 +1694,8 @@
             "Ибн Баттута (1346), в: Yule–Cordier, Cathay and the Way Thither IV (1916), с. 80–81",
             "Wang Dayuan, «Дао-и чжи-люэ» (1349), пер. Rockhill, T'oung Pao 16 (1915), с. 444–446",
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 436–437",
-            "Linschoten (1596), Hakluyt Society 1885, т. I, с. 94–95"]
+            "Linschoten (1596), Hakluyt Society 1885, т. I, с. 94–95",
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 88, 94"]
   images: []
   game: {model: "кучки каури по 4 (ганда) на тряпице у торговца кокосами", where: ["navadvipa/market", "puri/lion-gate"],
          notes: "игровой курс: кокос 20 каури; угощение прасадом 160 каури"}
@@ -1740,14 +1751,18 @@
       Будничные пряности бенгальцев — Bose 1881, с. 14 («куркума, перец, тмин, кориандр, горчица»; без лука и
       чеснока). Чили не было — см. mc-new-world-plants-absent. Эпоха: Вартема и Барбоза (ок. 1505–1516) — много имбиря
       и длинного перца; Федеричи (1569) — длинный перец и имбирь в грузе кораблей Ориссы; Мукундарам (ок. 1590) в
-      кухне Кхулланы — асафетида (*хинг*), тмин (*джира*), молотый чёрный перец (*марич*), сок имбиря.
+      кухне Кхулланы — асафетида (*хинг*), тмин (*джира*), молотый чёрный перец (*марич*), сок имбиря. Пиреш
+      (1512–15): из Малакки в Бенгалию везут камфору с Борнео и перец «в изобилии», гвоздику, мускатный орех и цвет,
+      сандал (с. 93; см. mc-imports-bengal).
     en: >-
       chai-maricha — CC Madhya 3.46; pepper-hot dishes — Madhya 15.210, Antya 10.135; fresh and dried ginger — Madhya
       14.33, 15.55, Antya 10.23, 10.135; coriander and fennel — Antya 10.22; camphor, pepper, clove, cardamom — Antya
       10.29–30, 6.58; hing — Jayananda; mukhavasa — Antya 12.140. Everyday Bengali spices — Bose 1881 p. 14. No chilli
       — see mc-new-world-plants-absent. Period: Varthema and Barbosa (c. 1505–1516) — much ginger and long pepper;
       Federici (1569) — long pepper and ginger in Orissa's cargoes; Mukundaram (c. 1590) in Khullana's kitchen —
-      asafoetida (*hing*), cumin (*jira*), ground black pepper (*marich*), ginger juice.
+      asafoetida (*hing*), cumin (*jira*), ground black pepper (*marich*), ginger juice. Pires (1512–15): Borneo
+      camphor and pepper 'in abundance', cloves, nutmeg and mace, sandalwood are shipped from Malacca to Bengal (p.
+      93; see mc-imports-bengal).
   text:
     ru: >-
       Острота кухни эпохи — от чёрного перца (марича) и «чаи», лесного длинного перца, а ещё от свежего и сушёного имбиря и
@@ -1769,7 +1784,8 @@
             "Varthema (ок. 1505), пер. Jones–Badger 1863, с. 212",
             "Barbosa (ок. 1516), пер. Stanley 1866, с. 179",
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409–411",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141"]
+            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141",
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 93"]
   images: []
   game: {model: "мешочки и плошки: чёрный перец, сухие стручки чаи, имбирь, куркума, тмин, кориандр; камфора — белые кристаллы",
          where: ["mishra-house/kitchen", "navadvipa/market"], notes: "никаких красных стручков чили"}

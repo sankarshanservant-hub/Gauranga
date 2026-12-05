@@ -133,14 +133,15 @@
     ru: >-
       Зонт и чамары над младенцем-Господом — ЧБ Ади 2.227; зонт и чамара при маха-пракаше — ЧБ Мадхья 9.45, 22.19;
       опахало — ЧБ Мадхья 9.122, 20.16, Антья 9.49; чамары и зонты на празднике — ЧБ Антья 8.104, 8.110; веера из
-      павлиньих перьев у Пундарики Видьянидхи — ЧБ Мадхья 7.62. Материал чамары (хвост яка) — HJ 1903.
-      См. также mc-hand-fan.
+      павлиньих перьев у Пундарики Видьянидхи — ЧБ Мадхья 7.62. Материал чамары (хвост яка) — HJ 1903. См. также
+      mc-hand-fan. Эпоха: Пиреш (1512–15) — из Бенгалии на Яву и Молукки вывозят «хвосты белых быков и коров»
+      (вероятно, хвосты яков для чамар) (с. 181, 215).
     en: >-
       Parasol and chamaras over the infant Lord — CB Adi 2.227; parasol and chamara at the maha-prakasha — CB Madhya
       9.45, 22.19; a fan — CB Madhya 9.122, 20.16, Antya 9.49; chamaras and parasols at a festival — CB Antya 8.104,
       8.110; peacock-feather fans at Pundarika Vidyanidhi's — CB Madhya 7.62. The material of a chamara (yak tail) —
-      HJ 1903.
-      See also mc-hand-fan.
+      HJ 1903. See also mc-hand-fan. Period: Pires (1512–15) — 'tails of white oxen and cows' (probably yak tails for
+      chamaras) are exported from Bengal to Java and the Moluccas (pp. 181, 215).
   text:
     ru: >-
       Чамара — пушистое белое опахало из хвоста гималайского яка на резной рукояти, древний знак царского достоинства.
@@ -157,7 +158,8 @@
       was a great devotee.
   hagiography: ["ЧБ Ади 2.227", "ЧБ Мадхья 9.45", "ЧБ Мадхья 22.19", "ЧБ Мадхья 9.122", "ЧБ Мадхья 20.16",
                 "ЧБ Антья 9.49", "ЧБ Антья 8.104", "ЧБ Антья 8.110", "ЧБ Мадхья 7.62"]
-  sources: ["HJ 1903, s.v. CHOWRY, p. 214–215 (чамара — хвост тибетского яка на украшенной рукояти, знак царской власти)"]
+  sources: ["HJ 1903, s.v. CHOWRY, p. 214–215 (чамара — хвост тибетского яка на украшенной рукояти, знак царской власти)",
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 181, 215"]
   images: []
   game: {model: "чамара: белый пучок хвоста яка ~45 см на рукояти 25 см (дерево/серебро); зонт-чхатра с бахромой;
          веер из пальмового листа", where: ["mishra-house/thakur-ghar", "navadvipa/shrivasa-house"]}
@@ -283,7 +285,8 @@
       mc-raghava-jhali). Эпоха: Барбоза (ок. 1516) — «все индийцы ходят в паломничество к этой реке купаться»; Фитч
       (1586) — индусы носят воду Ганги издалека, даже имея рядом хорошую, а если её мало — хоть окропляются; Линсхотен
       (1596) — омывшемуся прощены все грехи; «Айн-и Акбари» — Ганга течёт с волос Махадевы, Трибени весьма почитаема,
-      воду уносят в дар в далёкие места, она долго не портится.
+      воду уносят в дар в далёкие места, она долго не портится. Пиреш (1512–15): бенгальцы говорят, что Ганг течёт с
+      неба (с. 91).
     en: >-
       Ganga-puja after bathing with a garland and sandal — CB Adi 8.127–156; jars of Ganga water in the house — CB Adi
       8.132; worship of the Ganga after a birth — CB Adi 4.19; prayers and bows to the Ganga — CB Antya 1.108–116,
@@ -292,7 +295,7 @@
       (1586) — Hindus carry Ganga water from afar though good water is at hand, and if there is little they at least
       sprinkle themselves; Linschoten (1596) — whoever bathes is forgiven all sins; Ain-i Akbari — the Ganga flows
       from Mahadeva's locks, Tribeni is highly revered, the water is carried as a gift to distant places and keeps
-      long.
+      long. Pires (1512–15): the Bengalis say the Ganges comes from heaven (p. 91).
   text:
     ru: >-
       Для вайшнава Ганга — не просто река: она течёт от стоп Вишну, и потому её вода очищает и пробуждает
@@ -312,7 +315,8 @@
   sources: ["Barbosa (ок. 1516), пер. Stanley 1866, с. 178",
             "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 115",
             "Linschoten (1596), Hakluyt Society 1885, т. I, с. 93",
-            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 120–121"]
+            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 120–121",
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 91"]
   images: []
   game: {model: "гирлянда, плывущая по воде; глиняный кувшин с водой Ганги в доме", where: ["ganga-ghat"]}
 

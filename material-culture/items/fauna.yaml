@@ -82,14 +82,18 @@
       предлагает царской казне более десятка лошадей в уплату долга, царевич занижает цену — ЧЧ Антья 9.21–52; дикие
       слоны Джхарикханды — ЧЧ Мадхья 17.30–33. Конница и боевые слоны султана Гауды и Гаджапати — общеисторически.
       Эпоха: Фэй Синь (1436) — послов в Сонаргаоне встречали со слонами и конями, перед залом султана — сотни воинов
-      на слонах; «Айн-и Акбари» — 1170 слонов в войске субы, ездят на слонах, верхом — редко.
+      на слонах; «Айн-и Акбари» — 1170 слонов в войске субы, ездят на слонах, верхом — редко. Пиреш (1512–15, по
+      слухам): у султана Бенгалии до 100 000 всадников; у царя Ориссы и у Трипуры — множество слонов; Аракан и Кух
+      богаты конями (с. 89).
     en: >-
       "Royal dress, elephants, horses…" at Kurukshetra (Radha on Krishna) — CC Madhya 1.79 (an image); Gopinatha
       Pattanayaka offers the royal treasury over ten horses against his debt, and the prince undervalues them — CC
       Antya 9.21–52; wild elephants of Jharikhanda — CC Madhya 17.30–33. The cavalry and war elephants of the Gauda
       sultan and the Gajapati — general history. Period: Fei Xin (1436) — envoys met at Sonargaon with elephants and
       horses, hundreds of soldiers on elephants before the sultan's hall; Ain-i Akbari — 1,170 elephants in the
-      provincial army; people ride elephants, horseback is rare.
+      provincial army; people ride elephants, horseback is rare. Pires (1512–15, hearsay): the sultan of Bengal has up
+      to 100,000 horsemen; the kings of Orissa and Tripura have great numbers of elephants; Arakan and Kuch are rich
+      in horses (p. 89).
   text:
     ru: >-
       Простые бенгальцы ходили пешком, плыли на лодках или ехали в повозке на быках; кони и слоны были роскошью
@@ -105,7 +109,8 @@
       nearly paid with his life, until Mahaprabhu's mercy saved him.
   hagiography: ["ЧЧ Антья 9.21–52", "ЧЧ Мадхья 1.79", "ЧЧ Мадхья 17.30–33"]
   sources: ["Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 441–442",
-            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122, 129"]
+            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122, 129",
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 89"]
   images: []
   game: {model: "боевой слон с попоной и паланкином-хаудой; конь с седлом и кистями", where: ["puri/palace", "gauda/court"]}
   todo: "найти в ЧБ/ЧЧ слонов и коней Хуссейн-шаха (ЧЧ Мадхья 1, сцена в Рамакели)"

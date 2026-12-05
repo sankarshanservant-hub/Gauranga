@@ -82,15 +82,17 @@
   era_evidence: hagiography
   evidence_note:
     ru: >-
-      ЧЧ Антья 13.4–20 (Господь спит на сухой банановой коре; тюфяк и подушка Джагадананды из ткани, крашенной *гери*, с
-      ватой *шимула*; отказ; постель из разорванных ногтями сухих банановых листьев в двух старых накидках); ЧЧ Антья
-      13.15 («сплю лишь на полу»); ЧБ Мадхья 7.59 (кровать Пундарики под шёлком); Лочан Ади ч. 2.123 (шёлковое
-      покрывало и тюфячок). Постель бедняка — Taylor 1840, с. 334.
+      ЧЧ Антья 13.4–20 (Господь спит на сухой банановой коре; тюфяк и подушка Джагадананды из ткани, крашенной *гери*,
+      с ватой *шимула*; отказ; постель из разорванных ногтями сухих банановых листьев в двух старых накидках); ЧЧ
+      Антья 13.15 («сплю лишь на полу»); ЧБ Мадхья 7.59 (кровать Пундарики под шёлком); Лочан Ади ч. 2.123 (шёлковое
+      покрывало и тюфячок). Постель бедняка — Taylor 1840, с. 334. Эпоха: Пиреш (1512–15) — богатые бенгальские пологи
+      для кроватей с вырезной цветной работой (с. 92; см. mc-bed-canopies).
     en: >-
-      CC Antya 13.4–20 (the Lord sleeps on dry banana bark; Jagadananda's mattress and pillow of cloth dyed with *geri*
-      and stuffed with *simul* floss; refused; a bed of dry banana leaves torn fine with the fingernails inside two old
-      outer cloths); CC Antya 13.15 ("I sleep only on the floor"); CB Madhya 7.59 (Pundarika's bed under silk); Lochana
-      Adi pt. 2.123 (a silk coverlet and small mattress). A poor man's bedding — Taylor 1840, p. 334.
+      CC Antya 13.4–20 (the Lord sleeps on dry banana bark; Jagadananda's mattress and pillow of cloth dyed with
+      *geri* and stuffed with *simul* floss; refused; a bed of dry banana leaves torn fine with the fingernails inside
+      two old outer cloths); CC Antya 13.15 ("I sleep only on the floor"); CB Madhya 7.59 (Pundarika's bed under
+      silk); Lochana Adi pt. 2.123 (a silk coverlet and small mattress). A poor man's bedding — Taylor 1840, p. 334.
+      Period: Pires (1512–15) — rich Bengal bed-canopies with coloured cut-cloth work (p. 92; see mc-bed-canopies).
   text:
     ru: >-
       Богатые спали на деревянной кровати с тюфяком и подушками под шёлковым покрывалом, а большинство — на полу, на
@@ -105,7 +107,8 @@
       you will bring Me a bed?" Then Svarupa Damodara tore dry banana leaves with his nails into fine fibres and stuffed
       two of the Lord's old outer cloths with them — this bed He accepted, though with difficulty.
   hagiography: ["ЧЧ Антья 13.4–20", "ЧБ Мадхья 7.59", "Лочан, Ади-кханда, ч. 2, ст. 123"]
-  sources: ["Taylor 1840, с. 334"]
+  sources: ["Taylor 1840, с. 334",
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 92"]
   images: []
   game: {model: "на полу Гамбхиры — подстилка из двух старых охряных накидок, набитых сухими банановыми волокнами (≈0,8×1,9 м), подушка того же; рядом пласты сухой банановой коры",
          where: ["puri/gambhira"]}

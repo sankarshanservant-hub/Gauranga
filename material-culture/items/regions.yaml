@@ -16,7 +16,8 @@
       Мадхья 16.152. Маршрут — mc-road-to-puri; Сакши-Гопала — mc-sakshi-gopala, Ремуна — mc-gopinatha-remuna. Эпоха:
       «Айн-и Акбари» — Орисса: 5 саркаров, 129 каменных крепостей, хижины из тростника, храмы каменные и очень
       высокие, Катак — каменная крепость между Маханади и Катджури (см. mc-cuttack-palace); Федеричи (1569) — столица
-      Катак в 6 днях пути от моря.
+      Катак в 6 днях пути от моря. Пиреш (1512–15, по слухам): «Орисса» — порт города Ориссы близ моря (ред.
+      отождествляет город с Катаком) (с. 91).
     en: >-
       Yajapur — 'the city of brahmins' on the Vaitarani river, 'every building is a temple'; the temple of Adi-Varaha
       — CB Antya 2.280–300, CC Madhya 5.3–4; Cuttack — Prataparudra's capital on the Mahanadi, Sakshi-Gopala (CB Antya
@@ -26,7 +27,8 @@
       house stocked with provisions — CC Madhya 16.152. The route — mc-road-to-puri; Sakshi-Gopala — mc-sakshi-gopala,
       Remuna — mc-gopinatha-remuna. Period: Ain-i Akbari — Orissa: 5 sarkars, 129 stone forts, reed huts and very tall
       stone temples; Cuttack — a stone fort between the Mahanadi and Katjuri (see mc-cuttack-palace); Federici (1569)
-      — the capital Cuttack six days from the sea.
+      — the capital Cuttack six days from the sea. Pires (1512–15, hearsay): 'Orissa' is the port of the city of
+      Orissa, near the sea (the editor identifies the city with Cuttack) (p. 91).
   text:
     ru: >-
       Перейдя границу, бенгальский паломник попадает в страну храмов. В Яджапуре на реке Вайтарани, «городе брахманов»,
@@ -46,7 +48,8 @@
   hagiography: ["ЧБ Антья 2.280–311", "ЧЧ Мадхья 5.3–5", "ЧЧ Мадхья 5.123–133", "ЧЧ Мадхья 16.35", "ЧЧ Мадхья 16.99–100",
                 "ЧЧ Мадхья 16.152"]
   sources: ["Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 126–127",
-            "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409"]
+            "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409",
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 91"]
   images: []
   game: {model: "каменные храмы-дэула с изогнутой башней (латерит, песчаник); озеро со ступенями; ряды лампад",
          where: ["travel/orissa"], notes: "архитектура — по сохранившимся храмам Бхуванешвара (Лингарадж XI в.)"}

@@ -101,13 +101,15 @@
       горшки для подношения — ЧЧ Мадхья 3.53; горшок на очаге — ЧЧ Антья 13.55. Образ горшка, почерневшего от очага, —
       уже у Криттибаса (XV в.). Эпоха: Линсхотен (1596) — у бенгальцев обычай «никогда не варить пищу дважды в одном
       горшке, а каждый раз брать новый» (речь о глиняной посуде); Мукундарам (ок. 1590) — бедняк ест из земляной
-      миски-*патхры* и нового глиняного *кхабры*.
+      миски-*патхры* и нового глиняного *кхабры*. Эпоха: Пиреш (1512–15) — Бенгалия вывозит много дешёвых благоухающих
+      сосудов из тёмной глины, ценимых в Малакке (с. 92; см. mc-scented-clay-vessels).
     en: >-
       Pots (bhanda) of milk and curd — CB Adi 4.34, 4.101; 'pots and jars' — CC Adi 14.43; new earthen pots for an
       offering — CC Madhya 3.53; a pot on the hearth — CC Antya 13.55. The image of a pot blackened by the hearth
       already occurs in Krittibasa (15th c.). Period: Linschoten (1596) — the Bengalis' custom 'never to cook their
       food twice in one pot, but each time a new one' (of earthenware); Mukundaram (c. 1590) — a poor man eats from an
-      earthen *pathra* bowl and a new clay *khabra*.
+      earthen *pathra* bowl and a new clay *khabra*. Period: Pires (1512–15) — Bengal exports many cheap, strongly
+      scented vessels of dark clay, prized in Malacca (p. 92; see mc-scented-clay-vessels).
   text:
     ru: >-
       Рис, дал и овощи варили в круглодонных горшках из обожжённой глины; гончары делали их на круге и обжигали
@@ -125,7 +127,8 @@
             "Mukharji 1888, с. 56 (расписные горшки sakher hanri)",
             "Day 1874, с. 28–29 (кладовая с ханди, полными припасов)",
             "Linschoten (1596), Hakluyt Society 1885, т. I, с. 94",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36"]
+            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36",
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 92"]
   images: [{file: "material-culture/img/devis-1797-bengal-potter-and-wares.jpg", license: "PD (Public Domain Mark 1.0)", author: "Arthur William Devis (1762–1822), гравёр John Wright", url: "https://wellcomecollection.org/works/ck4y7dp4", note: "ок. 1797 (по рисункам, сделанным в Бенгалии в 1790-е).; Wellcome Collection — 580109i (b15801093; image V0046114)."}]
   game: {model: "ханди Ø 20–35 см, круглое дно, отогнутый венчик, красно-коричневые, закопчённые снизу; стоят на кольцах из соломы",
          where: ["mishra-house/kitchen"], codex: hs_handi}

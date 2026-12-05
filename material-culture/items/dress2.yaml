@@ -13,14 +13,17 @@
       (пер. Stanley 1866, с. 179). Сорта, сроки сбора и очистка — Taylor 1840 (Дакка, XIX в.; приёмы описаны как
       исконные). Вата шимула для набивки — ЧЧ Антья 13.7. Вартема (ок. 1505): хлопка «больше, чем в любой стране
       мира»; Барбоза (ок. 1516): много хлопка; Федеричи (1569): хлопковые ткани разных сортов — главный груз кораблей
-      Ориссы и Сатгаона; Фитч (1586): «лучшая и тончайшая хлопковая ткань во всей Индии» — Сонаргаон.
+      Ориссы и Сатгаона; Фитч (1586): «лучшая и тончайшая хлопковая ткань во всей Индии» — Сонаргаон. Пиреш (1512–15,
+      по слухам): в подвластной Трипуре «бесконечно много хлопка»; богатые ткани Бенгалии делаются и в подвластных
+      горных царствах (с. 89–90).
     en: >-
       Period: Duarte Barbosa (c. 1514–1518) — "much cotton in the country", fine cloths coloured for local use and
       white for export (tr. Stanley 1866, p. 179). Varieties, harvest seasons and cleaning — Taylor 1840 (Dacca, 19th
       c.; described as age-old practice). Simul floss for stuffing — CC Antya 13.7. Varthema (c. 1505): more cotton
       'than any country in the world'; Barbosa (c. 1516): much cotton; Federici (1569): cotton cloths of many sorts
       are the main cargo of Orissa and Satgaon; Fitch (1586): 'the best and finest cloth of cotton in all India' —
-      Sonargaon.
+      Sonargaon. Pires (1512–15, hearsay): tributary Tripura has 'an infinite amount of cotton'; Bengal's rich cloths
+      are also made in the subject hill kingdoms (pp. 89–90).
   text:
     ru: >-
       Почти вся одежда Бенгалии — хлопковая. Местный хлопок (*деши*) рос на сухих полях; собирали его дважды в год,
@@ -40,7 +43,8 @@
             "Varthema (ок. 1505), пер. Jones–Badger 1863, с. 212",
             "Barbosa (ок. 1516), пер. Stanley 1866, с. 179",
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409–411",
-            "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 119–120"]
+            "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 119–120",
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 89–90"]
   images: []
   game: {model: "куст хлопчатника с раскрытыми коробочками; корзина хлопка; доска с валиком; бамбуковый лук для взбивания (≈1 м)",
          where: ["mishra-house/backyard", "navadvipa/market"]}
@@ -119,7 +123,10 @@
       5 × 30, тюрбанная ткань 5 дюймов × 40 футов, ворсистая *ма-хэй-ма-ло* 4 × 20 (фут ≈ 31–32 см); Фэй Синь (1436) —
       тонкий муслин и вуаль *са-ха-ла* на вывоз; Вартема (ок. 1505) — 50 кораблей в год с тканями, ткут мужчины;
       Линсхотен (1596) — *sarampuras, cassas* и др.; «Айн-и Акбари» — ткань *гангаджал* («вода Ганги») и муслин
-      Сонаргаона.
+      Сонаргаона. Пиреш (видел в Малакке, 1512–15): бенгальские тонкие белые ткани — семь сортов *синабафо*
+      (шана-бафт), три сорта *чаутар* (большие полотнища, белые и цветные), *беатильи*, *бейрамы* (тонкие цветные) —
+      всего до двадцати сортов; бенгальская ткань — «товар по всему Востоку», от Бирмы до Явы и Молукк (с. 92,
+      111–114, 179–181, 207).
     en: >-
       Period: Barbosa (c. 1515) — the finest Bengal cloths, *saravetis*, used for women's head-coverings and shipped
       abroad; prices in Malabar (Stanley 1866, p. 179). The names *abrawan*, *shabnam* and the price under Jahangir —
@@ -128,7 +135,10 @@
       gauze 5 × 30, turban cloth 5 inches × 40 feet, napped *ma-hei-ma-lo* 4 × 20 (foot ≈ 31–32 cm); Fei Xin (1436) —
       fine muslin and *sa-ha-la* veiling for export; Varthema (c. 1505) — 50 ships a year laden with cloth, woven by
       men; Linschoten (1596) — *sarampuras, cassas* etc.; the Ain-i Akbari — the *gangajal* ('Ganga water') cloth and
-      Sonargaon muslin.
+      Sonargaon muslin. Pires (seen in Malacca, 1512–15): Bengal's fine white cloths — seven kinds of *sinabafo*
+      (shana-baft), three kinds of *chautar* (large sheets, white or coloured), *beatilhas*, *beirames* (fine coloured
+      cotton) — up to twenty kinds; Bengal cloth is 'merchandise all over the East', from Burma to Java and the
+      Moluccas (pp. 92, 111–114, 179–181, 207).
   text:
     ru: >-
       Бенгалия славилась муслином — тканью такой тонкой, что её называли «текучей водой» и «ночной росой»: мокрую её
@@ -151,7 +161,8 @@
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443–444",
             "Varthema (ок. 1505), пер. Jones–Badger 1863, с. 212, 214",
             "Linschoten (1596), Hakluyt Society 1885, т. I, с. 95",
-            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 123"]
+            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 123",
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 92, 111–114, 179–181, 207"]
   images: []
   game: {model: "полупрозрачное белое полотно, сквозь которое видна ладонь; в лавке — свёрнутые отрезы 20 локтей",
          where: ["navadvipa/market"]}

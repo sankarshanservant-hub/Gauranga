@@ -394,6 +394,8 @@
       рынка» — там же). Ман пришёл через арабскую торговлю — HJ, s.v. MAUND. Числа для XVI в. — реконструкция. Эпоха:
       драгметаллы взвешивали в дхана/рати/маша (4 дханы = 1 рати, 8 рати = 1 маша); меры зерна по смрити — 8 горстей =
       кунчи, 8 кунчи = пушкала, 4 пушкалы = адхака, 4 адхаки = дрона; у Мукундарама — сер и адха — Тарафдар 1965.
+      Эпоха: Пиреш (1512–15) — бенгальские весы *дата*: деревянное коромысло без чашек, товар подвязывают к концам (с.
+      95).
     en: >-
       Hagiographies: Raghunatha gives 'a hundred gold coins and two tolas of gold' for service (CC Antya 6.153). The
       rati is the seed of *Abrus precatorius* (red with a black spot), an ancient goldsmith's weight; the chain from
@@ -403,6 +405,8 @@
       Arab trade — HJ, s.v. MAUND. Figures for the 16th c. are a reconstruction. Period: precious metals were weighed
       in dhana/rati/masha (4 dhanas = 1 rati, 8 ratis = 1 masha); grain measures in the smriti — 8 handfuls = kunchi,
       8 kunchi = pushkala, 4 pushkala = adhaka, 4 adhaka = drona; in Mukundaram — ser and adha — Tarafdar 1965.
+      Period: Pires (1512–15) — the Bengal balance *data*: a wooden beam without pans, the goods tied to its ends (p.
+      95).
   text:
     ru: >-
       Золото и лекарства взвешивают на крошечных весах-коромыслах, а гирьками служат семена: алое с чёрным глазком
@@ -421,7 +425,8 @@
   hagiography: ["ЧЧ Антья 6.153"]
   sources: ["Hobson-Jobson, 1903, s.v. RUTTEE, SEER, MAUND",
             "J. Prinsep, Essays on Indian Antiquities… Useful Tables, 1858, vol. II, p. 96–97",
-            "Tarafdar, Husain Shahi Bengal (1965), с. 133, 152–156"]
+            "Tarafdar, Husain Shahi Bengal (1965), с. 133, 152–156",
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 95"]
   images: []
   game: {model: "ювелирные весы-коромысло (бронза, чашки ⌀ 4 см) и горсть семян рати; базарные весы с чашами из
          бамбуковых корзин", where: ["navadvipa/market"], notes: "алое семя Abrus — заметная игровая мелочь"}
@@ -753,7 +758,9 @@
       независимой Ориссы ок. 1568 — Федеричи (1569). Исследования: по «Мадала-панджи», полководец Исмаил Гази в 1509
       г., в отсутствие Пратапарудры, дошёл до Пури и разрушил ряд храмов; царь гнал его до крепости Мандаран, но снял
       осаду из-за измены Говинды Видьядхары (Sarkar HB II 1948; Banerji 1930); граница стояла у Чхатрабхоги (ныне у
-      Даймонд-Харбора) под началом Рамачандры Кхана, около 1513–14 г. её закрыли (Sarkar HB II, прим.).
+      Даймонд-Харбора) под началом Рамачандры Кхана, около 1513–14 г. её закрыли (Sarkar HB II, прим.). Пиреш
+      (1512–15, по слухам): во внутренних областях Бенгалии постоянная война, города там — укреплённые гарнизоны;
+      султан воюет с индусскими соседями; Ориссу он ⚠ ошибочно числит данницей Бенгалии (с. 89, 91).
     en: >-
       'The two kingdoms are on the brink of war' — CB Antya 2.11–13; Ramachandra Khan: 'the king's men have planted
       sharp spikes on the roads; a stranger is accused of spying and executed', a secret night crossing — CB Antya
@@ -769,7 +776,9 @@
       1509, while Prataparudra was away, reached Puri and destroyed several temples; the king drove him back to the
       fort of Mandaran but raised the siege through Govinda Vidyadhara's treachery (Sarkar HB II 1948; Banerji 1930);
       the frontier lay at Chhatrabhoga (near present Diamond Harbour) under Ramachandra Khan, and was closed around
-      1513–14 (Sarkar HB II, note).
+      1513–14 (Sarkar HB II, note). Pires (1512–15, hearsay): there is constant war in Bengal's interior, whose towns
+      are fortified garrisons; the sultan fights his Hindu neighbours; he ⚠ wrongly counts Orissa as Bengal's
+      tributary (pp. 89, 91).
   text:
     ru: >-
       Все годы жизни Господа в Пури между мусульманской Гаудой и индусской Ориссой шла то война, то настороженный мир.
@@ -793,7 +802,8 @@
             "Stirling, Account of Orissa, Asiatic Researches XV (1825), с. 122–123",
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 410",
             "Sarkar (ed.), History of Bengal II (1948), гл. VII (Habibullah), с. 147–148, 151 прим.",
-            "Banerji, History of Orissa (1930), т. I, с. 327–328"]
+            "Banerji, History of Orissa (1930), т. I, с. 327–328",
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 89, 91"]
   images: []
   game: {model: "застава: бамбуковый частокол, навес, заострённые колья у дороги; украшенное судно с каютой",
          where: ["travel/orissa-border"], notes: "сюжетный уровень «переход границы» ночью"}
