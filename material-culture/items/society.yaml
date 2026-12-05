@@ -569,7 +569,7 @@
   sources: ["Sen 1911, с. 337, 353–357 (Мукундарам, «Чанди-мангал»: меняла Мурари, ростовщики)",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 61–62, 73",
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 167, 230",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 45–46, 3; перевод — primary/chandimangal/02-market.md",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 3, 45–46; перевод — primary/chandimangal/02-market.md",
             "Raghunandana, Āhnika-tattva, in Smṛititattva, Calcutta 1895, vol. I, c. pp. 349–350 (законный процент 1/80 в месяц или 2 %) — ОД; см. mc-st-interest"]
   see: [mc-cm-gold-to-moneychanger, mc-cowrie-money]
   images: []
@@ -622,15 +622,13 @@
       went by boat from market to market: visiting Europeans marvelled that in Bengal there was 'every day in one place
       or other a great market'.
   hagiography: ["ЧЧ Мадхья 4.125–132", "ЧЧ Антья 6.91–92", "ЧЧ Антья 11.75–76"]
-  sources: ["Sen 1911, с. 409–410 (кварталы Навадвипы)",
-            "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 114–115",
+  sources: ["Sen 1911, с. 409–410 (кварталы Навадвипы)", "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 114–115",
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 411",
             "Ибн Баттута (1346), в: Yule–Cordier, Cathay and the Way Thither IV (1916), с. 90–91",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 35–36",
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 440–441",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 87, 106, 141",
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 135, 207, 223, 228",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31, 56, 98; перевод — primary/chandimangal/02-market.md",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31, 56, 98; перевод — primary/chandimangal/02-market.md, primary/chandimangal/04-city.md",
             "«Шунья-пурана», изд. Н. Васу 1907, с. 38–40, 123 — ряды разносчиков-бесати, «рынок Дхармы» на крош дороги; перевод — primary/shunya-purana/02-dharma-rites.md; см. mc-sp-dharma-fair"]
   see: [mc-cm-durbala-shopping, mc-cowrie-money, mc-phullara-market, mc-prices, mc-sp-dharma-fair]
   images: [{file: "material-culture/img/solvyns-1799-market-scene-calcutta.jpg", license: "PD (Public Domain Mark 1.0)",

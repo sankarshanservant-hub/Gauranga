@@ -181,7 +181,7 @@
       with an iron stylus on palm leaves, the stylus held in the fist, and pen and ink were hardly used.
   hagiography: []
   sources: ["Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 440",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 53–54",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 53–54; перевод — primary/chandimangal/04-city.md",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 126",
             "Tarafdar, Husain Shahi Bengal (1965), с. 150",
             "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 199–200",
@@ -463,24 +463,23 @@
   era_evidence: epoch
   evidence_note:
     ru: >-
-      Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 35–36: жена охотника Пхуллара каждый день несёт добычу на
+      Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 31: жена охотника Пхуллара каждый день несёт добычу на
       рынок (*хат*) — на голове и на бедре; продав, берёт каури и покупает рис, дал, бади, масло, соль, зелень,
-      баклажан, редьку, стебель банана (*тхор*), зелёные бананы; цены охотничьего товара — хвосты яков (*чамар*) по 4
-      пана; пара буйволиных рогов — пан (берут трубачи-*шингадар*); тигровые шкуры берут санньяси; тигровые когти дети
-      покупают за горсть рисовой сечки (*кхуд*); рог носорога (*кхадга*) — пан, его берут брахманы для *тарпаны*.
-      Перевод выписки — исполнителя primary. Счёт каури — mc-cowrie-money. По печатной нумерации изд. 1868 г. (перевод
-      — material-culture/primary/chandimangal/): рынок Пхуллары — с. 31, она же берёт в долг — с. 38 (прежние ссылки
-      «с. 35–36», «140–141», «149–150» — по иной нумерации, см. README перевода).
+      баклажан, редьку, стебель банана (*тхор*), зелёные бананы; цены охотничьего товара — хвосты яков (*чамар*) по
+      4 пана; пара буйволиных рогов — пан (берут трубачи-*шингадар*); тигровые шкуры берут санньяси; тигровые когти
+      дети покупают за горсть рисовой сечки (*кхуд*); рог носорога (*кхадга*) — пан, его берут брахманы для
+      *тарпаны*. Перевод выписки — исполнителя primary. Счёт каури — mc-cowrie-money. По печатной нумерации изд.
+      1868 г. (перевод — material-culture/primary/chandimangal/): рынок Пхуллары — с. 31, она же берёт в долг — с.
+      38.
     en: >-
-      Mukundaram, Chandi-mangala (c. 1590), ed. 1868, pp. 35–36: the hunter's wife Phullara carries the catch to
-      market (*hat*) every day — on her head and on her hip; having sold it she takes cowries and buys rice, dal,
-      badi, oil, salt, greens, aubergine, radish, banana stem (*thor*), green bananas; prices of the hunter's wares —
-      yak tails (*chamar*) at 4 pan; a pair of buffalo horns for a pan (bought by horn-blowers, *shingadar*); tiger
+      Mukundaram, Chandi-mangala (c. 1590), ed. 1868, p. 31: the hunter's wife Phullara carries the catch to market
+      (*hat*) every day — on her head and on her hip; having sold it she takes cowries and buys rice, dal, badi,
+      oil, salt, greens, aubergine, radish, banana stem (*thor*), green bananas; prices of the hunter's wares — yak
+      tails (*chamar*) at 4 pan; a pair of buffalo horns for a pan (bought by horn-blowers, *shingadar*); tiger
       skins are bought by sannyasis; tiger claws children buy for a handful of broken rice (*khud*); rhinoceros horn
-      (*khadga*) for a pan, bought by brahmins for *tarpana*. Translation of the extract by the primary worker. Cowrie
-      reckoning — mc-cowrie-money. By the printed page numbers of the 1868 ed. (translation in
-      material-culture/primary/chandimangal/): Phullara's market is p. 31, her borrowing p. 38 (earlier references
-      'pp. 35–36', '140–141', '149–150' follow a different numbering; see the translation README).
+      (*khadga*) for a pan, bought by brahmins for *tarpana*. Translation of the extract by the primary worker.
+      Cowrie reckoning — mc-cowrie-money. By the printed page numbers of the 1868 ed. (translation in
+      material-culture/primary/chandimangal/): Phullara's market is p. 31, her borrowing p. 38.
   text:
     ru: >-
       Поэт Мукундарам, писавший через полвека после Господа, показал бенгальский рынок глазами бедной жены охотника.
@@ -498,8 +497,7 @@
       bartered tiger claws for a handful of broken rice, and brahmins bought rhinoceros horn for the rite of libation to
       the ancestors.
   hagiography: []
-  sources: ["Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 35–36",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31; перевод — primary/chandimangal/02-market.md"]
+  sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31; перевод — primary/chandimangal/02-market.md"]
   see: [mc-cm-durbala-shopping, mc-hat-market, mc-hl-yak-tail-for-four-panas]
   images: []
   game: {model: "рыночный ряд: циновка с хвостами яков, рогами, тигровой шкурой и когтями; корзины с овощами; горсть каури",
@@ -511,28 +509,27 @@
   era_evidence: epoch
   evidence_note:
     ru: >-
-      Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141: Кхуллана готовит мужу Дханапати — баклажан, тыква,
-      таро с банановым соцветием, загущённые пастой бесана; обжаривание в гхи с асафетидой и тмином — «шукто
-      отменное»; *пхул-бари* в гхи; листья джута в горчичном масле; молоко с тыквой-лау и сахаром «на огне два данда»
-      с анисом; суп из мунга на соке тростника; суп из маша; рыбы (кои с молотым перцем *марич* — чёрным! — и соком
-      имбиря, читал, рохú в соусе, шол, угорь с тамариндом), вада из креветок; *кшира*, *калā-бада*, *кшира-пули*,
-      рисовые лепёшки; «пятьдесят видов». Подача (с. 141): рис на золотом блюде, первым — шукто, затем гханта и
-      зелень; перед едой Дханапати пьёт воду омовения шалаграмы; родичи едят вместе, хозяин — последним. Дас Гупта
-      (1935, с. 57): Кхуллана, как и Санака у Бамшидаса, готовит по сотне блюд. По печатной нумерации изд. 1868 г.
-      (перевод — material-culture/primary/chandimangal/): стряпня и трапеза Кхулланы — с. 100–101; садх — с. 131
-      (прежние ссылки «с. 35–36», «140–141», «149–150» — по иной нумерации, см. README перевода).
+      Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 100–101: Кхуллана готовит мужу Дханапати — баклажан,
+      тыква, таро с банановым соцветием, загущённые пастой бесана; обжаривание в гхи с асафетидой и тмином — «шукто
+      отменное»; *пхул-бари* в гхи; листья джута в горчичном масле; молоко с тыквой-лау и сахаром «на огне два
+      данда» с анисом; суп из мунга на соке тростника; суп из маша; рыбы (кои с молотым перцем *марич* — чёрным! — и
+      соком имбиря, читал, рохú в соусе, шол, угорь с тамариндом), вада из креветок; *кшира*, *калā-бада*,
+      *кшира-пули*, рисовые лепёшки; «пятьдесят видов». Подача (с. 141): рис на золотом блюде, первым — шукто, затем
+      гханта и зелень; перед едой Дханапати пьёт воду омовения шалаграмы; родичи едят вместе, хозяин — последним.
+      Дас Гупта (1935, с. 57): Кхуллана, как и Санака у Бамшидаса, готовит по сотне блюд. По печатной нумерации изд.
+      1868 г. (перевод — material-culture/primary/chandimangal/): стряпня и трапеза Кхулланы — с. 100–101; садх — с.
+      131.
     en: >-
-      Mukundaram, Chandi-mangala (c. 1590), ed. 1868, pp. 140–141: Khullana cooks for her husband Dhanapati —
+      Mukundaram, Chandi-mangala (c. 1590), ed. 1868, pp. 100–101: Khullana cooks for her husband Dhanapati —
       aubergine, gourd, taro with banana flower thickened with gram-flour paste; frying in ghee with asafoetida and
       cumin — 'a superb shukto'; *phul-bari* in ghee; jute leaves in mustard oil; milk with lau gourd and sugar 'on
-      the fire two dandas' with anise; mung soup on sugarcane juice; mash soup; fish (koi with ground *marich* — black
-      pepper! — and ginger juice, chital, rohu in gravy, shol, eel with tamarind), prawn vadas; *kshira*, *kala-bada*,
-      *kshira-puli*, rice cakes; 'fifty kinds'. Serving (p. 141): rice on a gold platter, shukto first, then ghanta
-      and greens; before eating Dhanapati sips the bathing water of the shalagrama; kin eat together, the master last.
-      Das Gupta (1935, p. 57): Khullana, like Sanaka in Bamshidas, cooks a hundred dishes. By the printed page numbers
-      of the 1868 ed. (translation in material-culture/primary/chandimangal/): Khullana's cooking and feast are pp.
-      100–101; the sadh p. 131 (earlier references 'pp. 35–36', '140–141', '149–150' follow a different numbering; see
-      the translation README).
+      the fire two dandas' with anise; mung soup on sugarcane juice; mash soup; fish (koi with ground *marich* —
+      black pepper! — and ginger juice, chital, rohu in gravy, shol, eel with tamarind), prawn vadas; *kshira*,
+      *kala-bada*, *kshira-puli*, rice cakes; 'fifty kinds'. Serving (p. 141): rice on a gold platter, shukto first,
+      then ghanta and greens; before eating Dhanapati sips the bathing water of the shalagrama; kin eat together,
+      the master last. Das Gupta (1935, p. 57): Khullana, like Sanaka in Bamshidas, cooks a hundred dishes. By the
+      printed page numbers of the 1868 ed. (translation in material-culture/primary/chandimangal/): Khullana's
+      cooking and feast are pp. 100–101; the sadh p. 131.
   text:
     ru: >-
       Как готовили в богатом бенгальском доме, показал Мукундарам: героиня его поэмы Кхуллана кормит мужа-купца
@@ -550,8 +547,7 @@
       Vaishnava home the same vegetable dishes were offered to the Lord without fish — the lists in the hagiographies
       are strikingly alike.
   hagiography: ["ЧЧ Мадхья 3.43–50", "ЧЧ Мадхья 15.54–55"]
-  sources: ["Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141",
-            "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 57",
+  sources: ["Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 57",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 20–21, s.v. Bengali food",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
   see: [mc-hl-fifty-dishes]
@@ -565,22 +561,20 @@
   era_evidence: epoch
   evidence_note:
     ru: >-
-      Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36: охотник Калакету сидит на оленьей шкуре; воду Пхуллара
-      наливает в скорлупу кокоса; ест из земляной миски-*патхры* и нового глиняного *кхабры*; пьёт *амани* — 7 горшков
-      разом; 4 горшка каши из рисовой сечки (*кхудер джау*); суп с тыквой-лау; печёные клубни (*алу*, *ол*) корзинами
-      (⚠ *алу* — местные ямсы, не картофель); водяной шпинат *калми*, кислое из амры; рис «три кади горшков»
-      (гипербола), затем полоскание рта. Еда бедных по «Чанди-мангалу» — Raychaudhuri 1953, с. 223–224. По печатной
-      нумерации изд. 1868 г. (перевод — material-culture/primary/chandimangal/): ужин Калакету — с. 31 (прежние ссылки
-      «с. 35–36», «140–141», «149–150» — по иной нумерации, см. README перевода).
+      Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 31: охотник Калакету сидит на оленьей шкуре; воду
+      Пхуллара наливает в скорлупу кокоса; ест из земляной миски-*патхры* и нового глиняного *кхабры*; пьёт *амани*
+      — 7 горшков разом; 4 горшка каши из рисовой сечки (*кхудер джау*); суп с тыквой-лау; печёные клубни (*алу*,
+      *ол*) корзинами (⚠ *алу* — местные ямсы, не картофель); водяной шпинат *калми*, кислое из амры; рис «три кади
+      горшков» (гипербола), затем полоскание рта. Еда бедных по «Чанди-мангалу» — Raychaudhuri 1953, с. 223–224. По
+      печатной нумерации изд. 1868 г. (перевод — material-culture/primary/chandimangal/): ужин Калакету — с. 31.
     en: >-
-      Mukundaram, Chandi-mangala (c. 1590), ed. 1868, p. 36: the hunter Kalaketu sits on a deerskin; Phullara pours
-      his water into a coconut shell; he eats from an earthen *pathra* bowl and a new clay *khabra*; drinks *amani* —
-      7 pots at once; 4 pots of broken-rice gruel (*khuder jau*); soup with lau gourd; roasted tubers (*alu*, *ol*) by
-      the basket (⚠ *alu* here are local yams, not potato); water spinach *kalmi*, sour hog-plum; rice 'three kadi of
-      pots' (hyperbole), then rinsing of the mouth. The food of the poor in the Chandi-mangala — Raychaudhuri 1953,
-      pp. 223–224. By the printed page numbers of the 1868 ed. (translation in
-      material-culture/primary/chandimangal/): Kalaketu's supper is p. 31 (earlier references 'pp. 35–36', '140–141',
-      '149–150' follow a different numbering; see the translation README).
+      Mukundaram, Chandi-mangala (c. 1590), ed. 1868, p. 31: the hunter Kalaketu sits on a deerskin; Phullara pours
+      his water into a coconut shell; he eats from an earthen *pathra* bowl and a new clay *khabra*; drinks *amani*
+      — 7 pots at once; 4 pots of broken-rice gruel (*khuder jau*); soup with lau gourd; roasted tubers (*alu*,
+      *ol*) by the basket (⚠ *alu* here are local yams, not potato); water spinach *kalmi*, sour hog-plum; rice
+      'three kadi of pots' (hyperbole), then rinsing of the mouth. The food of the poor in the Chandi-mangala —
+      Raychaudhuri 1953, pp. 223–224. By the printed page numbers of the 1868 ed. (translation in
+      material-culture/primary/chandimangal/): Kalaketu's supper is p. 31.
   text:
     ru: >-
       У бедняка не было ни латунной посуды, ни слуг. Охотник Калакету в поэме Мукундарама ужинает, сидя на оленьей
@@ -595,10 +589,9 @@
       soup, roasted yams, water spinach and a sour dish of hog-plums — and the poet, laughing, exaggerates how many pots
       the strongman empties. After eating he rinses his mouth, as every Bengali does.
   hagiography: []
-  sources: ["Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36",
-            "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 223–224",
+  sources: ["Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 223–224",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 20–21, s.v. Bengali food",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31; перевод — primary/chandimangal/01-kitchen.md"]
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31; перевод — primary/chandimangal/01-kitchen.md, primary/chandimangal/02-market.md"]
   images: []
   game: {model: "оленья шкура на земляном полу; половинка кокосовой скорлупы с водой; земляная миска и новый глиняный горшочек; печёные ямсы",
          where: ["travel/village-hut"]}
@@ -609,19 +602,19 @@
   era_evidence: epoch
   evidence_note:
     ru: >-
-      Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 149–150 (путь купца через Пури): рядом с Джаганнатхой —
+      Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 148–149 (путь купца через Пури): рядом с Джаганнатхой —
       Вимала-деви, Субхадра и Балай, напротив — Гаруда; пруд Индрадьюмны, Рохини-кунда, Шветаганга; «рис продают на
       базаре», люди четырёх варн едят вместе, «прасад равен воде Ганги»; на базаре — *супа*, *кханда*, *аду-бада*,
       *джхол* из суджи, *кшира-кханда*, *пури*, *кшира-пули*, *падма-чини*, *папра*, *манда*, *кшира-ладу*,
       *кала-бада*, *кхаста*, имбирное *джхал*, *лабра*; играют «15 видов инструментов»; продают жасмин-маллику в
       листовых чашках и бусы из туласи. ⚠ *чхена-ладу*, *чхена-пана* в изд. 1868 — вероятно, поздняя вставка
-      (mc-chhana). В житиях — продажа прасада лавочниками у Львиных ворот (ЧЧ Антья 6.315, 10.146). Hein (The Cult of
-      Jagannath, 1978, p. 442; XX в.): махапрасад готовят и продают сами храмовые служители; часы рынка у храма
+      (mc-chhana). В житиях — продажа прасада лавочниками у Львиных ворот (ЧЧ Антья 6.315, 10.146). Hein (The Cult
+      of Jagannath, 1978, p. 442; XX в.): махапрасад готовят и продают сами храмовые служители; часы рынка у храма
       зависят от храмового распорядка. По печатной нумерации изд. 1868 г. (перевод —
       material-culture/primary/chandimangal/): Пури, продажа варёного прасада на базаре, еда без различия каст — с.
-      148–149 (прежние ссылки «с. 35–36», «140–141», «149–150» — по иной нумерации, см. README перевода).
+      148–149.
     en: >-
-      Mukundaram, Chandi-mangala (c. 1590), ed. 1868, pp. 149–150 (a merchant's journey through Puri): beside
+      Mukundaram, Chandi-mangala (c. 1590), ed. 1868, pp. 148–149 (a merchant's journey through Puri): beside
       Jagannatha — Vimala-devi, Subhadra and Balai, Garuda opposite; Indradyumna's tank, Rohini-kunda, Shvetaganga;
       'rice is sold in the bazaar', people of the four varnas eat together, 'prasada equals Ganga water'; in the
       bazaar — *supa*, *khanda*, *adu-bada*, *jhol* of semolina, *kshira-khanda*, *puri*, *kshira-puli*,
@@ -632,8 +625,7 @@
       mahaprasada is cooked and sold by the temple servants themselves; the market's hours by the temple follow the
       temple routine. By the printed page numbers of the 1868 ed. (translation in
       material-culture/primary/chandimangal/): Puri, cooked prasada sold in the bazaar, eating without caste
-      distinction — pp. 148–149 (earlier references 'pp. 35–36', '140–141', '149–150' follow a different numbering;
-      see the translation README).
+      distinction — pp. 148–149.
   text:
     ru: >-
       Поэт Мукундарам, проводя своего купца через Пури, описал рынок прасада: здесь прямо на базаре продают рис,
@@ -648,8 +640,7 @@
       lotuses, crisp wafers and vegetable labra. Here too fifteen kinds of instruments play, and fragrant jasmine is sold
       in leaf cups along with tulasi beads. So Puri lived in Bengali memory half a century after Mahaprabhu.
   hagiography: ["ЧЧ Антья 6.315", "ЧЧ Антья 10.146"]
-  sources: ["Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 149–150",
-            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Hein, p. 442 (XX в.)",
+  sources: ["Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Hein, p. 442 (XX в.)",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 148–149; перевод — primary/chandimangal/05-voyage.md"]
   see: [mc-hl-prasad-market, mc-mahaprasad]
   images: []

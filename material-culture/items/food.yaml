@@ -43,6 +43,13 @@
       sent the Lord in Puri even dried bitter leaves for shukta, fearing rich food would upset His stomach. Krishnadasa
       Kaviraja remarks that whoever scorns shukta should know it was sweeter to the Lord than panchamrita. On the leaf,
       shukta is the first cup on the right, and one starts the rice with it.
+  hagiography: ["ЧЧ Мадхья 3.46", "ЧЧ Мадхья 15.210", "ЧЧ Антья 10.15–20", "ЧЧ Антья 10.136"]
+  sources: ["Пак-пранали, с. 59–63 (сукта, сукта из уччхе, ним-джхол)",
+            "Амиш 1902, с. 21 (шуктани подают первой справа: «сначала горькое»)",
+            "Sen 1911, с. 247–248 (Рамешвара: «Sukta (the first curry)»)",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 235, s.v. shukto; p. 21, s.v. Bengali food",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 18–19, 100–101; перевод — primary/chandimangal/01-kitchen.md",
+            "Dimock & Stewart 1999, p. 371 (к ЧЧ Мадхья 3.46: сукхта — горькое блюдо из листьев джута-налиты), p. 896 (сукута — листья джута)"]
   recipe:
     ru: >-
       Реконструкция по Пак-пранали, с. 59–63 («сукта», «уччхер сукта»): овощи (сырой банан, баклажан, редька,
@@ -60,14 +67,6 @@
       greens (hinche, gime, palta, dried jute leaves) added at the boil; finally a pinch of gur, milk with cumin and
       black-pepper paste, the bari; tempered with ghee, bay leaf and five spices. ⚠ The book uses potato ("bilati alu",
       i.e. foreign) and chilli: replace with green banana/yam and black pepper; poppy paste is probably 19th-c., omit.
-  hagiography: ["ЧЧ Мадхья 3.46", "ЧЧ Мадхья 15.210", "ЧЧ Антья 10.15–20", "ЧЧ Антья 10.136"]
-  sources: ["Пак-пранали, с. 59–63 (сукта, сукта из уччхе, ним-джхол)",
-            "Амиш 1902, с. 21 (шуктани подают первой справа: «сначала горькое»)",
-            "Sen 1911, с. 247–248 (Рамешвара: «Sukta (the first curry)»)",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 140–141",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 235, s.v. shukto; p. 21, s.v. Bengali food",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md",
-            "Dimock & Stewart 1999, p. 371 (к ЧЧ Мадхья 3.46: сукхта — горькое блюдо из листьев джута-налиты), p. 896 (сукута — листья джута)"]
   images: []
   game: {model: "чашечка из банановой коры с желтоватым овощным рагу, листья нима сверху", where: ["mishra-house/kitchen"],
          notes: "первая чашка справа от горки риса"}
@@ -154,6 +153,14 @@
       blacken. Then the florets are boiled, mashed and stewed with spices and milk until thick — that is ghanta. When
       the Lord already lived in Puri, Shachi once cooked shak, mochar-ghanta and patol with neem for the household
       Shalagrama and wept: "Nimai loves these dishes so — who will eat them?" — and the Lord came and ate it all.
+  hagiography: ["ЧЧ Мадхья 3.48", "ЧЧ Мадхья 15.54–60", "ЧЧ Мадхья 15.211"]
+  sources: ["Амиш 1902, с. 329–330 (мочар гханта, мочар бара гханта)",
+            "Пак-пранали, с. 78 (мочар гханта: из мочи вынимают мелкие цветки)",
+            "Sen 1922, с. 120 (⚠ по «Кадче» Говинды Даса: мочар-гханта и шукта — любимые блюда)",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 13–15, s.v. banana",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 21, s.v. Bengali food",
+            "Dimock & Stewart 1999, p. 371 (гханта — способ готовки: растёртое сводят в густую массу на собственном соку)"]
   recipe:
     ru: >-
       Реконструкция по Амиш 1902, с. 329–330 («мочар гханта»): моча ¼ сера (≈ 230 г), паста тмина и чёрного перца ½
@@ -170,14 +177,6 @@
       — it blackens) about 20 minutes, drain, squeeze and mash by hand. Mix with the pastes, salt, sugar and milk. Temper
       ghee with bay leaf, cumin and dissolved hing, add the mocha at once and cover; stir until thick. Sprinkle with
       flour toasted dry. ⚠ The book has green chilli: use ginger or long pepper instead.
-  hagiography: ["ЧЧ Мадхья 3.48", "ЧЧ Мадхья 15.54–60", "ЧЧ Мадхья 15.211"]
-  sources: ["Амиш 1902, с. 329–330 (мочар гханта, мочар бара гханта)",
-            "Пак-пранали, с. 78 (мочар гханта: из мочи вынимают мелкие цветки)",
-            "Sen 1922, с. 120 (⚠ по «Кадче» Говинды Даса: мочар-гханта и шукта — любимые блюда)",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 13–15, s.v. banana",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 21, s.v. Bengali food",
-            "Dimock & Stewart 1999, p. 371 (гханта — способ готовки: растёртое сводят в густую массу на собственном соку)"]
   images: []
   game: {model: "лиловое банановое соцветие на полу кухни, разобранные цветки в миске с водой; горшок с густым рагу",
          where: ["mishra-house/kitchen", "mishra-house/backyard"]}
@@ -258,6 +257,11 @@
       pepper — a tender, sweetish dish served to the Lord at Advaita's and at Sarvabhauma's. Ripe kushmanda also goes
       into dried bari and into fried rounds together with mankachu. By old custom lau is not eaten on the ninth lunar
       day or in the month of Bhadra.
+  hagiography: ["ЧБ Ади 12.205 (тыква Шридхара в молоке с чёрным перцем)", "ЧЧ Мадхья 3.45–48", "ЧЧ Мадхья 15.211–213"]
+  sources: ["Пак-пранали, с. 78 (лауэр гханта)", "Пак-пранали, с. 34 (лау: не едят в навами и в бхадру)",
+            "Амиш 1902, с. 322–323 (лау гханта)",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 29, s.v. bottlegourd",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
   recipe:
     ru: >-
       Реконструкция по Пак-пранали, с. 78 («лауэр гханта», нирамиш): молодую лау очистить, удалить семена, нарезать
@@ -272,13 +276,6 @@
       paste, a little sweetening and rice flour. Fry bari in ghee and set aside; temper ghee with bay leaf and cumin,
       add the lau and stir; add the bari before taking off the fire. Variant — Amish 1902 pp. 322–323. ⚠ The final
       garam masala is probably later; replace chilli with pepper.
-  hagiography: ["ЧБ Ади 12.205 (тыква Шридхара в молоке с чёрным перцем)", "ЧЧ Мадхья 3.45–48", "ЧЧ Мадхья 15.211–213"]
-  sources: ["Пак-пранали, с. 78 (лауэр гханта)",
-            "Пак-пранали, с. 34 (лау: не едят в навами и в бхадру)",
-            "Амиш 1902, с. 322–323 (лау гханта)",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 29, s.v. bottlegourd",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
   images: []
   game: {model: "бутылочная тыква на соломенной крыше; глиняный горшок с белым молочным рагу", where: ["mishra-house/backyard", "mishra-house/kitchen"]}
 
@@ -309,6 +306,11 @@
       into a white fluffy foam and drop it in little "caps" onto a cloth or winnowing fan to dry in the sun, on the roof
       or in the courtyard. Light phula-bari ("flower" bari) and heavy kushmanda-bari with grated pumpkin keep for
       months in a pot. They are fried crisp and added to shukta, to lau, to patol — the Lord especially loved fried bari.
+  hagiography: ["ЧЧ Мадхья 3.45–47", "ЧЧ Мадхья 4.70", "ЧЧ Мадхья 15.212–213", "ЧЧ Антья 10.137",
+                "Джаянанда, фр. 10, дв. 20"]
+  sources: ["Амиш 1902, с. 351–354 (кумра-бари)",
+            "Пак-пранали, с. 59 (примечание о твёрдых и пышных бади), с. 67 (сладкие бади)",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 18–19, 31, 100–101; перевод — primary/chandimangal/01-kitchen.md, primary/chandimangal/02-market.md"]
   recipe:
     ru: >-
       Реконструкция по Амиш 1902, с. 351–354 («кумра-бари»): восковую тыкву (≈ 3 сера) натереть и подсушить на веялке;
@@ -323,11 +325,6 @@
       the pond); grind with the gourd, cumin, hing and salt; whip by the handful until white and light; drop onto an
       oiled cloth and sun-dry 2–3 days, turning. Phula-bari are the same paste without gourd, whipped harder. No
       anachronisms.
-  hagiography: ["ЧЧ Мадхья 3.45–47", "ЧЧ Мадхья 4.70", "ЧЧ Мадхья 15.212–213", "ЧЧ Антья 10.137",
-                "Джаянанда, фр. 10, дв. 20"]
-  sources: ["Амиш 1902, с. 351–354 (кумра-бари)",
-            "Пак-пранали, с. 59 (примечание о твёрдых и пышных бади), с. 67 (сладкие бади)",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 35, 140–141"]
   images: []
   game: {model: "плетёная веялка или ткань с рядами белых шариков-бади, сохнущих на солнце", where: ["mishra-house/courtyard"],
          notes: "зимняя сцена; рядом — каменная тёрка шил-нора"}
@@ -362,6 +359,12 @@
       several seers. It is peeled (the juice stings the hands), cut, boiled or fried in rounds together with pumpkin —
       that is how it was served to the Lord at Advaita's and Sarvabhauma's. Taro "bites" the throat, so it is eaten at
       the start of the meal with plain rice and something sour; in Ayurveda mankachu is "cooling and light".
+  hagiography: ["ЧЧ Мадхья 3.45", "ЧЧ Мадхья 3.47", "ЧЧ Мадхья 15.213", "ЧБ Антья 4.466"]
+  sources: ["Амиш 1902, с. 176–177 (манкачу бхате; свойства по «Бхава-пракаше»)",
+            "Пак-пранали, с. 116 (зимой ман-качу кубиками кладут в дал)",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 9–10, s.v. aroids",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 20, s.v. Bengali food",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31, 100–101; перевод — primary/chandimangal/01-kitchen.md, primary/chandimangal/02-market.md"]
   recipe:
     ru: >-
       Реконструкция по Амиш 1902, с. 176–177 («манкачу бхате»): ¼ сера ман-качу очистить, нарезать на 4–5 кусков,
@@ -373,13 +376,6 @@
       drain and mash; mix with mustard paste, mustard oil, salt and dried green-mango or kul-berry powder or lemon
       juice. Eat first, with plain rice, not with ghee-rice ("it stings the mouth"); something sour or gur helps. ⚠ Use
       ginger instead of the book's chilli.
-  hagiography: ["ЧЧ Мадхья 3.45", "ЧЧ Мадхья 3.47", "ЧЧ Мадхья 15.213", "ЧБ Антья 4.466"]
-  sources: ["Амиш 1902, с. 176–177 (манкачу бхате; свойства по «Бхава-пракаше»)",
-            "Пак-пранали, с. 116 (зимой ман-качу кубиками кладут в дал)",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36, 140–141",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 9–10, s.v. aroids",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 20, s.v. Bengali food",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
   images: []
   game: {model: "заросль гигантского таро у пруда (листья до 1,5 м); клубень на кухне", where: ["mishra-house/backyard", "mishra-house/pond"]}
 
@@ -422,6 +418,14 @@
       Vaishnavas birth after birth; salincha and helencha guard against illness." At Panihati Raghava Pandita fed the
       Lord such shak that, Jayananda says, "Raghava's shak" is famous there to this day. Shak grew by every pond:
       Gadadhara in Puri picked for the Lord greens that "no one had planted".
+  hagiography: ["ЧБ Антья 4.279–299", "ЧБ Антья 5.88–90", "ЧБ Антья 7.137–154", "ЧБ Антья 9.23", "ЧБ Антья 9.56",
+                "ЧЧ Мадхья 3.45", "ЧЧ Мадхья 15.54", "ЧЧ Мадхья 15.210", "ЧЧ Антья 10.136",
+                "Джаянанда, фр. 15, дв. 34–38"]
+  sources: ["Амиш 1902, с. 194 и сл. (шак бхаджа; бетхо-шак, хинче, гиме, пат-шак)",
+            "Sen 1922, с. 120 (⚠ по «Кадче»: бетхо-шак, «пробуждающий аппетит запахом»)",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 20, s.v. Bengali food",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 129–130",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 18–19, 100–101; перевод — primary/chandimangal/01-kitchen.md"]
   recipe:
     ru: >-
       Виды (предварительно): *ва̄стука* (бетхо-шак, марь белая), *пат̣ала/па̄т̣* (листья джута), *ка̄ла* (?), *са̄лин̃ча̄*
@@ -435,15 +439,6 @@
       water green), helencha/hinche (?, bitter in Amish), achyuta (?). Reconstruction of "shak bhaja" after Amish 1902
       p. 194 ff. and Pak-pranali: pick over, wash and chop the greens; temper mustard oil with five spices or cumin, add
       the shak and salt, cook until the water is gone; bitter greens are fried with bari and a pinch of sugar.
-  hagiography: ["ЧБ Антья 4.279–299", "ЧБ Антья 5.88–90", "ЧБ Антья 7.137–154", "ЧБ Антья 9.23", "ЧБ Антья 9.56",
-                "ЧЧ Мадхья 3.45", "ЧЧ Мадхья 15.54", "ЧЧ Мадхья 15.210", "ЧЧ Антья 10.136",
-                "Джаянанда, фр. 15, дв. 34–38"]
-  sources: ["Амиш 1902, с. 194 и сл. (шак бхаджа; бетхо-шак, хинче, гиме, пат-шак)",
-            "Sen 1922, с. 120 (⚠ по «Кадче»: бетхо-шак, «пробуждающий аппетит запахом»)",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 140–141",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 20, s.v. Bengali food",
-            "Achaya, Indian Food: A Historical Companion (1994), p. 129–130",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
   images: []
   game: {model: "грядка зелени у пруда; на листе — 6–10 горок тёмно-зелёного шака разных оттенков", where: ["mishra-house/backyard", "mishra-house/kitchen"]}
   todo: "отождествить ачьюта, кала, салинча, хеленча (бенгальские словари XIX в., Hunter, Watt); Ачая (1998, с. 20) перечисляет ачьюта, салинча, хиланча среди овощей XVI в., но не отождествляет"
@@ -475,6 +470,12 @@
       alike. On a festive leaf, cups of mung dal stand around the mound of rice; for a special flavour the mung (and
       urad) are first roasted in a dry pan, giving the nutty "bhrishta-supa" with which Sarvabhauma treated the Lord.
       Dal is poured over the rice and eaten with the vegetables.
+  hagiography: ["ЧЧ Мадхья 3.44", "ЧЧ Мадхья 15.214", "ЧЧ Антья 10.137", "ЧБ Ади 4.34", "ЧБ Антья 4.462",
+                "Джаянанда, фр. 10, дв. 20"]
+  sources: ["Пак-пранали, с. 116 (сонамуг, правила дала)",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 166–167, s.v. mung",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 18–19, 100–101; перевод — primary/chandimangal/01-kitchen.md"]
+  see: [mc-rice-dal]
   recipe:
     ru: >-
       Реконструкция по Пак-пранали, с. 116 («сонамуг»): лучший мунг — «золотой» сона-муг. Мунг обжарить до
@@ -487,13 +488,6 @@
       bhrishta-supa) or use raw; cook in water already hot; when it foams add turmeric paste; when soft, whisk; add
       cumin-and-pepper paste, ginger paste and salt; temper with ghee (or oil), cumin and bay leaf. "A little sweet and
       milk make mung dal tastier." In winter add cubes of mankachu. ⚠ Omit the book's chilli paste.
-  hagiography: ["ЧЧ Мадхья 3.44", "ЧЧ Мадхья 15.214", "ЧЧ Антья 10.137", "ЧБ Ади 4.34", "ЧБ Антья 4.462",
-                "Джаянанда, фр. 10, дв. 20"]
-  sources: ["Пак-пранали, с. 116 (сонамуг, правила дала)",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 140–141",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 166–167, s.v. mung",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
-  see: [mc-rice-dal]
   images: []
   game: {model: "глиняные чашечки с жёлтым жидким далом вокруг горки риса", where: ["mishra-house/kitchen"]}
 
@@ -575,6 +569,11 @@
       cold months of new rice — and it is a women's art for which housewives were famous. On the Lord's birthday, the
       full moon of Phalguna, Navadvipa celebrated "with cakes and payasa", and in Puri the devotees kept sending Him
       "pitha-pana" — cakes and a sweet drink — through Govinda.
+  hagiography: ["ЧЧ Мадхья 3.50", "ЧЧ Мадхья 15.89", "ЧЧ Мадхья 15.215–216", "ЧЧ Антья 6.110", "ЧЧ Антья 10.109",
+                "ЧЧ Антья 12.126", "Джаянанда, фр. 10, дв. 22–24", "Джаянанда, барамасья (Васу 1897), строфа 1"]
+  sources: ["Миштанна-пак 1898, с. 260–263 (сару-чакли, бхапа-пули, дудхе аотано пули)",
+            "Миштанна-пак 1898, с. 230 (питха в определённые дни года — «часть дхармы»; женское искусство)",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 53–54, 100–101; перевод — primary/chandimangal/01-kitchen.md, primary/chandimangal/04-city.md"]
   recipe:
     ru: >-
       Реконструкция по Миштанна-пак 1898, с. 260–263. «Сару-чакли»: равные части пасты урад-дала (без шелухи) и рисовой
@@ -587,12 +586,6 @@
       flour in a thin batter; grease a stone or griddle with a cut aubergine stalk, pour, spread with a palm leaf, turn.
       Bhapa-puli: knead rice flour with boiling water, shape puli filled with grated coconut and gur, boil, cool in cold
       water. Dudhe aotano puli (= kshira-puli): the same puli cooked in milk with gur until it thickens. No anachronisms.
-  hagiography: ["ЧЧ Мадхья 3.50", "ЧЧ Мадхья 15.89", "ЧЧ Мадхья 15.215–216", "ЧЧ Антья 6.110", "ЧЧ Антья 10.109",
-                "ЧЧ Антья 12.126", "Джаянанда, фр. 10, дв. 22–24", "Джаянанда, барамасья (Васу 1897), строфа 1"]
-  sources: ["Миштанна-пак 1898, с. 260–263 (сару-чакли, бхапа-пули, дудхе аотано пули)",
-            "Миштанна-пак 1898, с. 230 (питха в определённые дни года — «часть дхармы»; женское искусство)",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 53–54, 140–141",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
   images: []
   game: {model: "белые пули-полумесяцы 6–8 см в миске с молоком; стопка тонких блинчиков", where: ["mishra-house/kitchen"]}
 
@@ -1408,6 +1401,12 @@
       the sourish water "amani", or kanji. It is a poor man's food in the heat and a seasoning too: fried badas are
       soaked in kanji — "kanji-badas", which Sarvabhauma served the Lord. The old Dak-vachana advises eating kanji in
       Pausha. In Ayurveda panta-bhat is heavy and "excites all three doshas", so it counted as plain, not festive, food.
+  hagiography: ["ЧЧ Мадхья 15.216", "Джаянанда, фр. 10, дв. 21"]
+  sources: ["Амиш 1902, с. 45–47 (пханта-бхат, амани; свойства по «Раджа-нигханту»)",
+            "Sen 1911, с. 24 («Дак-вачана»: пауш — канджи)", "Tarafdar, Husain Shahi Bengal (1965), с. 331",
+            "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 223–224",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 133",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31, 131; перевод — primary/chandimangal/01-kitchen.md"]
   recipe:
     ru: >-
       Реконструкция по Амиш 1902, с. 45–47: утром сваренный рис остудить (горячий в воду не класть — испортится), сложить в
@@ -1421,14 +1420,6 @@
       or a tamarind pod, lemon leaves for scent. A second amani: keep a handful of rice in water in a new pot under a
       cloth, sun it 3–4 days adding a handful of fresh rice daily — the water turns clear and sour. Kanji-bada: fried
       urad badas soaked in amani with salt.
-  hagiography: ["ЧЧ Мадхья 15.216", "Джаянанда, фр. 10, дв. 21"]
-  sources: ["Амиш 1902, с. 45–47 (пханта-бхат, амани; свойства по «Раджа-нигханту»)",
-            "Sen 1911, с. 24 («Дак-вачана»: пауш — канджи)",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36",
-            "Tarafdar, Husain Shahi Bengal (1965), с. 331",
-            "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 223–224",
-            "Achaya, Indian Food: A Historical Companion (1994), p. 133",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 131; перевод — primary/chandimangal/01-kitchen.md"]
   images: []
   game: {model: "глубокий глиняный горшок с рисом под водой, накрытый тканью", where: ["mishra-house/kitchen"]}
 
@@ -1472,6 +1463,16 @@
       then, after adding a little cold water, the starch "phen" is poured off past the covered rim — so, says Charaka,
       the rice becomes light. For the Lord the rice is heaped in a mound on a banana leaf and drenched in yellow fragrant
       ghee until it runs over the leaf.
+  hagiography: ["ЧЧ Мадхья 3.44", "ЧЧ Мадхья 15.207–208", "ЧЧ Антья 6.110", "ЧЧ Антья 10.27", "ЧЧ Антья 12.125",
+                "ЧБ Мадхья 16.126", "Джаянанда, барамасья (Васу 1897), строфа 10"]
+  sources: ["Амиш 1902, с. 39–40 (варка с отливом отвара; Чарака, «Бхава-пракаша»)",
+            "Пак-пранали, с. 456 (камини — лучший рис для пайаса)",
+            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 121",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31, 100–101; перевод — primary/chandimangal/02-market.md, primary/chandimangal/01-kitchen.md",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 19, s.v. Bengali food; p. 209, s.v. rice",
+            "«Шунья-пурана», изд. Н. Васу 1907, с. 113–115 — перечень ок. 120 названий риса (≈115 без повторов); перевод — primary/shunya-purana/01-rice.md; см. mc-sp-rice-names"]
+  see: [mc-dhenki, mc-rice-dal, mc-rice-year, mc-sp-fragrant-rice, mc-sp-muktahar, mc-sp-rice-by-land,
+        mc-sp-rice-names]
   recipe:
     ru: >-
       Реконструкция по Амиш 1902, с. 39–40: рис промыть, варить в избытке воды; когда разварится, влить немного холодной
@@ -1483,16 +1484,6 @@
       water and pour off the starch (phen), tilting the covered pot; eat hot. "Well washed, drained, warm rice is light;
       unwashed, undrained, cold rice is heavy" (Charaka). The ghee-rice mound (CC Madhya 15.207–208): heap on a leaf and
       pour melted ghee over the top.
-  hagiography: ["ЧЧ Мадхья 3.44", "ЧЧ Мадхья 15.207–208", "ЧЧ Антья 6.110", "ЧЧ Антья 10.27", "ЧЧ Антья 12.125",
-                "ЧБ Мадхья 16.126", "Джаянанда, барамасья (Васу 1897), строфа 10"]
-  sources: ["Амиш 1902, с. 39–40 (варка с отливом отвара; Чарака, «Бхава-пракаша»)",
-            "Пак-пранали, с. 456 (камини — лучший рис для пайаса)",
-            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 121",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36, 140–141",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 19, s.v. Bengali food; p. 209, s.v. rice",
-            "«Шунья-пурана», изд. Н. Васу 1907, с. 113–115 — перечень ок. 120 названий риса (≈115 без повторов); перевод — primary/shunya-purana/01-rice.md; см. mc-sp-rice-names"]
-  see: [mc-dhenki, mc-rice-dal, mc-rice-year, mc-sp-fragrant-rice, mc-sp-muktahar, mc-sp-rice-by-land,
-        mc-sp-rice-names]
   images: []
   game: {model: "большой глиняный горшок с рисом; горка белого риса на банановом листе с лужицами жёлтого гхи",
          where: ["mishra-house/kitchen"]}
@@ -1535,7 +1526,6 @@
   sources: ["Амиш 1902, с. 21–22 (рис в центре; слева жареное и бады, справа — чашки от шуктани до сладкого; на пиру — банановый лист и глиняные «кхури»; соль и лимон на краю)",
             "Sen 1911, с. 247–248 (порядок трапезы по Рамешваре)",
             "Day 1874, с. 40–42 (слева — кувшин воды, справа — соль)",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 141",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 21–22, s.v. Bengali food",
             "Achaya, Indian Food: A Historical Companion (1994), p. 129–130 (порядок бенгальского обеда, схема подачи)",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
@@ -1632,10 +1622,9 @@
   sources: ["Sen 1911, с. 246 (хозяйка ест последней)",
             "Day 1874, с. 40–42 (ряды на веранде, лист, кувшин, полоскание у пруда, пан)",
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36, 141",
             "Achaya, Indian Food: A Historical Companion (1994), p. 65–66 (eating rituals; Box 11: good host and honoured guest)",
             "Хари-бхакти-виласа 9.357–387 (санскр., ОД)",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31, 100–101; перевод — primary/chandimangal/01-kitchen.md, primary/chandimangal/02-market.md"]
   images: []
   game: {model: "ряды сидящих на полу с листами; хозяйка с корзиной и половником обходит ряд", where: ["mishra-house/courtyard"]}
   todo: "PD-цитата о еде правой рукой именно для Бенгалии (Ward 1817?); пока — общая норма по Achaya 1994, p. 66."
@@ -1805,10 +1794,8 @@
                 "ЧЧ Антья 10.22–30", "ЧЧ Антья 10.135", "ЧЧ Антья 12.140", "Джаянанда, фр. 10, дв. 21"]
   sources: ["Bose 1881, с. 14 (без лука и чеснока; куркума, перец, тмин, кориандр, горчица)",
             "Пак-пранали, с. 59–61 (пять пряностей-панчпхорон, паста тмина и перца)",
-            "Varthema (ок. 1505), пер. Jones–Badger 1863, с. 212",
-            "Barbosa (ок. 1516), пер. Stanley 1866, с. 179",
+            "Varthema (ок. 1505), пер. Jones–Badger 1863, с. 212", "Barbosa (ок. 1516), пер. Stanley 1866, с. 179",
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409–411",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141",
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 93",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 42–43, s.v. chilli",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 182, s.v. pepper, long; pepper, round",

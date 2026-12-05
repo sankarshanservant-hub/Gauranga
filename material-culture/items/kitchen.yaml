@@ -141,7 +141,7 @@
             "Mukharji 1888, с. 56 (расписные горшки sakher hanri)",
             "Day 1874, с. 28–29 (кладовая с ханди, полными припасов)",
             "Linschoten (1596), Hakluyt Society 1885, т. I, с. 94",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31; перевод — primary/chandimangal/02-market.md",
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 92"]
   images: [{file: "material-culture/img/devis-1797-bengal-potter-and-wares.jpg", license: "PD (Public Domain Mark 1.0)", author: "Arthur William Devis (1762–1822), гравёр John Wright", url: "https://wellcomecollection.org/works/ck4y7dp4", note: "ок. 1797 (по рисункам, сделанным в Бенгалии в 1790-е).; Wellcome Collection — 580109i (b15801093; image V0046114)."}]
   game: {model: "ханди Ø 20–35 см, круглое дно, отогнутый венчик, красно-коричневые, закопчённые снизу; стоят на кольцах из соломы",
@@ -189,14 +189,12 @@
   hagiography: ["ЧЧ Мадхья 3.42", "ЧЧ Ади 10.68", "ЧБ Мадхья 7.60, 7.83"]
   sources: ["Mukharji 1888, с. 157 (канса: 4 части меди на 1 олова), 186–192 (обрядовая медная утварь; кухонная латунь hanri, bokno; центры ремесла)",
             "Martin 1838, т. 3, с. 101 (латунь, медь, канса — главная ценность, её зарывают как клад)",
-            "Hunter 1875, т. 2, с. 240 (тхала, гхати, гхара)",
-            "Bose 1881, с. 76–77 (тхала с чашечками бати)",
+            "Hunter 1875, т. 2, с. 240 (тхала, гхати, гхара)", "Bose 1881, с. 76–77 (тхала с чашечками бати)",
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 442",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 141",
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 440",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 22, s.v. Bengali food (bell-metal thala and bowls)",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 159–160, 181–182",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 56; перевод — primary/chandimangal/04-city.md",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 56, 101; перевод — primary/chandimangal/04-city.md, primary/chandimangal/01-kitchen.md",
             "Мукундарам, «Чанди-мангал» (ок. 1590-х), изд. 1868, с. 56.4 — изделия медников; пер.: material-culture/primary/chandimangal/04-city.md"]
   images: []
   game: {model: "кансовое блюдо Ø 30 см (золотисто-серое), латунная лота с узким горлом, медная чаша",
@@ -339,7 +337,7 @@
             "Sen 1911, с. 24 («Дак-вачана»: сезонная еда — горчичное масло, имбирь, ним, кхаи)",
             "Hunter 1875, т. 2, с. 240–241 (чили и табак в бюджете XIX в. — анахронизм для эпохи)",
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 439",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 35, 140–141",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 18–19, 31, 100–101; перевод — primary/chandimangal/01-kitchen.md, primary/chandimangal/02-market.md",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 19–21, s.v. Bengali food",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 42–43, s.v. chilli; p. 194, s.v. potato; p. 252–253, s.v. tomato"]
   images: []
@@ -412,7 +410,7 @@
                 "ЧЧ Мадхья 3.53–54", "ЧЧ Антья 6.57–58"]
   sources: ["Sen 1911, с. 299 (Мукундарам, XVI в.: молочницы несут простоквашу на рынок в кувшинах)",
             "Day 1874, с. 35 (молоко → сливки, гхи, простокваша, пахта)",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 36, 140–141",
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 18–19, 31, 100–101; перевод — primary/chandimangal/01-kitchen.md, primary/chandimangal/02-market.md",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 57, s.v. curd; p. 79, s.v. ghee; p. 130, s.v. khoa",
             "Achaya, Indian Food: A Historical Companion (1994), p. 102 (churning)"]
   images: [{file: "material-culture/img/kalighat-1890-yashoda-and-krishna-cma.jpg", license: "CC0 1.0", author: "художник Калигхата", url: "https://clevelandart.org/art/2003.159", note: "ок. 1890.; The Cleveland Museum of Art — 2003.159; 42 × 26 см."}]
