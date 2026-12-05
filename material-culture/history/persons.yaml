@@ -246,3 +246,47 @@
     en: "Eldest of Husain Shah's eighteen sons; while his father lived he recovered Chittagong from Arakan. He took Tirhut and Hajipur, sheltered Afghan fugitives after Panipat, married Ibrahim Lodi's daughter, fought Babur on the Gogra and made peace with him. He built the Great Golden Mosque and the Qadam Rasul at Gauda and a congregational mosque at Saptagram. He was killed by palace eunuchs at his father's tomb. He reigned in the years Mahaprabhu lived in Puri."
   sources: ["Stewart, History of Bengal (1813), p. 114–118", "Sarkar (ed.), History of Bengal II (1948), p. 152–160", "Babur-nama, tr. Beveridge, II (1922), p. 482–483, 671–676"]
   events: []
+
+- id: hp-dhanya-manikya
+  ru: "Дханья Маникья"
+  en: "Dhanya Manikya"
+  life: "правил в Трипуре ок. 1490–1515"
+  role: {ru: "царь Трипуры (Типперы)", en: "King of Tripura (Tippera)"}
+  summary:
+    ru: "Самый сильный из трипурских царей своего времени. По придворной хронике «Раджмала», его полководцы отбили несколько походов Хусейн-шаха, топя бенгальские армии в руслах рек, и около 1512–13 гг. захватили Читтагонг."
+    en: "The strongest Tripura king of his time. By the court chronicle Rajmala his generals repulsed several of Husain Shah's campaigns, drowning Bengal's armies in river beds, and around 1512–13 seized Chittagong."
+  sources: ["Sarkar (ed.), History of Bengal II (1948), p. 148–150", "Bhaduri, Social Formation in Medieval Bengal (2001), p. 218", "Campos, History of the Portuguese in Bengal (1919), p. 28 n."]
+  events: []
+
+- id: hp-paragal-khan
+  ru: "Парагал-хан"
+  en: "Paragal Khan"
+  life: "нач. XVI в."
+  role: {ru: "полководец Хусейн-шаха, наместник Читтагонга, покровитель бенгальской «Махабхараты»", en: "Husain Shah's general, governor of Chittagong, patron of the Bengali Mahabharata"}
+  summary:
+    ru: "Вместе с царевичем Нусратом отвоевал Читтагонг у Аракана и остался там наместником. По его заказу поэт Кавиндра Парамешвар переложил «Махабхарату» на бенгальский; его сын Чхути-хан покровительствовал Шрикаре Нанди."
+    en: "With Prince Nusrat he won Chittagong back from Arakan and remained its governor. At his request the poet Kavindra Parameshvar rendered the Mahabharata into Bengali; his son Chhuti Khan patronised Shrikara Nandi."
+  sources: ["Sarkar (ed.), History of Bengal II (1948), p. 148–150, 152"]
+  events: []
+
+- id: hp-joao-de-silveira
+  ru: "Жуан да Силвейра"
+  en: "João da Silveira"
+  life: "нач. XVI в.; в Бенгалии 1517–1518"
+  role: {ru: "португальский капитан, первая посланная в Бенгалию экспедиция", en: "Portuguese captain, leader of the first official expedition to Bengal"}
+  summary:
+    ru: "Послан губернатором Лопу Суаришем с Мальдив в Бенгалию. В Читтагонге был принят за пирата, блокировал порт, но ничего не добился и ушёл в Цейлон. После него португальцы ежегодно слали в Бенгалию торговый корабль."
+    en: "Sent by Governor Lopo Soares from the Maldives to Bengal. At Chittagong he was taken for a pirate, blockaded the port but achieved nothing and left for Ceylon. After him the Portuguese sent a trading ship to Bengal every year."
+  sources: ["Campos, History of the Portuguese in Bengal (1919), p. 27–30"]
+  events: []
+
+- id: hp-duarte-barbosa
+  ru: "Дуарте Барбоза"
+  en: "Duarte Barbosa"
+  life: "ок. 1480 – 1521"
+  role: {ru: "португальский писец и переводчик в Кананоре, автор «Книги» об индийских берегах", en: "Portuguese scribe and interpreter at Cannanore, author of the Book of the Indian coasts"}
+  summary:
+    ru: "Долго жил на Малабаре, знал местный язык. Около 1516 г. закончил описание побережий от Африки до Китая, где кратко описал Ориссу и Бенгалию — их войско, торговлю, суда и паломничества к Ганге. Погиб на Филиппинах в экспедиции Магеллана."
+    en: "He lived long on the Malabar coast and knew the local language. Around 1516 he completed a description of the coasts from Africa to China, briefly describing Orissa and Bengal — their armies, trade, ships and pilgrimages to the Ganga. He died in the Philippines on Magellan's expedition."
+  sources: ["Barbosa, tr. Stanley (Hakluyt, 1866), p. 177–179", "Barbosa, ed. Dames, II (1921), p. 132–134"]
+  events: []
