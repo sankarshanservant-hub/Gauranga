@@ -38,7 +38,7 @@
   sources: ["Sen, History of Bengali Language and Literature (1911), p. 74–75",
             "Sen, Chaitanya and His Age (1922), p. 100",
             "Рагхунандана, «Шуддхи-таттва», изд. 1908 — через research/smriti-facts.md"]
-  see: [mc-tol-school, mc-scholars-debate, mc-sastra-subjects]
+  see: [mc-tol-school, mc-scholars-debate, mc-sastra-subjects, mc-st-raghunandana, mc-st-ashaucha]
   images: []
   game: {model: "пожилой брахман в белом дхоти с уттарией, шнур, тилака-полоска; пальмовые листы свода на подставке; сидит на циновке в дворе-толе",
          where: ["navadvipa/tol", "navadvipa/lane"], notes: "NPC-советчик «как положено»; диалоги — упрёки из ЧБ Ади 11.55–57"}
@@ -327,7 +327,7 @@
             "Kennedy, The Chaitanya Movement (1925), p. 2",
             "Sen, Chaitanya and His Age (1922), p. 100",
             "Б. Б. Тиртха, Sri Chaitanya: His Life and Associates (2001), p. 112 (через parshadas/facts/sarvabhauma.md, F17)"]
-  see: [mc-smarta-pandit, mc-ghata-pata-logic, mc-tol-school]
+  see: [mc-st-raghunandana, mc-smarta-pandit, mc-ghata-pata-logic, mc-tol-school]
   images: []
   game: {model: "—", where: ["navadvipa/tol"], notes: "сводная карточка «знаете ли вы»; ⚠ предание, не сцена игры"}
 
