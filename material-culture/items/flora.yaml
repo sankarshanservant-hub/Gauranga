@@ -584,13 +584,17 @@
       (= Мадхья 23.39) как образ ступеней бхакти; «жевать сахарный тростник» — ЧЧ Антья 4.238. Описание выварки — Dutt
       1877, с. 265–266. Эпоха: Ма Хуань (1433) — сахарный тростник, сахар и мёд среди плодов Бенгалии; Барбоза (ок.
       1516) — плантации сахарного тростника. Ачая (1998): из Бенгалии шёл лучший тростник *паундра* (у Чараки — против
-      худшего *вамшака*); старые индийские сорта — тонкие стебли (S. barberi).
+      худшего *вамшака*); старые индийские сорта — тонкие стебли (S. barberi). Bhaduri (2001, с. 151, 158, 174):
+      тростник — денежная культура, тростниководы растили и рис; известны названия давилок для тростника из дерева
+      сал; гур варили из сока финиковой и пальмировой пальм и тростника; название «Гауда» иногда возводят к «гуру».
     en: >-
       The stages of sugar — seed, cane, juice, gur, khanda, sara, sharkara, sita, michhri, best michhri — CC Madhya
       19.179 (= Madhya 23.39) as an image of the stages of bhakti; "chewing sugarcane" — CC Antya 4.238. Boiling
       described in Dutt 1877, pp. 265–266. Period: Ma Huan (1433) — sugarcane, sugar and honey among Bengal's produce;
       Barbosa (c. 1516) — sugarcane plantations. Achaya (1998): Bengal gave the superior *paundra* cane (contrasted by
-      Charaka with the inferior *vamshaka*); the old Indian canes were thin-stemmed (S. barberi).
+      Charaka with the inferior *vamshaka*); the old Indian canes were thin-stemmed (S. barberi). Bhaduri (2001, p.
+      151, 158, 174): cane was a cash crop, and cane growers also grew rice; names of cane presses of sal wood are
+      known; gur was boiled from date-palm, palmyra and cane juice; the name 'Gauda' is sometimes derived from *gur*.
   text:
     ru: >-
       Сахарный тростник (санскр. икшу, бенг. акх) растёт высокими, в два человеческих роста, зарослями с узкими
@@ -609,7 +613,8 @@
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 439",
             "Barbosa (ок. 1516), пер. Stanley 1866, с. 179",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 19, s.v. Bengali food",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 240, s.v. sugarcane"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 240, s.v. sugarcane",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 151, 158, 174"]
   images: []
   game: {model: "заросль тростника 3–4 м; деревянный пресс на быке; широкий железный котёл над ямным очагом",
          where: ["navadvipa/fields"]}

@@ -151,7 +151,9 @@
       199–200); Тарафдар (1965, с. 150). В Ориссе, по «Айн-и Акбари» (Jarrett II, с. 126), писали стилом на пальмовых
       листьях. На чём писали рукописи в Надии — жития не уточняют (mc-manuscript-ink). У Мукундарама (ок. 1590, по Das
       Gupta 1914, с. 92) среди мусульманских ремёсел — кагоджи, «делающие бумагу»: бумажное ремесло в Бенгалии конца
-      XVI в.
+      XVI в. Bhaduri (2001, с. 169, 174–175): Ма Хуань — бумага белая, гладкая, лоснится, как оленья кожа, делается из
+      коры, продаётся в Пандуа; шла на переписку книг и на обёртку; у Мукундарама (позже) бумажники-*кагази* — особая
+      мусульманская «каста».
     en: >-
       Ma Huan (1433): Bengal paper is white, made of tree bark, 'smooth and glossy like deerskin' (tr. Rockhill 1915,
       p. 440; another Chinese source says mulberry bark); Mukundaram (c. 1590, ed. 1868, pp. 53–54): *kagaji*
@@ -159,7 +161,9 @@
       Tarafdar (1965, p. 150). In Orissa, per the Ain-i Akbari (Jarrett II, p. 126), one wrote with a stylus on palm
       leaves. What the Nadia manuscripts were written on the hagiographies do not say (mc-manuscript-ink). Among
       Muslim crafts in Mukundaram (c. 1590, after Das Gupta 1914, p. 92) are the kagozi, 'who make paper': papermaking
-      in late-16th-c. Bengal.
+      in late-16th-c. Bengal. Bhaduri (2001, p. 169, 174–175): Ma Huan — paper white, smooth and glossy like deerskin,
+      made from bark, sold at Pandua; used for copying books and for wrapping; in Mukundaram (later) the paper makers
+      (*kagazi*) are a distinct Muslim 'caste'.
   text:
     ru: >-
       Бумагу в Бенгалии уже знали: китайский путешественник 1430-х писал, что её делают из коры дерева и она белая,
@@ -178,7 +182,8 @@
             "Tarafdar, Husain Shahi Bengal (1965), с. 150",
             "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 199–200",
             "Eaton, The Rise of Islam and the Bengal Frontier (1993), гл. 4",
-            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 92"]
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 92",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 169, 174–175"]
   images: []
   game: {model: "стопка белых глянцевых листов ≈ 30 × 40 см; рядом — пальмовые листья ≈ 4 × 40 см и железное стило",
          where: ["navadvipa/market", "gauda/palace"]}
@@ -226,14 +231,17 @@
       Барбоза (ок. 1516): белый сахар Бенгалии хорош, но «не умеют сливать его в головы» — пакуют порошком в ткань,
       обтянутую сыромятной кожей и плотно зашитую, и грузят им много кораблей; в Малабаре кинтал стоил 2,5 дуката
       (пер. Stanley 1866, с. 179); Вартема (ок. 1505) — «великое количество сахара» (1863, с. 212); Федеричи (1569) —
-      «великое изобилие сахара» в Сатгаоне (Hakluyt V, с. 411); Фитч (1586) — из Патны «много сахара везут в
-      Бенгалию» (Ryley 1899, с. 110). Тарафдар (1965, с. 148–149). Сахар на кухне и в подношениях — mc-sugar.
+      «великое изобилие сахара» в Сатгаоне (Hakluyt V, с. 411); Фитч (1586) — из Патны «много сахара везут в Бенгалию»
+      (Ryley 1899, с. 110). Тарафдар (1965, с. 148–149). Сахар на кухне и в подношениях — mc-sugar. Bhaduri (2001, с.
+      174, 181) — то же по португальцам; Барбоза: кинтал бенгальского сахара в Малабаре — 1300 рейсов.
     en: >-
       Barbosa (c. 1516): Bengal's white sugar is good, but 'they know not how to cast it in loaves' — they pack it as
       powder in cloth covered with raw hide and tightly sewn, and load many ships with it; in Malabar a quintal cost
       2.5 ducats (tr. Stanley 1866, p. 179); Varthema (c. 1505) — 'a great quantity of sugar' (1863, p. 212); Federici
       (1569) — 'great store of sugar' at Satgaon (Hakluyt V, p. 411); Fitch (1586) — from Patna 'much sugar is carried
-      into Bengal' (Ryley 1899, p. 110). Tarafdar (1965, pp. 148–149). Sugar in the kitchen and in offerings — mc-sugar.
+      into Bengal' (Ryley 1899, p. 110). Tarafdar (1965, pp. 148–149). Sugar in the kitchen and in offerings —
+      mc-sugar. Bhaduri (2001, p. 174, 181) — the same from the Portuguese; Barbosa: a quintal of Bengal sugar fetched
+      1300 reis in Malabar.
   text:
     ru: >-
       Бенгалия была одной из сахарниц Азии. Белый сахар здесь делали очень хороший, но не отливали в твёрдые головы,
@@ -251,7 +259,8 @@
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 411",
             "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 110",
             "Tarafdar, Husain Shahi Bengal (1965), с. 148–149",
-            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 106, 115"]
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 106, 115",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 174, 181"]
   images: []
   game: {model: "тюк ≈ 60 × 40 × 30 см: ткань, обтянутая сыромятной кожей, грубый шов; рядом — горка белого сахара-порошка",
          where: ["travel/ganga-bank", "navadvipa/market"]}

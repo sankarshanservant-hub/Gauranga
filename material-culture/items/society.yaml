@@ -279,7 +279,9 @@
       жалованье, дарит шёлковую ткань — ЧЧ Антья 9.13–54, 9.110–135. Бенгальские сборщики Хиранья и Говардхана — ЧЧ
       Антья 3.165, 6.17–34; главный сборщик Гопала Чакраварти — 3.188. Banerji (1930): Гопинатха Паттанаяка, правитель
       Малджятха-дандапаты (Миднапур), задолжал казне 2 лакха каханов каури. Das Gupta (1914, с. 71–72) считал помост
-      над мечами (ЧЧ Антья 9.14, 9.30) обычной участью недоимщика казны.
+      над мечами (ЧЧ Антья 9.14, 9.30) обычной участью недоимщика казны. Bhaduri (2001, с. 134–137) сводит те же
+      эпизоды житий (Рамачандра Кхан и сборщик-*уджир*, Гопинатха на мечах, брахман Гопал Чакраварти — *аринда*
+      султана, отвёзший 12 лакхов в казну Гауды) как свидетельства строгого надзора за сбором податей.
     en: >-
       Gopinatha Pattanayaka collects revenue in Malajathya Dandapata; a shortfall of '2 lakh kahans of cowries'
       (duilaksha kahana kaudi); he offers horses in payment; the prince orders him thrown from a platform onto swords;
@@ -287,7 +289,10 @@
       collectors Hiranya and Govardhana — CC Antya 3.165, 6.17–34; the chief collector Gopala Chakravarti — 3.188.
       Banerji (1930): Gopinatha Pattanayaka, governor of Maljyatha-dandapata (Midnapur), owed the treasury 2 lakh
       kahans of cowries. Das Gupta (1914, p. 71–72) took the platform over swords (CC Antya 9.14, 9.30) to be the
-      usual fate of a defaulter to the treasury.
+      usual fate of a defaulter to the treasury. Bhaduri (2001, p. 134–137) groups the same hagiographic episodes
+      (Ramachandra Khan and the *ujir* inspector, Gopinatha on the swords, the brahmin Gopal Chakravarti — the
+      sultan's *arinda* who carried 12 lakhs to the Gauda treasury) as evidence of strict control over revenue
+      collection.
   text:
     ru: >-
       Подати в Бенгалии и Ориссе собирали откупщики и чиновники: они отвечали перед царём головой и нередко оставляли
@@ -304,7 +309,8 @@
   hagiography: ["ЧЧ Антья 9.13–54", "ЧЧ Антья 9.110–135", "ЧЧ Антья 3.165", "ЧЧ Антья 3.188", "ЧЧ Антья 6.17–34"]
   sources: ["шкала: 1 кахан = 16 пан = 1280 каури (пословный ЧЧ Антья 9.19; ср. mc-cowrie-money)",
             "Banerji, History of Orissa (1930), т. I, с. 333",
-            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 71–72"]
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 71–72",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 133–137"]
   images: []
   game: {model: "помост-чанга из брёвен высотой 3–4 м, внизу — вбитые остриём вверх мечи (событие)", where: ["puri/palace"]}
 
@@ -325,7 +331,8 @@
       (Насрат-шах) — половинные и четвертные; золотые — единичные памятные монеты Хусейн-шаха (воцарение, победы над
       Ориссой и Камрупой). Пиреш (1512–15): серебряная *танка* весит полтаэля (≈ 6 драхм), = 7 каханов каури; золото в
       Бенгалии на 1/6 дороже, а серебро на 1/5–1/4 дешевле, чем в Малакке (с. 93); из Пегу в Бенгалию везут много
-      серебра (с. 100).
+      серебра (с. 100). Bhaduri (2001, с. 194–196): серебро Хусейн-шахов — ≈160 гран (полная), 80 и 40 (половина,
+      четверть), средний вес 166 гран (≈ 10,8 г); подробнее — mc-mint-treasury.
     en: >-
       The hagiographies name large sums simply as mudra 'coin' (CC Madhya 19.9, 20.8, 20.14, 20.39; Antya 6.146,
       6.151, 6.259) — the metal is not stated; 'gold' in translation is interpretation. The silver tanka as the main
@@ -338,7 +345,8 @@
       160 grains), halves and quarters from 1519 (Nusrat Shah); gold — rare commemorative coins of Husain Shah
       (accession, victories over Orissa and Kamrupa). Pires (1512–15): the silver *tanka* weighs half a tael (≈ 6
       drams), = 7 kahans of cowries; gold is 1/6 dearer and silver 1/5–1/4 cheaper in Bengal than in Malacca (p. 93);
-      much silver goes from Pegu to Bengal (p. 100).
+      much silver goes from Pegu to Bengal (p. 100). Bhaduri (2001, p. 194–196): Husain Shahi silver — ≈160 grains
+      (full), 80 and 40 (half, quarter), average 166 grains (≈ 10.8 g); more in mc-mint-treasury.
   text:
     ru: >-
       Над мелочью-каури стояла серебряная монета — тангка, предок рупии: бенгальцы и сегодня называют рупию «така».
@@ -357,7 +365,8 @@
             "Wang Dayuan, «Дао-и чжи-люэ» (1349), пер. Rockhill, T'oung Pao 16 (1915), с. 435–436",
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 437",
             "Tarafdar, Husain Shahi Bengal (1965), с. 151–156",
-            "Pires, Suma Oriental (ed. Cortesão 1944), p. 93"]
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 93",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 194–196"]
   images: []
   game: {model: "круглая серебряная монета Ø ок. 2,5–3 см, ≈10,6 г, арабская надпись с обеих сторон, без изображений (⚠ размеры проверить)",
          where: ["navadvipa/market"]}
@@ -501,7 +510,10 @@
       1911, с. 409–410 (по «Бхакти-ратнакаре», XVIII в.). Эпоха: Фитч (1586) — «здесь в Бенгалии каждый день в том или
       ином месте большой базар, который зовут *chandeau*»; Федеричи (1569) — купцы ездят на барках по ярмаркам вдоль
       Ганга: «каждый день недели ярмарка, то в одном месте, то в другом»; Фэй Синь (1436) — в Пандуа «базары
-      упорядочены, лавки рядами»; Мукундарам (ок. 1590) — рынок Пхуллары с ценами (см. mc-phullara-market).
+      упорядочены, лавки рядами»; Мукундарам (ок. 1590) — рынок Пхуллары с ценами (см. mc-phullara-market). Bhaduri
+      (2001): сбор с рынка — *хаткар* (с. 135); в мусульманских городах рынок — *катра* (часто при мечети), склад и
+      сбыт урожая — *гандж* (с. 207); в Навадвипе больших рынков не было — хаты, сады, гхаты (с. 223); Ма Хуань (1433)
+      на рынках Пандуа — ткани, платки, шапки с золотым шитьём, расписные чаши, ножи и ножницы (с. 228).
     en: >-
       Madhavendra Puri sits in the 'empty bazaar' at Remuna, and the priest looks for him in the market — CC Madhya
       4.125–132; traders from nearby villages come to sell at the Panihati festival — Antya 6.91–92; Puri shopkeepers
@@ -510,7 +522,10 @@
       they have every day in one place or other a great market which they call *chandeau*'; Federici (1569) —
       merchants go by barque to fairs along the Ganga, 'every day of the week a fair, now in one place, now in
       another'; Fei Xin (1436) — in Pandua 'the markets are orderly, the shops in rows'; Mukundaram (c. 1590) —
-      Phullara's market with prices (see mc-phullara-market).
+      Phullara's market with prices (see mc-phullara-market). Bhaduri (2001): the market levy — *hatkar* (p. 135); in
+      Muslim towns the market is a *katra* (often by a mosque), a grain mart — *ganj* (p. 207); Navadvipa had no big
+      markets — haats, orchards, ghats (p. 223); Ma Huan (1433) in Pandua's markets — cloth, kerchiefs, caps with gold
+      thread, painted bowls, knives and scissors (p. 228).
   text:
     ru: >-
       В деревнях торговали на хате — рынке под открытым небом, который собирался в определённые дни недели на
@@ -535,7 +550,8 @@
             "Ибн Баттута (1346), в: Yule–Cordier, Cathay and the Way Thither IV (1916), с. 90–91",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 35–36",
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 440–441",
-            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 87, 106, 141"]
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 87, 106, 141",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 135, 207, 223, 228"]
   images: [{file: "material-culture/img/solvyns-1799-market-scene-calcutta.jpg", license: "PD (Public Domain Mark 1.0)",
             author: "F. B. Solvyns, 1799 (Калькутта — позднее, для облика)", url: "https://wellcomecollection.org/works/sdf7rm8x"}]
   game: {model: "хат: навесы на четырёх бамбуковых столбах, товар на циновках и листьях, корзины на коромыслах; большой баньян посередине",
@@ -1137,7 +1153,11 @@
       крестьянин получал грамоту-патту; у Мукундарама шикдар мерит «15 каттх за бигху» (ложная мера) — Тарафдар 1965.
       Мукундарам (ок. 1590, по Das Gupta 1914, с. 61–63): межевали верёвкой, считая 15 катха в бигхе, записывали
       пустошь как пашню, у дверей крестьян ставили стражу-пеад. О Рамачандре Хане (ЧЧ Антья 3) Das Gupta замечает, что
-      на Джессорской стороне живы предания о его благодеяниях крестьянам (с. 72).
+      на Джессорской стороне живы предания о его благодеяниях крестьянам (с. 72). Bhaduri (2001, с. 131–139, 153–156):
+      по праву султаната подать-*харадж* — до половины урожая (так и Ибн Баттута, 1346, с. 147); притеснитель крестьян
+      *халдар* Дула у Виджаягупты (1490-е, время султанов); засухи и голод в бенгальских текстах есть, казённых ссуд
+      перед урожаем нет; у Мукундарама (позже) подать считали по числу плугов, сборщики брали поборы с лавочников
+      (*тола*) и крестьян (*дхути*).
     en: >-
       Mukundaram's autobiography in the Chandi-mangala (c. 1590s): the governor Mamud Sharif surveyed land with a
       false measure and taxed waste land, the moneylenders grew exacting, cattle found no buyers, the landholder
@@ -1151,7 +1171,11 @@
       peasant received a *patta* deed; in Mukundaram the *shikdar* measures '15 katthas to the bigha' (a false
       measure) — Tarafdar 1965. Mukundaram (c. 1590, after Das Gupta 1914, p. 61–63): land was measured by rope at 15
       kathas to the bigha, waste was entered as arable, peadas guarded the peasants' doors. On Ramachandra Khan (CC
-      Antya 3) Das Gupta notes that Jessore traditions remember his kindness to tenants (p. 72).
+      Antya 3) Das Gupta notes that Jessore traditions remember his kindness to tenants (p. 72). Bhaduri (2001, p.
+      131–139, 153–156): under sultanate law the land tax (*kharaj*) reached half the crop (so too Ibn Battuta, 1346,
+      p. 147); an oppressor of peasants, the *haldar* Dula, in Vijayagupta (1490s, the sultans' time); droughts and
+      famines occur in Bengali texts, but no state loans before harvest; in Mukundaram (later) tax was reckoned by the
+      number of ploughs, and collectors took levies from shopkeepers (*tola*) and peasants (*dhuti*).
   text:
     ru: >-
       Крестьянин платил подать с земли урожаем или каури землевладельцу, тот — откупщику, откупщик — султану, и на
@@ -1174,7 +1198,8 @@
             "Ибн Баттута (1346), в: Yule–Cordier, Cathay and the Way Thither IV (1916), с. 90–91",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 121–122",
             "Tarafdar, Husain Shahi Bengal (1965), с. 131–132, 136–138",
-            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 61–63, 72"]
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 61–63, 72",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 131–139, 147, 153–156"]
   images: []
   game: {model: "сцена: стражник у хижины, крестьянин с мотыгой-кодалом на продажу; землемер с мерной верёвкой",
          where: ["navadvipa/fields"], notes: "реалии конца XVI в. (Мукундарам) — переносить с пометкой"}

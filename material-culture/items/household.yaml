@@ -383,13 +383,19 @@
       лакш̣а дейа ра̄джа̄йа, са̄дхе биш́а лакш̣а*) — ЧЧ Антья 6.17–19; «богат, как Индра, жена — как апсара» — 6.39;
       Рагхунатха ночует в дурга-мандапе под охраной — 6.155–156; сто монет и семь тол золота на праздник Нитьянанды —
       6.146, 6.153; родители шлют в Пури 400 монет, двух слуг и повара-брахмана — 6.258–268; собрание учёных в доме
-      братьев — Антья 3.171–206. Sen 1911, с. 500 толкует сумму как рупии.
+      братьев — Антья 3.171–206. Sen 1911, с. 500 толкует сумму как рупии. Bhaduri (2001, с. 120–121, 136): Маджумдары
+      — откупщики (*иджарадары*) Саптаграма: 20 лакхов сбора, 12 — казне, 8 — себе; мусульманин-*чаудхури* злился, что
+      его обделили долей (по ЧЧ Антья 6); по Тарафдару, такие откупщики стали наследственными помещиками лишь в смуту
+      1538–1576.
     en: >-
       Hiranya collects 'twenty lakhs' in revenue and passes twelve to the sultan (the unit is not named: bara laksha
       deya rajaya, sadhe bisha laksha) — CC Antya 6.17–19; 'rich as Indra, his wife like an apsara' — 6.39; Raghunatha
       sleeps in the Durga pavilion under guard — 6.155–156; a hundred coins and seven tolas of gold for Nityananda's
       festival — 6.146, 6.153; the parents send 400 coins, two servants and a brahmin cook to Puri — 6.258–268; an
       assembly of scholars in the brothers' house — Antya 3.171–206. Sen 1911, p. 500, takes the sum as rupees.
+      Bhaduri (2001, p. 120–121, 136): the Majumdars were revenue farmers (*ijaradar*) of Saptagram: 20 lakhs
+      collected, 12 to the treasury, 8 kept; the Muslim *chaudhuri* was angry at being denied his share (after CC
+      Antya 6); per Tarafdar such farmers became hereditary landlords only in the turmoil of 1538–1576.
   text:
     ru: >-
       Братья Хиранья и Говардхана Маджумдары из Саптаграма откупали у султана сбор податей с целой округи: собирали
@@ -406,7 +412,8 @@
       money, servants and a cook.
   hagiography: ["ЧЧ Антья 6.17–34", "ЧЧ Антья 6.39", "ЧЧ Антья 6.146–156", "ЧЧ Антья 6.163–176", "ЧЧ Антья 6.258–268",
                 "ЧЧ Антья 3.165–206"]
-  sources: ["Sen 1911, с. 500 (20 лакхов дохода, 12 — казне; Сен — «рупии»)"]
+  sources: ["Sen 1911, с. 500 (20 лакхов дохода, 12 — казне; Сен — «рупии»)",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 119–121, 136–137"]
   images: []
   game: {model: "поместье: кирпичный дурга-мандап с колоннами, несколько дворов, стража у ворот, конюшня",
          where: ["saptagram/majumdar-estate"], notes: "события — пуринский период Господа (после 1514 г.)"}

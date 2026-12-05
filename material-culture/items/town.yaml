@@ -305,7 +305,10 @@
       ана, 4 аны = кахан, 4 кахана = рупия. Пиреш (1512–15): в Бенгалии каури зовут *кури*; 80 каури = пан, 16 панов =
       кахан (1280 каури), 7 каханов = серебряная танка (8960 каури); хорошая курица — ок. 448 каури; бенгальские каури
       крупнее, с жёлтой полоской, привозятся с Мальдив, ходят только в Бенгалии и Ориссе (а также в Аракане и
-      Мартабане) и принимаются «как золото» (с. 93–95).
+      Мартабане) и принимаются «как золото» (с. 93–95). Bhaduri (2001, с. 187, 193, 196): при Сенах 1280 каури = 1
+      тангка; разменное серебро у султанов не прижилось — мелочь стоила так дёшево, что хватало каури; у Мукундарама
+      «тангка» и «ана» — счётные единицы каури; каури везли с Мальдив, ходили и в Аракане, Пегу, Ориссе; Ма Хуань
+      называет их *каоли*.
     en: >-
       Cowries as Bengal's money are attested c. 1240 (Tabaqat-i-Nasiri), c. 1350 (Ibn Battuta), in 1561 and 1586
       (Portuguese and Italian writers) — Hobson-Jobson 1903, pp. 269–270; reckoning in cowries in Mukundaram (c.
@@ -318,7 +321,11 @@
       gandas = pan, 4 pans = ana, 4 anas = kahan, 4 kahans = rupee. Pires (1512–15): in Bengal cowries are called
       *cury*; 80 cowries = pan, 16 pans = kahan (1,280 cowries), 7 kahans = a silver tanka (8,960 cowries); a good
       chicken costs about 448 cowries; Bengal cowries are larger, with a yellow stripe, come from the Maldives, are
-      current only in Bengal and Orissa (also Arakan and Martaban) and are accepted 'as gold' (pp. 93–95).
+      current only in Bengal and Orissa (also Arakan and Martaban) and are accepted 'as gold' (pp. 93–95). Bhaduri
+      (2001, p. 187, 193, 196): under the Senas 1280 cowries = 1 tanka; small silver change never caught on under the
+      sultans — petty goods were so cheap that cowries sufficed; in Mukundaram 'tanka' and 'ana' are units for
+      counting cowries; cowries came from the Maldives and circulated in Arakan, Pegu and Orissa too; Ma Huan calls
+      them *kaoli*.
   text:
     ru: >-
       Мелкой монетой Бенгалии были маленькие белые раковины каури, которые привозили с Мальдивских островов в обмен на
@@ -341,7 +348,8 @@
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 126",
             "Tarafdar, Husain Shahi Bengal (1965), с. 151–152",
             "Banglapedia, ст. «Cowrie»",
-            "Pires, Suma Oriental (ed. Cortesão 1944), p. 93–95"]
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 93–95",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 187, 193, 196"]
   images: []
   game: {model: "горсть белых раковин Cypraea moneta, нанизанных или в мешочке; счёт четвёрками",
          where: ["navadvipa/market"]}
