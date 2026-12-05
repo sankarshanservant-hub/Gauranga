@@ -38,6 +38,18 @@ for it in items:
         if not str(im.get('license', '')).startswith(FREE): w(f"лицензия {im.get('license')!r} не свободная?")
         for k in ('author', 'url'):
             if not im.get(k): w(f"изображение {im.get('file')}: нет {k}")
+aliases = {}
+for it in items:
+    al = it.get('aliases') or []
+    if not isinstance(al, list): errs.append(f"{it['_file']}: {it.get('id')}: aliases — список"); continue
+    for a in al:
+        if a in seen: errs.append(f"{it['_file']}: {it.get('id')}: алиас {a} совпадает с существующим id (в {seen[a]})")
+        if a in aliases: errs.append(f"{it['_file']}: {it.get('id')}: алиас {a} уже у {aliases[a]}")
+        aliases[a] = it.get('id')
+for it in items:
+    for s in it.get('see') or []:
+        if s not in seen and s not in aliases: errs.append(f"{it['_file']}: {it.get('id')}: see → несуществующий id {s}")
+        elif s in aliases: errs.append(f"{it['_file']}: {it.get('id')}: see → алиас {s}, нужно {aliases[s]}")
 nosrc = [it.get('id') for it in items if not (it.get('hagiography') or it.get('sources'))]
 for e in errs: print('ОШИБКА', e)
 if nosrc: print(f'ВНИМАНИЕ: без единой ссылки (hagiography и sources пусты): {len(nosrc)} — {", ".join(nosrc)}')

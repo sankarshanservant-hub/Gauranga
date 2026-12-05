@@ -121,6 +121,7 @@ def main():
             it['_file'] = os.path.basename(f)
             items.append(it)
     ids = {it['id'] for it in items}
+    alias = {a: it['id'] for it in items for a in it.get('aliases') or []}
 
     # связи с базой лил
     lilas = json.load(open(os.path.join(ROOT, 'lila-db', 'export', 'lilas.json'), encoding='utf-8'))
@@ -147,11 +148,11 @@ def main():
         for au in it.get('audio') or []:
             media.append({'type': 'audio', 'file': au.get('file'), 'license': au.get('license'), 'author': au.get('author'),
                           'url': au.get('url'), 'item': it['id']})
-        see = [s for s in it.get('see') or [] if s in ids]
-        bad_see += [(it['id'], s) for s in it.get('see') or [] if s not in ids]
+        see = list(dict.fromkeys(alias.get(s, s) for s in it.get('see') or [] if alias.get(s, s) in ids))
+        bad_see += [(it['id'], s) for s in it.get('see') or [] if alias.get(s, s) not in ids]
         r = it.get('rubric')
         out_items.append({
-            'id': it['id'], 'kind': it.get('kind', 'item'),
+            'id': it['id'], 'aliases': it.get('aliases') or [], 'kind': it.get('kind', 'item'),
             'title': it.get('title'), 'text': it.get('text'),
             'rubric': r, 'rubric_title': {'ru': RUBRIC_RU.get(r), 'en': RUBRIC_EN.get(r)},
             'evidence': {'level': it.get('era_evidence'), 'label': EVID.get(it.get('era_evidence')), 'note': it.get('evidence_note')},
@@ -169,6 +170,7 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     dump = lambda name, obj: json.dump(obj, open(os.path.join(OUT, name), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     dump('items.json', out_items)
+    dump('aliases.json', dict(sorted(alias.items())))
     dump('recipes.json', recipes)
     dump('units.json', units)
     dump('media.json', media)

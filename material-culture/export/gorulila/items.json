@@ -1,6 +1,7 @@
 [
  {
   "id": "mc-kaccha-pakka",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пища «на воде» и пища «на гхи»: что можно делить с чужими",
@@ -58,6 +59,7 @@
  },
  {
   "id": "mc-kitchen-purity",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Правила чистой стряпни: не пробовать, не прерываться, не оставлять на завтра",
@@ -118,6 +120,7 @@
  },
  {
   "id": "mc-kantha",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кантха — стёганое одеяло из старых тканей",
@@ -187,6 +190,7 @@
  },
  {
   "id": "mc-cold-season",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Холодный сезон: как согревались",
@@ -249,6 +253,7 @@
  },
  {
   "id": "mc-ascetic-bed",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Постель: от банановой коры до шёлка",
@@ -308,6 +313,7 @@
  },
  {
   "id": "mc-hand-fan",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Опахала: пальмовый лист, павлиньи перья, чамара",
@@ -377,6 +383,7 @@
  },
  {
   "id": "mc-sital-pati",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шитал-пати — «прохладная циновка»",
@@ -428,14 +435,17 @@
  },
  {
   "id": "mc-hot-season",
+  "aliases": [
+   "mc-summer-heat"
+  ],
   "kind": "item",
   "title": {
-   "ru": "Зной: как спасались от жары",
-   "en": "The heat: escaping the hot season"
+   "ru": "Зной (гришма): как спасались от жары",
+   "en": "The heat (grishma): escaping the hot season"
   },
   "text": {
-   "ru": "В месяцы *вайшакха* и *джьяйштха* (апрель–июнь) солнце палит нещадно. День начинали до рассвета, а в полуденный зной, поев, отдыхали в тени, пока кто-нибудь растирал стопы или обмахивал опахалом; дела и праздники переносили на вечер — Вишвамбхару стали наряжать к свадьбе, лишь «когда спала полуденная жара». Тело умащали сандаловой пастой: она холодит кожу, поэтому летом сандалом умащают и Божество. Пили воду из пористых глиняных кувшинов, много раз в день купались, спали на прохладных циновках, на веранде или во дворе.",
-   "en": "In the months of *Vaishakha* and *Jyaishtha* (April–June) the sun beats down mercilessly. The day began before dawn; in the midday heat, after eating, people rested in the shade while someone massaged their feet or fanned them; business and festivities moved to the evening — Vishvambhara was dressed for His wedding only \"when the midday heat abated\". The body was anointed with sandal paste, which cools the skin; that is why in summer the Deity too is anointed with sandal. People drank from porous clay jars, bathed many times a day, and slept on cool mats, on the veranda or in the courtyard."
+   "ru": "В месяцы *вайшакха* и *джьяйштха* (апрель–июнь) солнце в Бенгалии и Ориссе палит нещадно: земля трескается, пруды мелеют. День начинали до рассвета, дела делали утром и вечером, а в полуденный зной, поев, отдыхали в тени, на веранде, пока кто-нибудь растирал стопы или обмахивал опахалом из пальмового листа; праздники переносили на вечер — Вишвамбхару стали наряжать к свадьбе, лишь «когда спала полуденная жара». Пили воду из пористых глиняных кувшинов и прохладительное из беля с сахаром, много раз в день купались, спали на прохладных циновках. Тело умащали сандаловой пастой — она холодит кожу, поэтому летом сандалом умащают и Божество: Мадхавендра Пури нёс для Гопала сандал из далёкой Малайи. А в Пури полуденный песок у моря обжигал, как огонь: Санатана, считая себя недостойным пройти мимо храмовых слуг, шёл по нему и стёр ноги в волдыри.",
+   "en": "In the months of *Vaishakha* and *Jyaishtha* (April–June) the sun beats down mercilessly on Bengal and Orissa: the earth cracks and the ponds run low. The day began before dawn, work was done in the morning and evening, and in the midday heat, after eating, people rested in the shade, on the veranda, while someone massaged their feet or fanned them with a palm-leaf fan; festivities moved to the evening — Vishvambhara was dressed for His wedding only \"when the midday heat abated\". People drank from porous clay jars and a cooling drink of bel and sugar, bathed many times a day and slept on cool mats. The body was anointed with sandal paste, which cools the skin; that is why in summer the Deity too is anointed with sandal — Madhavendra Puri carried sandalwood for Gopala from distant Malaya. And in Puri the noonday sand by the sea burned like fire: Sanatana, thinking himself unworthy to pass the temple servants, walked on it and blistered his feet."
   },
   "rubric": "home",
   "rubric_title": {
@@ -449,8 +459,8 @@
     "en": "from the hagiographies"
    },
    "note": {
-    "ru": "Сандал Гопинатхе «в летний зной» — ЧЧ Мадхья 4.165 (ср. Чандана-ятра); «когда спала полуденная жара» — ЧБ Ади 15.126; полуденный отдых Господа после еды, Говинда растирает стопы — ЧЧ Антья 10.83–91; зной месяца джьяйштха — ЧЧ Антья 20.109; кувшины с прохладной водой у трапезы — ЧЧ Мадхья 15.220; опахала — см. mc-hand-fan. Шитал-пати — Mukharji 1888, с. 311–312.",
-    "en": "Sandal for Gopinatha \"in the summer heat\" — CC Madhya 4.165 (cf. Chandana-yatra); \"when the midday heat abated\" — CB Adi 15.126; the Lord's midday rest after the meal, Govinda massaging His feet — CC Antya 10.83–91; the heat of the month of Jyaishtha — CC Antya 20.109; pots of cool water at the meal — CC Madhya 15.220; fans — see mc-hand-fan. Shital-pati — Mukharji 1888, pp. 311–312."
+    "ru": "Сандал Гопинатхе «в летний зной» — ЧЧ Мадхья 4.165 (ср. Чандана-ятра); «когда спала полуденная жара» — ЧБ Ади 15.126; полуденный отдых Господа после еды, Говинда растирает стопы — ЧЧ Антья 10.83–91; зной месяца джьяйштха — ЧЧ Антья 20.109; кувшины с прохладной водой у трапезы — ЧЧ Мадхья 15.220; опахала — см. mc-hand-fan. Шитал-пати — Mukharji 1888, с. 311–312. [Из слитой карточки mc-summer-heat] Санатана идёт к Господу в полдень по прибрежному песку, «подобному огню», ноги в волдырях; Господь: «почему не через Львиные врата — там прохладнее?» — ЧЧ Антья 4.118–124; «испытал под палящим солнцем месяца джьяйштха» — Антья 20.109; Гопала просит сандала из Малайи, чтобы унять «жар», летнее умащение сандалом — ЧЧ Мадхья 4.106, 4.165; «когда полуденная жара спала» — ЧБ Ади 15.126.",
+    "en": "Sandal for Gopinatha \"in the summer heat\" — CC Madhya 4.165 (cf. Chandana-yatra); \"when the midday heat abated\" — CB Adi 15.126; the Lord's midday rest after the meal, Govinda massaging His feet — CC Antya 10.83–91; the heat of the month of Jyaishtha — CC Antya 20.109; pots of cool water at the meal — CC Madhya 15.220; fans — see mc-hand-fan. Shital-pati — Mukharji 1888, pp. 311–312. [From merged card mc-summer-heat] Sanatana comes to the Lord at noon along beach sand \"like fire\", his feet blistered; the Lord: \"why not by the Lion Gate — it is cooler?\" — CC Antya 4.118–124; \"tested under the burning sun of Jyaishtha\" — Antya 20.109; Gopala asks for sandalwood from Malaya to soothe His \"heat\", the summer anointing with sandal — CC Madhya 4.106, 4.165; \"when the midday heat had abated\" — CB Adi 15.126."
    }
   },
   "hagiography": [
@@ -458,15 +468,19 @@
    "ЧБ Ади 15.126",
    "ЧЧ Антья 10.83–91",
    "ЧЧ Антья 20.109",
-   "ЧЧ Мадхья 15.220"
+   "ЧЧ Мадхья 15.220",
+   "ЧЧ Антья 4.118–124",
+   "ЧЧ Мадхья 4.106"
   ],
   "sources": [
    "Mukharji 1888, с. 311–314"
   ],
   "lilas": [
    "cb-0109",
+   "cc-1028",
    "cc-1031",
    "cc-2089",
+   "cc-4044",
    "cc-4101",
    "cc-4172"
   ],
@@ -476,10 +490,11 @@
   "recipe": null,
   "quantities": [],
   "game": {
-   "model": "полдень: пустая улица, люди дремлют на веранде на циновках; запотевший глиняный кувшин; сандаловая паста на лбу и руках",
+   "model": "полдень: пустая улица, люди дремлют на веранде на циновках; запотевший глиняный кувшин; сандаловая паста на лбу и руках; марево над песком, выцветшая трава, обмелевший пруд; опахало из пальмового листа",
    "where": [
     "mishra-house/courtyard",
-    "navadvipa/lane"
+    "navadvipa/lane",
+    "puri/beach"
    ]
   },
   "internal": {
@@ -490,6 +505,7 @@
  },
  {
   "id": "mc-oil-before-bath",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Масло перед омовением",
@@ -559,6 +575,7 @@
  },
  {
   "id": "mc-cleansers",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Вместо мыла: глина Ганги, амалаки, щёлок",
@@ -621,6 +638,7 @@
  },
  {
   "id": "mc-teeth-cleaning",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Чистка зубов и полоскание рта",
@@ -682,6 +700,7 @@
  },
  {
   "id": "mc-laundry",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Стирка и прачка (дхоба)",
@@ -747,6 +766,7 @@
  },
  {
   "id": "mc-monsoon",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Сезон дождей",
@@ -827,6 +847,7 @@
  },
  {
   "id": "mc-cm-durbala-shopping",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Поход служанки на рынок: счёт Дурбалы",
@@ -927,6 +948,7 @@
  },
  {
   "id": "mc-cm-gold-to-moneychanger",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Продажа перстня меняле: вес на рати, проба на камне",
@@ -991,6 +1013,7 @@
  },
  {
   "id": "mc-cm-settler-lease",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Как заселяли новый город: льготы поселенцам",
@@ -1041,6 +1064,7 @@
  },
  {
   "id": "mc-cm-mulla-and-maktab",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Мусульманский квартал: мулла, забой, мактаб",
@@ -1098,6 +1122,7 @@
  },
  {
   "id": "mc-cm-pregnancy-cravings",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Беременность по месяцам и прихоти (садх)",
@@ -1148,6 +1173,7 @@
  },
  {
   "id": "mc-cm-ganga-route",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Путь купца по Ганге: от Навадвипы до Калигхата",
@@ -1204,6 +1230,7 @@
  },
  {
   "id": "mc-cm-sea-ships",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Морские корабли купца: семь «динга»",
@@ -1254,6 +1281,7 @@
  },
  {
   "id": "mc-cm-simhala-barter",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Обмен «одно на другое»: товары купца на Ланке",
@@ -1304,6 +1332,7 @@
  },
  {
   "id": "mc-cm-poor-hunters-year",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Год бедной охотницы (бāромāсья Пхуллары)",
@@ -1354,6 +1383,7 @@
  },
  {
   "id": "mc-cm-poet-flight-tax",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Как поэт бежал от сборщиков податей (ок. 1590)",
@@ -1404,6 +1434,7 @@
  },
  {
   "id": "mc-cm-stri-achar",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Женские свадебные обряды: нить, драка у ворот, «плата за подъём»",
@@ -1454,6 +1485,7 @@
  },
  {
   "id": "mc-cm-hunters-wedding",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Свадьба охотников: выкуп и лук в приданое",
@@ -1511,6 +1543,7 @@
  },
  {
   "id": "mc-cm-birth-days",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Дни после родов: отвар, Шаштхи, «восемь бобов»",
@@ -1561,6 +1594,7 @@
  },
  {
   "id": "mc-cm-womans-toilette",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Туалет знатной женщины: гребень, зеркало с ручкой, цирюльница",
@@ -1611,6 +1645,7 @@
  },
  {
   "id": "mc-cm-wedding-gifts",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Свадебные дары и приданое купцов",
@@ -1661,6 +1696,7 @@
  },
  {
   "id": "mc-cm-lullaby",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Колыбельная матери",
@@ -1711,6 +1747,7 @@
  },
  {
   "id": "mc-sari-names",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Как звали сари: «вода Ганги», «искра пламени», «грозовая туча»",
@@ -1777,6 +1814,7 @@
  },
  {
   "id": "mc-jamdani",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Узор, вытканный на муслине (джамдани)",
@@ -1838,6 +1876,7 @@
  },
  {
   "id": "mc-namabali",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Намабали — ткань с именами Бога (⚠ поздняя)",
@@ -1893,6 +1932,7 @@
  },
  {
   "id": "mc-snana-anavasara",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Снана-ятра и анавасара: Господь «болеет»",
@@ -1952,6 +1992,7 @@
  },
  {
   "id": "mc-dayitas",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Дайты — служители, несущие Джаганнатху",
@@ -2007,6 +2048,7 @@
  },
  {
   "id": "mc-jaya-vijaya-gate",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Врата Джая-Виджая: указы царей на камне",
@@ -2058,6 +2100,7 @@
  },
  {
   "id": "mc-navakalevara",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Наваколевара — «новое тело» Джаганнатхи",
@@ -2108,6 +2151,7 @@
  },
  {
   "id": "mc-kalapahar-1568",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "1568: Калапахар и скитания Джаганнатхи",
@@ -2157,6 +2201,7 @@
  },
  {
   "id": "mc-dice-and-pigeons",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кости и голуби: забавы взрослых",
@@ -2212,6 +2257,7 @@
  },
  {
   "id": "mc-blacksmith",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кузнец (камар)",
@@ -2269,6 +2315,7 @@
  },
  {
   "id": "mc-tailor-darji",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Портной (дарджи)",
@@ -2325,6 +2372,7 @@
  },
  {
   "id": "mc-marriage-age",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "В каком возрасте женили",
@@ -2386,6 +2434,7 @@
  },
  {
   "id": "mc-itinerant-healers",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Бродячие лекари: прокол селезёнки и снятие бельма",
@@ -2436,6 +2485,7 @@
  },
  {
   "id": "mc-town-quarters",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Город по кварталам: кто где жил",
@@ -2489,6 +2539,7 @@
  },
  {
   "id": "mc-child-ornaments",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Украшения младенца",
@@ -2550,6 +2601,7 @@
  },
  {
   "id": "mc-sari",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Сари",
@@ -2641,6 +2693,7 @@
  },
  {
   "id": "mc-sindur-kunkuma",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Синдур и кумкума",
@@ -2702,6 +2755,7 @@
  },
  {
   "id": "mc-dhoti-uttariya",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Дхоти и уттарья",
@@ -2796,6 +2850,7 @@
  },
  {
   "id": "mc-tilak-shikha-thread",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Тилака, шикха и шнур",
@@ -2877,6 +2932,7 @@
  },
  {
   "id": "mc-shankha-bangles",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Раковинные браслеты (шакха) и железный браслет",
@@ -2955,6 +3011,7 @@
  },
  {
   "id": "mc-bengal-cotton",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Хлопок Бенгалии",
@@ -3019,6 +3076,7 @@
  },
  {
   "id": "mc-spinning",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Прялка и веретено",
@@ -3079,6 +3137,7 @@
  },
  {
   "id": "mc-loom",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Ткацкий станок в яме",
@@ -3134,6 +3193,7 @@
  },
  {
   "id": "mc-muslin",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Муслин: «текучая вода» и «ночная роса»",
@@ -3225,6 +3285,7 @@
  },
  {
   "id": "mc-silk-kinds",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шёлк: пат, тасар, мунга",
@@ -3302,6 +3363,7 @@
  },
  {
   "id": "mc-silk-for-worship",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шёлк для поклонения и в награду",
@@ -3364,6 +3426,7 @@
  },
  {
   "id": "mc-dyes",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Краски для ткани: индиго, аль, сафлор, куркума, охра",
@@ -3425,6 +3488,7 @@
  },
  {
   "id": "mc-cloth-border",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кайма ткани: кто какую носил",
@@ -3476,6 +3540,7 @@
  },
  {
   "id": "mc-kaupina-bahirvasa",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Каупина и бахирвас — одежда отречённого",
@@ -3543,6 +3608,7 @@
  },
  {
   "id": "mc-aruna-vastra",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Алая ткань санньяси (аруна-васана)",
@@ -3611,14 +3677,17 @@
  },
  {
   "id": "mc-danda-kamandalu",
+  "aliases": [
+   "mc-danda"
+  ],
   "kind": "item",
   "title": {
-   "ru": "Данда и камандалу",
-   "en": "Danda and kamandalu"
+   "ru": "Данда и камандалу: посох санньяси и сломанная данда",
+   "en": "Danda and kamandalu: the sannyasi's staff and the broken danda"
   },
   "text": {
-   "ru": "Посох-данда и сосуд для воды камандалу — знаки санньяси, их вручают вместе с алой тканью. Данда Махапрабху была из бамбука; Он говорил, что в ней пребывают все боги, и звал её Своей единственной спутницей. По дороге в Пури Нитьянанда, державший её, переломил данду на три части и бросил в реку Бхарги близ Камалапура: по Его словам, Тому, Кого Он носит в сердце, не пристало носить палку. Камандалу носили как кувшин для воды — у Нитьянанды он был обёрнут плетёным тростником.",
-   "en": "The staff (danda) and the water pot (kamandalu) are the sannyasi's insignia, given together with the ochre cloth. Mahaprabhu's danda was of bamboo; He said all the gods dwell in it and called it His only companion. On the road to Puri Nityananda, who was holding it, broke it in three and threw it into the river Bhargi near Kamalapura: the One He carried in His heart, He said, should not have to carry a stick. The kamandalu served as a water pot — Nityananda's was wrapped in woven cane."
+   "ru": "Посох-данда и сосуд для воды камандалу — знаки санньяси и всё его имущество; их вручают вместе с алой тканью. Махапрабху получил данду в Катве. Она была из бамбука; Господь говорил, что в ней пребывают все боги, и звал её Своей единственной спутницей. По дороге в Пури, уходя в храм Шивы, Он оставил её Нитьянанде, и Тот со смехом сказал посоху: «Неправильно, что Тот, Кого Я ношу в сердце, должен носить тебя», — переломил данду на три части и бросил в реку Бхарги близ Камалапура. Господь огорчился: «Вы не уберегли Моё единственное богатство!» — и пошёл в Пури один. Вайшнавы видят в этом смысл: Нитьянанда освобождает Господа от внешнего знака отречения ради Его любви. Камандалу носили как кувшин для воды — у Нитьянанды он был обёрнут плетёным тростником.",
+   "en": "The staff (danda) and the water pot (kamandalu) are the sannyasi's insignia and all he owns; they are given together with the ochre cloth. Mahaprabhu received His danda at Katwa. It was of bamboo; the Lord said all the gods dwell in it and called it His only companion. On the way to Puri, going into a Shiva temple, He left it with Nityananda, who laughingly told the staff, \"It is not right that the One I carry in My heart should carry you,\" broke it in three and threw it into the river Bhargi near Kamalapura. The Lord was upset — \"You did not guard My only wealth!\" — and went on to Puri alone. Vaishnavas see the meaning: Nityananda frees the Lord from an outer sign of renunciation for the sake of His love. The kamandalu served as a water pot — Nityananda's was wrapped in woven cane."
   },
   "rubric": "dress",
   "rubric_title": {
@@ -3632,8 +3701,8 @@
     "en": "from the hagiographies"
    },
    "note": {
-    "ru": "ЧБ Мадхья 28.163 (данда и камандалу при санньясе); ЧБ Антья 2.203–232 (данда — бамбуковая трость, «в ней все боги»; Нитьянанда ломает её на три части; «триданда»); ЧЧ Мадхья 7.20; ЧБ Мадхья 5.62–73 (Нитьянанда ломает свою данду и камандалу, обломки — в Гангу); ЧБ Мадхья 3.144 (сосуд, обёрнутый тростником); ЧБ Антья 6.20, Мурари 4.23.14 (железный посох Нитьянанды).",
-    "en": "CB Madhya 28.163 (danda and kamandalu at sannyasa); CB Antya 2.203–232 (the danda a bamboo staff, \"all gods dwell in it\"; Nityananda breaks it in three; \"tridanda\"); CC Madhya 7.20; CB Madhya 5.62–73 (Nityananda breaks His own danda and kamandalu, the pieces go into the Ganga); CB Madhya 3.144 (a pot wrapped in cane); CB Antya 6.20, Murari 4.23.14 (Nityananda's iron staff)."
+    "ru": "ЧБ Мадхья 28.163 (данда и камандалу при санньясе); ЧБ Антья 2.203–232 (данда — бамбуковая трость, «в ней все боги»; Нитьянанда ломает её на три части; «триданда»); ЧЧ Мадхья 7.20; ЧБ Мадхья 5.62–73 (Нитьянанда ломает свою данду и камандалу, обломки — в Гангу); ЧБ Мадхья 3.144 (сосуд, обёрнутый тростником); ЧБ Антья 6.20, Мурари 4.23.14 (железный посох Нитьянанды). [Из слитой карточки mc-danda] Данда и камандалу при санньясе — ЧБ Мадхья 28.163; Нитьянанда ломает данду на три части и бросает в реку Бхаргинади у Камалапура — ЧЧ Мадхья 5.141–158; ЧБ Антья 2.203–207 (Джагадананда носил данду Господа); упрёк Махапрабху — ЧЧ Мадхья 7.20. Санньяси Шанкаровой линии (ека-данди) — по ЧЧ Мадхья 6.72 и др. См. также mc-pilgrim-on-foot.",
+    "en": "CB Madhya 28.163 (danda and kamandalu at sannyasa); CB Antya 2.203–232 (the danda a bamboo staff, \"all gods dwell in it\"; Nityananda breaks it in three; \"tridanda\"); CC Madhya 7.20; CB Madhya 5.62–73 (Nityananda breaks His own danda and kamandalu, the pieces go into the Ganga); CB Madhya 3.144 (a pot wrapped in cane); CB Antya 6.20, Murari 4.23.14 (Nityananda's iron staff). [From merged card mc-danda] Danda and kamandalu at sannyasa — CB Madhya 28.163; Nityananda breaks the danda into three and throws it into the Bhargi river near Kamalapura — CC Madhya 5.141–158; CB Antya 2.203–207 (Jagadananda carried the Lord's danda); Mahaprabhu's reproach — CC Madhya 7.20. Sannyasis of Shankara's line (eka-dandi) — per CC Madhya 6.72 etc. See also mc-pilgrim-on-foot."
    }
   },
   "hagiography": [
@@ -3643,7 +3712,8 @@
    "ЧЧ Мадхья 7.20",
    "ЧБ Мадхья 5.62–73",
    "ЧБ Мадхья 3.144",
-   "ЧБ Антья 6.20"
+   "ЧБ Антья 6.20",
+   "ЧБ Антья 2.203–207"
   ],
   "sources": [
    "Michell (ed.), Brick Temples of Bengal (1983), p. 138; fig. 391"
@@ -3664,10 +3734,11 @@
   "recipe": null,
   "quantities": [],
   "game": {
-   "model": "бамбуковый посох в рост человека (≈1,8 м) с узлами; камандалу — сосуд из сушёной тыквы/глины/латуни с ручкой, в оплётке",
+   "model": "бамбуковый посох в рост человека (≈1,7–1,8 м) с узлами; камандалу — сосуд из сушёной тыквы/глины/латуни с ручкой, в оплётке",
    "where": [
     "katwa",
-    "road-to-puri"
+    "road-to-puri",
+    "puri/road"
    ]
   },
   "internal": {
@@ -3679,12 +3750,13 @@
      "use": "как держат данду и камандалу; ⚠ терракота XIX в."
     }
    ],
-   "todo": "Материал камандалу Господа в житиях не назван (тыква-лаука? глина?) — вопрос к специалисту.",
+   "todo": "Материал камандалу Господа в житиях не назван (тыква-лаука? глина?) — вопрос к специалисту. | «смысл» — дать по комментарию Бхактисиддханты (Анубхашья к ЧЧ Мадхья 5.158) своими словами",
    "file": "dress2.yaml"
   }
  },
  {
   "id": "mc-sannyasa-shaving",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Бритьё головы: цирюльник в Катве",
@@ -3753,6 +3825,7 @@
  },
  {
   "id": "mc-widow-dress",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Вдова: белая ткань без украшений",
@@ -3820,6 +3893,7 @@
  },
  {
   "id": "mc-bhota-kambala",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шерстяной плед за три монеты",
@@ -3875,6 +3949,7 @@
  },
  {
   "id": "mc-wealthy-brahmin",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Убор богатого брахмана: Пундарика Видьянидхи",
@@ -3930,6 +4005,7 @@
  },
  {
   "id": "mc-king-attire",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Царь и его знаки: Пратапарудра",
@@ -3987,6 +4063,7 @@
  },
  {
   "id": "mc-muslim-dress",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Одежда мусульман Бенгалии",
@@ -4054,6 +4131,7 @@
  },
  {
   "id": "mc-turban",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Тюрбан",
@@ -4131,6 +4209,7 @@
  },
  {
   "id": "mc-mens-hair",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Длинные волосы мужчин и узел на макушке",
@@ -4199,6 +4278,7 @@
  },
  {
   "id": "mc-womens-festive-attire",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Праздничный убор женщин Надии",
@@ -4261,6 +4341,7 @@
  },
  {
   "id": "mc-alta",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Алта — красная краска для стоп",
@@ -4312,6 +4393,7 @@
  },
  {
   "id": "mc-footwear",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Обувь: деревянные кхарам и босые ноги",
@@ -4377,6 +4459,7 @@
  },
  {
   "id": "mc-umbrella",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Зонт (чхатра)",
@@ -4445,6 +4528,7 @@
  },
  {
   "id": "mc-tulasi-mala",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Туласи-мала: бусы и чётки",
@@ -4517,6 +4601,7 @@
  },
  {
   "id": "mc-cloth-end-uses",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Край накидки: узелок, веер, знак смирения",
@@ -4585,6 +4670,7 @@
  },
  {
   "id": "mc-child-dress",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Одежда ребёнка",
@@ -4653,6 +4739,7 @@
  },
  {
   "id": "mc-embassy-pandua-1415",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Китайское посольство в Пандуа (1415)",
@@ -4706,6 +4793,7 @@
  },
  {
   "id": "mc-dawn-musicians",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Утренние музыканты у ворот знати",
@@ -4758,6 +4846,7 @@
  },
  {
   "id": "mc-tiger-tamer",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Укротитель с тигром на цепи",
@@ -4808,6 +4897,7 @@
  },
  {
   "id": "mc-village-feeds-poor",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Деревня кормит своих бедных по очереди",
@@ -4858,6 +4948,7 @@
  },
  {
   "id": "mc-bark-paper",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Бумага из коры",
@@ -4915,6 +5006,7 @@
  },
  {
   "id": "mc-straw-village",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Деревня на сезон: соломенный городок у кораблей",
@@ -4965,6 +5057,7 @@
  },
  {
   "id": "mc-sugar-trade",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Сахар на вывоз: порошок в кожаных мешках",
@@ -5021,6 +5114,7 @@
  },
  {
   "id": "mc-preserves",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Варенья из имбиря, цитрусов и миробаланов",
@@ -5075,6 +5169,7 @@
  },
  {
   "id": "mc-pakhala",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пакхала — рис в воде (Орисса)",
@@ -5128,6 +5223,7 @@
  },
  {
   "id": "mc-jagannatha-six-baths",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шесть омовений и переодеваний Джаганнатхи в день",
@@ -5179,6 +5275,7 @@
  },
  {
   "id": "mc-cuttack-palace",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Катак: девятиэтажный дворец Мукунда-девы",
@@ -5237,6 +5334,7 @@
  },
  {
   "id": "mc-phullara-market",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Рынок Пхуллары: что почём у охотника",
@@ -5287,6 +5385,7 @@
  },
  {
   "id": "mc-khullana-kitchen",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кухня Кхулланы: обед купеческого дома",
@@ -5346,6 +5445,7 @@
  },
  {
   "id": "mc-hunters-supper",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Ужин охотника: кокосовая скорлупа и глиняная миска",
@@ -5398,6 +5498,7 @@
  },
  {
   "id": "mc-prasad-bazar",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Базар махапрасада в Пури у Мукундарама",
@@ -5455,6 +5556,7 @@
  },
  {
   "id": "mc-grass-cloth",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Ткань «из травы»",
@@ -5508,6 +5610,7 @@
  },
  {
   "id": "mc-gita-govinda-decree",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Указ Пратапарудры: в храме петь только «Гита-говинду»",
@@ -5563,6 +5666,7 @@
  },
  {
   "id": "mc-gauda-citadel",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Гауда: цитадель, ворота и мечети столицы",
@@ -5632,6 +5736,7 @@
  },
  {
   "id": "mc-dandavat",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Дандават — поклон «как палка»",
@@ -5693,6 +5798,7 @@
  },
  {
   "id": "mc-joined-palms",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Сложенные ладони (анджали)",
@@ -5751,6 +5857,7 @@
  },
  {
   "id": "mc-foot-dust",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пыль со стоп и стопа на голове",
@@ -5819,6 +5926,7 @@
  },
  {
   "id": "mc-embrace",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Объятие (алингана)",
@@ -5883,6 +5991,7 @@
  },
  {
   "id": "mc-hari-bol",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "«Хари бол!» — возглас и приветствие",
@@ -5945,6 +6054,7 @@
  },
  {
   "id": "mc-pradakshina",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Обход справа (прадакшина)",
@@ -6012,6 +6122,7 @@
  },
  {
   "id": "mc-grass-in-teeth",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Травинка в зубах — знак смирения",
@@ -6073,6 +6184,7 @@
  },
  {
   "id": "mc-hand-on-head",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Рука на голове — благословение",
@@ -6131,6 +6243,7 @@
  },
  {
   "id": "mc-scholar-titles",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пандит, Мишра, Бхаттачарья, Ачарья: учёные звания",
@@ -6188,6 +6301,7 @@
  },
  {
   "id": "mc-honorifics",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Госани, Тхакур, Прабху, Махашая, Аи: почётные обращения",
@@ -6244,6 +6358,7 @@
  },
  {
   "id": "mc-village-kinship",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Деревенское родство: «дядя», «племянник», «бабушка»",
@@ -6301,6 +6416,7 @@
  },
  {
   "id": "mc-sannyasi-etiquette",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Как приветствуют санньяси и как держится санньяси",
@@ -6362,6 +6478,7 @@
  },
  {
   "id": "mc-women-modesty",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Женская стыдливость и покрывало",
@@ -6421,6 +6538,7 @@
  },
  {
   "id": "mc-temple-conduct",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Поведение у храма: кто не входил и почему",
@@ -6491,6 +6609,7 @@
  },
  {
   "id": "mc-seeing-off",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Проводы в путь",
@@ -6558,6 +6677,7 @@
  },
  {
   "id": "mc-jharikhanda-animals",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Звери Джхарикханды поют «Кришна»",
@@ -6617,6 +6737,7 @@
  },
  {
   "id": "mc-tiger",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Тигр",
@@ -6682,6 +6803,7 @@
  },
  {
   "id": "mc-elephants-horses",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Слоны и кони знати",
@@ -6752,6 +6874,7 @@
  },
  {
   "id": "mc-deer",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Олени",
@@ -6808,6 +6931,7 @@
  },
  {
   "id": "mc-jackal",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шакал",
@@ -6872,6 +6996,7 @@
  },
  {
   "id": "mc-cattle-buffalo",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Быки, буйволы, козы",
@@ -6941,6 +7066,7 @@
  },
  {
   "id": "mc-crocodiles",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Крокодилы Ганги",
@@ -7002,6 +7128,7 @@
  },
  {
   "id": "mc-snakes",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Змеи",
@@ -7064,6 +7191,7 @@
  },
  {
   "id": "mc-koel",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кукушка-кокила",
@@ -7128,6 +7256,7 @@
  },
  {
   "id": "mc-peacock",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Павлин",
@@ -7197,6 +7326,7 @@
  },
  {
   "id": "mc-parrots-mynas",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Попугаи-шука и майны-шари",
@@ -7266,6 +7396,7 @@
  },
  {
   "id": "mc-water-birds",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Водные птицы: чакравака, журавль-сарас, цапли, хамса",
@@ -7333,6 +7464,7 @@
  },
  {
   "id": "mc-crow-kite-owl",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Ворона, коршун, сова",
@@ -7390,6 +7522,7 @@
  },
  {
   "id": "mc-bees",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пчёлы и шмели (бхрамара)",
@@ -7454,6 +7587,7 @@
  },
  {
   "id": "mc-night-insects",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Светлячки, сверчки, цикады, комары",
@@ -7522,6 +7656,7 @@
  },
  {
   "id": "mc-ganga-fish",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Рыбы Ганги",
@@ -7582,6 +7717,7 @@
  },
  {
   "id": "mc-turtles-dolphins",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Черепахи и речные дельфины",
@@ -7641,6 +7777,7 @@
  },
  {
   "id": "mc-monkeys",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Обезьяны",
@@ -7699,6 +7836,7 @@
  },
  {
   "id": "mc-small-birds",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Птицы двора: бюльбюль, горлицы, зимородок, дронго",
@@ -7752,6 +7890,7 @@
  },
  {
   "id": "mc-mango-tree",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Манго",
@@ -7820,6 +7959,7 @@
  },
  {
   "id": "mc-jackfruit",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Джекфрут (канталь)",
@@ -7887,6 +8027,7 @@
  },
  {
   "id": "mc-tamala-tree",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Тамал — тёмное дерево",
@@ -7954,6 +8095,7 @@
  },
  {
   "id": "mc-palms-tal-khejur",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пальмы тал, кхеджур и арека",
@@ -8019,6 +8161,7 @@
  },
  {
   "id": "mc-bel-tree",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Бель (билва)",
@@ -8072,6 +8215,7 @@
  },
  {
   "id": "mc-ashoka-tree",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Ашока",
@@ -8131,6 +8275,7 @@
  },
  {
   "id": "mc-bakula-tree",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Бакула",
@@ -8189,6 +8334,7 @@
  },
  {
   "id": "mc-champaka",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Чампака",
@@ -8250,6 +8396,7 @@
  },
  {
   "id": "mc-ashvattha-pipal",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Ашваттха (пипал)",
@@ -8304,6 +8451,7 @@
  },
  {
   "id": "mc-shimul-cotton-tree",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шимул — хлопковое дерево",
@@ -8359,6 +8507,7 @@
  },
  {
   "id": "mc-jamun-jambu",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Джамбу (джамун)",
@@ -8418,6 +8567,7 @@
  },
  {
   "id": "mc-tamarind",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Тамаринд",
@@ -8477,6 +8627,7 @@
  },
  {
   "id": "mc-amalaki",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Амалаки (дхатри)",
@@ -8538,6 +8689,7 @@
  },
  {
   "id": "mc-lotus",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Лотос",
@@ -8594,6 +8746,7 @@
  },
  {
   "id": "mc-jasmines",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Жасмины: маллика, малати, ютхи, кунда",
@@ -8659,6 +8812,7 @@
  },
  {
   "id": "mc-ketaki",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кетаки (пандан)",
@@ -8714,6 +8868,7 @@
  },
  {
   "id": "mc-kusha-grass",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Трава куша",
@@ -8765,6 +8920,7 @@
  },
  {
   "id": "mc-sugarcane-gur",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Сахарный тростник и гур",
@@ -8828,6 +8984,7 @@
  },
  {
   "id": "mc-mustard-sesame",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Горчица и кунжут — масличные",
@@ -8892,6 +9049,7 @@
  },
  {
   "id": "mc-jute",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Джут (пат)",
@@ -8945,6 +9103,7 @@
  },
  {
   "id": "mc-new-world-plants-absent",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "⚠ Чего ещё не было: растения из Америки",
@@ -9010,6 +9169,7 @@
  },
  {
   "id": "mc-gunja",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Гунджа — красные семена",
@@ -9074,6 +9234,7 @@
  },
  {
   "id": "mc-sal-forest",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Сал — дерево лесов Джхарикханды",
@@ -9136,6 +9297,7 @@
  },
  {
   "id": "mc-shukta",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шукта — горькое первое блюдо",
@@ -9205,6 +9367,7 @@
  },
  {
   "id": "mc-nimba-begun",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Баклажаны с листьями нима (нимба-бегун)",
@@ -9268,6 +9431,7 @@
  },
  {
   "id": "mc-mocha-ghanta",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Моча-гханта — блюдо из бананового соцветия",
@@ -9335,6 +9499,7 @@
  },
  {
   "id": "mc-patol",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Патол — бенгальский огурчик, жареный с бади",
@@ -9402,6 +9567,7 @@
  },
  {
   "id": "mc-dugdha-lau",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Тыквы в молоке: дугдха-лау и дугдха-кушманда",
@@ -9468,6 +9634,7 @@
  },
  {
   "id": "mc-bari",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Бади — сушёные шарики из дала",
@@ -9534,6 +9701,7 @@
  },
  {
   "id": "mc-mankachu",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Манакачу — гигантское таро",
@@ -9601,6 +9769,7 @@
  },
  {
   "id": "mc-shak",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шак — тушёная зелень, любимое блюдо Господа",
@@ -9679,6 +9848,7 @@
  },
  {
   "id": "mc-mudga-supa",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Мудга-супа — дал из мунга",
@@ -9747,6 +9917,7 @@
  },
  {
   "id": "mc-bara",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Бада — жареные лепёшки из дала",
@@ -9813,6 +9984,7 @@
  },
  {
   "id": "mc-pitha-puli",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Питха и пули — рисовые пирожки",
@@ -9884,6 +10056,7 @@
  },
  {
   "id": "mc-payasa",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пайас (параманна) — рис, сваренный в молоке",
@@ -9951,65 +10124,8 @@
   }
  },
  {
-  "id": "mc-gopinatha-kshira",
-  "kind": "item",
-  "title": {
-   "ru": "Кхир Гопинатхи — «амрита-кели»",
-   "en": "Gopinatha's kshira — 'amrita-keli'"
-  },
-  "text": {
-   "ru": "В Ремуне, на пути в Пури, Господу Гопинатхе каждый вечер подносят кхир в двенадцати глиняных горшочках — он зовётся «амрита-кели», «игра нектара». Мадхавендра Пури захотел узнать его вкус, чтобы готовить такой же для своего Гопала, — и тут же устыдился желания. Ночью Гопинатх Сам спрятал один горшочек под Своей одеждой и велел пуджари отдать его Пури, сидевшему на базаре; так Божество прозвали «Кширачора» — «укравший кхир». Пустой горшок Пури разбил и каждый день съедал по черепку, храня осколки в узелке.",
-   "en": "At Remuna, on the road to Puri, Lord Gopinatha is offered kshira every evening in twelve clay pots — it is called \"amrita-keli\", \"the play of nectar\". Madhavendra Puri wished to know its taste so as to cook the same for his Gopala — and at once felt ashamed of the wish. At night Gopinatha Himself hid one pot under His cloth and told the priest to give it to Puri, sitting in the market; so the Deity became known as \"Kshira-chora\", \"who stole the kshira\". Puri broke the empty pot and ate a shard each day, keeping the pieces in a knot of his cloth."
-  },
-  "rubric": "kitchen",
-  "rubric_title": {
-   "ru": "Кухня и еда",
-   "en": "Kitchen and food"
-  },
-  "evidence": {
-   "level": "hagiography",
-   "label": {
-    "ru": "по житиям",
-    "en": "from the hagiographies"
-   },
-   "note": {
-    "ru": "ЧЧ Мадхья 4.115–120 (вечерняя бхога — *кш̣ӣра* в двенадцати глиняных горшочках, «амрита-кели», «Гопинатхера кшира»), 4.127–139 (Гопинатх прячет горшочек для Мадхавендры Пури под Своей накидкой; Пури разбивает пустой горшок на кусочки и хранит в узелке), 4.205–207 (Господу подносят 12 горшочков: 5 Он берёт, 7 отдаёт пуджари). Состав не описан — кхир (рис в молоке или уваренное молоко). Ремуна, Орисса.",
-    "en": "CC Madhya 4.115–120 (the evening bhoga — kshira in twelve clay pots, \"amrita-keli\"), 4.127–139 (Gopinatha hides a pot for Madhavendra Puri under His cloth; Puri breaks the empty pot and keeps the shards in a knot), 4.205–207 (twelve pots offered to the Lord: He takes five, gives seven to the priest). The composition is not described. Remuna, Orissa."
-   }
-  },
-  "hagiography": [
-   "ЧЧ Мадхья 4.1",
-   "ЧЧ Мадхья 4.19–20",
-   "ЧЧ Мадхья 4.115–139",
-   "ЧЧ Мадхья 4.205–207"
-  ],
-  "sources": [],
-  "lilas": [
-   "cc-1025",
-   "cc-1026",
-   "cc-1030",
-   "cc-1033"
-  ],
-  "see": [],
-  "images": [],
-  "audio": [],
-  "recipe": null,
-  "quantities": [],
-  "game": {
-   "model": "ряд из 12 небольших глиняных горшочков (≈ 10–12 см) с кхиром перед Божеством",
-   "where": [
-    "remuna/temple"
-   ],
-   "notes": "горшочки с крышками-шара; один — за складкой одежды Божества"
-  },
-  "internal": {
-   "visual_refs": [],
-   "todo": "PD: Hunter, Orissa 1872 / Mitra, Antiquities of Orissa — Ремуна и «кшира» (кхир) Гопинатхи в XIX в.",
-   "file": "food.yaml"
-  }
- },
- {
   "id": "mc-dadhi-chida",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Дадхи-чида и дугдха-чида — пир в Панихати",
@@ -10071,6 +10187,7 @@
  },
  {
   "id": "mc-ruti-wheat",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Рути и пшеничная мука — редкость на бенгальском столе",
@@ -10129,6 +10246,7 @@
  },
  {
   "id": "mc-mudga-ankura",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пророщенный мунг с имбирём",
@@ -10185,6 +10303,7 @@
  },
  {
   "id": "mc-sugar",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Сахар: гур, кханда, чини, мисри",
@@ -10265,6 +10384,7 @@
  },
  {
   "id": "mc-ladu",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Ладу (наду) — сладкие шарики",
@@ -10331,6 +10451,7 @@
  },
  {
   "id": "mc-ukhda-khaichur",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Укхда и кхаичур — воздушный рис в сиропе с камфорой",
@@ -10390,6 +10511,7 @@
  },
  {
   "id": "mc-khaja",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кхаджа и тила-кхаджа — слоёная сладость",
@@ -10448,6 +10570,7 @@
  },
  {
   "id": "mc-sar-sarapuri",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Сар, сарабхаджа, сарапури — сладости из молочных пенок",
@@ -10509,6 +10632,7 @@
  },
  {
   "id": "mc-jagannatha-sweets",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Сладкий прасад Джаганнатхи: амрита-гутика, манохара и другие",
@@ -10571,6 +10695,7 @@
  },
  {
   "id": "mc-chhana",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Чхана — творог в житиях",
@@ -10640,6 +10765,7 @@
  },
  {
   "id": "mc-ambal",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Амбал и мадхурамла — кислое и кисло-сладкое",
@@ -10702,6 +10828,7 @@
  },
  {
   "id": "mc-kasundi-achar",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кашанди и ачар — горчичный соус и соленья",
@@ -10766,6 +10893,7 @@
  },
  {
   "id": "mc-dadhi-bhat",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Дадхи-бхат с лимоном и имбирём — простая еда, которую любил Господь",
@@ -10830,6 +10958,7 @@
  },
  {
   "id": "mc-coconut-water",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кокосовая вода для Кришны: служение Рагхавы Пандита",
@@ -10894,6 +11023,7 @@
  },
  {
   "id": "mc-buttermilk-rasala",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пахта, расала и шикхарини — молочные напитки",
@@ -10960,6 +11090,7 @@
  },
  {
   "id": "mc-pana-water",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пана и благоуханная вода",
@@ -11034,6 +11165,7 @@
  },
  {
   "id": "mc-kanji",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Канджи (амани) — кислая рисовая вода",
@@ -11097,6 +11229,7 @@
  },
  {
   "id": "mc-rice-varieties",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Сорта риса и как варили бхат",
@@ -11169,6 +11302,7 @@
  },
  {
   "id": "mc-meal-serving",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Как подавали трапезу: гора риса и чашечки по кругу",
@@ -11236,6 +11370,7 @@
  },
  {
   "id": "mc-meal-times",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Когда ели: распорядок дня и трапез",
@@ -11302,6 +11437,7 @@
  },
  {
   "id": "mc-eating-etiquette",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "За трапезой: рядами, Господь первым, омовение рта",
@@ -11373,6 +11509,7 @@
  },
  {
   "id": "mc-shesha-prasad",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шеша — остатки трапезы Господа",
@@ -11433,72 +11570,8 @@
   }
  },
  {
-  "id": "mc-ekadashi-food",
-  "kind": "item",
-  "title": {
-   "ru": "Еда в день экадаши: без зерна",
-   "en": "Food on Ekadashi: no grain"
-  },
-  "text": {
-   "ru": "Дважды в месяц, на одиннадцатый лунный день, вайшнавы не едят зерна — риса, пшеницы, бобовых: едят плоды, молоко, коренья или вовсе постятся, ночь проводят в киртане. Маленький Нимай взял с матери обещание не есть зерна в экадаши — и Шачи с тех пор соблюдала пост. Но Вишну и в экадаши подносят полную бхогу: однажды Нимай, сказавшись больным, потребовал зерновое подношение, которое приготовили для Вишну постившиеся Джагадиша и Хиранья, — и съел его. Наутро, в двадаши, пост прерывают в положенный час.",
-   "en": "Twice a month, on the eleventh lunar day, Vaishnavas eat no grain — rice, wheat, pulses: they eat fruit, milk and roots, or fast completely, and spend the night in kirtan. Little Nimai made His mother promise not to eat grain on Ekadashi — and Shachi kept the fast from then on. Yet Vishnu receives full bhoga even on Ekadashi: once Nimai, pretending to be ill, demanded the grain offering that the fasting Jagadisha and Hiranya had cooked for Vishnu — and ate it. The next morning, on Dvadashi, the fast is broken at the proper hour."
-  },
-  "rubric": "kitchen",
-  "rubric_title": {
-   "ru": "Кухня и еда",
-   "en": "Kitchen and food"
-  },
-  "evidence": {
-   "level": "hagiography",
-   "label": {
-    "ru": "по житиям",
-    "en": "from the hagiographies"
-   },
-   "note": {
-    "ru": "ЧЧ Ади 15.9–10 (Нимай просит мать не есть зерна в экадаши — с тех пор она постится), Ади 14.39 и ЧБ Ади 6.21–29 (в экадаши Джагадиша и Хиранья постятся, но готовят зерновую бхогу Вишну; Нимай «болеет» и просит её); ЧБ Ади 16.261 (в экадаши не спят и поют имена); Лочан, Ади ч. 8, ст. 618; ЧЧ Мадхья 24.335–337 (Санатане велено описать соблюдение экадаши; не поститься в «смешанный» экадаши); «хавишья» в магх — барамасья Джаянанды (строфа 12). Вдовий пост в экадаши — Bose 1881, с. 237 (XIX в.). О самом посте и бдении — см. также mc-ekadashi (worship.yaml); здесь — что едят. Общие виды постов (Achaya 1994, p. 69–70): по дням недели, по лунным дням (экадаши, Джанмаштами), по накшатрам, по месяцам (Карттика) и годовые; пост — не полный отказ, а ограничения: чистое гхи, каменная соль вместо морской, дикий рис вместо пахотного, «только плоды», еда лишь после заката и т. п.",
-    "en": "CC Adi 15.9–10 (Nimai asks His mother not to eat grain on Ekadashi), Adi 14.39 and CB Adi 6.21–29 (Jagadisha and Hiranya fast but cook grain bhoga for Vishnu; Nimai \"falls ill\" and asks for it); CB Adi 16.261 (night-long kirtan); Lochana Adi pt. 8 v. 618; CC Madhya 24.335–337; havishya in Magha — Jayananda's baramasya (st. 12). Widows' fast on Ekadashi — Bose 1881 p. 237. See also mc-ekadashi (worship.yaml) for the fast itself; this card covers what is eaten. General kinds of fast (Achaya 1994, pp. 69–70): by weekday, by lunar day (Ekadashi, Janmashtami), by nakshatra, by month (Kartika) and yearly; a fast is not total abstention but restriction: pure ghee, rock salt instead of sea salt, wild rice instead of ploughed, 'fruit only', eating only after sunset, etc."
-   }
-  },
-  "hagiography": [
-   "ЧЧ Ади 14.39",
-   "ЧЧ Ади 15.9–10",
-   "ЧБ Ади 6.21–29",
-   "ЧБ Ади 16.261",
-   "Лочан, Ади-кханда, ч. 8, ст. 618",
-   "ЧЧ Мадхья 24.335–337",
-   "Джаянанда, барамасья (Васу 1897), строфа 12"
-  ],
-  "sources": [
-   "Bose 1881, с. 237 (вдовы постятся в экадаши)",
-   "Achaya, Indian Food: A Historical Companion (1994), p. 69–70 (fasts)"
-  ],
-  "lilas": [
-   "cb-0047",
-   "cb-0117",
-   "cc-0208",
-   "cc-0220",
-   "cc-3112",
-   "lcm-0063"
-  ],
-  "see": [],
-  "images": [],
-  "audio": [],
-  "recipe": null,
-  "quantities": [],
-  "game": {
-   "model": "в день экадаши на листе — только фрукты, молоко, коренья; ночной киртан",
-   "where": [
-    "mishra-house/courtyard"
-   ]
-  },
-  "internal": {
-   "visual_refs": [],
-   "todo": null,
-   "file": "food.yaml"
-  }
- },
- {
   "id": "mc-bhiksha",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Бхикша санньяси: как кормился Господь",
@@ -11574,130 +11647,8 @@
   }
  },
  {
-  "id": "mc-food-prices",
-  "kind": "item",
-  "title": {
-   "ru": "Сколько стоила еда: каури, ганды и паны",
-   "en": "What food cost: cowries, gandas and panas"
-  },
-  "text": {
-   "ru": "Мелкие покупки на рынке считали раковинами-каури: четыре каури — «ганда», двадцать ганд — «пана» (80 каури). Обычный кокос стоил пять ганд — двадцать раковин; Рагхава же за самые сладкие кокосы платил по четыре паны — в шестнадцать раз дороже. Чтобы угостить Господа, не-брахманы покупали в Пури у Львиных ворот прасад Джаганнатхи примерно на две паны. Непроданный рис лавочники через пару дней выбрасывали коровам — его-то и собирал Рагхунатха дас.",
-   "en": "Small market purchases were reckoned in cowrie shells: four cowries made a \"ganda\", twenty gandas a \"pana\" (80 cowries). An ordinary coconut cost five gandas — twenty shells; Raghava paid four panas for the sweetest coconuts — sixteen times as much. To treat the Lord, non-brahmins bought Jagannatha's prasada at the Lion Gate in Puri for about two panas. Unsold rice was thrown to the cows after a couple of days — and that is what Raghunatha dasa collected."
-  },
-  "rubric": "town",
-  "rubric_title": {
-   "ru": "Общество и труд",
-   "en": "Society and work"
-  },
-  "evidence": {
-   "level": "hagiography",
-   "label": {
-    "ru": "по житиям",
-    "en": "from the hagiographies"
-   },
-   "note": {
-    "ru": "Кокос на рынке — *па̄̐ча ган̣д̣а̄* (5 ганда × 4 = 20 каури), лучший у Рагхавы — *ча̄ри пан̣а* (4 × 80 = 320 каури) — ЧЧ Мадхья 15.70–72 (в переводе «двадцать пайсов», «триста пайсов» — анахронизм); прасад Джаганнатхи на угощение Господа — *кауд̣и дуи-пан̣а* (160 каури) — Антья 10.155; *а̄ш̣т̣а-пан̣а* (640 каури, «восемь анн» — «Анубхашья») — Антья 6.270; продажа прасада лавочниками (*паса̄ри*) у Львиных ворот — Антья 6.315; дорогой прасад, купленный Шиванандой, — Антья 10.146. Счёт: 4 каури = 1 ганда, 20 ганд = 1 пана (80 каури). См. mc-cowrie-money. Иностранцы эпохи в один голос говорят о дешевизне еды: Ибн Баттута (1346) — годовой запас еды на троих за 8 дирхемов, 8 жирных кур за дирхем; Ван Даюань (1349) об Ориссе — корзина варёного риса за 250 каури; Федеричи (1569) на Сандвипе — 4 диких кабана за ларин, курица — за мелкую монету; Линсхотен (1596) — корова 1 ларин (полгульдена), кандил риса (≈ 14 бушелей) — полгульдена. Пиреш (1512–15, по слухам): мясо, рыба, пшеница в Бенгалии дёшевы; хорошая курица — ок. 448 каури (с. 88, 94). Те же соотношения (ганда — 4 каури, пана — 20 ганд) даёт и Димок в примечании к цене кокосов.",
-    "en": "A coconut in the market — 5 gandas (20 cowries); Raghava's best — 4 panas (320 cowries) each — CC Madhya 15.70–72 (the translation's \"paise\" is an anachronism); Jagannatha prasada for the Lord's meal — two panas of cowries (160) — Antya 10.155; eight panas (640 cowries, \"eight annas\" per Anubhashya) — Antya 6.270; prasada sold by shopkeepers at the Lion Gate — Antya 6.315. Reckoning: 4 cowries = 1 ganda, 20 gandas = 1 pana. Foreigners of the period agree on the cheapness of food: Ibn Battuta (1346) — a year's food for three for 8 dirhams, 8 fat fowls for a dirham; Wang Dayuan (1349) on Orissa — a basket of cooked rice for 250 cowries; Federici (1569) at Sandwip — 4 wild boars for a larin, a fowl for a tiny coin; Linschoten (1596) — a cow for 1 larin (half a guilder), a candil of rice (≈ 14 bushels) for half a guilder. Pires (1512–15, hearsay): meat, fish and wheat are cheap in Bengal; a good chicken costs about 448 cowries (pp. 88, 94). Dimock gives the same ratios (ganda = 4 cowries, pana = 20 gandas) in his note on the coconut price."
-   }
-  },
-  "hagiography": [
-   "ЧЧ Мадхья 15.70–72",
-   "ЧЧ Антья 6.270",
-   "ЧЧ Антья 6.315–316",
-   "ЧЧ Антья 10.146",
-   "ЧЧ Антья 10.155"
-  ],
-  "sources": [
-   "«Анубхашья» к ЧЧ Антья 6.270 (8 пан = 640 каури = 8 анн)",
-   "Ибн Баттута (1346), в: Yule–Cordier, Cathay and the Way Thither IV (1916), с. 80–81",
-   "Wang Dayuan, «Дао-и чжи-люэ» (1349), пер. Rockhill, T'oung Pao 16 (1915), с. 444–446",
-   "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 436–437",
-   "Linschoten (1596), Hakluyt Society 1885, т. I, с. 94–95",
-   "Pires, Suma Oriental (ed. Cortesão 1944), p. 88, 94",
-   "Dimock & Stewart 1999, p. 554 (к ЧЧ Мадхья 15.70–72: ганда = 4 каури, пана = 20 ганд; крош ≈ 2 мили)"
-  ],
-  "lilas": [
-   "cc-2081",
-   "cc-4072",
-   "cc-4074",
-   "cc-4105"
-  ],
-  "see": [],
-  "images": [],
-  "audio": [],
-  "recipe": null,
-  "quantities": [
-   {
-    "lang": "ru",
-    "match": "четыре каури",
-    "value": 4,
-    "unit": "kauri"
-   },
-   {
-    "lang": "ru",
-    "match": "двадцать ганд",
-    "value": 20,
-    "unit": "ganda"
-   },
-   {
-    "lang": "ru",
-    "match": "80 каури",
-    "value": 80.0,
-    "unit": "kauri"
-   },
-   {
-    "lang": "ru",
-    "match": "двадцать раковин",
-    "value": 20,
-    "unit": "kauri"
-   },
-   {
-    "lang": "ru",
-    "match": "четыре паны",
-    "value": 4,
-    "unit": "pana"
-   },
-   {
-    "lang": "en",
-    "match": "four cowries",
-    "value": 4,
-    "unit": "kauri"
-   },
-   {
-    "lang": "en",
-    "match": "80 cowries",
-    "value": 80.0,
-    "unit": "kauri"
-   },
-   {
-    "lang": "en",
-    "match": "four panas",
-    "value": 4,
-    "unit": "pana"
-   },
-   {
-    "lang": "en",
-    "match": "two panas",
-    "value": 2,
-    "unit": "pana"
-   }
-  ],
-  "game": {
-   "model": "кучки каури по 4 (ганда) на тряпице у торговца кокосами",
-   "where": [
-    "navadvipa/market",
-    "puri/lion-gate"
-   ],
-   "notes": "игровой курс: кокос 20 каури; угощение прасадом 160 каури"
-  },
-  "internal": {
-   "visual_refs": [],
-   "todo": null,
-   "file": "food.yaml"
-  }
- },
- {
   "id": "mc-travel-food",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Еда в пути: что брали паломники",
@@ -11760,6 +11711,7 @@
  },
  {
   "id": "mc-spices",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пряности эпохи: перец, чаи, имбирь, камфора",
@@ -11841,6 +11793,7 @@
  },
  {
   "id": "mc-ghee-oil-salt",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Гхи, масло и соль на кухне",
@@ -11925,6 +11878,7 @@
  },
  {
   "id": "mc-food-calendar",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Что ели по месяцам: календарь бенгальского стола",
@@ -11989,6 +11943,7 @@
  },
  {
   "id": "mc-fruits-offering",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Плоды на подносе Господа",
@@ -12058,6 +12013,7 @@
  },
  {
   "id": "mc-mahotsava-feast",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Махотсава: как кормили тысячи",
@@ -12119,6 +12075,7 @@
  },
  {
   "id": "mc-bengal-rivers",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Реки Бенгалии: Падма, Бхагиратхи, Джаланги",
@@ -12183,6 +12140,7 @@
  },
  {
   "id": "mc-triveni",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Тривени: где Ганга делится на три",
@@ -12245,6 +12203,7 @@
  },
  {
   "id": "mc-puri-purushottama-khetra",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пурушоттам и Кхетра: Пури в ведомостях Акбара",
@@ -12309,6 +12268,7 @@
  },
  {
   "id": "mc-craft-map",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Что где делали: ремёсла Бенгалии и Ориссы по округам",
@@ -12366,6 +12326,7 @@
  },
  {
   "id": "mc-sarkars-mahals",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Саркары и махалы: как делилась страна",
@@ -12423,6 +12384,7 @@
  },
  {
   "id": "mc-hl-jalangi-highway",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Главная водная дорога шла к Навадвипе",
@@ -12478,6 +12440,7 @@
  },
  {
   "id": "mc-hbv-book",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "«Хари-бхакти-виласа» — книга правил вайшнава",
@@ -12537,6 +12500,7 @@
  },
  {
   "id": "mc-hbv-morning-routine",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Утро вайшнава: брахма-мухурта",
@@ -12592,6 +12556,7 @@
  },
  {
   "id": "mc-hbv-achamana",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Ачамана — глоток воды для очищения",
@@ -12643,6 +12608,7 @@
  },
  {
   "id": "mc-hbv-tirtha-snana",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Омовение в реке по правилам",
@@ -12697,6 +12663,7 @@
  },
  {
   "id": "mc-hbv-worship-cloth",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Одежда для поклонения: две белые ткани",
@@ -12747,6 +12714,7 @@
  },
  {
   "id": "mc-hbv-puja-seat",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Сиденье для пуджи (асана)",
@@ -12796,6 +12764,7 @@
  },
  {
   "id": "mc-hbv-gopichandana",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Гопи-чандана и глина для тилаки",
@@ -12849,6 +12818,7 @@
  },
  {
   "id": "mc-hbv-tilaka-rules",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Урдхва-пундра: двенадцать знаков на теле",
@@ -12905,6 +12875,7 @@
  },
  {
   "id": "mc-hbv-body-marks",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Раковина и диск на плечах: знаки Вишну на теле",
@@ -12958,6 +12929,7 @@
  },
  {
   "id": "mc-hbv-temple-cleaning",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Уборка храма: навоз, глина, флаг и банановые стволы",
@@ -13013,6 +12985,7 @@
  },
  {
   "id": "mc-hbv-temple-entry",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Как входят к Божеству: стражи двери и правая нога",
@@ -13062,6 +13035,7 @@
  },
  {
   "id": "mc-hbv-puja-layout",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Как расставлена утварь для пуджи",
@@ -13116,6 +13090,7 @@
  },
  {
   "id": "mc-hbv-shalagrama",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шалаграма-шила — Господь в камне из Гандаки",
@@ -13170,6 +13145,7 @@
  },
  {
   "id": "mc-hbv-murti-kinds",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Восемь видов Божества: камень, дерево, металл, рисунок…",
@@ -13226,6 +13202,7 @@
  },
  {
   "id": "mc-hbv-dhupa",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Благовония для Господа (дхупа)",
@@ -13282,6 +13259,7 @@
  },
  {
   "id": "mc-hbv-flowers-allowed",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Какие цветы подносят Господу и какие нельзя",
@@ -13337,6 +13315,7 @@
  },
  {
   "id": "mc-hbv-bhoga-rules",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Бхога: что подносят Господу и чего нельзя",
@@ -13396,6 +13375,7 @@
  },
  {
   "id": "mc-hbv-panaka",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Панака — прохладные напитки для Господа",
@@ -13446,6 +13426,7 @@
  },
  {
   "id": "mc-hbv-after-meal",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "После трапезы Господа: вода, зубочистка, бетель с камфорой",
@@ -13499,6 +13480,7 @@
  },
  {
   "id": "mc-hbv-deity-garments",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Одежды Господа: ткани, кафтан и тюрбан",
@@ -13552,6 +13534,7 @@
  },
  {
   "id": "mc-hbv-tulasi-grove",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Роща туласи у дома и храма",
@@ -13607,6 +13590,7 @@
  },
  {
   "id": "mc-hbv-fast-foods",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пост экадаши и хавишья накануне",
@@ -13664,6 +13648,7 @@
  },
  {
   "id": "mc-hbv-dola-swing",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Дола: качели Господа на помосте",
@@ -13720,6 +13705,7 @@
  },
  {
   "id": "mc-hbv-janmashtami-sutika",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Джанмаштами: «родильная комната» для Господа",
@@ -13774,6 +13760,7 @@
  },
  {
   "id": "mc-hbv-karttika",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Карттика: ряды светильников и месяц воздержания",
@@ -13825,6 +13812,7 @@
  },
  {
   "id": "mc-hbv-prabodhini-ratha",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пробуждение Господа и ночная колесница",
@@ -13884,6 +13872,7 @@
  },
  {
   "id": "mc-vaidya-pharmacy",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Аптека вайдьи: трипхала, трикату, куркума",
@@ -13939,6 +13928,7 @@
  },
  {
   "id": "mc-chandanadi-oil",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Сандаловое масло Джагадананды",
@@ -13991,6 +13981,7 @@
  },
  {
   "id": "mc-leprosy",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Проказа",
@@ -14051,6 +14042,7 @@
  },
  {
   "id": "mc-sanatana-sores",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Язвы Санатаны: болезни дороги",
@@ -14110,6 +14102,7 @@
  },
  {
   "id": "mc-cholera-amogha",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Холера (вишучика)",
@@ -14163,6 +14156,7 @@
  },
  {
   "id": "mc-fever-jvara",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Лихорадка (джвара)",
@@ -14214,6 +14208,7 @@
  },
  {
   "id": "mc-snakebite-cure",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Змеиный укус: как лечили",
@@ -14271,6 +14266,7 @@
  },
  {
   "id": "mc-hl-pungency-without-chili",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Острота без чили",
@@ -14344,6 +14340,7 @@
  },
  {
   "id": "mc-hl-cowrie-chicken",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Курица за 448 ракушек",
@@ -14390,7 +14387,6 @@
   ],
   "see": [
    "mc-cowrie-money",
-   "mc-food-prices",
    "mc-prices",
    "mc-silver-taka",
    "mc-gold-mohur",
@@ -14472,6 +14468,7 @@
  },
  {
   "id": "mc-hl-sixty-dandas",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Сутки из шестидесяти данд",
@@ -14595,6 +14592,7 @@
  },
  {
   "id": "mc-hl-no-tea-no-tobacco",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Ни чая, ни табака, ни картошки",
@@ -14665,6 +14663,7 @@
  },
  {
   "id": "mc-hl-gauda-palm-huts",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Столица из пальмовых хижин",
@@ -14734,6 +14733,7 @@
  },
  {
   "id": "mc-hl-who-kills-the-king",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "«Кто убьёт царя — тот и царь»",
@@ -14801,6 +14801,7 @@
  },
  {
   "id": "mc-hl-rose-water-embassy",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Розовая вода вместо вина: китайские послы у султана",
@@ -14861,6 +14862,7 @@
  },
  {
   "id": "mc-hl-long-hair",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Нимай с длинными кудрями",
@@ -14941,6 +14943,7 @@
  },
  {
   "id": "mc-hl-bitter-name",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Горькое имя от злых духов",
@@ -15012,6 +15015,7 @@
  },
  {
   "id": "mc-hl-prasad-market",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Святыня на базаре: прасад, который продают",
@@ -15056,7 +15060,7 @@
    "mc-prasad-bazar",
    "mc-mahaprasad",
    "mc-jagannatha-sweets",
-   "mc-food-prices",
+   "mc-prices",
    "mc-kitchen-purity",
    "mc-shesha-prasad",
    "mc-hl-cowrie-chicken"
@@ -15080,6 +15084,7 @@
  },
  {
   "id": "mc-hl-king-sweeper",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Царь с метлой перед колесницей",
@@ -15149,6 +15154,7 @@
  },
  {
   "id": "mc-hl-fourteen-mridangas",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Четырнадцать мридангов разом",
@@ -15225,6 +15231,7 @@
  },
  {
   "id": "mc-hl-tiger-door",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Дверь от тигров",
@@ -15295,6 +15302,7 @@
  },
  {
   "id": "mc-hl-measured-by-a-shout",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Дорогу мерили криком, золото — семечком",
@@ -15386,6 +15394,7 @@
  },
  {
   "id": "mc-hl-new-pot-every-time",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Горшок на один раз",
@@ -15466,6 +15475,7 @@
  },
  {
   "id": "mc-hl-banana-trunk-crossing",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Через Гангу на банановом стволе",
@@ -15536,6 +15546,7 @@
  },
  {
   "id": "mc-hl-verse-in-the-thatch",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Стих, спрятанный в соломенной крыше",
@@ -15608,6 +15619,7 @@
  },
  {
   "id": "mc-hl-snake-proof-mat",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Циновка, по которой не проползёт змея",
@@ -15659,7 +15671,6 @@
    "mc-sandal-paste",
    "mc-water-jar",
    "mc-pidi-mat",
-   "mc-summer-heat",
    "mc-snakes"
   ],
   "images": [],
@@ -15681,6 +15692,7 @@
  },
  {
   "id": "mc-hl-winter-without-wool",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Зима без шерсти: одеяло из старых сари",
@@ -15755,6 +15767,7 @@
  },
  {
   "id": "mc-hl-unstitched-clothes",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Одежда без единого шва",
@@ -15830,6 +15843,7 @@
  },
  {
   "id": "mc-hl-running-water-muslin",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Ткань «текучая вода»",
@@ -15910,6 +15924,7 @@
  },
  {
   "id": "mc-hl-chhana-at-shantipur",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Творог с сахаром на пиру у Адвайты",
@@ -15977,6 +15992,7 @@
  },
  {
   "id": "mc-hl-panihati-chida",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Пир-«наказание» в Панихати",
@@ -16044,6 +16060,7 @@
  },
  {
   "id": "mc-hl-three-of-eight",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Пошлина «три из восьми»",
@@ -16109,6 +16126,7 @@
  },
  {
   "id": "mc-hl-junk-to-malacca",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Варенье и муслин — за море, камфора — домой",
@@ -16175,6 +16193,7 @@
  },
  {
   "id": "mc-hl-lord-takes-ill",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Господь, Который «болеет» после купания",
@@ -16243,6 +16262,7 @@
  },
  {
   "id": "mc-hl-decree-on-the-gate",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Указ, высеченный для Самого Господа",
@@ -16307,6 +16327,7 @@
  },
  {
   "id": "mc-hl-nine-storey-palace",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Дворец в девять ярусов: слоны внизу, царь наверху",
@@ -16373,6 +16394,7 @@
  },
  {
   "id": "mc-hl-burned-straw-village",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Деревня, которую сжигали каждый год",
@@ -16438,6 +16460,7 @@
  },
  {
   "id": "mc-hl-sugar-in-leather",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Сахар в кожаных мешках",
@@ -16506,6 +16529,7 @@
  },
  {
   "id": "mc-hl-born-in-eclipse",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Явление под крики «Хари!»: затмение и дождь",
@@ -16573,6 +16597,7 @@
  },
  {
   "id": "mc-hl-baby-chooses-book",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Младенец выбирает книгу, школьник — мел",
@@ -16644,6 +16669,7 @@
  },
  {
   "id": "mc-hl-dawn-music-and-the-poor",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Музыка до рассвета и бедняк, которого кормит деревня",
@@ -16703,6 +16729,7 @@
  },
  {
   "id": "mc-hl-yak-tail-for-four-panas",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Хвост яка за четыре паны: рынок жены охотника",
@@ -16780,6 +16807,7 @@
  },
  {
   "id": "mc-hl-fifty-dishes",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Пятьдесят блюд, и первое — горькое",
@@ -16848,6 +16876,7 @@
  },
  {
   "id": "mc-hl-rice-not-bread",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Хлеб — диковинка: Бенгалия ест рис",
@@ -16919,6 +16948,7 @@
  },
  {
   "id": "mc-hl-no-soap",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Без мыла и зубной щётки",
@@ -16996,6 +17026,7 @@
  },
  {
   "id": "mc-hl-lord-in-hiding",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Когда Господа прятали от набегов",
@@ -17061,6 +17092,7 @@
  },
  {
   "id": "mc-hl-three-fruits",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Три плода и три жгучих: аптека вайдьи",
@@ -17126,6 +17158,7 @@
  },
  {
   "id": "mc-hl-dying-by-the-ganga",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Хижина умирающего у Ганги",
@@ -17191,6 +17224,7 @@
  },
  {
   "id": "mc-hl-victory-scroll",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "«Свиток победы»: учёные бои у Ганги",
@@ -17240,7 +17274,7 @@
    "mc-tol-school",
    "mc-navadvipa-city",
    "mc-sastra-subjects",
-   "mc-palanquin-rank"
+   "mc-palanquin"
   ],
   "images": [],
   "audio": [],
@@ -17262,6 +17296,7 @@
  },
  {
   "id": "mc-hl-wedding-fireworks",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Фейерверк на свадьбе Вишвамбхары",
@@ -17326,6 +17361,7 @@
  },
  {
   "id": "mc-hl-deity-who-stole-khir",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Господь, укравший горшочек кхира",
@@ -17347,8 +17383,8 @@
     "en": "from the hagiographies"
    },
    "note": {
-    "ru": "Рассказ Махапрабху о Мадхавендре Пури и Гопинатхе в Ремуне — ЧЧ Мадхья 4.112–168; Махапрабху получает кхир — Мадхья 4.204–207, 16.30. Правило не пробовать прежде Господа — ЧЧ Мадхья 4.119–121 (см. mc-kitchen-purity). О самом блюде — mc-gopinatha-kshira.",
-    "en": "Mahaprabhu's account of Madhavendra Puri and Gopinatha at Remuna — CC Madhya 4.112–168; Mahaprabhu receives the khir — Madhya 4.204–207, 16.30. The rule against tasting before the Lord — CC Madhya 4.119–121 (see mc-kitchen-purity). On the dish itself — mc-gopinatha-kshira."
+    "ru": "Рассказ Махапрабху о Мадхавендре Пури и Гопинатхе в Ремуне — ЧЧ Мадхья 4.112–168; Махапрабху получает кхир — Мадхья 4.204–207, 16.30. Правило не пробовать прежде Господа — ЧЧ Мадхья 4.119–121 (см. mc-kitchen-purity). О самом блюде — mc-gopinatha-remuna.",
+    "en": "Mahaprabhu's account of Madhavendra Puri and Gopinatha at Remuna — CC Madhya 4.112–168; Mahaprabhu receives the khir — Madhya 4.204–207, 16.30. The rule against tasting before the Lord — CC Madhya 4.119–121 (see mc-kitchen-purity). On the dish itself — mc-gopinatha-remuna."
    }
   },
   "hagiography": [
@@ -17365,7 +17401,6 @@
   ],
   "see": [
    "mc-gopinatha-remuna",
-   "mc-gopinatha-kshira",
    "mc-payasa",
    "mc-kitchen-purity",
    "mc-handi",
@@ -17390,6 +17425,7 @@
  },
  {
   "id": "mc-hl-tiger-sings-krishna",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Тигр, который запел «Кришна!»",
@@ -17456,6 +17492,7 @@
  },
  {
   "id": "mc-hl-lord-as-lakshmi",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Театр без театра: Господь в облике Лакшми",
@@ -17524,6 +17561,7 @@
  },
  {
   "id": "mc-hl-chandi-poet-bows-to-chaitanya",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Поэт богини Чанди начинает с поклона Чайтанье",
@@ -17582,6 +17620,7 @@
  },
  {
   "id": "mc-hl-harmad-armada",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "«Хармад»: как бенгальцы назвали португальских пиратов",
@@ -17639,6 +17678,7 @@
  },
  {
   "id": "mc-hl-bent-bamboo-roof",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Крыша, которая держится на упругости бамбука",
@@ -17694,6 +17734,7 @@
  },
  {
   "id": "mc-hl-boastful-mason",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Минар, достроенный чужими руками",
@@ -17748,6 +17789,7 @@
  },
  {
   "id": "mc-hl-new-sultan-new-coins",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Новый султан — новые монеты",
@@ -17803,6 +17845,7 @@
  },
  {
   "id": "mc-hl-no-word-muslim",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "В житиях нет слова «мусульманин»",
@@ -17864,6 +17907,7 @@
  },
  {
   "id": "mc-hl-temple-of-1490",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Храм, который младше Нимая на четыре года",
@@ -17918,6 +17962,7 @@
  },
  {
   "id": "mc-hl-krishna-bedroom",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "В храме Кришны есть спальня и гардероб",
@@ -17972,6 +18017,7 @@
  },
  {
   "id": "mc-hl-blue-cloth",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Синяя ткань: запретная для брахмана — и знак Баладевы",
@@ -18038,6 +18084,7 @@
  },
  {
   "id": "mc-hl-shadbhuja-on-temple",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Махапрабху на стене храма — шестирукий, с киртаном",
@@ -18100,6 +18147,7 @@
  },
  {
   "id": "mc-chala-hut",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Дом-чала",
@@ -18210,6 +18258,7 @@
  },
  {
   "id": "mc-courtyard",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Двор (ангина) и глиняный цоколь",
@@ -18285,6 +18334,7 @@
  },
  {
   "id": "mc-tulasi-mancha",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Туласи-манча",
@@ -18362,6 +18412,7 @@
  },
  {
   "id": "mc-thakur-ghar",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Комната Божества и Шалаграма",
@@ -18428,6 +18479,7 @@
  },
  {
   "id": "mc-alpana",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Узоры на полу (алпана)",
@@ -18484,6 +18536,7 @@
  },
  {
   "id": "mc-clay-lamp",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Глиняная лампада (прадипа)",
@@ -18558,6 +18611,7 @@
  },
  {
   "id": "mc-guest-reception",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Приём гостя: омовение стоп и сиденье",
@@ -18618,6 +18672,7 @@
  },
  {
   "id": "mc-pidi-mat",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пиди и циновки",
@@ -18678,6 +18733,7 @@
  },
  {
   "id": "mc-bed-cradle",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Постель и детская колыбель",
@@ -18738,6 +18794,7 @@
  },
  {
   "id": "mc-water-jar",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Глиняный кувшин для воды (калаши)",
@@ -18804,6 +18861,7 @@
  },
  {
   "id": "mc-pond-and-ghat",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пруд, гхат и Ганга",
@@ -18880,6 +18938,7 @@
  },
  {
   "id": "mc-cowdung-plaster",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Обмазка пола коровьим навозом",
@@ -18934,6 +18993,7 @@
  },
  {
   "id": "mc-pot-heap",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Место выброшенных горшков",
@@ -19001,6 +19061,7 @@
  },
  {
   "id": "mc-cowshed",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Коровник",
@@ -19065,6 +19126,7 @@
  },
  {
   "id": "mc-homestead-quarters",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Усадьба: внешний двор и внутренние покои",
@@ -19129,6 +19191,7 @@
  },
  {
   "id": "mc-chandi-mandapa",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Чанди-мандапа — открытый павильон во дворе",
@@ -19199,6 +19262,7 @@
  },
  {
   "id": "mc-household-servants",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Слуги и служанки в доме",
@@ -19269,6 +19333,7 @@
  },
  {
   "id": "mc-extended-household",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кто ещё жил при семье",
@@ -19330,6 +19395,7 @@
  },
  {
   "id": "mc-house-animals",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кошки, собаки и змеи: кто ещё жил в доме",
@@ -19387,6 +19453,7 @@
  },
  {
   "id": "mc-shivananda-dog",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пёс Шивананды Сена",
@@ -19440,6 +19507,7 @@
  },
  {
   "id": "mc-grain-baskets-chests",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Где хранили: корзины для зерна, короба-петара, сундуки",
@@ -19498,6 +19566,7 @@
  },
  {
   "id": "mc-doors-bolts",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Двери и запоры",
@@ -19570,6 +19639,7 @@
  },
  {
   "id": "mc-poor-brahmin-life",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Достаток бедного брахмана",
@@ -19635,6 +19705,7 @@
  },
  {
   "id": "mc-wealthy-householder",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Зажиточный дом: Буддхиманта Кхан и Шивананда Сен",
@@ -19703,6 +19774,7 @@
  },
  {
   "id": "mc-landlord-estate",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Поместье Маджумдаров в Саптаграме",
@@ -19768,6 +19840,7 @@
  },
  {
   "id": "mc-govinda-servant",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Говинда — личный слуга Господа",
@@ -19823,6 +19896,7 @@
  },
  {
   "id": "mc-rannaghar",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кухня (раннагхар)",
@@ -19888,6 +19962,7 @@
  },
  {
   "id": "mc-chula",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Очаг (чула)",
@@ -19947,6 +20022,7 @@
  },
  {
   "id": "mc-fuel",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Топливо: дрова, солома, кизяк",
@@ -20001,6 +20077,7 @@
  },
  {
   "id": "mc-handi",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Глиняные горшки (ханди)",
@@ -20079,6 +20156,7 @@
  },
  {
   "id": "mc-metal-ware",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Металлическая посуда: бронза, медь, латунь",
@@ -20148,6 +20226,7 @@
  },
  {
   "id": "mc-banana-leaf-plate",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Банановый лист вместо тарелки",
@@ -20210,6 +20289,7 @@
  },
  {
   "id": "mc-leaf-cups",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Чашечки из листьев и коры банана (дона, кхола)",
@@ -20269,6 +20349,7 @@
  },
  {
   "id": "mc-rice-dal",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Рис, дал и зерно",
@@ -20333,6 +20414,7 @@
  },
  {
   "id": "mc-vegetable-dishes",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Овощи и блюда бенгальской кухни",
@@ -20395,6 +20477,7 @@
  },
  {
   "id": "mc-khai-chida",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Воздушный рис и рисовые хлопья (кхаи, чида)",
@@ -20458,6 +20541,7 @@
  },
  {
   "id": "mc-dairy",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Молоко, простокваша, гхи, кхира",
@@ -20533,6 +20617,7 @@
  },
  {
   "id": "mc-sandesh",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Сладости и сандеш",
@@ -20603,6 +20688,7 @@
  },
  {
   "id": "mc-cooking-for-vishnu",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Стряпня для Вишну (бхога)",
@@ -20663,6 +20749,7 @@
  },
  {
   "id": "mc-pan",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пан: бетель и арека",
@@ -20728,6 +20815,7 @@
  },
  {
   "id": "mc-dhenki",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Дхенки — рисовая толчея",
@@ -20789,6 +20877,7 @@
  },
  {
   "id": "mc-shil-nora",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шил-нора — камень для растирания пряностей",
@@ -20847,6 +20936,7 @@
  },
  {
   "id": "mc-kula",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кула — веялка",
@@ -20898,6 +20988,7 @@
  },
  {
   "id": "mc-ganga-boyhood",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Мальчишки на Ганге: купание, брызги, песок",
@@ -20954,6 +21045,7 @@
  },
  {
   "id": "mc-puppy",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Щенок Нимая",
@@ -21006,6 +21098,7 @@
  },
  {
   "id": "mc-child-mischief",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шалости и как за них бранили",
@@ -21071,6 +21164,7 @@
  },
  {
   "id": "mc-pretend-lila-games",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Игры-представления: дети разыгрывают Кришна-лилу",
@@ -21123,6 +21217,7 @@
  },
  {
   "id": "mc-schoolboy-disputes",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Школьные споры у гхатов и игра в «царский суд»",
@@ -21175,6 +21270,7 @@
  },
  {
   "id": "mc-child-thieves",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Воры и детские украшения",
@@ -21230,6 +21326,7 @@
  },
  {
   "id": "mc-danda-prahara",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Сутки: данда, пала, прахара, мухурта",
@@ -21333,6 +21430,7 @@
  },
  {
   "id": "mc-lunar-calendar",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Лунный календарь: титхи, пакша, месяцы",
@@ -21405,6 +21503,7 @@
  },
  {
   "id": "mc-shaka-era",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Эра Шака: как считали годы",
@@ -21462,6 +21561,7 @@
  },
  {
   "id": "mc-length-distance",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Меры длины и пути: локоть, пядь, крош, йоджана",
@@ -21557,6 +21657,7 @@
  },
  {
   "id": "mc-weights-scales",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Вес: рати, маша, тола, сер, ман",
@@ -21635,6 +21736,7 @@
  },
  {
   "id": "mc-languages",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Языки эпохи: бенгальский, санскрит, ория, персидский",
@@ -21707,6 +21809,7 @@
  },
  {
   "id": "mc-fire-making",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Как добывали и хранили огонь",
@@ -21757,6 +21860,7 @@
  },
  {
   "id": "mc-torches",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Факелы и горшки с маслом",
@@ -21831,6 +21935,7 @@
  },
  {
   "id": "mc-night",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Ночь: темнота, звуки, страх и киртан",
@@ -21894,6 +21999,7 @@
  },
  {
   "id": "mc-watchmen",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Стража и сторожа",
@@ -21961,6 +22067,7 @@
  },
  {
   "id": "mc-dacoits",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Разбойники и воры",
@@ -22025,6 +22132,7 @@
  },
  {
   "id": "mc-weapons-pathans",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Оружие и конники-патаны",
@@ -22085,6 +22193,7 @@
  },
  {
   "id": "mc-gauda-orissa-war",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Граница Гауды и Ориссы: война, заставы, переправы",
@@ -22160,6 +22269,7 @@
  },
  {
   "id": "mc-rice-year",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Рисовый год: аус, аман, боро",
@@ -22222,6 +22332,7 @@
  },
  {
   "id": "mc-house-garden",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Огород и сад при доме",
@@ -22276,6 +22387,7 @@
  },
  {
   "id": "mc-dreams",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Сны: весть от Господа",
@@ -22347,6 +22459,7 @@
  },
  {
   "id": "mc-astrologer",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Астролог и выбор благого часа",
@@ -22416,6 +22529,7 @@
  },
  {
   "id": "mc-spirits-omens",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Духи, сглаз и приметы — и чего боится вайшнав",
@@ -22482,6 +22596,7 @@
  },
  {
   "id": "mc-house-drama",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Представление в доме Чандрашекхары",
@@ -22546,6 +22661,7 @@
  },
  {
   "id": "mc-scents",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Запахи эпохи",
@@ -22615,6 +22731,7 @@
  },
  {
   "id": "mc-colours",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Язык цвета",
@@ -22680,6 +22797,7 @@
  },
  {
   "id": "mc-letters-riddles",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Письма: царские, тайные и загадка Адвайты",
@@ -22746,6 +22864,7 @@
  },
  {
   "id": "mc-pirs-fakirs",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пиры и факиры: мусульманские святые",
@@ -22810,6 +22929,7 @@
  },
  {
   "id": "mc-cow-and-purity",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Корова, мясо и чистота: граница двух миров",
@@ -22876,6 +22996,7 @@
  },
  {
   "id": "mc-water-sports",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Водные игры: брызги, «битвы» и плавающий Адвайта",
@@ -22938,6 +23059,7 @@
  },
  {
   "id": "mc-teasing-shrihatta",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шутки над земляками: Нимай и жители Шрихатты",
@@ -22992,6 +23114,7 @@
  },
  {
   "id": "mc-neighbours-gossip",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Соседи и пересуды",
@@ -23050,6 +23173,7 @@
  },
  {
   "id": "mc-chaturmasya",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Чатурмасья и год паломника",
@@ -23121,6 +23245,7 @@
  },
  {
   "id": "mc-hut-temples",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Храм-хижина: до-чала, джор-бангла, чар-чала, ат-чала",
@@ -23192,6 +23317,7 @@
  },
  {
   "id": "mc-ratna-temple",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Храм-ратна — с башенками-«драгоценностями»",
@@ -23240,6 +23366,7 @@
  },
  {
   "id": "mc-rekha-deul",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Дэул — храм с высокой изогнутой башней",
@@ -23298,6 +23425,7 @@
  },
  {
   "id": "mc-temple-terracotta",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Терракотовый фасад: что вылеплено на храме",
@@ -23362,6 +23490,7 @@
  },
  {
   "id": "mc-building-materials",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кирпич, латерит, песчаник: из чего строили",
@@ -23414,6 +23543,7 @@
  },
  {
   "id": "mc-rasa-dol-mancha",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Раса-манча и дол-манча — помосты для праздников",
@@ -23472,6 +23602,7 @@
  },
  {
   "id": "mc-nata-mandapa",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Ната-мандапа — навес для песнопений",
@@ -23526,6 +23657,7 @@
  },
  {
   "id": "mc-chaitanya-temples",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Первые храмы Чайтаньи и вайшнавское храмостроение",
@@ -23592,6 +23724,7 @@
  },
  {
   "id": "mc-terracotta-secular-friezes",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Терракотовые сцены на цоколе: шествия, охота, лодки",
@@ -23661,6 +23794,7 @@
  },
  {
   "id": "mc-shadbhuja-terracotta",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шадбхуджа на терракоте: Махапрабху в храмовом искусстве",
@@ -23731,6 +23865,7 @@
  },
  {
   "id": "mc-manuscript-covers",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Расписные крышки рукописей (пата)",
@@ -23788,6 +23923,7 @@
  },
  {
   "id": "mc-panchali-singer",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Певец панчали: опахало, кимвалы и бубенцы",
@@ -23845,6 +23981,7 @@
  },
  {
   "id": "mc-shell-lime",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Известь из раковин и штукатурка панкха",
@@ -23895,6 +24032,7 @@
  },
  {
   "id": "mc-wedding-instruments",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Оркестр праздника: какие инструменты звучали",
@@ -23975,6 +24113,7 @@
  },
  {
   "id": "mc-mridanga-kartal",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Мриданга (кхол) и караталы",
@@ -24075,6 +24214,7 @@
  },
  {
   "id": "mc-neem-tree",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Дерево ним",
@@ -24137,6 +24277,7 @@
  },
  {
   "id": "mc-banana-tree",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Банан",
@@ -24200,6 +24341,7 @@
  },
  {
   "id": "mc-coconut-palm",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кокосовая пальма",
@@ -24259,6 +24401,7 @@
  },
  {
   "id": "mc-kadamba-tree",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кадамба",
@@ -24308,6 +24451,7 @@
  },
  {
   "id": "mc-banyan-shashthi",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Баньян — место поклонения Шаштхи",
@@ -24362,6 +24506,7 @@
  },
  {
   "id": "mc-bamboo",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Бамбук",
@@ -24417,6 +24562,7 @@
  },
  {
   "id": "mc-sea-trade-malacca",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "За море: бенгальские джонки в Малакку",
@@ -24470,6 +24616,7 @@
  },
  {
   "id": "mc-imports-bengal",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Заморские товары: камфора, гвоздика, фарфор, алое сукно",
@@ -24525,6 +24672,7 @@
  },
  {
   "id": "mc-bed-canopies",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пологи и настенные завесы с аппликацией",
@@ -24580,6 +24728,7 @@
  },
  {
   "id": "mc-scented-clay-vessels",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Благоуханные сосуды из тёмной глины",
@@ -24629,6 +24778,7 @@
  },
  {
   "id": "mc-habshi-court",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Абиссинцы и евнухи при дворе Гауды",
@@ -24678,6 +24828,7 @@
  },
  {
   "id": "mc-bengal-neighbours",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Соседи Бенгалии: Трипура, Кух, Аракан",
@@ -24729,6 +24880,7 @@
  },
  {
   "id": "mc-foreign-merchants",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Чужеземцы в Бенгалии и бенгальцы за морем",
@@ -24780,6 +24932,7 @@
  },
  {
   "id": "mc-malacca-shahbandar",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шахбандар и пошлины: бенгальский купец в Малакке",
@@ -24830,6 +24983,7 @@
  },
  {
   "id": "mc-junk-share",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пай в джонке: сколько приносил рейс в Бенгалию",
@@ -24879,6 +25033,7 @@
  },
  {
   "id": "mc-opium-epoch",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Опий: дорогое зелье вельмож",
@@ -24929,6 +25084,7 @@
  },
  {
   "id": "mc-mahaprasad",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Махапрасад Джаганнатхи",
@@ -25003,6 +25159,7 @@
  },
  {
   "id": "mc-rathayatra-chariots",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Колесницы Ратха-ятры",
@@ -25080,6 +25237,7 @@
  },
  {
   "id": "mc-king-sweeper",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Царь с золотой метлой",
@@ -25135,6 +25293,7 @@
  },
  {
   "id": "mc-kirtan-groups",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Семь групп киртана перед колесницей",
@@ -25211,6 +25370,7 @@
  },
  {
   "id": "mc-gundicha-cleaning",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Уборка храма Гундичи",
@@ -25264,6 +25424,7 @@
  },
  {
   "id": "mc-raghava-jhali",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "«Рагхавера джхали» — мешки Рагхавы",
@@ -25318,6 +25479,7 @@
  },
  {
   "id": "mc-ferries-tolls",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Переправы, лодочники и сборщики пошлин",
@@ -25392,6 +25554,7 @@
  },
  {
   "id": "mc-orissa-towns",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Города Ориссы: Яджапур, Катак, Бхуванешвар",
@@ -25469,6 +25632,7 @@
  },
  {
   "id": "mc-srirangam-chaturmasya",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шрирангам: четыре месяца дождей у Венката Бхатты",
@@ -25526,6 +25690,7 @@
  },
  {
   "id": "mc-south-peoples",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Люди Юга: шри-вайшнавы, таттвавади, бхаттатхари, буддисты",
@@ -25591,6 +25756,7 @@
  },
  {
   "id": "mc-pandharpur-krishna-venva",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пандарпур и берег Кришна-веньи",
@@ -25645,6 +25811,7 @@
  },
  {
   "id": "mc-varanasi",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Варанаси (Каши): город Шивы и философов",
@@ -25712,6 +25879,7 @@
  },
  {
   "id": "mc-ramakeli",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Рамакели — деревня у столицы султана",
@@ -25776,6 +25944,7 @@
  },
  {
   "id": "mc-kurma-village",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Деревни Андхры: Курма-кшетра и Годавари",
@@ -25833,6 +26002,7 @@
  },
  {
   "id": "mc-prayaga",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Праяга: слияние Ганги и Ямуны",
@@ -25893,6 +26063,7 @@
  },
  {
   "id": "mc-mathura",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Матхура: гхаты Ямуны и санодия-брахманы",
@@ -25951,6 +26122,7 @@
  },
  {
   "id": "mc-vraja-forests",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Леса Враджа: коровы, олени, попугаи",
@@ -26012,6 +26184,7 @@
  },
  {
   "id": "mc-govardhana-gopala",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Говардхан и Гопала, которого прятали от «турок»",
@@ -26067,6 +26240,7 @@
  },
  {
   "id": "mc-eclipse-bath",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Омовение во время затмения",
@@ -26130,6 +26304,7 @@
  },
  {
   "id": "mc-ulu-dhvani",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Улу-дхвани — благой клич женщин",
@@ -26189,6 +26364,7 @@
  },
  {
   "id": "mc-conch-and-bells",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Раковина и колокольчики",
@@ -26263,6 +26439,7 @@
  },
  {
   "id": "mc-birth-music",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Музыка на празднике рождения",
@@ -26331,6 +26508,7 @@
  },
  {
   "id": "mc-sutika-ghar",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Родильная комната (сутика-гхар)",
@@ -26395,6 +26573,7 @@
  },
  {
   "id": "mc-jatakarma",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Обряд рождения (джатакарма) и дары",
@@ -26461,6 +26640,7 @@
  },
  {
   "id": "mc-auspicious-gifts",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Благие дары: кхаи, бананы, масло, синдур, арека, пан",
@@ -26518,6 +26698,7 @@
  },
  {
   "id": "mc-sita-gifts",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Дары Ситы Тхакурани",
@@ -26580,6 +26761,7 @@
  },
  {
   "id": "mc-tiger-claw",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Тигриный коготь в золотой оправе",
@@ -26631,6 +26813,7 @@
  },
  {
   "id": "mc-protective-mantras",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Защита младенца: мантры, оберег-ракша, чаранамрита",
@@ -26694,6 +26877,7 @@
  },
  {
   "id": "mc-name-nimai",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Имя «Нимай» — горькое имя-оберег",
@@ -26756,6 +26940,7 @@
  },
  {
   "id": "mc-durva-blessing",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Благословение дурвой и рисом",
@@ -26815,6 +27000,7 @@
  },
  {
   "id": "mc-ashta-kalai",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Восьмой день: «восемь видов бобов»",
@@ -26868,6 +27054,7 @@
  },
  {
   "id": "mc-nishkramana",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Первый выход и омовение в Ганге; поклонение Шаштхи",
@@ -26924,6 +27111,7 @@
  },
  {
   "id": "mc-horoscope",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Гороскоп (кошти)",
@@ -26988,6 +27176,7 @@
  },
  {
   "id": "mc-namakarana",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Наречение имени",
@@ -27047,6 +27236,7 @@
  },
  {
   "id": "mc-object-choice",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Выбор предмета: младенец обнимает Бхагаватам",
@@ -27099,6 +27289,7 @@
  },
  {
   "id": "mc-annaprashana",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Аннапрашана — первый рис",
@@ -27154,6 +27345,7 @@
  },
  {
   "id": "mc-oil-turmeric-kajal",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Уход за младенцем: масло, куркума, сурьма, горочана",
@@ -27208,6 +27400,7 @@
  },
  {
   "id": "mc-vidyarambha",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Начало учёбы: мел в руке (хате-кхари)",
@@ -27266,6 +27459,7 @@
  },
  {
   "id": "mc-upanayana",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Упанаяна — священный шнур",
@@ -27319,6 +27513,7 @@
  },
  {
   "id": "mc-adhivasa",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Адхиваса — канун свадьбы",
@@ -27374,6 +27569,7 @@
  },
  {
   "id": "mc-purna-ghata",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пурна-гхата — полный кувшин",
@@ -27427,6 +27623,7 @@
  },
  {
   "id": "mc-groom-attire",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Убор жениха",
@@ -27480,6 +27677,7 @@
  },
  {
   "id": "mc-wedding-procession",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Свадебное шествие: паланкин, лампады, фейерверк",
@@ -27541,6 +27739,7 @@
  },
  {
   "id": "mc-wedding-rite",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Свадебный обряд: семь обходов, взгляд, гирлянды",
@@ -27610,6 +27809,7 @@
  },
  {
   "id": "mc-sp-rice-names",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Сто двадцать имён риса: перечень «Шунья-пураны»",
@@ -27661,6 +27861,7 @@
  },
  {
   "id": "mc-sp-muktahar",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "«Жемчужное ожерелье»: ритуальный рис муктахар",
@@ -27711,6 +27912,7 @@
  },
  {
   "id": "mc-sp-fragrant-rice",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Благоуханные сорта: канакачур, гопал-бхог, басмати, дудхрадж",
@@ -27761,6 +27963,7 @@
  },
  {
   "id": "mc-sp-rice-by-land",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Рис для высокой земли и для воды: ранний, зимний, болотный",
@@ -27811,6 +28014,7 @@
  },
  {
   "id": "mc-sp-plough-tackle",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Снасть пахаря: соха, лемех, ярмо, борона-маи, погонная палка",
@@ -27861,6 +28065,7 @@
  },
  {
   "id": "mc-sp-farming-year",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Год земледельца: от пахоты в мāгхе до скирды в агрохāяне",
@@ -27912,6 +28117,7 @@
  },
  {
   "id": "mc-sp-village-smith",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Деревенский кузнец: мехи из шкуры, кол-наковальня, закалка серпа",
@@ -27962,6 +28168,7 @@
  },
  {
   "id": "mc-sp-what-to-sow",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Что сеять: совет Парвати — хлопок, кунжут, горчица, маш, тростник, бананы",
@@ -28013,6 +28220,7 @@
  },
  {
   "id": "mc-sp-dhenki-mangala",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Почитание дхенки: рисорушка — колесница Нарады",
@@ -28063,6 +28271,7 @@
  },
  {
   "id": "mc-sp-gajan",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Гаджан Дхармы: дхуна, посохи санньяси, барабаны",
@@ -28113,6 +28322,7 @@
  },
  {
   "id": "mc-sp-dharma-fair",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Ярмарка у храма: «рынок Дхармы» и пошлина у ворот",
@@ -28163,6 +28373,7 @@
  },
  {
   "id": "mc-sp-temple-staff",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кто служит в деревенском храме: перечень «Бāромāси»",
@@ -28213,6 +28424,7 @@
  },
  {
   "id": "mc-sp-deity-daily-round",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Утро и ночь святыни: зубочистка, бетель с камфарой, ложе и опахала",
@@ -28263,6 +28475,7 @@
  },
  {
   "id": "mc-sp-friday-vow",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пятничный обет: хавишья, без жареного, без мяса, без чужой стряпни",
@@ -28284,8 +28497,8 @@
     "en": "reconstructed from later data"
    },
    "note": {
-    "ru": "«Шунья-пурана», изд. Васу 1907, с. 42.1–3 (обет: в пятницу — *хавишья*; нельзя жареного, печёного, *пара-пак* и мяса; в субботу — в храм; разговение молоком из медного *джхари*), с. 60 (в пятницу — рис *атап*), с. 76.5 (постные клубеньки *кешур*, водяной орех). Обет культа Дхармы; общие правила *хавишьи* совпадают с вайшнавскими и смартскими (ср. mc-hbv-fast-foods, mc-ekadashi-food).",
-    "en": "Shunya Purana, ed. Vasu 1907, pp. 42.1–3 (the vow: on Friday havishya; no fried or roasted food, no food cooked by another, no meat; on Saturday to the temple; the fast broken with milk from a copper jhari), p. 60 (on Friday atap rice), p. 76.5 (fasting keshur tubers, water-chestnut). A Dharma-cult vow; the havishya rules match Vaishnava and smarta ones (cf. mc-hbv-fast-foods, mc-ekadashi-food)."
+    "ru": "«Шунья-пурана», изд. Васу 1907, с. 42.1–3 (обет: в пятницу — *хавишья*; нельзя жареного, печёного, *пара-пак* и мяса; в субботу — в храм; разговение молоком из медного *джхари*), с. 60 (в пятницу — рис *атап*), с. 76.5 (постные клубеньки *кешур*, водяной орех). Обет культа Дхармы; общие правила *хавишьи* совпадают с вайшнавскими и смартскими (ср. mc-hbv-fast-foods, mc-ekadashi).",
+    "en": "Shunya Purana, ed. Vasu 1907, pp. 42.1–3 (the vow: on Friday havishya; no fried or roasted food, no food cooked by another, no meat; on Saturday to the temple; the fast broken with milk from a copper jhari), p. 60 (on Friday atap rice), p. 76.5 (fasting keshur tubers, water-chestnut). A Dharma-cult vow; the havishya rules match Vaishnava and smarta ones (cf. mc-hbv-fast-foods, mc-ekadashi)."
    }
   },
   "hagiography": [],
@@ -28303,7 +28516,7 @@
    "where": [
     "mishra-house/kitchen"
    ],
-   "notes": "см. mc-hbv-fast-foods, mc-ekadashi-food"
+   "notes": "см. mc-hbv-fast-foods, mc-ekadashi"
   },
   "internal": {
    "visual_refs": [],
@@ -28313,6 +28526,7 @@
  },
  {
   "id": "mc-sp-niranjan-wrath",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "«Гнев Ниранджана»: как бенгальская деревня запомнила мусульман",
@@ -28366,6 +28580,7 @@
  },
  {
   "id": "mc-sp-shrine-building",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Как строят святыню: столбы, бамбуковые планки, соломенная кровля, калас и флаг",
@@ -28416,6 +28631,7 @@
  },
  {
   "id": "mc-sp-festival-drums",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Голос праздника: дхак, дхол, джай-дхак, рога, гонги, дамама",
@@ -28466,6 +28682,7 @@
  },
  {
   "id": "mc-smarta-pandit",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Смарта-пандит: «как положено?»",
@@ -28536,6 +28753,7 @@
  },
  {
   "id": "mc-loud-name-dispute",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Спор о громком Имени",
@@ -28599,6 +28817,7 @@
  },
  {
   "id": "mc-ghata-pata-logic",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "«Горшок и ткань»: как дразнили логиков",
@@ -28660,6 +28879,7 @@
  },
  {
   "id": "mc-shraddha-patra",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шраддха-патра — поминальное блюдо для Харидаса",
@@ -28719,65 +28939,8 @@
   }
  },
  {
-  "id": "mc-durga-items-slander",
-  "kind": "item",
-  "title": {
-   "ru": "Гопала Чапал и «принадлежности для Дурги»",
-   "en": "Gopala Chapala and the 'requisites for Durga'"
-  },
-  "text": {
-   "ru": "Желая опорочить Шривасу, брахман Гопала Чапал ночью оставил у его двери то, что нужно для ночного поклонения Дурге по-шактийски: банановый лист с красным цветком ода, куркумой, киноварью, красной сандаловой пастой и рисом — и рядом кувшин вина. Утром Шривас созвал соседей и с улыбкой сказал: «Видите, каждую ночь я поклоняюсь Дурге!» Соседи возмутились и велели подметальщику убрать всё и очистить место водой с коровьим навозом. Через три дня клеветника поразила проказа; Махапрабху простил его, лишь когда тот, годы спустя, припал к стопам самого Шривасы.",
-   "en": "To defame Shrivasa, the brahmana Gopala Chapala left at his door one night the things needed for the Shakta night worship of Durga: a banana leaf with a red oda flower, turmeric, vermilion, red sandal paste and rice — and a jar of wine beside it. In the morning Shrivasa called the neighbours and said with a smile, \"You see, every night I worship Durga!\" The neighbours were outraged and had a sweeper clear it all away and cleanse the spot with water and cow-dung. Three days later the slanderer was struck with leprosy; Mahaprabhu forgave him only when, years later, he fell at the feet of Shrivasa himself."
-  },
-  "rubric": "rites",
-  "rubric_title": {
-   "ru": "Обряды и поклонение",
-   "en": "Rites and worship"
-  },
-  "evidence": {
-   "level": "hagiography",
-   "label": {
-    "ru": "по житиям",
-    "en": "from the hagiographies"
-   },
-   "note": {
-    "ru": "ЧЧ Ади 17.36–59 (перечень предметов — 17.39–40; очищение навозом — 17.44); ЧЧ Мадхья 1.153 (прощение в Кулии). Цветок *ода* (бенг. *од̣ра-пушпа*) — по общему толкованию, красный гибискус (джаба), цветок Дурги/Кали.",
-    "en": "CC Adi 17.36–59 (the list of objects — 17.39–40; cleansing with cow-dung — 17.44); CC Madhya 1.153 (forgiveness at Kuliya). The *oda* flower (Beng. *oḍra-puṣpa*) is commonly taken to be the red hibiscus (java), the flower of Durga/Kali."
-   }
-  },
-  "hagiography": [
-   "ЧЧ Ади 17.36–59",
-   "ЧЧ Мадхья 1.153"
-  ],
-  "sources": [],
-  "lilas": [
-   "cc-0254",
-   "cc-0255",
-   "cc-0340"
-  ],
-  "see": [
-   "mc-cow-and-purity",
-   "mc-house-kirtan"
-  ],
-  "images": [],
-  "audio": [],
-  "recipe": null,
-  "quantities": [],
-  "game": {
-   "model": "у порога: банановый лист с красным гибискусом, горкой куркумы, киновари, красного сандала и риса; глиняный кувшин",
-   "where": [
-    "navadvipa/shrivasa-house"
-   ],
-   "notes": "утренняя сцена у двери Шривасы; предметы исчезают после «очищения»"
-  },
-  "internal": {
-   "visual_refs": [],
-   "todo": null,
-   "file": "smarta.yaml"
-  }
- },
- {
   "id": "mc-sanodiya-brahmana",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Обед у санодия-брахмана",
@@ -28834,6 +28997,7 @@
  },
  {
   "id": "mc-hl-alarm-clock-for-god",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Будильник для Бога",
@@ -28896,6 +29060,7 @@
  },
  {
   "id": "mc-hl-hindus-at-the-kazi",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Индусы у дверей Кази",
@@ -28958,6 +29123,7 @@
  },
  {
   "id": "mc-hl-four-classmates",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Четыре однокашника",
@@ -29024,6 +29190,7 @@
  },
  {
   "id": "mc-hl-mahaprasad-before-washing",
+  "aliases": [],
   "kind": "highlight",
   "title": {
    "ru": "Махапрасад до умывания",
@@ -29085,6 +29252,7 @@
  },
  {
   "id": "mc-st-raghunandana",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Рагхунандана — законник Навадвипы",
@@ -29136,6 +29304,7 @@
  },
  {
   "id": "mc-st-ashaucha",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Нечистота после рождения и смерти: 10, 12, 15, 30 дней",
@@ -29190,6 +29359,7 @@
  },
  {
   "id": "mc-st-birth-impurity",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пуповина, золото и шестая ночь",
@@ -29247,6 +29417,7 @@
  },
  {
   "id": "mc-st-child-burial",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Малышей до двух лет не сжигали",
@@ -29301,6 +29472,7 @@
  },
  {
   "id": "mc-st-widow-life",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Как жила вдова по смрити",
@@ -29356,6 +29528,7 @@
  },
  {
   "id": "mc-st-sahamarana",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Сахамарана: что о ней говорит смрити",
@@ -29408,6 +29581,7 @@
  },
  {
   "id": "mc-st-cloth-colours",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Красное — замужней, белое — девушке и вдове",
@@ -29462,6 +29636,7 @@
  },
  {
   "id": "mc-st-after-cremation",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Возвращение с кремации: ним, огонь и камень",
@@ -29516,6 +29691,7 @@
  },
  {
   "id": "mc-st-vessel-cleaning",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Как очищали посуду: зола, кислое и огонь",
@@ -29566,6 +29742,7 @@
  },
  {
   "id": "mc-st-always-pure",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Где о чистоте не спрашивают",
@@ -29616,6 +29793,7 @@
  },
  {
   "id": "mc-st-tank-cleaning",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Вапи, купа, тадага: как очищали пруд",
@@ -29666,6 +29844,7 @@
  },
  {
   "id": "mc-st-smarta-ekadashi",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Экадаши у смартов и у вайшнавов",
@@ -29721,6 +29900,7 @@
  },
  {
   "id": "mc-st-smarta-prasada",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Даже смарт: «не ешь неподнесённого Вишну»",
@@ -29774,6 +29954,7 @@
  },
  {
   "id": "mc-st-wedding-months",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Месяцы для свадьбы",
@@ -29827,6 +30008,7 @@
  },
  {
   "id": "mc-st-daughter-house",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Невестка в доме и «не ешь у дочери»",
@@ -29880,6 +30062,7 @@
  },
  {
   "id": "mc-st-eight-parts-day",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "День из восьми частей и бетель после еды",
@@ -29936,6 +30119,7 @@
  },
  {
   "id": "mc-st-clay-linga",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Глиняный линга смарта",
@@ -29990,6 +30174,7 @@
  },
  {
   "id": "mc-st-tithi-taboos",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Тыква не в первый день: овощи по лунным дням",
@@ -30040,6 +30225,7 @@
  },
  {
   "id": "mc-st-scribe",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Писец: лицом на восток, буквы ровные",
@@ -30095,6 +30281,7 @@
  },
  {
   "id": "mc-st-kojagara",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Коджагара: «Кто не спит?»",
@@ -30145,6 +30332,7 @@
  },
  {
   "id": "mc-st-torches-ancestors",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Факелы для предков в новолуние картика",
@@ -30195,6 +30383,7 @@
  },
  {
   "id": "mc-st-durgotsava",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Дургоцсава по Рагхунандане",
@@ -30244,6 +30433,7 @@
  },
  {
   "id": "mc-st-cow-penance",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Если по вине хозяина умерла корова",
@@ -30298,6 +30488,7 @@
  },
  {
   "id": "mc-st-ploughing-rite",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Первая борозда и первые горсти семян",
@@ -30351,6 +30542,7 @@
  },
  {
   "id": "mc-st-malamasa",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "«Грязный» месяц: когда ничего не начинают",
@@ -30400,6 +30592,7 @@
  },
  {
   "id": "mc-st-inheritance",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кому достаётся дом: бенгальский закон наследства",
@@ -30449,6 +30642,7 @@
  },
  {
   "id": "mc-st-shraddha-eve",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Накануне шраддхи: воздержание, полоскание рта и вторая ткань",
@@ -30506,6 +30700,7 @@
  },
  {
   "id": "mc-st-shraddha-vessels",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Серебро для предков: посуда шраддхи",
@@ -30555,6 +30750,7 @@
  },
  {
   "id": "mc-st-shraddha-menu",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Что подавали на поминках — и чего нельзя",
@@ -30609,6 +30805,7 @@
  },
  {
   "id": "mc-st-shraddha-meat",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "«Так делают в Гауде»: мясо в смартской шраддхе",
@@ -30668,6 +30865,7 @@
  },
  {
   "id": "mc-st-shraddha-serving",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Как кормили брахманов на шраддхе",
@@ -30722,6 +30920,7 @@
  },
  {
   "id": "mc-st-vrata-rules",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Обет можно сдержать за другого: правила врат",
@@ -30771,6 +30970,7 @@
  },
  {
   "id": "mc-st-savitri-vrata",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Савитри-врата: жёны у корней баньяна",
@@ -30820,6 +31020,7 @@
  },
  {
   "id": "mc-st-court",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Суд по Рагхунандане: судья, заседатели и часы суда",
@@ -30870,6 +31071,7 @@
  },
  {
   "id": "mc-st-plaint-board",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Иск мелом на доске, грамота на листе, двадцать лет владения",
@@ -30920,6 +31122,7 @@
  },
  {
   "id": "mc-st-witnesses",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Свидетели и клятвы: «кто знает и молчит — грешит»",
@@ -30978,6 +31181,7 @@
  },
  {
   "id": "mc-st-interest",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Проценты по смрити: 1/80 в месяц",
@@ -31039,6 +31243,7 @@
  },
  {
   "id": "mc-st-ordeals",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Божий суд: девять ордалий",
@@ -31093,6 +31298,7 @@
  },
  {
   "id": "mc-st-ordeal-objects",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Весы, железный шар, кольцо в кипящем масле: снаряжение ордалий",
@@ -31143,6 +31349,7 @@
  },
  {
   "id": "mc-st-puri-guide",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Путеводитель смарты в Пури: Вираджа, Гундича, Конарк",
@@ -31203,6 +31410,7 @@
  },
  {
   "id": "mc-irrigation",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Вода для полей: дождь, пруд и черпак-донга",
@@ -31264,6 +31472,7 @@
  },
  {
   "id": "mc-field-labourer",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Батрак на поле: три еды, четыре ткани и тангка в месяц",
@@ -31314,6 +31523,7 @@
  },
  {
   "id": "mc-masons-terracotta",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Каменщики и терракота: как строили Гауду",
@@ -31371,6 +31581,7 @@
  },
  {
   "id": "mc-roads-embankments",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Дороги на насыпях и мост у Тривени",
@@ -31428,6 +31639,7 @@
  },
  {
   "id": "mc-rent-free-lands",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Земля в дар: брахмоттар, девоттар, пироттар",
@@ -31478,6 +31690,7 @@
  },
  {
   "id": "mc-mint-treasury",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Монетный двор и казна султана",
@@ -31538,6 +31751,7 @@
  },
  {
   "id": "mc-ports-chittagong-satgaon",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Большая и Малая гавань: Читтагонг и Сатгаон",
@@ -31609,6 +31823,7 @@
  },
  {
   "id": "mc-sultan-gauda",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Султан Гауды Хусейн-шах",
@@ -31691,6 +31906,7 @@
  },
  {
   "id": "mc-royal-ministers",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Царская служба: Дабир Кхас и Сакар Маллик",
@@ -31756,6 +31972,7 @@
  },
  {
   "id": "mc-kazi",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кази Навадвипы",
@@ -31821,6 +32038,7 @@
  },
  {
   "id": "mc-prison-sanatana",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Тюрьма Санатаны и подкуп стража",
@@ -31877,6 +32095,7 @@
  },
  {
   "id": "mc-gajapati-court",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Царь Ориссы Пратапарудра и его сановники",
@@ -31947,6 +32166,7 @@
  },
  {
   "id": "mc-revenue-collector",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Сборщик податей и его казнь на мечах",
@@ -32012,6 +32232,7 @@
  },
  {
   "id": "mc-silver-taka",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Серебряная тангка (така) и «монеты» житий",
@@ -32079,6 +32300,7 @@
  },
  {
   "id": "mc-gold-mohur",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Золотые мохуры и толы золота",
@@ -32144,14 +32366,17 @@
  },
  {
   "id": "mc-prices",
+  "aliases": [
+   "mc-food-prices"
+  ],
   "kind": "item",
   "title": {
-   "ru": "Что сколько стоило",
-   "en": "What things cost"
+   "ru": "Что сколько стоило: каури, ганды и паны",
+   "en": "What things cost: cowries, gandas and panas"
   },
   "text": {
-   "ru": "Жития сохранили несколько настоящих цен. В Пури, приглашая Господа на обед, вайшнав покупал храмового прасада на две паны каури — 160 раковин, и этого хватало на двоих-троих. Обычная милостыня брахману или санньяси — пять ганд, то есть двадцать каури. Вязанка хвороста в Матхуре стоила пять-шесть медных пайс, а горсть жареного нута на обед — одну пайсу. Хорошее шерстяное покрывало из Бхутана стоило уже три серебряные монеты — слишком дорого для аскета, и Господь дал понять Санатане, что такая вещь ему не к лицу.",
-   "en": "The hagiographies preserve a few real prices. In Puri, inviting the Lord to a meal, a Vaishnava bought temple prasada for two panas of cowries — 160 shells — and it was enough for two or three people. The usual alms for a brahmin or sannyasi was five gandas, that is twenty cowries. A bundle of firewood in Mathura cost five or six copper paisa, and a handful of roasted chickpeas for a meal one paisa. A good woollen blanket from Bhutan cost as much as three silver coins — too dear for an ascetic, and the Lord let Sanatana understand it did not suit him."
+   "ru": "Мелкие покупки считали раковинами-каури: четыре каури — «ганда», двадцать ганд — «пана» (80 каури). Жития сохранили несколько настоящих цен. Обычный кокос на рынке стоил пять ганд — двадцать раковин; Рагхава же за самые сладкие кокосы платил по четыре паны — в шестнадцать раз дороже. Столько же, пять ганд, составляла обычная милостыня брахману или санньяси. В Пури, приглашая Господа на обед, вайшнав покупал у Львиных ворот храмового прасада на две паны — 160 раковин, и этого хватало на двоих-троих; непроданный рис лавочники через пару дней выбрасывали коровам — его-то и собирал Рагхунатха дас. Вязанка хвороста в Матхуре стоила пять-шесть медных пайс, горсть жареного нута на обед — одну пайсу, а хорошее шерстяное покрывало из Бхутана — уже три серебряные монеты: слишком дорого для аскета, и Господь дал понять Санатане, что такая вещь ему не к лицу.",
+   "en": "Small purchases were reckoned in cowrie shells: four cowries made a \"ganda\", twenty gandas a \"pana\" (80 cowries). The hagiographies preserve a few real prices. An ordinary coconut in the market cost five gandas — twenty shells; Raghava paid four panas for the sweetest coconuts — sixteen times as much. Five gandas was also the usual alms for a brahmin or sannyasi. In Puri, inviting the Lord to a meal, a Vaishnava bought temple prasada at the Lion Gate for two panas — 160 shells — and it was enough for two or three people; unsold rice was thrown to the cows after a couple of days, and that is what Raghunatha dasa collected. A bundle of firewood in Mathura cost five or six copper paisa, a handful of roasted chickpeas for a meal one paisa, and a good woollen blanket from Bhutan as much as three silver coins — too dear for an ascetic, and the Lord let Sanatana understand it did not suit him."
   },
   "rubric": "town",
   "rubric_title": {
@@ -32165,8 +32390,8 @@
     "en": "from the hagiographies"
    },
    "note": {
-    "ru": "Прасад Джаганнатхи на обед для 2–3 человек — «две паны каури» (160 раковин), сначала — 320 — ЧЧ Антья 8.38, 8.85–86, 10.154–156; брахману или санньяси подают «пять ганд» (20 каури) — Антья 9.40; хворост в Матхуре — 5–6 *пайаса̄* за вязанку, жареный нут — на одну пайсу — Мадхья 25.197–198; бутанское покрывало (*бхот̣а*) — «три *мудра̄*» — Мадхья 20.92; торговцы приносят на праздник в Панихати чиду, дадхи, сандеш и бананы, Рагхунатха скупает всё «за полную цену» — Антья 6.91–92. Мукундарам (ок. 1590-х): при притеснениях «вещь ценой в рупию продавали за десять ан» — Sen 1911, с. 337. Внежитийно: Ибн Баттута (1346) — дойная корова 3 серебряных динара, отрез тонкой ткани в 30 локтей — 2 динара; «Айн-и Акбари» т. I (ок. 1595) даёт цены Агры (не Бенгалии!) в дамах за ман: гхи 105, белый сахар 128, бурый 56, молоко 25. Пиреш (1512–15): курица ≈ 448 каури; танка = 8960 каури; пошлина в Бенгалии — 3/8 стоимости товара, в Малакке — 6 %; прибыль на бенгальский товар — в 2,5–3 раза (с. 92–94). Bhaduri (2001): Бипрадас (1494–95) — плата умелому пахарю: еда трижды в день, четыре куска ткани и тангка в месяц (с. 152; см. mc-field-labourer); Мукундарам (позже) — в разорение орудие ценой в тангку продавали за восемь ан (с. 154); Васко да Гама — бенгальская ткань в Каликуте вчетверо дороже (с. 181).",
-    "en": "Jagannatha prasada for a meal for 2–3 people — 'two panas of cowries' (160 shells), formerly 320 — CC Antya 8.38, 8.85–86, 10.154–156; a brahmin or sannyasi is given 'five gandas' (20 cowries) — Antya 9.40; firewood in Mathura — 5–6 paisa a bundle, roasted chickpeas — one paisa — Madhya 25.197–198; a Bhutanese blanket (bhota) — 'three mudras' — Madhya 20.92; vendors bring chida, curd, sandesh and bananas to the Panihati festival and Raghunatha buys everything 'at full price' — Antya 6.91–92. Mukundaram (c. 1590s): under oppression 'things worth a rupee were sold for ten annas' — Sen 1911, p. 337. Outside the hagiographies: Ibn Battuta (1346) — a milch cow 3 silver dinars, a 30-cubit piece of fine cloth 2 dinars; Ain-i Akbari vol. I (c. 1595) gives Agra (not Bengal!) prices in dams per maund: ghee 105, white sugar 128, brown sugar 56, milk 25. Pires (1512–15): a chicken ≈ 448 cowries; a tanka = 8,960 cowries; duty in Bengal is 3/8 of the goods' value, in Malacca 6%; profit on Bengal goods 2.5–3-fold (pp. 92–94). Bhaduri (2001): Bipradas (1494–95) — a skilled ploughman's pay: food three times a day, four pieces of cloth and a tanka a month (p. 152; see mc-field-labourer); Mukundaram (later) — in ruin a tool worth a tanka was sold for eight annas (p. 154); Vasco da Gama — Bengal cloth fetched four times as much in Calicut (p. 181)."
+    "ru": "Прасад Джаганнатхи на обед для 2–3 человек — «две паны каури» (160 раковин), сначала — 320 — ЧЧ Антья 8.38, 8.85–86, 10.154–156; брахману или санньяси подают «пять ганд» (20 каури) — Антья 9.40; хворост в Матхуре — 5–6 *пайаса̄* за вязанку, жареный нут — на одну пайсу — Мадхья 25.197–198; бутанское покрывало (*бхот̣а*) — «три *мудра̄*» — Мадхья 20.92; торговцы приносят на праздник в Панихати чиду, дадхи, сандеш и бананы, Рагхунатха скупает всё «за полную цену» — Антья 6.91–92. Мукундарам (ок. 1590-х): при притеснениях «вещь ценой в рупию продавали за десять ан» — Sen 1911, с. 337. Внежитийно: Ибн Баттута (1346) — дойная корова 3 серебряных динара, отрез тонкой ткани в 30 локтей — 2 динара; «Айн-и Акбари» т. I (ок. 1595) даёт цены Агры (не Бенгалии!) в дамах за ман: гхи 105, белый сахар 128, бурый 56, молоко 25. Пиреш (1512–15): курица ≈ 448 каури; танка = 8960 каури; пошлина в Бенгалии — 3/8 стоимости товара, в Малакке — 6 %; прибыль на бенгальский товар — в 2,5–3 раза (с. 92–94). Bhaduri (2001): Бипрадас (1494–95) — плата умелому пахарю: еда трижды в день, четыре куска ткани и тангка в месяц (с. 152; см. mc-field-labourer); Мукундарам (позже) — в разорение орудие ценой в тангку продавали за восемь ан (с. 154); Васко да Гама — бенгальская ткань в Каликуте вчетверо дороже (с. 181). [Из слитой карточки mc-food-prices] Кокос на рынке — *па̄̐ча ган̣д̣а̄* (5 ганда × 4 = 20 каури), лучший у Рагхавы — *ча̄ри пан̣а* (4 × 80 = 320 каури) — ЧЧ Мадхья 15.70–72 (в переводе «двадцать пайсов», «триста пайсов» — анахронизм); прасад Джаганнатхи на угощение Господа — *кауд̣и дуи-пан̣а* (160 каури) — Антья 10.155; *а̄ш̣т̣а-пан̣а* (640 каури, «восемь анн» — «Анубхашья») — Антья 6.270; продажа прасада лавочниками (*паса̄ри*) у Львиных ворот — Антья 6.315; дорогой прасад, купленный Шиванандой, — Антья 10.146. Счёт: 4 каури = 1 ганда, 20 ганд = 1 пана (80 каури). См. mc-cowrie-money. Иностранцы эпохи в один голос говорят о дешевизне еды: Ибн Баттута (1346) — годовой запас еды на троих за 8 дирхемов, 8 жирных кур за дирхем; Ван Даюань (1349) об Ориссе — корзина варёного риса за 250 каури; Федеричи (1569) на Сандвипе — 4 диких кабана за ларин, курица — за мелкую монету; Линсхотен (1596) — корова 1 ларин (полгульдена), кандил риса (≈ 14 бушелей) — полгульдена. Пиреш (1512–15, по слухам): мясо, рыба, пшеница в Бенгалии дёшевы; хорошая курица — ок. 448 каури (с. 88, 94). Те же соотношения (ганда — 4 каури, пана — 20 ганд) даёт и Димок в примечании к цене кокосов.",
+    "en": "Jagannatha prasada for a meal for 2–3 people — 'two panas of cowries' (160 shells), formerly 320 — CC Antya 8.38, 8.85–86, 10.154–156; a brahmin or sannyasi is given 'five gandas' (20 cowries) — Antya 9.40; firewood in Mathura — 5–6 paisa a bundle, roasted chickpeas — one paisa — Madhya 25.197–198; a Bhutanese blanket (bhota) — 'three mudras' — Madhya 20.92; vendors bring chida, curd, sandesh and bananas to the Panihati festival and Raghunatha buys everything 'at full price' — Antya 6.91–92. Mukundaram (c. 1590s): under oppression 'things worth a rupee were sold for ten annas' — Sen 1911, p. 337. Outside the hagiographies: Ibn Battuta (1346) — a milch cow 3 silver dinars, a 30-cubit piece of fine cloth 2 dinars; Ain-i Akbari vol. I (c. 1595) gives Agra (not Bengal!) prices in dams per maund: ghee 105, white sugar 128, brown sugar 56, milk 25. Pires (1512–15): a chicken ≈ 448 cowries; a tanka = 8,960 cowries; duty in Bengal is 3/8 of the goods' value, in Malacca 6%; profit on Bengal goods 2.5–3-fold (pp. 92–94). Bhaduri (2001): Bipradas (1494–95) — a skilled ploughman's pay: food three times a day, four pieces of cloth and a tanka a month (p. 152; see mc-field-labourer); Mukundaram (later) — in ruin a tool worth a tanka was sold for eight annas (p. 154); Vasco da Gama — Bengal cloth fetched four times as much in Calicut (p. 181). [From merged card mc-food-prices] A coconut in the market — 5 gandas (20 cowries); Raghava's best — 4 panas (320 cowries) each — CC Madhya 15.70–72 (the translation's \"paise\" is an anachronism); Jagannatha prasada for the Lord's meal — two panas of cowries (160) — Antya 10.155; eight panas (640 cowries, \"eight annas\" per Anubhashya) — Antya 6.270; prasada sold by shopkeepers at the Lion Gate — Antya 6.315. Reckoning: 4 cowries = 1 ganda, 20 gandas = 1 pana. Foreigners of the period agree on the cheapness of food: Ibn Battuta (1346) — a year's food for three for 8 dirhams, 8 fat fowls for a dirham; Wang Dayuan (1349) on Orissa — a basket of cooked rice for 250 cowries; Federici (1569) at Sandwip — 4 wild boars for a larin, a fowl for a tiny coin; Linschoten (1596) — a cow for 1 larin (half a guilder), a candil of rice (≈ 14 bushels) for half a guilder. Pires (1512–15, hearsay): meat, fish and wheat are cheap in Bengal; a good chicken costs about 448 cowries (pp. 88, 94). Dimock gives the same ratios (ganda = 4 cowries, pana = 20 gandas) in his note on the coconut price."
    }
   },
   "hagiography": [
@@ -32176,7 +32401,12 @@
    "ЧЧ Антья 9.40",
    "ЧЧ Мадхья 25.197–198",
    "ЧЧ Мадхья 20.92",
-   "ЧЧ Антья 6.91–92"
+   "ЧЧ Антья 6.91–92",
+   "ЧЧ Мадхья 15.70–72",
+   "ЧЧ Антья 6.270",
+   "ЧЧ Антья 6.315–316",
+   "ЧЧ Антья 10.146",
+   "ЧЧ Антья 10.155"
   ],
   "sources": [
    "Sen 1911, с. 337 (Мукундарам: рупия «короче» на 2½ аны; вещи за рупию — по 10 ан)",
@@ -32185,12 +32415,22 @@
    "Ain-i Akbari (1590-е), пер. Jarrett, т. I, пер. Blochmann (1873), Ain 27, с. 62–64 (⚠ цены Агры)",
    "Pires, Suma Oriental (ed. Cortesão 1944), p. 92–94",
    "Bhaduri, Social Formation in Medieval Bengal (2001), p. 152, 154, 181",
-   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31, 45–46, 98–99; перевод — primary/chandimangal/02-market.md"
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31, 45–46, 98–99; перевод — primary/chandimangal/02-market.md",
+   "«Анубхашья» к ЧЧ Антья 6.270 (8 пан = 640 каури = 8 анн)",
+   "Ибн Баттута (1346), в: Yule–Cordier, Cathay and the Way Thither IV (1916), с. 80–81",
+   "Wang Dayuan, «Дао-и чжи-люэ» (1349), пер. Rockhill, T'oung Pao 16 (1915), с. 444–446",
+   "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 436–437",
+   "Linschoten (1596), Hakluyt Society 1885, т. I, с. 94–95",
+   "Pires, Suma Oriental (ed. Cortesão 1944), p. 88, 94",
+   "Dimock & Stewart 1999, p. 554 (к ЧЧ Мадхья 15.70–72: ганда = 4 каури, пана = 20 ганд; крош ≈ 2 мили)"
   ],
   "lilas": [
+   "cc-2081",
    "cc-3048",
    "cc-3125",
    "cc-4065",
+   "cc-4072",
+   "cc-4074",
    "cc-4087",
    "cc-4088",
    "cc-4092",
@@ -32203,9 +32443,33 @@
   "quantities": [
    {
     "lang": "ru",
-    "match": "160 раковин",
-    "value": 160.0,
+    "match": "четыре каури",
+    "value": 4,
     "unit": "kauri"
+   },
+   {
+    "lang": "ru",
+    "match": "двадцать ганд",
+    "value": 20,
+    "unit": "ganda"
+   },
+   {
+    "lang": "ru",
+    "match": "80 каури",
+    "value": 80.0,
+    "unit": "kauri"
+   },
+   {
+    "lang": "ru",
+    "match": "двадцать раковин",
+    "value": 20,
+    "unit": "kauri"
+   },
+   {
+    "lang": "ru",
+    "match": "четыре паны",
+    "value": 4,
+    "unit": "pana"
    },
    {
     "lang": "ru",
@@ -32215,30 +32479,49 @@
    },
    {
     "lang": "ru",
-    "match": "двадцать каури",
-    "value": 20,
+    "match": "две паны",
+    "value": 2,
+    "unit": "pana"
+   },
+   {
+    "lang": "ru",
+    "match": "160 раковин",
+    "value": 160.0,
     "unit": "kauri"
+   },
+   {
+    "lang": "en",
+    "match": "four cowries",
+    "value": 4,
+    "unit": "kauri"
+   },
+   {
+    "lang": "en",
+    "match": "80 cowries",
+    "value": 80.0,
+    "unit": "kauri"
+   },
+   {
+    "lang": "en",
+    "match": "four panas",
+    "value": 4,
+    "unit": "pana"
    },
    {
     "lang": "en",
     "match": "two panas",
     "value": 2,
     "unit": "pana"
-   },
-   {
-    "lang": "en",
-    "match": "twenty cowries",
-    "value": 20,
-    "unit": "kauri"
    }
   ],
   "game": {
-   "model": "лоток прасада у храма: горшочки, счёт каури на циновке; табличка цен для игрока (каури / пайса / тангка)",
+   "model": "кучки каури по 4 (ганда) на тряпице у торговца кокосами; лоток прасада у храма: горшочки, счёт каури на циновке; табличка цен для игрока (каури / пайса / тангка)",
    "where": [
     "puri/market",
-    "navadvipa/market"
+    "navadvipa/market",
+    "puri/lion-gate"
    ],
-   "notes": "шкала каури — mc-cowrie-money; серебро — mc-silver-taka"
+   "notes": "шкала каури — mc-cowrie-money; серебро — mc-silver-taka; игровой курс: кокос 20 каури; угощение прасадом 160 каури"
   },
   "internal": {
    "visual_refs": [],
@@ -32248,6 +32531,7 @@
  },
  {
   "id": "mc-moneylender",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Меняла, ростовщик и деньги «на хранении»",
@@ -32309,6 +32593,7 @@
  },
  {
   "id": "mc-hat-market",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Рынок-хат и базар",
@@ -32383,6 +32668,7 @@
  },
  {
   "id": "mc-river-trade",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Торговля по Ганге: купеческие суда",
@@ -32456,6 +32742,7 @@
  },
  {
   "id": "mc-kayastha-scribe",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Писцы и счетоводы: кайастхи и караны",
@@ -32523,6 +32810,7 @@
  },
  {
   "id": "mc-vaidya-physician",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Вайдья — врач",
@@ -32586,6 +32874,7 @@
  },
  {
   "id": "mc-fisherman",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Рыбак с сетью",
@@ -32644,6 +32933,7 @@
  },
  {
   "id": "mc-potter-wheel",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Гончар и гончарный круг",
@@ -32706,6 +32996,7 @@
  },
  {
   "id": "mc-plough-bullocks",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Плуг, быки и крестьянский труд",
@@ -32769,6 +33060,7 @@
  },
  {
   "id": "mc-pathshala",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пашшала — первая школа: буквы и лигатуры",
@@ -32841,6 +33133,7 @@
  },
  {
   "id": "mc-sastra-subjects",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Чему учили в толе: грамматика Калапа, ньяя, смрити, поэтика",
@@ -32911,6 +33204,7 @@
  },
  {
   "id": "mc-scholars-debate",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Диспуты, «свиток победы» и учёные звания",
@@ -32976,6 +33270,7 @@
  },
  {
   "id": "mc-sacred-books",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Что читали: Бхагаватам, Гита-говинда, Кришна-карнамрита, пады",
@@ -33048,6 +33343,7 @@
  },
  {
   "id": "mc-brahma-samhita-manuscript",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Найденные рукописи: Брахма-самхита и Кришна-карнамрита",
@@ -33113,6 +33409,7 @@
  },
  {
   "id": "mc-palm-leaf-notes",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Записка на пальмовом листе",
@@ -33186,6 +33483,7 @@
  },
  {
   "id": "mc-navadvipa-city",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Навадвипа — город учёных",
@@ -33252,6 +33550,7 @@
  },
  {
   "id": "mc-merchants-saptagram",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Купцы Саптаграма и Уддхарана Датта",
@@ -33315,6 +33614,7 @@
  },
  {
   "id": "mc-peasant-revenue",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Подати с крестьян и притеснения",
@@ -33381,6 +33681,7 @@
  },
  {
   "id": "mc-navadvipa-crafts",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Ремёсла и лавки Навадвипы",
@@ -33446,6 +33747,7 @@
  },
  {
   "id": "mc-weaver",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Ткач (тантуваю)",
@@ -33516,6 +33818,7 @@
  },
  {
   "id": "mc-cowherds",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пастухи-гопы и молочный ряд",
@@ -33569,6 +33872,7 @@
  },
  {
   "id": "mc-perfumer-florist",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Торговец ароматами и цветочник",
@@ -33626,6 +33930,7 @@
  },
  {
   "id": "mc-betel-seller",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Продавец бетеля (баруи, тамбули)",
@@ -33682,6 +33987,7 @@
  },
  {
   "id": "mc-shridhar-hut",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Хижина Шридхара",
@@ -33736,6 +34042,7 @@
  },
  {
   "id": "mc-tol-school",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Тол — санскритская школа",
@@ -33813,6 +34120,7 @@
  },
  {
   "id": "mc-manuscript-ink",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Рукописи, чернила и перо",
@@ -33900,6 +34208,7 @@
  },
  {
   "id": "mc-vayu-oil-cure",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Лечение маслами (вайю)",
@@ -33952,6 +34261,7 @@
  },
  {
   "id": "mc-cowrie-money",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Каури — деньги из раковин",
@@ -34038,6 +34348,7 @@
  },
  {
   "id": "mc-pilgrim-on-foot",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Пешком: посох, кувшин и покрывало",
@@ -34097,6 +34408,7 @@
  },
  {
   "id": "mc-lodging-on-road",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Ночлег в пути",
@@ -34158,6 +34470,7 @@
  },
  {
   "id": "mc-boat-types",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Лодки Бенгалии: дингхи, пансой, барки с каютой",
@@ -34270,6 +34583,7 @@
  },
  {
   "id": "mc-crowd-crossing",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Переправа вплавь: плоты, горшки и стволы бананов",
@@ -34326,6 +34640,7 @@
  },
  {
   "id": "mc-road-to-puri",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Дорога в Пури",
@@ -34421,6 +34736,7 @@
  },
  {
   "id": "mc-messengers",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Гонцы, письма и вести",
@@ -34485,97 +34801,18 @@
   }
  },
  {
-  "id": "mc-palanquin-rank",
-  "kind": "item",
-  "title": {
-   "ru": "Паланкин как знак положения",
-   "en": "The palanquin as a mark of rank"
-  },
-  "text": {
-   "ru": "Паланкин был не только средством передвижения, но и знаком положения. На нём ездили правители, сановники и богачи, впереди шли слуги, а при выезде — и музыканты; сойти с паланкина перед кем-то значило выразить ему высшее почтение, и знатные люди Навадвипы сходили с носилок, завидев юного Нимая. Носилки несли на плечах четверо носильщиков на длинной бамбуковой жерди, иногда выгнутой дугой над сиденьем. На свадьбу Господа Буддхиманта Кхан принёс роскошный паланкин, а пожилую Шачи везли к сыну в Шантипур тоже в паланкине.",
-   "en": "A palanquin was not only a means of travel but a mark of rank. Rulers, officials and the rich rode in them with servants going ahead, and musicians on grand outings; to step down from one's palanquin before someone was to show him the highest respect, and the notables of Navadvipa alighted on seeing young Nimai. The litter was borne on the shoulders of four bearers on a long bamboo pole, sometimes bent in an arch over the seat. For the Lord's wedding Buddhimanta Khan brought a splendid palanquin, and the aged Shachi too was carried to her son at Shantipur in a palanquin."
-  },
-  "rubric": "travel",
-  "rubric_title": {
-   "ru": "Путь и края",
-   "en": "Roads and lands"
-  },
-  "evidence": {
-   "level": "hagiography",
-   "label": {
-    "ru": "по житиям",
-    "en": "from the hagiographies"
-   },
-   "note": {
-    "ru": "Богатые и влиятельные люди сходят с паланкинов, чтобы поклониться Нимаю — ЧБ Ади 14.8; Буддхиманта Кхан приносит для Господа роскошный паланкин на свадьбу — ЧБ Ади 15.137–143; Рамачандра Кхан спускается с паланкина перед Господом — ЧБ Антья 2.84; Рамананда Рай едет к реке на паланкине с музыкантами — ЧЧ Мадхья 8.14, 16.98; Чандрашекхара привозит Шачи на паланкине — Мадхья 3.137; тело Харидаса несут на паланкине в форме «воздушного корабля» — Антья 11.62. Устройство: «короб-носилки с жердью спереди и сзади, в Бенгалии всегда 4 носильщика», у Линсхотена (1597) жердь выгнута дугой — HJ 1903, s.v. PALANKEEN, с. 659–661. Эпоха: «Айн-и Акбари» — сукхасан обтянут алым сукном; некоторые ездят на слонах, верхом — редко. Michell (1983, p. 151–152): на терракотах XVII в. (Бишнупур 1643, Бансберия 1679, Дигнагар 1669, Гуптипара) знатные полулежат на подушках в паланкинах на жерди с характерным горбом посередине; женщин несут в паланкинах; в XVIII в. в паланкинах курят кальян ⚠.",
-    "en": "Rich and powerful men step down from their palanquins to bow to Nimai — CB Adi 14.8; Buddhimanta Khan brings a splendid palanquin for the Lord's wedding — CB Adi 15.137–143; Ramachandra Khan alights from his palanquin before the Lord — CB Antya 2.84; Ramananda Raya comes to the river in a palanquin with musicians — CC Madhya 8.14, 16.98; Chandrashekhara brings Shachi by palanquin — Madhya 3.137; Haridasa's body is carried on a palanquin shaped like an 'aerial chariot' — Antya 11.62. Construction: 'a box-litter with a pole before and behind, borne by 4 men always in Bengal'; in Linschoten (1597) the pole is bent in an arch — HJ 1903, s.v. PALANKEEN, pp. 659–661. Period: Ain-i Akbari — the sukhasan is covered in scarlet cloth; some ride elephants, horseback is rare. Michell (1983, p. 151–152): on 17th-c. terracottas (Bishnupur 1643, Bansberia 1679, Dignagar 1669, Guptipara) nobles recline on cushions in palanquins slung from a pole with a characteristic central hump; women are carried in palanquins; in the 18th c. people smoke hookahs in them ⚠."
-   }
-  },
-  "hagiography": [
-   "ЧБ Ади 14.8",
-   "ЧБ Ади 15.137–143",
-   "ЧБ Антья 2.84",
-   "ЧЧ Мадхья 8.14",
-   "ЧЧ Мадхья 16.98",
-   "ЧЧ Мадхья 3.137",
-   "ЧЧ Антья 11.62"
-  ],
-  "sources": [
-   "Hobson-Jobson (1903), s.v. PALANKEEN, с. 659–661",
-   "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122",
-   "Michell (ed.), Brick Temples of Bengal (1983), p. 151–152, 182; fig. 505, 615"
-  ],
-  "lilas": [
-   "cb-0099",
-   "cb-0109",
-   "cb-3022",
-   "cc-1020",
-   "cc-1071",
-   "cc-2102",
-   "cc-4111"
-  ],
-  "see": [],
-  "images": [],
-  "audio": [],
-  "recipe": null,
-  "quantities": [],
-  "game": {
-   "model": "открытый паланкин-сиденье с балдахином на выгнутой бамбуковой жерди, 4 носильщика в коротких дхоти; слуга с зонтом; по терракотам XVII в. (Michell 1983, p. 152, fig. 505): жердь с горбом посередине аркой над седоком, ложе с подушкой, 3–4 носильщика спереди и сзади",
-   "where": [
-    "navadvipa/lane",
-    "puri/chitrotpala-river"
-   ],
-   "notes": "закрытый женский паланкин — mc-palanquin; свадебный выезд — mc-wedding-procession"
-  },
-  "internal": {
-   "visual_refs": [
-    {
-     "source": "Michell (ed.), Brick Temples of Bengal (1983)",
-     "where": "fig. 505 (PDF 298), нижний фриз",
-     "shows": "Гуптипара, Рама-чандра, XVII в.: жердь выгнута горбом-аркой над седоком, он полулежит на подушке на плоском ложе; по 3–4 носильщика спереди и сзади, жердь на плече; на них короткие кафтаны до колен и тюрбаны",
-     "use": "форма жерди, число и посадка носильщиков; ⚠ одежда — XVII в."
-    },
-    {
-     "source": "Michell (ed.), Brick Temples of Bengal (1983)",
-     "where": "fig. 615 (PDF 325)",
-     "shows": "Кантанагар, 1704–1722: знатный на ложе под балдахином на длинной жерди, свита с палками, верблюд/конь, собаки",
-     "use": "состав шествия знати"
-    }
-   ],
-   "todo": null,
-   "file": "transport.yaml"
-  }
- },
- {
   "id": "mc-palanquin",
+  "aliases": [
+   "mc-palanquin-rank"
+  ],
   "kind": "item",
   "title": {
-   "ru": "Закрытый паланкин (дола)",
-   "en": "Covered palanquin (dola)"
+   "ru": "Паланкин: знак положения и закрытая дола",
+   "en": "The palanquin: a mark of rank and the covered dola"
   },
   "text": {
-   "ru": "Знатные женщины путешествовали в закрытом паланкине — ящике или ложе на длинной жерди, которую несли на плечах носильщики; занавеси скрывали едущую от посторонних глаз. Так Сита Тхакурани, супруга Адвайты Ачарьи, приехала из Шантипура в Навадвипу посмотреть на младенца, а за ней шли служанки с корзинами даров. Двор Акбара описывал бенгальский паланкин-сукхасан: изогнутый полумесяцем, обтянутый алым сукном, со съёмным навесом от солнца и дождя — в нём можно было сидеть, лежать и даже спать в пути.",
-   "en": "Women of standing travelled in a covered palanquin — a box or litter slung from a long pole carried on bearers' shoulders; curtains hid the traveller from strangers' eyes. In this way Sita Thakurani, Advaita Acharya's wife, came from Shantipur to Navadvipa to see the baby, followed by maidservants carrying baskets of gifts. Akbar's chroniclers described the Bengal sukhasan: curved like a crescent, covered in scarlet cloth, with a removable awning against sun and rain — one could sit, lie and even sleep in it on the road."
+   "ru": "Паланкин был не только средством передвижения, но и знаком положения. На нём ездили правители, сановники и богачи; впереди шли слуги, при выезде — и музыканты, а сойти с паланкина перед кем-то значило выразить ему высшее почтение: знатные люди Навадвипы сходили с носилок, завидев юного Нимая. Носилки — ложе или короб на длинной бамбуковой жерди, нередко выгнутой дугой над сиденьем, — несли на плечах четверо носильщиков. Знатные женщины ездили в закрытой доле с занавесями: так Сита Тхакурани, супруга Адвайты Ачарьи, приехала из Шантипура посмотреть на младенца, а за ней шли служанки с корзинами даров; в паланкине везли к сыну и пожилую Шачи, а на свадьбу Господа Буддхиманта Кхан принёс роскошный паланкин. Двор Акбара описывал бенгальский сукхасан: изогнутый полумесяцем, обтянутый алым сукном, со съёмным навесом от солнца и дождя — в нём можно было сидеть, лежать и даже спать в пути.",
+   "en": "A palanquin was not only a means of travel but a mark of rank. Rulers, officials and the rich rode in them, with servants going ahead and musicians on grand outings; to step down from one's palanquin before someone was to show him the highest respect, and the notables of Navadvipa alighted on seeing young Nimai. The litter — a couch or box slung from a long bamboo pole, often bent in an arch over the seat — was borne on the shoulders of four bearers. Women of standing travelled in a covered dola with curtains: so Sita Thakurani, Advaita Acharya's wife, came from Shantipur to see the baby, followed by maidservants with baskets of gifts; the aged Shachi too was carried to her son in a palanquin, and for the Lord's wedding Buddhimanta Khan brought a splendid one. Akbar's chroniclers described the Bengal sukhasan: curved like a crescent, covered in scarlet cloth, with a removable awning against sun and rain — one could sit, lie and even sleep in it on the road."
   },
   "rubric": "travel",
   "rubric_title": {
@@ -34589,24 +34826,40 @@
     "en": "evidence of the period"
    },
    "note": {
-    "ru": "Сита Тхакурани приезжает «на закрытом паланкине» со служанками — ЧЧ Ади 13.114. Устройство и носильщики — реконструкция. Эпоха: «Айн-и Акбари» (1590-е) — в Бенгалии и Ориссе ездят в *сукхасане*: паланкине в форме полумесяца, обтянутом камлотом или алым сукном, с металлическими креплениями и жердью на железных крюках; в нём можно сидеть, лежать и спать; от солнца и дождя — съёмный навес. Исследования: по суше ездили в паланкинах, крытых тканью (*патер дола*), и в сукхасане (Raychaudhuri 1953); простейший — *доли* на двух носильщиках, большие — на 4–8 (Banglapedia).",
-    "en": "Sita Thakurani arrives 'in a covered palanquin' with her maidservants — CC Adi 13.114. Construction and bearers are reconstructed. Period: Ain-i Akbari (1590s) — in Bengal and Orissa people travel in the *sukhasan*: a crescent-shaped palanquin covered with camlet or scarlet cloth, with metal fittings and a pole on iron hooks; one can sit, lie and sleep in it; a removable awning keeps off sun and rain. Studies: by land one went in cloth-covered palanquins (*pater dola*) and the sukhasan (Raychaudhuri 1953); the simplest, the *doli*, on two bearers, larger ones on 4–8 (Banglapedia)."
+    "ru": "Сита Тхакурани приезжает «на закрытом паланкине» со служанками — ЧЧ Ади 13.114. Устройство и носильщики — реконструкция. Эпоха: «Айн-и Акбари» (1590-е) — в Бенгалии и Ориссе ездят в *сукхасане*: паланкине в форме полумесяца, обтянутом камлотом или алым сукном, с металлическими креплениями и жердью на железных крюках; в нём можно сидеть, лежать и спать; от солнца и дождя — съёмный навес. Исследования: по суше ездили в паланкинах, крытых тканью (*патер дола*), и в сукхасане (Raychaudhuri 1953); простейший — *доли* на двух носильщиках, большие — на 4–8 (Banglapedia). [Из слитой карточки mc-palanquin-rank] Богатые и влиятельные люди сходят с паланкинов, чтобы поклониться Нимаю — ЧБ Ади 14.8; Буддхиманта Кхан приносит для Господа роскошный паланкин на свадьбу — ЧБ Ади 15.137–143; Рамачандра Кхан спускается с паланкина перед Господом — ЧБ Антья 2.84; Рамананда Рай едет к реке на паланкине с музыкантами — ЧЧ Мадхья 8.14, 16.98; Чандрашекхара привозит Шачи на паланкине — Мадхья 3.137; тело Харидаса несут на паланкине в форме «воздушного корабля» — Антья 11.62. Устройство: «короб-носилки с жердью спереди и сзади, в Бенгалии всегда 4 носильщика», у Линсхотена (1597) жердь выгнута дугой — HJ 1903, s.v. PALANKEEN, с. 659–661. Эпоха: «Айн-и Акбари» — сукхасан обтянут алым сукном; некоторые ездят на слонах, верхом — редко. Michell (1983, p. 151–152): на терракотах XVII в. (Бишнупур 1643, Бансберия 1679, Дигнагар 1669, Гуптипара) знатные полулежат на подушках в паланкинах на жерди с характерным горбом посередине; женщин несут в паланкинах; в XVIII в. в паланкинах курят кальян ⚠.",
+    "en": "Sita Thakurani arrives 'in a covered palanquin' with her maidservants — CC Adi 13.114. Construction and bearers are reconstructed. Period: Ain-i Akbari (1590s) — in Bengal and Orissa people travel in the *sukhasan*: a crescent-shaped palanquin covered with camlet or scarlet cloth, with metal fittings and a pole on iron hooks; one can sit, lie and sleep in it; a removable awning keeps off sun and rain. Studies: by land one went in cloth-covered palanquins (*pater dola*) and the sukhasan (Raychaudhuri 1953); the simplest, the *doli*, on two bearers, larger ones on 4–8 (Banglapedia). [From merged card mc-palanquin-rank] Rich and powerful men step down from their palanquins to bow to Nimai — CB Adi 14.8; Buddhimanta Khan brings a splendid palanquin for the Lord's wedding — CB Adi 15.137–143; Ramachandra Khan alights from his palanquin before the Lord — CB Antya 2.84; Ramananda Raya comes to the river in a palanquin with musicians — CC Madhya 8.14, 16.98; Chandrashekhara brings Shachi by palanquin — Madhya 3.137; Haridasa's body is carried on a palanquin shaped like an 'aerial chariot' — Antya 11.62. Construction: 'a box-litter with a pole before and behind, borne by 4 men always in Bengal'; in Linschoten (1597) the pole is bent in an arch — HJ 1903, s.v. PALANKEEN, pp. 659–661. Period: Ain-i Akbari — the sukhasan is covered in scarlet cloth; some ride elephants, horseback is rare. Michell (1983, p. 151–152): on 17th-c. terracottas (Bishnupur 1643, Bansberia 1679, Dignagar 1669, Guptipara) nobles recline on cushions in palanquins slung from a pole with a characteristic central hump; women are carried in palanquins; in the 18th c. people smoke hookahs in them ⚠."
    }
   },
   "hagiography": [
    "ЧБ Ади 15.137 (дола для жениха)",
-   "ЧЧ Ади 13.114"
+   "ЧЧ Ади 13.114",
+   "ЧБ Ади 14.8",
+   "ЧБ Ади 15.137–143",
+   "ЧБ Антья 2.84",
+   "ЧЧ Мадхья 8.14",
+   "ЧЧ Мадхья 16.98",
+   "ЧЧ Мадхья 3.137",
+   "ЧЧ Антья 11.62"
   ],
   "sources": [
    "Hobson-Jobson (1903), s.v. Palankeen (в Бенгалии — 4 носильщика, жердь выгнута дугой)",
    "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122, 126",
    "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 219",
    "Banglapedia, ст. «Palanquin»",
-   "Michell (ed.), Brick Temples of Bengal (1983), p. 152; fig. 505"
+   "Michell (ed.), Brick Temples of Bengal (1983), p. 152; fig. 505",
+   "Hobson-Jobson (1903), s.v. PALANKEEN, с. 659–661",
+   "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122",
+   "Michell (ed.), Brick Temples of Bengal (1983), p. 151–152, 182; fig. 505, 615"
   ],
   "lilas": [
+   "cb-0099",
    "cb-0109",
-   "cc-0197"
+   "cb-3022",
+   "cc-0197",
+   "cc-1020",
+   "cc-1071",
+   "cc-2102",
+   "cc-4111"
   ],
   "see": [],
   "images": [
@@ -34629,11 +34882,13 @@
   "recipe": null,
   "quantities": [],
   "game": {
-   "model": "дола: короб с изогнутой крышей и занавесями на бамбуковой жерди, 4 носильщика",
+   "model": "два типа: открытый паланкин-ложе с балдахином на выгнутой бамбуковой жерди (горб-арка над седоком, ложе с подушкой — по терракотам XVII в., Michell 1983, p. 152, fig. 505) и закрытая дола — короб с изогнутой крышей и занавесями; 4 носильщика в коротких дхоти (у больших — 3–4 спереди и сзади); слуга с зонтом",
    "where": [
-    "mishra-house/gate"
+    "mishra-house/gate",
+    "navadvipa/lane",
+    "puri/chitrotpala-river"
    ],
-   "notes": "эпизод 4 тестового уровня"
+   "notes": "эпизод 4 тестового уровня (дола Ситы); свадебный выезд — mc-wedding-procession"
   },
   "internal": {
    "visual_refs": [
@@ -34642,6 +34897,18 @@
      "where": "fig. 505 (PDF 298)",
      "shows": "Гуптипара, XVII в.: открытый паланкин-ложе на выгнутой горбом жерди, носильщики спереди и сзади",
      "use": "выгиб жерди (тот же у закрытой долы), хват носильщиков"
+    },
+    {
+     "source": "Michell (ed.), Brick Temples of Bengal (1983)",
+     "where": "fig. 505 (PDF 298), нижний фриз",
+     "shows": "Гуптипара, Рама-чандра, XVII в.: жердь выгнута горбом-аркой над седоком, он полулежит на подушке на плоском ложе; по 3–4 носильщика спереди и сзади, жердь на плече; на них короткие кафтаны до колен и тюрбаны",
+     "use": "форма жерди, число и посадка носильщиков; ⚠ одежда — XVII в."
+    },
+    {
+     "source": "Michell (ed.), Brick Temples of Bengal (1983)",
+     "where": "fig. 615 (PDF 325)",
+     "shows": "Кантанагар, 1704–1722: знатный на ложе под балдахином на длинной жерди, свита с палками, верблюд/конь, собаки",
+     "use": "состав шествия знати"
     }
    ],
    "todo": "PD-изображение бенгальского паланкина (Solvyns)",
@@ -34650,6 +34917,7 @@
  },
  {
   "id": "mc-six-seasons",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шесть времён года Бенгалии",
@@ -34716,67 +34984,8 @@
   }
  },
  {
-  "id": "mc-summer-heat",
-  "kind": "item",
-  "title": {
-   "ru": "Летний зной (гришма)",
-   "en": "Summer heat (grishma)"
-  },
-  "text": {
-   "ru": "В вайшакхе и джьяйштхе жара в Бенгалии и Ориссе доходит до сорока градусов, земля трескается, пруды мелеют. Дела делали утром и вечером, а в полдень отдыхали в тени, на веранде, обмахиваясь опахалами из пальмового листа; пили воду из глиняных кувшинов, прохладительное из беля и сахара. В Пури полуденный песок у моря обжигал, как огонь: Санатана, считая себя недостойным пройти мимо храмовых слуг, шёл по нему и стёр ноги в волдыри. Летом и Божество умащают сандалом — Мадхавендра Пури нёс для Гопала сандал из далёкой Малайи.",
-   "en": "In Vaishakha and Jyaishtha the heat in Bengal and Orissa reaches forty degrees, the earth cracks and the ponds run low. Work was done in the morning and evening, and at noon people rested in the shade, on the veranda, fanning themselves with palm-leaf fans; they drank water from clay jars and a cooling drink of bel and sugar. In Puri the noonday sand by the sea burned like fire: Sanatana, thinking himself unworthy to pass the temple servants, walked on it and blistered his feet. In summer the Deity too is anointed with sandal — Madhavendra Puri carried sandalwood for Gopala from distant Malaya."
-  },
-  "rubric": "nature",
-  "rubric_title": {
-   "ru": "Природа",
-   "en": "Nature"
-  },
-  "evidence": {
-   "level": "hagiography",
-   "label": {
-    "ru": "по житиям",
-    "en": "from the hagiographies"
-   },
-   "note": {
-    "ru": "Санатана идёт к Господу в полдень по прибрежному песку, «подобному огню», ноги в волдырях; Господь: «почему не через Львиные врата — там прохладнее?» — ЧЧ Антья 4.118–124; «испытал под палящим солнцем месяца джьяйштха» — Антья 20.109; Гопала просит сандала из Малайи, чтобы унять «жар», летнее умащение сандалом — ЧЧ Мадхья 4.106, 4.165; «когда полуденная жара спала» — ЧБ Ади 15.126.",
-    "en": "Sanatana comes to the Lord at noon along beach sand \"like fire\", his feet blistered; the Lord: \"why not by the Lion Gate — it is cooler?\" — CC Antya 4.118–124; \"tested under the burning sun of Jyaishtha\" — Antya 20.109; Gopala asks for sandalwood from Malaya to soothe His \"heat\", the summer anointing with sandal — CC Madhya 4.106, 4.165; \"when the midday heat had abated\" — CB Adi 15.126."
-   }
-  },
-  "hagiography": [
-   "ЧЧ Антья 4.118–124",
-   "ЧЧ Антья 20.109",
-   "ЧЧ Мадхья 4.106",
-   "ЧЧ Мадхья 4.165",
-   "ЧБ Ади 15.126"
-  ],
-  "sources": [],
-  "lilas": [
-   "cb-0109",
-   "cc-1028",
-   "cc-1031",
-   "cc-4044",
-   "cc-4172"
-  ],
-  "see": [],
-  "images": [],
-  "audio": [],
-  "recipe": null,
-  "quantities": [],
-  "game": {
-   "model": "марево над песком, выцветшая трава, обмелевший пруд; опахало из пальмового листа",
-   "where": [
-    "puri/beach",
-    "mishra-house/courtyard"
-   ]
-  },
-  "internal": {
-   "visual_refs": [],
-   "todo": null,
-   "file": "weather.yaml"
-  }
- },
- {
   "id": "mc-ganga-flood",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Разлив Ганги",
@@ -34836,6 +35045,7 @@
  },
  {
   "id": "mc-autumn-sharat",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Осень (шарат) и осенняя луна",
@@ -34895,6 +35105,7 @@
  },
  {
   "id": "mc-spring-vasanta",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Весна (васанта)",
@@ -34954,6 +35165,7 @@
  },
  {
   "id": "mc-storms-hail",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Бури, град и калбайсакхи",
@@ -35017,6 +35229,7 @@
  },
  {
   "id": "mc-rain-at-birth",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Дождь после засухи в год явления",
@@ -35071,6 +35284,7 @@
  },
  {
   "id": "mc-puri-sea-climate",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Климат Пури: море, ветер, дюны",
@@ -35147,6 +35361,7 @@
  },
  {
   "id": "mc-shodasha-upachara",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шестнадцать подношений (шодаша-упачара)",
@@ -35214,6 +35429,7 @@
  },
  {
   "id": "mc-abhisheka",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Абхишека — омовение Господа",
@@ -35272,6 +35488,7 @@
  },
  {
   "id": "mc-arati",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Арати — поклонение светом",
@@ -35345,6 +35562,7 @@
  },
  {
   "id": "mc-chamara-chhatra",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Чамара, опахало и зонт — царские знаки служения",
@@ -35418,6 +35636,7 @@
  },
  {
   "id": "mc-puja-copperware",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Медная утварь для пуджи",
@@ -35479,6 +35698,7 @@
  },
  {
   "id": "mc-sandal-paste",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Сандаловая паста (чандана)",
@@ -35546,6 +35766,7 @@
  },
  {
   "id": "mc-tulasi-in-worship",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Туласи в поклонении: листья, манджари, туласи в горшке",
@@ -35609,6 +35830,7 @@
  },
  {
   "id": "mc-ganga-puja",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Поклонение Ганге",
@@ -35678,6 +35900,7 @@
  },
  {
   "id": "mc-jagannatha-darshan",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Джаганнатха и даршан от колонны Гаруды",
@@ -35749,10 +35972,13 @@
  },
  {
   "id": "mc-gopinatha-remuna",
+  "aliases": [
+   "mc-gopinatha-kshira"
+  ],
   "kind": "item",
   "title": {
-   "ru": "Гопинатха в Ремуне — «Кхира-чора»",
-   "en": "Gopinatha of Remuna — 'Khira-chora'"
+   "ru": "Гопинатха в Ремуне и Его кхир — «Кхира-чора»",
+   "en": "Gopinatha of Remuna and His khir — 'Khira-chora'"
   },
   "text": {
    "ru": "В деревне Ремуна в Ориссе стоит храм Гопинатхи. Каждый вечер Ему подносили сладкий рис в двенадцати глиняных горшочках — «амрита-кели», знаменитый «Гопинатха-кхир». Мадхавендра Пури лишь на миг пожелал отведать его, чтобы готовить такой же для своего Гопала, устыдился и ушёл петь святое имя на пустой базар. Ночью Гопинатха явился пуджари во сне: «Я спрятал горшочек под Своей накидкой для санньяси Мадхавендры». С тех пор Божество зовут «Кхира-чора» — «Укравший сладкий рис». Пури съел угощение, а черепки горшочка завязал в край одежды и каждый день съедал по кусочку. Махапрабху, проходя Ремуну, тоже получил двенадцать горшочков этого кхира.",
@@ -35770,20 +35996,26 @@
     "en": "from the hagiographies"
    },
    "note": {
-    "ru": "ЧЧ Мадхья 4.112–168 (рассказ Махапрабху о Мадхавендре Пури); Мадхья 4.204–207; 16.30. О самом блюде — mc-gopinatha-kshira. Хабиб: Ремуна — махал «Рамна» саркара Джалесар в «Айн-и Акбари», в нём пять крепостей (одна — Рамчандпур).",
-    "en": "CC Madhya 4.112–168 (Mahaprabhu's account of Madhavendra Puri); Madhya 4.204–207; 16.30. On the dish itself — mc-gopinatha-kshira. Habib: Remuna is the mahal 'Ramna' of sarkar Jalesar in the Ain-i Akbari, containing five forts (one being Ramchandpur)."
+    "ru": "ЧЧ Мадхья 4.112–168 (рассказ Махапрабху о Мадхавендре Пури): 4.115–120 — вечерняя бхога, *кш̣ӣра* в двенадцати глиняных горшочках, «амрита-кели», «Гопинатхера кшира»; 4.127–139 — Гопинатх прячет горшочек для Мадхавендры Пури под Своей накидкой, Пури разбивает пустой горшок на кусочки и хранит в узелке; 4.204–207 — Господу подносят 12 горшочков: 5 Он берёт, 7 отдаёт пуджари; 16.30. Состав не описан — кхир (рис в молоке или уваренное молоко). Хабиб: Ремуна — махал «Рамна» саркара Джалесар в «Айн-и Акбари», в нём пять крепостей (одна — Рамчандпур).",
+    "en": "CC Madhya 4.112–168 (Mahaprabhu's account of Madhavendra Puri): 4.115–120 — the evening bhoga, kshira in twelve clay pots, \"amrita-keli\"; 4.127–139 — Gopinatha hides a pot for Madhavendra Puri under His cloth, Puri breaks the empty pot and keeps the shards in a knot; 4.204–207 — twelve pots offered to the Lord: He takes five, gives seven to the priest; 16.30. The composition is not described — khir (rice in milk or reduced milk). Habib: Remuna is the mahal 'Ramna' of sarkar Jalesar in the Ain-i Akbari, containing five forts (one being Ramchandpur)."
    }
   },
   "hagiography": [
    "ЧЧ Мадхья 4.112–142",
    "ЧЧ Мадхья 4.154–168",
    "ЧЧ Мадхья 4.204–207",
-   "ЧЧ Мадхья 16.30"
+   "ЧЧ Мадхья 16.30",
+   "ЧЧ Мадхья 4.1",
+   "ЧЧ Мадхья 4.19–20",
+   "ЧЧ Мадхья 4.115–139",
+   "ЧЧ Мадхья 4.205–207"
   ],
   "sources": [
    "Habib, An Atlas of the Mughal Empire (1982), лист 12A; Notes, с. 50"
   ],
   "lilas": [
+   "cc-1025",
+   "cc-1026",
    "cc-1030",
    "cc-1031",
    "cc-1033",
@@ -35795,19 +36027,22 @@
   "recipe": null,
   "quantities": [],
   "game": {
-   "model": "двенадцать глиняных горшочков с кхиром перед алтарём; черепки, завязанные в край ткани",
+   "model": "ряд из двенадцати небольших глиняных горшочков (≈ 10–12 см, с крышками-шара) с кхиром перед алтарём; один — за складкой одежды Божества; черепки, завязанные в край ткани",
    "where": [
-    "remuna/gopinatha-temple"
-   ]
+    "remuna/gopinatha-temple",
+    "remuna/temple"
+   ],
+   "notes": "горшочки с крышками-шара; один — за складкой одежды Божества"
   },
   "internal": {
    "visual_refs": [],
-   "todo": null,
+   "todo": "PD: Hunter, Orissa 1872 / Mitra, Antiquities of Orissa — Ремуна и «кшира» (кхир) Гопинатхи в XIX в.",
    "file": "worship.yaml"
   }
  },
  {
   "id": "mc-sakshi-gopala",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Сакши-Гопал — Господь-свидетель",
@@ -35862,6 +36097,7 @@
  },
  {
   "id": "mc-chandi-worship",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Мангала-Чанди и ночные песни",
@@ -35935,6 +36171,7 @@
  },
  {
   "id": "mc-manasa-vishahari",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Вишахари (Манаса) — богиня змей",
@@ -35994,14 +36231,17 @@
  },
  {
   "id": "mc-bhavani-puja-items",
+  "aliases": [
+   "mc-durga-items-slander"
+  ],
   "kind": "item",
   "title": {
-   "ru": "Подношения Бхавани у двери Шриваса",
-   "en": "Offerings to Bhavani at Shrivasa's door"
+   "ru": "Подношения Бхавани у двери Шриваса: клевета Гопалы Чапала",
+   "en": "Offerings to Bhavani at Shrivasa's door: Gopala Chapala's slander"
   },
   "text": {
-   "ru": "Тантрическое поклонение богине (Бхавани, Дурге) требовало особых предметов, и все в Навадвипе их узнавали: алый цветок гибискуса, куркума, красный синдур, красный сандал и рис на банановом листе, а рядом — горшок вина. Завистливый брахман Гопала Чапал ночью обмазал место у двери Шриваса и разложил там всё это, чтобы опозорить вайшнава, певшего по ночам киртан. Утром Шривас с улыбкой позвал соседей: «Смотрите, вот как я поклоняюсь Бхавани!» Соседи возмутились, позвали подметальщика, и место очистили водой с коровьим навозом. Вриндаван Дас упоминает и тех, кто поклонялся «вином и мясом» ради богатства и рода, — вайшнавы к таким обрядам не прибегали.",
-   "en": "Tantric worship of the goddess (Bhavani, Durga) called for particular items, and everyone in Navadvipa knew them: a scarlet hibiscus flower, turmeric, red sindur, red sandal and rice on a banana leaf, and beside them a pot of wine. The envious brahmin Gopala Chapala smeared the ground by Shrivasa's door at night and laid all this out, to disgrace the Vaishnava who sang kirtan at night. In the morning Shrivasa smilingly called the neighbours: \"Look, this is how I worship Bhavani!\" The neighbours were indignant, called a sweeper, and the place was purified with water and cowdung. Vrindavana Dasa also mentions those who worshipped \"with wine and meat\" for wealth and offspring — Vaishnavas did not resort to such rites."
+   "ru": "Тантрическое поклонение богине (Бхавани, Дурге) требовало особых предметов, и все в Навадвипе их узнавали: алый цветок ода (гибискус), куркума, красный синдур, красный сандал и рис на банановом листе, а рядом — горшок вина. Завистливый брахман Гопала Чапал ночью обмазал место у двери Шриваса и разложил там всё это, чтобы опозорить вайшнава, певшего по ночам киртан. Утром Шривас с улыбкой позвал соседей: «Смотрите, вот как я поклоняюсь Бхавани!» Соседи возмутились, позвали подметальщика, и место очистили водой с коровьим навозом. Через три дня клеветника поразила проказа; Махапрабху простил его, лишь когда тот, годы спустя, припал к стопам самого Шривасы. Вриндаван Дас упоминает и тех, кто поклонялся «вином и мясом» ради богатства и рода, — вайшнавы к таким обрядам не прибегали.",
+   "en": "Tantric worship of the goddess (Bhavani, Durga) called for particular items, and everyone in Navadvipa knew them: a scarlet oda (hibiscus) flower, turmeric, red sindur, red sandal and rice on a banana leaf, and beside them a pot of wine. The envious brahmin Gopala Chapala smeared the ground by Shrivasa's door at night and laid all this out, to disgrace the Vaishnava who sang kirtan at night. In the morning Shrivasa smilingly called the neighbours: \"Look, this is how I worship Bhavani!\" The neighbours were indignant, called a sweeper, and the place was purified with water and cowdung. Three days later the slanderer was struck with leprosy; Mahaprabhu forgave him only when, years later, he fell at the feet of Shrivasa himself. Vrindavana Dasa also mentions those who worshipped \"with wine and meat\" for wealth and offspring — Vaishnavas did not resort to such rites."
   },
   "rubric": "rites",
   "rubric_title": {
@@ -36015,32 +36255,39 @@
     "en": "from the hagiographies"
    },
    "note": {
-    "ru": "ЧЧ Ади 17.37–46 (*бхава̄нӣ-пӯджа̄ра саба са̄магрӣ*: на банановом листе *од̣а-пхула*, *харидра̄, синдӯра, ракта- чандана, тан̣д̣ула*; *мадйа-бха̄н̣д̣а*); поклонение «вином и мясом» ради богатства — ЧБ Антья 4.415, 5.567–568. Ода-пхул = красный гибискус (бенг. джаба) — по словарям, проверить.",
-    "en": "CC Adi 17.37–46 (bhavani-pujara saba samagri: on a banana leaf an oda flower, turmeric, sindur, red sandal, rice; a wine pot); worship \"with wine and meat\" for wealth — CB Antya 4.415, 5.567–568. Oda flower = red hibiscus (Beng. jaba) — per dictionaries, to check."
+    "ru": "ЧЧ Ади 17.37–46 (*бхава̄нӣ-пӯджа̄ра саба са̄магрӣ*: на банановом листе *од̣а-пхула*, *харидра̄, синдӯра, ракта- чандана, тан̣д̣ула*; *мадйа-бха̄н̣д̣а*); поклонение «вином и мясом» ради богатства — ЧБ Антья 4.415, 5.567–568. Ода-пхул = красный гибискус (бенг. джаба) — по словарям, проверить. [Из слитой карточки mc-durga-items-slander] ЧЧ Ади 17.36–59 (перечень предметов — 17.39–40; очищение навозом — 17.44); ЧЧ Мадхья 1.153 (прощение в Кулии). Цветок *ода* (бенг. *од̣ра-пушпа*) — по общему толкованию, красный гибискус (джаба), цветок Дурги/Кали.",
+    "en": "CC Adi 17.37–46 (bhavani-pujara saba samagri: on a banana leaf an oda flower, turmeric, sindur, red sandal, rice; a wine pot); worship \"with wine and meat\" for wealth — CB Antya 4.415, 5.567–568. Oda flower = red hibiscus (Beng. jaba) — per dictionaries, to check. [From merged card mc-durga-items-slander] CC Adi 17.36–59 (the list of objects — 17.39–40; cleansing with cow-dung — 17.44); CC Madhya 1.153 (forgiveness at Kuliya). The *oda* flower (Beng. *oḍra-puṣpa*) is commonly taken to be the red hibiscus (java), the flower of Durga/Kali."
    }
   },
   "hagiography": [
    "ЧЧ Ади 17.37–46",
    "ЧБ Антья 4.415",
-   "ЧБ Антья 5.567–568"
+   "ЧБ Антья 5.567–568",
+   "ЧЧ Ади 17.36–59",
+   "ЧЧ Мадхья 1.153"
   ],
   "sources": [],
   "lilas": [
    "cb-3066",
    "cb-3087",
-   "cc-0254"
+   "cc-0254",
+   "cc-0255",
+   "cc-0340"
   ],
-  "see": [],
+  "see": [
+   "mc-cow-and-purity",
+   "mc-house-kirtan"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
   "quantities": [],
   "game": {
-   "model": "банановый лист с красным цветком, куркумой, синдуром, рисом; глиняный горшок рядом",
+   "model": "у порога: банановый лист с красным гибискусом, горкой куркумы, киновари (синдура), красного сандала и риса; глиняный горшок-кувшин рядом",
    "where": [
     "navadvipa/shrivasa-house"
    ],
-   "notes": "эпизод: проказа Гопалы Чапала (ЧЧ Ади 17.45–58)"
+   "notes": "утренняя сцена у двери Шривасы; предметы исчезают после «очищения»; эпизод: проказа Гопалы Чапала (ЧЧ Ади 17.45–58)"
   },
   "internal": {
    "visual_refs": [],
@@ -36050,6 +36297,7 @@
  },
  {
   "id": "mc-kazi-nagar-kirtan",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кази, разбитая мриданга и шествие киртана",
@@ -36116,6 +36364,7 @@
  },
  {
   "id": "mc-muslims-in-the-lilas",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Мусульмане в мире житий",
@@ -36186,6 +36435,7 @@
  },
  {
   "id": "mc-japa-counting",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Джапа: счёт святых имён",
@@ -36258,6 +36508,7 @@
  },
  {
   "id": "mc-house-kirtan",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Ночной киртан за закрытыми дверями",
@@ -36317,6 +36568,7 @@
  },
  {
   "id": "mc-bhagavata-reading",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Чтение «Шримад-Бхагаватам»",
@@ -36381,14 +36633,17 @@
  },
  {
   "id": "mc-ekadashi",
+  "aliases": [
+   "mc-ekadashi-food"
+  ],
   "kind": "item",
   "title": {
-   "ru": "Экадаши — пост одиннадцатого дня",
-   "en": "Ekadashi — the eleventh-day fast"
+   "ru": "Экадаши — пост одиннадцатого дня: что едят и чего не едят",
+   "en": "Ekadashi — the eleventh-day fast: what is and is not eaten"
   },
   "text": {
-   "ru": "Дважды в месяц, на одиннадцатый день после новолуния и полнолуния, вайшнавы постятся: не едят риса, дала и прочего зерна, а многие не едят и не пьют вовсе, проводя ночь в пении имён Говинды. Экадаши — «день Хари»: в этот день Божеству всё равно готовят полный обед, но сами его не вкушают. Маленький Нимай, сказавшись больным, потребовал именно это угощение из дома брахманов Джагадиши и Хираньи — и они, изумлённые, отдали Ему всё. А позже Он попросил мать: «Не ешь зерна в экадаши», — и Шачи с тех пор строго постилась.",
-   "en": "Twice a month, on the eleventh day after the new and full moon, Vaishnavas fast: they eat no rice, dal or other grain, and many neither eat nor drink at all, spending the night singing the names of Govinda. Ekadashi is \"the day of Hari\": the Deity is still cooked a full meal that day, but the cooks do not eat it. Little Nimai, pretending to be ill, demanded precisely this offering from the house of the brahmins Jagadisha and Hiranya — and they, amazed, gave Him everything. Later He asked His mother, \"Do not eat grain on Ekadashi,\" and from then on Shachi fasted strictly."
+   "ru": "Дважды в месяц, на одиннадцатый день после новолуния и полнолуния, вайшнавы постятся: не едят риса, дала, пшеницы и прочего зерна и бобовых — только плоды, молоко и коренья, а многие не едят и не пьют вовсе, проводя ночь в пении имён Говинды. Экадаши — «день Хари»: Божеству и в этот день готовят полную бхогу, но сами её не вкушают. Маленький Нимай, сказавшись больным, потребовал именно такое угощение, приготовленное для Вишну постившимися брахманами Джагадишей и Хираньей, — и они, изумлённые, отдали Ему всё. А позже Он взял с матери обещание: «Не ешь зерна в экадаши», — и Шачи с тех пор строго постилась. Наутро, в двадаши, пост прерывают в положенный час.",
+   "en": "Twice a month, on the eleventh day after the new and the full moon, Vaishnavas fast: they eat no rice, dal, wheat or other grain and pulses — only fruit, milk and roots — and many neither eat nor drink at all, spending the night singing the names of Govinda. Ekadashi is \"the day of Hari\": the Deity is still cooked full bhoga that day, but the cooks do not eat it. Little Nimai, pretending to be ill, demanded precisely such an offering, cooked for Vishnu by the fasting brahmins Jagadisha and Hiranya — and they, amazed, gave Him everything. Later He made His mother promise, \"Do not eat grain on Ekadashi,\" and from then on Shachi fasted strictly. The next morning, on Dvadashi, the fast is broken at the proper hour."
   },
   "rubric": "rites",
   "rubric_title": {
@@ -36402,8 +36657,8 @@
     "en": "from the hagiographies"
    },
    "note": {
-    "ru": "Нимай просит Шачи не есть зерна в экадаши — ЧЧ Ади 15.9–10; Лочан, Ади-кханда, ч. 8, ст. 618; Джагадиша и Хиранья готовят для Вишну в экадаши, сами постясь — ЧБ Ади 6.21–29, ЧЧ Ади 14.39, 10.71; ночное бдение с именами Говинды — ЧБ Ади 16.261; Хари-васара — ЧБ Мадхья 8.138; «чистый» и «смешанный» экадаши — ЧЧ Мадхья 24.337. ХБВ 12.30–31: пост для всех, вкл. женщин, от 8 до 80 лет; 12.40: не нарушают поста вода, плоды, корни, молоко, гхи; 13.3–5: хавишья на дашами — см. mc-hbv-fast-foods. Смартский счёт экадаши (по восходу, а не по арунодае) и кому поститься — `mc-st-smarta-ekadashi`.",
-    "en": "Nimai asks Shachi not to eat grain on Ekadashi — CC Adi 15.9–10; Lochana, Adi-khanda pt. 8 v. 618; Jagadisha and Hiranya cook for Vishnu on Ekadashi while fasting themselves — CB Adi 6.21–29, CC Adi 14.39, 10.71; a night vigil with the names of Govinda — CB Adi 16.261; Hari-vasara — CB Madhya 8.138; \"pure\" and \"mixed\" Ekadashi — CC Madhya 24.337. HBV 12.30–31: the fast for all, women included, from 8 to 80; 12.40: water, fruit, roots, milk, ghee do not break it; 13.3–5: havishya on dashami — see mc-hbv-fast-foods. The smarta reckoning of ekadashi (by sunrise, not arunodaya) and who must fast — `mc-st-smarta-ekadashi`."
+    "ru": "Нимай просит Шачи не есть зерна в экадаши — ЧЧ Ади 15.9–10; Лочан, Ади-кханда, ч. 8, ст. 618; Джагадиша и Хиранья готовят для Вишну в экадаши, сами постясь — ЧБ Ади 6.21–29, ЧЧ Ади 14.39, 10.71; ночное бдение с именами Говинды — ЧБ Ади 16.261; Хари-васара — ЧБ Мадхья 8.138; «чистый» и «смешанный» экадаши — ЧЧ Мадхья 24.337. ХБВ 12.30–31: пост для всех, вкл. женщин, от 8 до 80 лет; 12.40: не нарушают поста вода, плоды, корни, молоко, гхи; 13.3–5: хавишья на дашами — см. mc-hbv-fast-foods. Смартский счёт экадаши (по восходу, а не по арунодае) и кому поститься — `mc-st-smarta-ekadashi`. [Из слитой карточки mc-ekadashi-food] ЧЧ Ади 15.9–10 (Нимай просит мать не есть зерна в экадаши — с тех пор она постится), Ади 14.39 и ЧБ Ади 6.21–29 (в экадаши Джагадиша и Хиранья постятся, но готовят зерновую бхогу Вишну; Нимай «болеет» и просит её); ЧБ Ади 16.261 (в экадаши не спят и поют имена); Лочан, Ади ч. 8, ст. 618; ЧЧ Мадхья 24.335–337 (Санатане велено описать соблюдение экадаши; не поститься в «смешанный» экадаши); «хавишья» в магх — барамасья Джаянанды (строфа 12). Вдовий пост в экадаши — Bose 1881, с. 237 (XIX в.). О самом посте и бдении — см. также mc-ekadashi (worship.yaml); здесь — что едят. Общие виды постов (Achaya 1994, p. 69–70): по дням недели, по лунным дням (экадаши, Джанмаштами), по накшатрам, по месяцам (Карттика) и годовые; пост — не полный отказ, а ограничения: чистое гхи, каменная соль вместо морской, дикий рис вместо пахотного, «только плоды», еда лишь после заката и т. п.",
+    "en": "Nimai asks Shachi not to eat grain on Ekadashi — CC Adi 15.9–10; Lochana, Adi-khanda pt. 8 v. 618; Jagadisha and Hiranya cook for Vishnu on Ekadashi while fasting themselves — CB Adi 6.21–29, CC Adi 14.39, 10.71; a night vigil with the names of Govinda — CB Adi 16.261; Hari-vasara — CB Madhya 8.138; \"pure\" and \"mixed\" Ekadashi — CC Madhya 24.337. HBV 12.30–31: the fast for all, women included, from 8 to 80; 12.40: water, fruit, roots, milk, ghee do not break it; 13.3–5: havishya on dashami — see mc-hbv-fast-foods. The smarta reckoning of ekadashi (by sunrise, not arunodaya) and who must fast — `mc-st-smarta-ekadashi`. [From merged card mc-ekadashi-food] CC Adi 15.9–10 (Nimai asks His mother not to eat grain on Ekadashi), Adi 14.39 and CB Adi 6.21–29 (Jagadisha and Hiranya fast but cook grain bhoga for Vishnu; Nimai \"falls ill\" and asks for it); CB Adi 16.261 (night-long kirtan); Lochana Adi pt. 8 v. 618; CC Madhya 24.335–337; havishya in Magha — Jayananda's baramasya (st. 12). Widows' fast on Ekadashi — Bose 1881 p. 237. See also mc-ekadashi (worship.yaml) for the fast itself; this card covers what is eaten. General kinds of fast (Achaya 1994, pp. 69–70): by weekday, by lunar day (Ekadashi, Janmashtami), by nakshatra, by month (Kartika) and yearly; a fast is not total abstention but restriction: pure ghee, rock salt instead of sea salt, wild rice instead of ploughed, 'fruit only', eating only after sunset, etc."
    }
   },
   "hagiography": [
@@ -36414,11 +36669,15 @@
    "ЧЧ Ади 10.71",
    "ЧБ Ади 16.261",
    "ЧБ Мадхья 8.138",
-   "ЧЧ Мадхья 24.337"
+   "ЧЧ Мадхья 24.337",
+   "ЧЧ Мадхья 24.335–337",
+   "Джаянанда, барамасья (Васу 1897), строфа 12"
   ],
   "sources": [
    "Хари-бхакти-виласа 12.30–41, 13.3–5 (изд. 1891, ОД)",
-   "Smṛititattva, Calcutta 1895, vol. II, Ekādaśī-tattva — ОД"
+   "Smṛititattva, Calcutta 1895, vol. II, Ekādaśī-tattva — ОД",
+   "Bose 1881, с. 237 (вдовы постятся в экадаши)",
+   "Achaya, Indian Food: A Historical Companion (1994), p. 69–70 (fasts)"
   ],
   "lilas": [
    "cb-0047",
@@ -36436,10 +36695,11 @@
   "recipe": null,
   "quantities": [],
   "game": {
-   "model": "календарный значок: луна + пустой лист; в доме — бхога для Вишну без вкушения",
+   "model": "календарный значок: луна + пустой лист; в доме — бхога для Вишну без вкушения; в день экадаши на листе — только фрукты, молоко, коренья; ночной киртан",
    "where": [
     "mishra-house/kitchen",
-    "navadvipa/jagadisha-house"
+    "navadvipa/jagadisha-house",
+    "mishra-house/courtyard"
    ],
    "notes": "игровая механика дня экадаши: персонажи не едят зерна, ночью — киртан"
   },
@@ -36451,6 +36711,7 @@
  },
  {
   "id": "mc-govardhana-shila",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Говардхана-шила и гирлянда гунджи",
@@ -36511,6 +36772,7 @@
  },
  {
   "id": "mc-festival-year",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Праздники года при Махапрабху",
@@ -36592,6 +36854,7 @@
  },
  {
   "id": "mc-nandotsava",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Нандотсава: Господь в одежде пастушка",
@@ -36643,6 +36906,7 @@
  },
  {
   "id": "mc-diksha",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Дикша — посвящение в мантру",
@@ -36704,6 +36968,7 @@
  },
  {
   "id": "mc-sannyasa-katwa",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Санньяса в Катве",
@@ -36761,64 +37026,8 @@
   }
  },
  {
-  "id": "mc-danda",
-  "kind": "item",
-  "title": {
-   "ru": "Данда санньяси и сломанный посох",
-   "en": "The sannyasi's danda and the broken staff"
-  },
-  "text": {
-   "ru": "Данда — бамбуковый посох санньяси, знак обета; вместе с сосудом для воды, камандалу, это всё его имущество. Махапрабху получил данду в Катве. По пути в Пури Он, уходя в храм Шивы, оставил её Нитьянанде, и Нитьянанда со смехом сказал посоху: «Неправильно, что Тот, Кого Я ношу в сердце, должен носить тебя», — сломал его на три части и бросил в реку. Господь огорчился: «Вы не уберегли Моё единственное богатство!» — и пошёл в Пури один. Вайшнавы видят в этом смысл: Нитьянанда освобождает Господа от внешнего знака отречения ради Его любви.",
-   "en": "A danda is a sannyasi's bamboo staff, the sign of his vow; with the water-pot, kamandalu, it is all he owns. Mahaprabhu received His danda at Katwa. On the way to Puri, going into a Shiva temple, He left it with Nityananda, and Nityananda laughingly told the staff, \"It is not right that the One I carry in My heart should carry you,\" broke it into three pieces and threw it into the river. The Lord was upset — \"You did not guard My only wealth!\" — and went on to Puri alone. Vaishnavas see the meaning: Nityananda frees the Lord from an outer sign of renunciation for the sake of His love."
-  },
-  "rubric": "rites",
-  "rubric_title": {
-   "ru": "Обряды и поклонение",
-   "en": "Rites and worship"
-  },
-  "evidence": {
-   "level": "hagiography",
-   "label": {
-    "ru": "по житиям",
-    "en": "from the hagiographies"
-   },
-   "note": {
-    "ru": "Данда и камандалу при санньясе — ЧБ Мадхья 28.163; Нитьянанда ломает данду на три части и бросает в реку Бхаргинади у Камалапура — ЧЧ Мадхья 5.141–158; ЧБ Антья 2.203–207 (Джагадананда носил данду Господа); упрёк Махапрабху — ЧЧ Мадхья 7.20. Санньяси Шанкаровой линии (ека-данди) — по ЧЧ Мадхья 6.72 и др. См. также mc-pilgrim-on-foot.",
-    "en": "Danda and kamandalu at sannyasa — CB Madhya 28.163; Nityananda breaks the danda into three and throws it into the Bhargi river near Kamalapura — CC Madhya 5.141–158; CB Antya 2.203–207 (Jagadananda carried the Lord's danda); Mahaprabhu's reproach — CC Madhya 7.20. Sannyasis of Shankara's line (eka-dandi) — per CC Madhya 6.72 etc. See also mc-pilgrim-on-foot."
-   }
-  },
-  "hagiography": [
-   "ЧБ Мадхья 28.163",
-   "ЧЧ Мадхья 5.141–158",
-   "ЧБ Антья 2.203–207",
-   "ЧЧ Мадхья 7.20"
-  ],
-  "sources": [],
-  "lilas": [
-   "cb-2074",
-   "cb-3025",
-   "cc-1041",
-   "cc-1061"
-  ],
-  "see": [],
-  "images": [],
-  "audio": [],
-  "recipe": null,
-  "quantities": [],
-  "game": {
-   "model": "прямой бамбуковый посох в рост человека (~1,7 м) с узлами; камандалу",
-   "where": [
-    "puri/road"
-   ]
-  },
-  "internal": {
-   "visual_refs": [],
-   "todo": "«смысл» — дать по комментарию Бхактисиддханты (Анубхашья к ЧЧ Мадхья 5.158) своими словами",
-   "file": "worship.yaml"
-  }
- },
- {
   "id": "mc-death-by-the-ganga",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Кончина и кремация у Ганги",
@@ -36882,6 +37091,7 @@
  },
  {
   "id": "mc-shraddha-gaya",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Шраддха и пинда в Гае",
@@ -36945,6 +37155,7 @@
  },
  {
   "id": "mc-haridasa-samadhi",
+  "aliases": [],
   "kind": "item",
   "title": {
    "ru": "Уход Харидаса Тхакура и праздник прасада",

@@ -159,40 +159,6 @@
   game: {model: "банановый лист с рисом, далом, сладостями, кунжут и куша рядом; сидение-асана для почётного гостя",
          where: ["map/villages"], notes: "Шантипур, дом Адвайты; сцена ЧЧ Антья 3.216–220"}
 
-- id: mc-durga-items-slander
-  title: {ru: "Гопала Чапал и «принадлежности для Дурги»", en: "Gopala Chapala and the 'requisites for Durga'"}
-  rubric: rites
-  era_evidence: hagiography
-  evidence_note:
-    ru: >-
-      ЧЧ Ади 17.36–59 (перечень предметов — 17.39–40; очищение навозом — 17.44); ЧЧ Мадхья 1.153 (прощение в Кулии).
-      Цветок *ода* (бенг. *од̣ра-пушпа*) — по общему толкованию, красный гибискус (джаба), цветок Дурги/Кали.
-    en: >-
-      CC Adi 17.36–59 (the list of objects — 17.39–40; cleansing with cow-dung — 17.44); CC Madhya 1.153 (forgiveness
-      at Kuliya). The *oda* flower (Beng. *oḍra-puṣpa*) is commonly taken to be the red hibiscus (java), the flower of
-      Durga/Kali.
-  text:
-    ru: >-
-      Желая опорочить Шривасу, брахман Гопала Чапал ночью оставил у его двери то, что нужно для ночного поклонения
-      Дурге по-шактийски: банановый лист с красным цветком ода, куркумой, киноварью, красной сандаловой пастой и рисом —
-      и рядом кувшин вина. Утром Шривас созвал соседей и с улыбкой сказал: «Видите, каждую ночь я поклоняюсь Дурге!»
-      Соседи возмутились и велели подметальщику убрать всё и очистить место водой с коровьим навозом. Через три дня
-      клеветника поразила проказа; Махапрабху простил его, лишь когда тот, годы спустя, припал к стопам самого
-      Шривасы.
-    en: >-
-      To defame Shrivasa, the brahmana Gopala Chapala left at his door one night the things needed for the Shakta
-      night worship of Durga: a banana leaf with a red oda flower, turmeric, vermilion, red sandal paste and rice —
-      and a jar of wine beside it. In the morning Shrivasa called the neighbours and said with a smile, "You see, every
-      night I worship Durga!" The neighbours were outraged and had a sweeper clear it all away and cleanse the spot
-      with water and cow-dung. Three days later the slanderer was struck with leprosy; Mahaprabhu forgave him only
-      when, years later, he fell at the feet of Shrivasa himself.
-  hagiography: ["ЧЧ Ади 17.36–59", "ЧЧ Мадхья 1.153"]
-  sources: []
-  see: [mc-cow-and-purity, mc-house-kirtan]
-  images: []
-  game: {model: "у порога: банановый лист с красным гибискусом, горкой куркумы, киновари, красного сандала и риса; глиняный кувшин",
-         where: ["navadvipa/shrivasa-house"], notes: "утренняя сцена у двери Шривасы; предметы исчезают после «очищения»"}
-
 - id: mc-sanodiya-brahmana
   title: {ru: "Обед у санодия-брахмана", en: "A meal with a Sanodiya brahmana"}
   rubric: rites

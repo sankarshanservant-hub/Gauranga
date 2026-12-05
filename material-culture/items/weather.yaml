@@ -44,41 +44,6 @@
          notes: "таблица для дизайнеров: сезон → цвет полей, цветы, звуки (кокила весной, лягушки в дожди, шакалы зимой)"}
   todo: "слова «калбайсакхи» и «каша» — проверить по бенгальским PD-текстам XIX в."
 
-- id: mc-summer-heat
-  title: {ru: "Летний зной (гришма)", en: "Summer heat (grishma)"}
-  rubric: nature
-  era_evidence: hagiography
-  evidence_note:
-    ru: >-
-      Санатана идёт к Господу в полдень по прибрежному песку, «подобному огню», ноги в волдырях; Господь: «почему не через
-      Львиные врата — там прохладнее?» — ЧЧ Антья 4.118–124; «испытал под палящим солнцем месяца джьяйштха» — Антья
-      20.109; Гопала просит сандала из Малайи, чтобы унять «жар», летнее умащение сандалом — ЧЧ Мадхья 4.106, 4.165;
-      «когда полуденная жара спала» — ЧБ Ади 15.126.
-    en: >-
-      Sanatana comes to the Lord at noon along beach sand "like fire", his feet blistered; the Lord: "why not by the Lion
-      Gate — it is cooler?" — CC Antya 4.118–124; "tested under the burning sun of Jyaishtha" — Antya 20.109; Gopala asks
-      for sandalwood from Malaya to soothe His "heat", the summer anointing with sandal — CC Madhya 4.106, 4.165; "when the
-      midday heat had abated" — CB Adi 15.126.
-  text:
-    ru: >-
-      В вайшакхе и джьяйштхе жара в Бенгалии и Ориссе доходит до сорока градусов, земля трескается, пруды мелеют. Дела
-      делали утром и вечером, а в полдень отдыхали в тени, на веранде, обмахиваясь опахалами из пальмового листа; пили
-      воду из глиняных кувшинов, прохладительное из беля и сахара. В Пури полуденный песок у моря обжигал, как огонь:
-      Санатана, считая себя недостойным пройти мимо храмовых слуг, шёл по нему и стёр ноги в волдыри. Летом и Божество
-      умащают сандалом — Мадхавендра Пури нёс для Гопала сандал из далёкой Малайи.
-    en: >-
-      In Vaishakha and Jyaishtha the heat in Bengal and Orissa reaches forty degrees, the earth cracks and the ponds run
-      low. Work was done in the morning and evening, and at noon people rested in the shade, on the veranda, fanning
-      themselves with palm-leaf fans; they drank water from clay jars and a cooling drink of bel and sugar. In Puri the
-      noonday sand by the sea burned like fire: Sanatana, thinking himself unworthy to pass the temple servants, walked
-      on it and blistered his feet. In summer the Deity too is anointed with sandal — Madhavendra Puri carried sandalwood
-      for Gopala from distant Malaya.
-  hagiography: ["ЧЧ Антья 4.118–124", "ЧЧ Антья 20.109", "ЧЧ Мадхья 4.106", "ЧЧ Мадхья 4.165", "ЧБ Ади 15.126"]
-  sources: []
-  images: []
-  game: {model: "марево над песком, выцветшая трава, обмелевший пруд; опахало из пальмового листа",
-         where: ["puri/beach", "mishra-house/courtyard"]}
-
 - id: mc-ganga-flood
   title: {ru: "Разлив Ганги", en: "The Ganga in flood"}
   rubric: nature

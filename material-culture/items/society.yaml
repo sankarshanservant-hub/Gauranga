@@ -419,7 +419,7 @@
   todo: "вес толы в Бенгалии XVI в. (позднее 180 гран ≈ 11,66 г) — проверить для эпохи"
 
 - id: mc-prices
-  title: {ru: "Что сколько стоило", en: "What things cost"}
+  title: {ru: "Что сколько стоило: каури, ганды и паны", en: "What things cost: cowries, gandas and panas"}
   rubric: town
   era_evidence: hagiography
   evidence_note:
@@ -429,13 +429,24 @@
       *пайаса̄* за вязанку, жареный нут — на одну пайсу — Мадхья 25.197–198; бутанское покрывало (*бхот̣а*) — «три
       *мудра̄*» — Мадхья 20.92; торговцы приносят на праздник в Панихати чиду, дадхи, сандеш и бананы, Рагхунатха
       скупает всё «за полную цену» — Антья 6.91–92. Мукундарам (ок. 1590-х): при притеснениях «вещь ценой в рупию
-      продавали за десять ан» — Sen 1911, с. 337. Внежитийно: Ибн Баттута (1346) — дойная корова 3 серебряных динара,
-      отрез тонкой ткани в 30 локтей — 2 динара; «Айн-и Акбари» т. I (ок. 1595) даёт цены Агры (не Бенгалии!) в дамах
-      за ман: гхи 105, белый сахар 128, бурый 56, молоко 25. Пиреш (1512–15): курица ≈ 448 каури; танка = 8960 каури;
-      пошлина в Бенгалии — 3/8 стоимости товара, в Малакке — 6 %; прибыль на бенгальский товар — в 2,5–3 раза (с.
-      92–94). Bhaduri (2001): Бипрадас (1494–95) — плата умелому пахарю: еда трижды в день, четыре куска ткани и
-      тангка в месяц (с. 152; см. mc-field-labourer); Мукундарам (позже) — в разорение орудие ценой в тангку продавали
-      за восемь ан (с. 154); Васко да Гама — бенгальская ткань в Каликуте вчетверо дороже (с. 181).
+      продавали за десять ан» — Sen 1911, с. 337. Внежитийно: Ибн Баттута (1346) — дойная корова 3 серебряных
+      динара, отрез тонкой ткани в 30 локтей — 2 динара; «Айн-и Акбари» т. I (ок. 1595) даёт цены Агры (не
+      Бенгалии!) в дамах за ман: гхи 105, белый сахар 128, бурый 56, молоко 25. Пиреш (1512–15): курица ≈ 448 каури;
+      танка = 8960 каури; пошлина в Бенгалии — 3/8 стоимости товара, в Малакке — 6 %; прибыль на бенгальский товар —
+      в 2,5–3 раза (с. 92–94). Bhaduri (2001): Бипрадас (1494–95) — плата умелому пахарю: еда трижды в день, четыре
+      куска ткани и тангка в месяц (с. 152; см. mc-field-labourer); Мукундарам (позже) — в разорение орудие ценой в
+      тангку продавали за восемь ан (с. 154); Васко да Гама — бенгальская ткань в Каликуте вчетверо дороже (с. 181).
+      [Из слитой карточки mc-food-prices] Кокос на рынке — *па̄̐ча ган̣д̣а̄* (5 ганда × 4 = 20 каури), лучший у
+      Рагхавы — *ча̄ри пан̣а* (4 × 80 = 320 каури) — ЧЧ Мадхья 15.70–72 (в переводе «двадцать пайсов», «триста
+      пайсов» — анахронизм); прасад Джаганнатхи на угощение Господа — *кауд̣и дуи-пан̣а* (160 каури) — Антья 10.155;
+      *а̄ш̣т̣а-пан̣а* (640 каури, «восемь анн» — «Анубхашья») — Антья 6.270; продажа прасада лавочниками (*паса̄ри*)
+      у Львиных ворот — Антья 6.315; дорогой прасад, купленный Шиванандой, — Антья 10.146. Счёт: 4 каури = 1 ганда,
+      20 ганд = 1 пана (80 каури). См. mc-cowrie-money. Иностранцы эпохи в один голос говорят о дешевизне еды: Ибн
+      Баттута (1346) — годовой запас еды на троих за 8 дирхемов, 8 жирных кур за дирхем; Ван Даюань (1349) об Ориссе
+      — корзина варёного риса за 250 каури; Федеричи (1569) на Сандвипе — 4 диких кабана за ларин, курица — за
+      мелкую монету; Линсхотен (1596) — корова 1 ларин (полгульдена), кандил риса (≈ 14 бушелей) — полгульдена.
+      Пиреш (1512–15, по слухам): мясо, рыба, пшеница в Бенгалии дёшевы; хорошая курица — ок. 448 каури (с. 88, 94).
+      Те же соотношения (ганда — 4 каури, пана — 20 ганд) даёт и Димок в примечании к цене кокосов.
     en: >-
       Jagannatha prasada for a meal for 2–3 people — 'two panas of cowries' (160 shells), formerly 320 — CC Antya
       8.38, 8.85–86, 10.154–156; a brahmin or sannyasi is given 'five gandas' (20 cowries) — Antya 9.40; firewood in
@@ -445,36 +456,69 @@
       worth a rupee were sold for ten annas' — Sen 1911, p. 337. Outside the hagiographies: Ibn Battuta (1346) — a
       milch cow 3 silver dinars, a 30-cubit piece of fine cloth 2 dinars; Ain-i Akbari vol. I (c. 1595) gives Agra
       (not Bengal!) prices in dams per maund: ghee 105, white sugar 128, brown sugar 56, milk 25. Pires (1512–15): a
-      chicken ≈ 448 cowries; a tanka = 8,960 cowries; duty in Bengal is 3/8 of the goods' value, in Malacca 6%; profit
-      on Bengal goods 2.5–3-fold (pp. 92–94). Bhaduri (2001): Bipradas (1494–95) — a skilled ploughman's pay: food
-      three times a day, four pieces of cloth and a tanka a month (p. 152; see mc-field-labourer); Mukundaram (later)
-      — in ruin a tool worth a tanka was sold for eight annas (p. 154); Vasco da Gama — Bengal cloth fetched four
-      times as much in Calicut (p. 181).
+      chicken ≈ 448 cowries; a tanka = 8,960 cowries; duty in Bengal is 3/8 of the goods' value, in Malacca 6%;
+      profit on Bengal goods 2.5–3-fold (pp. 92–94). Bhaduri (2001): Bipradas (1494–95) — a skilled ploughman's pay:
+      food three times a day, four pieces of cloth and a tanka a month (p. 152; see mc-field-labourer); Mukundaram
+      (later) — in ruin a tool worth a tanka was sold for eight annas (p. 154); Vasco da Gama — Bengal cloth fetched
+      four times as much in Calicut (p. 181). [From merged card mc-food-prices] A coconut in the market — 5 gandas
+      (20 cowries); Raghava's best — 4 panas (320 cowries) each — CC Madhya 15.70–72 (the translation's "paise" is
+      an anachronism); Jagannatha prasada for the Lord's meal — two panas of cowries (160) — Antya 10.155; eight
+      panas (640 cowries, "eight annas" per Anubhashya) — Antya 6.270; prasada sold by shopkeepers at the Lion Gate
+      — Antya 6.315. Reckoning: 4 cowries = 1 ganda, 20 gandas = 1 pana. Foreigners of the period agree on the
+      cheapness of food: Ibn Battuta (1346) — a year's food for three for 8 dirhams, 8 fat fowls for a dirham; Wang
+      Dayuan (1349) on Orissa — a basket of cooked rice for 250 cowries; Federici (1569) at Sandwip — 4 wild boars
+      for a larin, a fowl for a tiny coin; Linschoten (1596) — a cow for 1 larin (half a guilder), a candil of rice
+      (≈ 14 bushels) for half a guilder. Pires (1512–15, hearsay): meat, fish and wheat are cheap in Bengal; a good
+      chicken costs about 448 cowries (pp. 88, 94). Dimock gives the same ratios (ganda = 4 cowries, pana = 20
+      gandas) in his note on the coconut price.
   text:
     ru: >-
-      Жития сохранили несколько настоящих цен. В Пури, приглашая Господа на обед, вайшнав покупал храмового прасада на
-      две паны каури — 160 раковин, и этого хватало на двоих-троих. Обычная милостыня брахману или санньяси — пять
-      ганд, то есть двадцать каури. Вязанка хвороста в Матхуре стоила пять-шесть медных пайс, а горсть жареного нута на
-      обед — одну пайсу. Хорошее шерстяное покрывало из Бхутана стоило уже три серебряные монеты — слишком дорого для
-      аскета, и Господь дал понять Санатане, что такая вещь ему не к лицу.
+      Мелкие покупки считали раковинами-каури: четыре каури — «ганда», двадцать ганд — «пана» (80 каури). Жития
+      сохранили несколько настоящих цен. Обычный кокос на рынке стоил пять ганд — двадцать раковин; Рагхава же за
+      самые сладкие кокосы платил по четыре паны — в шестнадцать раз дороже. Столько же, пять ганд, составляла
+      обычная милостыня брахману или санньяси. В Пури, приглашая Господа на обед, вайшнав покупал у Львиных ворот
+      храмового прасада на две паны — 160 раковин, и этого хватало на двоих-троих; непроданный рис лавочники через
+      пару дней выбрасывали коровам — его-то и собирал Рагхунатха дас. Вязанка хвороста в Матхуре стоила пять-шесть
+      медных пайс, горсть жареного нута на обед — одну пайсу, а хорошее шерстяное покрывало из Бхутана — уже три
+      серебряные монеты: слишком дорого для аскета, и Господь дал понять Санатане, что такая вещь ему не к лицу.
     en: >-
-      The hagiographies preserve a few real prices. In Puri, inviting the Lord to a meal, a Vaishnava bought temple
-      prasada for two panas of cowries — 160 shells — and it was enough for two or three people. The usual alms for a
-      brahmin or sannyasi was five gandas, that is twenty cowries. A bundle of firewood in Mathura cost five or six
-      copper paisa, and a handful of roasted chickpeas for a meal one paisa. A good woollen blanket from Bhutan cost
-      as much as three silver coins — too dear for an ascetic, and the Lord let Sanatana understand it did not suit him.
+      Small purchases were reckoned in cowrie shells: four cowries made a "ganda", twenty gandas a "pana" (80
+      cowries). The hagiographies preserve a few real prices. An ordinary coconut in the market cost five gandas —
+      twenty shells; Raghava paid four panas for the sweetest coconuts — sixteen times as much. Five gandas was also
+      the usual alms for a brahmin or sannyasi. In Puri, inviting the Lord to a meal, a Vaishnava bought temple
+      prasada at the Lion Gate for two panas — 160 shells — and it was enough for two or three people; unsold rice
+      was thrown to the cows after a couple of days, and that is what Raghunatha dasa collected. A bundle of
+      firewood in Mathura cost five or six copper paisa, a handful of roasted chickpeas for a meal one paisa, and a
+      good woollen blanket from Bhutan as much as three silver coins — too dear for an ascetic, and the Lord let
+      Sanatana understand it did not suit him.
   hagiography: ["ЧЧ Антья 8.38", "ЧЧ Антья 8.85–86", "ЧЧ Антья 10.154–156", "ЧЧ Антья 9.40", "ЧЧ Мадхья 25.197–198",
-                "ЧЧ Мадхья 20.92", "ЧЧ Антья 6.91–92"]
+                "ЧЧ Мадхья 20.92", "ЧЧ Антья 6.91–92", "ЧЧ Мадхья 15.70–72", "ЧЧ Антья 6.270", "ЧЧ Антья 6.315–316",
+                "ЧЧ Антья 10.146", "ЧЧ Антья 10.155"]
   sources: ["Sen 1911, с. 337 (Мукундарам: рупия «короче» на 2½ аны; вещи за рупию — по 10 ан)",
             "Bose 1881, с. 75 (кон. XVIII в.: семья, тратившая на рынке 16–18 кахан каури ≈ рупию в день, считалась очень почтенной) — через research/pd-texts.md",
             "Ибн Баттута (1346), в: Yule–Cordier, Cathay and the Way Thither IV (1916), с. 81",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. I, пер. Blochmann (1873), Ain 27, с. 62–64 (⚠ цены Агры)",
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 92–94",
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 152, 154, 181",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31, 45–46, 98–99; перевод — primary/chandimangal/02-market.md"]
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31, 45–46, 98–99; перевод — primary/chandimangal/02-market.md",
+            "«Анубхашья» к ЧЧ Антья 6.270 (8 пан = 640 каури = 8 анн)",
+            "Ибн Баттута (1346), в: Yule–Cordier, Cathay and the Way Thither IV (1916), с. 80–81",
+            "Wang Dayuan, «Дао-и чжи-люэ» (1349), пер. Rockhill, T'oung Pao 16 (1915), с. 444–446",
+            "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 436–437",
+            "Linschoten (1596), Hakluyt Society 1885, т. I, с. 94–95",
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 88, 94",
+            "Dimock & Stewart 1999, p. 554 (к ЧЧ Мадхья 15.70–72: ганда = 4 каури, пана = 20 ганд; крош ≈ 2 мили)"]
+  aliases: [mc-food-prices]
   images: []
-  game: {model: "лоток прасада у храма: горшочки, счёт каури на циновке; табличка цен для игрока (каури / пайса / тангка)",
-         where: ["puri/market", "navadvipa/market"], notes: "шкала каури — mc-cowrie-money; серебро — mc-silver-taka"}
+  game:
+    model: 'кучки каури по 4 (ганда) на тряпице у торговца кокосами; лоток прасада у храма: горшочки, счёт каури на
+      циновке; табличка цен для игрока (каури / пайса / тангка)'
+    where:
+    - puri/market
+    - navadvipa/market
+    - puri/lion-gate
+    notes: 'шкала каури — mc-cowrie-money; серебро — mc-silver-taka; игровой курс: кокос 20 каури; угощение прасадом
+      160 каури'
 
 - id: mc-moneylender
   title: {ru: "Меняла, ростовщик и деньги «на хранении»", en: "Money-changer, moneylender and money 'in safekeeping'"}

@@ -88,7 +88,7 @@
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 437",
             "Hobson-Jobson (1903), s.v. Cowry, с. 269–270",
             "Tarafdar, Husain Shahi Bengal (1965), с. 151–152"]
-  see: [mc-cowrie-money, mc-food-prices, mc-prices, mc-silver-taka, mc-gold-mohur, mc-phullara-market, mc-hat-market,
+  see: [mc-cowrie-money, mc-prices, mc-silver-taka, mc-gold-mohur, mc-phullara-market, mc-hat-market,
         mc-coconut-water]
   images: []
   game: {model: "—", where: ["navadvipa/market"], notes: "сводная карточка «знаете ли вы»"}
@@ -413,7 +413,7 @@
   hagiography: ["ЧЧ Антья 6.315–322", "ЧЧ Антья 10.146", "ЧЧ Антья 10.154–156", "ЧЧ Мадхья 6.39–45"]
   sources: ["Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 149–150",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 128"]
-  see: [mc-prasad-bazar, mc-mahaprasad, mc-jagannatha-sweets, mc-food-prices, mc-kitchen-purity, mc-shesha-prasad,
+  see: [mc-prasad-bazar, mc-mahaprasad, mc-jagannatha-sweets, mc-prices, mc-kitchen-purity, mc-shesha-prasad,
         mc-hl-cowrie-chicken]
   images: []
   game: {model: "—", where: ["puri"], notes: "сводная карточка «знаете ли вы»"}
@@ -734,8 +734,7 @@
   hagiography: ["ЧЧ Мадхья 4.165", "ЧЧ Мадхья 15.220", "ЧЧ Антья 10.83–91", "ЧБ Ади 15.126", "ЧЧ Мадхья 15.122"]
   sources: ["Mukharji 1888, с. 311–314", "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122",
             "Tarafdar, Husain Shahi Bengal (1965), с. 150"]
-  see: [mc-sital-pati, mc-hot-season, mc-hand-fan, mc-sandal-paste, mc-water-jar, mc-pidi-mat, mc-summer-heat,
-        mc-snakes]
+  see: [mc-sital-pati, mc-hot-season, mc-hand-fan, mc-sandal-paste, mc-water-jar, mc-pidi-mat, mc-snakes]
   images: []
   game: {model: "—", where: ["mishra-house/courtyard"], notes: "сводная карточка «знаете ли вы»"}
 
@@ -1640,7 +1639,7 @@
   hagiography: ["ЧБ Ади 8.40–64", "ЧБ Ади 13.35–41", "ЧБ Ади 13.189–190", "ЧЧ Ади 16.25–100"]
   sources: []
   see: [mc-scholars-debate, mc-scholar-titles, mc-schoolboy-disputes, mc-tol-school, mc-navadvipa-city,
-        mc-sastra-subjects, mc-palanquin-rank]
+        mc-sastra-subjects, mc-palanquin]
   images: []
   game: {model: "—", where: ["ganga-ghat", "navadvipa"], notes: "сводная карточка «знаете ли вы»"}
 
@@ -1695,11 +1694,11 @@
     ru: >-
       Рассказ Махапрабху о Мадхавендре Пури и Гопинатхе в Ремуне — ЧЧ Мадхья 4.112–168; Махапрабху получает кхир — Мадхья
       4.204–207, 16.30. Правило не пробовать прежде Господа — ЧЧ Мадхья 4.119–121 (см. mc-kitchen-purity). О самом блюде —
-      mc-gopinatha-kshira.
+      mc-gopinatha-remuna.
     en: >-
       Mahaprabhu's account of Madhavendra Puri and Gopinatha at Remuna — CC Madhya 4.112–168; Mahaprabhu receives the khir —
       Madhya 4.204–207, 16.30. The rule against tasting before the Lord — CC Madhya 4.119–121 (see mc-kitchen-purity). On
-      the dish itself — mc-gopinatha-kshira.
+      the dish itself — mc-gopinatha-remuna.
   text:
     ru: >-
       В орисской деревне Ремуна Гопинатхе каждый вечер подносили сладкий рис в двенадцати глиняных горшочках —
@@ -1720,7 +1719,7 @@
       khir.
   hagiography: ["ЧЧ Мадхья 4.112–168", "ЧЧ Мадхья 4.204–207", "ЧЧ Мадхья 16.30"]
   sources: []
-  see: [mc-gopinatha-remuna, mc-gopinatha-kshira, mc-payasa, mc-kitchen-purity, mc-handi, mc-cooking-for-vishnu]
+  see: [mc-gopinatha-remuna, mc-payasa, mc-kitchen-purity, mc-handi, mc-cooking-for-vishnu]
   images: []
   game: {model: "—", where: ["remuna"], notes: "сводная карточка «знаете ли вы»"}
 

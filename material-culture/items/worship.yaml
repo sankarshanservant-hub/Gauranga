@@ -406,18 +406,24 @@
          notes: "Джаганнатха — Сам Кришна; не изображать как «идола»"}
 
 - id: mc-gopinatha-remuna
-  title: {ru: "Гопинатха в Ремуне — «Кхира-чора»", en: "Gopinatha of Remuna — 'Khira-chora'"}
+  title: {ru: "Гопинатха в Ремуне и Его кхир — «Кхира-чора»", en: "Gopinatha of Remuna and His khir — 'Khira-chora'"}
   rubric: rites
   era_evidence: hagiography
   evidence_note:
     ru: >-
-      ЧЧ Мадхья 4.112–168 (рассказ Махапрабху о Мадхавендре Пури); Мадхья 4.204–207; 16.30. О самом блюде —
-      mc-gopinatha-kshira. Хабиб: Ремуна — махал «Рамна» саркара Джалесар в «Айн-и Акбари», в нём пять крепостей (одна
+      ЧЧ Мадхья 4.112–168 (рассказ Махапрабху о Мадхавендре Пури): 4.115–120 — вечерняя бхога, *кш̣ӣра* в двенадцати
+      глиняных горшочках, «амрита-кели», «Гопинатхера кшира»; 4.127–139 — Гопинатх прячет горшочек для Мадхавендры
+      Пури под Своей накидкой, Пури разбивает пустой горшок на кусочки и хранит в узелке; 4.204–207 — Господу
+      подносят 12 горшочков: 5 Он берёт, 7 отдаёт пуджари; 16.30. Состав не описан — кхир (рис в молоке или
+      уваренное молоко). Хабиб: Ремуна — махал «Рамна» саркара Джалесар в «Айн-и Акбари», в нём пять крепостей (одна
       — Рамчандпур).
     en: >-
-      CC Madhya 4.112–168 (Mahaprabhu's account of Madhavendra Puri); Madhya 4.204–207; 16.30. On the dish itself —
-      mc-gopinatha-kshira. Habib: Remuna is the mahal 'Ramna' of sarkar Jalesar in the Ain-i Akbari, containing five
-      forts (one being Ramchandpur).
+      CC Madhya 4.112–168 (Mahaprabhu's account of Madhavendra Puri): 4.115–120 — the evening bhoga, kshira in
+      twelve clay pots, "amrita-keli"; 4.127–139 — Gopinatha hides a pot for Madhavendra Puri under His cloth, Puri
+      breaks the empty pot and keeps the shards in a knot; 4.204–207 — twelve pots offered to the Lord: He takes
+      five, gives seven to the priest; 16.30. The composition is not described — khir (rice in milk or reduced
+      milk). Habib: Remuna is the mahal 'Ramna' of sarkar Jalesar in the Ain-i Akbari, containing five forts (one
+      being Ramchandpur).
   text:
     ru: >-
       В деревне Ремуна в Ориссе стоит храм Гопинатхи. Каждый вечер Ему подносили сладкий рис в двенадцати глиняных
@@ -428,17 +434,25 @@
       каждый день съедал по кусочку. Махапрабху, проходя Ремуну, тоже получил двенадцать горшочков этого кхира.
     en: >-
       In the village of Remuna in Orissa stands the temple of Gopinatha. Every evening He was offered sweet rice in
-      twelve clay pots — "amrita-keli", the famous "Gopinatha-khir". Madhavendra Puri for a moment wished to taste it,
-      so as to cook the same for his Gopala, was ashamed and went to chant the holy name in the empty market. That
-      night Gopinatha appeared to the priest in a dream: "I have hidden a pot under My cloth for the sannyasi
+      twelve clay pots — "amrita-keli", the famous "Gopinatha-khir". Madhavendra Puri for a moment wished to taste
+      it, so as to cook the same for his Gopala, was ashamed and went to chant the holy name in the empty market.
+      That night Gopinatha appeared to the priest in a dream: "I have hidden a pot under My cloth for the sannyasi
       Madhavendra." Ever since, the Deity is called "Khira-chora", "the one who stole the sweet rice". Puri ate the
       gift, tied the potsherds in the end of his cloth and ate a piece each day. Passing Remuna, Mahaprabhu too
       received twelve pots of this khir.
-  hagiography: ["ЧЧ Мадхья 4.112–142", "ЧЧ Мадхья 4.154–168", "ЧЧ Мадхья 4.204–207", "ЧЧ Мадхья 16.30"]
+  hagiography: ["ЧЧ Мадхья 4.112–142", "ЧЧ Мадхья 4.154–168", "ЧЧ Мадхья 4.204–207", "ЧЧ Мадхья 16.30",
+                "ЧЧ Мадхья 4.1", "ЧЧ Мадхья 4.19–20", "ЧЧ Мадхья 4.115–139", "ЧЧ Мадхья 4.205–207"]
   sources: ["Habib, An Atlas of the Mughal Empire (1982), лист 12A; Notes, с. 50"]
+  aliases: [mc-gopinatha-kshira]
   images: []
-  game: {model: "двенадцать глиняных горшочков с кхиром перед алтарём; черепки, завязанные в край ткани",
-         where: ["remuna/gopinatha-temple"]}
+  game:
+    model: ряд из двенадцати небольших глиняных горшочков (≈ 10–12 см, с крышками-шара) с кхиром перед алтарём; один
+      — за складкой одежды Божества; черепки, завязанные в край ткани
+    where:
+    - remuna/gopinatha-temple
+    - remuna/temple
+    notes: горшочки с крышками-шара; один — за складкой одежды Божества
+  todo: "PD: Hunter, Orissa 1872 / Mitra, Antiquities of Orissa — Ремуна и «кшира» (кхир) Гопинатхи в XIX в."
 
 - id: mc-sakshi-gopala
   title: {ru: "Сакши-Гопал — Господь-свидетель", en: "Sakshi-Gopala — the Lord as witness"}
@@ -558,39 +572,55 @@
   todo: "дата Виджаи Гупты (1484/1494) — по современным изданиям"
 
 - id: mc-bhavani-puja-items
-  title: {ru: "Подношения Бхавани у двери Шриваса", en: "Offerings to Bhavani at Shrivasa's door"}
+  title: {ru: "Подношения Бхавани у двери Шриваса: клевета Гопалы Чапала", en: "Offerings to Bhavani at Shrivasa's door: Gopala Chapala's slander"}
   rubric: rites
   era_evidence: hagiography
   evidence_note:
     ru: >-
-      ЧЧ Ади 17.37–46 (*бхава̄нӣ-пӯджа̄ра саба са̄магрӣ*: на банановом листе *од̣а-пхула*, *харидра̄, синдӯра, ракта-
-      чандана, тан̣д̣ула*; *мадйа-бха̄н̣д̣а*); поклонение «вином и мясом» ради богатства — ЧБ Антья 4.415, 5.567–568.
-      Ода-пхул = красный гибискус (бенг. джаба) — по словарям, проверить.
+      ЧЧ Ади 17.37–46 (*бхава̄нӣ-пӯджа̄ра саба са̄магрӣ*: на банановом листе *од̣а-пхула*, *харидра̄, синдӯра,
+      ракта- чандана, тан̣д̣ула*; *мадйа-бха̄н̣д̣а*); поклонение «вином и мясом» ради богатства — ЧБ Антья 4.415,
+      5.567–568. Ода-пхул = красный гибискус (бенг. джаба) — по словарям, проверить. [Из слитой карточки
+      mc-durga-items-slander] ЧЧ Ади 17.36–59 (перечень предметов — 17.39–40; очищение навозом — 17.44); ЧЧ Мадхья
+      1.153 (прощение в Кулии). Цветок *ода* (бенг. *од̣ра-пушпа*) — по общему толкованию, красный гибискус (джаба),
+      цветок Дурги/Кали.
     en: >-
-      CC Adi 17.37–46 (bhavani-pujara saba samagri: on a banana leaf an oda flower, turmeric, sindur, red sandal, rice;
-      a wine pot); worship "with wine and meat" for wealth — CB Antya 4.415, 5.567–568. Oda flower = red hibiscus
-      (Beng. jaba) — per dictionaries, to check.
+      CC Adi 17.37–46 (bhavani-pujara saba samagri: on a banana leaf an oda flower, turmeric, sindur, red sandal,
+      rice; a wine pot); worship "with wine and meat" for wealth — CB Antya 4.415, 5.567–568. Oda flower = red
+      hibiscus (Beng. jaba) — per dictionaries, to check. [From merged card mc-durga-items-slander] CC Adi 17.36–59
+      (the list of objects — 17.39–40; cleansing with cow-dung — 17.44); CC Madhya 1.153 (forgiveness at Kuliya).
+      The *oda* flower (Beng. *oḍra-puṣpa*) is commonly taken to be the red hibiscus (java), the flower of
+      Durga/Kali.
   text:
     ru: >-
       Тантрическое поклонение богине (Бхавани, Дурге) требовало особых предметов, и все в Навадвипе их узнавали:
-      алый цветок гибискуса, куркума, красный синдур, красный сандал и рис на банановом листе, а рядом — горшок вина.
-      Завистливый брахман Гопала Чапал ночью обмазал место у двери Шриваса и разложил там всё это, чтобы опозорить
-      вайшнава, певшего по ночам киртан. Утром Шривас с улыбкой позвал соседей: «Смотрите, вот как я поклоняюсь
-      Бхавани!» Соседи возмутились, позвали подметальщика, и место очистили водой с коровьим навозом. Вриндаван Дас
-      упоминает и тех, кто поклонялся «вином и мясом» ради богатства и рода, — вайшнавы к таким обрядам не прибегали.
+      алый цветок ода (гибискус), куркума, красный синдур, красный сандал и рис на банановом листе, а рядом — горшок
+      вина. Завистливый брахман Гопала Чапал ночью обмазал место у двери Шриваса и разложил там всё это, чтобы
+      опозорить вайшнава, певшего по ночам киртан. Утром Шривас с улыбкой позвал соседей: «Смотрите, вот как я
+      поклоняюсь Бхавани!» Соседи возмутились, позвали подметальщика, и место очистили водой с коровьим навозом.
+      Через три дня клеветника поразила проказа; Махапрабху простил его, лишь когда тот, годы спустя, припал к
+      стопам самого Шривасы. Вриндаван Дас упоминает и тех, кто поклонялся «вином и мясом» ради богатства и рода, —
+      вайшнавы к таким обрядам не прибегали.
     en: >-
       Tantric worship of the goddess (Bhavani, Durga) called for particular items, and everyone in Navadvipa knew
-      them: a scarlet hibiscus flower, turmeric, red sindur, red sandal and rice on a banana leaf, and beside them a
-      pot of wine. The envious brahmin Gopala Chapala smeared the ground by Shrivasa's door at night and laid all this
-      out, to disgrace the Vaishnava who sang kirtan at night. In the morning Shrivasa smilingly called the
+      them: a scarlet oda (hibiscus) flower, turmeric, red sindur, red sandal and rice on a banana leaf, and beside
+      them a pot of wine. The envious brahmin Gopala Chapala smeared the ground by Shrivasa's door at night and laid
+      all this out, to disgrace the Vaishnava who sang kirtan at night. In the morning Shrivasa smilingly called the
       neighbours: "Look, this is how I worship Bhavani!" The neighbours were indignant, called a sweeper, and the
-      place was purified with water and cowdung. Vrindavana Dasa also mentions those who worshipped "with wine and
-      meat" for wealth and offspring — Vaishnavas did not resort to such rites.
-  hagiography: ["ЧЧ Ади 17.37–46", "ЧБ Антья 4.415", "ЧБ Антья 5.567–568"]
+      place was purified with water and cowdung. Three days later the slanderer was struck with leprosy; Mahaprabhu
+      forgave him only when, years later, he fell at the feet of Shrivasa himself. Vrindavana Dasa also mentions
+      those who worshipped "with wine and meat" for wealth and offspring — Vaishnavas did not resort to such rites.
+  hagiography: ["ЧЧ Ади 17.37–46", "ЧБ Антья 4.415", "ЧБ Антья 5.567–568", "ЧЧ Ади 17.36–59", "ЧЧ Мадхья 1.153"]
   sources: []
+  see: [mc-cow-and-purity, mc-house-kirtan]
+  aliases: [mc-durga-items-slander]
   images: []
-  game: {model: "банановый лист с красным цветком, куркумой, синдуром, рисом; глиняный горшок рядом",
-         where: ["navadvipa/shrivasa-house"], notes: "эпизод: проказа Гопалы Чапала (ЧЧ Ади 17.45–58)"}
+  game:
+    model: 'у порога: банановый лист с красным гибискусом, горкой куркумы, киновари (синдура), красного сандала и
+      риса; глиняный горшок-кувшин рядом'
+    where:
+    - navadvipa/shrivasa-house
+    notes: 'утренняя сцена у двери Шривасы; предметы исчезают после «очищения»; эпизод: проказа Гопалы Чапала (ЧЧ
+      Ади 17.45–58)'
 
 - id: mc-kazi-nagar-kirtan
   title: {ru: "Кази, разбитая мриданга и шествие киртана", en: "The Kazi, the broken mridanga and the kirtan procession"}
@@ -822,46 +852,75 @@
          чтец на возвышении", where: ["puri/tota-gopinatha", "navadvipa/shrivasa-house"]}
 
 - id: mc-ekadashi
-  title: {ru: "Экадаши — пост одиннадцатого дня", en: "Ekadashi — the eleventh-day fast"}
+  title: {ru: "Экадаши — пост одиннадцатого дня: что едят и чего не едят", en: "Ekadashi — the eleventh-day fast: what is and is not eaten"}
   rubric: rites
   era_evidence: hagiography
   evidence_note:
     ru: >-
       Нимай просит Шачи не есть зерна в экадаши — ЧЧ Ади 15.9–10; Лочан, Ади-кханда, ч. 8, ст. 618; Джагадиша и
-      Хиранья готовят для Вишну в экадаши, сами постясь — ЧБ Ади 6.21–29, ЧЧ Ади 14.39, 10.71; ночное бдение с именами
-      Говинды — ЧБ Ади 16.261; Хари-васара — ЧБ Мадхья 8.138; «чистый» и «смешанный» экадаши — ЧЧ Мадхья 24.337. ХБВ
-      12.30–31: пост для всех, вкл. женщин, от 8 до 80 лет; 12.40: не нарушают поста вода, плоды, корни, молоко, гхи;
-      13.3–5: хавишья на дашами — см. mc-hbv-fast-foods. Смартский счёт экадаши (по восходу, а не по арунодае) и кому
-      поститься — `mc-st-smarta-ekadashi`.
+      Хиранья готовят для Вишну в экадаши, сами постясь — ЧБ Ади 6.21–29, ЧЧ Ади 14.39, 10.71; ночное бдение с
+      именами Говинды — ЧБ Ади 16.261; Хари-васара — ЧБ Мадхья 8.138; «чистый» и «смешанный» экадаши — ЧЧ Мадхья
+      24.337. ХБВ 12.30–31: пост для всех, вкл. женщин, от 8 до 80 лет; 12.40: не нарушают поста вода, плоды, корни,
+      молоко, гхи; 13.3–5: хавишья на дашами — см. mc-hbv-fast-foods. Смартский счёт экадаши (по восходу, а не по
+      арунодае) и кому поститься — `mc-st-smarta-ekadashi`. [Из слитой карточки mc-ekadashi-food] ЧЧ Ади 15.9–10
+      (Нимай просит мать не есть зерна в экадаши — с тех пор она постится), Ади 14.39 и ЧБ Ади 6.21–29 (в экадаши
+      Джагадиша и Хиранья постятся, но готовят зерновую бхогу Вишну; Нимай «болеет» и просит её); ЧБ Ади 16.261 (в
+      экадаши не спят и поют имена); Лочан, Ади ч. 8, ст. 618; ЧЧ Мадхья 24.335–337 (Санатане велено описать
+      соблюдение экадаши; не поститься в «смешанный» экадаши); «хавишья» в магх — барамасья Джаянанды (строфа 12).
+      Вдовий пост в экадаши — Bose 1881, с. 237 (XIX в.). О самом посте и бдении — см. также mc-ekadashi
+      (worship.yaml); здесь — что едят. Общие виды постов (Achaya 1994, p. 69–70): по дням недели, по лунным дням
+      (экадаши, Джанмаштами), по накшатрам, по месяцам (Карттика) и годовые; пост — не полный отказ, а ограничения:
+      чистое гхи, каменная соль вместо морской, дикий рис вместо пахотного, «только плоды», еда лишь после заката и
+      т. п.
     en: >-
-      Nimai asks Shachi not to eat grain on Ekadashi — CC Adi 15.9–10; Lochana, Adi-khanda pt. 8 v. 618; Jagadisha and
-      Hiranya cook for Vishnu on Ekadashi while fasting themselves — CB Adi 6.21–29, CC Adi 14.39, 10.71; a night
-      vigil with the names of Govinda — CB Adi 16.261; Hari-vasara — CB Madhya 8.138; "pure" and "mixed" Ekadashi — CC
-      Madhya 24.337. HBV 12.30–31: the fast for all, women included, from 8 to 80; 12.40: water, fruit, roots, milk,
-      ghee do not break it; 13.3–5: havishya on dashami — see mc-hbv-fast-foods. The smarta reckoning of ekadashi (by
-      sunrise, not arunodaya) and who must fast — `mc-st-smarta-ekadashi`.
+      Nimai asks Shachi not to eat grain on Ekadashi — CC Adi 15.9–10; Lochana, Adi-khanda pt. 8 v. 618; Jagadisha
+      and Hiranya cook for Vishnu on Ekadashi while fasting themselves — CB Adi 6.21–29, CC Adi 14.39, 10.71; a
+      night vigil with the names of Govinda — CB Adi 16.261; Hari-vasara — CB Madhya 8.138; "pure" and "mixed"
+      Ekadashi — CC Madhya 24.337. HBV 12.30–31: the fast for all, women included, from 8 to 80; 12.40: water,
+      fruit, roots, milk, ghee do not break it; 13.3–5: havishya on dashami — see mc-hbv-fast-foods. The smarta
+      reckoning of ekadashi (by sunrise, not arunodaya) and who must fast — `mc-st-smarta-ekadashi`. [From merged
+      card mc-ekadashi-food] CC Adi 15.9–10 (Nimai asks His mother not to eat grain on Ekadashi), Adi 14.39 and CB
+      Adi 6.21–29 (Jagadisha and Hiranya fast but cook grain bhoga for Vishnu; Nimai "falls ill" and asks for it);
+      CB Adi 16.261 (night-long kirtan); Lochana Adi pt. 8 v. 618; CC Madhya 24.335–337; havishya in Magha —
+      Jayananda's baramasya (st. 12). Widows' fast on Ekadashi — Bose 1881 p. 237. See also mc-ekadashi
+      (worship.yaml) for the fast itself; this card covers what is eaten. General kinds of fast (Achaya 1994, pp.
+      69–70): by weekday, by lunar day (Ekadashi, Janmashtami), by nakshatra, by month (Kartika) and yearly; a fast
+      is not total abstention but restriction: pure ghee, rock salt instead of sea salt, wild rice instead of
+      ploughed, 'fruit only', eating only after sunset, etc.
   text:
     ru: >-
-      Дважды в месяц, на одиннадцатый день после новолуния и полнолуния, вайшнавы постятся: не едят риса, дала и
-      прочего зерна, а многие не едят и не пьют вовсе, проводя ночь в пении имён Говинды. Экадаши — «день Хари»: в
-      этот день Божеству всё равно готовят полный обед, но сами его не вкушают. Маленький Нимай, сказавшись больным,
-      потребовал именно это угощение из дома брахманов Джагадиши и Хираньи — и они, изумлённые, отдали Ему всё. А
-      позже Он попросил мать: «Не ешь зерна в экадаши», — и Шачи с тех пор строго постилась.
+      Дважды в месяц, на одиннадцатый день после новолуния и полнолуния, вайшнавы постятся: не едят риса, дала,
+      пшеницы и прочего зерна и бобовых — только плоды, молоко и коренья, а многие не едят и не пьют вовсе, проводя
+      ночь в пении имён Говинды. Экадаши — «день Хари»: Божеству и в этот день готовят полную бхогу, но сами её не
+      вкушают. Маленький Нимай, сказавшись больным, потребовал именно такое угощение, приготовленное для Вишну
+      постившимися брахманами Джагадишей и Хираньей, — и они, изумлённые, отдали Ему всё. А позже Он взял с матери
+      обещание: «Не ешь зерна в экадаши», — и Шачи с тех пор строго постилась. Наутро, в двадаши, пост прерывают в
+      положенный час.
     en: >-
-      Twice a month, on the eleventh day after the new and full moon, Vaishnavas fast: they eat no rice, dal or other
-      grain, and many neither eat nor drink at all, spending the night singing the names of Govinda. Ekadashi is "the
-      day of Hari": the Deity is still cooked a full meal that day, but the cooks do not eat it. Little Nimai,
-      pretending to be ill, demanded precisely this offering from the house of the brahmins Jagadisha and Hiranya —
-      and they, amazed, gave Him everything. Later He asked His mother, "Do not eat grain on Ekadashi," and from then
-      on Shachi fasted strictly.
-  hagiography: ["ЧЧ Ади 15.9–10", "Лочан, Ади-кханда, ч. 8, ст. 618", "ЧБ Ади 6.21–29", "ЧЧ Ади 14.39", "ЧЧ Ади 10.71",
-                "ЧБ Ади 16.261", "ЧБ Мадхья 8.138", "ЧЧ Мадхья 24.337"]
+      Twice a month, on the eleventh day after the new and the full moon, Vaishnavas fast: they eat no rice, dal,
+      wheat or other grain and pulses — only fruit, milk and roots — and many neither eat nor drink at all, spending
+      the night singing the names of Govinda. Ekadashi is "the day of Hari": the Deity is still cooked full bhoga
+      that day, but the cooks do not eat it. Little Nimai, pretending to be ill, demanded precisely such an
+      offering, cooked for Vishnu by the fasting brahmins Jagadisha and Hiranya — and they, amazed, gave Him
+      everything. Later He made His mother promise, "Do not eat grain on Ekadashi," and from then on Shachi fasted
+      strictly. The next morning, on Dvadashi, the fast is broken at the proper hour.
+  hagiography: ["ЧЧ Ади 15.9–10", "Лочан, Ади-кханда, ч. 8, ст. 618", "ЧБ Ади 6.21–29", "ЧЧ Ади 14.39",
+                "ЧЧ Ади 10.71", "ЧБ Ади 16.261", "ЧБ Мадхья 8.138", "ЧЧ Мадхья 24.337", "ЧЧ Мадхья 24.335–337",
+                "Джаянанда, барамасья (Васу 1897), строфа 12"]
   sources: ["Хари-бхакти-виласа 12.30–41, 13.3–5 (изд. 1891, ОД)",
-            "Smṛititattva, Calcutta 1895, vol. II, Ekādaśī-tattva — ОД"]
+            "Smṛititattva, Calcutta 1895, vol. II, Ekādaśī-tattva — ОД",
+            "Bose 1881, с. 237 (вдовы постятся в экадаши)",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 69–70 (fasts)"]
+  aliases: [mc-ekadashi-food]
   images: []
-  game: {model: "календарный значок: луна + пустой лист; в доме — бхога для Вишну без вкушения",
-         where: ["mishra-house/kitchen", "navadvipa/jagadisha-house"],
-         notes: "игровая механика дня экадаши: персонажи не едят зерна, ночью — киртан"}
+  game:
+    model: 'календарный значок: луна + пустой лист; в доме — бхога для Вишну без вкушения; в день экадаши на листе
+      — только фрукты, молоко, коренья; ночной киртан'
+    where:
+    - mishra-house/kitchen
+    - navadvipa/jagadisha-house
+    - mishra-house/courtyard
+    notes: 'игровая механика дня экадаши: персонажи не едят зерна, ночью — киртан'
 
 - id: mc-govardhana-shila
   title: {ru: "Говардхана-шила и гирлянда гунджи", en: "The Govardhana-shila and the gunja garland"}
@@ -1060,41 +1119,6 @@
   game: {model: "цирюльник с бритвой и медной чашей воды; шафрановые каупина и бахирвас; бамбуковый посох-данда,
          камандалу из тыквы-горлянки или кокоса", where: ["katwa/keshava-bharati-ashram"]}
   todo: "материал камандалу эпохи (тыква-горлянка? дерево? кокос?) — проверить"
-
-- id: mc-danda
-  title: {ru: "Данда санньяси и сломанный посох", en: "The sannyasi's danda and the broken staff"}
-  rubric: rites
-  era_evidence: hagiography
-  evidence_note:
-    ru: >-
-      Данда и камандалу при санньясе — ЧБ Мадхья 28.163; Нитьянанда ломает данду на три части и бросает в реку
-      Бхаргинади у Камалапура — ЧЧ Мадхья 5.141–158; ЧБ Антья 2.203–207 (Джагадананда носил данду Господа); упрёк
-      Махапрабху — ЧЧ Мадхья 7.20. Санньяси Шанкаровой линии (ека-данди) — по ЧЧ Мадхья 6.72 и др.
-      См. также mc-pilgrim-on-foot.
-    en: >-
-      Danda and kamandalu at sannyasa — CB Madhya 28.163; Nityananda breaks the danda into three and throws it into the
-      Bhargi river near Kamalapura — CC Madhya 5.141–158; CB Antya 2.203–207 (Jagadananda carried the Lord's danda);
-      Mahaprabhu's reproach — CC Madhya 7.20. Sannyasis of Shankara's line (eka-dandi) — per CC Madhya 6.72 etc.
-      See also mc-pilgrim-on-foot.
-  text:
-    ru: >-
-      Данда — бамбуковый посох санньяси, знак обета; вместе с сосудом для воды, камандалу, это всё его имущество.
-      Махапрабху получил данду в Катве. По пути в Пури Он, уходя в храм Шивы, оставил её Нитьянанде, и Нитьянанда со
-      смехом сказал посоху: «Неправильно, что Тот, Кого Я ношу в сердце, должен носить тебя», — сломал его на три
-      части и бросил в реку. Господь огорчился: «Вы не уберегли Моё единственное богатство!» — и пошёл в Пури один.
-      Вайшнавы видят в этом смысл: Нитьянанда освобождает Господа от внешнего знака отречения ради Его любви.
-    en: >-
-      A danda is a sannyasi's bamboo staff, the sign of his vow; with the water-pot, kamandalu, it is all he owns.
-      Mahaprabhu received His danda at Katwa. On the way to Puri, going into a Shiva temple, He left it with
-      Nityananda, and Nityananda laughingly told the staff, "It is not right that the One I carry in My heart should
-      carry you," broke it into three pieces and threw it into the river. The Lord was upset — "You did not guard My
-      only wealth!" — and went on to Puri alone. Vaishnavas see the meaning: Nityananda frees the Lord from an outer
-      sign of renunciation for the sake of His love.
-  hagiography: ["ЧБ Мадхья 28.163", "ЧЧ Мадхья 5.141–158", "ЧБ Антья 2.203–207", "ЧЧ Мадхья 7.20"]
-  sources: []
-  images: []
-  game: {model: "прямой бамбуковый посох в рост человека (~1,7 м) с узлами; камандалу", where: ["puri/road"]}
-  todo: "«смысл» — дать по комментарию Бхактисиддханты (Анубхашья к ЧЧ Мадхья 5.158) своими словами"
 
 - id: mc-death-by-the-ganga
   title: {ru: "Кончина и кремация у Ганги", en: "Death and cremation by the Ganga"}

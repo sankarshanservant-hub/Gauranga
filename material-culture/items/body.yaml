@@ -204,39 +204,60 @@
   todo: "выписать конкретные места о шитал-пати в поэзии XV–XVI вв. (по ссылкам Тарафдара, с. 150)"
 
 - id: mc-hot-season
-  title: {ru: "Зной: как спасались от жары", en: "The heat: escaping the hot season"}
+  title: {ru: "Зной (гришма): как спасались от жары", en: "The heat (grishma): escaping the hot season"}
   rubric: home
   era_evidence: hagiography
   evidence_note:
     ru: >-
       Сандал Гопинатхе «в летний зной» — ЧЧ Мадхья 4.165 (ср. Чандана-ятра); «когда спала полуденная жара» — ЧБ Ади
-      15.126; полуденный отдых Господа после еды, Говинда растирает стопы — ЧЧ Антья 10.83–91; зной месяца джьяйштха —
-      ЧЧ Антья 20.109; кувшины с прохладной водой у трапезы — ЧЧ Мадхья 15.220; опахала — см. mc-hand-fan. Шитал-пати —
-      Mukharji 1888, с. 311–312.
+      15.126; полуденный отдых Господа после еды, Говинда растирает стопы — ЧЧ Антья 10.83–91; зной месяца джьяйштха
+      — ЧЧ Антья 20.109; кувшины с прохладной водой у трапезы — ЧЧ Мадхья 15.220; опахала — см. mc-hand-fan.
+      Шитал-пати — Mukharji 1888, с. 311–312. [Из слитой карточки mc-summer-heat] Санатана идёт к Господу в полдень
+      по прибрежному песку, «подобному огню», ноги в волдырях; Господь: «почему не через Львиные врата — там
+      прохладнее?» — ЧЧ Антья 4.118–124; «испытал под палящим солнцем месяца джьяйштха» — Антья 20.109; Гопала
+      просит сандала из Малайи, чтобы унять «жар», летнее умащение сандалом — ЧЧ Мадхья 4.106, 4.165; «когда
+      полуденная жара спала» — ЧБ Ади 15.126.
     en: >-
-      Sandal for Gopinatha "in the summer heat" — CC Madhya 4.165 (cf. Chandana-yatra); "when the midday heat abated" —
-      CB Adi 15.126; the Lord's midday rest after the meal, Govinda massaging His feet — CC Antya 10.83–91; the heat of
-      the month of Jyaishtha — CC Antya 20.109; pots of cool water at the meal — CC Madhya 15.220; fans — see
-      mc-hand-fan. Shital-pati — Mukharji 1888, pp. 311–312.
+      Sandal for Gopinatha "in the summer heat" — CC Madhya 4.165 (cf. Chandana-yatra); "when the midday heat
+      abated" — CB Adi 15.126; the Lord's midday rest after the meal, Govinda massaging His feet — CC Antya
+      10.83–91; the heat of the month of Jyaishtha — CC Antya 20.109; pots of cool water at the meal — CC Madhya
+      15.220; fans — see mc-hand-fan. Shital-pati — Mukharji 1888, pp. 311–312. [From merged card mc-summer-heat]
+      Sanatana comes to the Lord at noon along beach sand "like fire", his feet blistered; the Lord: "why not by the
+      Lion Gate — it is cooler?" — CC Antya 4.118–124; "tested under the burning sun of Jyaishtha" — Antya 20.109;
+      Gopala asks for sandalwood from Malaya to soothe His "heat", the summer anointing with sandal — CC Madhya
+      4.106, 4.165; "when the midday heat had abated" — CB Adi 15.126.
   text:
     ru: >-
-      В месяцы *вайшакха* и *джьяйштха* (апрель–июнь) солнце палит нещадно. День начинали до рассвета, а в полуденный
-      зной, поев, отдыхали в тени, пока кто-нибудь растирал стопы или обмахивал опахалом; дела и праздники переносили
-      на вечер — Вишвамбхару стали наряжать к свадьбе, лишь «когда спала полуденная жара». Тело умащали сандаловой
-      пастой: она холодит кожу, поэтому летом сандалом умащают и Божество. Пили воду из пористых глиняных кувшинов,
-      много раз в день купались, спали на прохладных циновках, на веранде или во дворе.
+      В месяцы *вайшакха* и *джьяйштха* (апрель–июнь) солнце в Бенгалии и Ориссе палит нещадно: земля трескается,
+      пруды мелеют. День начинали до рассвета, дела делали утром и вечером, а в полуденный зной, поев, отдыхали в
+      тени, на веранде, пока кто-нибудь растирал стопы или обмахивал опахалом из пальмового листа; праздники
+      переносили на вечер — Вишвамбхару стали наряжать к свадьбе, лишь «когда спала полуденная жара». Пили воду из
+      пористых глиняных кувшинов и прохладительное из беля с сахаром, много раз в день купались, спали на прохладных
+      циновках. Тело умащали сандаловой пастой — она холодит кожу, поэтому летом сандалом умащают и Божество:
+      Мадхавендра Пури нёс для Гопала сандал из далёкой Малайи. А в Пури полуденный песок у моря обжигал, как огонь:
+      Санатана, считая себя недостойным пройти мимо храмовых слуг, шёл по нему и стёр ноги в волдыри.
     en: >-
-      In the months of *Vaishakha* and *Jyaishtha* (April–June) the sun beats down mercilessly. The day began before
-      dawn; in the midday heat, after eating, people rested in the shade while someone massaged their feet or fanned
-      them; business and festivities moved to the evening — Vishvambhara was dressed for His wedding only "when the
-      midday heat abated". The body was anointed with sandal paste, which cools the skin; that is why in summer the
-      Deity too is anointed with sandal. People drank from porous clay jars, bathed many times a day, and slept on cool
-      mats, on the veranda or in the courtyard.
-  hagiography: ["ЧЧ Мадхья 4.165", "ЧБ Ади 15.126", "ЧЧ Антья 10.83–91", "ЧЧ Антья 20.109", "ЧЧ Мадхья 15.220"]
+      In the months of *Vaishakha* and *Jyaishtha* (April–June) the sun beats down mercilessly on Bengal and Orissa:
+      the earth cracks and the ponds run low. The day began before dawn, work was done in the morning and evening,
+      and in the midday heat, after eating, people rested in the shade, on the veranda, while someone massaged their
+      feet or fanned them with a palm-leaf fan; festivities moved to the evening — Vishvambhara was dressed for His
+      wedding only "when the midday heat abated". People drank from porous clay jars and a cooling drink of bel and
+      sugar, bathed many times a day and slept on cool mats. The body was anointed with sandal paste, which cools
+      the skin; that is why in summer the Deity too is anointed with sandal — Madhavendra Puri carried sandalwood
+      for Gopala from distant Malaya. And in Puri the noonday sand by the sea burned like fire: Sanatana, thinking
+      himself unworthy to pass the temple servants, walked on it and blistered his feet.
+  hagiography: ["ЧЧ Мадхья 4.165", "ЧБ Ади 15.126", "ЧЧ Антья 10.83–91", "ЧЧ Антья 20.109", "ЧЧ Мадхья 15.220",
+                "ЧЧ Антья 4.118–124", "ЧЧ Мадхья 4.106"]
   sources: ["Mukharji 1888, с. 311–314"]
+  aliases: [mc-summer-heat]
   images: []
-  game: {model: "полдень: пустая улица, люди дремлют на веранде на циновках; запотевший глиняный кувшин; сандаловая паста на лбу и руках",
-         where: ["mishra-house/courtyard", "navadvipa/lane"]}
+  game:
+    model: 'полдень: пустая улица, люди дремлют на веранде на циновках; запотевший глиняный кувшин; сандаловая паста
+      на лбу и руках; марево над песком, выцветшая трава, обмелевший пруд; опахало из пальмового листа'
+    where:
+    - mishra-house/courtyard
+    - navadvipa/lane
+    - puri/beach
   todo: "«Сон на веранде/во дворе» — общая этнография, прямого места в житиях не найдено."
 
 # --- Порция 2: гигиена, дожди, стирка ---

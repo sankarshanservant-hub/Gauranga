@@ -877,7 +877,7 @@
 
 - id: rc-gopinatha-kshira
   title: {ru: "Кхир Гопинатхи — «амрита-кели»", en: "Gopinatha’s kshira — ‘amrita-keli’"}
-  card: mc-gopinatha-kshira
+  card: mc-gopinatha-remuna
   served:
     - {ref: "ЧЧ Мадхья 4.117–118", ru: "Ремуна: каждый вечер Гопинатхе подносят кхир в двенадцати глиняных горшочках; за нектарный вкус его зовут «амрита-кели», а по всей земле — «Гопинатха-кхир»", en: "Remuna: every evening Gopinatha is offered kshira in twelve clay pots; for its nectarean taste it is called ‘amrita-keli’, and all over the world ‘Gopinatha-kshira’"}
     - {ref: "ЧЧ Мадхья 4.127–139", ru: "Гопинатх прячет горшочек для Мадхавендры Пури — Он «Кширачора»", en: "Gopinatha hides a pot for Madhavendra Puri — He is ‘Kshira-chora’"}

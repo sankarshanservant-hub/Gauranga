@@ -5,7 +5,8 @@
 
 | Файл | Что внутри |
 |---|---|
-| `items.json` | все карточки: `id`, `kind` (`item` — предмет/явление, `highlight` — «Знаете ли вы?»), `title`/`text` {ru,en}, `rubric` и `rubric_title`, `evidence` {level, label, note}, `hagiography` (стихи), `sources`, `lilas` (id лил из lila-db, где этот предмет встречается), `see` (связанные карточки), `images`, `audio`, `recipe`, `quantities` (количества в тексте для калькулятора), `game`, `internal` (visual_refs — образцы из охраняемых книг для художников, **не показывать публично**; todo; файл) |
+| `aliases.json` | {старый id → действующий id} для слитых карточек (старые ссылки сайта/игры не ломаются) |
+| `items.json` | все карточки: `id`, `aliases` (прежние id слитых карточек — ссылки на них ведут сюда), `kind` (`item` — предмет/явление, `highlight` — «Знаете ли вы?»), `title`/`text` {ru,en}, `rubric` и `rubric_title`, `evidence` {level, label, note}, `hagiography` (стихи), `sources`, `lilas` (id лил из lila-db, где этот предмет встречается), `see` (связанные карточки), `images`, `audio`, `recipe`, `quantities` (количества в тексте для калькулятора), `game`, `internal` (visual_refs — образцы из охраняемых книг для художников, **не показывать публично**; todo; файл) |
 | `recipes.json` | сборник «Кухня Махапрабху» (40 рецептов; поле `card` — id карточки блюда) |
 | `units.json` | меры и деньги эпохи + опорная корзина цен и адрес курса валют (см. `material-culture/UNITS.md`) |
 | `media.json` | все изображения и звуки: файл, лицензия, автор, источник, к какой карточке |

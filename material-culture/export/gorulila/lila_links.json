@@ -139,7 +139,6 @@
  ],
  "cb-0047": [
   "mc-ekadashi",
-  "mc-ekadashi-food",
   "mc-st-smarta-prasada"
  ],
  "cb-0048": [
@@ -338,7 +337,7 @@
   "mc-clay-lamp",
   "mc-extended-household",
   "mc-hbv-temple-cleaning",
-  "mc-palanquin-rank",
+  "mc-palanquin",
   "mc-poor-brahmin-life",
   "mc-sandal-paste",
   "mc-thakur-ghar",
@@ -390,12 +389,10 @@
   "mc-mridanga-kartal",
   "mc-muslin",
   "mc-palanquin",
-  "mc-palanquin-rank",
   "mc-pradakshina",
   "mc-st-cloth-colours",
   "mc-st-daughter-house",
   "mc-st-wedding-months",
-  "mc-summer-heat",
   "mc-tilak-shikha-thread",
   "mc-torches",
   "mc-ulu-dhvani",
@@ -415,7 +412,6 @@
  ],
  "cb-0117": [
   "mc-ekadashi",
-  "mc-ekadashi-food",
   "mc-hl-alarm-clock-for-god",
   "mc-house-kirtan",
   "mc-irrigation",
@@ -715,7 +711,6 @@
  ],
  "cb-2074": [
   "mc-aruna-vastra",
-  "mc-danda",
   "mc-danda-kamandalu",
   "mc-diksha",
   "mc-hari-bol",
@@ -759,7 +754,7 @@
   "mc-gauda-orissa-war",
   "mc-lodging-on-road",
   "mc-monsoon",
-  "mc-palanquin-rank",
+  "mc-palanquin",
   "mc-road-to-puri"
  ],
  "cb-3023": [
@@ -776,7 +771,6 @@
   "mc-hl-three-of-eight"
  ],
  "cb-3025": [
-  "mc-danda",
   "mc-danda-kamandalu"
  ],
  "cb-3029": [
@@ -1168,8 +1162,7 @@
  ],
  "cc-0208": [
   "mc-child-mischief",
-  "mc-ekadashi",
-  "mc-ekadashi-food"
+  "mc-ekadashi"
  ],
  "cc-0209": [
   "mc-child-mischief",
@@ -1208,7 +1201,6 @@
  ],
  "cc-0220": [
   "mc-ekadashi",
-  "mc-ekadashi-food",
   "mc-hbv-fast-foods",
   "mc-lunar-calendar",
   "mc-st-smarta-ekadashi"
@@ -1259,13 +1251,12 @@
   "mc-bhavani-puja-items",
   "mc-colours",
   "mc-cowdung-plaster",
-  "mc-durga-items-slander",
   "mc-house-kirtan",
   "mc-leprosy",
   "mc-sandal-paste"
  ],
  "cc-0255": [
-  "mc-durga-items-slander"
+  "mc-bhavani-puja-items"
  ],
  "cc-0256": [
   "mc-doors-bolts"
@@ -1386,7 +1377,7 @@
   "mc-seeing-off"
  ],
  "cc-0340": [
-  "mc-durga-items-slander"
+  "mc-bhavani-puja-items"
  ],
  "cc-0341": [
   "mc-bakula-tree",
@@ -1495,7 +1486,7 @@
  "cc-1020": [
   "mc-hl-long-hair",
   "mc-mens-hair",
-  "mc-palanquin-rank",
+  "mc-palanquin",
   "mc-sannyasa-shaving"
  ],
  "cc-1022": [
@@ -1503,10 +1494,10 @@
   "mc-seeing-off"
  ],
  "cc-1025": [
-  "mc-gopinatha-kshira"
+  "mc-gopinatha-remuna"
  ],
  "cc-1026": [
-  "mc-gopinatha-kshira"
+  "mc-gopinatha-remuna"
  ],
  "cc-1027": [
   "mc-abhisheka",
@@ -1534,8 +1525,8 @@
  ],
  "cc-1028": [
   "mc-dreams",
-  "mc-sandal-paste",
-  "mc-summer-heat"
+  "mc-hot-season",
+  "mc-sandal-paste"
  ],
  "cc-1029": [
   "mc-diksha"
@@ -1545,7 +1536,6 @@
   "mc-bhiksha",
   "mc-cloth-end-uses",
   "mc-dreams",
-  "mc-gopinatha-kshira",
   "mc-gopinatha-remuna",
   "mc-hat-market",
   "mc-hl-deity-who-stole-khir",
@@ -1559,12 +1549,10 @@
   "mc-hl-snake-proof-mat",
   "mc-hot-season",
   "mc-sandal-paste",
-  "mc-seeing-off",
-  "mc-summer-heat"
+  "mc-seeing-off"
  ],
  "cc-1033": [
   "mc-arati",
-  "mc-gopinatha-kshira",
   "mc-gopinatha-remuna",
   "mc-hl-deity-who-stole-khir"
  ],
@@ -1595,7 +1583,6 @@
   "mc-seeing-off"
  ],
  "cc-1041": [
-  "mc-danda",
   "mc-danda-kamandalu",
   "mc-hl-measured-by-a-shout",
   "mc-length-distance",
@@ -1643,7 +1630,6 @@
  ],
  "cc-1061": [
   "mc-dacoits",
-  "mc-danda",
   "mc-danda-kamandalu",
   "mc-kaupina-bahirvasa"
  ],
@@ -1676,7 +1662,7 @@
   "mc-gajapati-court",
   "mc-hari-bol",
   "mc-kurma-village",
-  "mc-palanquin-rank"
+  "mc-palanquin"
  ],
  "cc-1076": [
   "mc-parrots-mynas"
@@ -1928,14 +1914,14 @@
  ],
  "cc-2081": [
   "mc-coconut-water",
-  "mc-food-prices",
   "mc-fruits-offering",
   "mc-hl-cowrie-chicken",
   "mc-jackfruit",
   "mc-kasundi-achar",
   "mc-pana-water",
   "mc-payasa",
-  "mc-pitha-puli"
+  "mc-pitha-puli",
+  "mc-prices"
  ],
  "cc-2084": [
   "mc-hand-fan",
@@ -2012,7 +1998,7 @@
  "cc-2102": [
   "mc-bakula-tree",
   "mc-orissa-towns",
-  "mc-palanquin-rank",
+  "mc-palanquin",
   "mc-st-puri-guide"
  ],
  "cc-2103": [
@@ -2302,7 +2288,6 @@
  ],
  "cc-3112": [
   "mc-ekadashi",
-  "mc-ekadashi-food",
   "mc-festival-year",
   "mc-hbv-bhoga-rules",
   "mc-hbv-body-marks",
@@ -2427,9 +2412,9 @@
   "mc-rasa-dol-mancha"
  ],
  "cc-4044": [
+  "mc-hot-season",
   "mc-puri-sea-climate",
   "mc-sanatana-sores",
-  "mc-summer-heat",
   "mc-temple-conduct"
  ],
  "cc-4045": [
@@ -2505,9 +2490,9 @@
  ],
  "cc-4072": [
   "mc-bhiksha",
-  "mc-food-prices",
   "mc-landlord-estate",
-  "mc-messengers"
+  "mc-messengers",
+  "mc-prices"
  ],
  "cc-4073": [
   "mc-bhiksha",
@@ -2518,7 +2503,6 @@
  ],
  "cc-4074": [
   "mc-bhiksha",
-  "mc-food-prices",
   "mc-ghee-oil-salt",
   "mc-hl-prasad-market",
   "mc-hl-sixty-dandas",
@@ -2526,6 +2510,7 @@
   "mc-kitchen-purity",
   "mc-meal-times",
   "mc-prasad-bazar",
+  "mc-prices",
   "mc-scents"
  ],
  "cc-4075": [
@@ -2641,7 +2626,6 @@
   "mc-bhiksha",
   "mc-dadhi-bhat",
   "mc-food-calendar",
-  "mc-food-prices",
   "mc-hl-cowrie-chicken",
   "mc-hl-prasad-market",
   "mc-monsoon",
@@ -2665,7 +2649,7 @@
   "mc-hari-bol",
   "mc-haridasa-samadhi",
   "mc-hat-market",
-  "mc-palanquin-rank",
+  "mc-palanquin",
   "mc-pradakshina"
  ],
  "cc-4115": [
@@ -2838,8 +2822,7 @@
  "cc-4172": [
   "mc-gunja",
   "mc-hot-season",
-  "mc-six-seasons",
-  "mc-summer-heat"
+  "mc-six-seasons"
  ],
  "cc-4173": [
   "mc-shaka-era"
@@ -2925,8 +2908,7 @@
   "mc-oil-before-bath"
  ],
  "lcm-0063": [
-  "mc-ekadashi",
-  "mc-ekadashi-food"
+  "mc-ekadashi"
  ],
  "lcm-0066": [
   "mc-languages"

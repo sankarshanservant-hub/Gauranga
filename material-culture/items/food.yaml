@@ -646,41 +646,6 @@
   images: []
   game: {model: "новый глиняный горшок с густым белым пайасом, гхи сверху, бананы и дольки манго", where: ["mishra-house/kitchen"]}
 
-- id: mc-gopinatha-kshira
-  title: {ru: "Кхир Гопинатхи — «амрита-кели»", en: "Gopinatha's kshira — 'amrita-keli'"}
-  rubric: kitchen
-  era_evidence: hagiography
-  evidence_note:
-    ru: >-
-      ЧЧ Мадхья 4.115–120 (вечерняя бхога — *кш̣ӣра* в двенадцати глиняных горшочках, «амрита-кели», «Гопинатхера
-      кшира»), 4.127–139 (Гопинатх прячет горшочек для Мадхавендры Пури под Своей накидкой; Пури разбивает пустой
-      горшок на кусочки и хранит в узелке), 4.205–207 (Господу подносят 12 горшочков: 5 Он берёт, 7 отдаёт пуджари).
-      Состав не описан — кхир (рис в молоке или уваренное молоко). Ремуна, Орисса.
-    en: >-
-      CC Madhya 4.115–120 (the evening bhoga — kshira in twelve clay pots, "amrita-keli"), 4.127–139 (Gopinatha hides
-      a pot for Madhavendra Puri under His cloth; Puri breaks the empty pot and keeps the shards in a knot), 4.205–207
-      (twelve pots offered to the Lord: He takes five, gives seven to the priest). The composition is not described.
-      Remuna, Orissa.
-  text:
-    ru: >-
-      В Ремуне, на пути в Пури, Господу Гопинатхе каждый вечер подносят кхир в двенадцати глиняных горшочках — он
-      зовётся «амрита-кели», «игра нектара». Мадхавендра Пури захотел узнать его вкус, чтобы готовить такой же для
-      своего Гопала, — и тут же устыдился желания. Ночью Гопинатх Сам спрятал один горшочек под Своей одеждой и велел
-      пуджари отдать его Пури, сидевшему на базаре; так Божество прозвали «Кширачора» — «укравший кхир». Пустой
-      горшок Пури разбил и каждый день съедал по черепку, храня осколки в узелке.
-    en: >-
-      At Remuna, on the road to Puri, Lord Gopinatha is offered kshira every evening in twelve clay pots — it is called
-      "amrita-keli", "the play of nectar". Madhavendra Puri wished to know its taste so as to cook the same for his
-      Gopala — and at once felt ashamed of the wish. At night Gopinatha Himself hid one pot under His cloth and told the
-      priest to give it to Puri, sitting in the market; so the Deity became known as "Kshira-chora", "who stole the
-      kshira". Puri broke the empty pot and ate a shard each day, keeping the pieces in a knot of his cloth.
-  hagiography: ["ЧЧ Мадхья 4.1", "ЧЧ Мадхья 4.19–20", "ЧЧ Мадхья 4.115–139", "ЧЧ Мадхья 4.205–207"]
-  sources: []
-  images: []
-  game: {model: "ряд из 12 небольших глиняных горшочков (≈ 10–12 см) с кхиром перед Божеством", where: ["remuna/temple"],
-         notes: "горшочки с крышками-шара; один — за складкой одежды Божества"}
-  todo: "PD: Hunter, Orissa 1872 / Mitra, Antiquities of Orissa — Ремуна и «кшира» (кхир) Гопинатхи в XIX в."
-
 - id: mc-dadhi-chida
   title: {ru: "Дадхи-чида и дугдха-чида — пир в Панихати", en: "Dadhi-chida and dugdha-chida — the feast at Panihati"}
   rubric: kitchen
@@ -1698,49 +1663,6 @@
   images: []
   game: {model: "лист с остатками трапезы Господа, который бережно несут в руках", where: ["puri/gambhira"]}
 
-- id: mc-ekadashi-food
-  title: {ru: "Еда в день экадаши: без зерна", en: "Food on Ekadashi: no grain"}
-  rubric: kitchen
-  era_evidence: hagiography
-  evidence_note:
-    ru: >-
-      ЧЧ Ади 15.9–10 (Нимай просит мать не есть зерна в экадаши — с тех пор она постится), Ади 14.39 и ЧБ Ади 6.21–29
-      (в экадаши Джагадиша и Хиранья постятся, но готовят зерновую бхогу Вишну; Нимай «болеет» и просит её); ЧБ Ади
-      16.261 (в экадаши не спят и поют имена); Лочан, Ади ч. 8, ст. 618; ЧЧ Мадхья 24.335–337 (Санатане велено описать
-      соблюдение экадаши; не поститься в «смешанный» экадаши); «хавишья» в магх — барамасья Джаянанды (строфа 12).
-      Вдовий пост в экадаши — Bose 1881, с. 237 (XIX в.). О самом посте и бдении — см. также mc-ekadashi
-      (worship.yaml); здесь — что едят. Общие виды постов (Achaya 1994, p. 69–70): по дням недели, по лунным дням
-      (экадаши, Джанмаштами), по накшатрам, по месяцам (Карттика) и годовые; пост — не полный отказ, а ограничения:
-      чистое гхи, каменная соль вместо морской, дикий рис вместо пахотного, «только плоды», еда лишь после заката и т.
-      п.
-    en: >-
-      CC Adi 15.9–10 (Nimai asks His mother not to eat grain on Ekadashi), Adi 14.39 and CB Adi 6.21–29 (Jagadisha and
-      Hiranya fast but cook grain bhoga for Vishnu; Nimai "falls ill" and asks for it); CB Adi 16.261 (night-long
-      kirtan); Lochana Adi pt. 8 v. 618; CC Madhya 24.335–337; havishya in Magha — Jayananda's baramasya (st. 12).
-      Widows' fast on Ekadashi — Bose 1881 p. 237. See also mc-ekadashi (worship.yaml) for the fast itself; this card
-      covers what is eaten. General kinds of fast (Achaya 1994, pp. 69–70): by weekday, by lunar day (Ekadashi,
-      Janmashtami), by nakshatra, by month (Kartika) and yearly; a fast is not total abstention but restriction: pure
-      ghee, rock salt instead of sea salt, wild rice instead of ploughed, 'fruit only', eating only after sunset, etc.
-  text:
-    ru: >-
-      Дважды в месяц, на одиннадцатый лунный день, вайшнавы не едят зерна — риса, пшеницы, бобовых: едят плоды, молоко,
-      коренья или вовсе постятся, ночь проводят в киртане. Маленький Нимай взял с матери обещание не есть зерна в
-      экадаши — и Шачи с тех пор соблюдала пост. Но Вишну и в экадаши подносят полную бхогу: однажды Нимай, сказавшись
-      больным, потребовал зерновое подношение, которое приготовили для Вишну постившиеся Джагадиша и Хиранья, — и съел его.
-      Наутро, в двадаши, пост прерывают в положенный час.
-    en: >-
-      Twice a month, on the eleventh lunar day, Vaishnavas eat no grain — rice, wheat, pulses: they eat fruit, milk and
-      roots, or fast completely, and spend the night in kirtan. Little Nimai made His mother promise not to eat grain on
-      Ekadashi — and Shachi kept the fast from then on. Yet Vishnu receives full bhoga even on Ekadashi: once Nimai,
-      pretending to be ill, demanded the grain offering that the fasting Jagadisha and Hiranya had cooked for Vishnu — and
-      ate it. The next morning, on Dvadashi, the fast is broken at the proper hour.
-  hagiography: ["ЧЧ Ади 14.39", "ЧЧ Ади 15.9–10", "ЧБ Ади 6.21–29", "ЧБ Ади 16.261", "Лочан, Ади-кханда, ч. 8, ст. 618",
-                "ЧЧ Мадхья 24.335–337", "Джаянанда, барамасья (Васу 1897), строфа 12"]
-  sources: ["Bose 1881, с. 237 (вдовы постятся в экадаши)",
-            "Achaya, Indian Food: A Historical Companion (1994), p. 69–70 (fasts)"]
-  images: []
-  game: {model: "в день экадаши на листе — только фрукты, молоко, коренья; ночной киртан", where: ["mishra-house/courtyard"]}
-
 - id: mc-bhiksha
   title: {ru: "Бхикша санньяси: как кормился Господь", en: "A sannyasi's bhiksha: how the Lord was fed"}
   rubric: kitchen
@@ -1780,58 +1702,6 @@
   images: []
   game: {model: "санньяси с водяным сосудом (карангой) у двери; отдельная комната для бхикши с двумя дверями",
          where: ["puri/sarvabhauma-house", "puri/lion-gate"]}
-
-- id: mc-food-prices
-  title: {ru: "Сколько стоила еда: каури, ганды и паны", en: "What food cost: cowries, gandas and panas"}
-  rubric: town
-  era_evidence: hagiography
-  evidence_note:
-    ru: >-
-      Кокос на рынке — *па̄̐ча ган̣д̣а̄* (5 ганда × 4 = 20 каури), лучший у Рагхавы — *ча̄ри пан̣а* (4 × 80 = 320
-      каури) — ЧЧ Мадхья 15.70–72 (в переводе «двадцать пайсов», «триста пайсов» — анахронизм); прасад Джаганнатхи на
-      угощение Господа — *кауд̣и дуи-пан̣а* (160 каури) — Антья 10.155; *а̄ш̣т̣а-пан̣а* (640 каури, «восемь анн» —
-      «Анубхашья») — Антья 6.270; продажа прасада лавочниками (*паса̄ри*) у Львиных ворот — Антья 6.315; дорогой
-      прасад, купленный Шиванандой, — Антья 10.146. Счёт: 4 каури = 1 ганда, 20 ганд = 1 пана (80 каури). См.
-      mc-cowrie-money. Иностранцы эпохи в один голос говорят о дешевизне еды: Ибн Баттута (1346) — годовой запас еды
-      на троих за 8 дирхемов, 8 жирных кур за дирхем; Ван Даюань (1349) об Ориссе — корзина варёного риса за 250
-      каури; Федеричи (1569) на Сандвипе — 4 диких кабана за ларин, курица — за мелкую монету; Линсхотен (1596) —
-      корова 1 ларин (полгульдена), кандил риса (≈ 14 бушелей) — полгульдена. Пиреш (1512–15, по слухам): мясо, рыба,
-      пшеница в Бенгалии дёшевы; хорошая курица — ок. 448 каури (с. 88, 94). Те же соотношения (ганда — 4 каури, пана
-      — 20 ганд) даёт и Димок в примечании к цене кокосов.
-    en: >-
-      A coconut in the market — 5 gandas (20 cowries); Raghava's best — 4 panas (320 cowries) each — CC Madhya
-      15.70–72 (the translation's "paise" is an anachronism); Jagannatha prasada for the Lord's meal — two panas of
-      cowries (160) — Antya 10.155; eight panas (640 cowries, "eight annas" per Anubhashya) — Antya 6.270; prasada
-      sold by shopkeepers at the Lion Gate — Antya 6.315. Reckoning: 4 cowries = 1 ganda, 20 gandas = 1 pana.
-      Foreigners of the period agree on the cheapness of food: Ibn Battuta (1346) — a year's food for three for 8
-      dirhams, 8 fat fowls for a dirham; Wang Dayuan (1349) on Orissa — a basket of cooked rice for 250 cowries;
-      Federici (1569) at Sandwip — 4 wild boars for a larin, a fowl for a tiny coin; Linschoten (1596) — a cow for 1
-      larin (half a guilder), a candil of rice (≈ 14 bushels) for half a guilder. Pires (1512–15, hearsay): meat, fish
-      and wheat are cheap in Bengal; a good chicken costs about 448 cowries (pp. 88, 94). Dimock gives the same ratios
-      (ganda = 4 cowries, pana = 20 gandas) in his note on the coconut price.
-  text:
-    ru: >-
-      Мелкие покупки на рынке считали раковинами-каури: четыре каури — «ганда», двадцать ганд — «пана» (80 каури). Обычный
-      кокос стоил пять ганд — двадцать раковин; Рагхава же за самые сладкие кокосы платил по четыре паны — в шестнадцать
-      раз дороже. Чтобы угостить Господа, не-брахманы покупали в Пури у Львиных ворот прасад Джаганнатхи примерно на две
-      паны. Непроданный рис лавочники через пару дней выбрасывали коровам — его-то и собирал Рагхунатха дас.
-    en: >-
-      Small market purchases were reckoned in cowrie shells: four cowries made a "ganda", twenty gandas a "pana" (80
-      cowries). An ordinary coconut cost five gandas — twenty shells; Raghava paid four panas for the sweetest coconuts —
-      sixteen times as much. To treat the Lord, non-brahmins bought Jagannatha's prasada at the Lion Gate in Puri for
-      about two panas. Unsold rice was thrown to the cows after a couple of days — and that is what Raghunatha dasa
-      collected.
-  hagiography: ["ЧЧ Мадхья 15.70–72", "ЧЧ Антья 6.270", "ЧЧ Антья 6.315–316", "ЧЧ Антья 10.146", "ЧЧ Антья 10.155"]
-  sources: ["«Анубхашья» к ЧЧ Антья 6.270 (8 пан = 640 каури = 8 анн)",
-            "Ибн Баттута (1346), в: Yule–Cordier, Cathay and the Way Thither IV (1916), с. 80–81",
-            "Wang Dayuan, «Дао-и чжи-люэ» (1349), пер. Rockhill, T'oung Pao 16 (1915), с. 444–446",
-            "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 436–437",
-            "Linschoten (1596), Hakluyt Society 1885, т. I, с. 94–95",
-            "Pires, Suma Oriental (ed. Cortesão 1944), p. 88, 94",
-            "Dimock & Stewart 1999, p. 554 (к ЧЧ Мадхья 15.70–72: ганда = 4 каури, пана = 20 ганд; крош ≈ 2 мили)"]
-  images: []
-  game: {model: "кучки каури по 4 (ганда) на тряпице у торговца кокосами", where: ["navadvipa/market", "puri/lion-gate"],
-         notes: "игровой курс: кокос 20 каури; угощение прасадом 160 каури"}
 
 - id: mc-travel-food
   title: {ru: "Еда в пути: что брали паломники", en: "Food on the road: what pilgrims carried"}
