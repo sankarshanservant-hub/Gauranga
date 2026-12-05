@@ -35,3 +35,15 @@
   Мукундараму и путешественникам; первоисточник ряда сведений Ачаи. Можно цитировать.
 - K. P. Sahu (1973), гл. 2 — сводка о еде по «Манаса-мангалу», Виджая Гупте, ЧБ, Криттивасе (©, факты).
 - F. Bhattacharya, «Food Rituals in the Chandi Mangala», IIC Quarterly 12/2 (1985) — (©, факты).
+
+### Сделано
+
+- Новые карточки (items/achaya.yaml): `mc-kaccha-pakka` (пища на воде и на гхи), `mc-kitchen-purity` (правила
+  чистой стряпни) — обе `later-reconstruction`, со связью с житиями (ЧЧ Мадхья 4.119–121, Антья 6.316–322,
+  Антья 10.14–25, 10.39; ЧБ Ади 5).
+- Ссылки и дополнения `evidence_note` (ru/en) в 23 карточках: mc-pakhala, mc-kanji, mc-eating-etiquette (todo
+  обновлён), mc-meal-serving, mc-guest-reception, mc-rannaghar, mc-cooking-for-vishnu, mc-chula, mc-dhenki, mc-kula,
+  mc-dairy, mc-water-jar, mc-banana-leaf-plate, mc-leaf-cups, mc-shak, mc-ladu, mc-sandesh, mc-mahaprasad,
+  mc-ekadashi-food, mc-ganga-fish, mc-jatakarma, mc-shraddha-gaya, mc-homestead-quarters.
+- Не вносилось (уже есть из словаря/других источников): Ибн Баттута о ценах (mc-food-prices), Ма Хуань о бетеле
+  (mc-pan), порядок обеда и Кханар бачан помесячно (mc-food-calendar), ЧЧ Ади 14.24 (mc-sandesh).
