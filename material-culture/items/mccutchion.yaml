@@ -1,0 +1,206 @@
+# Храмы Бенгалии: типы, материалы, терракота (исполнитель mccutchion). Формат — material-culture/README.md.
+# Источник: McCutchion, Late Mediaeval Temples of Bengal (1972) — под охраной, только факты своими словами со страницей.
+# Выписки — research/mccutchion-facts.md.
+
+- id: mc-hut-temples
+  title: {ru: "Храм-хижина: до-чала, джор-бангла, чар-чала, ат-чала", en: "The hut temple: do-chala, jor-bangla, char-chala, at-chala"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      McCutchion (1972): храмы Бенгалии повторяют деревенскую хижину — до-чала (эк-бангла), джор-бангла (две хижины),
+      чар-чала, ат-чала (с. 4–6). Самый ранний датированный храм-хижина — Симхавахини в Гхатале (Мединипур), 1490 г.,
+      малая чар-чала с крыльцом-чар-чалой, основание ок. 13 футов (с. 5, 71); чар-чала 1580–1635 (с. 5); ат-чала
+      Расика-рая в Харипургархе ок. 1575 (с. 5, 33); джор-бангла — с конца XVI — нач. XVII в. (Гуптипара), полное
+      развитие — Кешта-рай в Бишнупуре, 1655 (с. 7, 28). Изнутри — купол на парусах или свод, снаружи — хижинная кровля;
+      этот приём раньше применён в мечетях эпохи (Чхота-Сона-масджид при Хусейн-шахе) (с. 6). Храмы, которые видел
+      Нимай, не сохранились; облик — по храмам 1490–1650-х гг.
+    en: >-
+      McCutchion (1972): Bengal temples copy the village hut — do-chala (ek-bangla), jor-bangla (two huts), char-chala,
+      at-chala (p. 4–6). The earliest dated hut temple is that of Simhavahini at Ghatal (Midnapore), 1490: a small
+      char-chala with a char-chala porch, base about 13 ft (p. 5, 71); char-chalas of 1580–1635 (p. 5); the at-chala of
+      Rasika Raya at Haripurgarh c. 1575 (p. 5, 33); jor-bangla from the late 16th/early 17th c. (Guptipara), fully
+      developed in Keshta Raya at Bishnupur, 1655 (p. 7, 28). Inside, a dome on pendentives or a vault; outside, a hut
+      roof — a device first used in mosques of the period (Chhota Sona Masjid under Husain Shah) (p. 6). The temples
+      Nimai saw have not survived; the look is taken from temples of 1490–1650s.
+  text:
+    ru: >-
+      Бенгальский храм часто выглядит как деревенская хижина, только из кирпича. Двускатная до-чала — как простой
+      дом с горбатой соломенной кровлей; джор-бангла — две такие «хижины» рядом: передняя служит крыльцом, задняя —
+      святилищем. Четырёхскатная чар-чала — как глиняный дом Западной Бенгалии, а ат-чала несёт на кровле ещё одну
+      маленькую «хижину». Выгнутые карнизы и конёк повторяют гибкий бамбук; в кирпиче даже воспроизводят стропила и
+      подпорки фронтонов. В 1490 г., когда Нимаю было четыре года, в Гхатале поставили маленький храм-чар-чалу богини —
+      и он стоит до сих пор. А где не было денег на кирпич, Божество жило в настоящей глиняной хижине под соломой.
+    en: >-
+      A Bengal temple often looks like a village hut, only in brick. The two-sloped do-chala is like a plain house with
+      a humped thatch; the jor-bangla is two such 'huts' side by side, the front one a porch, the rear one the shrine.
+      The four-sloped char-chala is like the mud house of western Bengal, and the at-chala carries a second, smaller
+      'hut' on its roof. The curved eaves and ridge copy springy bamboo; the brick even reproduces the rafters and the
+      gable struts. In 1490, when Nimai was four, a small char-chala temple of the Goddess was raised at Ghatal — and it
+      still stands. Where there was no money for brick, the Deity lived in a real mud hut under thatch.
+  hagiography: []
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 4–7, 28, 33, 71"]
+  images: []
+  game: {model: "храм чар-чала 4×4 м (Гхатал 1490: 13 футов) с крыльцом-чар-чалой; кирпич, изогнутый карниз, купол внутри; джор-бангла 7×6,7 м (Гуптипара: 23×22 фута), 3 арки крыльца, по 3 навершия на каждой кровле",
+         where: ["navadvipa/lane"], notes: "храмы-хижины — фон деревни; простое святилище — глиняная хижина под соломой"}
+  todo: "есть ли в житиях описание кирпичного храма в Навадвипе (или только «мандира» в доме)"
+
+- id: mc-ratna-temple
+  title: {ru: "Храм-ратна — с башенками-«драгоценностями»", en: "The ratna temple — with 'jewel' turrets"}
+  rubric: rites
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      McCutchion (1972, с. 8–12): короб с изогнутым карнизом, почти плоская кровля и одна или несколько башенок *ратна*
+      (1, 5, 9 … до 25). Стиль, видимо, складывается в XVI в., но стоящих храмов раньше XVII в. нет: Гокулнагар 1639?,
+      Шьяма-рай в Бишнупуре 1643 (кирпич, 37′4″ кв., терракота на четырёх сторонах — с. 45), Кала-чанд 1656, Мадана-мохана
+      1694 (с. 42). Прообразы эпохи — однокупольные мечети (Кадам-расул в Гауде, 1531) и панчаятана в Вари (Малда),
+      1545/6 г. — пять святилищ на одной платформе (с. 10–12). В храмах Радхи-Кришны угловые камеры перестали быть
+      святилищами (с. 11). Для эпохи Махапрабху — реконструкция.
+    en: >-
+      McCutchion (1972, p. 8–12): a box with a curved cornice, an almost flat roof and one or more *ratna* turrets (1, 5,
+      9 … up to 25). The style probably forms in the 16th c., but no standing temple predates the 17th: Gokulnagar 1639?,
+      Shyama Raya at Bishnupur 1643 (brick, 37 ft 4 in square, terracotta on four sides — p. 45), Kala Chand 1656, Madana
+      Mohana 1694 (p. 42). Precedents of the period are single-domed mosques (Qadam Rasul at Gaur, 1531) and the
+      panchayatana at Wari (Malda), 1545/6 — five shrines on one platform (p. 10–12). In Radha-Krishna temples the corner
+      chambers ceased to be shrines (p. 11). For Mahaprabhu's time — a reconstruction.
+  text:
+    ru: >-
+      Другой бенгальский храм — квадратный короб с выгнутым карнизом, над плоской кровлей которого поднимаются башенки,
+      *ратна* — «драгоценности»: одна (эка-ратна), пять (панча-ратна), девять (нава-ратна), а у самых пышных — до
+      двадцати пяти. Внутри по лестнице можно подняться во второй, верхний покой. Такие храмы стали строить уже после
+      Махапрабху: в Бишнупуре цари Малла возвели Шьяма-рая в 1643 г. и Мадана-мохана в 1694 г. В дни Нимая образцом
+      для зодчих служили однокупольные мечети Гауды и «пятихрамия» — пять святилищ на одной платформе.
+    en: >-
+      Another Bengal temple is a square box with a curved cornice, with turrets rising over its flat roof — *ratna*,
+      'jewels': one (eka-ratna), five (pancha-ratna), nine (nava-ratna), and on the most splendid up to twenty-five.
+      Inside, a stair leads up to a second, upper chamber. Such temples were built only after Mahaprabhu: at Bishnupur
+      the Malla kings raised Shyama Raya in 1643 and Madana Mohana in 1694. In Nimai's day the builders' models were
+      the single-domed mosques of Gauda and the 'five-shrine' group — five sanctuaries on one platform.
+  hagiography: []
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 8–12, 41–45"]
+  images: []
+  game: {model: "панча-ратна 11,4×11,4 м (Шьяма-рай 1643: 37′4″), центральная башня + 4 угловые, обход-веранда на столбах, лестница наверх",
+         where: [], notes: "анахронизм для Навадвипы 1500 г. — только как «будущее», в кодексе с пометкой XVII в."}
+
+- id: mc-rekha-deul
+  title: {ru: "Дэул — храм с высокой изогнутой башней", en: "The deul — temple with a tall curved tower"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      McCutchion (1972): рекха-дэул (североиндийский/орисский тип) — квадратное святилище с вертикальными выступами
+      *ратха*, карнизом *баранда*, криволинейной башней с венцом-*амалакой* и *калашей* (с. 3). Датированные эпохи:
+      три храма Баракара (песчаник, богатая резьба), 1461 г. (с. 2, 22); затем Амадпур 1572?, Деулбарх 1584, Байдьяпур
+      1598 (кирпич, терракота с четырёх сторон, крыльцо-«двойник»), Кешиари 1604 (с. 22, 25, 69–70). В Мединипуре —
+      частая пара: орисский дэул и бенгальское крыльцо-чар-чала (с. 68). Храм Джаганнатхи в Пури и Гундича — тот же
+      орисский тип (дэул и джагамохан) — общеизвестно.
+    en: >-
+      McCutchion (1972): the rekha deul (North Indian/Orissan type) — a square sanctum with vertical *ratha*
+      projections, a *baranda* cornice and a curvilinear tower crowned by an *amalaka* and *kalasha* (p. 3). Dated
+      examples of the period: the three Barakar temples (sandstone, richly carved), 1461 (p. 2, 22); then Amadpur 1572?,
+      Deulbarh 1584, Baidyapur 1598 (brick, terracotta on four sides, a 'twin' porch), Keshiari 1604 (p. 22, 25, 69–70).
+      In Midnapore a common pairing is an Orissan deul with a Bengali char-chala porch (p. 68). The Jagannatha temple at
+      Puri and the Gundicha are of the same Orissan type (deul and jagamohana) — common knowledge.
+  text:
+    ru: >-
+      Древний храм Северной Индии и Ориссы — дэул: квадратное святилище и над ним высокая башня, плавно сужающаяся
+      кверху, с ребристым «плодом»-амалакой и кувшином-калашей на вершине. По стенам идут вертикальные выступы, внизу —
+      профилированный цоколь. В западной Бенгалии такие храмы строили из песчаника и латерита — в Баракаре три дэула
+      поставлены в 1461 г., за двадцать пять лет до явления Махапрабху. Тот же облик у храма Джаганнатхи в Пури: дэул
+      с Божеством и перед ним зал-джагамохан, где Махапрабху молился и пел.
+    en: >-
+      The ancient temple of North India and Orissa is the deul: a square sanctum crowned by a tall tower curving
+      smoothly inward, with a ribbed 'fruit', the amalaka, and a pot, the kalasha, on top. Vertical projections run up
+      the walls above a moulded base. In western Bengal such temples were built of sandstone and laterite — at Barakar
+      three deuls were raised in 1461, twenty-five years before Mahaprabhu's appearance. The Jagannatha temple at Puri
+      has the same form: the deul with the Lord and in front of it the jagamohana hall, where Mahaprabhu prayed and sang.
+  hagiography: ["ЧЧ Мадхья 12.83 (Шри Джагамохан Гундичи)", "ЧЧ Антья 10.68 (джагамохан в Пури)", "ЧЧ Антья 16.83"]
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 2–3, 22, 25, 68–70"]
+  images: []
+  game: {model: "рекха-дэул ок. 5,8×5,8 м в основании (Байдьяпур 1598: 19 футов), башня в 3–4 раза выше основания, амалака и калаша; песчаник/латерит или кирпич",
+         where: ["puri/jagannatha-temple"], notes: "в Бенгалии — западные округа; в Пури — главный храм"}
+
+- id: mc-temple-terracotta
+  title: {ru: "Терракотовый фасад: что вылеплено на храме", en: "The terracotta façade: what is moulded on a temple"}
+  rubric: rites
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      McCutchion (1972): терракота — кирпичи, резанные или оттиснутые до обжига; школа Пахарпура угасла к XI в., но в
+      султанских мечетях и мавзолеях XV в. терракота возродилась (чёткий неглубокий рельеф; панели с висячими
+      светильниками, рамки над арками) и перешла на храмы (с. 13). Схема фасада XVII–XVIII вв.: над арками — панорамы
+      битв (или завитки, листва), фриз с жизнью Кришны, под ним по цоколю — воины, охотники, раджи; по бокам — ряды
+      божеств и мирян; полосы с растительным узором и рядами танцоров (с. 14; тип «Хугли — Бурдван» — с. 35). Лучшая
+      пора — XVII в. (с. 14). Почти все богато украшенные храмы XVI–XVII вв. — храмы Радхи-Кришны, и их терракота
+      вайшнавская «по духу» (с. 1). Конкретных сюжетов (лодки, паланкины, музыканты, одежда, Чайтанья) книга не
+      разбирает. Для эпохи Махапрабху засвидетельствована только орнаментальная терракота мечетей; сюжетные фасады —
+      XVII в. и позже.
+    en: >-
+      McCutchion (1972): terracotta is brick cut or moulded before firing; the Paharpur school had died out by the 11th
+      c., but terracotta revived on the 15th-c. sultanate mosques and tombs (crisp shallow relief; panels with hanging
+      lamps, frames over arches) and passed on to temples (p. 13). The 17th–18th-c. façade: battle panoramas (or
+      scrolls, foliage) above the arches, a frieze of Krishna's life, below it along the base soldiers, hunters, rajas;
+      rows of gods and lay figures at the sides; strips of foliage and rows of dancers (p. 14; the 'Hooghly-Burdwan' type
+      — p. 35). The best period is the 17th c. (p. 14). Nearly all richly decorated 16th–17th-c. temples are Radha-Krishna
+      temples, and their terracotta is Vaishnava 'in spirit' (p. 1). The book does not discuss specific subjects (boats,
+      palanquins, musicians, dress, Chaitanya). For Mahaprabhu's time only the ornamental terracotta of mosques is
+      attested; figured façades are 17th c. and later.
+  text:
+    ru: >-
+      Камня в Бенгалии нет, и мастера украшали кирпич: ещё сырые плитки резали или оттискивали в формах, а потом
+      обжигали — получалась терракота. Во времена Нимая так украшали мечети Гауды — лотосами, лозами, висячими
+      светильниками. Позже, в XVII в., фасады храмов Радхи и Кришны превратились в книги из обожжённой глины: над
+      арками кипят битвы, выше бежит рассказ о жизни Кришны, внизу маршируют воины, скачут охотники, восседают раджи,
+      а по краям водят хоровод танцоры. Всё это лепили для того, чтобы, подходя к храму, человек уже слушал
+      Кришна-катху глазами.
+    en: >-
+      Bengal has no stone, so craftsmen adorned brick: still-soft tiles were carved or pressed into moulds and then
+      fired — terracotta. In Nimai's day the mosques of Gauda were decorated this way, with lotuses, vines and hanging
+      lamps. Later, in the 17th century, the façades of Radha-Krishna temples became books of fired clay: battles
+      surge above the arches, the story of Krishna's life runs above, soldiers march, hunters ride and rajas sit along
+      the base, and dancers circle at the edges. All this was moulded so that a person approaching the temple was
+      already hearing Krishna-katha with his eyes.
+  hagiography: []
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 1, 13–14, 22, 35"]
+  images: []
+  game: {model: "терракотовая плитка ок. 20×20 см, рельеф 1–3 см; панель-фриз из 5–10 плиток; цвет — кирпично-красный, без краски",
+         where: ["gauda/city"], notes: "для 1500 г. — только орнамент (лотос, лоза, светильник) на мечетях; сюжетные панели — XVII в., с пометкой"}
+  todo: "сюжеты терракот (лодки, паланкины, музыка, одежда, Чайтанья-лила) — по Sanyal, Michell (1983) и др.; когда появляется Чайтанья на терракоте"
+
+- id: mc-building-materials
+  title: {ru: "Кирпич, латерит, песчаник: из чего строили", en: "Brick, laterite, sandstone: what they built with"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      McCutchion (1972, с. 12–13): строительный материал Бенгалии — глина, дерево и кирпич; в доисламское время для
+      дверных рам, столбов и решёток везли чёрный базальт из Раджмахальских холмов. Позднее Средневековье: на западе —
+      грубый латерит (Мединипур, Банкура, Пурулия), жёлтый песчаник «Баракар» (север Бурдвана), мелкий малиновый латерит
+      *пхулпатхар* (Болпур — Сури — Рампурхат, только облицовка); на всей остальной Бенгалии — почти всегда кирпич. Латерит
+      покрывали штуком (с. 14). Дэулы Баракара 1461 г. — песчаник (с. 22).
+    en: >-
+      McCutchion (1972, p. 12–13): Bengal's building materials are mud, wood and brick; in pre-Islamic times black basalt
+      was brought from the Rajmahal hills for door-frames, pillars and grilles. In the late medieval period: in the west,
+      coarse laterite (Midnapore, Bankura, Purulia), yellow 'Barakar' sandstone (north Burdwan), fine crimson laterite,
+      *phulpathar* (Bolpur–Suri–Rampurhat, for facing only); over the rest of Bengal almost always brick. Laterite was
+      coated with stucco (p. 14). The Barakar deuls of 1461 are sandstone (p. 22).
+  text:
+    ru: >-
+      В дельте Ганги камня нет — только глина, бамбук, дерево и кирпич. Кирпич лепили из той же речной глины и обжигали;
+      из него строили мечети, храмы и дома богачей, а простые люди жили в глиняных хижинах. На западе, ближе к холмам,
+      был свой камень: ноздреватый красно-бурый латерит, который легко резать, пока он сырой, и жёлтый песчаник. Ценный
+      чёрный базальт для дверных рам и столбов издавна везли по реке с Раджмахальских холмов. Поэтому в Навадвипе
+      каменный столб — редкость и знак богатства или святыни.
+    en: >-
+      The Ganges delta has no stone — only clay, bamboo, wood and brick. Brick was moulded from the same river clay and
+      fired; mosques, temples and rich men's houses were built of it, while ordinary people lived in mud huts. In the
+      west, nearer the hills, there was stone of its own: pitted red-brown laterite, easy to cut while still damp, and
+      yellow sandstone. Precious black basalt for door-frames and pillars had long been brought down the river from the
+      Rajmahal hills. So in Navadvipa a stone pillar was a rarity — a sign of wealth or holiness.
+  hagiography: []
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 12–14, 22"]
+  images: []
+  game: {model: "кирпич тонкий (ок. 20×15×5 см, см. mc-masons-terracotta), блок латерита красно-бурый пористый, столб чёрного базальта гранёный",
+         where: ["gauda/city", "navadvipa/lane"], notes: "в Навадвипе — кирпич у богатых и в святилищах, глина у прочих"}
+  todo: "«латерит легко резать, пока сырой» — общеизвестное свойство, не из McCutchion; проверить по PD-геологии (Buchanan 1807)"
