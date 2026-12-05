@@ -590,3 +590,246 @@
   notes:
     ru: "Без гура — это просто амбал (кислое). Можно опустить бады в кисло-сладкое — так и выходит «мадхурамла-бада» Шантипура."
     en: "Without gur it is plain ambal (sour). Put badas into the sweet-sour and you have the ‘madhuramla-bada’ of Shantipur."
+
+# ───────────────────────── Порция 3: простая еда Господа, приправы, запасы Дамаянти ─────────────────────────
+
+- id: rc-dadhi-bhat
+  title: {ru: "Дадхи-бхат — рис с простоквашей, имбирём и лимоном", en: "Dadhi-bhat — rice with curd, ginger and lemon"}
+  card: mc-dadhi-bhat
+  served:
+    - {ref: "ЧЧ Антья 10.146–151", ru: "Пури: после слишком обильного угощения Шивананды его сын Чайтанья Дас приносит простоквашу, лимон, имбирь, пхула-бады и соль; Господь говорит: «Этот мальчик знает Моё сердце» — и ест дадхи-бхат, а остатки отдаёт ему", en: "Puri: after Shivananda’s over-rich feast his son Chaitanya Das brings curd, lemon, ginger, phula-badas and salt; the Lord says, ‘This boy knows My mind’ — eats dadhi-bhat and gives him the remnants"}
+    - {ref: "ЧЧ Мадхья 15.55", ru: "Навадвипа: в подношении Шачи — *лембу-а̄да̄-кхан̣д̣а, дадхи*", en: "Navadvipa: in Shachi’s offering — *lembu-ada-khanda, dadhi*"}
+  from_hagiography:
+    ru: "Варёный рис, простокваша (*дадхи*), соль; к ним лимон, свежий имбирь и пышные бады. Это вся трапеза — и Господь был ей рад больше, чем дорогому прасаду."
+    en: "Boiled rice, curd (*dadhi*), salt; with them lemon, fresh ginger and puffy badas. That is the whole meal — and the Lord was happier with it than with costly prasad."
+  ingredients:
+    - {ru: "рис шали, сваренный с отливом отвара", en: "shali rice, boiled and drained", qty: "300 г сухого"}
+    - {ru: "густая простокваша (дадхи) из цельного молока", en: "thick whole-milk curd (dadhi)", qty: "500 г"}
+    - {ru: "соль", en: "salt", qty: "1 ч. л."}
+    - {ru: "лимоны", en: "lemons", qty: "2 шт."}
+    - {ru: "свежий имбирь", en: "fresh ginger", qty: "40 г"}
+    - {ru: "пхула-бады (rc-phula-bara)", en: "phula-badas (rc-phula-bara)", qty: "12 шт."}
+    - {ru: "гхи (по желанию)", en: "ghee (optional)", qty: "1 ст. л."}
+  method:
+    ru:
+      - "Простоквашу заквась с вечера в глиняном горшке — к полудню она плотная и прохладная."
+      - "Рис свари и дай чуть остыть: горячий рис простоквашу «варит»."
+      - "Имбирь нарежь кусочками, лимоны — четвертинками; бады обжарь."
+      - "Рис помни с солью (и, если хочешь, с ложкой гхи), натри коркой лимона о камень — «чем больше трёшь, тем сильнее аромат»."
+      - "Подай рис, а рядом — простоквашу, имбирь, лимон, бады; смешивают на листе."
+    en:
+      - "Set the curd the evening before in a clay pot — by noon it is firm and cool."
+      - "Boil the rice and let it cool a little: hot rice ‘cooks’ the curd."
+      - "Cut the ginger into pieces and the lemons into quarters; fry the badas."
+      - "Mash the rice with salt (and a spoon of ghee if you like) and rub it with lemon peel against the stone — ‘the more you rub, the stronger the scent’."
+      - "Serve the rice with the curd, ginger, lemon and badas beside it; they are mixed on the leaf."
+  source_of_method: "Житие (состав); «бхат макха» — Амиш 1902, с. 45"
+  evidence: hagiography
+  offering:
+    ru: "Подношение простое, но чистое: простоквашу ставят в новом глиняном горшочке, на рис — лист туласи. Господь ценит не цену, а понимание Его желания."
+    en: "A simple offering, but pure: the curd goes in a new clay pot, a tulasi leaf on the rice. The Lord values not the price but the understanding of His wish."
+  notes:
+    ru: "Перед этим Господь «переел» у Шивананды (Антья 10.147) — простокваша с имбирём легка для желудка. Хорошее блюдо для жаркого дня."
+    en: "Before this the Lord had over-eaten at Shivananda’s (Antya 10.147) — curd with ginger is light on the stomach. A good dish for a hot day."
+
+- id: rc-mudga-ankura
+  title: {ru: "Пророщенный мунг с солью и имбирём", en: "Sprouted mung with salt and ginger"}
+  card: mc-mudga-ankura
+  served:
+    - {ref: "ЧЧ Мадхья 14.33", ru: "Пури, сад у Балаганди: среди прасада Джаганнатхи — *са-лаван̣а мудга̄н̇кура, а̄да̄ кха̄ни кха̄ни*", en: "Puri, the garden at Balagandi: among Jagannatha’s prasad — *sa-lavana mudgankura, ada khani khani*"}
+    - {ref: "ЧБ Антья 4.467", ru: "Шантипур, дом Адвайты: ростки мунга среди запасов к приезду Господа", en: "Shantipur, Advaita’s house: mung sprouts among the stores for the Lord’s visit"}
+  from_hagiography:
+    ru: "Ростки мунга (*мудга̄н̇кура*) с солью и имбирь кусочками — без варки."
+    en: "Mung sprouts (*mudgankura*) with salt, and ginger in pieces — uncooked."
+  ingredients:
+    - {ru: "цельный зелёный мунг", en: "whole green mung", qty: "150 г (≈ 400 г ростков)"}
+    - {ru: "свежий имбирь", en: "fresh ginger", qty: "30 г"}
+    - {ru: "соль", en: "salt", qty: "1/2 ч. л."}
+    - {ru: "сок лимона (по желанию)", en: "lemon juice (optional)", qty: "1 ст. л."}
+  method:
+    ru:
+      - "Мунг перебери и замочи на ночь."
+      - "Утром откинь, заверни во влажную чистую ткань и держи в тени день-два, сбрызгивая, пока не проклюнутся белые ростки в полногтя."
+      - "Промой, посоли, перемешай с тонко нарезанным имбирём."
+    en:
+      - "Pick over the mung and soak overnight."
+      - "In the morning drain, wrap in a damp clean cloth and keep in the shade for a day or two, sprinkling, until white sprouts half a fingernail long appear."
+      - "Rinse, salt and toss with finely cut ginger."
+  source_of_method: "Житие (состав); проращивание — общее домашнее правило"
+  evidence: hagiography
+  offering:
+    ru: "Сырое (*ни-сакри*) подношение: его можно подносить и тогда, когда нет времени на варку. На глиняной тарелочке или в чашечке из листа; лист туласи."
+    en: "An uncooked (*ni-sakri*) offering: it can be offered even when there is no time to cook. On a clay saucer or in a leaf cup; a tulasi leaf."
+  notes:
+    ru: "Лёгкое, «прохладное» угощение для жаркого дня; часто подносится вместе с плодами."
+    en: "A light, ‘cooling’ dish for a hot day; often offered together with fruit."
+
+- id: rc-marichera-jhal
+  title: {ru: "Маричера джхал — овощи, острые от чёрного перца", en: "Maricera jhal — vegetables hot with black pepper"}
+  card: mc-spices
+  served:
+    - {ref: "ЧЧ Мадхья 15.210", ru: "Пури, Сарвабхаума: *маричера джха̄ла*", en: "Puri, Sarvabhauma: *maricera jhala*"}
+    - {ref: "ЧЧ Антья 10.135", ru: "Пури: *маричера джха̄ла* на обедах у Адвайты и других преданных", en: "Puri: *maricera jhala* at the dinners of Advaita and other devotees"}
+  from_hagiography:
+    ru: "Блюдо, острое от чёрного перца (*марича*). Какие в нём овощи — не сказано."
+    en: "A dish made hot with black pepper (*maricha*). The vegetables are not named."
+  ingredients:
+    - {ru: "овощи по сезону: зелёный банан, баклажан, тыква, стебли моринги", en: "seasonal vegetables: green banana, aubergine, pumpkin, drumsticks", qty: "600 г"}
+    - {ru: "свежемолотый чёрный перец (паста на шил-норе)", en: "freshly ground black pepper (paste on the shil-nora)", qty: "1–1½ ч. л."}
+    - {ru: "паста тмина", en: "cumin paste", qty: "1 ч. л."}
+    - {ru: "паста имбиря", en: "ginger paste", qty: "1 ч. л."}
+    - {ru: "куркума, соль", en: "turmeric, salt", qty: "1/2 ч. л. / по вкусу"}
+    - {ru: "горчичное масло; гхи", en: "mustard oil; ghee", qty: "2 ст. л. / 1 ч. л."}
+    - {ru: "тмин цельный, лавровый лист", en: "whole cumin, bay leaf", qty: "1/2 ч. л. / 2"}
+  method:
+    ru:
+      - "Овощи нарежь крупно; обжарь в горчичном масле с куркумой и солью."
+      - "Влей пасты перца, тмина и имбиря, разведённые в чашке воды; накрой и туши, пока овощи не станут мягкими, а подлива — густой."
+      - "В гхи обжарь тмин и лавровый лист и влей сверху."
+    en:
+      - "Cut the vegetables large; fry them in mustard oil with turmeric and salt."
+      - "Pour in the pepper, cumin and ginger pastes loosened in a cup of water; cover and stew until the vegetables are soft and the gravy thick."
+      - "Fry cumin and bay leaf in ghee and pour over."
+  source_of_method: "Реконструкция по житию; приём «джхол» — Пак-пранали, с. 59–63; перец и имбирь вместо чили — Мукундарам, изд. 1868, с. 141 (*марич* и сок имбиря)"
+  evidence: later-reconstruction
+  offering:
+    ru: "Острое — в отдельной чашечке, не рядом со сладким. Лист туласи."
+    en: "The hot dish in its own cup, not next to the sweets. A tulasi leaf."
+  notes:
+    ru: "Сегодня «джхал» значит «острое от чили», но во времена Господа жгучесть давал только чёрный перец (и длинный перец, имбирь, горчица): чили привезли из Америки позже."
+    en: "Today ‘jhal’ means ‘hot with chilli’, but in the Lord’s time the heat came only from black pepper (and long pepper, ginger, mustard): chilli came from America later."
+
+- id: rc-shukta-churna
+  title: {ru: "Сушёная горькая зелень Дамаянти (шукта-чурна)", en: "Damayanti’s dried bitter greens (shukta powder)"}
+  card: mc-shukta
+  served:
+    - {ref: "ЧЧ Антья 10.16–20", ru: "Навадвипа → Пури, «мешки Рагхавы»: Дамаянти тщательно растирает в порошок *пура̄н̣а ш́укта̄* — старую сушёную горькую зелень, чтобы от тяжёлой пищи у Господа не было *а̄ма*; Господь принимает это с великой радостью", en: "Navadvipa → Puri, ‘Raghava’s bags’: Damayanti carefully powders *purana shukta* — old dried bitter greens — so that heavy food should not cause *ama* in the Lord; He receives it with great joy"}
+  from_hagiography:
+    ru: "*Ш́укта̄* — сушёные листья (по «Амрита-праваха-бхашье» — листья джута), выдержанные (*пура̄н̣а*) и истолчённые (*гун̣д̣а̄*). Их едят с рисом в начале трапезы против несварения. «Никогда не пренебрегайте шуктой: в ней радость, которой нет даже в панчамрите» (10.17)."
+    en: "*Shukta* is dried leaves (per Amrita-pravaha-bhashya, jute leaves), aged (*purana*) and pounded (*gunda*). It is eaten with rice at the start of the meal against indigestion. ‘Never despise shukta: there is joy in it not found even in panchamrita’ (10.17)."
+  ingredients:
+    - {ru: "свежие листья джута (налите-пат) или иной горькой зелени", en: "fresh jute leaves (nalite-pat) or other bitter greens", qty: "500 г (≈ 50 г сухих)"}
+    - {ru: "соль", en: "salt", qty: "щепоть"}
+    - {ru: "при подаче — горчичное масло и горячий рис", en: "to serve — mustard oil and hot rice", qty: "1 ч. л."}
+  method:
+    ru:
+      - "Листья оборви с черешков, разложи на чистой циновке тонким слоем и суши в тени, потом на солнце, пока не станут ломкими."
+      - "Сложи в горшок и выдержи — старая шукта ценится больше."
+      - "Перед отправкой истолки в ступке в порошок и зашей в тканевые мешочки."
+      - "К столу: щепоть порошка с каплей горчичного масла и солью размешай с горячим рисом — или брось в кипящую воду на минуту, как жидкую шукту."
+    en:
+      - "Strip the leaves from the stalks, spread them thinly on a clean mat and dry in the shade, then in the sun, until brittle."
+      - "Store in a pot and let it age — old shukta is prized more."
+      - "Before sending, pound it to powder in a mortar and sew it into cloth bags."
+      - "At table: mix a pinch with a drop of mustard oil and salt into hot rice — or drop it into boiling water for a minute as a thin shukta."
+  source_of_method: "Житие (что и зачем); сушка — реконструкция; сушёные листья джута в горьких блюдах — Пак-пранали, с. 59–63"
+  evidence: hagiography
+  offering:
+    ru: "Как и все запасы Дамаянти, порошок готовят с мыслью о Господе, хранят в чистом сухом месте и подносят с рисом в начале трапезы. Мешочки помечают, чтобы Говинда знал, что в каком."
+    en: "Like all Damayanti’s stores, the powder is made with the Lord in mind, kept dry and clean, and offered with rice at the start of the meal. The bags are marked so that Govinda knows what is in each."
+  notes:
+    ru: "Пример «взгляда изнутри эпохи»: Дамаянти относилась к Господу как к близкому человеку (*мануш̣йа-буддхи*) и боялась, что от жирной пищи у Него будет *а̄ма* — непереваренная слизь; горькое её «сжигает» (10.19–20)."
+    en: "A view from within the era: Damayanti cared for the Lord as for one of her own (*manushya-buddhi*) and feared that rich food would give Him *ama* — undigested mucus; bitterness ‘burns’ it (10.19–20)."
+
+- id: rc-amra-kasundi
+  title: {ru: "Амра-кашанди — горчичный соус с зелёным манго", en: "Amra-kasundi — mustard relish with green mango"}
+  card: mc-kasundi-achar
+  served:
+    - {ref: "ЧЧ Антья 10.15–16", ru: "Мешки Рагхавы: Дамаянти готовит *а̄мра-ка̄ш́анди*, *а̄да̄-джха̄ла-ка̄ш́анди* — кашанди с манго и острое с имбирём", en: "Raghava’s bags: Damayanti makes *amra-kasandi*, *ada-jhala-kasandi* — kasundi with mango and hot with ginger"}
+    - {ref: "ЧЧ Мадхья 15.90", ru: "Панихати: Рагхава подносит Кришне соленья, такие как кашанди", en: "Panihati: Raghava offers Krishna relishes such as kasundi"}
+  from_hagiography:
+    ru: "Кашанди с манго и с имбирём — долго хранящиеся соусы, которые везли в Пури в мешках Рагхавы."
+    en: "Kasundi with mango and with ginger — long-keeping relishes carried to Puri in Raghava’s bags."
+  ingredients:
+    - {ru: "жёлтая горчица (семя) с примесью мелкой рай-горчицы", en: "yellow mustard seed with a little small rai mustard", qty: "200 г"}
+    - {ru: "зелёное манго, очищенное", en: "green mango, peeled", qty: "150 г"}
+    - {ru: "соль", en: "salt", qty: "60 г"}
+    - {ru: "горячая вода", en: "hot water", qty: "≈ 200 мл"}
+    - {ru: "чистое горчичное масло", en: "pure mustard oil", qty: "100 мл"}
+    - {ru: "для ада-кашанди — свежий имбирь", en: "for ada-kasundi — fresh ginger", qty: "60 г"}
+  method:
+    ru:
+      - "Горчицу перебери, промой 4–5 раз, высуши на солнце и смели на жернове."
+      - "Заливай горячей водой понемногу, мешая палкой полчаса, пока не выйдет «глина»."
+      - "Суши на солнце 8–10 дней под тканью."
+      - "Добавь натёртое манго (или имбирь) и толки в ступке-дхенки; повтори 3–4 раза через два дня, суша между толчением, пока масса не станет «как воск»."
+      - "Смешай с солью и маслом, сложи в каменный или глиняный кувшин; время от времени выставляй на солнце."
+    en:
+      - "Pick over the mustard, wash it 4–5 times, sun-dry and grind on the quern."
+      - "Add hot water little by little, stirring with a stick for half an hour, until it is like ‘clay’."
+      - "Sun-dry 8–10 days under a cloth."
+      - "Add grated mango (or ginger) and pound in the dhenki; repeat 3–4 times at two-day intervals, drying in between, until it is ‘like wax’."
+      - "Mix with the salt and oil and put in a stone or clay jar; sun it from time to time."
+  source_of_method: "Пак-пранали, с. 442–443 («джхал-кашанди»), меры уменьшены"
+  evidence: later-reconstruction
+  offering:
+    ru: "Кашанди ставят по ложке, на край листа, у риса и шака. Готовят в начале жаркого сезона (байшакх), когда созревает зелёное манго; к горшку прикасаются только омывшись."
+    en: "Kasundi is set out a spoonful at a time at the edge of the leaf, by the rice and the greens. It is made at the start of the hot season (Baishakh), when green mangoes come; the jar is touched only after bathing."
+  notes:
+    ru: "Кашанди с давних пор делали с особым благочестием — в доме это почти обряд. Анахронизмов нет."
+    en: "Kasundi has long been made with special care — in the home it is almost a rite. No anachronisms."
+
+- id: rc-ama-satta
+  title: {ru: "Ама-сатта — манговая пастила", en: "Am-satta — sun-dried mango leather"}
+  card: mc-kasundi-achar
+  served:
+    - {ref: "ЧЧ Антья 10.16", ru: "Мешки Рагхавы: *а̄мси, а̄ма-кхан̣д̣а, таила̄мра, а̄ма-сатта̄* — сушёное манго, манго в сахаре, в масле и манговая пастила", en: "Raghava’s bags: *amsi, ama-khanda, tailamra, ama-satta* — dried mango, mango in sugar, in oil, and mango leather"}
+  from_hagiography:
+    ru: "Ама-сатта — одна из манговых заготовок Дамаянти, которые Господь ел в Пури весь год."
+    en: "Am-satta is one of Damayanti’s mango preserves which the Lord ate in Puri all the year round."
+  ingredients:
+    - {ru: "спелые сладкие манго", en: "ripe sweet mangoes", qty: "6–8 шт. (≈ 1 л сока)"}
+    - {ru: "гур или кханда (если манго кисловато)", en: "gur or khanda (if the mangoes are tart)", qty: "до 100 г"}
+    - {ru: "гхи или горчичное масло для подноса", en: "ghee or mustard oil for the tray", qty: "1 ч. л."}
+  method:
+    ru:
+      - "Мякоть спелого манго протри через ткань; при нужде размешай с гуром."
+      - "Смажь плоский поднос или кулу, налей сок тонким слоем и выставь на солнце, накрыв тонкой тканью от мух."
+      - "Когда слой подсохнет, налей сверху новый — и так день за днём, пока пласт не станет толщиной в палец."
+      - "Сними пласт, нарежь плитками, храни в горшке с сухими листьями."
+    en:
+      - "Press ripe mango pulp through a cloth; stir in gur if needed."
+      - "Grease a flat tray or kula, pour a thin layer and set in the sun, covered with fine cloth against flies."
+      - "When the layer has dried, pour another on top — day after day, until the sheet is a finger thick."
+      - "Lift the sheet, cut into tablets, keep in a pot with dry leaves."
+  source_of_method: "Пак-пранали (ама-сатта: сок спелого манго сушат слой за слоем)"
+  evidence: later-reconstruction
+  offering:
+    ru: "Плитку кладут на поднос со сладким или с плодами. Манго для Господа выбирают самые лучшие — как Рагхава, который возил плоды из дальних сёл (ЧЧ Мадхья 15.86)."
+    en: "A tablet goes on the tray with sweets or fruit. Only the best mangoes are chosen for the Lord — like Raghava, who brought fruit from distant villages (CC Madhya 15.86)."
+  notes:
+    ru: "Делают в джьяйштху, в разгар манго. Анахронизмов нет."
+    en: "Made in Jyaishtha, at the height of the mango season. No anachronisms."
+
+- id: rc-ghol
+  title: {ru: "Гхол — пахта с солью и жареным тмином", en: "Ghol — salted buttermilk with roasted cumin"}
+  card: mc-buttermilk-rasala
+  served:
+    - {ref: "ЧЧ Мадхья 15.210", ru: "Пури, Сарвабхаума: *гхола* — пахта", en: "Puri, Sarvabhauma: *ghola* — buttermilk"}
+    - {ref: "ЧЧ Мадхья 14.33", ru: "Пури, сад: простокваша, масло, пахта, соки среди прасада Джаганнатхи", en: "Puri, the garden: curd, butter, buttermilk, juices among Jagannatha’s prasad"}
+  from_hagiography:
+    ru: "Пахта (*гхола*) стоит в трапезе Сарвабхаумы среди блюд к рису."
+    en: "Buttermilk (*ghola*) stands in Sarvabhauma’s meal among the dishes for rice."
+  ingredients:
+    - {ru: "простокваша", en: "curd", qty: "400 г"}
+    - {ru: "холодная вода", en: "cold water", qty: "600 мл"}
+    - {ru: "соль", en: "salt", qty: "1/2 ч. л."}
+    - {ru: "тмин, обжаренный и смолотый", en: "cumin, roasted and ground", qty: "1/2 ч. л."}
+    - {ru: "тёртый имбирь, лист лимона (по желанию)", en: "grated ginger, a lemon leaf (optional)", qty: "1/2 ч. л. / 1"}
+  method:
+    ru:
+      - "Простоквашу с водой взбивай мутовкой в глиняном горшке, пока не всплывёт масло."
+      - "Сними масло (из него будет гхи)."
+      - "Посоли, всыпь жареный тмин и имбирь, опусти лист лимона; держи в прохладе."
+    en:
+      - "Churn the curd with the water in a clay pot with the churning stick until the butter rises."
+      - "Lift off the butter (it will become ghee)."
+      - "Salt, add the roasted cumin and ginger, drop in a lemon leaf; keep cool."
+  source_of_method: "Реконструкция (общее домашнее правило); Амиш 1902, с. 40 (о пахте)"
+  evidence: later-reconstruction
+  offering:
+    ru: "Подносят в глиняной чашке в конце трапезы. Масло, снятое для Господа, перетапливают в гхи для Его же кухни."
+    en: "Offered in a clay cup at the end of the meal. The butter lifted for the Lord is rendered into ghee for His own kitchen."
+  notes:
+    ru: "По аюрведе пахту не пьют вечером и в холод (Амиш 1902, с. 40); днём в жару она лучшее питьё. С бадами — гхол-бада (rc-phula-bara)."
+    en: "By Ayurveda buttermilk is not drunk in the evening or in the cold (Amish 1902, p. 40); in the heat of the day it is the best drink. With badas it is ghol-bada (rc-phula-bara)."
