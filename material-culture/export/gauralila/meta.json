@@ -1,15 +1,15 @@
 {
  "generated": "2026-12-05",
- "items": 588,
+ "items": 599,
  "highlights": 60,
  "recipes": 40,
  "images": 64,
  "audio": 8,
- "items_linked_to_lilas": 467,
- "lilas_with_items": 601,
+ "items_linked_to_lilas": 468,
+ "lilas_with_items": 602,
  "rubrics": {
   "dress": {
-   "count": 49,
+   "count": 50,
    "ru": "Одежда и облик",
    "en": "Dress"
   },
@@ -24,7 +24,7 @@
    "en": "Kitchen and food"
   },
   "music": {
-   "count": 7,
+   "count": 9,
    "ru": "Музыка и киртан",
    "en": "Music and kirtan"
   },
@@ -39,17 +39,17 @@
    "en": "Puri"
   },
   "rites": {
-   "count": 148,
+   "count": 154,
    "ru": "Обряды и поклонение",
    "en": "Rites and worship"
   },
   "town": {
-   "count": 126,
+   "count": 127,
    "ru": "Общество и труд",
    "en": "Society and work"
   },
   "travel": {
-   "count": 34,
+   "count": 35,
    "ru": "Путь и края",
    "en": "Roads and lands"
   }
@@ -57,7 +57,7 @@
  "attribution": "Изображения и звуки CC BY / CC BY-SA — показывать автора и лицензию (media.json); курсы валют — ExchangeRate-API (open.er-api.com).",
  "history_events": 145,
  "history_persons": 102,
- "articles": 3,
+ "articles": 4,
  "quantities": 76,
  "codex_keys": 16
 }

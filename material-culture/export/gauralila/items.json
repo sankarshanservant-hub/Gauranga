@@ -12218,6 +12218,747 @@
   }
  },
  {
+  "id": "mc-gh-double-storied-temple",
+  "aliases": [],
+  "kind": "item",
+  "title": {
+   "ru": "Двухъярусный храм Бишнупура: покой наверху для праздника",
+   "en": "The two-storeyed temple of Bishnupur: a festival chamber above"
+  },
+  "text": {
+   "ru": "Снаружи бишнупурский храм — кирпичный короб с выгнутым карнизом, а на крыше у него стоит ещё один маленький храм со своей башенкой. Туда ведёт узкая, крутая и тёмная лестница, по которой поднимается только пуджари. Обычно Радха и Кришна живут внизу, в прохладном святилище, но в праздник Их несут наверх: там светло, дует ветер, с четырёх сторон открыты арки, а с потолочных крюков свисают качели. Толпа во дворе поёт киртан и видит Господа высоко над собой, а Он видит весь город. Так строили спустя сто лет после Махапрабху, когда Его киртан стал жизнью целого царства.",
+   "en": "From outside a Bishnupur temple is a brick box with a curved cornice, but on its roof stands a second, small temple with its own turret. A narrow, steep, dark stair leads up to it, and only the priest climbs it. Usually Radha and Krishna live below in the cool sanctum, but on a festival They are carried up: there it is bright and breezy, arches open on four sides, and a swing hangs from hooks in the ceiling. The crowd in the courtyard sings kirtan and sees the Lord high above, and He sees the whole town. This is how they built a century after Mahaprabhu, when His kirtan had become the life of a whole kingdom."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Ghosh (2005): храмы-ратна Бишнупура — с 1638 г. (Гокул-чанд в Гокулнагаре) и 1643 г. (Шьяма-рай); над святилищем стоит малый храм-павильон, восьмигранный или квадратный, размером с нижнее святилище, с лестницей в юго-западном углу, доступной только пуджари (с. 40–42; рис. 1.1, 1.3–1.5). В куполах — железные кольца и крюки для качелей и балдахина; в Гокулнагаре наверху — алтарь-платформа, водосток, ниши для светильников, четыре двери (с. 40–41). Наверх Божества поднимали на Ратха-ятру, Дол, Джхулан и Раса; вечерняя арати в эти дни — наверху (с. 43; по устным сведениям и памяти жителей). С середины XVIII в. лестниц не строят (с. 42). Для эпохи Махапрабху — анахронизм: тип сложился через век после Него.",
+    "en": "Ghosh (2005): Bishnupur's ratna temples date from 1638 (Gokul Chand at Gokulnagar) and 1643 (Shyama Raya); above the sanctum stands a small temple-pavilion, octagonal or square, about the size of the sanctum below, reached by a stair in the south-west corner open only to the priests (p. 40–42; figs. 1.1, 1.3–1.5). The domes keep iron rings and hooks for a swing and a canopy; at Gokulnagar the upper room has an altar platform, a drain, lamp niches and four doors (p. 40–41). The Deities were carried up for Ratha-yatra, Dola, Jhulana and Rasa, and the evening arati on those days was held above (p. 43; from oral accounts and residents' memory). From the mid-18th c. no stairs were built (p. 42). For Mahaprabhu's time an anachronism: the type took shape a century after Him."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Pika Ghosh, Temple to Love (2005), p. 9–11, 40–49, 114–117; fig. 0.3, 1.1, 1.3–1.5"
+  ],
+  "lilas": [],
+  "see": [
+   "mc-ratna-temple",
+   "mc-gh-temple-courtyard",
+   "mc-gh-vishnupur-festivals"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "кирпичный куб 11,4×11,4 м (Шьяма-рай: 37′4″, по McCutchion), выгнутый карниз; наверху восьмигранный павильон ≈ размера святилища (≈ 4×4 м), 8 арок, купол с железными крюками для качелей; лестница шириной ≈ 0,6 м в ЮЗ углу",
+   "where": [],
+   "notes": "⚠ XVII в. — только как «будущее» в кодексе; в Навадвипе 1500 г. таких храмов нет"
+  },
+  "internal": {
+   "visual_refs": [
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 0.3, p. 27 / PDF 46",
+     "shows": "Шьяма-рай (1643): кирпичный куб с выгнутым карнизом, центральная восьмигранная башня и 4 угловые",
+     "use": "силуэт и пропорции панча-ратны"
+    },
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 1.1, p. 57 / PDF 76",
+     "shows": "верхний восьмигранный павильон Шьяма-рая: арочные проёмы на каждой грани, низкий купол, стены сплошь в терракотовых панелях",
+     "use": "верхний ярус, ритм арок и панелей"
+    },
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 1.3–1.4, p. 58–59 / PDF 77–78",
+     "shows": "Гокул-чанд (1638) и его верхний покой с алтарём-платформой",
+     "use": "интерьер верхнего покоя"
+    },
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 1.5, p. 60 / PDF 80",
+     "shows": "план Шьяма-рая: святилище, крыльца с 4 сторон, угловые комнаты, лестница в ЮЗ углу",
+     "use": "планировка нижнего яруса"
+    }
+   ],
+   "todo": null,
+   "file": "ghosh.yaml"
+  }
+ },
+ {
+  "id": "mc-gh-temple-courtyard",
+  "aliases": [],
+  "kind": "item",
+  "title": {
+   "ru": "Храмовый двор: Божество, двор для толпы и зал музыкантов",
+   "en": "The temple courtyard: Deity, crowd and the musicians' hall"
+  },
+  "text": {
+   "ru": "Вайшнавский храм Бишнупура — целая усадьба за стеной. Двери святилища открыты на юг, в широкий двор, где вечером собирается весь квартал; напротив, через двор, — открытый зал, где в два ряда сидят музыканты с кхолами и кимвалами, лицом к Божествам, чтобы Господь видел их игру. Посреди двора — помост с туласи. С восточной стороны — тропа пуджари: к кухне, где варят бхог, и к пруду, где моют котлы и одежды Господа. Днём Радха и Кришна сидят в северной нише, а на ночь Их укладывают в деревянные кровати под пологом. В сезон дождей в укромном заднем крыльце находили приют странствующие отречённые.",
+   "en": "A Vaishnava temple of Bishnupur is a whole walled estate. The sanctum doors open south onto a wide courtyard where the whole quarter gathers in the evening; opposite, across the court, is an open hall where musicians with khols and cymbals sit in two rows facing the Deities, so that the Lord can watch them play. In the middle of the court stands the tulasi platform. On the east runs the priests' path: to the kitchen where bhoga is cooked and to the pond where the pots and the Lord's clothes are washed. By day Radha and Krishna sit in the north niche; at night They are laid in wooden beds under a net. In the rains wandering renunciants found shelter in a secluded back porch."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Ghosh (2005, гл. 4): в храмах Бишнупура XVII в. главный вход перенесён на юг; святилище смотрит на большой двор, за двором — *натмандир*, где музыканты сидят в два ряда лицом друг к другу на одной оси с Божествами; по бокам зала — комнатки для барабанов и кимвалов; во дворе — туласи-манча (с. 137–138; рис. 4.1, 4.4, 4.5). Ось восток– запад — служебная: от восточной двери к кухне *бхога-мандапе* и к калитке на пруд, где моют посуду и одежды Божеств (с. 138; рис. 4.6). В святилище — две ниши: северная (днём) и западная (ночью — кровати Божеств) (с. 138– 139). Закрытое северное крыльцо — приют отречённых в сезон дождей (с. 156–157). Устройство — по храмам 1638–1758 гг. и нынешней практике.",
+    "en": "Ghosh (2005, ch. 4): in 17th-c. Bishnupur temples the main entrance moved to the south; the sanctum faces a large courtyard, and beyond it is the *natmandir*, where musicians sit in two rows facing each other on one axis with the Deities; side rooms of the hall store the drums and cymbals; a tulasi-mancha stands in the court (p. 137–138; figs. 4.1, 4.4, 4.5). The east–west axis is for service: from the east door to the kitchen, *bhoga-mandapa*, and to a gate onto the pond where the Deities' vessels and clothes are washed (p. 138; fig. 4.6). The sanctum has two niches: north (by day) and west (at night, the Deities' beds) (p. 138–139). A closed north porch sheltered renunciants in the rains (p. 156–157). The layout follows temples of 1638–1758 and present practice."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Pika Ghosh, Temple to Love (2005), p. 52, 137–140, 156–157; fig. 4.1–4.9, 4.16"
+  ],
+  "lilas": [],
+  "see": [
+   "mc-nata-mandapa",
+   "mc-tulasi-mancha",
+   "mc-gh-evening-kirtan",
+   "mc-gh-double-storied-temple"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "двор ≈ 20×25 м перед храмом; натмандир — открытый зал на столбах шириной не меньше храма, 2 боковые кладовки для инструментов; туласи-манча между храмом и залом; кухня-хижина к востоку, калитка к пруду",
+   "where": [],
+   "notes": "⚠ XVII в.; для Навадвипы 1500 г. — двор дома Шривасы (киртан) ближе к эпохе"
+  },
+  "internal": {
+   "visual_refs": [
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 4.1, p. 158 / PDF 177",
+     "shows": "молящиеся во дворе Мадана-гопалы, ось север–юг",
+     "use": "заполнение двора людьми"
+    },
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 4.2–4.3, p. 159–160 / PDF 178–179",
+     "shows": "планы комплексов Мадана-моханы и Гокул-чанда: храм, двор, натмандир, кухня, ограда",
+     "use": "генплан храмовой усадьбы"
+    },
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 4.4–4.5, p. 161 / PDF 180",
+     "shows": "натмандиры Мадана-моханы и Гокул-чанда",
+     "use": "зал музыкантов"
+    },
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 4.6, p. 162 / PDF 181",
+     "shows": "пуджари за работой на кухне Гокул-чанда",
+     "use": "храмовая кухня"
+    },
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 4.16, p. 172 / PDF 191",
+     "shows": "терракотовая «глухая дверь»: решётка деревянных планок, круглые шляпки гвоздей, цветы в ячейках",
+     "use": "деревянная дверь храма/дворца"
+    }
+   ],
+   "todo": null,
+   "file": "ghosh.yaml"
+  }
+ },
+ {
+  "id": "mc-gh-evening-kirtan",
+  "aliases": [],
+  "kind": "item",
+  "title": {
+   "ru": "Вечер в храме Бишнупура: арати и киртан во дворе",
+   "en": "Evening at a Bishnupur temple: arati and kirtan in the courtyard"
+  },
+  "text": {
+   "ru": "Когда темнеет, пуджари выходит к Радхе и Кришне с огнём: плавно водит перед Ними светильником, раковиной с водой, благовониями, цветами и опахалом, и в темноте святилища вспыхивают то лица, то стопы Господа. Люди во дворе тянутся к пламени ладонями и касаются лба, а пуджари кропит их водой из раковины. Потом в зале напротив вступают кхол и кимвалы, и киртания запевает: сначала о маленьком Кришне, который носится по дому Яшоды, потом о Радхе, о первой встрече, обиде, тоске — и под конец о разлуке. Кто-то встаёт и танцует, вскинув руки, у кого-то текут слёзы. Так в XVII в. Бишнупур хранил живым киртан, который за сто лет до того начал Махапрабху.",
+   "en": "When dusk falls the priest comes before Radha and Krishna with fire: he slowly waves the lamp, the conch of water, incense, flowers and the whisk, and in the dark sanctum now the Lord's face, now His feet flash out. In the courtyard people reach their palms to the flame and touch their brows, and the priest sprinkles them with conch- water. Then in the hall opposite the khol and cymbals begin, and the kirtaniya starts to sing: first of little Krishna racing through Yashoda's house, then of Radha, of the first meeting, of pique and longing — and at last of separation. Someone stands and dances with raised arms, someone's tears flow. So 17th-century Bishnupur kept alive the kirtan Mahaprabhu had begun a hundred years before."
+  },
+  "rubric": "music",
+  "rubric_title": {
+   "ru": "Музыка и киртан",
+   "en": "Music and kirtan"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Ghosh (2005, с. 141–143, 155): в живых храмах Мадана-моханы и Мадана-гопалы каждый вечер — арати, затем общий киртан во дворе; ведут опытные *киртании*, играют кхол и кимвалы (и фисгармония — ⚠ XIX–XX вв.); на праздники зовут профессиональные группы; люди танцуют, вскинув руки, плачут. Порядок песен: детство Кришны → Радха → первые встречи → ревность и обида → раскаяние → тоска → разлука; деление на *випраламбху* (4 вида) и *самбхогу*. После арати поют «Гита-говинду» (с. 55). Арати: светильники, вода в раковине, благовония, камфара, цветы, опахала; люди касаются пламени и подносят ладонь ко лбу, получают воду из раковины с лепестками; свои светильники зажигают от храмового и ставят под туласи (с. 142–143). Это наблюдения автора 1990-х; в XVII в., по житиям, Шриниваса вводил арати и киртан при храмах (с. 14, 56).",
+    "en": "Ghosh (2005, p. 141–143, 155): in the living temples of Madana Mohana and Madana Gopala every evening brings arati, then congregational kirtan in the courtyard, led by experienced *kirtaniyas* with khol and cymbals (and harmonium — ⚠ 19th–20th c.); for festivals professional troupes are invited; people dance with raised arms and weep. Song order: Krishna's childhood → Radha → first meetings → jealousy and pique → repentance → longing → separation; division into *vipralambha* (4 kinds) and *sambhoga*. After arati the Gita-govinda is sung (p. 55). Arati: lamps, water in a conch, incense, camphor, flowers, whisks; people touch the flame and raise the palm to the brow, receive conch-water with petals; their own lamps are lit from the temple flame and set under the tulasi (p. 142–143). These are the author's 1990s observations; in the 17th c., per the hagiographies, Srinivasa introduced arati and kirtan at temples (p. 14, 56)."
+   }
+  },
+  "hagiography": [
+   "БР 7 (Шриниваса в Вишнупуре: чтение «Бхагаватам» при дворе)",
+   "ПВ 13 (Шриниваса в Вишнупуре)"
+  ],
+  "sources": [
+   "Pika Ghosh, Temple to Love (2005), p. 14, 55, 141–143, 155"
+  ],
+  "lilas": [],
+  "see": [
+   "mc-arati",
+   "mc-house-kirtan",
+   "mc-mridanga-kartal",
+   "mc-gh-temple-courtyard",
+   "mc-gh-kirtan-terracotta"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "сцена: пуджари с 5-фитильным светильником в нише, во дворе 30–60 человек, в натмандире 2 ряда музыкантов (кхол, кимвалы); масляные плошки под туласи",
+   "where": [],
+   "notes": "⚠ поздний (XVII–XX вв.) порядок песен; фисгармонию в эпоху не ставить"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "ghosh.yaml"
+  }
+ },
+ {
+  "id": "mc-gh-kirtan-terracotta",
+  "aliases": [],
+  "kind": "item",
+  "title": {
+   "ru": "Киртан на терракоте: танцоры и барабанщики",
+   "en": "Kirtan in terracotta: dancers and drummers"
+  },
+  "text": {
+   "ru": "На бишнупурских храмах киртан застыл в обожжённой глине. Двое танцуют, вскинув обе руки над головой и соединив ладони, концы поясов и складки дхоти летят в стороны, колени согнуты в прыжке, на щиколотках — браслеты. Рядом двое других пляшут с кхолами: длинный барабан висит поперёк живота, одна ладонь бьёт в широкий конец, другая — в узкий. Грудь у всех открыта, на плечах — гирлянды. Глядя на них, легко представить, как за сто лет до этого плясали спутники Махапрабху на улицах Навадвипы.",
+   "en": "On Bishnupur's temples kirtan is frozen in fired clay. Two figures dance with both arms flung over their heads and palms joined, sash ends and dhoti folds flying out, knees bent mid-leap, anklets at their feet. Beside them two others dance with khols: the long drum hangs across the belly, one palm striking the broad head, the other the narrow one. All are bare-chested, garlands on their shoulders. Looking at them it is easy to imagine how, a century earlier, Mahaprabhu's companions danced in the streets of Navadvipa."
+  },
+  "rubric": "music",
+  "rubric_title": {
+   "ru": "Музыка и киртан",
+   "en": "Music and kirtan"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Ghosh (2005): в верхнем павильоне Шьяма-рая (1643) по граням пилястр и стенам во всю высоту идут полосы терракотовых танцовщиц и барабанщиков (с. 41; рис. 1.2). На южном фасаде Мадана-моханы (1694) — панели «киртан» и «барабанщики» (рис. 4.14, 4.15), на столбах южного входа — танцоры и барабанщики по ширине столба (с. 145). Танцующие преданные и Кришна всегда с открытой грудью, в несшитой нижней одежде, собранной на поясе, с ниспадающим концом (с. 89). Описание поз — по фотографиям книги. Это XVII в., не эпоха Махапрабху; но это самые ранние сохранившиеся изображения бенгальского киртана в храме.",
+    "en": "Ghosh (2005): in the upper pavilion of Shyama Raya (1643) bands of terracotta dancers and drummers run the full height of the pilasters and walls (p. 41; fig. 1.2). On the south façade of Madana Mohana (1694) are 'kirtan' and 'drummers' panels (figs. 4.14, 4.15), and on the pillars of the south entrance dancers and drummers sized to the pillar (p. 145). Dancing devotees and Krishna are always bare-chested, in an unstitched lower cloth gathered at the waist with a falling end (p. 89). Poses are described from the book's photographs. This is the 17th c., not Mahaprabhu's time, but they are the earliest surviving images of Bengali kirtan on a temple."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Pika Ghosh, Temple to Love (2005), p. 41, 89, 145; fig. 1.2, 4.14, 4.15"
+  ],
+  "lilas": [],
+  "see": [
+   "mc-shadbhuja-terracotta",
+   "mc-mridanga-kartal",
+   "mc-gh-evening-kirtan",
+   "mc-temple-terracotta"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "барельеф-панель ≈ 30×20 см (одна плитка), 2 фигуры; кхол ≈ 60–70 см, носится на ремне поперёк живота",
+   "where": [],
+   "notes": "как образец поз для анимации киртана Навадвипы — с пометкой XVII в."
+  },
+  "internal": {
+   "visual_refs": [
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 4.14, p. 170 / PDF 189",
+     "shows": "Мадана-мохана, южный фасад: два танцора, руки сомкнуты над головой, развевающиеся пояса и юбка-дхоти колоколом, браслеты на ногах, гирлянды",
+     "use": "поза танца киртана, анимация прыжка"
+    },
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 4.15, p. 171 / PDF 190",
+     "shows": "два барабанщика в танце с кхолом поперёк живота; ниже — две фигуры по сторонам пурна-гхаты; полоса розеток",
+     "use": "как держат кхол, его пропорции (≈ длина торса)"
+    },
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 1.2, p. 57 / PDF 76",
+     "shows": "фриз верхнего павильона Шьяма-рая: танцующие и музыканты в лиственных завитках (стёрто)",
+     "use": "фриз-хоровод"
+    }
+   ],
+   "todo": null,
+   "file": "ghosh.yaml"
+  }
+ },
+ {
+  "id": "mc-gh-rasa-mandala",
+  "aliases": [],
+  "kind": "item",
+  "title": {
+   "ru": "Раса-мандала: хоровод гопи на стене храма",
+   "en": "The rasa-mandala: the gopis' circle on a temple wall"
+  },
+  "text": {
+   "ru": "У главного входа самого старого храма Бишнупура висят два огромных глиняных «круга». В середине каждого стоит Кришна с флейтой, рядом с Ним — Радха, а вокруг, двумя кольцами, кружатся гопи: руки вытянуты, колени согнуты, волосы и концы поясов летят. В углах сидят барабанщики и флейтисты, а по краю из лиан выглядывают олени и павлины — это берег Ямуны в осеннюю ночь. Днём, пока не начался вечерний киртан, люди смотрели на эти круги и вспоминали раса-лилу — ту самую, которую однажды во сне увидел Махапрабху.",
+   "en": "At the main entrance of Bishnupur's oldest temple hang two huge clay 'wheels'. In the middle of each stands Krishna with His flute, Radha beside Him, and around Them in two rings whirl the gopis: arms outstretched, knees bent, hair and sash ends flying. Drummers and flautists sit in the corners, and from creepers at the edge peep deer and peacocks — this is the Yamuna's bank on an autumn night. By day, before the evening kirtan began, people looked at these wheels and remembered the rasa-lila — the very one Mahaprabhu once saw in a dream."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Ghosh (2005, с. 41, 138, 148–152): Шьяма-рай (1643) — по обе стороны южного входа две большие квадратные панели с раса-мандалой, между ними над аркой — посвятительная надпись; в центре Кришна с флейтой и две гопи (слева Радха, в позе Её металлического Божества), вокруг два кольца танцовщиц (внутреннее — 8), в углах — барабанщики и флейтисты, по краю лианы, олени, павлины (рис. 4.28). Раса-мандалы также внутри святилища (северная и западная стены, рис. 4.10–4.11) и малые — фризом на восточном фасаде; на Мадана-мохане они заменяют лотосы в рамке двери (с. 147). Это самые ранние раса-мандалы на архитектуре Бенгалии (с. 152). Радху в центре автор связывает со сном Махапрабху о раса-лиле — ЧЧ Антья 14.17.",
+    "en": "Ghosh (2005, p. 41, 138, 148–152): at Shyama Raya (1643) two large square rasa-mandala panels flank the south entrance, with the dedication inscription between them over the arch; at the centre Krishna with the flute and two gopis (Radha on the left, in the pose of Her metal Deity), around them two rings of dancers (the inner one of 8), drummers and flautists in the corners, creepers, deer and peacocks at the edge (fig. 4.28). Rasa-mandalas also fill the sanctum walls (north and west, figs. 4.10–4.11) and run as a small frieze on the east façade; on Madana Mohana they replace the lotuses in the door frame (p. 147). These are the earliest rasa-mandalas on Bengal architecture (p. 152). The author links Radha at the centre to Mahaprabhu's dream of the rasa-lila — CC Antya 14.17."
+   }
+  },
+  "hagiography": [
+   "ЧЧ Антья 14.17 (сон Махапрабху о танце раса)",
+   "ЧЧ Антья 18.117"
+  ],
+  "sources": [
+   "Pika Ghosh, Temple to Love (2005), p. 41, 138, 147–153; fig. 4.10, 4.11, 4.28"
+  ],
+  "lilas": [
+   "cc-4132",
+   "cc-4157"
+  ],
+  "see": [
+   "mc-temple-terracotta",
+   "mc-gh-kirtan-terracotta",
+   "mc-gh-dedication-inscription"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "квадратная терракотовая панель ≈ 1,5×1,5 м; центр Ø ≈ 30 см (Кришна + 2 гопи), внутреннее кольцо 8 фигур, внешнее ≈ 16–20; рамка из розеток",
+   "where": [],
+   "notes": "⚠ 1643 г."
+  },
+  "internal": {
+   "visual_refs": [
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 4.28, p. 183 / PDF 202",
+     "shows": "раса-мандала Шьяма-рая: квадратная рамка из розеток, внутри круг — центр с тремя фигурами, два кольца танцовщиц, межкольцевые бордюры, в углах — музыканты",
+     "use": "композиция барельефа; ≈ 1,5×1,5 м по пропорции к фасаду"
+    },
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 4.10–4.11, p. 166–167 / PDF 185–186",
+     "shows": "стены святилища Шьяма-рая с раса-мандалами",
+     "use": "интерьер святилища"
+    }
+   ],
+   "todo": null,
+   "file": "ghosh.yaml"
+  }
+ },
+ {
+  "id": "mc-gh-dedication-inscription",
+  "aliases": [],
+  "kind": "item",
+  "title": {
+   "ru": "«Для радости Радхи и Кришны»: надпись над входом храма",
+   "en": "'For the delight of Radha and Krishna': the inscription over a temple door"
+  },
+  "text": {
+   "ru": "Над главным входом бишнупурского храма вмурована табличка, и в ней сказано, для чего он построен: «для радости Шри Радхики и Кришны». Дальше — имя дарителя, царя Рагхунатхи Сингха, сына Вира Хамбира, и год по счёту царства Малла — 949-й, то есть 1643-й. Раньше в Бенгалии на храмах прославляли щедрость царя; здесь царь называет себя лишь тем, кто подарил дом Радхе и Кришне. По бокам надписи вылеплены Кришна с флейтой и преданный, преклонивший колени у Его стоп.",
+   "en": "Set over the main door of a Bishnupur temple is a tablet that says what it was built for: 'for the delight of Sri Radhika and Krishna'. Then comes the donor's name, King Raghunatha Simha, son of Vira Hambira, and the year by the Malla reckoning — 949, that is, 1643. Earlier Bengal temples praised a king's generosity; here the king calls himself only the one who gave a house to Radha and Krishna. On either side of the text are moulded Krishna with His flute and a devotee kneeling at His feet."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Ghosh (2005, с. 1–3, 9–10): над южным входом Шьяма-рая — каменная/терракотовая табличка: храм дан «для радости Шри Радхики и Кришны» махараджей Рагхунатхой Сингхом, сыном Вира Хамбира, в 949 г. эры Малла (= 1643 г.); храм назван «нава-ратна ратнам» — у Гхош «новый храм с башенками» (тип), а не «девятибашенный». Формула «для радости Радхи и Кришны» (слова *мудита*, *раса*) повторялась в надписях Бишнупура более ста лет; прежние надписи славили царя-дарителя. По бокам надписи — Кришна с флейтой и коленопреклонённый преданный, и Радха-Кришна вместе (рис. 0.18). Эра Малла: 949 + 694 = 1643 (по пересчёту автора). XVII в.",
+    "en": "Ghosh (2005, p. 1–3, 9–10): over the south door of Shyama Raya is a tablet: the temple was given 'for the delight of Sri Radhika and Krishna' by Maharaja Raghunatha Simha, son of Vira Hambira, in Malla year 949 (= 1643); it calls the temple 'nava-ratna ratnam' — read by Ghosh as 'a new turreted temple' (a type), not 'nine-turreted'. The formula 'for the delight of Radha and Krishna' (words *mudita*, *rasa*) recurs in Bishnupur inscriptions for over a century; earlier inscriptions praised the royal donor. Flanking the text are Krishna with the flute and a kneeling devotee, and Radha-Krishna together (fig. 0.18). Malla era: 949 + 694 = 1643 (author's conversion). 17th c."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Pika Ghosh, Temple to Love (2005), p. 1–3, 9–10; fig. 0.18"
+  ],
+  "lilas": [],
+  "see": [
+   "mc-gh-rasa-mandala",
+   "mc-gh-malla-kings"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "табличка ≈ 90×35 см над центральной аркой южного фасада, бенгальское письмо в 6–8 строк",
+   "where": [],
+   "notes": "⚠ 1643 г."
+  },
+  "internal": {
+   "visual_refs": [
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 0.18, p. 38 / PDF 57",
+     "shows": "прямоугольная табличка с бенгальским письмом (≈ 8 строк) в рамке над аркой, по бокам квадратные панели",
+     "use": "табличка-надпись над входом"
+    }
+   ],
+   "todo": null,
+   "file": "ghosh.yaml"
+  }
+ },
+ {
+  "id": "mc-gh-small-portable-deities",
+  "aliases": [],
+  "kind": "item",
+  "title": {
+   "ru": "Малые Божества Бенгалии, которых носят на руках",
+   "en": "The small Deities of Bengal, carried in the arms"
+  },
+  "text": {
+   "ru": "Божества Радхи и Кришны в бенгальских храмах невелики — ростом с локоть, их отливают из сплава восьми металлов или высекают из тёмного камня. Пуджари берёт Господа на руки, как ребёнка, и несёт куда нужно: утром — к алтарю, днём — к трапезе, вечером — на кровать, на праздник — наверх или к краю платформы, к людям. Бишнупурцы рассказывают, что Мадана-мохана сам явился во сне царю Виру Хамбиру и попросил забрать Его от бедного брахмана, который не мог служить Ему как подобает, — и царь увёз Господа, укутав в собственную шаль. Так и в домах Навадвипы Божество жило рядом с семьёй, а не стояло недвижно в далёком храме.",
+   "en": "Radha-Krishna Deities in Bengal temples are small — about a forearm tall, cast in an eight-metal alloy or carved from dark stone. The priest takes the Lord in his arms like a child and carries Him where needed: in the morning to the altar, by day to His meal, in the evening to bed, on festivals upstairs or to the edge of the plinth, among the people. Bishnupur folk say that Madana Mohana Himself appeared to King Vira Hambira in a dream and asked to be taken from a poor brahmana who could not serve Him properly — and the king carried the Lord away wrapped in his own shawl. So too in the homes of Navadvipa the Deity lived beside the family, not motionless in a distant temple."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Ghosh (2005, с. 44–46): Божества Радхи и Кришны в Бенгалии обычно 14–20 дюймов (35–50 см), из цельного тёмно-серого филлита или из *аштадхату* (сплава восьми металлов); не закреплены — пуджари поднимает Их и несёт наверх или к краю платформы; Шалаграма не переносят; отдельных праздничных Божеств, как на юге Индии, нет. Предание: Мадана-мохана явился во сне Виру Хамбиру, и царь, найдя Его у бедного брахмана в Бирбхуме, укутал в свою шаль и тайно увёз (с. 44; устные рассказы). Радха-рамана, Божество рода Шринивасы, переходит из дома в дом потомков (с. 44). Мадана- мохана в Калькутте (XVIII в.): Его каждый день переносят из приёмной в «столовую» и «спальню» (с. 45; рис. 1.9). Наблюдения 1990-х и предания XVII–XVIII вв.",
+    "en": "Ghosh (2005, p. 44–46): Radha-Krishna Deities in Bengal are usually 14–20 inches (35–50 cm), of solid dark grey phyllite or *ashtadhatu* (an eight-metal alloy); They are not fixed — the priest lifts Them and carries Them upstairs or to the edge of the plinth; the Shalagrama is not moved; there are no separate festival Deities as in the south. Tradition: Madana Mohana appeared to Vira Hambira in a dream, and the king, finding Him with a poor brahmana in Birbhum, wrapped Him in his own shawl and carried Him off secretly (p. 44; oral accounts). Radha-ramana, the family Deity of Srinivasa, moves from house to house among the descendants (p. 44). Madana Mohana in Calcutta (18th c.): daily carried from reception room to 'dining room' and 'bedroom' (p. 45; fig. 1.9). Observations of the 1990s and 17th–18th-c. traditions."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Pika Ghosh, Temple to Love (2005), p. 44–46, 139, 195; fig. 1.7, 1.8, 1.9"
+  ],
+  "lilas": [],
+  "see": [
+   "mc-gh-deity-festival-dress",
+   "mc-gh-double-storied-temple"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "Божество Кришны ≈ 40–45 см, трибханга, флейта; Радха ≈ 35 см; металл (тёмная бронза) или тёмно-серый камень; переносится одним человеком",
+   "where": [
+    "mishra-house/thakur-ghar"
+   ],
+   "notes": "размер — ориентир и для домашних Божеств эпохи"
+  },
+  "internal": {
+   "visual_refs": [
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 1.7, p. 62 / PDF 81",
+     "shows": "Ратха у Мадана-гопалы: пуджари в белых дхоти с чадарами выносят на руках малые Божества в гирляндах из южного крыльца с зубчатыми арками; толпа внизу",
+     "use": "как несут Божество: на сгибе руки, у груди"
+    },
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 1.9, p. 63 / PDF 82",
+     "shows": "пуджари в Калькутте несёт Мадана-мохану на руках в покои",
+     "use": "масштаб Божества к человеку"
+    },
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "p. 195 (текст)",
+     "shows": "облик Мадана-моханы: металл, серебряная флейта, изгиб тела, вес на одном бедре, правая нога перед левой, голова склонена",
+     "use": "поза трибханга для модели Божества"
+    }
+   ],
+   "todo": null,
+   "file": "ghosh.yaml"
+  }
+ },
+ {
+  "id": "mc-gh-deity-festival-dress",
+  "aliases": [],
+  "kind": "item",
+  "title": {
+   "ru": "Праздничный наряд Божеств: жёлтое Кришне, красное Радхе",
+   "en": "The Deities' festival dress: yellow for Krishna, red for Radha"
+  },
+  "text": {
+   "ru": "К празднику пуджари наряжает Радху и Кришну, как царскую чету в день торжества. Кришне — жёлтый шёлк, цвета молнии, Радхе — красный или синий, всё в золотом шитье; лучшая парча — из Варанаси. А вот синего Кришне не дают никогда: Он и Сам цвета шеи павлина. Достают драгоценные короны, ожерелья, серьги, вешают свежие гирлянды по сезону; кто-то приносит самоцвет в благодарность за исполненную молитву. Вечером праздничные одежды снимают, и Господь ложится на кровать под москитным пологом, на подушки и простыни, — до утреннего пробуждения.",
+   "en": "For a festival the priest adorns Radha and Krishna like a royal couple on a day of state. Krishna gets yellow silk, the colour of lightning, Radha red or blue, all with gold embroidery; the best brocade comes from Varanasi. But blue is never given to Krishna: He is Himself the colour of a peacock's throat. Out come jewelled crowns, necklaces and earrings, fresh seasonal garlands are hung; someone brings a gem in thanks for an answered prayer. In the evening the festive clothes come off, and the Lord lies down on a bed under a mosquito net, on pillows and sheets, until He is woken at dawn."
+  },
+  "rubric": "dress",
+  "rubric_title": {
+   "ru": "Одежда и облик",
+   "en": "Dress"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Ghosh (2005, с. 46–47, 52; прим. 10–15 к гл. 1 — со слов пуджари Мадана-моханы, 1996): на праздники Божества Бишнупура одевают в шёлк и парчу с золотым шитьём, часто из Варанаси; Кришне — жёлтое, Радхе — красное, нередко синее; синий — единственный цвет, запрещённый для Кришны (Сам Он — цвета шеи павлина); украшения достают из банковских хранилищ, преданные дарят самоцветы по исполненным обетам; гирлянды сезонных цветов. В святилище у Божеств — кровать, москитный полог, подушки, простыни; Их укладывают и будят. Жёлтое одеяние Кришны известно уже по «Гита-говинде» (прим. 11). Современная практика; для XVI в. ср. ХБВ об одеждах Божества.",
+    "en": "Ghosh (2005, p. 46–47, 52; notes 10–15 to ch. 1, from the Madana Mohana priest, 1996): for festivals Bishnupur's Deities are dressed in silk and gold-embroidered brocade, often from Varanasi; yellow for Krishna, red for Radha, often blue; blue is the one colour forbidden for Krishna (He Himself is the hue of a peacock's throat); jewels come out of bank vaults, devotees give gems for fulfilled vows; garlands of seasonal flowers. In the sanctum the Deities have a bed, mosquito net, pillows and sheets; They are put to bed and woken. Krishna's yellow cloth is known already from the Gita-govinda (n. 11). Present practice; for the 16th c. compare the HBV on the Deity's garments."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Pika Ghosh, Temple to Love (2005), p. 46–47, 52, 139; notes to ch. 1, n. 10–15; fig. 1.8"
+  ],
+  "lilas": [],
+  "see": [
+   "mc-hbv-deity-garments",
+   "mc-gh-small-portable-deities",
+   "mc-hl-krishna-bedroom"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "Кришна: жёлтый шёлк, золотая кайма, корона с павлиньим пером; Радха: красная/синяя парча; ложе Божеств: деревянная кровать ≈ 60×40 см с пологом",
+   "where": [
+    "mishra-house/thakur-ghar"
+   ],
+   "notes": "цвета — по современной практике Бишнупура; синий для Кришны не использовать"
+  },
+  "internal": {
+   "visual_refs": [
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 1.8, p. 63 / PDF 82",
+     "shows": "Мадана-мохана и Радха на празднике прихода Шринивасы: высокие короны, пёстрая цветастая парча покрывает Их и подножие, Их вынесли к краю платформы перед аркадой с терракотой; рядом пуджари в белом дхоти, медные блюдо и чаша",
+     "use": "наряд Божеств, корона, драпировка ткани"
+    }
+   ],
+   "todo": null,
+   "file": "ghosh.yaml"
+  }
+ },
+ {
+  "id": "mc-gh-vishnupur-festivals",
+  "aliases": [],
+  "kind": "item",
+  "title": {
+   "ru": "Праздники Бишнупура: Ратха, Джхулан, Дол, Раса",
+   "en": "The festivals of Bishnupur: Ratha, Jhulana, Dola, Rasa"
+  },
+  "text": {
+   "ru": "Год в Бишнупуре отмечен праздниками Радхи и Кришны. На Ратха-ятру по знаку главного храма Божества всех кварталов выезжают из ворот на колесницах-храмах с башенками, обвитых цветами, — к окраине и назад; два квартала спорят, чья колесница красивее. Рассказывают, что Мадана-мохана однажды остановил колёса и ждал старушку, которая брела на праздник пешком из далёкой деревни. В месяц шраван, на Джхулан, Божества тихо качаются на качелях, подвешенных на верёвках, обвитых цветами, а снизу им бросают цветы. Весной, на Дол, Господа, а потом друг друга осыпают красным порошком. Так в XVII в. Бишнупур праздновал то, что Махапрабху видел в Пури.",
+   "en": "Bishnupur's year is marked by festivals of Radha and Krishna. At Ratha-yatra, at the signal of the chief temple, the Deities of every quarter ride out through their gates on temple-shaped, turreted chariots wound with flowers — to the edge of town and back; two quarters argue whose chariot is finer. They say Madana Mohana once stopped the wheels and waited for an old woman trudging to the festival on foot from a distant village. In the month of Shravana, at Jhulana, the Deities rock gently on a swing hung on flower-wound ropes while flowers are thrown up to Them. In spring, at Dola, the Lord and then everyone else are showered with red powder. So 17th-century Bishnupur celebrated what Mahaprabhu had seen in Puri."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Ghosh (2005): в Гокулнагаре Божества поднимали в верхний павильон на Ратха-ятру, Дол, Джхулан и Раса-лилу (с. 43, по памяти жителей). В Бишнупуре на Ратху Мадана-мохану с Радхикой поднимали наверх — знак начала; затем Божества других храмов выезжали на украшенных цветами колесницах к окраине и обратно; ныне Мадана-мохану выносят к краю платформы, а Лалджи и Мадана-гопала едут в верхнем павильоне колесницы, сделанной как храм (с. 47–48; рис. 0.16, 1.7). Кварталы Лалджи (Кришнагандж) и Мадана-гопалы (Мадхавгандж) соперничают, чья Ратха пышнее (с. 20). На Джхулан (Кантанагар) Божества качаются на металлических качелях на кокосовых верёвках, обвитых цветами (с. 47). Каменная ратха Рагхунатха Сингха (1627–56) и предание о старушке (с. 193–194). Шриниваса в Кхетури показал Дол: Божества, а затем людей осыпали красным порошком (с. 14). Огромная кирпичная раса-манча XVII в. (прим. 4 к гл. 1). Устные сведения и наблюдения 1990-х.",
+    "en": "Ghosh (2005): at Gokulnagar the Deities were taken up to the upper pavilion for Ratha-yatra, Dola, Jhulana and Rasa-lila (p. 43, from residents' memory). In Bishnupur at Ratha, Madana Mohana and Radhika were taken upstairs as the signal to begin; then the Deities of other temples rode out on flower-decked chariots to the edge of town and back; today Madana Mohana is brought to the edge of the plinth, while Lalji and Madana Gopala ride in the upper pavilion of a chariot shaped like a temple (p. 47–48; figs. 0.16, 1.7). The quarters of Lalji (Krishnaganj) and Madana Gopala (Madhavganj) vie for the grander Ratha (p. 20). At Jhulana (Kantanagar) the Deities swing on a metal swing hung on flower-wound coir ropes (p. 47). The stone ratha of Raghunatha Simha (1627–56) and the tale of the old woman (p. 193–194). Srinivasa showed Dola at Kheturi: the Deities, then the people, smeared with red powder (p. 14). A huge brick rasa-mancha of the 17th c. (n. 4 to ch. 1). Oral accounts and 1990s observations."
+   }
+  },
+  "hagiography": [
+   "ЧЧ Мадхья 13 (Ратха-ятра в Пури)",
+   "ЧЧ Мадхья 14"
+  ],
+  "sources": [
+   "Pika Ghosh, Temple to Love (2005), p. 14, 20, 43, 47–50, 193–194; note 4 to ch. 1; fig. 0.16, 1.7, 5.2"
+  ],
+  "lilas": [],
+  "see": [
+   "mc-rathayatra-chariots",
+   "mc-hbv-dola-swing",
+   "mc-rasa-dol-mancha",
+   "mc-gh-double-storied-temple"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "колесница-ратна ≈ 3×3 м в основании, высота ≈ 6–7 м, 2 яруса, 5 башенок, деревянные колёса; Божества в верхнем павильоне",
+   "where": [],
+   "notes": "⚠ бишнупурский обычай XVII–XX вв.; для Пури 1510–1530-х — mc-rathayatra-chariots"
+  },
+  "internal": {
+   "visual_refs": [
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 0.16, p. 37 / PDF 56",
+     "shows": "колесница Мадана-гопалы: многоярусная ратха-храм с центральной и угловыми башенками, ажурные решётчатые стенки нижнего яруса; вокруг женщины в сари (в т. ч. белом вдовьем), дерево",
+     "use": "колесница-ратна для праздника; толпа"
+    },
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 5.2, p. 200 / PDF 219",
+     "shows": "каменная (латеритовая) ратха Бишнупура (Рагхунатх Сингх, 1627–56)",
+     "use": "каменная колесница-павильон"
+    }
+   ],
+   "todo": null,
+   "file": "ghosh.yaml"
+  }
+ },
+ {
+  "id": "mc-gh-malla-kings",
+  "aliases": [],
+  "kind": "item",
+  "title": {
+   "ru": "Цари Малла и Вир Хамбир — царь-ученик Шринивасы",
+   "en": "The Malla kings and Vira Hambira, the king who became Srinivasa's disciple"
+  },
+  "text": {
+   "ru": "В лесах юго-запада Бенгалии правили цари Малла из Вишнупура. Их подданные — охотники и воины лесных племён; царь каждый год поднимал знамя в память своего воцарения, а весной выезжал на большую охоту и раздавал вождям жёлтые тюрбаны. Однажды разбойники царя Вира Хамбира отбили у путников тяжёлую повозку, думая, что в сундуках золото, а там оказались рукописи Госвами из Вриндавана. Хозяин книг, Шриниваса Ачарья, пришёл ко двору, стал читать «Бхагаватам» — и царь, заливаясь слезами, упал к его стопам. Так, через три поколения после Махапрабху, Вир Хамбир стал Харичараной Дасом, а его столица — городом храмов Кришны.",
+   "en": "In the forests of south-western Bengal ruled the Malla kings of Vishnupur. Their subjects were hunters and warriors of forest tribes; each year the king raised a banner in memory of his crowning, and in spring rode out to a great hunt and gave the chiefs yellow turbans. Once King Vira Hambira's bandits seized a heavy cart from travellers, thinking its chests held gold, but they held the manuscripts of the Gosvamis from Vrindavana. The owner of the books, Srinivasa Acharya, came to court and began to recite the Bhagavata — and the king, in floods of tears, fell at his feet. So, three generations after Mahaprabhu, Vira Hambira became Haricharana Dasa, and his capital a city of Krishna's temples."
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "hagiography",
+   "label": {
+    "ru": "по житиям",
+    "en": "from the hagiographies"
+   },
+   "note": {
+    "ru": "Жития XVII–XVIII вв.: люди Вира Хамбира ограбили повозку с книгами Госвами у Гопалпура (ПВ 13.76–91; БР 7.23–28); Шриниваса читал «Бхагаватам» при дворе, царь пал к его стопам (БР 7.153–155), получил имя Харичарана Дас (ПВ 13.336); «Без Прабху Вишнупур станет диким лесом» (БР 7.476). Ghosh (2005): годы Вира Хамбира — ок. 1590-х — 1610-х, единственный современник, назвавший его, — «Акбар-наме» (1590: спас Джагат Сингха) (с. 13, 91–92, прим. 19); при Джахангире покорился войску шейха Камала (с. 91–92). Обряды Малла: *Индпараб* — подъём знамени в память коронации, весенняя охота *Экхан* с раздачей жёлтых тюрбанов (с. 18). Предание об Ади Малле (с. 18). Через 2–3 поколения после Махапрабху.",
+    "en": "Hagiographies of the 17th–18th c.: Vira Hambira's men robbed the cart of the Gosvamis' books near Gopalpur (PV 13.76–91; BR 7.23–28); Srinivasa recited the Bhagavata at court, the king fell at his feet (BR 7.153–155) and was named Haricharana Dasa (PV 13.336); 'Without Prabhu, Vishnupur will become a wild forest' (BR 7.476). Ghosh (2005): Vira Hambira reigned c. 1590s–1610s; the only contemporary to name him is the Akbarnama (1590: he rescued Jagat Singh) (p. 13, 91–92, n. 19); under Jahangir he submitted to Shaykh Kamal's force (p. 91–92). Malla rites: *Indparab*, raising a banner in memory of the coronation, and the spring hunt *Ekhan* with yellow turbans given out (p. 18). The legend of Adi Malla (p. 18). Two or three generations after Mahaprabhu."
+   }
+  },
+  "hagiography": [
+   "БР 7.23–28, 153–155, 476",
+   "ПВ 13.76–91, 336",
+   "ПВ 25.367"
+  ],
+  "sources": [
+   "Pika Ghosh, Temple to Love (2005), p. 13–14, 18, 91–92, 186; notes 19–20 to Introduction"
+  ],
+  "lilas": [],
+  "see": [
+   "mc-gh-dedication-inscription",
+   "mc-gh-gupta-vrindavan",
+   "mc-turban"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "двор Малла: царь на возвышении, жёлтые тюрбаны вождей, знамя на шесте; повозка с сундуками книг на волах",
+   "where": [],
+   "notes": "⚠ кон. XVI в., за рамками 1486–1534; как «будущее» в кодексе"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "ghosh.yaml"
+  }
+ },
+ {
+  "id": "mc-gh-gupta-vrindavan",
+  "aliases": [],
+  "kind": "item",
+  "title": {
+   "ru": "Гупта-Вриндаван: пруды, рощи и деревни Бишнупура",
+   "en": "Gupta-Vrindavana: the ponds, groves and villages of Bishnupur"
+  },
+  "text": {
+   "ru": "Бишнупур называют Гупта-Вриндаваном — «сокровенным Вриндаваном». Деревни вокруг столицы получили имена Гокулнагар и Ядавнагар, а у окраин цари вырыли большие пруды и назвали их Ямуна-бандх, Калинди-бандх, Шьям-бандх и Кришна-бандх — в них купались, черпали воду для служения, а на праздники устраивали водные игры Господа. Царь Вир Хамбир сам привозил из Вриндавана саженцы деревьев и цветов и сажал их в царских садах, а с ними — новые песни для киртана. Через город шли старые дороги из Ориссы и с моря на Вриндаван, и паломники несли по ним вести и книги. К 1765 г. англичанин насчитал здесь триста шестьдесят храмов.",
+   "en": "Bishnupur is called Gupta-Vrindavana, 'the hidden Vrindavana'. Villages round the capital were named Gokulnagar and Yadavnagar, and at the edges of town the kings dug great ponds and called them Yamuna-bandh, Kalindi-bandh, Shyam- bandh and Krishna-bandh — people bathed there, drew water for worship, and at festivals staged the Lord's water games. King Vira Hambira himself brought saplings of trees and flowers from Vrindavana and planted them in the royal gardens, and with them new songs for kirtan. Old roads from Orissa and from the sea to Vrindavana passed through the town, and pilgrims carried news and books along them. By 1765 an Englishman counted three hundred and sixty temples here."
+  },
+  "rubric": "travel",
+  "rubric_title": {
+   "ru": "Путь и края",
+   "en": "Roads and lands"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Ghosh (2005, эпилог): «Мадана-мохана-вандана» (XVIII в., рукопись Вишнупур Сахитья Паришад) — первый текст со словами «Гупта-Вриндаван» (с. 194). Деревни вокруг названы Гокулнагар, Ядавнагар, Васудевпур (с. 191). Цари вырыли у окраин пруды-*бандх* — Ямуна-, Лал-, Калинди-, Шьям-, Кришна-бандх — для служения, праздничных водных игр, обороны и питья (с. 192, прим. 27); разбивали сады с деревьями и цветами из Вриндавана; Вир Хамбир сам привозил и сажал деревья и привёз киртаны, сложенные во Вриндаване (с. 193, 198; по Mallik 1921). Через Бишнупур шли дороги Тамралипта–Вриндаван и Орисса–Мунгер; по «Према-виласе» (через Saha) — и путь Пури–Вриндаван (с. 197–198; ⚠ в ЧЧ не подтверждено). Предание о пушке Дал-мадал (1740-е) (с. 194). Холвелл (1765) — 360 храмов в округе (с. 190).",
+    "en": "Ghosh (2005, epilogue): the Madana-mohana-vandana (18th c., MS in the Vishnupur Sahitya Parishad) is the first text to say 'Gupta-Vrindavana' (p. 194). Surrounding villages were named Gokulnagar, Yadavnagar, Vasudevpur (p. 191). The kings dug *bandh* ponds near the edges of town — Yamuna-, Lal-, Kalindi-, Shyam-, Krishna-bandh — for worship, festival water-play, defence and drinking (p. 192, n. 27); laid out gardens with trees and flowers from Vrindavana; Vira Hambira himself brought and planted trees and brought kirtans composed in Vrindavana (p. 193, 198; after Mallik 1921). Through Bishnupur ran the Tamralipta–Vrindavana and Orissa–Monghyr roads, and per the Prema-vilasa (via Saha) the Puri–Vrindavana route (p. 197–198; ⚠ not confirmed in the CC). The legend of the cannon Dal-madal (1740s) (p. 194). Holwell (1765): 360 temples in the district (p. 190)."
+   }
+  },
+  "hagiography": [
+   "БР 7.476 («Без Прабху Вишнупур станет диким лесом»)"
+  ],
+  "sources": [
+   "Pika Ghosh, Temple to Love (2005), p. 49, 185–198; notes 27, 43–45 to Epilogue"
+  ],
+  "lilas": [],
+  "see": [
+   "mc-gh-malla-kings",
+   "mc-gh-vishnupur-festivals"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "карта: город в кольце прудов-бандх, глиняная стена, двойные каменные ворота форта, группы храмов; сады у прудов",
+   "where": [],
+   "notes": "⚠ XVII–XVIII вв."
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "ghosh.yaml"
+  }
+ },
+ {
   "id": "mc-bengal-rivers",
   "aliases": [],
   "kind": "item",
