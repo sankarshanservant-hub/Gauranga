@@ -1,0 +1,236 @@
+# Карточки по J. N. Das Gupta, Bengal in the Sixteenth Century A.D. (1914) — исполнитель dasgupta.
+# Выписки — research/dasgupta-facts.md; журнал — research/dasgupta-log.md.
+
+- id: mc-dice-and-pigeons
+  title: {ru: "Кости и голуби: забавы взрослых", en: "Dice and pigeons: grown-up pastimes"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Мукундарам, «Чанди-мангал» (ок. 1590), по пересказу Das Gupta (1914, с. 185–186): купец в Гауде забывает дом и
+      молодую жену за игрой в кости; играют в кости и муж с женой; голубиная игра — у каждого пара голубей, самца
+      отпускают, самку держат в руке, побеждает тот, чей голубь, взлетев высоко, сядет на руку хозяину к подруге; через
+      голубиную игру купец впервые видит будущую жену. Акбар называл голубиные забавы *ишкбази* — «игра любви»
+      («Айн-и Акбари», там же). В житиях: Калидаса, дядя Рагхунатхи, «если в шутку садился играть в кости», бросал их
+      со словами «Харе Кришна!» — ЧЧ Антья 16.7. Мукундарам — через полвека после Махапрабху; что голубиная игра была
+      в Навадвипе при Нимае, прямо не засвидетельствовано.
+    en: >-
+      Mukundaram, Chandi-mangala (c. 1590), as retold by Das Gupta (1914, p. 185–186): a merchant in Gauda forgets home
+      and his young wife over dice; husband and wife play dice together; the pigeon game — each player has a pair of
+      pigeons, the cock is released and the hen held in the hand, and the winner is the one whose pigeon, after soaring
+      high, comes down to its owner's hand to its mate; through the pigeon game a merchant first sees his future wife.
+      Akbar called pigeon-flying *ishqbazi*, 'love-play' (Ain-i Akbari, ibid.). In the hagiographies: Kalidasa, uncle of
+      Raghunatha, 'if he sat down to play dice in jest', threw them saying 'Hare Krishna!' — CC Antya 16.7. Mukundaram
+      wrote half a century after Mahaprabhu; that the pigeon game was played in Navadvipa in Nimai's time is not
+      directly attested.
+  text:
+    ru: >-
+      Бенгальцы любили кости (*паша*): играли купцы на ярмарках, играли и супруги дома, а заядлый игрок мог забыть за
+      доской и дом, и молодую жену. Вайшнав и тут находил служение: Калидаса, дядя Рагхунатхи, бросая кости даже в
+      шутку, приговаривал «Харе Кришна! Харе Кришна!». Другая забава — голуби. У каждого игрока пара птиц: голубя
+      отпускают в небо, а голубку держат на ладони. Чей голубь, покружив высоко, первым вернётся и сядет на руку к
+      своей подруге — тот и выиграл. Игру так и считали игрой любви: в поэме Мукундарама молодой купец через неё
+      впервые увидел свою будущую жену.
+    en: >-
+      Bengalis loved dice (*pasha*): merchants played at fairs, husband and wife played at home, and a hardened gambler
+      could forget home and young wife over the board. Even here a Vaishnava found service: Kalidasa, Raghunatha's uncle,
+      threw the dice even in jest saying 'Hare Krishna! Hare Krishna!'. Another pastime was pigeons. Each player had a
+      pair of birds: the cock was sent up into the sky and the hen held on the palm. Whose pigeon, after circling high,
+      came back first and settled on the hand beside its mate — he had won. It was thought of as a game of love: in
+      Mukundaram's poem a young merchant first sees his future wife through it.
+  hagiography: ["ЧЧ Антья 16.7"]
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 185–186"]
+  images: []
+  game: {model: "доска для паши на ткани, три продолговатых кости-кубика; пара голубей (самец сизый, самка белая), голубятня-корзина",
+         where: ["navadvipa/market", "mishra-house/courtyard"], notes: "мини-игра: отпустить голубя и поймать его возвращение"}
+  todo: "Вид бенгальской паши XVI в. (длинные кости, поле-крест) — по поздним образцам; есть ли кости/голуби в ЧБ."
+
+- id: mc-blacksmith
+  title: {ru: "Кузнец (камар)", en: "The blacksmith (kamar)"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Мукундарам, «Чанди-мангал» (ок. 1590), по пересказу Das Gupta (1914, с. 158): в восточном конце нового города
+      кузнец со своей кузней делает заступы, топоры, оружие и удила. В житиях кузнец как лицо не появляется; железные
+      орудия — топоры и лопаты для расчистки пути (ЧЧ Мадхья 4.49), топоры, ножи и трезубцы разбойников (ЧБ Антья
+      5.663). Плуг и железный инвентарь от кузнеца в деревенской системе обмена услуг — см. research/scholarship-facts.md.
+      Устройство кузни (горн, мехи, наковальня) — реконструкция по этнографии XIX в.
+    en: >-
+      Mukundaram, Chandi-mangala (c. 1590), as retold by Das Gupta (1914, p. 158): at the east end of a new town the
+      blacksmith with his smithy makes spades, axes, weapons and bridle-bits. In the hagiographies no blacksmith appears
+      in person; iron tools do — axes and spades to clear a path (CC Madhya 4.49), the robbers' axes, knives and tridents
+      (CB Antya 5.663). The plough and iron implements from the smith in the village exchange of services — see
+      research/scholarship-facts.md. The smithy itself (forge, bellows, anvil) is reconstructed from 19th-c. ethnography.
+  text:
+    ru: >-
+      Кузнец-камар жил не среди брахманов, а на рабочей окраине, рядом с маслобоями и гончарами. В его кузне рождалось
+      всё железо деревни: лемех для плуга, серп, заступ, топор, нож для кухни, гвозди, удила для коней знати — и оружие
+      для стражи. Крестьянин платил ему не столько монетой, сколько долей урожая. Когда спутники Господа шли через
+      заросли, им велели взять топоры и лопаты — их выковал такой же камар.
+    en: >-
+      The kamar did not live among the brahmins but on the working edge of town, next to the oil-pressers and potters.
+      All the iron of the village was born in his smithy: ploughshare, sickle, spade, axe, kitchen knife, nails, bits
+      for the nobles' horses — and weapons for the guards. A peasant paid him less in coin than in a share of the
+      harvest. When the Lord's companions had to pass through thickets they were told to take axes and spades — forged
+      by just such a kamar.
+  hagiography: ["ЧЧ Мадхья 4.49", "ЧБ Антья 5.663"]
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 158"]
+  images: []
+  game: {model: "кузня под соломенным навесом: горн в земле, кожаные мехи, каменная или железная наковальня, молот, клещи; ряд заступов и топоров",
+         where: ["navadvipa/market"]}
+  todo: "Размеры горна и мехов, плата кузнецу зерном — по этнографии XIX в. (Risley, Buchanan)."
+
+- id: mc-tailor-darji
+  title: {ru: "Портной (дарджи)", en: "The tailor (darji)"}
+  rubric: dress
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Портной-мусульманин шил одежду для Шриваса Тхакура, и Махапрабху открыл ему Свой облик; он воскликнул «Вижу!
+      Вижу!» и стал великим вайшнавом — ЧЧ Ади 17.231–232. Мукундарам (ок. 1590), по Das Gupta (1914, с. 159):
+      портные в новом городе шьют сдельно или нанимаются на жалованье. Шитьё было в основном мусульманским ремеслом —
+      см. mc-muslim-dress. Большая часть одежды индусов (дхоти, сари, уттарья) была нешитой, так что портной шил
+      прежде всего для мусульман, знати и на заказ (рубахи, кафтаны, подушки, пологи).
+    en: >-
+      A Muslim tailor sewed clothes for Shrivasa Thakura, and Mahaprabhu revealed His form to him; he cried 'I see! I
+      see!' and became a great Vaishnava — CC Adi 17.231–232. Mukundaram (c. 1590), after Das Gupta (1914, p. 159):
+      tailors in a new town sew by the piece or take service on a wage. Sewing was mostly a Muslim craft — see
+      mc-muslim-dress. Most Hindu dress (dhoti, sari, uttariya) was unstitched, so the tailor sewed chiefly for Muslims,
+      nobles and to order (shirts, coats, cushions, canopies).
+  text:
+    ru: >-
+      Индус Навадвипы носил нешитые ткани — дхоти, сари, накидку, — поэтому игла была ремеслом особым, и держали её чаще
+      всего мусульмане-дарджи. Портной брал работу сдельно или служил в богатом доме за жалованье: шил рубахи и
+      кафтаны, подушки, чехлы и пологи. Один такой портной шил одежду для Шриваса Тхакура. Господь взглянул на него с
+      особой милостью и показал ему Свой вечный облик — и портной, бросив иглу, плясал и кричал: «Вижу! Вижу!».
+      Так простой ремесленник-мусульманин стал одним из лучших вайшнавов.
+    en: >-
+      A Hindu of Navadvipa wore unstitched cloth — dhoti, sari, wrap — so the needle was a special trade, mostly in the
+      hands of Muslim darjis. A tailor worked by the piece or served a rich household for a wage, sewing shirts and
+      coats, cushions, covers and canopies. One such tailor sewed clothes for Shrivasa Thakura. The Lord looked on him
+      with special mercy and showed him His eternal form — and the tailor, dropping his needle, danced and cried: 'I
+      see! I see!'. So a simple Muslim craftsman became one of the best of Vaishnavas.
+  hagiography: ["ЧЧ Ади 17.231–232"]
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 159"]
+  images: []
+  game: {model: "портной, сидящий на циновке: игла, ножницы, моток нити, отрез белой ткани на коленях",
+         where: ["navadvipa/shrivasa-house"], notes: "NPC: портной Шриваса"}
+  todo: "Рассказ о портном в ЧБ (если есть) — сверить; инструменты портного XVI в."
+
+- id: mc-marriage-age
+  title: {ru: "В каком возрасте женили", en: "At what age people married"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Мукундарам, «Чанди-мангал» (ок. 1590), по пересказу Das Gupta (1914, с. 178): отца незамужней 12-летней дочери
+      порицают — счастлив и угоден богам тот, кто выдаст дочь на девятом году, а ещё лучше — на седьмом; герой второй
+      повести женат в 11 лет; холостяк в 25 лет — предмет жалости. Фитч (1585–86) о людях по верхней Ганге: дочерей
+      выдают «в 10 лет или раньше» (Das Gupta, с. 131); в Бурханпуре — свадьбы мальчиков 8–10 и девочек 5–6 лет,
+      живут вместе лишь с 10 лет (с. 128). Жития возраста невест Господа прямо не называют; первая свадьба Нимая
+      завершила Его «школьные игры» (ЧЧ Ади 15.4, 15.30; ЧБ Ади 10.52 сл.). Мукундарам и Фитч — через 50–60 лет после Махапрабху.
+    en: >-
+      Mukundaram, Chandi-mangala (c. 1590), as retold by Das Gupta (1914, p. 178): the father of an unmarried
+      twelve-year-old daughter is rebuked — lucky and favoured by the gods is he who marries his daughter in her ninth
+      year, and better still in her seventh; the hero of the second tale is married at 11; a bachelor of 25 is pitied.
+      Fitch (1585–86) of people on the upper Ganges: daughters are married 'at or before the age of 10' (Das Gupta,
+      p. 131); at Burhanpur boys of 8–10 and girls of 5–6 are wed and live together only from 10 (p. 128). The
+      hagiographies do not state the age of the Lord's brides; Nimai's first marriage closed His 'school pastimes' (CC
+      Adi 15.4, 15.30; CB Adi 10.52 ff.). Mukundaram and
+      Fitch are 50–60 years after Mahaprabhu.
+  text:
+    ru: >-
+      Дочь в Бенгалии старались выдать рано: счастливым и угодным богам считался отец, устроивший свадьбу дочери на
+      девятом году, а ещё лучше — на седьмом. Если девушке исполнилось двенадцать, а жениха всё нет, соседи корили
+      отца. Свадьба детей была скорее обручением: жена оставалась в родительском доме и переходила к мужу позже.
+      Мальчиков женили лет в одиннадцать–шестнадцать, а холостяк в двадцать пять казался всем горемыкой. Нимай же
+      женился юным учёным: свадьба с Лакшмиприей завершила Его школьные годы.
+    en: >-
+      In Bengal a daughter was married early: lucky and pleasing to the gods was the father who wed his daughter in her
+      ninth year, and better still in her seventh. If a girl turned twelve with no groom found, the neighbours reproached
+      her father. A child marriage was more a betrothal: the bride stayed in her parents' home and went to her husband
+      later. Boys were married at about eleven to sixteen, and a bachelor of twenty-five seemed to everyone a poor
+      wretch. Nimai married as a young scholar: the wedding with Lakshmipriya closed His school years.
+  hagiography: ["ЧЧ Ади 15.4", "ЧЧ Ади 15.30", "ЧБ Ади 10.52–76"]
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 128, 131, 178"]
+  images: []
+  game: {model: "—", where: ["mishra-house/courtyard"], notes: "реплики соседок о засидевшейся дочери"}
+  todo: "Возраст Лакшмиприи и Вишнуприи при свадьбе — проверить по ЧБ Ади 10, 15 и Лочану; обычай второго обряда (переезд к мужу) в XVI в."
+
+- id: mc-itinerant-healers
+  title: {ru: "Бродячие лекари: прокол селезёнки и снятие бельма", en: "Wandering healers: spleen-piercing and couching"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Мукундарам, «Чанди-мангал» (ок. 1590), по пересказу Das Gupta (1914, с. 159–160, 163): за городом живут
+      «махратты», чьё занятие — прокалывать больную селезёнку и снимать катаракту; Das Gupta сравнивает их с
+      «мадрасскими лекарями» на улицах Калькутты своего времени. Рядом — вайдьи-сословные врачи (mc-vaidya-physician).
+      Способы лечения — по поздним описаниям (XIX в.), реконструкция. В житиях бродячие лекари не упомянуты.
+    en: >-
+      Mukundaram, Chandi-mangala (c. 1590), as retold by Das Gupta (1914, p. 159–160, 163): outside the town live
+      'Marathas' whose occupation is to pierce a diseased spleen and couch cataracts; Das Gupta compares them with the
+      'Madrasi doctors' in the Calcutta streets of his day. Alongside them — the vaidya physicians of caste
+      (mc-vaidya-physician). Methods of treatment — from later (19th-c.) descriptions, a reconstruction. The
+      hagiographies do not mention wandering healers.
+  text:
+    ru: >-
+      Кроме домашних врачей-вайдьев, по городам ходили пришлые лекари с запада, из страны маратхов. Жили они за
+      городской чертой и брались за то, чего не делал вайдья: прокалывали распухшую селезёнку — частую беду после
+      долгих лихорадок сезона дождей — и снимали с глаз бельмо, сдвигая помутневший хрусталик тонкой иглой. После
+      такого лечения слепой, говорили, снова видел свет. Платили им на месте, и они шли дальше, в следующий город.
+    en: >-
+      Besides the household vaidya physicians, healers from the west, from the Maratha country, wandered from town to
+      town. They lived outside the town and took on what a vaidya did not: they pierced a swollen spleen — a common
+      affliction after the long fevers of the rainy season — and took the film off the eyes, pushing the clouded lens
+      aside with a fine needle. After such treatment, it was said, a blind man saw the light again. They were paid on
+      the spot and moved on to the next town.
+  hagiography: []
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 159–160, 163"]
+  images: []
+  game: {model: "лекарь в тюрбане с кожаной сумкой: тонкие иглы, медный ланцет, мазь в раковине",
+         where: ["navadvipa/market"]}
+  todo: "Описание прокола селезёнки и кушинга катаракты в Бенгалии — Ward (1815), Wise (1883)? Почему «махратты» — проверить по изданию Мукундарама 1868."
+
+- id: mc-town-quarters
+  title: {ru: "Город по кварталам: кто где жил", en: "A town by quarters: who lived where"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Мукундарам, «Чанди-мангал» (ок. 1590), описание основания города Гуджарат охотником Калакету — по пересказу Das
+      Gupta (1914, с. 89–93, 155–160, 167–168): мусульмане — на западном конце, со своей Хосейн-бати и мактабами;
+      *Куластхан* — брахманы-рархи и варендра с храмами и толами, рядом вайдьи и аградани; кайастхи — на южной стороне;
+      ремесленники и земледельцы — на восточном конце; «махратты», колы и др. — за городом. В городе — храм Шивы,
+      *натшала* (зал для танца и действ), сады, *бхатшала*, *патшала* (школа), дом для путников. Кабака нет (с. 163).
+      Деление Навадвипы на кварталы в житиях — mc-navadvipa-city, mc-navadvipa-crafts. Мукундарам описывает идеальный
+      город полвека спустя после Махапрабху.
+    en: >-
+      Mukundaram, Chandi-mangala (c. 1590), the founding of the town of Gujarat by the hunter Kalaketu — as retold by
+      Das Gupta (1914, p. 89–93, 155–160, 167–168): Muslims at the west end with their Husain-bati and maktabs;
+      *Kulasthan* — Rarhi and Varendra brahmins with temples and tols, vaidyas and agradanis beside them; kayasthas on the
+      south side; craftsmen and farmers at the east end; 'Marathas', Kols and others outside the town. In the town — a
+      Shiva temple, a *natshala* (hall for dance and plays), gardens, a *bhatshala*, a *patshala* (school), a house for
+      travellers. No tavern (p. 163). The quarters of Navadvipa in the hagiographies — mc-navadvipa-city,
+      mc-navadvipa-crafts. Mukundaram describes an ideal town half a century after Mahaprabhu.
+  text:
+    ru: >-
+      Бенгальский город делился на кварталы — каждое сословие селилось своим рядом. В почётной части, Куластхане, жили
+      брахманы при храмах и школах-толах, рядом — врачи-вайдьи; писцы-кайастхи просили себе южную сторону и лучшие
+      земли без подати, ведь «Сарасвати щедра к нам — мы все умеем читать и писать». На восточном конце стучали
+      ремёсла: ткачи, маслобои, кузнецы, гончары, медники, цветочники, рыбаки и прачки. Мусульмане жили своей слободой на
+      западе. Новый город начинали с храма, зала для праздников и действ, садов, школы и дома для странников.
+    en: >-
+      A Bengali town was divided into quarters — each community settled in its own row. In the honoured part, Kulasthan,
+      lived brahmins by their temples and tol schools, with the vaidya physicians beside them; the kayastha scribes asked
+      for the south side and the best land rent-free, for 'Sarasvati is generous to us — we can all read and write'. At
+      the east end the crafts were busy: weavers, oil-pressers, smiths, potters, braziers, florists, fishermen and
+      washermen. Muslims lived in their own quarter to the west. A new town began with a temple, a hall for festivals
+      and plays, gardens, a school and a house for travellers.
+  hagiography: []
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 89–93, 155–160, 167–168"]
+  images: []
+  game: {model: "схема-карта города: запад — мусульманская слобода, центр — Куластхан с храмом и толом, юг — кайастхи, восток — ремесленный ряд",
+         where: ["navadvipa"], notes: "пригодно для планировки карты Навадвипы"}
+  todo: "Сверить с изданием Мукундарама 1868 (стороны света кварталов); бхатшала — «зал для трапез»?"
