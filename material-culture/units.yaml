@@ -21,13 +21,17 @@ money:
        note: "7 каханов по Пирешу; 10 520 у Ван Даюаня (1349), 11 520 в Ориссе; 10 каханов = рупия в 1590-е («Айн-и Акбари»)",
        silver_g: 10.4, silver_g_note: "полновесная тангка ≈ 10,4 г (≈160 гран) — Тарафдар 1965; Ма Хуань и Пиреш дают иные веса"}
   # Опорные цены для пересчёта «по покупательной силе» (см. UNITS.md, метод «корзина»).
-  anchors:
-    - {id: chicken, ru: "хорошая курица", en: "a good chicken", kauri: 448, source: "Pires (ed. 1944) p. 94 (по слухам, 1512–15)"}
-    - {id: coconut, ru: "кокос на рынке", en: "a coconut at market", kauri: 20, source: "ЧЧ Мадхья 15.70–72 (*па̄̐ча ган̣д̣а̄*)"}
-    - {id: best-coconut, ru: "отборный кокос (у Рагхавы)", en: "a choice coconut (Raghava's)", kauri: 320, source: "ЧЧ Мадхья 15.70–72 (*ча̄ри пан̣а*)"}
+  anchors:   # modern_inr — примерная цена сегодня (Калькутта/Пури, 2026); правится в настройках приложения
+    - {id: chicken, ru: "хорошая (деревенская) курица", en: "a good (country) chicken", kauri: 448, modern_inr: 400,
+       source: "Pires (ed. 1944) p. 94 (по слухам, 1512–15)"}
+    - {id: coconut, ru: "кокос на рынке", en: "a coconut at market", kauri: 20, modern_inr: 50, source: "ЧЧ Мадхья 15.70–72 (*па̄̐ча ган̣д̣а̄*)"}
+    - {id: best-coconut, ru: "отборный кокос (у Рагхавы)", en: "a choice coconut (Raghava's)", kauri: 320, modern_inr: 120,
+       source: "ЧЧ Мадхья 15.70–72 (*ча̄ри пан̣а*)"}
     - {id: prasad-meal, ru: "прасад Джаганнатхи на обед для 2–3 человек", en: "Jagannatha prasada for a meal for 2–3", kauri: 160,
-       source: "ЧЧ Антья 10.155; 8.38, 8.85–86"}
-    - {id: alms, ru: "милостыня санньяси", en: "alms to a sannyasi", kauri: 20, source: "ЧЧ Антья 9.40 (пять ганд)"}
+       modern_inr: 300, source: "ЧЧ Антья 10.155; 8.38, 8.85–86"}
+    - {id: alms, ru: "милостыня санньяси", en: "alms to a sannyasi", kauri: 20, rate: false, source: "ЧЧ Антья 9.40 (пять ганд)",
+       note: "не рыночная цена — в курс не входит, только для «в вещах эпохи»"}
+  fx: {provider: "https://open.er-api.com/v6/latest/INR", note: "бесплатно, без ключа; указывать атрибуцию ExchangeRate-API"}
 
 weight:
   base: g

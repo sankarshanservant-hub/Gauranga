@@ -1,0 +1,48 @@
+# Сводные карточки и «удивительные факты» (kind: highlight) — для раздела GoRuLila.
+# Пишутся изнутри эпохи: как люди тогда считали и во что верили, без оценок современной науки (решение пользователя,
+# 2026-12-05). Каждая собирает несколько обычных карточек (поле see) и ссылки на источники.
+
+- id: mc-hl-pungency-without-chili
+  kind: highlight
+  title: {ru: "Острота без чили", en: "Heat without chilli"}
+  rubric: kitchen
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Чили — американское растение; в Бенгалии времён Махапрабху его ещё не было (Achaya, A Historical Dictionary of
+      Indian Food, 1998, s.v. chilli; см. mc-new-world-plants-absent). Острые и горькие продукты эпохи — по житиям
+      (ЧБ Ади 12.205; ЧЧ Мадхья 3.45–46; ЧЧ Антья 10.17–23), «Дак-вачане» (Sen 1911, с. 24) и «Чанди-мангалу».
+    en: >-
+      Chilli is an American plant; Bengal in Mahaprabhu's time did not yet know it (Achaya, A Historical Dictionary of
+      Indian Food, 1998, s.v. chilli; see mc-new-world-plants-absent). The pungent and bitter foods of the period come
+      from the hagiographies (CB Adi 12.205; CC Madhya 3.45–46; CC Antya 10.17–23), the Dak-vachana (Sen 1911, p. 24)
+      and the Chandi-mangal.
+  text:
+    ru: >-
+      Сегодня бенгальскую кухню не представить без красного перца — но Махапрабху его никогда не пробовал: чили
+      привезли из Америки позже. Жар в блюда давали чёрный перец-марича и ещё более жгучий длинный перец-пиппали,
+      острый стебель чаи, свежий и сушёный имбирь, горчица — молотая на камне, в масле и в квашеном соусе кашанди, —
+      а также хинг и тмин. Но главным стражем здоровья считалась горечь: обед начинали с шукты и баклажанов с молодыми
+      листьями нима, весной ели горькое нарочно — оно очищает кровь и гонит болезни, рождённые жарой. Дамаянти
+      посылала Господу горькие приправы и имбирные горошины, чтобы тяжёлая пища не легла на желудок. Кислое —
+      тамаринд, лимон, квашеная рисовая вода канджи — охлаждает и бодрит; пан с арекой после еды помогает пищеварению.
+    en: >-
+      Today Bengali cooking is unthinkable without red chilli — yet Mahaprabhu never tasted it: chilli came from America
+      later. Heat came from black pepper (maricha) and the fiercer long pepper (pippali), the pungent chai stem, fresh
+      and dried ginger, and mustard — ground on the stone, as oil and in the fermented kasundi sauce — with asafoetida
+      and cumin. But bitterness was held to be the chief guardian of health: a meal opened with shukta and with
+      aubergine fried with tender neem leaves, and in spring people ate bitter things on purpose, for they cleanse the
+      blood and drive away the illnesses born of heat. Damayanti sent the Lord bitter relishes and ginger pellets so
+      that rich food would not lie heavy on His stomach. Sour things — tamarind, lime, fermented rice-water kanji — cool
+      and refresh; pan with areca after the meal helps digestion.
+  hagiography: ["ЧБ Ади 12.205 (тыква с молоком и чёрным перцем)", "ЧЧ Мадхья 3.45 (салат из имбиря)",
+                "ЧЧ Мадхья 3.46 (*ча-и-марича*; в нашем переводе — «горькая дыня», см. research/translation-flags.md)",
+                "ЧЧ Мадхья 3.47 (баклажаны с листьями нима)", "ЧЧ Антья 10.17–20 (горькие приправы Дамаянти)",
+                "ЧЧ Антья 10.23 (имбирные горошины)"]
+  sources: ["Achaya, A Historical Dictionary of Indian Food (1998), s.v. chilli, pepper, long pepper",
+            "Sen, History of Bengali Language and Literature (1911), с. 24 («Дак-вачана»: сезонная еда — горчичное масло, имбирь, ним)",
+            "Мукундарам, «Чанди-мангал» (изд. 1868) — жарка на гхи с хингом и тмином (research/primary-facts.md)"]
+  see: [mc-spices, mc-shukta, mc-neem-tree, mc-kasundi-achar, mc-mustard-sesame, mc-tamarind, mc-pan,
+        mc-new-world-plants-absent, mc-vaidya-pharmacy]
+  images: []
+  game: {model: "—", where: ["mishra-house/kitchen"], notes: "сводная карточка «знаете ли вы»"}

@@ -1,6 +1,7 @@
 """Пересчёт мер и денег эпохи (данные — material-culture/units.yaml, правила — UNITS.md).
   python3 material-culture/tools/units.py 448 kauri                 # во все способы
-  python3 material-culture/tools/units.py 448 kauri --prices chicken=350,coconut=60,best-coconut=150,prasad-meal=600,alms=60 --cur RUB --silver 95
+  python3 material-culture/tools/units.py 448 kauri --cur RUB      # корзина по умолчанию (₹ 2026) → живой курс
+  python3 material-culture/tools/units.py 448 kauri --cur EUR --prices chicken=400,coconut=50 --silver 95
   python3 material-culture/tools/units.py 3 krosha                  # → км (диапазон)
 """
 import os, statistics, sys
@@ -27,12 +28,17 @@ def main(a):
     if '--silver' in opt:
         t = next(x for x in U['money']['units'] if x['id'] == 'tanka')
         g = v * t['silver_g'] / t['base']
-        print(f"По серебру: {g:.3f} г серебра ≈ {g * float(opt['--silver']):.2f} {opt.get('--cur', '')} (занижено)")
-    if '--prices' in opt:
-        pr = dict(p.split('=') for p in opt['--prices'].split(','))
-        rates = [float(pr[x['id']]) / x['kauri'] for x in anc if x['id'] in pr]
-        print(f"По корзине: ≈ {v * statistics.median(rates):.2f} {opt.get('--cur', '')} "
-              f"(разброс {v * min(rates):.2f}–{v * max(rates):.2f})")
+        print(f"По серебру: {g:.3f} г серебра ≈ {g * float(opt['--silver']):.2f} (в валюте цены серебра; занижено)")
+    pr = {x['id']: x.get('modern_inr') for x in anc}
+    if '--prices' in opt: pr.update({k: float(p) for k, p in (q.split('=') for q in opt['--prices'].split(','))})
+    rates = [pr[x['id']] / x['kauri'] for x in anc if x.get('rate', True) and pr.get(x['id'])]
+    cur, fx = opt.get('--cur', 'INR'), 1.0
+    if cur != 'INR':
+        import json, urllib.request
+        fx = json.load(urllib.request.urlopen(U['money']['fx']['provider'], timeout=10))['rates'][cur]
+    m = statistics.median(rates) * fx
+    print(f"По корзине: 1 каури ≈ {m:.3f} {cur}; {q:g} {u['ru']} ≈ {v * m:,.0f} {cur} "
+          f"(разброс {v * min(rates) * fx:,.0f}–{v * max(rates) * fx:,.0f})")
 
 
 main(sys.argv[1:])
