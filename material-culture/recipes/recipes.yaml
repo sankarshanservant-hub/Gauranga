@@ -1088,3 +1088,259 @@
   notes:
     ru: "Анахронизмов нет."
     en: "No anachronisms."
+
+# ───────────────────────── Порция 5: сухие сладости Дамаянти, кокос, чхана ─────────────────────────
+
+- id: rc-shali-ladu
+  title: {ru: "Наду из жареного риса шали с камфорой, перцем, гвоздикой и кардамоном", en: "Nadu of roasted shali rice with camphor, pepper, clove and cardamom"}
+  card: mc-ladu
+  served:
+    - {ref: "ЧЧ Антья 10.29–30", ru: "Мешки Рагхавы: Дамаянти смолола жареный рис шали, смешала с гхи, сварила в сахарном сиропе, добавила камфору, чёрный перец, гвоздику, кардамон и другие пряности — и скатала благоуханные шарики", en: "Raghava’s bags: Damayanti ground roasted shali rice, mixed it with ghee, cooked it in sugar syrup, added camphor, black pepper, clove, cardamom and other spices — and rolled fragrant balls"}
+  from_hagiography:
+    ru: "Рецепт дан самим житием: *ш́а̄ли-дха̄нйера тан̣д̣ула-бха̄джа̄ чӯрн̣а* + *гхр̣та* + *чини-па̄ка* + *карпӯра, марича, лаван̇га, эла̄чи, расава̄са* → *на̄д̣у… парама сува̄са*."
+    en: "The hagiography gives the recipe itself: *shali-dhanyera tandula-bhaja churna* + *ghrita* + *chini-paka* + *karpura, maricha, lavanga, elachi, rasavasa* → *nadu… parama suvasa*."
+  ingredients:
+    - {ru: "рис шали (непропаренный)", en: "shali rice (unparboiled)", qty: "200 г"}
+    - {ru: "гхи", en: "ghee", qty: "60 г"}
+    - {ru: "чини/кханда", en: "chini/khanda", qty: "150 г"}
+    - {ru: "вода для сиропа", en: "water for the syrup", qty: "80 мл"}
+    - {ru: "чёрный перец молотый", en: "ground black pepper", qty: "1/2 ч. л."}
+    - {ru: "гвоздика молотая", en: "ground clove", qty: "2–3 бутона"}
+    - {ru: "мелкий кардамон молотый", en: "ground small cardamom", qty: "5 коробочек"}
+    - {ru: "камфора съедобная", en: "edible camphor", qty: "крупинка"}
+  method:
+    ru:
+      - "Рис обжарь на сухой сковороде, помешивая, до золотистого цвета и запаха."
+      - "Остуди и смели на жернове в муку."
+      - "Муку разотри с растопленным гхи."
+      - "Свари сироп до «нити»; всыпь рисовую муку и, мешая, держи на огне минуту-две, пока масса не отстанет от стенок."
+      - "Сними, вмешай перец, гвоздику, кардамон и растёртую камфору; пока тёплая — скатай шарики с грецкий орех."
+      - "Остуди на банановом листе и сложи в новый тканевый мешочек."
+    en:
+      - "Dry-roast the rice, stirring, until golden and fragrant."
+      - "Cool and grind on the quern to flour."
+      - "Rub the flour with melted ghee."
+      - "Boil the syrup to the ‘thread’; add the rice flour and keep stirring on the fire a minute or two until it leaves the sides."
+      - "Take off, stir in pepper, clove, cardamom and crushed camphor; while warm, roll walnut-sized balls."
+      - "Cool on a banana leaf and pack into a new cloth bag."
+  source_of_method: "Житие (состав и порядок); меры — реконструкция; ср. «ананда-ладу», Миштанна-пак 1898, с. 70–71"
+  evidence: hagiography
+  offering:
+    ru: "Сладости Дамаянти были «на год вперёд»: их готовили с любовью, упаковывали в мешочки с надписями и везли в Пури, где Говинда подносил их Господу. Шарики скатывай вымытыми и смазанными гхи ладонями, не облизывая пальцев."
+    en: "Damayanti’s sweets were made ‘a year ahead’: cooked with love, packed in labelled bags and carried to Puri, where Govinda offered them to the Lord. Roll the balls with washed, ghee-greased palms, never licking your fingers."
+  notes:
+    ru: "Чёрный перец в сладком — знак эпохи: он давал «жар» пищеварению. Анахронизмов нет."
+    en: "Black pepper in a sweet is a mark of the age: it gave ‘heat’ to digestion. No anachronisms."
+
+- id: rc-chida-ladu
+  title: {ru: "Наду из воздушной чиды (и воздушного гороха) в сиропе с камфорой", en: "Nadu of puffed chida (and puffed peas) in syrup with camphor"}
+  card: mc-ladu
+  served:
+    - {ref: "ЧЧ Антья 10.27–28", ru: "Мешки Рагхавы: Дамаянти сделала чиду из риса шали, высушенного на солнце (*а̄тапа*), часть чиды вздула (*худ̣ум*), обжарила в гхи, сварила в сиропе с камфорой и скатала наду", en: "Raghava’s bags: Damayanti made chida of sun-dried (*atapa*) shali rice, puffed some of it (*hudum*), fried it in ghee, cooked it in syrup with camphor and rolled nadu"}
+    - {ref: "ЧЧ Антья 10.32", ru: "Так же — из воздушного гороха (*пхут̣кала̄и*): смолоть, обжарить в гхи, сварить в сиропе с камфорой, скатать", en: "The same with puffed peas (*phutkalai*): ground, fried in ghee, cooked in syrup with camphor, rolled"}
+  from_hagiography:
+    ru: "Чида → вздутие → жарка в гхи → сироп (*чини-па̄ка*) → камфора → шарики. Второй вариант — из жареного гороха."
+    en: "Chida → puffing → frying in ghee → syrup (*chini-paka*) → camphor → balls. A second version — of roasted peas."
+  ingredients:
+    - {ru: "чида (лучше тонкая, из ароматного риса)", en: "chida (thin, of fragrant rice)", qty: "150 г"}
+    - {ru: "гхи", en: "ghee", qty: "50 г"}
+    - {ru: "чини/кханда", en: "chini/khanda", qty: "150 г"}
+    - {ru: "вода", en: "water", qty: "80 мл"}
+    - {ru: "камфора, мелкий кардамон", en: "camphor, small cardamom", qty: "крупинка / 3 коробочки"}
+    - {ru: "вариант: воздушный горох (пхуткалаи), смолотый", en: "variant: puffed peas (phutkalai), ground", qty: "150 г"}
+  method:
+    ru:
+      - "Чиду вздуй: сыпь горстями на раскалённый песок в глиняной сковороде, быстро мешай веничком и отсеивай, как только раскроется (или жарь в горячем гхи, пока не вспухнет)."
+      - "Обжарь вздутую чиду в гхи до хруста."
+      - "Свари сироп до густой «нити», всыпь чиду, быстро перемешай, чтобы каждая хлопья покрылась."
+      - "Сними, вмешай камфору и кардамон и, смочив ладони, скатай шарики."
+      - "Для пхуткалаи-наду: муку из воздушного гороха обжарь в гхи и проделай то же."
+    en:
+      - "Puff the chida: toss handfuls onto hot sand in a clay pan, stir fast with a whisk of twigs and sift out as soon as it opens (or fry in hot ghee until it swells)."
+      - "Fry the puffed chida crisp in ghee."
+      - "Boil the syrup to a thick ‘thread’, tip in the chida and toss quickly so every flake is coated."
+      - "Off the fire add camphor and cardamom, wet your palms and roll balls."
+      - "For phutkalai nadu: fry the puffed-pea flour in ghee and do the same."
+  source_of_method: "Житие (порядок); вздувание на песке и «чирар чакти» — Миштанна-пак 1898, гл. 2"
+  evidence: hagiography
+  offering:
+    ru: "Как и все запасы для Пури, наду хранят в сухом новом мешке; при подношении — на тарелке-патре, на верхний шарик лист туласи."
+    en: "Like all the Puri stores, nadu are kept in a new dry bag; when offered — on a plate, a tulasi leaf on the top ball."
+  notes:
+    ru: "*Худ̣ум* — «вздутая» чида. Анахронизмов нет."
+    en: "*Hudum* is ‘puffed’ chida. No anachronisms."
+
+- id: rc-ukhda
+  title: {ru: "Укхда — воздушный рис в сиропе с камфорой", en: "Ukhda — popped rice in syrup with camphor"}
+  card: mc-ukhda-khaichur
+  served:
+    - {ref: "ЧЧ Антья 10.31", ru: "Мешки Рагхавы: кхаи из риса шали ещё раз обжарила в гхи, сварила в сахарном сиропе, добавила камфору и пряности — укхда", en: "Raghava’s bags: khai of shali rice fried again in ghee, cooked in sugar syrup, with camphor and spices — ukhda"}
+  from_hagiography:
+    ru: "*Ш́а̄ли-дха̄нйера кхаи* (воздушный рис из нешелушёного шали) → жарка в гхи → *чини-па̄ка* → *карпӯра̄ди*. Укхда — рассыпчатая, не катается в шарики."
+    en: "*Shali-dhanyera khai* (rice popped from unhusked shali) → fried in ghee → *chini-paka* → *karpuradi*. Ukhda is loose, not rolled into balls."
+  ingredients:
+    - {ru: "свежий кхаи (воздушный рис из зерна в шелухе)", en: "fresh khai (rice popped in the husk)", qty: "120 г"}
+    - {ru: "гхи", en: "ghee", qty: "40 г"}
+    - {ru: "чини/кханда", en: "chini/khanda", qty: "150 г"}
+    - {ru: "вода", en: "water", qty: "80 мл"}
+    - {ru: "мелкий кардамон, корица, сушёный имбирь (шунтхи) — в порошке", en: "small cardamom, cinnamon, dry ginger (shunthi) — powdered", qty: "по 1/4 ч. л."}
+    - {ru: "камфора съедобная", en: "edible camphor", qty: "крупинка"}
+  method:
+    ru:
+      - "Кхаи провей на куле от шелухи и нераскрывшихся зёрен."
+      - "Обжарь в гхи, помешивая, пока не станет хрустким и золотистым."
+      - "Свари сироп и всыпь кхаи; мешай лопаткой не переставая, пока часть зёрен не раскрошится и всё не начнёт склеиваться."
+      - "Сними, всыпь порошки пряностей и камфору, рассыпь на банановом листе."
+      - "Если хочешь кхаичур — скатай шарики и обваляй в сахаре."
+    en:
+      - "Winnow the khai on the kula from husks and unpopped grains."
+      - "Fry it in ghee, stirring, until crisp and golden."
+      - "Boil the syrup and tip in the khai; stir without pause until some grains crumble and it all begins to bind."
+      - "Take off, add the spice powders and camphor, spread on a banana leaf."
+      - "For khaichur — roll balls and coat them in sugar."
+  source_of_method: "Житие (состав); меры и пряности — Миштанна-пак 1898, с. 62–63 («кхаичур»: кардамон, корица, сушёный имбирь, камфора — почти слово в слово с житием)"
+  evidence: hagiography
+  offering:
+    ru: "Подносят в чашечке из листа; рассыпчатую укхду не трогают руками, а кладут ложкой. Лист туласи."
+    en: "Offered in a leaf cup; the loose ukhda is not handled but spooned. A tulasi leaf."
+  notes:
+    ru: "Кхаи — благой дар: им Шачи одаривала женщин после обрядов (ЧБ Ади 4.21). Анахронизмов нет."
+    en: "Khai is an auspicious gift: Shachi gave it to the women after rites (CB Adi 4.21). No anachronisms."
+
+- id: rc-dhaniya-mauri-nadu
+  title: {ru: "Наду из кориандра и фенхеля", en: "Coriander-and-fennel nadu"}
+  card: mc-ladu
+  served:
+    - {ref: "ЧЧ Антья 10.22", ru: "Мешки Рагхавы: Дамаянти растолкла зёрна кориандра и фенхеля (*дханийа̄-маухарӣ*), сварила с сахарным сиропом и скатала наду", en: "Raghava’s bags: Damayanti pounded coriander and fennel seed (*dhaniya-mauri*), cooked them with sugar syrup and rolled nadu"}
+  from_hagiography:
+    ru: "*Дханийа̄-маухарӣра тан̣д̣ула гун̣д̣а̄ карийа̄ / на̄д̣у ба̄ндхийа̄чхе чини-па̄ка карийа̄* — зёрна кориандра и фенхеля в порошке, сироп, шарики. Это «пищеварительное» лакомство."
+    en: "*Dhaniya-mauhari tandula gunda kariya / nadu bandhiyachhe chini-paka kariya* — coriander and fennel seed powdered, syrup, balls. A ‘digestive’ sweet."
+  ingredients:
+    - {ru: "зёрна кориандра", en: "coriander seed", qty: "60 г"}
+    - {ru: "фенхель (маури)", en: "fennel (mauri)", qty: "60 г"}
+    - {ru: "чини/кханда", en: "chini/khanda", qty: "150 г"}
+    - {ru: "вода", en: "water", qty: "70 мл"}
+    - {ru: "гхи для ладоней", en: "ghee for the palms", qty: "1 ч. л."}
+  method:
+    ru:
+      - "Кориандр и фенхель слегка подсуши на сковороде, провей от шелухи и истолки не слишком мелко."
+      - "Свари сироп до густой «нити»."
+      - "Всыпь порошок, перемешай и прогрей минуту."
+      - "Снятую массу, пока тёплая, скатай смазанными гхи ладонями в маленькие шарики."
+    en:
+      - "Lightly dry the coriander and fennel in a pan, winnow off the husk and pound not too fine."
+      - "Boil the syrup to a thick ‘thread’."
+      - "Tip in the powder, stir and heat a minute."
+      - "Take off and, while warm, roll small balls with ghee-greased palms."
+  source_of_method: "Житие (состав и способ)"
+  evidence: hagiography
+  offering:
+    ru: "Подносят после трапезы, вместе с паном и мукхавасой — освежить рот (ЧЧ Антья 12.140). Лист туласи."
+    en: "Offered after the meal with pan and mukhavasa — to refresh the mouth (CC Antya 12.140). A tulasi leaf."
+  notes:
+    ru: "В переводе стоит «анис», но *маухарӣ* — фенхель (см. food-notes)."
+    en: "The Russian translation has ‘anise’, but *mauhari* is fennel."
+
+- id: rc-shunthi-nadu
+  title: {ru: "Имбирные горошины — шунтхи-кханда наду", en: "Ginger pellets — shunthi-khanda nadu"}
+  card: mc-ladu
+  served:
+    - {ref: "ЧЧ Антья 10.23–24", ru: "Мешки Рагхавы: горошины из сушёного имбиря с сахаром (*ш́ун̣т̣хӣ-кхан̣д̣а на̄д̣у*), «уничтожающие *а̄ма* и *питту*», каждая — в своём тканевом мешочке; а ещё *коли-ш́ун̣т̣хи, коли-чӯрн̣а, коли-кхан̣д̣а*", en: "Raghava’s bags: pellets of dry ginger with sugar (*shunthi-khanda nadu*) that ‘destroy *ama* and *pitta*’, each in its own cloth bag; and *koli-shunthi, koli-churna, koli-khanda*"}
+  from_hagiography:
+    ru: "Сушёный имбирь (*ш́ун̣т̣хӣ*) с сахаром (*кхан̣д̣а*), скатанный в шарики; лекарство-лакомство для пищеварения. *Коли* — сушёные ягоды кул (зизифус) с имбирём, в порошке и с сахаром."
+    en: "Dry ginger (*shunthi*) with sugar (*khanda*) rolled into balls; a sweet medicine for digestion. *Koli* — dried kul (jujube) berries with ginger, powdered and with sugar."
+  ingredients:
+    - {ru: "сушёный имбирь (шунтхи), молотый", en: "dry ginger (shunthi), ground", qty: "30 г"}
+    - {ru: "кханда", en: "khanda", qty: "120 г"}
+    - {ru: "гхи", en: "ghee", qty: "1 ст. л."}
+    - {ru: "вода", en: "water", qty: "50 мл"}
+    - {ru: "для коли-чурны: сушёные ягоды кул без косточек, соль, чёрный перец", en: "for koli-churna: dried kul berries, pitted; salt, black pepper", qty: "100 г / щепоть / щепоть"}
+  method:
+    ru:
+      - "Шунтхи слегка прогрей в гхи — запах станет мягче."
+      - "Свари густой сироп из кханды, всыпь имбирь, перемешай."
+      - "Скатай горошины с ноготь; подсуши на солнце."
+      - "Коли-чурна: сушёный кул истолки с шунтхи, солью и перцем; коли-кханда — то же с кхандой."
+    en:
+      - "Warm the shunthi briefly in ghee — its smell softens."
+      - "Boil a thick khanda syrup, add the ginger and stir."
+      - "Roll pellets the size of a fingernail; dry in the sun."
+      - "Koli-churna: pound dried kul with shunthi, salt and pepper; koli-khanda — the same with khanda."
+  source_of_method: "Житие (состав и назначение); коли — по «Амрита-праваха-бхашье» к Антья 10.24 (сушёные ягоды кул); меры — реконструкция"
+  evidence: hagiography
+  offering:
+    ru: "Горошины подносят после тяжёлой трапезы. Дамаянти думала о здоровье Господа, как мать о сыне, — с этим чувством их и готовят."
+    en: "The pellets are offered after a heavy meal. Damayanti thought of the Lord’s health as a mother of her son — that is the mood in which they are made."
+  notes:
+    ru: "*А̄ма* — непереваренная пища, *питта* — желчь; имбирь, по аюрведе, «зажигает» пищеварение."
+    en: "*Ama* is undigested food, *pitta* bile; by Ayurveda ginger ‘kindles’ digestion."
+
+- id: rc-narikela-khanda
+  title: {ru: "Нарикела-кханда и наду «Ганга-джали» — кокосовые сладости", en: "Narikela-khanda and ‘Ganga-jali’ nadu — coconut sweets"}
+  card: mc-sandesh
+  served:
+    - {ref: "ЧЧ Антья 10.25", ru: "Мешки Рагхавы: *на̄рикела-кхан̣д̣а а̄ра на̄д̣у ган̇га̄-джали* — кокос с сахаром и белые, «как воды Ганги», шарики; всё — долго хранящееся", en: "Raghava’s bags: *narikela-khanda ara nadu ganga-jali* — coconut with sugar and balls white ‘like Ganga water’; all long-keeping"}
+    - {ref: "ЧБ Мадхья 9.80", ru: "Навадвипа, Маха-пракаша: кто-то клал Господу прямо в руки мякоть кокоса, смешанную с сахаром", en: "Navadvipa, the Maha-prakasha: someone put coconut flesh mixed with sugar straight into the Lord’s hands"}
+    - {ref: "ЧЧ Мадхья 3.48", ru: "Шантипур: *на̄рикела-ш́асйа* — мякоть кокоса", en: "Shantipur: *narikela-shasya* — coconut flesh"}
+  from_hagiography:
+    ru: "Тёртый кокос с сахаром; «Ганга-джали» — белые кокосовые наду, уваренные на светлом сахаре, чтобы не потемнели."
+    en: "Grated coconut with sugar; ‘Ganga-jali’ — white coconut nadu cooked on pale sugar so they stay white."
+  ingredients:
+    - {ru: "зрелый кокос, тёртый (без бурой кожицы — для белых наду)", en: "mature coconut, grated (without the brown skin — for white nadu)", qty: "2 кокоса (≈ 400 г)"}
+    - {ru: "белая кханда / мисри (для Ганга-джали) или гур «кхар» (для бурых)", en: "white khanda / misri (for Ganga-jali) or drained gur, ‘khar’ (for brown)", qty: "200 г"}
+    - {ru: "мелкий кардамон, камфора", en: "small cardamom, camphor", qty: "4 коробочки / крупинка"}
+  method:
+    ru:
+      - "Кокос расколи, слей воду, выскобли мякоть и натри; для белых наду срежь бурую кожицу."
+      - "Смешай с сахаром в толстостенной сковороде и уваривай на тихом огне, часто мешая."
+      - "Когда масса станет липкой и «закусит» дно и стенки, сними."
+      - "Немного перемешай, пока остывает; вмешай кардамон и камфору и, пока тёплая, скатай шарики или нарежь плитками."
+    en:
+      - "Crack the coconut, drain the water, scrape out and grate the flesh; for white nadu pare off the brown skin."
+      - "Mix with the sugar in a heavy pan and cook over a low fire, stirring often."
+      - "When it turns sticky and ‘bites’ the bottom and sides, take it off."
+      - "Stir a little as it cools; add cardamom and camphor and, while warm, roll balls or cut tablets."
+  source_of_method: "Миштанна-пак 1898, гл. 2, с. ~60–61 («нарикули»: кокос с «кхаром» — гуром, отжатым от патоки; лучший — нолен-гур); гл. 10 (кокосовый сандеш = «расакара»)"
+  evidence: later-reconstruction
+  offering:
+    ru: "Кокос для Господа раскалывают чистым ножом, воду из него сначала подносят отдельно (см. rc-coconut-water). Наду — на тарелочке, лист туласи."
+    en: "The Lord’s coconut is split with a clean knife and its water is offered separately first (see rc-coconut-water). The nadu go on a saucer with a tulasi leaf."
+  notes:
+    ru: "Наду с кокосом — то, что держит в ручке младенец Кришна на бенгальских изображениях. Анахронизмов нет."
+    en: "A coconut nadu is what baby Krishna holds in His hand in Bengali images. No anachronisms."
+
+- id: rc-chhana-sharkara
+  title: {ru: "Чхана с сахаром", en: "Chhana with sugar"}
+  card: mc-chhana
+  served:
+    - {ref: "ЧЧ Мадхья 3.48", ru: "Шантипур: *чха̄на̄, ш́аркара̄ мадхура* (в переводе — «простокваша»)", en: "Shantipur: *chhana, sharkara madhura* (rendered as ‘curd’)"}
+    - {ref: "ЧЧ Мадхья 14.26", ru: "Пури, сад: *чха̄на̄* среди прасада Джаганнатхи", en: "Puri, the garden: *chhana* among Jagannatha’s prasad"}
+    - {ref: "ЧЧ Мадхья 15.210", ru: "Пури, Сарвабхаума: *чха̄на̄-бад̣а̄* — жареные творожные лепёшки", en: "Puri, Sarvabhauma: *chhana-bada* — fried curd-cheese cakes"}
+  from_hagiography:
+    ru: "Чхана (свежий творог из свёрнутого молока) с сахаром; *чха̄на̄-бад̣а̄* — жареные лепёшки из чханы."
+    en: "Chhana (fresh cheese from split milk) with sugar; *chhana-bada* — fried chhana cakes."
+  ingredients:
+    - {ru: "цельное молоко", en: "whole milk", qty: "2 л (≈ 350 г чханы)"}
+    - {ru: "старая кислая сыворотка (дамбал) или сок лимона", en: "old sour whey (dambal) or lemon juice", qty: "200 мл / 4 ст. л."}
+    - {ru: "кханда или мисри, толчёная", en: "khanda or misri, pounded", qty: "80 г"}
+    - {ru: "кардамон (по желанию)", en: "cardamom (optional)", qty: "3 коробочки"}
+    - {ru: "для чхана-бады — гхи", en: "for chhana-bada — ghee", qty: "100 г"}
+  method:
+    ru:
+      - "Молоко вскипяти. На дно чистого сосуда брызни сыворотки, влей часть горячего молока, снова сыворотку — и так понемногу, пока хлопья не соберутся «пышным пластом»."
+      - "Откинь на чистую ткань, промой холодной водой и подвесь на полчаса."
+      - "Вымеси чхану ладонью до гладкости и смешай с толчёной кхандой (и кардамоном)."
+      - "Чхана-бада: из вымешанной чханы слепи лепёшки и обжарь в гхи до золотистого; по желанию — опусти в сироп."
+    en:
+      - "Boil the milk. Sprinkle whey on the bottom of a clean vessel, pour in some hot milk, then whey again — little by little, until the curds gather ‘in a fluffy cake’."
+      - "Drain on a clean cloth, rinse with cold water and hang for half an hour."
+      - "Knead the chhana smooth with your palm and mix with the pounded khanda (and cardamom)."
+      - "Chhana-bada: shape cakes of kneaded chhana and fry golden in ghee; dip in syrup if you like."
+  source_of_method: "Миштанна-пак 1898, с. 48–50 (чхана, «чхана бхаджа»)"
+  evidence: later-reconstruction
+  offering:
+    ru: "Чхану для Господа делают в тот же день, свежей; подносят в глиняной чашке. Лист туласи."
+    en: "Chhana for the Lord is made the same day, fresh; offered in a clay cup. A tulasi leaf."
+  notes:
+    ru: "Чхана в житиях есть (ЧЧ, Джаянанда); поздним считают лишь прессованный сандеш из чханы — его здесь нет (см. mc-chhana, mc-sandesh)."
+    en: "Chhana is in the hagiographies (CC, Jayananda); only the pressed chhana-sandesh is thought later — it is not given here (see mc-chhana, mc-sandesh)."
