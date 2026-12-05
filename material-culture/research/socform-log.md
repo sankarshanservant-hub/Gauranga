@@ -19,3 +19,17 @@ Dimock 1975 (в Baumer ed.) — только с. 1–12. Оба под охра�
    сюжета Кансы.
 7. Новые соотношения денег — в конце `socform-facts.md` (units.yaml не трогал). «8906 каури = тангка» у Бхадури —
    вероятно, опечатка (Пиреш: 8960).
+
+## Итог работы
+- Новые карточки — `items/socform.yaml` (7): mc-irrigation, mc-field-labourer, mc-masons-terracotta,
+  mc-roads-embankments, mc-rent-free-lands, mc-mint-treasury, mc-ports-chittagong-satgaon.
+- Highlights (3) — в конце `items/highlights.yaml`: mc-hl-boastful-mason, mc-hl-new-sultan-new-coins, mc-hl-no-word-muslim.
+- Дополнены через `patch_sources.py` (sources + evidence_note ru/en) 36 карточек: peasant-revenue, revenue-collector,
+  landlord-estate, ferries-tolls, hat-market, cowrie-money, silver-taka, sugar-trade, sugarcane-gur, bark-paper,
+  boat-types, weaver, spinning, loom, bengal-cotton, jute, silk-kinds, grain-baskets-chests, ghee-oil-salt,
+  mustard-sesame, rice-year, blacksmith, elephants-horses, gauda-citadel, navadvipa-city, merchants-saptagram,
+  muslims-in-the-lilas, kazi-nagar-kirtan, village-kinship, sultan-gauda, town-quarters, sea-trade-malacca,
+  moneylender, pirs-fakirs, prices, plough-bullocks.
+- Проверка для mc-hl-no-word-muslim: в транслитерации ЧБ (`chaitanya-bhagavata/ed`) и пословного ЧЧ (`ed/vcd`)
+  *йавана* (≈ 37) и *млеччха* (≈ 25+) есть, *мусалман* — нет; *хинду* — только ЧЧ Ади 17.
+- Не найдено в житиях: батраки, мосты, монетный двор, кирпичное строительство Гауды.

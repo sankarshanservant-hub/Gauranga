@@ -1901,3 +1901,111 @@
   see: [mc-chala-hut, mc-bamboo, mc-gauda-citadel]
   images: []
   game: {model: "—", where: ["mishra-house/courtyard"], notes: "сводная карточка «знаете ли вы»; анимация сборки крыши"}
+
+- id: mc-hl-boastful-mason
+  kind: highlight
+  title: {ru: "Минар, достроенный чужими руками", en: "The minar finished by other hands"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Bhaduri (2001, с. 172): Фируза-минар в Гауде строили при абиссинском султане Сайф-ад-дине Фируз-шахе (1486–89);
+      по преданию, султан велел казнить главного каменщика за похвальбу мастерством, а работу закончили каменщики из
+      соседнего Морагаона — знак того, что искусных мастеров у столицы хватало. Это предание, а не документ. Годы
+      совпадают с рождением Махапрабху (февраль 1486). Подробнее — mc-masons-terracotta.
+    en: >-
+      Bhaduri (2001, p. 172): the Firuza Minar at Gauda was built under the Abyssinian sultan Saif al-Din Firuz Shah
+      (1486–89); by tradition the sultan had the chief mason executed for boasting of his skill, and the work was
+      finished by masons from nearby Moragaon — a sign that skilled craftsmen were plentiful near the capital. This is a
+      tradition, not a record. The years coincide with Mahaprabhu's birth (February 1486). More in mc-masons-terracotta.
+  text:
+    ru: >-
+      Пока в Навадвипе качали колыбель маленького Нимая, в столице султанов, Гауде, поднимался высокий пятиярусный
+      минар. Рассказывали, что главный мастер слишком хвастал своим искусством, и вспыльчивый султан велел его казнить.
+      Но башня не осталась недостроенной: в соседней деревне Морагаон жило столько умелых каменщиков, что их просто
+      привезли и они довели дело до конца. Минар стоит в Гауде и поныне.
+    en: >-
+      While little Nimai's cradle was being rocked in Navadvipa, a tall five-storeyed minar was rising in the sultans'
+      capital, Gauda. It was told that the master mason boasted too much of his art, and the hot-tempered sultan had him
+      put to death. But the tower was not left unfinished: the nearby village of Moragaon had so many skilled masons that
+      they were simply brought in and completed the work. The minar stands in Gauda to this day.
+  hagiography: []
+  sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 172"]
+  see: [mc-masons-terracotta, mc-gauda-citadel, mc-hl-who-kills-the-king]
+  images: []
+  game: {model: "—", where: ["gauda/city"], notes: "сводная карточка «знаете ли вы»"}
+  todo: "Число ярусов и высота Фируза-минара — проверить по Abid Ali 1931 (PD)."
+
+- id: mc-hl-new-sultan-new-coins
+  kind: highlight
+  title: {ru: "Новый султан — новые монеты", en: "A new sultan, new coins"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Bhaduri (2001, с. 189–190, 194–195): право чеканки (*сикка*) и упоминание в пятничной проповеди (*хутба*) — главные
+      знаки законной власти; по мнению нумизмата М. Р. Тарафдара, при воцарении нового султана старые монеты собирали с
+      рынков, из казны и с монетных дворов, переплавляли и чеканили заново с его именем; Нусрат-шах (1519–32) на монетах
+      назван просто «султан, сын султана»; золото чеканили только по особым случаям. Подробнее — mc-mint-treasury.
+    en: >-
+      Bhaduri (2001, p. 189–190, 194–195): the right to coin (*sikka*) and mention in the Friday sermon (*khutba*) were the
+      chief marks of lawful rule; in the view of the numismatist M. R. Tarafdar, at a new sultan's accession the old coins
+      were called in from the markets, treasury and mints, melted and restruck in his name; Nusrat Shah (1519–32) is
+      styled on his coins simply 'sultan, son of a sultan'; gold was struck only on special occasions. More in
+      mc-mint-treasury.
+  text:
+    ru: >-
+      В Бенгалии султанов деньги «старели» вместе с государем. Едва новый правитель садился на трон, его имя читали в
+      пятничной молитве и выбивали на серебре, а старые тангки, говорят, собирали с рынков и из казны, плавили и
+      перечеканивали. Когда Нимай был мальчиком, в кошельках ходили монеты Хусейн-шаха, а к концу Его земных игр — уже
+      его сына Нусрат-шаха, который на монетах называл себя коротко: «султан, сын султана».
+    en: >-
+      In the sultans' Bengal money 'aged' with the ruler. As soon as a new king took the throne, his name was read at the
+      Friday prayer and struck on the silver, and the old tankas, it is said, were gathered from the markets and the
+      treasury, melted and restruck. When Nimai was a boy, purses held Husain Shah's coins; by the end of His earthly
+      pastimes they held those of his son Nusrat Shah, who styled himself on his coins briefly: 'sultan, son of a sultan'.
+  hagiography: []
+  sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 189–190, 194–195"]
+  see: [mc-mint-treasury, mc-silver-taka, mc-sultan-gauda]
+  images: []
+  game: {model: "—", where: ["gauda/city", "navadvipa/market"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-no-word-muslim
+  kind: highlight
+  title: {ru: "В житиях нет слова «мусульманин»", en: "The hagiographies have no word 'Muslim'"}
+  rubric: town
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Dimock (1975, с. 5–6): вайшнавские тексты до XVIII–XIX вв. не употребляют слова «мусульман», а говорят *явана*
+      («чужеземец», так звали и греков) и *млеччха*; мусульман описывают как одну из каст со своим платьем; «хинду» —
+      скорее житель страны, чем вера, и звучит в речи мусульман или в ответ им. Проверка по транслитерации наших изданий:
+      в ЧБ и пословном ЧЧ *йавана* и *млеччха* — десятки раз, *мусалман* — ни разу; *хинду* (*хинду-дхарма* и др.) —
+      в ЧЧ Ади 17, в основном в словах кази и его людей (Ади 17.174, 17.193–196). В русском переводе *йавана* и
+      *млеччха* передаются словом «мусульманин» — это толкование переводчика.
+    en: >-
+      Dimock (1975, p. 5–6): before the 18th–19th c. Vaishnava texts do not use the word 'Musalman' but say *yavana*
+      ('foreigner', also used of the Greeks) and *mleccha*; Muslims are described as one caste among many with their own
+      dress; 'Hindu' means an inhabitant of the land rather than a faith, and is heard in Muslims' speech or in replies to
+      them. Checked against our editions' transliteration: in CB and the CC word-for-word *yavana* and *mleccha* occur
+      dozens of times, *musalman* never; *hindu* (*hindu-dharma* etc.) occurs in CC Adi 17, mostly in the words of the
+      kazi and his men (Adi 17.174, 17.193–196). The Russian translation renders *yavana* and *mleccha* as 'Muslim' —
+      a translator's interpretation.
+  text:
+    ru: >-
+      Откройте бенгальский текст «Чайтанья-бхагаваты» или «Чайтанья-чаритамриты» — и не найдёте в нём слова «мусульманин».
+      Жития говорят *явана* — «чужеземец», как в древности звали греков, — или *млеччха*, «тот, кто не следует ведическим
+      обычаям». Для бенгальца того времени это была ещё одна каста со своей одеждой и своими обычаями, рядом с брахманами,
+      писцами и ткачами. Даже слово «хинду» звучит в житиях в устах кази и его людей: «религия индусов обрела силу,
+      повсюду слышно „Хари! Хари!“».
+    en: >-
+      Open the Bengali text of the Chaitanya-bhagavata or the Chaitanya-charitamrita and you will not find the word
+      'Muslim'. The hagiographies say *yavana*, 'foreigner', as the Greeks were once called, or *mleccha*, 'one who does
+      not follow Vedic custom'. For a Bengali of the time these were one more caste with its own dress and ways, beside
+      brahmins, scribes and weavers. Even the word 'Hindu' is heard in the hagiographies from the kazi and his men: 'the
+      religion of the Hindus has grown strong; everywhere one hears "Hari! Hari!"'.
+  hagiography: ["ЧЧ Ади 17.174", "ЧЧ Ади 17.193–196"]
+  sources: ["Dimock, «Hinduism and Islam in Medieval Bengal», in Baumer (ed.), Aspects of Bengali History and Society (1975), p. 5–6"]
+  see: [mc-muslims-in-the-lilas, mc-kazi-nagar-kirtan, mc-kazi, mc-town-quarters]
+  images: []
+  game: {model: "—", where: ["navadvipa/lanes"], notes: "сводная карточка «знаете ли вы»"}
