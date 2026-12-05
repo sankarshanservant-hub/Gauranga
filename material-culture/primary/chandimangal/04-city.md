@@ -632,7 +632,7 @@ throws clods at her from a tree." Hearing the subjects, the angry hero sent a me
 [^kalandar]: OCR *কলল্তর* — возможно, «кладовщик» или искажение; неясно. / Unclear.
 [^bhot]: *бхот* — тибетское (бутанское) шерстяное одеяло. / Tibetan/Bhutanese woollen blanket.
 [^goods]: перечень товаров в OCR испорчен (*চামর পামরি ভোট, শাল পটু গঞ্জ ঘোট, করভ পট্টিব আজরাঁখি*). / Corrupt list.
-[^rasa]: *расa* — ртутные (алхимические) снадобья аюрведы. / Mercurial preparations.
+[^rasa]: *раса* — ртутные (алхимические) снадобья аюрведы. / Mercurial preparations.
 [^tantra]: здесь — «предписания, рецепты». / Here "prescriptions".
 [^head]: OCR *বন মগ্ডিত করি শিরে* — «обвив голову тканью» (тюрбан?). / A turban (?).
 [^chest]: т. е. делают вид, что болезнь тяжела. / Making a show of gravity.
