@@ -1,0 +1,367 @@
+# Смарты и вайшнавы Навадвипы — карточки к статье material-culture/articles/smarta-vaishnava.{ru,en}.md (код `smarta`).
+# Изнутри эпохи и с гаудия-вайшнавской позиции (авторитет — Шрила Бхактисиддханта Сарасвати); о смартах — уважительно,
+# но ясно. Выписки из «Смрити-таттвы» — у исполнителя `smriti` (research/smriti-facts.md, items/smriti.yaml), здесь
+# не дублируются.
+
+- id: mc-smarta-pandit
+  title: {ru: "Смарта-пандит: «как положено?»", en: "The smarta pandit: 'what is the proper way?'"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Свод Рагхунанданы «Аштавимшати-таттва» — книга самой Навадвипы XVI в. (research/smriti-facts.md; Sen 1911,
+      p. 74–75). Смарты и их упрёки вайшнавам — в житиях: ЧБ Ади 2.67–72, 11.53–57, 16.256–262; ЧЧ Ади 17.203–213.
+      Определение «смарты» как воззрения — по «Анубхашье» Бхактисиддханты (к ЧЧ Мадхья 3.98, 12.180).
+    en: >-
+      Raghunandana's Ashtavimshati-tattva is a book of sixteenth-century Navadvipa itself (research/smriti-facts.md;
+      Sen 1911, p. 74–75). The smartas and their reproaches to the Vaishnavas — in the hagiographies: CB Adi 2.67–72,
+      11.53–57, 16.256–262; CC Adi 17.203–213. "Smarta" as an outlook — after Bhaktisiddhanta's Anubhashya (on CC
+      Madhya 3.98, 12.180).
+  text:
+    ru: >-
+      Смарта — знаток смрити, сводов дхармы после Вед: к нему шли спросить, в какой день поститься, что нельзя есть в
+      какую титхи, кого звать на шраддху, сколько дней семья нечиста после рождения или смерти. В Навадвипе такие
+      пандиты с титулами Бхаттачарья, Чакраварти, Мишра держали толы рядом с логиками; главным из них стал Рагхунандана,
+      чей свод потом на века стал законом Бенгалии. Для смарты в центре — правильно совершённый обряд и его плод; для
+      вайшнава — Сам Господь, а правила хороши, пока помогают помнить о Нём. Поэтому громкий киртан, пляшущие
+      брахманы и Харидас, толкующий писания, казались смартам нарушением порядка.
+    en: >-
+      A smarta is an expert in smriti, the codes of dharma after the Vedas: people came to him to ask on which day to
+      fast, what not to eat on which tithi, whom to invite to a shraddha, how many days a family is impure after a
+      birth or death. In Navadvipa such panditas, titled Bhattacharya, Chakravarti or Mishra, kept their tols beside
+      the logicians; the greatest of them was Raghunandana, whose code became the law of Bengal for centuries. For the
+      smarta the centre is the correctly performed rite and its fruit; for the Vaishnava it is the Lord Himself, and
+      rules are good as long as they help one remember Him. So loud kirtan, dancing brahmanas and Haridasa expounding
+      scripture looked to the smartas like a breach of order.
+  hagiography: ["ЧБ Ади 2.67–72", "ЧБ Ади 11.53–57", "ЧБ Ади 16.256–262", "ЧЧ Ади 17.203–213",
+                "«Анубхашья» к ЧЧ Мадхья 3.98, 12.180"]
+  sources: ["Sen, History of Bengali Language and Literature (1911), p. 74–75",
+            "Sen, Chaitanya and His Age (1922), p. 100",
+            "Рагхунандана, «Шуддхи-таттва», изд. 1908 — через research/smriti-facts.md"]
+  see: [mc-tol-school, mc-scholars-debate, mc-sastra-subjects]
+  images: []
+  game: {model: "пожилой брахман в белом дхоти с уттарией, шнур, тилака-полоска; пальмовые листы свода на подставке; сидит на циновке в дворе-толе",
+         where: ["navadvipa/tol", "navadvipa/lane"], notes: "NPC-советчик «как положено»; диалоги — упрёки из ЧБ Ади 11.55–57"}
+
+- id: mc-loud-name-dispute
+  title: {ru: "Спор о громком Имени", en: "The dispute over chanting the Name aloud"}
+  rubric: rites
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Раннее житие (ЧБ, сер. XVI в.): брахман из Харинади и Харидас — ЧБ Ади 16.267–307; «тихо произносить имена» —
+      ЧБ Ади 11.55–57; ЧБ Мадхья 2.225–243; Кази и индусы — ЧЧ Ади 17.204–212. Стих о стократном благе громкого
+      пения Вриндаван дас приводит как шастру (ЧБ Ади 16.283).
+    en: >-
+      Early hagiography (CB, mid-16th c.): the Harinadi brahmana and Haridasa — CB Adi 16.267–307; "softly saying the
+      names" — CB Adi 11.55–57; CB Madhya 2.225–243; the Kazi and the Hindus — CC Adi 17.204–212. Vrindavana dasa
+      cites the verse on the hundredfold benefit of loud chanting as scripture (CB Adi 16.283).
+  text:
+    ru: >-
+      Соседи вайшнавов говорили: имя Кришны благочестиво произносить тихо, а петь, плясать и кричать — это для ночных
+      бдений Мангала-чанди, а не для Хари; к тому же имя — как мантра: если его слышат все, оно теряет силу. В деревне
+      Харинади брахман потребовал у Харидаса перед собранием показать, где в шастрах велено петь громко. Харидас
+      ответил: шепчущий спасает себя одного, а поющий громко — и всех, кто слышит, даже птиц и насекомых, потому его
+      благо стократно больше. Брахман пригрозил отрезать ему нос и уши; Харидас улыбнулся и ушёл, громко воспевая
+      Имя. Через несколько дней нос самого брахмана сгнил от оспы.
+    en: >-
+      The Vaishnavas' neighbours said: it is pious to say Krishna's name softly, while singing, dancing and shouting
+      belong to the night vigils of Mangala-chandi, not to Hari; besides, the name is like a mantra — if everyone hears
+      it, it loses its power. In the village of Harinadi a brahmana demanded that Haridasa show before an assembly
+      where the shastras tell one to sing aloud. Haridasa answered: one who whispers saves himself alone, but one who
+      sings aloud saves all who hear — even birds and insects — so his benefit is a hundredfold. The brahmana threatened
+      to cut off his nose and ears; Haridasa smiled and left, loudly chanting the Name. A few days later the
+      brahmana's own nose rotted away with smallpox.
+  hagiography: ["ЧБ Ади 11.53–57", "ЧБ Ади 16.267–307", "ЧБ Мадхья 2.225–243", "ЧЧ Ади 17.204–212"]
+  sources: []
+  see: [mc-house-kirtan, mc-kazi-nagar-kirtan, mc-smarta-pandit]
+  images: []
+  game: {model: "собрание брахманов на веранде: циновки, подушки-валики, Харидас стоя с чётками",
+         where: ["navadvipa/lane", "travel/ganga-bank"], notes: "диалог-спор; выбор реплик по ЧБ Ади 16.269–290"}
+
+- id: mc-ghata-pata-logic
+  title: {ru: "«Горшок и ткань»: как дразнили логиков", en: "'The pot and the cloth': teasing the logicians"}
+  rubric: town
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      ЧЧ Антья 3.199 — *гхата-патийа̄* («спорщик о горшке и ткани»), упрёк Баларамы Ачарьи Гопале Чакраварти;
+      ЧЧ Мадхья 12.183 — Сарвабхаума о «логиках-шакалах». Школа навья-ньяи в Навадвипе — «Чаритавали» (2019), с. 1018;
+      Sen 1922, p. 100. «Горшок» и «ткань» — стандартные учебные примеры ньяи (общеизвестно; в житиях — как насмешка).
+    en: >-
+      CC Antya 3.199 — *ghaṭa-paṭiyā* ("wrangler about the pot and the cloth"), Balarama Acharya's rebuke to Gopala
+      Chakravarti; CC Madhya 12.183 — Sarvabhauma on "jackal-logicians." The navya-nyaya school of Navadvipa —
+      Charitavali (2019), p. 1018; Sen 1922, p. 100. "Pot" and "cloth" are the stock textbook examples of nyaya
+      (well known; in the hagiographies used as a jibe).
+  text:
+    ru: >-
+      Навадвипа славилась новой логикой — навья-ньяей, которую, по преданию, Васудева Сарвабхаума привёз из Митхилы,
+      а Рагхунатха Широмани довёл до блеска. Логики разбирали всё на примерах горшка (гхата) и куска ткани (пата):
+      из чего горшок, где его «горшковость», чем он отличается от ткани. Отсюда насмешка: когда молодой сборщик податей
+      Гопала Чакраварти высмеял Харидаса, священник Баларама Ачарья бросил ему: «Ты всего лишь спорщик о горшке и
+      ткани — что ты знаешь о бхакти?» А Сарвабхаума, став вайшнавом, вспоминал, что «среди логиков-шакалов мог лишь
+      лаять», а теперь теми же губами поёт имена Кришны.
+    en: >-
+      Navadvipa was famous for the new logic, navya-nyaya, which tradition says Vasudeva Sarvabhauma brought from
+      Mithila and Raghunatha Shiromani brought to brilliance. Logicians analysed everything with the examples of a pot
+      (ghata) and a piece of cloth (pata): what the pot is made of, where its "pot-ness" lies, how it differs from
+      cloth. Hence the jibe: when the young revenue collector Gopala Chakravarti mocked Haridasa, the priest Balarama
+      Acharya threw at him, "You are nothing but a wrangler about the pot and the cloth — what do you know of bhakti?"
+      And Sarvabhauma, once he became a Vaishnava, recalled that "among jackal-logicians I could only bark," while now
+      with the same lips he sang Krishna's names.
+  hagiography: ["ЧЧ Антья 3.188–207", "ЧЧ Мадхья 12.181–184"]
+  sources: ["«Шри Гаура-паршада о Гаудия-ачарьяганера чаритавали» (Майяпур, 2019), с. 1018 (через parshadas/facts/sarvabhauma.md, F14–F17)",
+            "Sen, Chaitanya and His Age (1922), p. 100"]
+  see: [mc-scholars-debate, mc-tol-school, mc-smarta-pandit]
+  images: []
+  game: {model: "глиняный горшок-гхата и сложенная ткань на циновке учителя ньяи — учебный «натюрморт»",
+         where: ["navadvipa/tol"], notes: "пасхалка: клик по горшку в толе — реплика о гхата-пата"}
+
+- id: mc-shraddha-patra
+  title: {ru: "Шраддха-патра — поминальное блюдо для Харидаса", en: "The shraddha-patra — a memorial dish for Haridasa"}
+  rubric: rites
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      ЧЧ Антья 3.215–220 (Адвайта кормит Харидаса ежедневно и отдаёт ему шраддха-патру); позднее предание о расколе
+      брахманов Шантипура — «Према-виласа» 24.232–249 (⚠ поздняя виласа, подлинность оспаривается). Вайшнавская
+      шраддха — остатками пищи Вишну: «Чаритавали», с. 620 (о ХБВ, 9-я виласа, и «Сат-крия-сара-дипике»).
+    en: >-
+      CC Antya 3.215–220 (Advaita feeds Haridasa daily and gives him the shraddha-patra); a later tradition of a split
+      among the brahmanas of Shantipura — Prema-vilasa 24.232–249 (⚠ a late vilasa of disputed authenticity). Vaishnava
+      shraddha with the remnants of Vishnu's food — Charitavali, p. 620 (on HBV, vilasa 9, and the
+      Sat-kriya-sara-dipika).
+  text:
+    ru: >-
+      В день поминовения предков первое и лучшее угощение — шраддха-патру — подавали самому почтенному брахману:
+      считалось, что через его трапезу пища доходит до предков. Адвайта Ачарья, глава брахманов Шантипура, отдал это
+      блюдо Харидасу, мусульманину по рождению: «Накормить тебя — всё равно что накормить десять миллионов
+      брахманов». Харидас смущался: «Зачем Ты бесчестишь Себя среди почтенных брахманов?» — но Адвайта ответил, что
+      поступает по шастрам. Позднее предание рассказывает, что брахманы Шантипура разделились, а противники Адвайты
+      потом сами сели есть рядом с Харидасом.
+    en: >-
+      On the day of the ancestral rite the first and best portion — the shraddha-patra — was served to the most
+      honoured brahmana: through his meal, people held, the food reached the ancestors. Advaita Acharya, foremost of
+      the brahmanas of Shantipura, gave this dish to Haridasa, a Muslim by birth: "To feed you is to feed ten million
+      brahmanas." Haridasa was abashed: "Why dishonour Yourself among respectable brahmanas?" — but Advaita replied
+      that He was acting by the shastras. A later tradition tells that the brahmanas of Shantipura split, and
+      Advaita's opponents afterwards sat down to eat beside Haridasa themselves.
+  hagiography: ["ЧЧ Антья 3.215–220", "«Према-виласа» 24.232–249 (поздн.)"]
+  sources: ["«Шри Гаура-паршада о Гаудия-ачарьяганера чаритавали» (Майяпур, 2019), с. 619–620 (через parshadas/facts/gopala-bhatta.md, F81–F83)"]
+  see: [mc-shraddha-gaya, mc-banana-leaf-plate, mc-haridasa-samadhi]
+  images: []
+  game: {model: "банановый лист с рисом, далом, сладостями, кунжут и куша рядом; сидение-асана для почётного гостя",
+         where: ["map/villages"], notes: "Шантипур, дом Адвайты; сцена ЧЧ Антья 3.216–220"}
+
+- id: mc-durga-items-slander
+  title: {ru: "Гопала Чапал и «принадлежности для Дурги»", en: "Gopala Chapala and the 'requisites for Durga'"}
+  rubric: rites
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      ЧЧ Ади 17.36–59 (перечень предметов — 17.39–40; очищение навозом — 17.44); ЧЧ Мадхья 1.153 (прощение в Кулии).
+      Цветок *ода* (бенг. *од̣ра-пушпа*) — по общему толкованию, красный гибискус (джаба), цветок Дурги/Кали.
+    en: >-
+      CC Adi 17.36–59 (the list of objects — 17.39–40; cleansing with cow-dung — 17.44); CC Madhya 1.153 (forgiveness
+      at Kuliya). The *oda* flower (Beng. *oḍra-puṣpa*) is commonly taken to be the red hibiscus (java), the flower of
+      Durga/Kali.
+  text:
+    ru: >-
+      Желая опорочить Шривасу, брахман Гопала Чапал ночью оставил у его двери то, что нужно для ночного поклонения
+      Дурге по-шактийски: банановый лист с красным цветком ода, куркумой, киноварью, красной сандаловой пастой и рисом —
+      и рядом кувшин вина. Утром Шривас созвал соседей и с улыбкой сказал: «Видите, каждую ночь я поклоняюсь Дурге!»
+      Соседи возмутились и велели подметальщику убрать всё и очистить место водой с коровьим навозом. Через три дня
+      клеветника поразила проказа; Махапрабху простил его, лишь когда тот, годы спустя, припал к стопам самого
+      Шривасы.
+    en: >-
+      To defame Shrivasa, the brahmana Gopala Chapala left at his door one night the things needed for the Shakta
+      night worship of Durga: a banana leaf with a red oda flower, turmeric, vermilion, red sandal paste and rice —
+      and a jar of wine beside it. In the morning Shrivasa called the neighbours and said with a smile, "You see, every
+      night I worship Durga!" The neighbours were outraged and had a sweeper clear it all away and cleanse the spot
+      with water and cow-dung. Three days later the slanderer was struck with leprosy; Mahaprabhu forgave him only
+      when, years later, he fell at the feet of Shrivasa himself.
+  hagiography: ["ЧЧ Ади 17.36–59", "ЧЧ Мадхья 1.153"]
+  sources: []
+  see: [mc-cow-and-purity, mc-house-kirtan]
+  images: []
+  game: {model: "у порога: банановый лист с красным гибискусом, горкой куркумы, киновари, красного сандала и риса; глиняный кувшин",
+         where: ["navadvipa/shrivasa-house"], notes: "утренняя сцена у двери Шривасы; предметы исчезают после «очищения»"}
+
+- id: mc-sanodiya-brahmana
+  title: {ru: "Обед у санодия-брахмана", en: "A meal with a Sanodiya brahmana"}
+  rubric: rites
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      ЧЧ Мадхья 17.176–186 (санньяси обычно не едят в домах санодиев; Мадхавендра Пури и Махапрабху едят); «Анубхашья»
+      к 17.183 (по рождению — из тех, из чьих рук не принимают воду).
+    en: >-
+      CC Madhya 17.176–186 (sannyasis usually do not eat in Sanodiya homes; Madhavendra Puri and Mahaprabhu do);
+      Anubhashya on 17.183 (by birth, of those from whose hands water is not accepted).
+  text:
+    ru: >-
+      В Матхуре жил брахман из общины санодия — по местным правилам из его рук не принимали даже воды, и санньяси у
+      таких не обедали. Но Мадхавендра Пури, увидев в нём вайшнава, сделал его учеником и ел у него. Придя в Матхуру,
+      Махапрабху попросил того же брахмана готовить и для Него. «Ты выше всех правил, — ответил тот, — но глупцы станут
+      Тебя порицать». Господь сказал: Веды, Пураны и мудрецы расходятся, а настоящую дхарму показывают поступки
+      святых — «поведение Мадхавендры Пури и есть суть дхармы».
+    en: >-
+      In Mathura lived a brahmana of the Sanodiya community — by local rules not even water was taken from his hands,
+      and sannyasis did not dine in such homes. But Madhavendra Puri, seeing a Vaishnava in him, made him his disciple
+      and ate with him. Coming to Mathura, Mahaprabhu asked the same brahmana to cook for Him too. "You are above all
+      rules," he replied, "but fools will blame You." The Lord said: the Vedas, Puranas and sages differ, but true
+      dharma is shown by the conduct of the saints — "the conduct of Madhavendra Puri is the very essence of dharma."
+  hagiography: ["ЧЧ Мадхья 17.176–186", "«Анубхашья» к ЧЧ Мадхья 17.183"]
+  sources: []
+  see: [mc-mahaprasad, mc-cow-and-purity]
+  images: []
+  game: {model: "—", where: ["travel/vraja"], notes: "эпизод паломничества во Вриндаван"}
+
+# ───────────── «Знаете ли вы?» (kind: highlight) ─────────────
+
+- id: mc-hl-alarm-clock-for-god
+  kind: highlight
+  title: {ru: "Будильник для Бога", en: "An alarm clock for God"}
+  rubric: rites
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      ЧБ Ади 16.256–262 (сон Господа в сезон дождей, засуха, цены на рис, бдение в экадаши); ЧБ Мадхья 8.246–247
+      (киртан навлёк голод и засуху). Четыре месяца сна Господа — чатурмасья, от Шаяни- до Уттхана-экадаши (ХБВ 12.41,
+      15 — по research/hbv-facts.md).
+    en: >-
+      CB Adi 16.256–262 (the Lord's sleep in the rains, drought, rice prices, the Ekadashi vigil); CB Madhya 8.246–247
+      (kirtan brought famine and drought). The Lord's four months of sleep — chaturmasya, from Shayani to Utthana
+      Ekadashi (HBV 12.41, 15 — via research/hbv-facts.md).
+  text:
+    ru: >-
+      В сезон дождей, верили в Навадвипе, Господь четыре месяца спит на змее Ананте в молочном океане. И вот соседи
+      вайшнавов всерьёз тревожились: эти брахманы так громко поют имена, что разбудят Господа — Он разгневается и
+      нашлёт засуху! «Если поднимутся цены на рис, я побью этих вайшнавов!» — грозил один. Другие ворчали, что в
+      экадаши вайшнавы вовсе не спят, а всю ночь поют имена Говинды. Позже, когда засуха и правда случилась, винили
+      киртан. Вайшнавы же понимали иначе: имя Хари не тревожит Господа, а радует Его — и пели дальше.
+    en: >-
+      In the rainy season, Navadvipa believed, the Lord sleeps for four months on the serpent Ananta in the ocean of
+      milk. So the Vaishnavas' neighbours were seriously worried: these brahmanas sing the names so loudly they will
+      wake the Lord — He will be angry and send drought! "If the price of rice goes up, I'll beat these Vaishnavas!"
+      one threatened. Others grumbled that on Ekadashi the Vaishnavas do not sleep at all but sing Govinda's names all
+      night. Later, when a drought did come, they blamed the kirtan. The Vaishnavas understood otherwise: the name of
+      Hari does not disturb the Lord but delights Him — and they sang on.
+  hagiography: ["ЧБ Ади 16.256–262", "ЧБ Мадхья 8.246–247"]
+  sources: ["Хари-бхакти-виласа 12.41, 15 (через research/hbv-facts.md)"]
+  see: [mc-loud-name-dispute, mc-chaturmasya, mc-ekadashi, mc-house-kirtan]
+  images: []
+  game: {model: "—", where: ["navadvipa/lane", "navadvipa/shrivasa-house"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-hindus-at-the-kazi
+  kind: highlight
+  title: {ru: "Индусы у дверей Кази", en: "Hindus at the Kazi's door"}
+  rubric: town
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      ЧЧ Ади 17.203–222 (рассказ самого Кази: жалоба «пяти-семи индусов», доводы о Мангала-чанди, Вишахари, мантре и
+      «низкорождённых»; толкование 17.211 — сноска нашего перевода по Бхактивиноде). Страх перед султаном — ЧБ Ади
+      2.112–115; ЧБ Мадхья 2.225–243.
+    en: >-
+      CC Adi 17.203–222 (the Kazi's own account: the complaint of "five or seven Hindus," the arguments about
+      Mangala-chandi, Vishahari, the mantra and the "low-born"; reading of 17.211 — note in our translation, after
+      Bhaktivinoda). Fear of the sultan — CB Adi 2.112–115; CB Madhya 2.225–243.
+  text:
+    ru: >-
+      Принято думать, что киртан в Навадвипе запрещал мусульманский судья. Но Чханд Кази сам рассказал Махапрабху,
+      что к нему приходили «пять-семь индусов» и просили изгнать Нимая из города: Он «извратил дхарму индусов», поёт
+      так громко, что никто не спит, а петь и плясать пристало лишь на ночных бдениях Мангала-чанди или Вишахари. И
+      главное — «Он поёт имя Кришны с низкорождёнными, и низкие возвышаются», а мантра, которую слышат все, теряет
+      силу. Пересказывая это, Кази сам произнёс «Хари», «Кришна», «Нараяна» — и Господь обрадовался: «Ты очистился!»
+    en: >-
+      People tend to think kirtan in Navadvipa was banned by the Muslim judge. But Chand Kazi himself told Mahaprabhu
+      that "five or seven Hindus" had come asking him to drive Nimai out of town: He had "perverted the dharma of the
+      Hindus," sang so loudly that no one could sleep, while singing and dancing are fitting only at the night vigils
+      of Mangala-chandi or Vishahari. Above all, "He sings Krishna's name with the low-born, and the low are rising up,"
+      and a mantra heard by everyone loses its power. Recounting this, the Kazi himself said "Hari," "Krishna,"
+      "Narayana" — and the Lord rejoiced: "You are purified!"
+  hagiography: ["ЧЧ Ади 17.203–222", "ЧБ Ади 2.112–115", "ЧБ Мадхья 2.225–243"]
+  sources: []
+  see: [mc-kazi, mc-kazi-nagar-kirtan, mc-loud-name-dispute, mc-smarta-pandit]
+  images: []
+  game: {model: "—", where: ["navadvipa/kazi-house"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-four-classmates
+  kind: highlight
+  title: {ru: "Четыре однокашника", en: "Four classmates"}
+  rubric: town
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Предание записал Г. Т. Колбрук (1810), предисловие к «Two Treatises on the Hindu Law of Inheritance», — приведено
+      в англ. пер. «Дая-таттвы» (2-е изд., Калькутта, 1904), p. i–ii; там же неверная дата рождения Чайтаньи (Шака 1411
+      = 1489). Против — жития: Нимай учится у Гангадаса (ЧБ Ади 8.26–28); Сарвабхаума в Пури не знает Его в лицо и
+      помнит лишь, что Ниламбара учился с его отцом (ЧЧ Мадхья 6.18, 6.52–54). Деятельность Рагхунанданы ок. 1520–1570
+      (research/smriti-facts.md); Широмани — «по мнению некоторых» ученик Сарвабхаумы (Тиртха 2001, p. 112).
+    en: >-
+      The tradition was recorded by H. T. Colebrooke (1810), preface to Two Treatises on the Hindu Law of Inheritance —
+      quoted in the English translation of the Dayatattva (2nd ed., Calcutta, 1904), p. i–ii, which also gives a wrong
+      birth date for Chaitanya (Shaka 1411 = 1489). Against it, the hagiographies: Nimai studies with Gangadasa (CB Adi
+      8.26–28); in Puri Sarvabhauma does not know Him by sight and recalls only that Nilambara studied with his father
+      (CC Madhya 6.18, 6.52–54). Raghunandana active c. 1520–1570 (research/smriti-facts.md); Shiromani "according to
+      some" a pupil of Sarvabhauma (Tirtha 2001, p. 112).
+  text:
+    ru: >-
+      Бенгальские пандиты рассказывали англичанину Колбруку в 1810 году: у великого логика Васудевы Сарвабхаумы
+      учились за одной партой четверо — логик Рагхунатха Широмани, законоучитель Рагхунандана, знаток тантр Кришнананда
+      и Чайтанья. Красиво: вся слава Навадвипы в одном классе! Но жития говорят иное — грамматике Нимай учился у
+      Гангадаса Пандита, а Сарвабхаума, встретив Его в Пури, не знал Его в лицо и помнил лишь, что Его дед учился с
+      отцом Сарвабхаумы. Да и Рагхунандана трудился в основном уже после ухода Махапрабху. Предание неточно в фактах,
+      но верно по сути: все они — дети одного города и одного века.
+    en: >-
+      Bengali panditas told the Englishman Colebrooke in 1810 that four pupils sat at one desk under the great logician
+      Vasudeva Sarvabhauma — the logician Raghunatha Shiromani, the lawgiver Raghunandana, the tantric scholar
+      Krishnananda, and Chaitanya. A beautiful picture: all Navadvipa's glory in one class! But the hagiographies say
+      otherwise — Nimai studied grammar with Gangadasa Pandita, and Sarvabhauma, meeting Him in Puri, did not know Him
+      by sight and recalled only that His grandfather had studied with Sarvabhauma's father. And Raghunandana did most
+      of his work after Mahaprabhu's departure. The tradition is wrong in its facts but true in essence: all of them
+      were children of one town and one century.
+  hagiography: ["ЧБ Ади 8.26–28", "ЧЧ Мадхья 6.18", "ЧЧ Мадхья 6.52–54"]
+  sources: ["The Dayatattwa of Raghunandana, tr. Golapchandra Sarkar Sastri, 2nd ed. (Calcutta, 1904), p. i–ii (цит. Colebrooke 1810)",
+            "Kennedy, The Chaitanya Movement (1925), p. 2",
+            "Sen, Chaitanya and His Age (1922), p. 100",
+            "Б. Б. Тиртха, Sri Chaitanya: His Life and Associates (2001), p. 112 (через parshadas/facts/sarvabhauma.md, F17)"]
+  see: [mc-smarta-pandit, mc-ghata-pata-logic, mc-tol-school]
+  images: []
+  game: {model: "—", where: ["navadvipa/tol"], notes: "сводная карточка «знаете ли вы»; ⚠ предание, не сцена игры"}
+
+- id: mc-hl-mahaprasad-before-washing
+  kind: highlight
+  title: {ru: "Махапрасад до умывания", en: "Mahaprasada before washing"}
+  rubric: puri
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      ЧЧ Мадхья 6.222–236 (стихи «Падма-пураны» — 6.225–226); ЧЧ Мадхья 12.180–184 и «Анубхашья» к 12.180 (прежде
+      держался взглядов смартов). Четыре варны едят прасад вместе — Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868,
+      с. 148–149 (см. mc-prasad-bazar).
+    en: >-
+      CC Madhya 6.222–236 (the Padma Purana verses — 6.225–226); CC Madhya 12.180–184 and the Anubhashya on 12.180 (he
+      had held the views of the smartas). The four varnas eat prasada together — Mukundarama, Chandi-mangala (c. 1590),
+      ed. 1868, p. 148–149 (see mc-prasad-bazar).
+  text:
+    ru: >-
+      По правилам смрити брахман не ест, пока не почистит зубы, не омоется и не прочтёт утренних молитв. Сарвабхаума
+      Бхаттачарья, первый пандит Пури, знал это лучше всех. Но однажды на рассвете Махапрабху вложил ему в ладони
+      махапрасад Джаганнатхи — и Сарвабхаума тут же съел его, произнеся стих «Падма-пураны»: махапрасад вкушают сразу,
+      не думая о времени и месте, даже сухой и несвежий. Господь обнял его: «Сегодня Я покорил весь мир!» В Пури люди
+      всех варн ели махапрасад из одних горшков — поэт XVI века Мукундарам писал, что прасад равен
+      воде Ганги.
+    en: >-
+      By the rules of smriti a brahmana does not eat until he has cleaned his teeth, bathed and said his morning
+      prayers. Sarvabhauma Bhattacharya, the first pandita of Puri, knew this better than anyone. But one dawn
+      Mahaprabhu placed Jagannatha's mahaprasada in his palms — and Sarvabhauma ate it at once, reciting a verse of the
+      Padma Purana: mahaprasada is eaten immediately, without regard to time or place, even if dry and stale. The Lord
+      embraced him: "Today I have conquered the whole world!" In Puri people of all varnas ate mahaprasada from the same
+      pots — the sixteenth-century poet Mukundarama wrote that prasada is equal to Ganga water.
+  hagiography: ["ЧЧ Мадхья 6.222–236", "ЧЧ Мадхья 12.180–184"]
+  sources: ["Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 148–149"]
+  see: [mc-mahaprasad, mc-prasad-bazar, mc-hl-prasad-market, mc-smarta-pandit]
+  images: []
+  game: {model: "—", where: ["puri/sarvabhauma-house"], notes: "сводная карточка «знаете ли вы»"}
