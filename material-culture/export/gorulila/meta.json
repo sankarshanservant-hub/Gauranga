@@ -1,11 +1,11 @@
 {
  "generated": "2026-12-05",
- "items": 480,
- "highlights": 55,
+ "items": 486,
+ "highlights": 56,
  "recipes": 40,
  "images": 64,
  "audio": 8,
- "items_linked_to_lilas": 418,
+ "items_linked_to_lilas": 420,
  "lilas_with_items": 591,
  "rubrics": {
   "dress": {
@@ -29,12 +29,12 @@
    "en": "Music and kirtan"
   },
   "nature": {
-   "count": 59,
+   "count": 61,
    "ru": "Природа",
    "en": "Nature"
   },
   "puri": {
-   "count": 17,
+   "count": 18,
    "ru": "Пури",
    "en": "Puri"
   },
@@ -44,12 +44,12 @@
    "en": "Rites and worship"
   },
   "town": {
-   "count": 104,
+   "count": 106,
    "ru": "Общество и труд",
    "en": "Society and work"
   },
   "travel": {
-   "count": 31,
+   "count": 32,
    "ru": "Путь и края",
    "en": "Roads and lands"
   }
