@@ -56,4 +56,4 @@
   ~120 названий), mc-rice-year, mc-plough-bullocks, mc-dhenki, mc-hat-market, mc-cowrie-money, mc-muslim-dress,
   mc-muslims-in-the-lilas, mc-oil-before-bath, mc-hut-temples, mc-conch-and-bells, mc-chamara-chhatra, mc-hbv-fast-foods,
   mc-bengal-cotton.
-- `check.py` — 0 ошибок (581 карточка); `export_gorulila.py` — выгрузка обновлена.
+- `check.py` — 0 ошибок (581 карточка); `export_gauralila.py` — выгрузка обновлена.

@@ -1,6 +1,6 @@
-# Выгрузка GoRuLila — формат
+# Выгрузка GauraLila — формат
 
-Собирается командой `python3 material-culture/tools/export_gorulila.py` из `items/*.yaml`, `recipes/recipes.yaml`,
+Собирается командой `python3 material-culture/tools/export_gauralila.py` из `items/*.yaml`, `recipes/recipes.yaml`,
 `units.yaml` и базы лил (`lila-db/export/lilas.json`). Не править вручную — пересобирать.
 
 | Файл | Что внутри |
@@ -13,7 +13,7 @@
 | `lila_links.json` | id лилы → карточки, которые к ней относятся (сцена → «что вокруг») |
 | `codex_map.json` | ключ кодекса игры (`hs_*`) → карточки |
 | `history_events.json` | исторические события 1459–1568 по годам (`history/events.yaml`: дата и её точность, лица, места, жития, связи с лилами и карточками, спорные версии) |
-| `articles.json` | статьи GoRuLila (`articles/<slug>.<lang>.md`): id, slug, заголовок и markdown по языкам, связанные карточки `items` |
+| `articles.json` | статьи GauraLila (`articles/<slug>.<lang>.md`): id, slug, заголовок и markdown по языкам, связанные карточки `items` |
 | `history_persons.json` | исторические лица, которых нет в базе лил (`history/persons.yaml`; `same_as` — тег lila-db) |
 | `meta.json` | дата, счётчики, рубрики, требования к атрибуции |
 

@@ -1,4 +1,4 @@
-<!-- GoRuLila · article · id: art-smarta-vaishnava · language: en · pair: smarta-vaishnava.ru.md
+<!-- GauraLila · article · id: art-smarta-vaishnava · language: en · pair: smarta-vaishnava.ru.md
      Cards for the article: material-culture/items/smarta.yaml. Sources are in the notes. -->
 
 # Smartas and Vaishnavas in Mahaprabhu's Navadvipa

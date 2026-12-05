@@ -1,6 +1,6 @@
-"""Выгрузка базы «Как это было» для раздела GoRuLila (сайт и приложение).
-  python3 material-culture/tools/export_gorulila.py      # → material-culture/export/gorulila/*.json
-Формат описан в material-culture/export/gorulila/FORMAT.md.
+"""Выгрузка базы «Как это было» для раздела GauraLila (сайт и приложение).
+  python3 material-culture/tools/export_gauralila.py      # → material-culture/export/gauralila/*.json
+Формат описан в material-culture/export/gauralila/FORMAT.md.
 """
 import datetime, glob, json, os, re
 import yaml
@@ -8,7 +8,7 @@ import yaml
 HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = os.path.dirname(HERE)
 ROOT = os.path.dirname(BASE)
-OUT = os.path.join(BASE, 'export', 'gorulila')
+OUT = os.path.join(BASE, 'export', 'gauralila')
 KH = {'Ади': 'Ади', 'Мадхья': 'Мадхья', 'Антья': 'Антья'}
 RUBRIC_RU = {'home': 'Дом', 'kitchen': 'Кухня и еда', 'dress': 'Одежда и облик', 'rites': 'Обряды и поклонение',
              'town': 'Общество и труд', 'music': 'Музыка и киртан', 'nature': 'Природа', 'puri': 'Пури',

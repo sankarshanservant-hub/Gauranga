@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Проверка исторической базы GoRuLila (material-culture/history/).
+"""Проверка исторической базы GauraLila (material-culture/history/).
 
 Запуск из корня репозитория: python3 material-culture/history/check_history.py
 Проверяет: YAML читается; id событий (hv-…) и лиц (hp-…) уникальны; обязательные поля;

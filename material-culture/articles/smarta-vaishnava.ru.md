@@ -1,4 +1,4 @@
-<!-- GoRuLila · статья · id: art-smarta-vaishnava · язык: ru · пара: smarta-vaishnava.en.md
+<!-- GauraLila · статья · id: art-smarta-vaishnava · язык: ru · пара: smarta-vaishnava.en.md
      Карточки к статье: material-culture/items/smarta.yaml. Источники — в сносках. -->
 
 # Смарты и вайшнавы в Навадвипе времён Махапрабху
