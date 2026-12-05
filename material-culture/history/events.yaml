@@ -700,8 +700,8 @@
   evidence: later-chronicle
   disputed: {ru: "Захват Читтагонга Трипурой — 1512 (Кампос по «Раджмале») или 1513 (Бхадури); чей был порт в 1517 г. — Аракана или Бенгалии — португальские и английские авторы спорят.", en: "Tripura's capture of Chittagong is dated 1512 (Campos after the Rajmala) or 1513 (Bhaduri); whose port it was in 1517 — Arakan's or Bengal's — Portuguese and English authors dispute."}
 
-- id: hv-1514-ramakeli-sultan-order
-  date: {year: 1514, month: 6, precision: circa}
+- id: hv-1513-ramakeli-sultan-order
+  date: {year: 1513, month: 11, precision: circa}
   title: {ru: "Махапрабху в Рамакели; султан велит не чинить Ему препятствий", en: "Mahaprabhu at Ramakeli; the sultan orders that He be left unhindered"}
   text:
     ru: "Направляясь к Вриндавану, Махапрабху приходит к столице и несколько дней живёт в Рамакели; на киртан сбегается вся округа, и даже мусульмане кланяются издали. Котвал доносит султану, описывая Господа так, будто сам стал Его поклонником. Хусейн-шах рассуждает: за кем без жалованья идут тысячи — тот не простой человек, — и велит, чтобы ни кази, ни стражник не мешали Ему идти куда угодно. Ночью к Господу тайно приходят министры Дабир Кхас и Сакар Маллик — будущие Рупа и Санатана. В память об этом в Рамакели и поныне каждый июнь бывает большая ярмарка."
@@ -710,13 +710,13 @@
   region: bengal
   persons: ["@mahaprabhu", hp-husain-shah, "@gauda-sultan", "@rupa-gosvami", "@sanatana-gosvami", "@keshava-vasu"]
   places: ["#ramakeli", "#gauda"]
-  sources: ["Sarkar (ed.), History of Bengal II (1948), p. 152 (через scholarship-facts № 98)", "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 34–35"]
-  hagiography: ["ЧЧ Мадхья 1.166–218", "ЧБ Антья 4.5–78"]
+  sources: ["Sarkar (ed.), History of Bengal II (1948), p. 152 (через scholarship-facts № 98)", "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 34–35", "Majumdar, Śrīcaitanyacaritera upādāna (1959), гл. 1 (через scholarship-facts № 109)"]
+  hagiography: ["ЧЧ Мадхья 1.166–218", "ЧЧ Мадхья 16.85", "ЧБ Антья 4.5–78"]
   lila_events: [ev-ramakeli-rupa-sanatana, ev-gauda-sultan-sees-crowds, ev-lord-calls-narottama-ramakeli]
   items: [mc-ramakeli, mc-sultan-gauda]
   period: P13
   evidence: hagiography
-  disputed: {ru: "Год — 1514 или 1515 (Шака 1436–37) по расчёту хронологии ЧЧ; месяц джйештха — по местному преданию (Абид Али). Чураманидас (кон. XVI в.) пишет, будто султан сам приходил к Господу, — другие жития этого не подтверждают.", en: "The year is 1514 or 1515 (Shaka 1436–37) by reckoning the CC chronology; the month Jyaishtha follows local tradition (Abid Ali). Chudamanidasa (late 16th c.) says the sultan came to the Lord in person — other hagiographies do not confirm this."}
+  disputed: {ru: "По расчёту Б. Маджумдара, Господь вышел из Пури на Виджая-дашами 1435 г. шаки (осень 1513) и был в Рамакели в конце 1513 г.; другие относят приход к 1514 г.; ежегодная ярмарка в джйештху (июнь) — по местному преданию (Абид Али). Чураманидас (кон. XVI в.) пишет, будто султан сам приходил к Господу, — другие жития этого не подтверждают.", en: "By B. Majumdar's reckoning the Lord left Puri on Vijaya-dashami of Shaka 1435 (autumn 1513) and was at Ramakeli late in 1513; others place the visit in 1514; the annual June (Jyaishtha) fair follows local tradition (Abid Ali). Chudamanidasa (late 16th c.) says the sultan came to the Lord in person — other hagiographies do not confirm this."}
 
 - id: hv-1514-sanatana-imprisoned
   date: {year: 1514, precision: range, to: 1515}
@@ -736,8 +736,8 @@
   evidence: hagiography
   disputed: {ru: "Сумма подкупа: ЧЧ — семь тысяч золотых; по местному преданию у Абид Али тюремщиком был шейх Хаббу из Фатхпура; «Чуринджиттак-калика» — лакх рупий.", en: "The bribe: the CC says seven thousand gold coins; local tradition in Abid Ali names the jailer as Shaikh Habbu of Fatehpur; the Churinjittak-kalika speaks of a lakh of rupees."}
 
-- id: hv-1514-pichhalda-truce
-  date: {year: 1514, precision: circa}
+- id: hv-1513-pichhalda-truce
+  date: {year: 1513, month: 10, precision: circa}
   title: {ru: "Перемирие на границе: мусульманский правитель везёт Господа через реку", en: "Truce on the frontier: the Muslim governor ferries the Lord across the river"}
   text:
     ru: "Когда Махапрабху шёл из Пури в Бенгалию, путь преграждала пограничная река; дальше начинались владения султана, где правил мусульманин, известный как пьяница и злодей. Его шпион, переодевшись, пробрался на орийскую заставу, увидел Господа и вернулся с рассказом, перевернувшим сердце господина. Правитель сам пришёл без оружия, с семью слугами, в одежде индуса, заключил перемирие с наместником Пратапарудры, склонился к стопам Господа и на десяти судах с охраной перевёз Его через опасные воды до Пичхалды. Ненадолго война отступила перед киртаном."
@@ -946,3 +946,198 @@
   items: [mc-mint-treasury]
   period: P14
   evidence: hagiography
+
+# ───────────── 1520–1533: Нусрат-шах, Бабур, португальцы ─────────────
+- id: hv-1522-golconda-raid
+  date: {year: 1522, precision: circa}
+  title: {ru: "Набег Голконды на южную Ориссу", en: "Golconda raids southern Orissa"}
+  text:
+    ru: "Султан Кули Кутб-шах Голкондский нападает на южные владения Ориссы, отнимая у Пратапарудры то, что осталось за Годавари. После войн с Виджаянагарой это новый удар по державе гаджапати. Царь всё реже бывает в Пури, а когда приезжает — ищет утешения у стоп Джаганнатхи и в общении с преданными Махапрабху."
+    en: "Sultan Quli Qutb Shah of Golconda attacks Orissa's southern territories, taking from Prataparudra what remained beyond the Godavari. After the wars with Vijayanagara it is a fresh blow to the Gajapati state. The king is in Puri less and less, and when he comes he seeks consolation at Jagannatha's feet and in the company of Mahaprabhu's devotees."
+  kind: war
+  region: [south-india, orissa]
+  persons: [hp-quli-qutb-shah, "@prataparudra"]
+  places: ["#godavari"]
+  sources: ["Banerji, History of Orissa I (1930), p. 329–330 (через scholarship-facts № 141)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P14
+  evidence: scholarship
+
+- id: hv-1524-nusrat-tirhut-hajipur
+  date: {year: 1524, precision: circa}
+  title: {ru: "Нусрат-шах берёт Тирхут, Хаджипур и Монгхир", en: "Nusrat Shah takes Tirhut, Hajipur and Monghyr"}
+  text:
+    ru: "Пользуясь смутой в Дели, Нусрат-шах нарушает отцовский договор с Лоди: вторгается в Тирхут, казнит его раджу и ставит наместником зятя, затем берёт Хаджипур — им правит другой зять, Махдум-и-Алам, — и крепость Монгхир на Ганге, которую доверяет полководцу Кутб-хану. Хаджипур, где сходились пути и шла торговля конями, стал западным оплотом Бенгалии. Через этот край ещё недавно прошёл в Бенгалию путь паломников из Варанаси."
+    en: "Taking advantage of the turmoil in Delhi, Nusrat Shah breaks his father's treaty with the Lodis: he invades Tirhut, puts its raja to death and makes his son-in-law governor, then takes Hajipur — ruled by another son-in-law, Makhdum-i-Alam — and the fortress of Monghyr on the Ganga, entrusted to the general Qutb Khan. Hajipur, where roads met and horses were traded, became Bengal's western bulwark. Pilgrims from Varanasi had only recently passed through this country into Bengal."
+  kind: war
+  region: [bengal, north-india]
+  persons: [hp-nusrat-shah, hp-makhdum-i-alam]
+  places: ["#tirhut", "#hajipur", "#munger"]
+  sources: ["Stewart, History of Bengal (1813), p. 115"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P14
+  evidence: later-chronicle
+  disputed: {ru: "Стюарт не даёт года; поход относят ко времени между смертью Сикандара Лоди (1517) и Панипатом (1526).", en: "Stewart gives no year; the campaign is placed between Sikandar Lodi's death (1517) and Panipat (1526)."}
+
+- id: hv-1526-panipat
+  date: {year: 1526, month: 4, day: 21, precision: exact}
+  title: {ru: "Панипат: Бабур разбивает Ибрахима Лоди; афганцы бегут в Бенгалию", en: "Panipat: Babur defeats Ibrahim Lodi; Afghans flee to Bengal"}
+  text:
+    ru: "На поле у Панипата Бабур, правитель Кабула, с пушками и конницей разбивает огромное войско делийского султана Ибрахима Лоди; Ибрахим гибнет в бою. Индостаном теперь правят Великие Моголы. Разбитые афганские вожди уходят вниз по Ганге в Бенгалию; Нусрат-шах принимает их радушно, назначает содержание, а брат Ибрахима, Махмуд Лоди, приводит с собой дочь покойного султана — Нусрат берёт её в жёны. Эта щедрость к врагам Бабура вскоре навлечёт на Бенгалию его гнев."
+    en: "On the field of Panipat Babur, ruler of Kabul, with guns and cavalry defeats the vast army of Sultan Ibrahim Lodi of Delhi; Ibrahim falls in battle. The Great Mughals now rule Hindustan. The beaten Afghan chiefs go down the Ganga into Bengal; Nusrat Shah welcomes them with pensions, and Ibrahim's brother Mahmud Lodi brings with him a daughter of the late sultan, whom Nusrat marries. This generosity to Babur's enemies will soon draw his anger on Bengal."
+  kind: war
+  region: north-india
+  persons: [hp-babur, hp-ibrahim-lodi, hp-mahmud-lodi, hp-nusrat-shah]
+  places: []
+  sources: ["Babur-nama, tr. Beveridge, II (1922), p. 472–475", "Stewart, History of Bengal (1813), p. 115", "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 3 (через scholarship-facts № 114)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P14
+  evidence: epoch-source
+
+- id: hv-1526-bara-sona-masjid
+  date: {year: 1526, precision: circa}
+  title: {ru: "Большая Золотая мечеть в Гауде", en: "The Great Golden Mosque at Gauda"}
+  text:
+    ru: "Нусрат-шах завершает в Гауде Бара-Сона-масджид — крупнейшую постройку города: кирпич, облицованный камнем, около 60 × 24 м, с башенками по углам и двором 60 × 60 м за арочными воротами. Позолоченные некогда купола дали ей имя «Золотой». Надпись с полным титулом султана — «Насрат-шах, сын султана Ала-ад-дина Хусейн-шаха» — уцелела, и по ней хронисты потом выверяли родословную династии."
+    en: "Nusrat Shah completes the Bara Sona Masjid at Gauda, the city's largest building: brick faced with stone, about 60 × 24 m, with corner turrets and a 60 × 60 m courtyard behind arched gateways. Its once-gilded domes gave it the name 'Golden'. The inscription with the sultan's full title — 'Nasrat Shah, son of Sultan Ala-ud-din Husain Shah' — survived, and chroniclers later checked the dynasty's genealogy by it."
+  kind: building
+  region: bengal
+  persons: [hp-nusrat-shah]
+  places: ["#gauda"]
+  sources: ["Stewart, History of Bengal (1813), p. 117–118", "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 35, 45–46 (через scholarship-facts № 164)"]
+  hagiography: []
+  lila_events: []
+  items: [mc-gauda-citadel, mc-masons-terracotta]
+  period: P14
+  evidence: epoch-source
+  disputed: {ru: "Стюарт: «закончена в 932 г. х.» (1525/26); иногда постройку приписывают Хусейн-шаху, начавшему её.", en: "Stewart: 'finished AH 932' (1525/26); the building is sometimes credited to Husain Shah, who began it."}
+
+- id: hv-1528-melo-captivity
+  date: {year: 1528, precision: range, to: 1529}
+  title: {ru: "Мартин Афонсу де Мелу в плену у бенгальского наместника", en: "Martim Afonso de Melo captive of a Bengal governor"}
+  text:
+    ru: "Буря выбросила корабли португальского капитана Мартина Афонсу де Мелу на мели у берегов Аракана, и рыбаки, обещав проводить до Читтагонга, привели их в Чакарию — к наместнику Худа-Бахш-хану. Тот нанял португальцев воевать с соседом, а после победы заточил их. Рассказывали, что местные брахманы принесли в жертву юного племянника капитана. В 1529 г. богатый персидский купец Ходжа Шихаб-ад-дин, чей корабль португальцы захватили и вернули, выкупил пленников за три тысячи крузадо."
+    en: "A storm cast the ships of the Portuguese captain Martim Afonso de Melo onto shoals off Arakan, and fishermen who promised to guide them to Chittagong led them instead to Chakaria — to the governor Khuda Bakhsh Khan. He hired the Portuguese to fight a neighbour and after the victory imprisoned them. It was said that local brahmanas sacrificed the captain's young nephew. In 1529 a rich Persian merchant, Khwaja Shihab-ud-din, whose ship the Portuguese had seized and returned, ransomed the prisoners for three thousand cruzados."
+  kind: foreign
+  region: [bengal, sea]
+  persons: [hp-martim-afonso-de-melo]
+  places: ["#chattagrama"]
+  sources: ["Campos, History of the Portuguese in Bengal (1919), p. 30–33"]
+  hagiography: []
+  lila_events: []
+  items: [mc-hl-harmad-armada]
+  period: P14
+  evidence: scholarship
+  disputed: {ru: "Кампос, вслед за Баррошем, называет сюзереном наместника Махмуд-шаха, хотя в 1528 г. правил Нусрат-шах; рассказ о жертвоприношении — со слов португальских хронистов (Коуту объясняет его подкупом «мавров»).", en: "Campos, following Barros, names Mahmud Shah as the governor's overlord, though Nusrat Shah reigned in 1528; the sacrifice story comes from Portuguese chroniclers (Couto explains it by bribery of the 'Moors')."}
+
+- id: hv-1529-ghaghra
+  date: {year: 1529, month: 5, day: 6, precision: exact}
+  title: {ru: "Битва на Гогре и мир Бабура с Нусрат-шахом", en: "The battle on the Gogra and Babur's peace with Nusrat Shah"}
+  text:
+    ru: "Афганцы Махмуда Лоди, поддержанные Бенгалией, пытаются вернуть Индостан; бенгальское войско с лодками и слоном стоит на острове у слияния Гогры и Ганги. Бабур переправляется, и в начале мая 1529 г. бенгальцы отступают. Бабур отметит, что бенгальцы славятся как пушкари, но стреляют «наугад, не целясь». Нусрат-шах шлёт посла, и наступающие дожди и дела на западе склоняют победителя к миру: Бенгалия обещает не помогать афганцам, а границы остаются прежними."
+    en: "Mahmud Lodi's Afghans, backed by Bengal, try to regain Hindustan; the Bengal army with boats and an elephant holds an island near the meeting of the Gogra and the Ganga. Babur crosses, and in early May 1529 the Bengalis fall back. Babur notes that Bengalis are famed as gunners but fire 'at random, not at a mark'. Nusrat Shah sends an envoy, and the coming rains and business in the west incline the victor to peace: Bengal promises not to help the Afghans, and the frontiers remain as they were."
+  kind: war
+  region: [bengal, north-india]
+  persons: [hp-babur, hp-nusrat-shah, hp-mahmud-lodi]
+  places: []
+  sources: ["Babur-nama, tr. Beveridge, II (1922), p. 667–676", "Stewart, History of Bengal (1813), p. 115–116"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P14
+  evidence: epoch-source
+  disputed: {ru: "Стюарт ставит бегство афганцев «у Хидери» и мир в 936 г. х. (1529/30); Бабур даёт день боя — 6 мая 1529 г. (по ночным событиям 5 мая).", en: "Stewart places the Afghan rout 'at Hideri' and the peace in AH 936 (1529/30); Babur gives the battle day as 6 May 1529 (after the events of the night of 5 May)."}
+
+- id: hv-1530-kadam-rasul
+  date: {year: 1530, precision: circa}
+  title: {ru: "Кадам-расул: след стопы Пророка в Гауде", en: "Qadam Rasul: the Prophet's footprint at Gauda"}
+  text:
+    ru: "Нусрат-шах строит в цитадели Гауды небольшое святилище Кадам-расул для камня со следом стопы Пророка, привезённого, по преданию, из Аравии. Купольный павильон с верандой стоит у самого вала, недалеко от ворот Дакхил-дарваза. Для мусульман Гауды это место паломничества; у индусов того же времени есть свои святые следы стоп — Вишнупада в Гае, которую посетил Нимай."
+    en: "Nusrat Shah builds within the citadel of Gauda a small shrine, the Qadam Rasul, for a stone bearing the Prophet's footprint, brought, tradition says, from Arabia. The domed pavilion with its veranda stands near the rampart, not far from the Dakhil Darwaza gate. For the Muslims of Gauda it is a place of pilgrimage; the Hindus of the same age have their own sacred footprints — the Vishnupada at Gaya, which Nimai visited."
+  kind: building
+  region: bengal
+  persons: [hp-nusrat-shah]
+  places: ["#gauda", "#gaya"]
+  sources: ["Abid Ali, Memoirs of Gaur and Pandua (1931), p. 35", "Stewart, History of Bengal (1813), p. 118", "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 130–132"]
+  hagiography: []
+  lila_events: []
+  items: [mc-gauda-citadel]
+  period: P14
+  evidence: epoch-source
+  disputed: {ru: "Абид Али — 1530 г. (937 г. х.); Стюарт — «воздвигнут в 939 г.» (1532/33).", en: "Abid Ali gives 1530 (AH 937); Stewart 'erected in 939' (1532/33)."}
+
+- id: hv-1530-saptagram-mosque
+  date: {year: 1530, precision: year}
+  title: {ru: "Соборная мечеть Нусрат-шаха в Саптаграме", en: "Nusrat Shah's congregational mosque at Saptagram"}
+  text:
+    ru: "В порту Саптаграм, торговом сердце западной Бенгалии, Нусрат-шах ставит соборную мечеть. Город живёт смешанно: купцы-индусы, мусульманские чиновники, моряки со всех берегов. Неподалёку, в доме купца Уддхараны Датты, Нитьянанда с преданными подолгу и без помех пел киртан — мечеть и киртан звучали в одном городе."
+    en: "In the port of Saptagram, the trading heart of western Bengal, Nusrat Shah builds a congregational mosque. The town lives mixed: Hindu merchants, Muslim officials, sailors from every coast. Nearby, in the house of the merchant Uddharana Datta, Nityananda and the devotees sang kirtan long and unhindered — mosque and kirtan sounded in the same town."
+  kind: building
+  region: bengal
+  persons: [hp-nusrat-shah, "@nityananda", "@uddharana-datta"]
+  places: ["#saptagrama"]
+  sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 239 (через socform-facts)"]
+  hagiography: ["ЧБ Антья 5.443–468"]
+  lila_events: []
+  items: [mc-ports-chittagong-satgaon]
+  period: P14
+  evidence: epoch-source
+
+- id: hv-1530-babur-death
+  date: {year: 1530, month: 12, precision: year}
+  title: {ru: "Смерть Бабура; на престол восходит Хумаюн", en: "Death of Babur; Humayun ascends the throne"}
+  text:
+    ru: "В Агре умирает Бабур, и падишахом становится его сын Хумаюн. Афганские вожди тотчас поднимаются вновь: Махмуд Лоди берёт Джаунпур, в Бихаре набирает силу Шер-хан Сур, а султан Гуджарата Бахадур-шах грозит самой Агре. Нусрат-шах, вопреки миру с Бабуром, помогает афганцам и в 1532 г. шлёт посла в Гуджарат заключать союз."
+    en: "Babur dies at Agra, and his son Humayun becomes emperor. The Afghan chiefs rise again at once: Mahmud Lodi takes Jaunpur, Sher Khan Sur grows strong in Bihar, and Sultan Bahadur Shah of Gujarat threatens Agra itself. Nusrat Shah, despite his peace with Babur, aids the Afghans and in 1532 sends an envoy to Gujarat to make an alliance."
+  kind: political
+  region: north-india
+  persons: [hp-babur, hp-humayun, hp-mahmud-lodi, hp-sher-shah, hp-nusrat-shah]
+  places: ["#agra"]
+  sources: ["Stewart, History of Bengal (1813), p. 116–117"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P14
+  evidence: later-chronicle
+
+- id: hv-1532-nusrat-death
+  date: {year: 1532, precision: year}
+  title: {ru: "Нусрат-шах убит у гробницы отца", en: "Nusrat Shah killed at his father's tomb"}
+  text:
+    ru: "Нусрат-шах, придя помолиться к гробнице отца в Гауде, пригрозил наказать провинившегося евнуха; товарищи того, измученные его гневом, убили султана прежде, чем он вернулся во дворец. На трон знать возводит его сына Ала-ад-дина Фируз-шаха, но через три месяца юношу убивает родной дядя — Махмуд, один из восемнадцати сыновей Хусейн-шаха. Так «обычай Бенгалии», о котором писал Бабур, напомнил о себе всего за год до ухода Махапрабху."
+    en: "Nusrat Shah, coming to pray at his father's tomb in Gauda, threatened to punish an offending eunuch; the man's fellows, worn out by his temper, killed the sultan before he returned to the palace. The nobles enthrone his son Ala-ud-din Firuz Shah, but three months later the youth is killed by his own uncle Mahmud, one of Husain Shah's eighteen sons. So the 'custom of Bengal' Babur wrote of reasserted itself just a year before Mahaprabhu's departure."
+  kind: political
+  region: bengal
+  persons: [hp-nusrat-shah, hp-firuz-shah-iii, hp-mahmud-shah-iii]
+  places: ["#gauda"]
+  sources: ["Stewart, History of Bengal (1813), p. 117–118", "Sarkar (ed.), History of Bengal II (1948), p. 152–160 (через scholarship-facts № 99)"]
+  hagiography: []
+  lila_events: []
+  items: [mc-hl-who-kills-the-king, mc-habshi-court]
+  period: P14
+  evidence: later-chronicle
+  disputed: {ru: "Саркар: Нусрат — до 1532 г., Фируз — 1532–33, Махмуд — с 1533; Стюарт: убийство Нусрата в 940 г. х. (1533/34), иные историки — в 943 г. х.", en: "Sarkar: Nusrat until 1532, Firuz 1532–33, Mahmud from 1533; Stewart puts Nusrat's murder in AH 940 (1533/34), other historians in AH 943."}
+
+- id: hv-1533-mahaprabhu-disappearance
+  date: {year: 1533, month: 6, day: 29, precision: circa}
+  title: {ru: "Сокрытие Махапрабху в Пури", en: "Mahaprabhu's disappearance in Puri"}
+  text:
+    ru: "В месяц ашадха 1533 г. (Шака 1455) в Пури Шри Чайтанья Махапрабху скрывается от глаз мира; жития по-разному говорят о том, как это произошло, и единодушны в одном — Господь вошёл в Свою вечную лилу. В Гауде в том же году новый султан Махмуд-шах, убивший племянника, принимает португальских послов и вскоре велит их схватить; Пратапарудре, утратившему южные земли, остаётся несколько лет жизни. Для преданных Бенгалии и Ориссы начинается время разлуки, и они собирают воспоминания, из которых родятся жития."
+    en: "In the month of Ashadha 1533 (Shaka 1455) Sri Chaitanya Mahaprabhu withdraws from the world's sight in Puri; the hagiographies speak differently of how it happened and agree on one thing — the Lord entered His eternal lila. In Gauda that same year the new sultan Mahmud Shah, who has killed his nephew, receives Portuguese envoys and soon orders them seized; Prataparudra, bereft of his southern lands, has a few years left to live. For the devotees of Bengal and Orissa the time of separation begins, and they gather the memories from which the hagiographies will be born."
+  kind: religious
+  region: orissa
+  persons: ["@mahaprabhu", "@prataparudra", hp-mahmud-shah-iii]
+  places: ["#puri"]
+  sources: ["Majumdar, Śrīcaitanyacaritera upādāna (1959), гл. 1 (хронология; через scholarship-facts № 106–110)"]
+  hagiography: ["Лочан Дас, «Чайтанья-мангала» (изд. 1983), заключительная часть", "ЧЧ Антья 20 (последние лилы)"]
+  lila_events: [ev-lord-disappearance, ev-devotees-lament-after-disappearance]
+  items: []
+  period: P15
+  evidence: hagiography
+  disputed: {ru: "Б. Маджумдар переводит традиционную дату (31 ашадха 1455 г. шаки) в 29 июня 1533 г. (юлиан.); жития называют разные лунные дни и разные обстоятельства ухода.", en: "B. Majumdar converts the traditional date (31 Ashadha, Shaka 1455) to 29 June 1533 (Julian); the hagiographies give different lunar days and circumstances of the departure."}

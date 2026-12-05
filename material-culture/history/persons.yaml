@@ -290,3 +290,104 @@
     en: "He lived long on the Malabar coast and knew the local language. Around 1516 he completed a description of the coasts from Africa to China, briefly describing Orissa and Bengal — their armies, trade, ships and pilgrimages to the Ganga. He died in the Philippines on Magellan's expedition."
   sources: ["Barbosa, tr. Stanley (Hakluyt, 1866), p. 177–179", "Barbosa, ed. Dames, II (1921), p. 132–134"]
   events: []
+
+- id: hp-makhdum-i-alam
+  ru: "Махдум-и-Алам"
+  en: "Makhdum-i-Alam"
+  life: "ум. ок. 1533"
+  role: {ru: "зять Нусрат-шаха, наместник Хаджипура", en: "son-in-law of Nusrat Shah, governor of Hajipur"}
+  summary:
+    ru: "Правил Хаджипуром — западным оплотом Бенгалии. Когда Махмуд-шах убил юного Фируз-шаха, Махдум-и-Алам восстал и заключил союз с Шер-ханом, правителем Бихара; эта распря открыла Шер-хану путь в Бенгалию."
+    en: "He governed Hajipur, Bengal's western bulwark. When Mahmud Shah killed the young Firuz Shah, Makhdum-i-Alam rebelled and allied himself with Sher Khan, ruler of Bihar; this quarrel opened Sher Khan's road into Bengal."
+  sources: ["Stewart, History of Bengal (1813), p. 115, 118–119", "Babur-nama, tr. Beveridge, II (1922), p. 671 n."]
+  events: []
+
+- id: hp-firuz-shah-iii
+  ru: "Ала-ад-дин Фируз-шах (III)"
+  en: "Ala-ud-din Firuz Shah (III)"
+  life: "правил 1532–1533, около трёх месяцев"
+  role: {ru: "султан Бенгалии, сын Нусрат-шаха", en: "Sultan of Bengal, son of Nusrat Shah"}
+  summary:
+    ru: "Возведён на трон знатью после убийства отца и через несколько месяцев убит дядей Махмудом. При нём, по преданию, был заказан бенгальский перевод части «Махабхараты» — Шриварой."
+    en: "Raised to the throne by the nobles after his father's murder and killed a few months later by his uncle Mahmud. Tradition connects his name with a Bengali rendering of part of the Mahabharata."
+  sources: ["Stewart, History of Bengal (1813), p. 118", "Campos, History of the Portuguese in Bengal (1919), p. 34"]
+  events: []
+
+- id: hp-mahmud-shah-iii
+  ru: "Гияс-ад-дин Махмуд-шах (III)"
+  en: "Ghiyas-ud-din Mahmud Shah (III)"
+  life: "правил 1533–1538; ум. 1538"
+  role: {ru: "последний независимый султан Бенгалии из Хусейн-шахи", en: "last independent Husain Shahi Sultan of Bengal"}
+  summary:
+    ru: "Сын Хусейн-шаха, захвативший трон, убив племянника Фируз-шаха. Сначала враждовал с португальцами — велел схватить посольство Мелу, — затем, теснимый Шер-ханом, просил их помощи и дал им таможни в Читтагонге и Саптаграме. Откупился от Шер-хана, но в 1538 г. потерял Гауду и умер от ран в стане Хумаюна. По португальским слухам, при его дворе было десять тысяч женщин."
+    en: "A son of Husain Shah who seized the throne by killing his nephew Firuz Shah. At first hostile to the Portuguese — he had Melo's embassy seized — then, pressed by Sher Khan, he begged their help and gave them the custom-houses of Chittagong and Saptagram. He bought off Sher Khan but in 1538 lost Gauda and died of his wounds in Humayun's camp. Portuguese gossip credited his court with ten thousand women."
+  sources: ["Stewart, History of Bengal (1813), p. 118–121", "Campos, History of the Portuguese in Bengal (1919), p. 31–41", "Sarkar (ed.), History of Bengal II (1948), p. 152–160"]
+  events: []
+
+# ───────────── Моголы и Суры ─────────────
+- id: hp-babur
+  ru: "Захир-ад-дин Мухаммад Бабур"
+  en: "Zahir-ud-din Muhammad Babur"
+  life: "1483–1530; падишах Индостана 1526–1530"
+  role: {ru: "основатель империи Великих Моголов, автор записок «Бабур-наме»", en: "founder of the Mughal empire, author of the Babur-nama memoirs"}
+  summary:
+    ru: "Правитель Кабула, разбивший Ибрахима Лоди при Панипате (1526). В записках оставил наблюдения о Бенгалии: о «чтимой должности» вместо наследственной власти, о государе, обязанном собрать собственную казну, о бенгальских пушкарях. В 1529 г. на Гогре разбил афганцев и бенгальцев и заключил мир с Нусрат-шахом."
+    en: "Ruler of Kabul who defeated Ibrahim Lodi at Panipat (1526). His memoirs record observations on Bengal: the honour paid to the office rather than to hereditary right, the king bound to gather his own treasure, the Bengali gunners. In 1529 on the Gogra he defeated the Afghans and Bengalis and made peace with Nusrat Shah."
+  sources: ["Babur-nama, tr. Beveridge, II (1922), p. 472–475, 482–483, 667–676"]
+  events: []
+
+- id: hp-humayun
+  ru: "Насир-ад-дин Хумаюн"
+  en: "Nasir-ud-din Humayun"
+  life: "1508–1556; падишах 1530–1540 и 1555–1556"
+  role: {ru: "второй Великий Могол", en: "second Mughal emperor"}
+  summary:
+    ru: "Сын Бабура. В 1538 г. занял опустошённую Гауду, переименовал её в Джаннатабад («город рая») и три месяца провёл там в праздности, пока Шер-хан отрезал ему путь. Разбит при Чаусе (1539) и Каннаудже (1540), бежал в Персию; вернул Дели в 1555 г. и вскоре умер."
+    en: "Babur's son. In 1538 he occupied ravaged Gauda, renamed it Jannatabad ('city of paradise') and spent three idle months there while Sher Khan cut off his road. Defeated at Chausa (1539) and Kannauj (1540), he fled to Persia; he regained Delhi in 1555 and died soon after."
+  sources: ["Stewart, History of Bengal (1813), p. 121–125", "Campos, History of the Portuguese in Bengal (1919), p. 40–41"]
+  events: []
+
+- id: hp-ibrahim-lodi
+  ru: "Ибрахим Лоди"
+  en: "Ibrahim Lodi"
+  life: "правил 1517–1526; погиб при Панипате"
+  role: {ru: "последний султан Дели из династии Лоди", en: "last Lodi Sultan of Delhi"}
+  summary:
+    ru: "Сын Сикандара Лоди. Его суровость оттолкнула афганскую знать, часть которой призвала Бабура. Погиб в битве при Панипате 21 апреля 1526 г.; его дочь потом стала женой бенгальского султана Нусрат-шаха."
+    en: "Son of Sikandar Lodi. His harshness alienated the Afghan nobles, some of whom called in Babur. He fell at Panipat on 21 April 1526; his daughter later became the wife of Sultan Nusrat Shah of Bengal."
+  sources: ["Babur-nama, tr. Beveridge, II (1922), p. 472–475", "Stewart, History of Bengal (1813), p. 115"]
+  events: []
+
+- id: hp-mahmud-lodi
+  ru: "Махмуд Лоди"
+  en: "Mahmud Lodi"
+  life: "ум. ок. 1542"
+  role: {ru: "брат Ибрахима Лоди, вождь афганцев после Панипата", en: "brother of Ibrahim Lodi, leader of the Afghans after Panipat"}
+  summary:
+    ru: "Бежал в Бенгалию, был принят Нусрат-шахом. Возглавлял попытки афганцев вернуть Индостан: разбит Бабуром на Гогре (1529), после смерти Бабура занял Джаунпур, затем уступил первенство Шер-хану."
+    en: "He fled to Bengal and was received by Nusrat Shah. He led the Afghans' attempts to regain Hindustan: defeated by Babur on the Gogra (1529), he took Jaunpur after Babur's death and later yielded leadership to Sher Khan."
+  sources: ["Stewart, History of Bengal (1813), p. 115–117", "Babur-nama, tr. Beveridge, II (1922), p. 667–676"]
+  events: []
+
+- id: hp-sher-shah
+  ru: "Шер-шах Сур (Шер-хан)"
+  en: "Sher Shah Sur (Sher Khan)"
+  life: "ок. 1486–1545; падишах 1540–1545"
+  role: {ru: "афганский правитель Бихара, завоеватель Бенгалии и Индостана", en: "Afghan ruler of Bihar, conqueror of Bengal and Hindustan"}
+  summary:
+    ru: "Сверстник Махапрабху, начинавший мелким джагирдаром в Бихаре. Разбил бенгальские войска у Сураджгарха (ок. 1534), взял Гауду (1538), изгнал Хумаюна после Чаусы (1539) и Каннауджа (1540) и стал падишахом. Устроил дороги с караван-сараями, почту и новую серебряную рупию. Погиб при осаде Калинджара в 1545 г. Не путать с @sher-khan — патханом, наместником в Уткале, обращённым Шьямананандой."
+    en: "A contemporary of Mahaprabhu who began as a minor jagirdar in Bihar. He defeated Bengal's armies near Surajgarh (c. 1534), took Gauda (1538), drove out Humayun after Chausa (1539) and Kannauj (1540) and became emperor. He built roads with caravanserais, a post and a new silver rupee. He was killed besieging Kalinjar in 1545. Not to be confused with @sher-khan, the Pathan governor in Utkala converted by Shyamananda."
+  sources: ["Stewart, History of Bengal (1813), p. 118–125, 144", "Campos, History of the Portuguese in Bengal (1919), p. 36–41"]
+  events: []
+
+# ───────────── Португальцы (продолжение) ─────────────
+- id: hp-martim-afonso-de-melo
+  ru: "Мартин Афонсу де Мелу (Жузарте)"
+  en: "Martim Afonso de Melo (Jusarte)"
+  life: "в Бенгалии 1528–1529 и 1533–1536"
+  role: {ru: "португальский капитан, пленник и затем советник бенгальского султана", en: "Portuguese captain, prisoner and later adviser to the Sultan of Bengal"}
+  summary:
+    ru: "Дважды попадал в плен в Бенгалии: в 1528 г. у наместника Чакарии (выкуплен в 1529 г.) и в 1533–34 г., когда его посольство было вероломно схвачено в Читтагонге по приказу Махмуд-шаха. Позже стал советником того же султана против Шер-хана и добился для португальцев таможен в Читтагонге и Саптаграме."
+    en: "Twice a captive in Bengal: in 1528 of the governor of Chakaria (ransomed in 1529) and in 1533–34, when his embassy was treacherously seized at Chittagong on Mahmud Shah's orders. Later he became that same sultan's adviser against Sher Khan and won for the Portuguese the custom-houses of Chittagong and Saptagram."
+  sources: ["Campos, History of the Portuguese in Bengal (1919), p. 30–40"]
+  events: []
