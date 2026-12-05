@@ -1463,7 +1463,9 @@
       39–40; камини — Пак-пранали, с. 456. Эпоха: «Айн-и Акбари» — риса «столько видов, что если собрать по зёрнышку
       каждого, наполнится большой сосуд»; Мукундарам (ок. 1590) — «пятьдесят видов» риса и блюд у Кхулланы, каша из
       рисовой сечки (*кхудер джау*) у бедняка. Ачая (1998): «Шунья-пурана» насчитывает в Бенгалии полсотни сортов
-      риса; выше всех ставились зимние пересаженные *шали* (*маха-шали* — для царей и почётных гостей).
+      риса; выше всех ставились зимние пересаженные *шали* (*маха-шали* — для царей и почётных гостей). Сверка с
+      оригиналом «Шунья-пураны» (изд. Васу 1907, с. 113–115): в перечне не «полсотни», а около 120 названий (ядро
+      главы — до XV в., рукописи поздние) — см. mc-sp-rice-names.
     en: >-
       shali rice in a mound with yellow ghee — CC Madhya 3.44, 15.207–208 (three manas of rice), Antya 6.110, 12.125;
       shalikachati paddy for chida — Antya 10.27; atapa (unparboiled) — ibid.; new rice in Hemanta — Jayananda's
@@ -1472,7 +1474,8 @@
       so many kinds that a grain of each would fill a large vessel'; Mukundaram (c. 1590) — 'fifty kinds' of rice and
       dishes at Khullana's, gruel of broken rice (*khuder jau*) for a poor man. Achaya (1998): the Shunya Purana
       counts some fifty rice kinds in Bengal; highest rated were the transplanted winter *shali* rices (*mahashali*
-      for kings and honoured guests).
+      for kings and honoured guests). Checked against the Shunya Purana (ed. Vasu 1907, pp. 113–115): the list has not
+      'some fifty' but about 120 names (chapter core pre-15th c., late manuscripts) — see mc-sp-rice-names.
   text:
     ru: >-
       Рис бывает разный: зимний «аман», собираемый в хеманту (ноябрь — декабрь), когда «по всему миру появляется новый
@@ -1504,7 +1507,8 @@
             "Пак-пранали, с. 456 (камини — лучший рис для пайаса)",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 121",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36, 140–141",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 19, s.v. Bengali food; p. 209, s.v. rice"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 19, s.v. Bengali food; p. 209, s.v. rice",
+            "«Шунья-пурана», изд. Н. Васу 1907, с. 113–115 — перечень ок. 120 названий риса (≈115 без повторов); перевод — primary/shunya-purana/01-rice.md; см. mc-sp-rice-names"]
   images: []
   game: {model: "большой глиняный горшок с рисом; горка белого риса на банановом листе с лужицами жёлтого гхи",
          where: ["mishra-house/kitchen"]}

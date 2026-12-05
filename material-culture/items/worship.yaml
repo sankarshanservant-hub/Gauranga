@@ -172,7 +172,8 @@
   sources: ["HJ 1903, s.v. CHOWRY, p. 214–215 (чамара — хвост тибетского яка на украшенной рукояти, знак царской власти)",
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 181, 215",
             "Michell (ed.), Brick Temples of Bengal (1983), p. 138, 144, 172 (гопи с опахалами и чамарами; гайен панчали с чамарой в правой руке)",
-            "Хари-бхакти-виласа 8.227–234 (санскр., ОД)"]
+            "Хари-бхакти-виласа 8.227–234 (санскр., ОД)",
+            "«Шунья-пурана», изд. Н. Васу 1907, с. 77.14 — опахала-чамара у ложа святыни; перевод — primary/shunya-purana/02-dharma-rites.md §9"]
   images: []
   game: {model: "чамара: белый пучок хвоста яка ~45 см на рукояти 25 см (дерево/серебро); зонт-чхатра с бахромой;
          веер из пальмового листа", where: ["mishra-house/thakur-ghar", "navadvipa/shrivasa-house"]}
@@ -688,7 +689,8 @@
             "Eaton, The Rise of Islam and the Bengal Frontier (1993), гл. 4",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 31, 90–93",
             "Dimock, «Hinduism and Islam in Medieval Bengal», in Baumer (ed.), Aspects of Bengali History and Society (1975), p. 2–6",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 237–240"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 237–240",
+            "«Шунья-пурана», изд. Н. Васу 1907, с. 140–142 («Гнев Ниранджана» — народная память о мусульманском нашествии, ⚠ поздн.); перевод — primary/shunya-purana/03-rushma.md; см. mc-sp-niranjan-wrath"]
   images: []
   game: {model: "персонажи: кази в тюрбане и длинной одежде, сборщик налогов, портной", where: ["navadvipa/lane"],
          notes: "без карикатуры; одежда мусульман эпохи — у исполнителя dress"}

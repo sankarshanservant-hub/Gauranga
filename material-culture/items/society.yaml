@@ -576,7 +576,8 @@
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 440–441",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 87, 106, 141",
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 135, 207, 223, 228",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31, 56, 98; перевод — primary/chandimangal/02-market.md"]
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31, 56, 98; перевод — primary/chandimangal/02-market.md",
+            "«Шунья-пурана», изд. Н. Васу 1907, с. 38–40, 123 — ряды разносчиков-бесати, «рынок Дхармы» на крош дороги; перевод — primary/shunya-purana/02-dharma-rites.md; см. mc-sp-dharma-fair"]
   images: [{file: "material-culture/img/solvyns-1799-market-scene-calcutta.jpg", license: "PD (Public Domain Mark 1.0)",
             author: "F. B. Solvyns, 1799 (Калькутта — позднее, для облика)", url: "https://wellcomecollection.org/works/sdf7rm8x"}]
   game: {model: "хат: навесы на четырёх бамбуковых столбах, товар на циновках и листьях, корзины на коромыслах; большой баньян посередине",
@@ -845,7 +846,8 @@
   sources: ["Sen 1911, с. 19–20 (изречения Кханы)",
             "Tarafdar, Husain Shahi Bengal (1965), с. 136–138",
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 150–156",
-            "Smṛititattva, Calcutta 1895, vol. I, Jyotiṣa-tattva, c. pp. 685–687; Prāyaścitta-tattva, c. pp. 527–529 — ОД"]
+            "Smṛititattva, Calcutta 1895, vol. I, Jyotiṣa-tattva, c. pp. 685–687; Prāyaścitta-tattva, c. pp. 527–529 — ОД",
+            "«Шунья-пурана», изд. Н. Васу 1907, с. 109.14–18 — снасть: лемех, клинья, штыри в ярме, борона-маи, погонная палка; перевод — primary/shunya-purana/01-rice.md; см. mc-sp-plough-tackle"]
   images: []
   game: {model: "плуг: изогнутая рукоять-грядиль из цельного дерева 1,5–2 м, железный лемех-наконечник, ярмо на двух горбатых быков; серп с зубчатым лезвием; мотыга-кодал",
          where: ["navadvipa/fields"], notes: "о молотьбе и веянии — mc-kula, о толчее — mc-dhenki"}

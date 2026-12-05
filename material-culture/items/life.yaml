@@ -883,7 +883,8 @@
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 121",
             "Tarafdar, Husain Shahi Bengal (1965), с. 138–139",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 157–160"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 157–160",
+            "«Шунья-пурана», изд. Н. Васу 1907, с. 109–112 — пахота в мāгхе, рис кустится в шраване, созревает в агрохаяне, скирда; перевод — primary/shunya-purana/01-rice.md; см. mc-sp-farming-year"]
   images: []
   game: {model: "плуг (дышло ≈ 2,5 м, рукоять, железный лемех), ярмо на пару волов, серп-каште; рисовое поле по сезонам",
          where: ["navadvipa/fields"], notes: "смена вида полей по игровому календарю"}

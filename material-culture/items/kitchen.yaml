@@ -561,13 +561,15 @@
       В житиях пока не найдено; описание по этнографии XIX в. — нужен PD-источник и проверка для XV–XVI вв. Ачая
       (1994, p. 101): о древности дхенки Бенгалии и Гангской равнины сведений мало, но раз она — «ездовое животное»
       мудреца Нарады, она достаточно стара. «Чанди-мангал» (с. 52): крестьянин, переселяясь в новый город, просит у
-      господина дхенки и веялку-кулу — оба предмета считались необходимыми для хозяйства.
+      господина дхенки и веялку-кулу — оба предмета считались необходимыми для хозяйства. Ритуальное почитание дхенки
+      засвидетельствовано в «Шунья-пуране» (изд. Васу 1907, с. 77–79; слой основной рукописи, до XVII в.).
     en: >-
       Not yet found in the hagiographies; described from 19th-c. ethnography — a PD source and a check for the
       15th–16th c. are needed. Achaya (1994, p. 101): little is known of the antiquity of the dhenki of Bengal and the
       Gangetic plain, but as it is the 'vehicle' of the sage Narada it must be fairly old. Chandi-mangal (p. 52): a
       peasant settling in the new city asks his lord for a dhenki and a kula winnowing fan — both counted as household
-      essentials.
+      essentials. Ritual honouring of the dhenki is attested in the Shunya Purana (ed. Vasu 1907, pp. 77–79;
+      base-manuscript layer, before the 17th c.).
   text:
     ru: >-
       Рис рушили в дхенки — длинном тяжёлом бревне на опоре, как качели: женщина ногой нажимает на короткий конец,
@@ -582,7 +584,8 @@
   sources: ["Day 1874, с. 29 (дхенки на веранде хижины-дхенкишалы)",
             "Achaya, Indian Food: A Historical Companion (1994), p. 101",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 52; перевод — primary/chandimangal/04-city.md",
-            "Мукундарам, «Чанди-мангал» (ок. 1590-х), изд. 1868, с. 52 — крестьянин-поселенец просит у нового господина дхенки и кулу; пер.: material-culture/primary/chandimangal/04-city.md"]
+            "Мукундарам, «Чанди-мангал» (ок. 1590-х), изд. 1868, с. 52 — крестьянин-поселенец просит у нового господина дхенки и кулу; пер.: material-culture/primary/chandimangal/04-city.md",
+            "«Шунья-пурана», изд. Н. Васу 1907, с. 77–79 («Дхенки-мангала»: дхенки — колесница Нарады, рушат ногой ритуальный рис муктахар); перевод — primary/shunya-purana/02-dharma-rites.md; см. mc-sp-dhenki-mangala"]
   images: [{file: "material-culture/img/dhenki-rice-husker-assam-photo.jpg", license: "CC-BY-SA 3.0", author: "PranjalBorah / Wikimedia Commons, CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:Dhenki_(Side_view).jpg", note: "; Wikimedia Commons."}]
   game: {model: "бревно 2–2,5 м на развилке, пест с железным кольцом, ямка в полу под навесом",
          where: ["mishra-house/backyard"]}

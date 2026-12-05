@@ -77,7 +77,8 @@
   sources: ["Bose 1881, с. 24–25 (раковиной возвещают рождение мальчика; молчание раковины — знак горя)",
             "Sen 1911, с. 171 (женщины трубят в раковины при рождении)",
             "Michell (ed.), Brick Temples of Bengal (1983), p. 157 (аскеты с колокольчиками и раковинами — терракота Баранагара, XVIII в.)",
-            "Хари-бхакти-виласа 6.155–175, 8.2–6 (санскр., ОД)"]
+            "Хари-бхакти-виласа 6.155–175, 8.2–6 (санскр., ОД)",
+            "«Шунья-пурана», изд. Н. Васу 1907, с. 62.6, 74.1–3, 79.2 — раковина и колокол при каждой службе, вечерний светильник; перевод — primary/shunya-purana/02-dharma-rites.md"]
   images: [{file: "material-culture/img/solvyns-1799-brahmin-conch-and-bell.jpg", license: "PD (Public Domain Mark 1.0)", author: "François Balthazar Solvyns", url: "https://wellcomecollection.org/works/c7q2nna4", note: "1799.; Wellcome Collection — 31179i (b11890186; image V0050393ER)."}]
   game: {model: "белая раковина Turbinella pyrum со срезанной верхушкой; медный колокольчик с рукоятью",
          where: ["mishra-house/thakur-ghar", "mishra-house/courtyard"]}

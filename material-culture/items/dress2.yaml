@@ -49,7 +49,8 @@
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409–411",
             "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 119–120",
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 89–90",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 151, 157, 176–177, 180–181"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 151, 157, 176–177, 180–181",
+            "«Шунья-пурана», изд. Н. Васу 1907, с. 108.10 — «посей хлопок — будешь носить ткань»; 112.47 — богиня прядёт нить; перевод — primary/shunya-purana/01-rice.md"]
   images: []
   game: {model: "куст хлопчатника с раскрытыми коробочками; корзина хлопка; доска с валиком; бамбуковый лук для взбивания (≈1 м)",
          where: ["mishra-house/backyard", "navadvipa/market"]}
@@ -747,7 +748,8 @@
             "Karim, Social History of the Muslims in Bengal (1959), с. 192–193",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 91–92, 116",
             "Bhushan, The Costumes and Textiles of India (1958), p. 28, 30",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 53–54; перевод — primary/chandimangal/04-city.md"]
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 53–54; перевод — primary/chandimangal/04-city.md",
+            "«Шунья-пурана», изд. Н. Васу 1907, с. 141 («Гнев Ниранджана», ⚠ поздн., XVIII в.?): чёрная шапка-тупи, лук-каман, конь, шаровары-иджар; перевод — primary/shunya-purana/03-rushma.md; см. mc-sp-niranjan-wrath"]
   images: []
   game: {model: "кази: белая длинная рубаха-джама до щиколоток, шёлковый кушак, кинжал, белая шапочка/малая чалма, кожаные туфли; слуга с павлиньим опахалом",
          where: ["navadvipa/kazi-house", "gauda/court"]}
