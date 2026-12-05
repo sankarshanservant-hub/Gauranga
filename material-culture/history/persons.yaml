@@ -90,3 +90,82 @@
   sources: ["Sarkar (ed.), History of Bengal II (1948), p. 143–152", "Stewart, History of Bengal (1813), p. 109–114", "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 33–35", "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 3"]
   same_as: "@gauda-sultan"
   events: [hv-1491-muzaffar-shah, hv-1493-husain-shah-accession, hv-1494-plunder-paiks-habshis, hv-1494-ekdala-residence]
+
+- id: hp-prince-daniyal
+  ru: "Царевич Даниял"
+  en: "Prince Daniyal"
+  life: "кон. XV — нач. XVI в."
+  role: {ru: "сын Хусейн-шаха, полководец и посол", en: "son of Husain Shah, general and envoy"}
+  summary:
+    ru: "Сын Хусейн-шаха. Возглавлял бенгальское войско у Барха и заключил от имени отца договор с Сикандаром Лоди о границе в Бихаре. По некоторым сведениям, затем был наместником завоёванной Камрупы."
+    en: "Son of Husain Shah. He led the Bengal army at Barh and concluded, on his father's behalf, the treaty with Sikandar Lodi fixing the frontier in Bihar. By some accounts he was afterwards governor of conquered Kamarupa."
+  sources: ["Stewart, History of Bengal (1813), p. 112–114", "Sarkar (ed.), History of Bengal II (1948), p. 145–147"]
+  events: []
+
+- id: hp-nilambar-kamata
+  ru: "Ниламбар, раджа Камата"
+  en: "Nilambar, Raja of Kamata"
+  life: "правил в последней четверти XV в.; низложен ок. 1498–1502"
+  role: {ru: "последний царь Камата из рода кхенов", en: "last Khen king of Kamata"}
+  summary:
+    ru: "Правитель царства Камата (Камата-Камрупа) на западе Ассама и в нынешнем Куч-Бихаре. Его столицу взяли войска Хусейн-шаха, царство было присоединено к Бенгалии до Хаджо. Ассамские предания рассказывают о взятии города хитростью."
+    en: "Ruler of the kingdom of Kamata (Kamata-Kamarupa) in western Assam and present-day Cooch Behar. Husain Shah's armies took his capital, and the kingdom was annexed to Bengal up to Hajo. Assamese traditions tell of the city's capture by stratagem."
+  sources: ["Sarkar (ed.), History of Bengal II (1948), p. 146–147"]
+  events: []
+
+- id: hp-vijay-gupta
+  ru: "Виджай Гупта"
+  en: "Vijay Gupta"
+  life: "кон. XV в.; поэма — ок. 1494"
+  role: {ru: "бенгальский поэт из Барисала, автор «Манаса-мангала» («Падма-пураны»)", en: "Bengali poet of Barisal, author of the Manasa-mangal (Padma-purana)"}
+  summary:
+    ru: "Поэт из Пхуллашри (Барисал). Его поэма о Манасе и купце Чанде — одно из первых датированных бенгальских произведений эпохи Хусейн-шаха; во вступлении он славит султана. Поэма полна бытовых подробностей: лодки, рынки, сборщики податей."
+    en: "A poet of Phullashri (Barisal). His poem on Manasa and the merchant Chand is one of the first dated Bengali works of Husain Shah's age; in the prologue he praises the sultan. The poem is full of everyday detail: boats, markets, tax collectors."
+  sources: ["Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 3", "Sarkar (ed.), History of Bengal II (1948), p. 152"]
+  events: []
+
+- id: hp-bipradas-piplai
+  ru: "Бипрадас Пиплай"
+  en: "Bipradas Piplai"
+  life: "кон. XV в.; поэма — 1495"
+  role: {ru: "бенгальский поэт, автор «Манаса-виджаи»", en: "Bengali poet, author of the Manasa-vijaya"}
+  summary:
+    ru: "Поэт из округа 24 Парганы. В «Манаса-виджае» (1495) поминает Хусейн-шаха и описывает путь купца Чанда вниз по Бхагиратхи мимо Навадвипы, Тривени и порта Саптаграм — ценный «лоцманский» перечень селений эпохи."
+    en: "A poet of the 24 Parganas. In the Manasa-vijaya (1495) he names Husain Shah and describes the merchant Chand's voyage down the Bhagirathi past Navadvipa, Triveni and the port of Saptagram — a valuable 'pilot's list' of the period's riverside places."
+  sources: ["Sarkar (ed.), History of Bengal II (1948), p. 152", "Bhaduri, Social Formation in Medieval Bengal (2001), p. 221"]
+  events: []
+
+# ───────────── Северная Индия ─────────────
+- id: hp-sikandar-lodi
+  ru: "Сикандар Лоди"
+  en: "Sikandar Lodi"
+  life: "правил 1489–1517"
+  role: {ru: "афганский султан Дели", en: "Afghan Sultan of Delhi"}
+  summary:
+    ru: "Сын Бахлула Лоди. Покорил Джаунпур и Бихар, вышел к границам Бенгалии и заключил с Хусейн-шахом договор о ненападении. Перенёс столицу в Агру."
+    en: "Son of Bahlul Lodi. He subdued Jaunpur and Bihar, reached the borders of Bengal and made a non-aggression treaty with Husain Shah. He moved the capital to Agra."
+  sources: ["Stewart, History of Bengal (1813), p. 113–114", "Sarkar (ed.), History of Bengal II (1948), p. 145–146"]
+  events: []
+
+- id: hp-husain-sharqi
+  ru: "Хусейн-шах Шарки"
+  en: "Husain Shah Sharqi"
+  life: "правил в Джаунпуре 1458–1479; ум. ок. 1505 в Бенгалии"
+  role: {ru: "последний султан Джаунпура, беглец при дворе Гауды", en: "last Sultan of Jaunpur, a refugee at the court of Gauda"}
+  summary:
+    ru: "Многолетний соперник Лоди за власть над Индостаном. Разбитый Сикандаром, нашёл приют у Хусейн-шаха Бенгальского, получил содержание и жил в Кахалгаоне; его гробница стояла близ Гауды."
+    en: "For years the Lodis' rival for Hindustan. Defeated by Sikandar, he found refuge with Husain Shah of Bengal, received a pension and lived at Kahalgaon; his tomb stood near Gauda."
+  sources: ["Stewart, History of Bengal (1813), p. 113", "Sarkar (ed.), History of Bengal II (1948), p. 145"]
+  events: []
+
+# ───────────── Португальцы ─────────────
+- id: hp-vasco-da-gama
+  ru: "Васко да Гама"
+  en: "Vasco da Gama"
+  life: "ок. 1469–1524"
+  role: {ru: "португальский мореплаватель, открывший морской путь в Индию", en: "Portuguese navigator who opened the sea route to India"}
+  summary:
+    ru: "В 1498 г. привёл корабли вокруг Африки к Каликуту. Позже вернулся в Индию с военным флотом и в 1524 г. — вице-королём, умер в Кочине. С его плавания начинается португальское присутствие в индийских морях, дошедшее при жизни Махапрабху до Бенгалии."
+    en: "In 1498 he brought his ships round Africa to Calicut. Later he returned to India with a war fleet and in 1524 as viceroy, dying at Cochin. His voyage began the Portuguese presence in Indian seas, which reached Bengal in Mahaprabhu's lifetime."
+  sources: ["Campos, History of the Portuguese in Bengal (1919), p. 12–13"]
+  events: []
