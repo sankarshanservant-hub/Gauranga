@@ -18,3 +18,13 @@
   для эпохи — реконструкция.
 - Ограничение: координаты на листах — современные (атлас сводит места к квадратам 1°); в шпаргалке даны современные
   координаты с округлением.
+
+## Итог (2026-12-05)
+- Обновлено 17 карточек (sources + evidence_note; visual_refs — в 12): mc-road-to-puri, mc-ports-chittagong-satgaon,
+  mc-gauda-orissa-war, mc-roads-embankments, mc-jute, mc-river-trade, mc-navadvipa-city, mc-orissa-towns,
+  mc-silk-kinds, mc-muslin, mc-ghee-oil-salt, mc-sugarcane-gur, mc-elephants-horses, mc-sal-forest, mc-gauda-citadel,
+  mc-gopinatha-remuna, mc-bengal-neighbours.
+- Новые (items/habib.yaml): mc-bengal-rivers, mc-triveni, mc-puri-purushottama-khetra, mc-craft-map, mc-sarkars-mahals;
+  highlight mc-hl-jalangi-highway (в habib.yaml, kind: highlight — можно перенести в highlights.yaml).
+- Предложения к чужим карточкам: mc-jute — пересмотреть text (джут в XVI в. не подтверждён; *татбанд* = эри-шёлк);
+  mc-road-to-puri — game.model дополнить координатами из habib-maps.md; mc-ganga-flood — сослаться на mc-bengal-rivers.
