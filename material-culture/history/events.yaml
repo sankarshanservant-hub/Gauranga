@@ -1141,3 +1141,268 @@
   period: P15
   evidence: hagiography
   disputed: {ru: "Б. Маджумдар переводит традиционную дату (31 ашадха 1455 г. шаки) в 29 июня 1533 г. (юлиан.); жития называют разные лунные дни и разные обстоятельства ухода.", en: "B. Majumdar converts the traditional date (31 Ashadha, Shaka 1455) to 29 June 1533 (Julian); the hagiographies give different lunar days and circumstances of the departure."}
+
+# ───────────── 1533–1568: конец независимой Бенгалии и Ориссы ─────────────
+- id: hv-1533-melo-embassy-seized
+  date: {year: 1533, precision: circa}
+  title: {ru: "Посольство Мелу схвачено в Читтагонге", en: "Melo's embassy seized at Chittagong"}
+  text:
+    ru: "Мартин Афонсу де Мелу приходит в Читтагонг с пятью кораблями и шлёт в Гауду посла с дарами — конями, парчой и ящиками розовой воды. Махмуд-шах, мучимый, как говорили, раскаянием за убийство племянника, узнаёт среди даров розовую воду, награбленную португальским корсаром с мусульманского судна, и приходит в ярость. Его чиновник приглашает капитана и сорок португальцев на пир во дворе с верандами, сам уходит, сославшись на недомогание, и гостей встречают стрелами и выстрелами. Выживших в цепях ведут в Гауду, послов бросают в темницу."
+    en: "Martim Afonso de Melo arrives at Chittagong with five ships and sends an envoy to Gauda with gifts — horses, brocade and boxes of rose water. Mahmud Shah, gnawed, people said, by remorse for his nephew's murder, recognises among the gifts rose water plundered by a Portuguese corsair from a Muslim ship, and flies into a rage. His officer invites the captain and forty Portuguese to a feast in a courtyard ringed by verandas, leaves pleading illness, and the guests are met with arrows and gunfire. The survivors are led in chains to Gauda; the envoys are thrown into prison."
+  kind: foreign
+  region: [bengal, sea]
+  persons: [hp-martim-afonso-de-melo, hp-mahmud-shah-iii]
+  places: ["#chattagrama", "#gauda"]
+  sources: ["Campos, History of the Portuguese in Bengal (1919), p. 33–35"]
+  hagiography: []
+  lila_events: []
+  items: [mc-hl-rose-water-embassy, mc-hl-harmad-armada]
+  period: P15
+  evidence: scholarship
+  disputed: {ru: "Год экспедиции: Корреа — 1533, Баррош — 1534, Фариа-и-Соуза — 1538 (Кампос следует Корреа).", en: "The year of the expedition: Correa 1533, Barros 1534, Faria y Sousa 1538 (Campos follows Correa)."}
+
+- id: hv-1534-chittagong-burned
+  date: {year: 1534, precision: circa}
+  title: {ru: "Португальцы жгут Читтагонг", en: "The Portuguese burn Chittagong"}
+  text:
+    ru: "Губернатор Гоа Нуну да Кунья шлёт девять кораблей под началом Антониу да Силва Менезеша с требованием освободить пленников за месяц — иначе война «огнём и кровью». Махмуд-шах не отпускает Мелу, но просит прислать ему португальских плотников и ювелиров. Месяц истекает, и Менезеш сжигает большую часть Читтагонга, убивая и уводя людей. С тех пор слово «фиринги» на бенгальском побережье звучит как угроза."
+    en: "The Governor of Goa, Nuno da Cunha, sends nine ships under António da Silva Menezes with a demand to free the prisoners within a month — or war 'with fire and blood'. Mahmud Shah does not release Melo but asks for Portuguese carpenters and jewellers. The month runs out, and Menezes burns most of Chittagong, killing and carrying off people. From then on the word 'firingi' sounds like a threat on the Bengal coast."
+  kind: foreign
+  region: [bengal, sea]
+  persons: [hp-mahmud-shah-iii, hp-martim-afonso-de-melo]
+  places: ["#chattagrama"]
+  sources: ["Campos, History of the Portuguese in Bengal (1919), p. 35–36"]
+  hagiography: []
+  lila_events: []
+  items: [mc-hl-harmad-armada]
+  period: P15
+  evidence: scholarship
+
+- id: hv-1534-surajgarh
+  date: {year: 1534, precision: circa}
+  title: {ru: "Шер-хан громит бенгальское войско в Бихаре", en: "Sher Khan routs the Bengal army in Bihar"}
+  text:
+    ru: "Наместник Хаджипура Махдум-и-Алам восстаёт против Махмуд-шаха и сближается с Шер-ханом, регентом Бихара. Махмуд-шах посылает против Шер-хана наместника Монгхира Кутб-хана; тот гибнет от стрелы, упав со слона, и войско бежит, бросив слонов и пушки. Новая армия под началом его сына Ибрахим-хана осаждает Шер-хана в глинобитной крепости Бихара, но после многомесячной осады Шер-хан делает вылазку и разбивает бенгальцев. С этого дня, скажет Стюарт, начинается падение Бенгальского царства."
+    en: "Makhdum-i-Alam, governor of Hajipur, rebels against Mahmud Shah and draws close to Sher Khan, regent of Bihar. Mahmud Shah sends the governor of Monghyr, Qutb Khan, against Sher Khan; he is killed by an arrow and falls from his elephant, and his army flees, abandoning elephants and guns. A new army under his son Ibrahim Khan besieges Sher Khan in the mud fort of Bihar, but after a siege of months Sher Khan sallies out and routs the Bengalis. From this day, Stewart says, the fall of the Bengal kingdom begins."
+  kind: war
+  region: [bengal, north-india]
+  persons: [hp-sher-shah, hp-mahmud-shah-iii, hp-makhdum-i-alam]
+  places: ["#munger"]
+  sources: ["Stewart, History of Bengal (1813), p. 118–120"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P15
+  evidence: later-chronicle
+  disputed: {ru: "Стюарт ставит разгром в конец 942 г. х. (1535/36); обычно битву у Сураджгарха датируют 1534 г.", en: "Stewart puts the rout at the end of AH 942 (1535/36); the battle of Surajgarh is usually dated 1534."}
+
+- id: hv-1535-teliagarhi-portuguese
+  date: {year: 1535, precision: circa}
+  title: {ru: "Португальцы обороняют проходы Телиагархи", en: "The Portuguese defend the Teliagarhi passes"}
+  text:
+    ru: "В Саптаграм приходит португальский капитан Диогу Ребелу и грозит сделать с портом то же, что с Читтагонгом; Махмуд-шах, теснимый Шер-ханом, теперь сам ищет дружбы, отпускает двадцать два пленника и шлёт посла в Гоа. Впервые португальское судно поднимается по Хугли до самой Гауды. Португальцы с пушками обороняют проходы Телиагархи и Сикригали у Раджмахала — «ворота Бенгалии» между Гангой и горами; но Шер-хан обходит их другой дорогой, и султан откупается от него огромной суммой."
+    en: "The Portuguese captain Diogo Rebelo arrives at Saptagram and threatens to do to the port what was done to Chittagong; Mahmud Shah, pressed by Sher Khan, now seeks friendship himself, frees twenty-two prisoners and sends an envoy to Goa. For the first time a Portuguese vessel sails up the Hugli to Gauda itself. Portuguese with guns defend the passes of Teliagarhi and Sikrigali near Rajmahal — the 'gates of Bengal' between the Ganga and the hills; but Sher Khan goes round by another road, and the sultan buys him off with a huge sum."
+  kind: war
+  region: [bengal, sea]
+  persons: [hp-mahmud-shah-iii, hp-sher-shah, hp-martim-afonso-de-melo]
+  places: ["#saptagrama", "#gauda"]
+  sources: ["Campos, History of the Portuguese in Bengal (1919), p. 36–39", "Stewart, History of Bengal (1813), p. 120"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P15
+  evidence: scholarship
+  disputed: {ru: "Выкуп — «тринадцать лакхов золотом» (Каштаньеда); Кампос обсуждает, в какой монете считать. Даты похода у португальцев и Стюарта расходятся на год-два (1535–1537).", en: "The ransom was 'thirteen lakhs of gold' (Castanheda); Campos discusses which coin is meant. Portuguese and Stewart's dates differ by a year or two (1535–1537)."}
+
+- id: hv-1536-portuguese-customs-houses
+  date: {year: 1536, precision: range, to: 1537}
+  title: {ru: "Первые поселения португальцев: таможни Читтагонга и Саптаграма", en: "The first Portuguese settlements: the custom-houses of Chittagong and Saptagram"}
+  text:
+    ru: "В благодарность за помощь Махмуд-шах не позволяет португальцам строить крепости, но даёт им фактории и таможни: Нуну Фернандиш Фрейре становится начальником таможни Читтагонга с землёй и домами, с правом брать ренту с мусульман и индусов, а таможню Саптаграма получает Жуан Корреа. Жители дивятся такой власти чужеземцев. Так возникли «Большая гавань» (Порту-Гранди, Читтагонг) и «Малая гавань» (Порту-Пекену, у Саптаграма) — начало португальской Бенгалии."
+    en: "In gratitude for their help Mahmud Shah does not let the Portuguese build forts but grants them factories and custom-houses: Nuno Fernandes Freire becomes chief of the Chittagong custom-house with land and houses and the right to collect rent from Muslims and Hindus, and João Correa receives the custom-house of Saptagram. The people marvel at the power given to foreigners. So arose the 'Great Haven' (Porto Grande, Chittagong) and the 'Little Haven' (Porto Pequeno, near Saptagram) — the beginning of Portuguese Bengal."
+  kind: foreign
+  region: [bengal, sea]
+  persons: [hp-mahmud-shah-iii, hp-martim-afonso-de-melo]
+  places: ["#chattagrama", "#saptagrama"]
+  sources: ["Campos, History of the Portuguese in Bengal (1919), p. 39", "Bhaduri, Social Formation in Medieval Bengal (2001), p. 218–221"]
+  hagiography: []
+  lila_events: []
+  items: [mc-ports-chittagong-satgaon]
+  period: P15
+  evidence: scholarship
+
+- id: hv-1538-gauda-falls
+  date: {year: 1538, month: 4, day: 6, precision: exact}
+  title: {ru: "Падение Гауды: Шер-хан берёт столицу", en: "The fall of Gauda: Sher Khan takes the capital"}
+  text:
+    ru: "Шер-хан снова идёт на Бенгалию, требуя дани, которой Махмуд-шах не обещал. Его полководец Хавас-хан осаждает Гауду; в городе голод, и султан на быстроходной лодке бежит в Хаджипур. Шестого апреля 1538 г. столица сдаётся; афганцы грабят её и убивают многих жителей. Город, который португалец Баррош описывал как тянущийся на три лиги вдоль Ганги, с огромным населением, переживает свой последний расцвет; раненый Махмуд-шах умирает в лагере Хумаюна."
+    en: "Sher Khan marches on Bengal again, demanding a tribute Mahmud Shah had never promised. His general Khawas Khan besieges Gauda; famine grips the city, and the sultan escapes by a fast boat to Hajipur. On 6 April 1538 the capital surrenders; the Afghans plunder it and kill many of its people. The city the Portuguese Barros described as stretching three leagues along the Ganga, with a vast population, has seen its last flowering; the wounded Mahmud Shah dies in Humayun's camp."
+  kind: war
+  region: bengal
+  persons: [hp-sher-shah, hp-mahmud-shah-iii, hp-humayun]
+  places: ["#gauda", "#hajipur"]
+  sources: ["Sarkar (ed.), History of Bengal II (1948), p. 152–160 (через scholarship-facts № 99)", "Stewart, History of Bengal (1813), p. 120–121", "Campos, History of the Portuguese in Bengal (1919), p. 40–41", "Varthema, Travels (Hakluyt, 1863), p. 211 n. (Баррош в прим. Бадджера; через primary-facts № 143)"]
+  hagiography: []
+  lila_events: []
+  items: [mc-gauda-citadel]
+  period: P15
+  evidence: scholarship
+  disputed: {ru: "Саркар — 6 апреля 1538 г.; Стюарт — 13 фарвардина 944 г. х. (весна 1537/38). Население по Баррошу — «1 200 000 семейств» — явное преувеличение; Пиреш и Барбоза писали о ~40 тыс. жителей.", en: "Sarkar: 6 April 1538; Stewart: 13 Farwardin AH 944 (spring 1537/38). Barros's '1,200,000 families' is plainly exaggerated; Pires and Barbosa wrote of ~40,000 inhabitants."}
+
+- id: hv-1538-humayun-jannatabad
+  date: {year: 1538, precision: year}
+  title: {ru: "Хумаюн в Гауде: «город рая» и три месяца праздности", en: "Humayun in Gauda: the 'city of paradise' and three idle months"}
+  text:
+    ru: "Взяв Чунар, Хумаюн идёт в Бенгалию, Шер-хан отходит, и падишах вступает в опустошённую Гауду. Он велит читать хутбу со своим именем, бить новую монету и переименовывает город в Джаннатабад — «город рая». Говорили, что дворцы там были с фонтанами, садами и полами в китайских изразцах. Три месяца Хумаюн проводит в удовольствиях, пока наступают дожди, войско тает от сырости и болезней, а Шер-хан перерезает дорогу назад."
+    en: "Having taken Chunar, Humayun marches into Bengal, Sher Khan withdraws, and the emperor enters ravaged Gauda. He has the khutba read in his name, strikes new coins and renames the city Jannatabad — 'city of paradise'. Its palaces, people said, had fountains, gardens and floors of Chinese tiles. Humayun spends three months in pleasure while the rains set in, his army melts away from damp and sickness, and Sher Khan cuts the road back."
+  kind: political
+  region: bengal
+  persons: [hp-humayun, hp-sher-shah]
+  places: ["#gauda"]
+  sources: ["Stewart, History of Bengal (1813), p. 121–124", "Bhaduri, Social Formation in Medieval Bengal (2001), p. 215–216"]
+  hagiography: []
+  lila_events: []
+  items: [mc-gauda-citadel]
+  period: P15
+  evidence: later-chronicle
+
+- id: hv-1539-chausa
+  date: {year: 1539, month: 6, precision: year}
+  title: {ru: "Чауса: Шер-хан разбивает Хумаюна", en: "Chausa: Sher Khan defeats Humayun"}
+  text:
+    ru: "На обратном пути Хумаюн почти три месяца стоит против укреплений Шер-хана у Чаусы на реке Кармнаса. Заключается мир: падишах уступает Бенгалию и Бихар, а Шер-хан клянётся на Коране не трогать уходящее войско. Но той же ночью афганцы нападают на лагерь, тысячи моголов гибнут в реке, сам Хумаюн едва спасается. Шер-хан провозглашает себя шахом; через год у Каннауджа он окончательно изгонит Хумаюна из Индостана."
+    en: "On the way back Humayun stands for almost three months facing Sher Khan's entrenchments at Chausa on the Karmnasa river. Peace is made: the emperor cedes Bengal and Bihar, and Sher Khan swears on the Quran not to harm the departing army. But that very night the Afghans fall on the camp, thousands of Mughals perish in the river, and Humayun himself barely escapes. Sher Khan proclaims himself Shah; a year later at Kannauj he will drive Humayun out of Hindustan for good."
+  kind: war
+  region: north-india
+  persons: [hp-sher-shah, hp-humayun]
+  places: []
+  sources: ["Stewart, History of Bengal (1813), p. 124–125", "Campos, History of the Portuguese in Bengal (1919), p. 41"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P15
+  evidence: later-chronicle
+  disputed: {ru: "Кампос по португальским хроникам смешивает Чаусу и битву при Каннаудже (1540); Стюарт описывает Чаусу как «Chowsar».", en: "Campos, following the Portuguese chroniclers, conflates Chausa with the battle of Kannauj (1540); Stewart calls Chausa 'Chowsar'."}
+
+- id: hv-1540-prataparudra-death
+  date: {year: 1540, precision: circa}
+  title: {ru: "Кончина Пратапарудры", en: "Death of Prataparudra"}
+  text:
+    ru: "Пратапарудра переживает Махапрабху примерно на шесть лет. Храмовая хроника помнит его мудрым и учёным царём, любителем богословских бесед и строителем храмов; при нём, по той же хронике, «Чайтанья Махапрабху пришёл из Надии к храму Джаганнатхи». Для вайшнавов он — царь, которому Господь даровал объятие на Ратха-ятре, когда тот, переодетый простым служителем, читал стихи «Гопи-гиты». С его смертью кончается золотой век Пури, а держава гаджапати клонится к смуте."
+    en: "Prataparudra outlives Mahaprabhu by about six years. The temple chronicle remembers him as a wise and learned king, fond of theological discussion and a builder of temples; in his time, the same chronicle says, 'Chaitanya Mahaprabhu came from Nadia to the temple of Jagannatha'. For Vaishnavas he is the king whom the Lord embraced at the Ratha-yatra when, dressed as a humble servant, he recited verses of the Gopi-gita. With his death Puri's golden age ends, and the Gajapati state leans toward turmoil."
+  kind: political
+  region: orissa
+  persons: ["@prataparudra", "@mahaprabhu"]
+  places: ["#puri", "#cuttack"]
+  sources: ["Banerji, History of Orissa I (1930), p. 334 (через scholarship-facts № 143)", "Stirling, As. Res. XV (1825), p. 121–122 (через primary-facts № 138)"]
+  hagiography: ["ЧЧ Мадхья 14.4–18"]
+  lila_events: [ev-prataparudra-mercy]
+  items: [mc-gajapati-court]
+  period: P15
+  evidence: scholarship
+  disputed: {ru: "По расчёту М. Чакраварти — начало 1540 г.; в заголовке главы у Банерджи — 1497–1541; Стерлинг по хронике — 1524.", en: "By M. Chakravarti's reckoning, early 1540; Banerji's chapter title has 1497–1541; Stirling, following the chronicle, 1524."}
+
+- id: hv-1541-govinda-vidyadhara-usurps
+  date: {year: 1541, precision: circa}
+  title: {ru: "Говинда Видьядхара истребляет род Пратапарудры", en: "Govinda Vidyadhara destroys Prataparudra's line"}
+  text:
+    ru: "После смерти Пратапарудры на трон садятся его малолетние сыновья, но министр Говинда Видьядхара, по хронике, убивает их одного за другим и сам становится царём, основав династию Бхои. Солнечная династия Капилендры, при которой Махапрабху жил в Пури, пресекается. Сын Пратапарудры Пурушоттама Джана (Бада Джана), знакомый по житиям, тоже исчезает со сцены в эти годы."
+    en: "After Prataparudra's death his young sons take the throne, but the minister Govinda Vidyadhara, the chronicle says, kills them one after another and becomes king himself, founding the Bhoi dynasty. Kapilendra's solar dynasty, under which Mahaprabhu lived in Puri, comes to an end. Prataparudra's son Purushottama Jana (Bada Jana), known from the hagiographies, also vanishes from the scene in these years."
+  kind: political
+  region: orissa
+  persons: [hp-govinda-vidyadhara, "@purushottama-jana"]
+  places: ["#cuttack"]
+  sources: ["Banerji, History of Orissa I (1930), p. 334", "Stirling, As. Res. XV (1825), p. 122–123 (через primary-facts № 140)"]
+  hagiography: []
+  lila_events: []
+  items: [mc-gajapati-court]
+  period: P15
+  evidence: later-chronicle
+  disputed: {ru: "Хроника говорит о 32 сыновьях Пратапарудры и истреблении всех — вероятно, преувеличение; имена двух царевичей-преемников (Калуа-дева, Какхаруа-дева) известны из поздних источников.", en: "The chronicle speaks of Prataparudra's 32 sons all being killed — probably exaggerated; the names of two successor princes (Kalua Deva, Kakharua Deva) come from late sources."}
+
+- id: hv-1542-satgaon-sur
+  date: {year: 1542, precision: circa}
+  title: {ru: "Саптаграм под властью Суров", en: "Saptagram under the Surs"}
+  text:
+    ru: "При Ислам-шахе Суре, сыне Шер-шаха, Саптаграм окончательно входит в державу Суров; монетный двор города работает ещё до 1550 г. Порт живёт прежней жизнью — вывозит рис, ткани, лак, сахар, — но русло Сарасвати мелеет, и торговля понемногу уходит к португальскому Хугли. Здесь, в доме Уддхараны Датты и вокруг, ещё живы спутники Нитьянанды, видевшие Махапрабху."
+    en: "Under Islam Shah Sur, Sher Shah's son, Saptagram passes finally into the Sur dominion; the town's mint works until 1550. The port goes on as before — shipping rice, cloth, lac, sugar — but the Sarasvati channel silts up, and trade slowly moves to Portuguese Hugli. Here, in and around Uddharana Datta's house, Nityananda's companions who had seen Mahaprabhu still live."
+  kind: economic
+  region: bengal
+  persons: [hp-islam-shah-sur]
+  places: ["#saptagrama"]
+  sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 221–222", "Banglapedia, ст. «Satgaon» (через scholarship-facts № 178)"]
+  hagiography: []
+  lila_events: []
+  items: [mc-ports-chittagong-satgaon]
+  period: P15
+  evidence: scholarship
+
+- id: hv-1545-sher-shah-death
+  date: {year: 1545, month: 5, precision: year}
+  title: {ru: "Гибель Шер-шаха под Калинджаром", en: "Sher Shah killed at Kalinjar"}
+  text:
+    ru: "Осаждая крепость Калинджар в Бунделкханде, Шер-шах гибнет от взрыва разорвавшейся бомбы. Пять лет его правления оставили по себе дороги с караван-сараями, почтовые станции и серебряную рупию, которая переживёт и его династию. Бенгалией при Сурах правят наместники; в стране — относительный мир, при котором вайшнавы Бенгалии и Ориссы продолжают собирать память о Махапрабху."
+    en: "Besieging the fortress of Kalinjar in Bundelkhand, Sher Shah is killed by the explosion of a shell. His five years of rule left roads with caravanserais, post stations and a silver rupee that would outlast his dynasty. Under the Surs Bengal is ruled by governors; the land enjoys a relative peace in which the Vaishnavas of Bengal and Orissa go on gathering the memory of Mahaprabhu."
+  kind: political
+  region: north-india
+  persons: [hp-sher-shah]
+  places: []
+  sources: ["Stewart, History of Bengal (1813), p. 144"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P15
+  evidence: later-chronicle
+
+- id: hv-1556-akbar-accession
+  date: {year: 1556, month: 1, precision: year}
+  title: {ru: "Воцарение Акбара", en: "Accession of Akbar"}
+  text:
+    ru: "Хумаюн, вернувший Дели в 1555 г., вскоре умирает, и падишахом в январе 1556 г. становится его тринадцатилетний сын Акбар. Юному государю ещё предстоит отстоять трон, но власть Моголов в Индостане отныне утверждается надолго. Через полвека при Акбаре Бенгалия и Орисса войдут в империю, а его вельможа Ман Сингх в 1590 г. вернёт Пури мирную жизнь."
+    en: "Humayun, who regained Delhi in 1555, dies soon after, and in January 1556 his thirteen-year-old son Akbar becomes emperor. The young ruler has yet to defend his throne, but from now on Mughal power in Hindustan is set firm for a long time. Within half a century Bengal and Orissa will join Akbar's empire, and his general Man Singh will restore peace to Puri in 1590."
+  kind: political
+  region: north-india
+  persons: [hp-akbar, hp-humayun]
+  places: []
+  sources: ["Stewart, History of Bengal (1813), p. 149 n.", "Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 323–326 (через cult-facts)"]
+  hagiography: []
+  lila_events: []
+  items: [mc-puri-purushottama-khetra]
+  period: P15
+  evidence: later-chronicle
+
+- id: hv-1559-mukunda-deva
+  date: {year: 1559, precision: circa}
+  title: {ru: "Мукунда-дева Харичандана — последний независимый царь Ориссы", en: "Mukunda Deva Harichandana, last independent king of Orissa"}
+  text:
+    ru: "После смут династии Бхои трон Ориссы захватывает военачальник Мукунда-дева Харичандана, родом из Телинганы. Он строит в Катаке девятиярусный дворец, где внизу стоят слоны, а наверху живёт царь, и, по словам венецианца Федеричи, при нём по Ориссе «можно было ходить с золотом в руке» — царь не брал пошлин. В 1565 г. он заключает союз с Акбаром против бенгальского султана Сулеймана Каррани — союз, который обернётся для Ориссы гибелью."
+    en: "After the turmoil of the Bhoi dynasty the throne of Orissa is seized by the general Mukunda Deva Harichandana, of Telingana origin. He builds at Cuttack a nine-storeyed palace with elephants below and the king above, and, in the words of the Venetian Federici, under him one 'could walk through Orissa with gold in hand' — the king took no tolls. In 1565 he allies with Akbar against Sulaiman Karrani, Sultan of Bengal — an alliance that will prove Orissa's ruin."
+  kind: political
+  region: orissa
+  persons: [hp-mukunda-deva-harichandana, hp-akbar, hp-sulaiman-karrani]
+  places: ["#cuttack"]
+  sources: ["Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 322 (через cult-facts)", "J. N. Das Gupta, Bengal in the Sixteenth Century (1914), p. 103 (Федеричи; через dasgupta-facts)", "Stewart, History of Bengal (1813), p. 150"]
+  hagiography: []
+  lila_events: []
+  items: [mc-cuttack-palace, mc-hl-nine-storey-palace]
+  period: P15
+  evidence: epoch-source
+  disputed: {ru: "Начало правления — 1557 или 1559 г. по разным расчётам.", en: "His reign began in 1557 or 1559 by different reckonings."}
+
+- id: hv-1568-kalapahar-orissa-falls
+  date: {year: 1568, precision: year}
+  title: {ru: "Падение Ориссы; Калапахар в Пури", en: "The fall of Orissa; Kalapahar at Puri"}
+  text:
+    ru: "Пока Акбар занят на западе, Сулейман Каррани вторгается в Ориссу; Мукунда-дева гибнет в смуте, и независимое царство гаджапати перестаёт существовать. Афганский военачальник Калапахар с небольшим отрядом входит в беззащитный Пури, грабит храмовую казну и оскверняет храм; служители заранее укрыли Джаганнатху, но враг, найдя Его, предал Божество огню. Потом почти двести лет жрецы не раз уносили Господа в горы и на острова Чилики. Около 1590 г. царь Кхурды Рамачандра вернул Джаганнатху на Его престол, и его прозвали «вторым Индрадьюмной»."
+    en: "While Akbar is busy in the west, Sulaiman Karrani invades Orissa; Mukunda Deva dies in the turmoil, and the independent Gajapati kingdom ceases to exist. The Afghan general Kalapahar with a small force enters defenceless Puri, plunders the temple treasury and desecrates the temple; the servants had hidden Jagannatha beforehand, but the enemy found Him and committed the Deity to the fire. For nearly two hundred years afterwards the priests repeatedly carried the Lord away to the hills and the islands of Chilika. Around 1590 King Ramachandra of Khurda restored Jagannatha to His throne and was called 'a second Indradyumna'."
+  kind: war
+  region: orissa
+  persons: [hp-sulaiman-karrani, hp-kalapahar, hp-mukunda-deva-harichandana, "@jagannatha-deity", "@indradyumna"]
+  places: ["#puri", "#chilika"]
+  sources: ["Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 322–326 (через cult-facts)", "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 16–17 n.", "Stewart, History of Bengal (1813), p. 150", "Federici в изд. Hakluyt (1904), V (через primary-facts № 43)"]
+  hagiography: []
+  lila_events: []
+  items: [mc-kalapahar-1568]
+  period: P15
+  evidence: later-chronicle
+  disputed: {ru: "Судьба Божества: по одним хроникам, сожжено у моря; по орийским — увезено на слоне к Ганге и сожжено там; предание о спасённом «брахма-падартхе» связывает обновление Божества при Рамачандре с прежним. Дата возвращения в Пури — 1575 (К. Н. Махапатра) или ок. 1590–91 (Кульке, П. Мукерджи).", en: "The Deity's fate: by some chronicles burnt by the sea; by Oriya ones carried on an elephant to the Ganga and burnt there; the tradition of the rescued brahma-padartha links Ramachandra's renewal of the Deity with the former one. The return to Puri is dated 1575 (K. N. Mahapatra) or c. 1590–91 (Kulke, P. Mukherjee)."}

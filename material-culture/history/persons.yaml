@@ -391,3 +391,58 @@
     en: "Twice a captive in Bengal: in 1528 of the governor of Chakaria (ransomed in 1529) and in 1533–34, when his embassy was treacherously seized at Chittagong on Mahmud Shah's orders. Later he became that same sultan's adviser against Sher Khan and won for the Portuguese the custom-houses of Chittagong and Saptagram."
   sources: ["Campos, History of the Portuguese in Bengal (1919), p. 30–40"]
   events: []
+
+- id: hp-islam-shah-sur
+  ru: "Ислам-шах Сур (Салим-шах)"
+  en: "Islam Shah Sur (Salim Shah)"
+  life: "правил 1545–1553"
+  role: {ru: "падишах из династии Суров, сын Шер-шаха", en: "Sur emperor, son of Sher Shah"}
+  summary:
+    ru: "Продолжатель дела отца: держал Бенгалию через наместников; при нём Саптаграм окончательно вошёл в державу Суров. После его смерти держава распалась, и Бенгалией стали править самостоятельные афганские султаны."
+    en: "He continued his father's work, holding Bengal through governors; under him Saptagram passed finally into the Sur state. After his death the empire broke up, and independent Afghan sultans came to rule Bengal."
+  sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 222", "Stewart, History of Bengal (1813), p. 145–148"]
+  events: []
+
+- id: hp-akbar
+  ru: "Джалал-ад-дин Акбар"
+  en: "Jalal-ud-din Akbar"
+  life: "1542–1605; падишах с 1556"
+  role: {ru: "третий Великий Могол", en: "third Mughal emperor"}
+  summary:
+    ru: "Сын Хумаюна. В 1565 г. заключил союз с Мукунда-девой Ориссы против Сулеймана Каррани; при нём Бенгалия (1576) и Орисса (1590–92) вошли в империю, а по договору Ман Сингха Пури стал коронной землёй, и культ Джаганнатхи вновь обрёл покой. При его дворе составлена «Айн-и Акбари» — главный свод сведений о Бенгалии и Ориссе XVI в."
+    en: "Son of Humayun. In 1565 he allied with Mukunda Deva of Orissa against Sulaiman Karrani; under him Bengal (1576) and Orissa (1590–92) joined the empire, Puri became crown land by Man Singh's treaty, and the worship of Jagannatha found peace again. At his court the Ain-i Akbari was compiled — the chief record of sixteenth-century Bengal and Orissa."
+  sources: ["Stewart, History of Bengal (1813), p. 149–150", "Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 322–326"]
+  events: []
+
+- id: hp-sulaiman-karrani
+  ru: "Сулейман Каррани"
+  en: "Sulaiman Karrani"
+  life: "правил Бенгалией 1563/65–1572"
+  role: {ru: "афганский султан Бенгалии, завоеватель Ориссы", en: "Afghan Sultan of Bengal, conqueror of Orissa"}
+  summary:
+    ru: "Перенёс столицу из Гауды в Танду. Пока Акбар был занят на западе, в 1568 г. вторгся в Ориссу и покорил её; его полководцем был Калапахар. После восстания ориев снова послал войско и удержал страну."
+    en: "He moved the capital from Gauda to Tanda. While Akbar was busy in the west, in 1568 he invaded and subdued Orissa; his general was Kalapahar. After the Oriyas rose, he sent troops again and kept the country."
+  sources: ["Stewart, History of Bengal (1813), p. 149–150", "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 16–17 n."]
+  events: []
+
+- id: hp-kalapahar
+  ru: "Калапахар"
+  en: "Kalapahar"
+  life: "ум. ок. 1583"
+  role: {ru: "афганский военачальник Сулеймана Каррани", en: "Afghan general of Sulaiman Karrani"}
+  summary:
+    ru: "Разгромил войска Ориссы в 1568 г., вошёл в беззащитный Пури, разграбил храмовую казну и, по хроникам, предал огню Божество Джаганнатхи. В памяти Ориссы и Бенгалии — образ осквернителя святынь; позднее бенгальское предание делает его отступником-брахманом, но это легенда."
+    en: "He routed Orissa's armies in 1568, entered defenceless Puri, plundered the temple treasury and, by the chronicles, committed the Deity of Jagannatha to the fire. In the memory of Orissa and Bengal he is the desecrator of shrines; later Bengali tradition makes him an apostate brahmana, but that is legend."
+  sources: ["Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 322", "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 16–17 n."]
+  events: []
+
+- id: hp-mukunda-deva-harichandana
+  ru: "Мукунда-дева Харичандана"
+  en: "Mukunda Deva Harichandana"
+  life: "правил ок. 1557/59–1568"
+  role: {ru: "последний независимый царь Ориссы", en: "last independent king of Orissa"}
+  summary:
+    ru: "Военачальник из Телинганы, захвативший трон после смут династии Бхои. Строитель девятиярусного дворца в Катаке; союзник Акбара против Сулеймана Каррани. Погиб в смуте 1568 г., после чего Орисса пала. Вероятно, не тот Мукунда-дева, что в lila-db (@mukundadeva-gangamata) — царь Пури, ученик Гангаматы (XVII в.)."
+    en: "A general from Telingana who seized the throne after the turmoil of the Bhoi dynasty. Builder of a nine-storeyed palace at Cuttack; Akbar's ally against Sulaiman Karrani. He died in the turmoil of 1568, after which Orissa fell. Probably not the Mukunda Deva of lila-db (@mukundadeva-gangamata), the king of Puri who was Gangamata's disciple (17th c.)."
+  sources: ["Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 322", "J. N. Das Gupta, Bengal in the Sixteenth Century (1914), p. 103"]
+  events: []
