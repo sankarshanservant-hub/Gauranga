@@ -1,0 +1,246 @@
+# Карточки по Томе Пирешу, «Suma Oriental» (1512–1515), ed. Cortesão 1944 (под охраной — только факты своими словами).
+# Выписки — research/pires-facts.md; журнал — research/pires-log.md.
+
+- id: mc-sea-trade-malacca
+  title: {ru: "За море: бенгальские джонки в Малакку", en: "Overseas: Bengal junks to Malacca"}
+  rubric: travel
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Пиреш (Малакка, 1512–15; груз и пошлины видел сам, о Бенгалии — со слов купцов): бенгальские купцы с большими
+      состояниями сами ходят на джонках; в Малакку раз-два в год приходит джонка с грузом на 80–90 тыс. крузадо, всего в
+      Малакку и Пасе — 4–5 кораблей и джонок в год; пошлина в Малакке 6 %, в Бенгалии — «три с восьми», прибыль в
+      2,5–3 раза; из Малакки выходят в начале августа, 30 дней пути, обратно — с 1 февраля (с. 88, 92–93). Бенгальские
+      суда ходят и в Педир (с. 139). Речная торговля и корабли «Манаса-мангала» — mc-river-trade.
+    en: >-
+      Pires (Malacca, 1512–15; cargo and dues seen himself, Bengal itself from merchants' reports): Bengali merchants of
+      large fortune sail in junks themselves; a junk with 80–90,000 cruzados' worth reaches Malacca once or twice a
+      year, 4–5 ships and junks a year in all to Malacca and Pase; duty in Malacca is 6%, in Bengal 'three in eight',
+      profit 2.5–3-fold; they leave Malacca in early August, 30 days' sailing, and return from 1 February (pp. 88,
+      92–93). Bengal ships also go to Pedir (p. 139). River trade and the ships of the Manasa-mangal — mc-river-trade.
+  text:
+    ru: >-
+      Бенгальские купцы ходили не только по Ганге. Каждый год из Бенгалии в Малакку — главный рынок Востока у
+      Малаккского пролива — уходили большие джонки, набитые тканями, вареньями и сталью; одна джонка везла товара на
+      десятки тысяч золотых. Плавание зависело от муссона: месяц пути туда, торг, и в начале февраля — обратно с
+      камфорой, перцем и фарфором. Купцы говорили, что даже огромная пошлина у себя дома окупается: товар продавали
+      втрое дороже. Это мир купцов Саптаграма, в котором жил Уддхарана Датта.
+    en: >-
+      Bengal's merchants sailed further than the Ganga. Every year great junks left Bengal for Malacca, the chief market
+      of the East on the Malacca Strait, laden with cloth, preserves and steel; a single junk carried goods worth tens
+      of thousands of gold pieces. The voyage followed the monsoon: a month out, the trading, and in early February
+      back home with camphor, pepper and porcelain. The merchants said even the heavy dues at home were worth it, since
+      the goods sold for three times their cost. This is the world of the Saptagram merchants among whom Uddharana
+      Datta lived.
+  hagiography: []
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 88, 92–93, 139"]
+  images: []
+  game: {model: "бенгальская морская джонка: высокий корпус, циновочные паруса, тюки ткани и кувшины с вареньем на палубе",
+         where: ["travel/ganga-bank"], notes: "календарь: отплытие из Малакки — август, из Бенгалии — 1 февраля"}
+  todo: "Найти т. II «Сумы» (Малакка: бенгальский квартал, корабли, рис); облик бенгальской джонки — по Барбозе/иконографии."
+
+- id: mc-imports-bengal
+  title: {ru: "Заморские товары: камфора, гвоздика, фарфор, алое сукно", en: "Goods from overseas: camphor, cloves, porcelain, scarlet cloth"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Пиреш (видел в Малакке, 1512–15): в Бенгалию везут прежде всего камфору с Борнео и перец (в изобилии), затем
+      гвоздику, мускатный цвет и орех, сандал, шёлк, много мелкого жемчуга, белый фарфор, медь, олово, свинец, ртуть,
+      большой зелёный фарфор с Рюкю, опиум из Адена, белые и зелёные дамаски и китайские ткани *энроладуш*, шапки из
+      алого сукна, ковры, яванские крисы и мечи (с. 93); из Пегу — серебро (с. 100); бенгальцы покупают перья райских
+      птиц (с. 208); Цейлон продаёт слонов, корицу, слоновую кость, арековый орех (с. 86). Жития: камфора, перец,
+      гвоздика в сладостях и пане — ЧЧ Антья 10.28, 16.108–109.
+    en: >-
+      Pires (seen in Malacca, 1512–15): to Bengal go above all Borneo camphor and pepper (in abundance), then cloves,
+      mace and nutmeg, sandalwood, silk, many seed-pearls, white porcelain, copper, tin, lead, quicksilver, large green
+      porcelain from the Ryukyus, opium from Aden, white and green damasks and Chinese *enrolados*, caps of scarlet
+      cloth, carpets, Javanese krises and swords (p. 93); from Pegu, silver (p. 100); Bengalis buy birds-of-paradise
+      plumes (p. 208); Ceylon sells elephants, cinnamon, ivory, areca (p. 86). Hagiographies: camphor, pepper, cloves
+      in sweets and pan — CC Antya 10.28, 16.108–109.
+  text:
+    ru: >-
+      Многое из того, что жития упоминают мимоходом, приплывало из-за моря. Камфора, которой ароматизировали сладости
+      для Господа, — с Борнео; гвоздика и мускатный орех — с Молуккских островов и Банды; сандал — с островов
+      Индонезии. Через Малакку в Бенгалию шли белый и зелёный китайский фарфор, медь и олово для посуды, жемчуг,
+      шёлковые дамаски, ковры и алые суконные шапки для знати. Платили за всё это бенгальскими тканями и сахаром.
+    en: >-
+      Much that the hagiographies mention in passing came from overseas. The camphor that scented sweets for the Lord
+      came from Borneo; cloves and nutmeg from the Moluccas and Banda; sandalwood from the Indonesian islands. Through
+      Malacca came white and green Chinese porcelain, copper and tin for vessels, pearls, silk damasks, carpets and
+      scarlet woollen caps for the nobility. All of it was paid for in Bengal cloth and sugar.
+  hagiography: ["ЧЧ Антья 10.28", "ЧЧ Антья 16.108–109"]
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 86, 93, 100, 208"]
+  images: []
+  game: {model: "лавка заморских товаров: мешочки камфоры, связки гвоздики, белая и селадоновая (зелёная) китайская чаша, медные слитки",
+         where: ["navadvipa/market"]}
+
+- id: mc-bed-canopies
+  title: {ru: "Пологи и настенные завесы с аппликацией", en: "Bed-canopies and wall hangings with appliqué"}
+  rubric: home
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Пиреш (видел в Малакке, 1512–15): Бенгалия вывозит очень богатые пологи для кроватей с вырезной работой всех
+      цветов, очень красивые, и настенные завесы наподобие шпалер (с. 92). Жития: три балдахина над ложем Пундарики
+      Видьянидхи — ЧБ Мадхья 7.58; балдахин с чамарами — Карнапура, сарга 5.56. Техника (нашивка вырезанных цветных
+      лоскутов) — по названию у Пиреша; облик — реконструкция.
+    en: >-
+      Pires (seen in Malacca, 1512–15): Bengal exports very rich bed-canopies with cut-cloth work in all colours, very
+      beautiful, and wall hangings like tapestry (p. 92). Hagiographies: three canopies over Pundarika Vidyanidhi's
+      couch — CB Madhya 7.58; a canopy hung with chamaras — Karnapura, sarga 5.56. The technique (sewn-on cut coloured
+      pieces) follows Pires' wording; the look is a reconstruction.
+  text:
+    ru: >-
+      В богатом доме над ложем натягивали полог-балдахин, а стены завешивали тканями. Бенгальские мастера делали их
+      так искусно, что их вывозили за море: на ткань нашивали вырезанные лоскуты всех цветов, складывая узор. Над
+      постелью Пундарики Видьянидхи, жившего как царевич, было сразу три балдахина. Для бедного брахмана такое было
+      недоступно — у него над головой была только соломенная крыша.
+    en: >-
+      In a wealthy house a canopy was stretched above the bed and the walls were hung with cloth. Bengal's craftsmen
+      made these so finely that they were shipped overseas: cut pieces of every colour were sewn onto the cloth to form
+      a pattern. Over the bed of Pundarika Vidyanidhi, who lived like a prince, there were three canopies at once. A
+      poor brahmin had nothing of the kind — only the thatch above his head.
+  hagiography: ["ЧБ Мадхья 7.58", "Карнапура, сарга 5.56"]
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 92"]
+  images: []
+  game: {model: "полог над ложем: светлая хлопковая ткань с нашитыми цветными вырезными узорами, кисти по краю",
+         where: ["navadvipa/lane"], notes: "дом Пундарики Видьянидхи (Чаттаграм/Навадвипа)"}
+  todo: "Найти PD-описание бенгальской аппликации XVI–XVII вв. (пологи для португальцев) и музейные образцы."
+
+- id: mc-scented-clay-vessels
+  title: {ru: "Благоуханные сосуды из тёмной глины", en: "Scented vessels of dark clay"}
+  rubric: home
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Пиреш (видел в Малакке, 1512–15): из Бенгалии привозят в изобилии сильно благоухающие сосуды из тёмной глины —
+      дешёвые и высоко ценимые (с. 92). Чем достигался аромат (обжиг с благовониями, пропитка), не сказано — вопрос к
+      специалисту. Обычная глиняная посуда — mc-handi, mc-water-jar.
+    en: >-
+      Pires (seen in Malacca, 1512–15): Bengal ships in abundance strongly scented vessels of dark clay — cheap and
+      highly prized (p. 92). How the scent was achieved (firing with aromatics, impregnation) is not stated — a question
+      for a specialist. Ordinary clay ware — mc-handi, mc-water-jar.
+  text:
+    ru: >-
+      Бенгальские гончары делали не только простые горшки для кухни. Из тёмной, почти чёрной глины они лепили сосуды,
+      которые сильно и приятно пахли, — и их везли за море: в Малакке такие кувшинчики ценили, хотя стоили они гроши.
+      Вода в глиняном сосуде остаётся прохладной, а аромат делает её ещё приятнее — такую воду могли подносить и
+      Господу, и гостю.
+    en: >-
+      Bengal's potters made more than plain kitchen pots. From dark, almost black clay they shaped vessels with a strong,
+      pleasant fragrance, and these were shipped overseas: in Malacca such little jars were prized, though they cost a
+      pittance. Water stays cool in a clay vessel, and the scent made it sweeter still — water fit to offer to the Lord
+      or to a guest.
+  hagiography: []
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 92"]
+  images: []
+  game: {model: "небольшой кувшин из тёмно-серой лощёной глины с узким горлом", where: ["mishra-house/kitchen"]}
+  todo: "Способ ароматизации; связь с поздней чёрной лощёной керамикой Бенгалии — проверить."
+
+- id: mc-habshi-court
+  title: {ru: "Абиссинцы и евнухи при дворе Гауды", en: "Abyssinians and eunuchs at the Gauda court"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Пиреш (1512–15, со слов купцов): царством правят абиссинцы — их почитают как рыцарей, они служат царю в покоях;
+      первые среди них — евнухи, которые становятся правителями и вельможами, прочие — воины; евнухов в Бенгалии
+      больше, чем где-либо; 74 года действует обычай «кто убьёт царя — тот и царь» (с. 88–89); абиссинцы часто из
+      рабов становятся царями, «главным образом в Бенгалии» (с. 8). ⚠ Сведения отражают «абиссинский» период
+      (1487–1493); Хусейн-шах, по общепринятой истории, хабшей отстранил — Пиреш, вероятно, повторяет устаревшее.
+      Тот же обычай престолонаследия — у Бабура (mc-sultan-gauda).
+    en: >-
+      Pires (1512–15, from merchants' reports): Abyssinians govern the realm — esteemed as knights, they serve the king
+      in his apartments; their chiefs are eunuchs who become rulers and lords, the rest are fighting men; Bengal has
+      more eunuchs than anywhere; for 74 years the rule 'whoever kills the king becomes king' has held (pp. 88–89);
+      Abyssinians often rise from slaves to kings, 'chiefly in Bengal' (p. 8). ⚠ This reflects the 'Abyssinian' period
+      (1487–1493); Husain Shah, by the accepted history, removed the Habshis — Pires probably repeats outdated news. The
+      same succession custom in Babur (mc-sultan-gauda).
+  text:
+    ru: >-
+      Вскоре после явления Господа, в 1487 г., власть в Гауде захватили абиссинцы — хабши, привезённые когда-то рабами
+      и ставшие стражей дворца. Шесть лет султаны сменяли друг друга через убийство: в Бенгалии говорили, что кто
+      убьёт царя, тот и станет царём, ведь без воли Бога это невозможно. Евнухи-хабши служили в покоях
+      дворца и становились вельможами. Конец этому положил Хусейн-шах (1493), но слава «страны евнухов» ещё долго ходила среди купцов за морем.
+    en: >-
+      Soon after the Lord's appearance, in 1487, power in Gauda was seized by Abyssinians — Habshis once brought as
+      slaves who had become the palace guard. For six years sultans followed one another by murder: in Bengal it was
+      said that whoever killed the king became king, since it could not happen without God's will. Habshi eunuchs served
+      in the palace chambers and rose to be lords. Husain Shah ended this in 1493, but the fame of the 'land of eunuchs' lingered
+      long among merchants overseas.
+  hagiography: []
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 8, 88–89"]
+  images: []
+  game: {model: "стражник-хабши у ворот дворца: тёмная кожа, тюрбан, длинный халат, меч",
+         where: ["gauda/ramakeli"]}
+  todo: "Даты абиссинского периода (1487–1493) и изгнание хабшей Хусейн-шахом — подтвердить по PD (Stewart 1813, Blochmann)."
+
+- id: mc-bengal-neighbours
+  title: {ru: "Соседи Бенгалии: Трипура, Кух, Аракан", en: "Bengal's neighbours: Tripura, Kuch, Arakan"}
+  rubric: travel
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Пиреш (1512–15, со слов купцов): Аракан — со стороны Пегу, много коней, воюет с Бенгалией; «Кус» (по ред. —
+      Куч/Кох) — индусское царство, до 70 000 всадников, много перца, шёлка и опиума; Трипура — индусское царство в
+      глубине страны, много слонов и хлопка, около трёх лет как восстала против Бенгалии и ведёт тяжёлую войну;
+      Пиреш считает их данниками султана, покорными ради выхода к морю (с. 89–90). Орисса — mc-gajapati-court;
+      война с Ориссой — mc-gauda-orissa-war.
+    en: >-
+      Pires (1512–15, from merchants' reports): Arakan, on the Pegu side, rich in horses, at war with Bengal; 'Cous'
+      (Kuch/Koch, per the editor), a Hindu kingdom with up to 70,000 horse and much pepper, silk and opium; Tripura, a
+      Hindu inland kingdom with many elephants and much cotton, which rose against Bengal some three years ago and is
+      waging fierce war; Pires counts them as the sultan's tributaries, obedient for the sake of an outlet to the sea
+      (pp. 89–90). Orissa — mc-gajapati-court; the war with Orissa — mc-gauda-orissa-war.
+  text:
+    ru: >-
+      Султанат Гауды был окружён царствами, которые то платили дань, то воевали. На востоке, в лесистых холмах, —
+      индусская Трипура, богатая слонами и хлопком; на севере — царство Кух с многочисленной конницей, шёлком и перцем;
+      за морским берегом на юго-востоке — Аракан. Их товары шли к морю через бенгальские порты, и поэтому они
+      терпели власть султана — пока могли. Около 1510 г., когда Господь только поселился в Пури, Трипура как раз восстала.
+    en: >-
+      The Gauda sultanate was ringed by kingdoms that now paid tribute, now made war. To the east, in wooded hills, lay
+      Hindu Tripura, rich in elephants and cotton; to the north, the kingdom of Kuch with its many horsemen, silk and
+      pepper; beyond the coast to the south-east, Arakan. Their goods reached the sea through Bengal's ports, so they
+      bore the sultan's rule — while they had to. Around 1510, just as the Lord settled in Puri, Tripura was in
+      revolt.
+  hagiography: []
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 89–90"]
+  images: []
+  game: {model: "карта Бенгалии с соседями: Трипура, Кух, Аракан, Орисса", where: ["gauda/ramakeli", "road-to-puri"]}
+
+- id: mc-foreign-merchants
+  title: {ru: "Чужеземцы в Бенгалии и бенгальцы за морем", en: "Foreigners in Bengal, Bengalis overseas"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Пиреш (1512–15): в Бенгалии живёт много персов, «румов» (османских подданных), турок, арабов, купцов из Чаула,
+      Дабхола и Гоа (с. 88); у гуджаратцев — постоянные фактории (с. 42, 45). Бенгальцы — мужчины и женщины — живут в
+      Малакке, большей частью рыбаки и портные (с. 93, видел сам); в Сиаме (с. 104); население Пасе на Суматре в
+      основном бенгальского происхождения (с. 142). Отзывы Пиреша о бенгальцах (сметливы, но «коварны»; «бенгалец» —
+      ругательство в Малакке) — его пристрастие и предубеждение малаккцев, не факт быта.
+    en: >-
+      Pires (1512–15): many Persians, 'Rumes' (Ottoman subjects), Turks, Arabs and merchants from Chaul, Dabhol and Goa
+      live in Bengal (p. 88); the Gujaratis keep permanent factors there (pp. 42, 45). Bengalis, men and women, live in
+      Malacca, mostly as fishermen and tailors (p. 93, seen himself); in Siam (p. 104); the people of Pase in Sumatra
+      are mostly of Bengali descent (p. 142). Pires' opinions of Bengalis (sharp-witted but 'treacherous'; 'Bengali'
+      as an insult in Malacca) are his bias and Malaccan prejudice, not a fact of daily life.
+  text:
+    ru: >-
+      Порты Бенгалии были многоязыкими. На пристанях Гауды и Саптаграма можно было встретить персидского купца,
+      араба, турка, гуджаратца в белом тюрбане. А бенгальцы, в свою очередь, жили далеко за морем: в Малакке целые
+      семьи рыбачили и шили одежду, а на Суматре, в Пасе, большинство жителей вели род от бенгальских переселенцев.
+      Поэтому в житиях торговые люди так легко путешествуют, а слово «яван» означает не одного «турка», а целый
+      пёстрый мир чужеземцев.
+    en: >-
+      Bengal's ports spoke many tongues. On the quays of Gauda and Saptagram one could meet a Persian merchant, an
+      Arab, a Turk, a Gujarati in a white turban. Bengalis in turn lived far overseas: in Malacca whole families fished
+      and tailored, and in Pase on Sumatra most people descended from Bengali settlers. That is why the merchants of
+      the hagiographies travel so readily, and why 'yavana' covers not just 'the Turk' but a whole motley world of
+      foreigners.
+  hagiography: []
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 42, 45, 88, 93, 104, 142"]
+  images: []
+  game: {model: "пристань Саптаграма: персидский купец, араб, гуджаратец, бенгальский лодочник", where: ["travel/ganga-bank"]}
