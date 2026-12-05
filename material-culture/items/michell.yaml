@@ -39,7 +39,8 @@
       band runs the story of Rama and Krishna: daily life and service to the Lord stood side by side on the temple
       wall.
   hagiography: []
-  sources: ["Michell (ed.), Brick Temples of Bengal (1983), p. 89–91, 151–154; fig. 360, 404, 505, 615, 617, 619"]
+  sources: ["Michell (ed.), Brick Temples of Bengal (1983), p. 89–91, 151–154; fig. 360, 404, 505, 615, 617, 619",
+            "Pika Ghosh, Temple to Love (2005), p. 21, 88–90; fig. 0.17 (корабли европейцев), 2.19 (знатный в кабае), 2.20 (ловля тигра) — Кешта-рай, Бишнупур, 1655"]
   images: []
   visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 404 (таблицы после p. 184; PDF 275)", "shows": "Бишнупур, Кешта-рай, 1655: три яруса цокольного фриза — шествие, лодки с носом-макарой и гребцами, охота", "use": "композиция и ритм фриза; ⚠ стрелки с ружьями — XVII в."},
                 {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 505 (PDF 298)", "shows": "Гуптипара, Рама-чандра, XVII в.: паланкин с горбатой жердью, носильщики в коротких кафтанах и тюрбанах, всадник", "use": "сцена шествия знати"},
@@ -84,7 +85,8 @@
       kartals, another beats a long khol slung across his waist, others stand with joined palms. So the temple wall
       kept the memory of the kirtan that once moved through the streets of Navadvipa.
   hagiography: ["ЧБ Антья 3.100–108 (шестирукий облик — Сарвабхауме)", "ЧЧ Ади 17.12–13 (Нитьянанде)", "Лочан Мадхья-кханда, часть 22, 243"]
-  sources: ["Michell (ed.), Brick Temples of Bengal (1983), p. 138, 180; fig. 391, 517"]
+  sources: ["Michell (ed.), Brick Temples of Bengal (1983), p. 138, 180; fig. 391, 517",
+            "Pika Ghosh, Temple to Love (2005), p. 156–157 — Шадбхуджа («Sharabhuja») в нише закрытого северного крыльца Кешта-рая (1655): флейта, лук, сосуд для воды и чётки-рудракша; вход обрамлён сидящими аскетами"]
   images: []
   visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 517 (PDF 301)", "shows": "Хадал-Нараянпур, Радха-Дамодара (Межа-тараф), XIX в.: шестирукий с поднятым луком, за ним пляшущие — с караталами, с кувшином, барабанщик с кхолом поперёк живота", "use": "поза киртана: согнутые колени, поднятые руки; как держат кхол и караталы"},
                 {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 391 (PDF 272)", "shows": "Бхаттамати, Ратнешвара, нач. XIX в.: шестирукий танцует (нога перекрещена), камандалу и данда в нижних руках; по сторонам спутники со сложенными ладонями", "use": "иконография Шадбхуджи, поза, ожерелья, поясная одежда до икр"}]
@@ -126,7 +128,8 @@
       covers of the Chaitanya-charitamrita, Gauranga Himself danced with His companions. Opening the book, the reader
       first saw a picture, like the gateway of a temple.
   hagiography: []
-  sources: ["Michell (ed.), Brick Temples of Bengal (1983), p. 180–181; fig. 791–794 (Asutosh Museum, Калькутта)"]
+  sources: ["Michell (ed.), Brick Temples of Bengal (1983), p. 180–181; fig. 791–794 (Asutosh Museum, Калькутта)",
+            "Pika Ghosh, Temple to Love (2005), p. 152, 196 — списки ЧЧ, переписанные в Бишнупуре (один — рукой царя Гопал Сингха, 1713–52), с расписными деревянными крышками, в Вишнупур Сахитья Паришад"]
   images: []
   visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 791–794 (PDF 364)", "shows": "четыре крышки XVII–XVIII вв.: колесница как ряд колёс с конём; Кришна-Баларама на колеснице под куполом; пляска с длинным барабаном у пояса (793); сцена с лучниками", "use": "формат доски (≈ 1:4–1:5), палитра охра/коричневый/зелёный по красному, профильные лица"}]
   game: {model: "две доски ≈40×8×1 см (по размеру листа, см. mc-manuscript-ink), роспись охрой, бурым и зелёным по красному; шнур через отверстие",

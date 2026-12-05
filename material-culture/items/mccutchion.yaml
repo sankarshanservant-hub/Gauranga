@@ -90,7 +90,8 @@
       the Malla kings raised Shyama Raya in 1643 and Madana Mohana in 1694. In Nimai's day the builders' models were
       the single-domed mosques of Gauda and the 'five-shrine' group — five sanctuaries on one platform.
   hagiography: []
-  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 8–12, 41–45"]
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 8–12, 41–45",
+            "Pika Ghosh, Temple to Love (2005), p. 9–11, 40–43, 114–117 — «ратна» в надписях = новый двухъярусный тип с доступным верхним покоем; Гокул-чанд в Гокулнагаре 1638; см. mc-gh-double-storied-temple"]
   images: []
   game: {model: "панча-ратна 11,4×11,4 м (Шьяма-рай 1643: 37′4″), центральная башня + 4 угловые, обход-веранда на столбах, лестница наверх",
          where: [], notes: "анахронизм для Навадвипы 1500 г. — только как «будущее», в кодексе с пометкой XVII в."}
@@ -265,7 +266,8 @@
       raised a huge rasa-mancha, a stepped pyramid nearly 25 m across. In Puri Mahaprabhu watched Dola-yatra at the end
       of Phalguna, singing and dancing.
   hagiography: ["ЧЧ Мадхья 7.5", "ЧЧ Антья 1.215–216", "ЧЧ Антья 4.114"]
-  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 8, 73–74, 77"]
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 8, 73–74, 77",
+            "Pika Ghosh, Temple to Love (2005), прим. 4 к гл. 1 — огромная ступенчатая кирпичная раса-манча Бишнупура XVII в. для всех Божеств города"]
   images: []
   game: {model: "глиняная ступенчатая площадка 3–4 яруса, нижний ок. 3×3 м, верх — 1×1 м с навесом; поздний вариант — дол-манча на 4 столбах",
          where: ["puri/jagannatha-temple"], notes: "в Навадвипе 1500 г. — только глиняный помост; кирпичные манчи — XVIII в."}
@@ -299,7 +301,8 @@
       hut, the kitchen where the offering for the Deity is cooked. In Puri the equivalent is the stone jagamohana before
       the altar; in the Charitamrita one prays that his head may bow there, in the kirtan hall.
   hagiography: ["ЧЧ Антья 10.68"]
-  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 68"]
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 68",
+            "Pika Ghosh, Temple to Love (2005), p. 137–138; fig. 4.4–4.5 — натмандир храмов Бишнупура: музыканты в два ряда лицом друг к другу на оси с Божествами, кладовые для инструментов"]
   see: [mc-chandi-mandapa]
   images: []
   game: {model: "навес 6×4 м на 6–8 бамбуковых шестах, кровля чала из соломы, земляной пол, без стен",
@@ -354,7 +357,8 @@
       Shantipur, Khardaha, Kalna.
   hagiography: ["БР 7.153–155 (Вира Хамбир у стоп Шринивасы)"]
   sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 1–2, 5, 7, 26, 28–29, 33",
-            "Michell (ed.), Brick Temples of Bengal (1983), p. 138; список храмов (Бишнупур, Mahaprabhu, 1734–1735, C/2/b(ii)); fig. 31"]
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 138; список храмов (Бишнупур, Mahaprabhu, 1734–1735, C/2/b(ii)); fig. 31",
+            "Pika Ghosh, Temple to Love (2005) — храмы Бишнупура 1638–1758, их устройство и служение; см. карточки items/ghosh.yaml"]
   images: []
   visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 31 (PDF 70)", "shows": "Бишнупур, храм «Махапрабху», 1734–1735: кирпичная джор-бангла на низком цоколе (видна в миниатюре)", "use": "облик позднего храма Махапрабху"},
                 {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 391, 517 (PDF 272, 301)", "shows": "панели с шестируким Господом (XIX в.)", "use": "см. mc-shadbhuja-terracotta"}]

@@ -80,7 +80,8 @@
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 145, 165–166",
             "McCutchion, Late Mediaeval Temples of Bengal (1972), p. 4–6 (до-чала, чар-чала, ат-чала; хижина Вост. Бенгалии), p. 5 (храм-чар-чала в Гхатале, 1490), p. 9, 28, 45 (Шьяма-рай 1643, Кешта-рай 1655 — даты подтверждены)",
             "Michell (ed.), Brick Temples of Bengal (1983), p. 6, 66; fig. 29",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 42; перевод — primary/chandimangal/03-baromasya.md"]
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 42; перевод — primary/chandimangal/03-baromasya.md",
+            "Pika Ghosh, Temple to Love (2005), p. 7–8 — каркас стен из бамбука, заполнение тростником/циновками с глиной, кровля на бамбуковой раме; fig. 0.14 (PDF 54), fig. 4.20 (p. 176 / PDF 195) — бамбуковый каркас хижины, окраина Бишнупура"]
   see: [mc-hut-temples]
   images: [{file: "material-culture/img/hodges-1786-farmyard-bengal-huts.jpg", license: "PD (Public Domain Mark 1.0)", author: "William Hodges (1744–1797).", url: "https://wellcomecollection.org/works/xrs5r8g9", note: "1 августа 1786 (London: J. Wells), мягкий лак с акватинтой, сепия.; Wellcome Collection — 26670i (Sierra b11845168; image V0050414)."},
            {file: "material-culture/img/bengal-thatched-huts-dog-etching.jpg", license: "PD (Public Domain Mark 1.0)", author: "неизвестен (подписи по-французски; вероятно, из французского издания Сольвинса «Les Hindoûs», 1808–1812, или естественно-исторической серии).", url: "https://wellcomecollection.org/works/kmqst6k6", note: "нач. XIX в. (в каталоге без даты).; Wellcome Collection — 42184i (Sierra b12000036; image V0022885)."},
@@ -148,7 +149,8 @@
       merely a plant: she is the Lord's eternal maidservant, and no offering to Vishnu is complete without her leaf.
   hagiography: ["ЧБ Ади 8.73", "ЧБ Ади 8.166", "ЧБ Ади 12.101", "ЧБ Ади 14.43", "ЧБ Ади 2.81",
                 "ЧЧ Ади 3.104–107", "ЧЧ Ади 13.70", "ЧЧ Мадхья 3.56 (цветы туласи на каждом блюде)"]
-  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 73, 75 (туласи-манча — квадратная, меньше дол-манчи, часто лишь профилированный цоколь без надстройки; латеритная 4′5″ в Чандраконе, XVII–XVIII в.)"]
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 73, 75 (туласи-манча — квадратная, меньше дол-манчи, часто лишь профилированный цоколь без надстройки; латеритная 4′5″ в Чандраконе, XVII–XVIII в.)",
+            "Pika Ghosh, Temple to Love (2005), p. 138, 143 — туласи-манча во дворе храма между святилищем и натмандиром, иногда в форме ратхи; светильники от арати ставят под туласи"]
   see: [mc-tulasi-in-worship]
   images: [{file: "material-culture/img/tulasi-mancha-gour-nitai-temple-tejpal-bankura.jpg", license: "CC-BY 4.0", author: "Amitabha Gupta / Wikimedia Commons, CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Tulsi-Mancha-of-Gour-Nitai-Temple-Tejpal-Bankura.jpg", note: "; Wikimedia Commons; памятник под охраной ASI (храм Гаура-Нитай, Теджпал, округ Банкура)."}]
   game: {model: "глиняный побелённый постамент 70–90 см, квадратный, с нишей для лампады; куст туласи",

@@ -4960,7 +4960,8 @@
   },
   "hagiography": [],
   "sources": [
-   "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 438–439"
+   "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 438–439",
+   "Pika Ghosh, Temple to Love (2005), p. 90; fig. 2.20 (p. 107 / PDF 126) — цокольный фриз Кешта-рая (1655): ловля тигра, тигра несут на шесте; то же китайское описание укротителя"
   ],
   "lilas": [],
   "see": [
@@ -12959,6 +12960,310 @@
   }
  },
  {
+  "id": "mc-gh-krishna-lila-column",
+  "aliases": [],
+  "kind": "item",
+  "title": {
+   "ru": "Кришна-лила столбцом: книга из обожжённых плиток",
+   "en": "Krishna-lila in a column: a book of fired tiles"
+  },
+  "text": {
+   "ru": "Южная стена храма Кешта-рай — это книга, которую читают снизу вверх. В самом низу малыш Кришна побеждает Путану и демона-вихря, выше — переворачивает телегу, крадёт масло, раздирает клюв демону-журавлю, выворачивает два дерева, а ещё выше уже пасёт коров и глотает лесной пожар — языки пламени входят Ему в рот. Сбоку Он сидит с флейтой на дереве над гопи в реке и катает их на лодке по разлившейся Ямуне. Плитки, видимо, были раскрашены, как свитки бродячих сказителей, и старики до сих пор водят детей вдоль стены и рассказывают по ним Кришна-катху.",
+   "en": "The south wall of the Keshta Raya temple is a book read from the bottom up. At the very bottom baby Krishna defeats Putana and the whirlwind demon; higher up He overturns the cart, steals butter, tears apart the crane demon's beak, uproots the two trees; higher still He herds the cows and swallows the forest fire — tongues of flame entering His mouth. At the side He sits with His flute in a tree above the gopis in the river and rows them in a boat on the flooded Yamuna. The tiles were probably painted like the scrolls of wandering storytellers, and old people still lead children along the wall and tell Krishna-katha from them."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Ghosh (2005, с. 154–155; рис. 4.29): южная стена Кешта-рая (1655) — снизу вверх парные сцены детства и юности Кришны: Путана и Тринаварта; Шакатасура и кормление младенцев; кража масла и Бакасура; Ямаларджуна и Агхасура; Ариштасура и Дхенукасура; Кришна глотает лесной пожар; Праламба и Шанкхачуда; отъезд в Матхуру, Кеши, гибель Камсы; наверху — похищение одежд. У восточного края — Кришна с флейтой на дереве над гопи, выпас коров, катание гопи на лодке по разлившейся Ямуне (*наука-виласа*). Панели, вероятно, раскрашивали, как свитки *джорано-пата*; старики и гиды и теперь рассказывают по ним. Фасадная сетка: панели в растительных рамках (с. 145). XVII в.",
+    "en": "Ghosh (2005, p. 154–155; fig. 4.29): the south wall of Keshta Raya (1655) shows, from the bottom up, paired scenes of Krishna's childhood and youth: Putana and Trinavarta; Shakatasura and the suckling of the infants; butter theft and Bakasura; Yamalarjuna and Aghasura; Arishtasura and Dhenukasura; Krishna swallowing the forest fire; Pralamba and Shankhachuda; departure for Mathura, Keshi, the death of Kamsa; at the top the stealing of the clothes. Near the eastern edge: Krishna with the flute in a tree above the gopis, herding the cows, the gopis' boat ride on the flooded Yamuna (*nauka-vilasa*). The panels were probably painted like *jorano pata* scrolls; elders and guides still tell the stories from them. Façade grid: panels in vegetal frames (p. 145). 17th c."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Pika Ghosh, Temple to Love (2005), p. 145, 154–155; fig. 4.18, 4.29"
+  ],
+  "lilas": [],
+  "see": [
+   "mc-temple-terracotta",
+   "mc-gh-rasa-mandala"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "стена ≈ 6 м высотой, панели ≈ 25×20 см парами в 10–12 ярусов; интерактив: клик по плитке — эпизод лилы",
+   "where": [],
+   "notes": "⚠ 1655 г.; как образец для «лила-стены» в кодексе"
+  },
+  "internal": {
+   "visual_refs": [
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 4.29, p. 184 / PDF 203",
+     "shows": "южная стена Кешта-рая: вертикальный ряд парных панелей Кришна-лилы в рамках",
+     "use": "порядок и масштаб сцен для «читаемой» стены"
+    },
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 4.18, p. 174 / PDF 193",
+     "shows": "фриз восточного фасада Шьяма-рая: аватары и божества сеткой",
+     "use": "сетка панелей фасада"
+    }
+   ],
+   "todo": null,
+   "file": "ghosh.yaml"
+  }
+ },
+ {
+  "id": "mc-gh-european-ships",
+  "aliases": [],
+  "kind": "item",
+  "title": {
+   "ru": "Корабли чужеземцев на стене храма",
+   "en": "Foreigners' ships on a temple wall"
+  },
+  "text": {
+   "ru": "На храме Кришны в Бишнупуре среди лил вдруг плывут чужеземцы. Длинные лодки с носом и кормой в виде звериных голов, гребцы сидят рядами, а между ними стоят стражники с длинными ружьями на плечах. Одеты они не по-бенгальски: короткие куртки, пышные штаны, остроносые башмаки — так мастер представлял португальских купцов, что приплывали в гавани Бенгалии за шёлком и хлопком. Во дни Махапрабху первые португальские корабли только появлялись у Читтагонга; через сто лет они стали привычной картинкой, которую лепили даже на храмах.",
+   "en": "On a Krishna temple in Bishnupur, among the lilas, foreigners suddenly sail by. Long boats with prow and stern shaped like animal heads, rowers sitting in rows, and between them guards standing with long guns on their shoulders. They are not dressed like Bengalis: short jackets, puffed trousers, pointed shoes — so the craftsman pictured the Portuguese merchants who sailed into Bengal's harbours for silk and cotton. In Mahaprabhu's days the first Portuguese ships were only just appearing off Chittagong; a hundred years later they were a familiar sight, moulded even on temples."
+  },
+  "rubric": "travel",
+  "rubric_title": {
+   "ru": "Путь и края",
+   "en": "Roads and lands"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Ghosh (2005, с. 21; рис. 0.17): западный фасад Кешта-рая (1655) — фриз с лодками: нос в виде головы зверя; вооружённые стражники с длинноствольными ружьями чередуются с сидящими гребцами; короткие куртки, пышные штаны, остроносые туфли — европейские (португальские) купцы. По фото: две длинные лодки подряд, нос и корма загнуты звериными головами, ряд стоящих фигур по всей длине. Португальцы торговали в Бенгалии с 1510–1530-х гг. (Читтагонг, Сатгаон) — во времена Махапрабху это была новость, ружья в Бенгалии ещё редкость; изображение — XVII в.",
+    "en": "Ghosh (2005, p. 21; fig. 0.17): the west façade of Keshta Raya (1655) has a frieze of boats: animal-headed prows; armed guards with long-barrelled guns alternating with seated rowers; short jackets, puffed trousers and pointed shoes mark them as European (Portuguese) traders. From the photo: two long boats in a row, prow and stern curling into animal heads, a row of standing figures along the whole length. The Portuguese traded in Bengal from the 1510s–1530s (Chittagong, Satgaon) — in Mahaprabhu's day a novelty, guns still rare in Bengal; the image is 17th c."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Pika Ghosh, Temple to Love (2005), p. 20–21, 88–89; fig. 0.17"
+  ],
+  "lilas": [],
+  "see": [
+   "mc-boat-types",
+   "mc-cm-sea-ships",
+   "mc-terracotta-secular-friezes"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "лодка ≈ 15–18 м, узкая, высоко загнутые нос и корма со звериными головами, 10–12 гребцов, 4–6 стрелков; европейцы: короткая куртка, пышные штаны до колен, остроносые туфли, шляпа",
+   "where": [],
+   "notes": "⚠ 1655 г.; для эпохи — только у портов (Читтагонг, Сатгаон) с 1517–1530-х"
+  },
+  "internal": {
+   "visual_refs": [
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 0.17, p. 38 / PDF 57",
+     "shows": "фриз: две длинные лодки, нос и корма — головы зверей (макара/лев), по всей длине ряд стоящих стрелков с ружьями и сидящих гребцов; выше и ниже — фризы с животными и лилами",
+     "use": "силуэт лодки-корабля, расстановка экипажа"
+    }
+   ],
+   "todo": null,
+   "file": "ghosh.yaml"
+  }
+ },
+ {
+  "id": "mc-gh-noble-kabaya",
+  "aliases": [],
+  "kind": "item",
+  "title": {
+   "ru": "Знатный в кабае на диване: двор XVII века",
+   "en": "A nobleman in a kabaya on a divan: a 17th-century court"
+  },
+  "text": {
+   "ru": "Внизу храмовой стены, у самой земли, сидит вельможа: поджал ноги на низком диване с точёными ножками, откинулся на подушки, на голове тюрбан. На нём кабая — кафтан, плотно облегающий грудь, с длинными узкими рукавами, на талии кушак, а ниже — широкая складчатая юбка до колен. Так одевались при дворе султанов: султан Гауды дарил кабаю вассалу в знак прощения и милости. А выше, на той же стене, Кришна и Его преданные танцуют с голой грудью, в простом дхоти, — придворный кафтан для лилы не годится.",
+   "en": "At the foot of the temple wall, right by the ground, sits a grandee: legs drawn up on a low divan with turned legs, leaning back on cushions, a turban on his head. He wears a kabaya — a caftan close-fitting over the chest, with long narrow sleeves, a sash at the waist and below it a wide pleated skirt to the knee. That was how men dressed at the sultans' court: the sultan of Gauda gave a kabaya to a vassal as a sign of pardon and favour. Higher on the same wall Krishna and His devotees dance bare-chested in a plain dhoti — court caftans have no place in the lila."
+  },
+  "rubric": "dress",
+  "rubric_title": {
+   "ru": "Одежда и облик",
+   "en": "Dress"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Ghosh (2005, с. 88–90; рис. 2.19): на цоколе Кешта-рая (1655) — знатные сидят, поджав ноги, на диване с подушками, обнимают спутниц, принимают слуг, смотрят танцовщицу, курят кальян (⚠ табак — с XVII в.). Одежда — *кабая*: облегает верх, на талии кушак, ниже расходится до колена или ниже, рукава длинные и узкие до запястья. Кришна и танцующие преданные — всегда с открытой грудью, в несшитой нижней одежде; носильщики паланкинов — в короткой, выше колена. Баррос: султан Бенгалии жаловал вассалу кабаю в знак милости; португальских послов 1521 г. перед приёмом одели в парчу (с. 89). Т. е. кабаю как придворную одежду знали уже при Хусейн-шахе [эпоха], изображение — XVII в. По фото: фигура в тюрбане на сиденье с точёными ножками, кафтан с узорной грудью и складчатой юбкой.",
+    "en": "Ghosh (2005, p. 88–90; fig. 2.19): on the base of Keshta Raya (1655) noblemen sit cross-legged on a cushioned divan, embrace companions, receive attendants, watch a dancer, smoke a hookah (⚠ tobacco — from the 17th c.). The dress is the *kabaya*: fitted above, a sash at the waist, flaring below to the knee or lower, sleeves long and tight to the wrist. Krishna and dancing devotees are always bare-chested in an unstitched lower cloth; palanquin bearers wear a short one above the knee. Barros: the sultan of Bengal gave a vassal a kabaya as a mark of favour; the Portuguese envoys of 1521 were dressed in brocade before audience (p. 89). So the kabaya as court dress was known under Husain Shah [epoch]; the image is 17th c. From the photo: a turbaned figure on a seat with turned legs, a caftan with patterned chest and pleated skirt."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Pika Ghosh, Temple to Love (2005), p. 88–90; fig. 2.19 (João de Barros, Da Asia — по Ghosh)"
+  ],
+  "lilas": [],
+  "see": [
+   "mc-dhoti-uttariya",
+   "mc-turban",
+   "mc-terracotta-secular-friezes"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "кабая: белая или цветная ткань, облегающий лиф, кушак, расклешённая юбка до колена, узкие рукава до запястья; тюрбан; низкий диван ≈ 1,5×0,8 м на точёных ножках, валики",
+   "where": [],
+   "notes": "чиновники султана в Навадвипе (кази и др.) — по облику эпохи; кальян не ставить (⚠ табак)"
+  },
+  "internal": {
+   "visual_refs": [
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 2.19, p. 106 / PDF 125",
+     "shows": "знатный в тюрбане на сиденье с точёными ножками, кабая с узорной грудью и складчатой юбкой, рука у лица (кальян?)",
+     "use": "костюм знати/чиновника султаната"
+    }
+   ],
+   "todo": null,
+   "file": "ghosh.yaml"
+  }
+ },
+ {
+  "id": "mc-gh-temple-quarters",
+  "aliases": [],
+  "kind": "item",
+  "title": {
+   "ru": "Храмовые кварталы: кто кормится при храме",
+   "en": "Temple quarters: who lives by the temple"
+  },
+  "text": {
+   "ru": "Вокруг большого храма в Бишнупуре живёт целый городок его слуг. Брахманы варят бхог и совершают пуджу, гончары каждый день приносят новые горшки, гирляндщики — цветы, ткачи прядут во дворе шёлковую нить для одежд Господа, барабанщики и певцы вечером садятся в зал напротив Божеств. За храмом Мадана-моханы — квартал резчиков раковин, где с утра до ночи стучат резцы: там пилят раковины на браслеты-шакха и трубы. За службу цари давали землю без налога, а прасад от Божеств кормит и паломников, и бедняков. В Навадвипе времён Махапрабху так же жили своими кварталами шанкхари, гончары и ткачи — только большого храма в середине ещё не было.",
+   "en": "Round a great temple in Bishnupur lives a whole little town of its servants. Brahmanas cook the bhoga and perform the puja, potters bring new pots every day, garland makers bring flowers, weavers spin silk thread in the courtyard for the Lord's clothes, drummers and singers sit in the hall facing the Deities in the evening. Behind the Madana Mohana temple is the conch carvers' quarter, where chisels tap from morning to night, sawing shells into shakha bangles and trumpets. For their service the kings gave tax-free land, and the Deities' prasada feeds pilgrims and the poor alike. In Mahaprabhu's Navadvipa the conch carvers, potters and weavers lived in their own quarters in the same way — only without a great temple at the centre."
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Ghosh (2005, с. 18–20): цари Малла приписали к каждому храму семьи брахманов, гончаров, гирляндщиков, резчиков раковин, шелкоткачей, мастеров барабанов и музыкантов, дали им безоброчную землю; вокруг храмов выросли кварталы и рынки: у Мадана-моханы — 22 квартала и рынок (Байшпара), за храмом — мастерские резчиков раковин (Шанкхари-базар), стук резцов слышен поныне; во дворах готовят шёлковую нить для одежд Божеств; у Лалджи — 8 кварталов (Кришнагандж), у Мадана-гопалы — 11 (Мадхавгандж). Многие семьи служат до сих пор и сходятся на вечерний киртан. Ежедневный бхог Мадана-моханы — рис, зелень, дал, паеш — раздают паломникам, местным и бездомным (с. 19). XVII в. → наше время.",
+    "en": "Ghosh (2005, p. 18–20): the Malla kings attached to each temple families of brahmanas, potters, garland makers, conch carvers, silk weavers, drum makers and musicians, granting rent-free land; quarters and markets grew round the temples: Madana Mohana has 22 quarters and a market (Baishpara), and behind it the conch carvers' workshops (Shankhari-bazar), whose chisels are still heard; silk thread for the Deities' clothes is prepared in the courtyards; Lalji has 8 quarters (Krishnaganj), Madana Gopala 11 (Madhavganj). Many families still serve and gather for evening kirtan. Madana Mohana's daily bhoga — rice, greens, dal, payasa — is given to pilgrims, locals and the homeless (p. 19). 17th c. → today."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Pika Ghosh, Temple to Love (2005), p. 18–20"
+  ],
+  "lilas": [],
+  "see": [
+   "mc-shankha-bangles",
+   "mc-potter-wheel",
+   "mc-prasad-bazar"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "квартал при храме: мастерская резчика раковин (пила-полумесяц, раковины в корзинах), гончарный круг, двор с мотовилом шёлка",
+   "where": [],
+   "notes": "⚠ бишнупурская организация XVII в.; ремёсла сами по себе — эпохи"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "ghosh.yaml"
+  }
+ },
+ {
+  "id": "mc-gh-gaura-nitai-deities",
+  "aliases": [],
+  "kind": "item",
+  "title": {
+   "ru": "Гаура и Нитай в храме Бишнупура",
+   "en": "Gaura and Nitai in a Bishnupur temple"
+  },
+  "text": {
+   "ru": "В бишнупурском храме Радха-Шьямы, если войти со двора, видишь не Кришну, а Гауру и Нитая. Они стоят в нише в полный рост, золотистые, в белых дхоти и накидках, с гирляндами на шее, и словно сейчас вскинут руки в танце. Вечером, когда во дворе звучит киртан, поющие обращаются именно к Ним — к Тому, Кто этот киртан начал. А с восточной стороны того же святилища стоит тёмный Кришна с флейтой, Радха-Шьяма. Так в Бишнупуре и через двести с лишним лет после явления Махапрабху Ему служат как Самому Кришне — в одном святилище с Ним.",
+   "en": "In Bishnupur's Radha-Shyama temple, if you enter from the courtyard, you see not Krishna but Gaura and Nitai. They stand full-length in a niche, golden, in white dhotis and wraps, garlands round their necks, as if about to fling up their arms in dance. In the evening, when kirtan sounds in the courtyard, the singers turn to Them — to the One who began this kirtan. On the east side of the same sanctum stands dark Krishna with His flute, Radha-Shyama. So in Bishnupur, more than two centuries after Mahaprabhu's appearance, He is served as Krishna Himself — in one sanctum with Him."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "later-reconstruction",
+   "label": {
+    "ru": "реконструкция по поздним данным",
+    "en": "reconstructed from later data"
+   },
+   "note": {
+    "ru": "Ghosh (2005, с. 139; рис. 4.12, 4.13): в храме Радха-шьяма (1758) в северной нише, обращённой к двору, — золотисто-жёлтые Божества Чайтаньи и Нитьянанды, танцующие с поднятыми руками; с востока — Кришна Радха-Шьяма с флейтой. На фото (рис. 4.12): Гаура и Нитай в рост на круглых лотосовых подставках, в белых дхоти и чадарах, с гирляндами и бусами; по сторонам — две малые фигуры; на стене за Ними — рельефные панели. Северная ниша — место, к которому обращён киртан двора (с. 139). Храм 1758 г., Божества — нынешние (их возраст книга не уточняет).",
+    "en": "Ghosh (2005, p. 139; figs. 4.12, 4.13): in the Radha-shyama temple (1758) the north niche, facing the courtyard, holds golden-yellow Deities of Chaitanya and Nityananda dancing with raised arms; facing east is Krishna as Radha-Shyama with the flute. In the photo (fig. 4.12): Gaura and Nitai stand on round lotus pedestals in white dhotis and chadars, with garlands and beads; two small figures at the sides; relief panels on the wall behind. The north niche is the point the courtyard kirtan faces (p. 139). Temple of 1758; the Deities are the present ones (the book does not date them)."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Pika Ghosh, Temple to Love (2005), p. 139; fig. 4.12, 4.13"
+  ],
+  "lilas": [],
+  "see": [
+   "mc-shadbhuja-terracotta",
+   "mc-gh-temple-courtyard",
+   "mc-gh-small-portable-deities"
+  ],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "пара Божеств ≈ 60–75 см (по пропорции к нише), стоят прямо, руки вдоль тела или вскинуты; белые дхоти, чадары, гирлянды; подставки-лотосы Ø ≈ 20 см",
+   "where": [],
+   "notes": "⚠ 1758 г.; в лиле Навадвипы — не Божество, а Сам Махапрабху"
+  },
+  "internal": {
+   "visual_refs": [
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 4.12, p. 168 / PDF 187",
+     "shows": "Божества Гауры и Нитая в рост на круглых подставках с узором-лотосом, белые дхоти и чадары, гирлянды, бусы; две малые фигуры по сторонам; рельефные панели позади",
+     "use": "облик Гаура-Нитая в храме XVIII в.: пропорции, одежда"
+    },
+    {
+     "source": "Ghosh, Temple to Love (2005)",
+     "where": "fig. 4.13, p. 169 / PDF 188",
+     "shows": "Кришна Радха-Шьяма с флейтой на восточном алтаре",
+     "use": "Божество Кришны"
+    }
+   ],
+   "todo": null,
+   "file": "ghosh.yaml"
+  }
+ },
+ {
   "id": "mc-bengal-rivers",
   "aliases": [],
   "kind": "item",
@@ -19110,7 +19415,8 @@
    "Das Gupta, Bengal in the Sixteenth Century (1914), p. 145, 165–166",
    "McCutchion, Late Mediaeval Temples of Bengal (1972), p. 4–6 (до-чала, чар-чала, ат-чала; хижина Вост. Бенгалии), p. 5 (храм-чар-чала в Гхатале, 1490), p. 9, 28, 45 (Шьяма-рай 1643, Кешта-рай 1655 — даты подтверждены)",
    "Michell (ed.), Brick Temples of Bengal (1983), p. 6, 66; fig. 29",
-   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 42; перевод — primary/chandimangal/03-baromasya.md"
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 42; перевод — primary/chandimangal/03-baromasya.md",
+   "Pika Ghosh, Temple to Love (2005), p. 7–8 — каркас стен из бамбука, заполнение тростником/циновками с глиной, кровля на бамбуковой раме; fig. 0.14 (PDF 54), fig. 4.20 (p. 176 / PDF 195) — бамбуковый каркас хижины, окраина Бишнупура"
   ],
   "lilas": [
    "cb-0039",
@@ -19288,7 +19594,8 @@
    "ЧЧ Мадхья 3.56 (цветы туласи на каждом блюде)"
   ],
   "sources": [
-   "McCutchion, Late Mediaeval Temples of Bengal (1972), p. 73, 75 (туласи-манча — квадратная, меньше дол-манчи, часто лишь профилированный цоколь без надстройки; латеритная 4′5″ в Чандраконе, XVII–XVIII в.)"
+   "McCutchion, Late Mediaeval Temples of Bengal (1972), p. 73, 75 (туласи-манча — квадратная, меньше дол-манчи, часто лишь профилированный цоколь без надстройки; латеритная 4′5″ в Чандраконе, XVII–XVIII в.)",
+   "Pika Ghosh, Temple to Love (2005), p. 138, 143 — туласи-манча во дворе храма между святилищем и натмандиром, иногда в форме ратхи; светильники от арати ставят под туласи"
   ],
   "lilas": [
    "cb-0015",
@@ -24304,7 +24611,8 @@
   },
   "hagiography": [],
   "sources": [
-   "McCutchion, Late Mediaeval Temples of Bengal (1972), p. 8–12, 41–45"
+   "McCutchion, Late Mediaeval Temples of Bengal (1972), p. 8–12, 41–45",
+   "Pika Ghosh, Temple to Love (2005), p. 9–11, 40–43, 114–117 — «ратна» в надписях = новый двухъярусный тип с доступным верхним покоем; Гокул-чанд в Гокулнагаре 1638; см. mc-gh-double-storied-temple"
   ],
   "lilas": [],
   "see": [],
@@ -24534,7 +24842,8 @@
    "ЧЧ Антья 4.114"
   ],
   "sources": [
-   "McCutchion, Late Mediaeval Temples of Bengal (1972), p. 8, 73–74, 77"
+   "McCutchion, Late Mediaeval Temples of Bengal (1972), p. 8, 73–74, 77",
+   "Pika Ghosh, Temple to Love (2005), прим. 4 к гл. 1 — огромная ступенчатая кирпичная раса-манча Бишнупура XVII в. для всех Божеств города"
   ],
   "lilas": [
    "cc-1060",
@@ -24591,7 +24900,8 @@
    "ЧЧ Антья 10.68"
   ],
   "sources": [
-   "McCutchion, Late Mediaeval Temples of Bengal (1972), p. 68"
+   "McCutchion, Late Mediaeval Temples of Bengal (1972), p. 68",
+   "Pika Ghosh, Temple to Love (2005), p. 137–138; fig. 4.4–4.5 — натмандир храмов Бишнупура: музыканты в два ряда лицом друг к другу на оси с Божествами, кладовые для инструментов"
   ],
   "lilas": [
    "cc-4101"
@@ -24649,7 +24959,8 @@
   ],
   "sources": [
    "McCutchion, Late Mediaeval Temples of Bengal (1972), p. 1–2, 5, 7, 26, 28–29, 33",
-   "Michell (ed.), Brick Temples of Bengal (1983), p. 138; список храмов (Бишнупур, Mahaprabhu, 1734–1735, C/2/b(ii)); fig. 31"
+   "Michell (ed.), Brick Temples of Bengal (1983), p. 138; список храмов (Бишнупур, Mahaprabhu, 1734–1735, C/2/b(ii)); fig. 31",
+   "Pika Ghosh, Temple to Love (2005) — храмы Бишнупура 1638–1758, их устройство и служение; см. карточки items/ghosh.yaml"
   ],
   "lilas": [],
   "see": [],
@@ -24713,7 +25024,8 @@
   },
   "hagiography": [],
   "sources": [
-   "Michell (ed.), Brick Temples of Bengal (1983), p. 89–91, 151–154; fig. 360, 404, 505, 615, 617, 619"
+   "Michell (ed.), Brick Temples of Bengal (1983), p. 89–91, 151–154; fig. 360, 404, 505, 615, 617, 619",
+   "Pika Ghosh, Temple to Love (2005), p. 21, 88–90; fig. 0.17 (корабли европейцев), 2.19 (знатный в кабае), 2.20 (ловля тигра) — Кешта-рай, Бишнупур, 1655"
   ],
   "lilas": [],
   "see": [],
@@ -24787,7 +25099,8 @@
    "Лочан Мадхья-кханда, часть 22, 243"
   ],
   "sources": [
-   "Michell (ed.), Brick Temples of Bengal (1983), p. 138, 180; fig. 391, 517"
+   "Michell (ed.), Brick Temples of Bengal (1983), p. 138, 180; fig. 391, 517",
+   "Pika Ghosh, Temple to Love (2005), p. 156–157 — Шадбхуджа («Sharabhuja») в нише закрытого северного крыльца Кешта-рая (1655): флейта, лук, сосуд для воды и чётки-рудракша; вход обрамлён сидящими аскетами"
   ],
   "lilas": [
    "cb-3040",
@@ -24854,7 +25167,8 @@
   },
   "hagiography": [],
   "sources": [
-   "Michell (ed.), Brick Temples of Bengal (1983), p. 180–181; fig. 791–794 (Asutosh Museum, Калькутта)"
+   "Michell (ed.), Brick Temples of Bengal (1983), p. 180–181; fig. 791–794 (Asutosh Museum, Калькутта)",
+   "Pika Ghosh, Temple to Love (2005), p. 152, 196 — списки ЧЧ, переписанные в Бишнупуре (один — рукой царя Гопал Сингха, 1713–52), с расписными деревянными крышками, в Вишнупур Сахитья Паришад"
   ],
   "lilas": [],
   "see": [],
@@ -25106,7 +25420,8 @@
   ],
   "sources": [
    "Das Gupta, Bengal in the Sixteenth Century (1914), p. 158",
-   "Michell (ed.), Brick Temples of Bengal (1983), p. 155–156, 172, 180; fig. 517, 793"
+   "Michell (ed.), Brick Temples of Bengal (1983), p. 155–156, 172, 180; fig. 517, 793",
+   "Pika Ghosh, Temple to Love (2005), p. 138, 142; fig. 4.15 (p. 171 / PDF 190) — терракотовые барабанщики с кхолом поперёк живота (Мадана-мохана, 1694); инструменты киртана хранят в боковых комнатах натмандира"
   ],
   "lilas": [
    "cb-0056",
@@ -36672,7 +36987,8 @@
   ],
   "sources": [
    "Mukharji 1888, p. 186–187 (медный светильник с одним или многими рожками для арати)",
-   "Хари-бхакти-виласа 8.37–95 (санскр., ОД)"
+   "Хари-бхакти-виласа 8.37–95 (санскр., ОД)",
+   "Pika Ghosh, Temple to Love (2005), p. 142–143 — арати в храмах Бишнупура (совр.): светильники, вода в раковине, благовония, камфара, цветы, опахала; люди касаются пламени, получают воду из раковины"
   ],
   "lilas": [
    "cb-0109",
