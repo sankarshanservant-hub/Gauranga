@@ -363,3 +363,204 @@
   sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 38–40, 94, 123; перевод — primary/shunya-purana/02-dharma-rites.md §2, §13"]
   images: []
   game: {model: "ряд прилавков-досок на кольях у храмовых ворот; привратник с горстью каури", where: ["navadvipa/market"], notes: "см. mc-hat-market, mc-cowrie-money"}
+
+- id: mc-sp-temple-staff
+  title: {ru: "Кто служит в деревенском храме: перечень «Бāромāси»", en: "Who serves at a village temple: the 'Baromasi' roll"}
+  rubric: rites
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      «Шунья-пурана», изд. Васу 1907, с. 69–73 (проза «Бāромāси», перевод — 02-dharma-rites.md §7): формула на каждый
+      месяц перечисляет тех, кто «обретёт счастье и освобождение»: гуру, пандит, *деулиа*, дана-пати, *бхокта*, санньяси,
+      певец и музыкант, привратник и стражник, кладовщик и сторож кладовой, царский гонец, *котал*. Васу считал язык
+      прозы древнейшим (600–700 лет на 1907 г.); часть титулов неясна. Божества месяцев названы вайшнавскими именами.
+    en: >-
+      Shunya Purana, ed. Vasu 1907, pp. 69–73 (the prose "Baromasi", translation in 02-dharma-rites.md §7): a formula
+      for each month lists those who "shall gain happiness and release": guru, pandit, temple-servant, patron, the one
+      who partakes, sannyasi, singer and player, door-keeper and guard, store-keeper and store-guard, royal messenger,
+      kotal. Vasu thought the prose the oldest in the book; some titles are obscure. The month deities bear Vaishnava
+      names.
+  text:
+    ru: >-
+      Даже у деревенской святыни — целый штат. Гуру и пандит ведут службу, храмовый служитель (*деулиа*) убирает и
+      приносит, дана-пати — мирянин-даритель — платит за обряд; певец (*гаэн*) и музыкант (*баэн*) поют и играют;
+      привратник с помощником стоят у дверей, кладовщик (*бхандари*) хранит рис, масло и утварь, у кладовой — свой
+      сторож; есть и стражник-*котал*. Каждый месяц имеет своё божество: карттик — Дамодару, агрохаян — Мадхусудану,
+      мāгх — Мадхаву.
+    en: >-
+      Even a village shrine has a whole staff. The guru and pandit conduct the service, the temple-servant (deulia)
+      cleans and fetches, the patron (dana-pati) pays for the rite; a singer (gaen) and a player (baen) sing and play;
+      a door-keeper and his helper stand at the doors, a store-keeper (bhandari) keeps the rice, oil and vessels, with a
+      guard of his own at the store; and there is a watchman, the kotal. Each month has its deity: Karttik — Damodara,
+      Agrahayan — Madhusudana, Magh — Madhava.
+  hagiography: []
+  sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 69–73; перевод — primary/shunya-purana/02-dharma-rites.md"]
+  images: []
+  game: {model: "NPC у храма: привратник, кладовщик с ключами, певец с барабаном", where: ["navadvipa/temple"], notes: "имена Вишну по месяцам — как в вайшнавском календаре (Дамодара — карттик)"}
+
+- id: mc-sp-deity-daily-round
+  title: {ru: "Утро и ночь святыни: зубочистка, бетель с камфарой, ложе и опахала", en: "The shrine's morning and night: tooth-stick, camphor betel, bed and whisks"}
+  rubric: rites
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      «Шунья-пурана», изд. Васу 1907, с. 75.1–77.15 («Мануи», перевод — 02-dharma-rites.md §9), с. 62.2–5 (омовение
+      стоп, масло, доска-*пат*, *ачамана*, бетель с камфарой). Порядок служения Дхарме повторяет утро знатного
+      бенгальца; в гаудия-вайшнавских храмах служение Божеству строится по тому же образцу (по «Хари-бхакти-виласе»),
+      но это особая традиция.
+    en: >-
+      Shunya Purana, ed. Vasu 1907, pp. 75.1–77.15 ("Manui", translation in 02-dharma-rites.md §9), pp. 62.2–5 (washing
+      the feet, oil, the pat board, achamana, camphor betel). The order of service to Dharma copies a Bengali
+      gentleman's day; Gaudiya Vaishnava temple service follows a similar pattern (after the Hari-bhakti-vilasa) but is a
+      separate tradition.
+  text:
+    ru: >-
+      Служение святыне повторяет день почтенного хозяина. Утром подают воду и зубочистку (*кхадика* — размочаленную
+      веточку; Дхарме — «золотую»), рот полощут — в песне тридцать два раза, лицо утирают полотенцем. Подносят еду:
+      рис *атап*, клубеньки *кешур*, водяной орех, пару кокосов, сладкие шарики; после — глоток воды для *ачаманы* и
+      бетель с камфарой. Перед омовением тело растирают маслом, сажают на низкую доску-*пат*. Вечером стелют ложе,
+      растирают стопы, обмахивают опахалами-*чамара* — и Господь «сладко спит».
+    en: >-
+      Service to the shrine mirrors the day of a respected householder. In the morning water and a tooth-stick are
+      offered (khadika, a frayed twig; for Dharma a "golden" one), the mouth is rinsed — in the song thirty-two times —
+      and the face wiped with a towel. Food is offered: atap rice, keshur tubers, water-chestnut, a pair of coconuts,
+      sweet balls; afterwards a sip of water for achamana and betel with camphor. Before the bath the body is rubbed
+      with oil and seated on a low board, the pat. In the evening a bed is spread, the feet massaged, chamara whisks
+      waved — and the Lord "sleeps sweetly".
+  hagiography: []
+  sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 62, 75–77; перевод — primary/shunya-purana/02-dharma-rites.md"]
+  images: []
+  game: {model: "набор утрени: кувшин-джхари, зубочистка-веточка, плошка бетеля с камфарой, опахало-чамара", where: ["mishra-house/thakur-ghar"],
+         notes: "см. mc-chamara-chhatra, mc-betel-seller, mc-oil-before-bath"}
+
+- id: mc-sp-friday-vow
+  title: {ru: "Пятничный обет: хавишья, без жареного, без мяса, без чужой стряпни", en: "The Friday vow: havishya, nothing fried, no meat, no one else's cooking"}
+  rubric: kitchen
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      «Шунья-пурана», изд. Васу 1907, с. 42.1–3 (обет: в пятницу — *хавишья*; нельзя жареного, печёного, *пара-пак* и
+      мяса; в субботу — в храм; разговение молоком из медного *джхари*), с. 60 (в пятницу — рис *атап*), с. 76.5
+      (постные клубеньки *кешур*, водяной орех). Обет культа Дхармы; общие правила *хавишьи* совпадают с вайшнавскими
+      и смартскими (ср. mc-hbv-fast-foods, mc-ekadashi-food).
+    en: >-
+      Shunya Purana, ed. Vasu 1907, pp. 42.1–3 (the vow: on Friday havishya; no fried or roasted food, no food cooked by
+      another, no meat; on Saturday to the temple; the fast broken with milk from a copper jhari), p. 60 (on Friday atap
+      rice), p. 76.5 (fasting keshur tubers, water-chestnut). A Dharma-cult vow; the havishya rules match Vaishnava and
+      smarta ones (cf. mc-hbv-fast-foods, mc-ekadashi-food).
+  text:
+    ru: >-
+      Женщина, давшая обет Дхарме, в пятницу ест только *хавишью* — простой рис *атап*, сваренный ею самой, без масла
+      для жарки и без пряностей. Нельзя ни жареного, ни печёного на огне, ни пищи, сваренной чужими руками (*пара-пак*),
+      ни мяса. В субботу она идёт в храм, а разговляется молоком из медного кувшина с носиком. Постная снедь — клубеньки
+      *кешур*, водяной орех, плоды.
+    en: >-
+      A woman under a vow to Dharma eats only havishya on Friday — plain atap rice, cooked by herself, without frying oil
+      or spices. Nothing fried, nothing roasted on the fire, no food cooked by another's hands (para-pak), no meat. On
+      Saturday she goes to the temple, and breaks her fast with milk from a copper spouted jar. Fasting fare is keshur
+      tubers, water-chestnut and fruit.
+  hagiography: []
+  sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 42, 60, 76; перевод — primary/shunya-purana/02-dharma-rites.md §3, §9"]
+  images: []
+  game: {model: "медный джхари с молоком; глиняная миска простого белого риса", where: ["mishra-house/kitchen"], notes: "см. mc-hbv-fast-foods, mc-ekadashi-food"}
+
+- id: mc-sp-niranjan-wrath
+  title: {ru: "«Гнев Ниранджана»: как бенгальская деревня запомнила мусульман", en: "'The Wrath of Niranjan': how the Bengali village remembered the Muslims"}
+  rubric: dress
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      «Шунья-пурана», изд. Васу 1907, с. 140–142 (перевод — 03-rushma.md). ⚠ Поздний слой: нет в основной рукописи;
+      Васу — «позднее сочинение под именем Рамаи», Сен (HBLL 1911, с. 34–37) — добавлено «спустя столетия», вероятно
+      Сахадевой Чакраварти (XVIII в.). Джаджпур — деревня в Хугли. Не свидетельство эпохи Махапрабху, а народная память;
+      детали одежды и титулов сходятся с житиями (Кази, «яваны») и с карточкой mc-muslim-dress.
+    en: >-
+      Shunya Purana, ed. Vasu 1907, pp. 140–142 (translation in 03-rushma.md). ⚠ Late layer: absent from the base
+      manuscript; Vasu — "a later composition under Ramai's name", Sen (HBLL 1911, pp. 34–37) — added "centuries later",
+      probably by Sahadeva Chakravarti (18th c.). Jajpur is a village in Hooghly. Not evidence from Mahaprabhu's time but
+      folk memory; the dress and titles agree with the hagiographies (the Kazi, "yavanas") and with mc-muslim-dress.
+  text:
+    ru: >-
+      Песня рассказывает: когда брахманы-вайдики притесняли почитателей Дхармы, сам Дхарма пришёл карать их «яваном» —
+      в чёрной шапке, с луком (*каман*), на добром коне, и звался «Кхода». Боги надели шаровары (*иджар*) и стали гази,
+      кази, шейхами, маулана и факирами, богини — «бибӣ»; Солнце и Луна пошли пешими воинами, колотя в барабаны. Они
+      вошли в Джаджпур, ломали храмы и кричали «Пакад!» — «хватай!». Так деревня описывала чужаков: шапка вместо
+      непокрытой головы, штаны вместо дхоти, персидские слова и титулы.
+    en: >-
+      The song tells how, when Vedic brahmins oppressed the worshippers of Dharma, Dharma himself came to punish them as a
+      "yavana" — in a black cap, with a bow (kaman), on a fine horse, and called himself "Khoda". The gods put on
+      trousers (ijar) and became ghazis, qazis, sheikhs, maulanas and fakirs, the goddesses became "bibis"; Sun and Moon
+      marched as foot-soldiers beating drums. They entered Jajpur, broke the temples and shouted "Pakad!" — "seize!".
+      This is how the village pictured the strangers: a cap instead of a bare head, trousers instead of a dhoti, Persian
+      words and titles.
+  hagiography: ["ЧЧ Ади 17 (Кази Навадвипы)"]
+  sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 140–142; предисловие Васу; перевод — primary/shunya-purana/03-rushma.md",
+            "D. C. Sen, History of Bengali Language and Literature, 1911, с. 34–37"]
+  images: []
+  game: {model: "всадник в чёрной шапке-тупи, шароварах-иджар и кафтане, с изогнутым луком; пешие барабанщики", where: ["navadvipa/lane"],
+         notes: "⚠ поздний текст (XVIII в.?); см. mc-muslim-dress, mc-muslims-in-the-lilas, mc-hl-no-word-muslim"}
+
+- id: mc-sp-shrine-building
+  title: {ru: "Как строят святыню: столбы, бамбуковые планки, соломенная кровля, калас и флаг", en: "Building a shrine: posts, bamboo laths, thatch, kalas and flag"}
+  rubric: home
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      «Шунья-пурана», изд. Васу 1907, с. 59.1–6 (Харичандра строит храм: роют землю, тешут камень, столб на 7 локтей,
+      каменное основание, поперечины, гвозди-*гаджал*, планки-*бакхари*, кровля «из павлиньих хвостов», золотой калас и
+      флаг из шёлка), с. 61.1 (банановые стволы и гирлянды на столбах навеса), с. 133.4 (поздн.: стропила из пальмиры,
+      планки из арековой пальмы, роспись). Золото, хрусталь, павлиньи перья — сказочное преувеличение; конструкция —
+      бенгальская хижина-храм.
+    en: >-
+      Shunya Purana, ed. Vasu 1907, pp. 59.1–6 (Harichandra builds a temple: digging, dressing stone, a post sunk seven
+      cubits, stone footing, cross-beams, spikes (gajal), laths (bakhari), a roof "of peacocks' tails", a golden kalas and
+      silk flag), p. 61.1 (banana stems and garlands on the awning posts), p. 133.4 (late: palmyra rafters, areca laths,
+      painting). Gold, crystal and peacock feathers are fairy-tale; the structure is the Bengali hut-temple.
+  text:
+    ru: >-
+      Деревенскую святыню строят как богатую хижину. Роют землю и тешут камень на основание, вкапывают глубоко столбы,
+      кладут поперечные балки, сбивают их большими гвоздями. На стропила из ствола пальмиры кладут планки из
+      расщеплённого бамбука или арековой пальмы, а поверх — толстую соломенную кровлю (в песне — «из павлиньих хвостов»).
+      На коньке ставят кувшин-*калас* и поднимают флаг. Перед обрядом по углам двора сажают банановые стволы и вешают
+      гирлянды на столбы навеса.
+    en: >-
+      A village shrine is built like a rich hut. They dig the ground and dress stone for the footing, sink the posts
+      deep, lay cross-beams and spike them together. On palmyra rafters go laths of split bamboo or areca palm, and on
+      top a thick thatch (in the song, "of peacocks' tails"). A kalas pot is set on the ridge and a flag raised. Before a
+      rite banana stems are planted at the corners of the yard and garlands hung on the awning posts.
+  hagiography: []
+  sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 59, 61, 133; перевод — primary/shunya-purana/02-dharma-rites.md §4, §15"]
+  images: []
+  game: {model: "хижина-храм на каменном цоколе: столбы, бамбуковые планки, соломенная кровля, калас и флаг на коньке", where: ["navadvipa/temple"],
+         notes: "см. mc-hut-temples, mc-hl-verse-in-the-thatch"}
+
+- id: mc-sp-festival-drums
+  title: {ru: "Голос праздника: дхак, дхол, джай-дхак, рога, гонги, дамама", en: "The sound of a festival: dhak, dhol, jay-dhak, horns, gongs, damama"}
+  rubric: music
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      «Шунья-пурана», изд. Васу 1907: с. 62.6 (*дхак*, *дхол*, раковина, колокол — каждый день), 67.3 («сорок два
+      инструмента», *джай-дхак*), 78.7 (*мриданга*, *када*), 123.1 (парные рога *шинга*, *канси*, хлопки), 131.14
+      (*ран-шинга*, *дхамак*, *бхери*, *дундубхи*, *джай-дхак*, *дамама*), 141.9 (пешие воины «бьют в барабаны» — ⚠ поздн.).
+    en: >-
+      Shunya Purana, ed. Vasu 1907: pp. 62.6 (dhak, dhol, conch, bell — daily), 67.3 ("forty-two instruments", jay-dhak),
+      78.7 (mridanga, kada), 123.1 (paired horns, kansi gong, clapping), 131.14 (war-horn, dhamak, bheri, dundubhi,
+      jay-dhak, damama), 141.9 (foot-soldiers "beating drums" — late).
+  text:
+    ru: >-
+      Деревенский праздник слышен издалека. Огромный *дхак* бьют двумя палками, меньший *дхол* — рукой и палочкой;
+      самый большой, «победный» *джай-дхак*, «гремит, как гром». Трубят парные изогнутые рога (*шинга*), звенят плоские
+      гонги из колокольной бронзы (*канси*), гудят раковины, звонят колокольчики, а женщины заливаются *улу*. В
+      торжественных случаях добавляют литавры — *дундубхи* и котловой *дамама*, пришедший с мусульманскими военными
+      оркестрами.
+    en: >-
+      A village festival can be heard from afar. The huge dhak is beaten with two sticks, the smaller dhol with hand and
+      stick; the biggest, the "victory" jay-dhak, "roars like thunder". Paired curved horns (shinga) blow, flat bell-metal
+      gongs (kansi) clang, conches boom, bells ring, and the women ululate. On grand occasions kettledrums are added —
+      the dundubhi and the damama, which came in with the Muslim military bands.
+  hagiography: []
+  sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 62, 67, 78, 123, 131, 141; перевод — primary/shunya-purana/02-dharma-rites.md"]
+  images: []
+  game: {model: "дхак ок. 60–90 см длиной с перьями на раме; дхол ок. 45 см; парный рог-шинга; гонг-канси ок. 25 см", where: ["navadvipa/lane"],
+         notes: "звуки — см. research/audio.md; размеры — по этнографии XIX в."}
