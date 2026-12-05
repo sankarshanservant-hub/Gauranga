@@ -1,0 +1,246 @@
+# Рагхунандана Бхаттачарья, «Смрити-таттва» («Аштавимшати-таттва», Навадвипа, XVI в.) — правила обрядовой жизни
+# бенгальских смартов, соседей Махапрабху. Исполнитель smriti. era_evidence: epoch (текст самой эпохи и места).
+# Это свод цитат и решений («как положено»), не описание; бытовые детали — с этой оговоркой.
+# Издания (ОД): СТ I/II — Jivananda Vidyasagara, Calcutta 1895; ШТ 1908 — Шуддхи-таттва с бенг. пер. Хришикеши Шастри;
+# ДТ 1904 — Dayatattva, англ. пер. G. Sarkar. Страницы по колонтитулам, OCR т. I–II шумный — «ок. с.».
+# Подробные выписки — research/smriti-facts.md; журнал — research/smriti-log.md. «≠ХБВ» — расхождение с вайшнавским сводом.
+
+- id: mc-st-raghunandana
+  title: {ru: "Рагхунандана — законник Навадвипы", en: "Raghunandana — the law-giver of Navadvipa"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Сам свод «Аштавимшати-таттва» (XVI в.; деятельность автора ок. 1520–1570) — изд. Дживананды Видьясагары, 1895,
+      т. I–II (ОД). Подпись «из рода Бандьягхати» — колофон Шраддха-таттвы (СТ I, ок. с. 325). Соученичество с
+      Чайтаньей, Рагхунатхой Широмани и Кришнанандой у Васудевы Сарвабхаумы — бенгальское **предание**, записанное
+      Колбруком (1810; цит. в ДТ 1904, с. ii), документом не подтверждено. В житиях Рагхунандана не упоминается.
+    en: >-
+      The Ashtavimshati-tattva itself (16th c.; the author active c. 1520–1570) — ed. Jivananda Vidyasagara, 1895,
+      vols. I–II (PD). "Of the Bandyaghati family" — colophon of the Shraddha-tattva (vol. I, c. p. 325). Studying with
+      Chaitanya, Raghunatha Shiromani and Krishnananda under Vasudeva Sarvabhauma is a Bengali tradition recorded by
+      Colebrooke (1810; quoted in the 1904 Dayatattva, p. ii), not a documented fact. The hagiographies do not name him.
+  text:
+    ru: >-
+      Пока Махапрабху пел святое имя, в той же Навадвипе Рагхунандана Бхаттачарья — «Смарта-бхаттачарья» — писал
+      двадцать восемь «таттв»: как считать праздники и посты, сколько дней длится нечистота после рождения и смерти,
+      когда выдавать дочь замуж, как пахать, как каяться и как делить наследство. По его книгам бенгальские индусы
+      жили потом четыреста лет, а суды британской Индии решали дела о наследстве. Предание считает его однокашником
+      Нимая у Васудевы Сарвабхаумы. Для нас это взгляд «с соседнего двора»: так жили смарты Надии, рядом с которыми
+      проповедовали Махапрабху и Его спутники.
+    en: >-
+      While Mahaprabhu was singing the holy name, in the same Navadvipa Raghunandana Bhattacharya — "the Smarta
+      Bhattacharya" — was writing twenty-eight "tattvas": how to reckon festivals and fasts, how many days impurity
+      lasts after a birth or a death, when to marry off a daughter, how to plough, how to do penance and how to divide
+      an inheritance. Bengali Hindus lived by his books for four hundred years, and British Indian courts settled
+      inheritance cases by them. Tradition makes him Nimai's fellow student under Vasudeva Sarvabhauma. For us it is a
+      view "from the neighbour's yard": this is how the smartas of Nadia lived, among whom Mahaprabhu and His
+      associates preached.
+  hagiography: []
+  sources: ["Raghunandana, Smṛititattva, ed. Jivananda Vidyasagara, Calcutta 1895, vol. I–II (archive.org LIDR_smriti-tattva-…-part-1; in.ernet.dli.2015.495396) — ОД",
+            "Dāyatattva of Raghunandana, tr. Golapchandra Sarkar Sastri, 2nd ed., Calcutta 1904, preface p. i–ii (Colebrooke 1810) — ОД"]
+  images: []
+  game: {model: "пандит-смарт в белом дхоти и чадаре, с пучком рукописей на пальмовых листьях между дощечками",
+         where: ["navadvipa/lane"], notes: "NPC-«справочник»: из него — карточки smriti.yaml"}
+
+- id: mc-st-ashaucha
+  title: {ru: "Нечистота после рождения и смерти: 10, 12, 15, 30 дней", en: "Impurity after birth and death: 10, 12, 15 or 30 days"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ШТ 1908, с. 57–59 (сроки по Ману 5.83; наложение нечистот; спор с майтхилами — Вачаспати Мишрой); с. 164–167
+      (смешанные касты — «как шудры»; «у нынешних кшатриев возникло шудринство» — Ману 10.43, «Вишну-пурана»).
+      Отсюда позднейшее бенгальское правило «в Кали-югу только брахманы и шудры» — у Рагхунанданы в зародыше.
+      Меры времени — `units.yaml` (сутки, месяц).
+    en: >-
+      Śuddhitattva 1908 ed., pp. 57–59 (periods per Manu 5.83; overlapping impurities; dispute with the Maithilas —
+      Vachaspati Mishra); pp. 164–167 (mixed castes "like shudras"; "present-day kshatriyas have become shudras" — Manu
+      10.43, Vishnu Purana). The later Bengali rule "in Kali only brahmanas and shudras" is here in germ.
+  text:
+    ru: >-
+      Когда в роду кто-то родился или умер, вся родня становилась «нечистой» (ашауча): не совершала ведийских обрядов,
+      к ней не ходили в гости есть. Брахман очищался через десять дней, кшатрий — через двенадцать, вайшья — через
+      пятнадцать, шудра — через месяц. Если за это время случалось новое рождение или смерть, вторая нечистота
+      кончалась вместе с первой. Рагхунандана добавляет: нынешние «кшатрии» давно утратили свои обряды и стали
+      шудрами — так что в Надии почти у всех, кроме брахманов, траур длился месяц.
+    en: >-
+      When someone was born or died in the family, all the kin became "impure" (ashaucha): they performed no Vedic
+      rites and nobody came to eat at their house. A brahmana was pure again after ten days, a kshatriya after twelve,
+      a vaishya after fifteen, a shudra after a month. If another birth or death came in that time, the second
+      impurity ended with the first. Raghunandana adds that present-day "kshatriyas" had long lost their rites and
+      become shudras — so in Nadia nearly everyone but the brahmanas kept a month's mourning.
+  hagiography: ["ЧБ Ади 8.109–121"]
+  sources: ["Śuddhitattvam, с бенг. пер. Хришикеши Шастри, Калькутта 1908 (archive.org in.ernet.dli.2015.290743), с. 57–59, 164–167 — ОД"]
+  images: []
+  game: {model: "у двери дома в трауре — ничего праздничного: нет раковин-шанкха, не горит лампа у тулаcи на вечерней пудже",
+         where: ["mishra-house/courtyard"], notes: "таймер «ашауча» в игре: 10 дней для брахманского дома"}
+
+- id: mc-st-birth-impurity
+  title: {ru: "Пуповина, золото и шестая ночь", en: "The navel cord, the gold and the sixth night"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ШТ 1908, с. 78–84: день рождения сына и шестой день «святы» («Адитья-пурана»); нечистота — с перерезания
+      пуповины; до того отец совершает джата-карму и вриддхи-шраддху, смотрит в лицо сына, «давая золото с плодами»
+      (Гарга); мать неприкосновенна 10 ночей (Гобхила); отец — омовение в одежде. С. 89–91: золото «есть огонь», его
+      не носят на ногах; «Вишну-дхармоттара» — богини Джанмада живут в родильной, жертва им ночью шестого дня с
+      бдением. Ср. `mc-sutika-ghar`, `mc-jatakarma` (житийная сторона).
+    en: >-
+      Śuddhitattva 1908, pp. 78–84: a son's birthday and sixth day are "holy" (Aditya Purana); impurity starts when
+      the cord is cut; before that the father performs the birth rite and the vriddhi-shraddha and looks at the son's
+      face "giving gold with fruit" (Garga); the mother is untouchable for ten nights (Gobhila); the father bathes in
+      his clothes. Pp. 89–91: gold "is fire" and is not worn on the feet; Vishnudharmottara — the Janmada goddesses
+      dwell in the lying-in room; an offering and vigil for them on the sixth night.
+  text:
+    ru: >-
+      Пока пуповину не перерезали, дом ещё чист: отец, услышав, что родился сын, спешит совершить обряд рождения и
+      впервые смотрит в лицо младенцу, кладя рядом золото и плоды. Перерезали пуповину — и мать на десять ночей
+      становится «неприкосновенной»; отец, коснувшись её, снова очищается омовением прямо в одежде. В родильной, по
+      смрити, живут богини «Джанмада», дарующие рождение, — им на шестую ночь устраивают поклонение и не спят до
+      утра. Это и есть бенгальская Шашти, которую справляли во всех домах, от брахманских до шудрских.
+    en: >-
+      Until the cord is cut the house is still pure: hearing that a son is born, the father hurries to perform the
+      birth rite and looks at the baby's face for the first time, laying gold and fruit beside him. Once the cord is
+      cut the mother becomes "untouchable" for ten nights; the father, if he touches her, is purified again by bathing
+      in his clothes. In the lying-in room, says the smriti, dwell the "Janmada" goddesses who grant birth — on the
+      sixth night they are worshipped and the household stays awake till morning. This is the Bengali Shashthi, kept
+      in every house from brahmana to shudra.
+  hagiography: ["ЧБ Ади 4.17–18", "ЧЧ Ади 13.118"]
+  sources: ["Śuddhitattvam, Калькутта 1908, с. 78–84, 89–91 — ОД"]
+  images: []
+  game: {model: "в сутика-гхаре на шестую ночь: глиняная лампа, бетель, рис и сладости на банановом листе для богинь;
+         родня сидит у входа без сна", where: ["mishra-house/sutika-ghar"], notes: "событие «Шашти-джагарана» на 6-й игровой день после рождения"}
+
+- id: mc-st-child-burial
+  title: {ru: "Малышей до двух лет не сжигали", en: "Children under two were not cremated"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ШТ 1908, с. 190–191: ребёнка младше двух лет «не сжигать, а закопать в землю» (Параскара); нечистота родителей —
+      1 сутки, если зубов нет, 3 ночи — если прорезались («Курма-пурана»); у шудр — 3 дня, 5 дней, 12 дней, месяц по
+      возрасту (Ангирас, Яма); мертворождённый на 9–10-м месяце — полная родильная нечистота.
+    en: >-
+      Śuddhitattva 1908, pp. 190–191: a child under two "is not burned but buried" (Paraskara); parents' impurity one
+      day if no teeth, three nights if teething had begun (Kurma Purana); graded longer periods for shudras; a
+      stillbirth in the 9th–10th month brings full birth-impurity.
+  text:
+    ru: >-
+      Детская смерть была частой гостьей, и смрити говорит о ней просто. Младенца до двух лет не несли на костёр —
+      его тело хоронили в земле. Если у малыша ещё не было зубов, родители были нечисты лишь сутки; если зубки уже
+      прорезались — три ночи. У шудр сроки росли вместе с возрастом ребёнка. Шачи-мата, похоронившая восьмерых
+      дочерей до рождения Вишварупы, знала этот обряд не понаслышке.
+    en: >-
+      The death of children was a frequent guest, and the smriti speaks of it plainly. A baby under two was not carried
+      to the pyre — the little body was buried in the earth. If the child had no teeth yet, the parents were impure for
+      only a day; if the teeth had come, for three nights. For shudras the periods grew with the child's age. Shachi-mata,
+      who lost eight daughters before Vishvarupa was born, knew this rite at first hand.
+  hagiography: ["ЧЧ Ади 13.72"]
+  sources: ["Śuddhitattvam, Калькутта 1908, с. 190–191 — ОД"]
+  images: []
+  game: {model: "без модели — только упоминание в диалоге/кодексе", where: ["mishra-house/backyard"],
+         notes: "деликатная тема: без сцен, только знание"}
+
+- id: mc-st-widow-life
+  title: {ru: "Как жила вдова по смрити", en: "A widow's life according to the smriti"}
+  rubric: home
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ШТ 1908, с. 8–10: брахмачарья вдовы — отказ от супружества и бетеля; Прачетас — вдова, аскет и брахмачари не
+      едят из бронзы и не делают масляного растирания (толкователь 1908 г. различает *абхьянгу* и «помазать голову
+      маслом»); «Смрити» — есть раз в день, не спать на кровати, без благовоний, ежедневная тарпана мужу с сезамом и
+      кушей («Мадана-париджата»: если нет сына). Одежда вдовы — `mc-widow-dress`.
+    en: >-
+      Śuddhitattva 1908, pp. 8–10: a widow's brahmacharya — no conjugal life and no betel; Pracetas — widows, ascetics
+      and celibate students do not eat from bell-metal or have oil massages; one meal a day, no bedstead, no perfumes,
+      a daily water-offering to the husband with sesame and kusha (if there is no son). Dress — mc-widow-dress.
+  text:
+    ru: >-
+      Овдовев, женщина начинала жизнь, похожую на обет. Она ела один раз в день и не из бронзовой посуды, отказывалась
+      от бетеля, благовоний и масляного растирания тела, спала на полу или на циновке — «кто спит на кровати, роняет
+      мужа в ад», говорит смрити. Каждый день она подносила мужу воду с кунжутом и травой куша, если некому было
+      сделать это из сыновей. Таким строгим, но спокойным был быт Шачи-маты после ухода Джаганнатхи Мишры — и её
+      служение Господу.
+    en: >-
+      Widowed, a woman began a life like a vow. She ate once a day and not from bell-metal dishes, gave up betel,
+      perfumes and oil massage, and slept on the floor or a mat — "she who sleeps on a bedstead drags her husband
+      down," says the smriti. Every day she offered her husband water with sesame and kusha grass, if there was no son
+      to do it. Such was the strict but quiet life of Shachi-mata after Jagannatha Mishra passed away — a life of
+      service to the Lord.
+  hagiography: ["ЧБ Ади 8.109–121", "ЧБ Мадхья 26.174"]
+  sources: ["Śuddhitattvam, Калькутта 1908, с. 8–10 — ОД"]
+  images: []
+  game: {model: "у вдовы: глиняная/каменная тарелка или лист вместо бронзовой, циновка из тростника вместо кровати",
+         where: ["mishra-house/courtyard"], codex: hs_widow}
+
+- id: mc-st-sahamarana
+  title: {ru: "Сахамарана: что о ней говорит смрити", en: "Sahamarana: what the smriti says"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ШТ 1908, с. 8–14: два пути вдовы — брахмачарья или костёр; похвала сахамаране — «стути», не единственный долг;
+      брахманке запрещена анумарана (на отдельном костре, Митакшара, Гаутама); не всходят на костёр мать грудного
+      ребёнка (если некому выкормить), беременная, не достигшая зрелости, в месячные (Брихан-нарадия, Брихаспати); жена
+      в дне пути — можно ждать её сутки. Тема дана как знание эпохи; в житиях Махапрабху сати не описана.
+    en: >-
+      Śuddhitattva 1908, pp. 8–14: two paths for a widow — celibacy or the pyre; the praise of sahamarana is
+      "eulogy", not the sole duty; anumarana on a separate pyre is forbidden to brahmana women; mothers of infants
+      (unless others can nurse), pregnant, immature or menstruating women may not mount the pyre. Given here as
+      knowledge of the age; the hagiographies of Mahaprabhu describe no sati.
+  text:
+    ru: >-
+      В Бенгалии XVI в. знали обычай, когда вдова всходила на погребальный костёр мужа (сахамарана). Рагхунандана
+      подробно излагает его правила — и тут же ограничивает: похвала костру — лишь хвала, у вдовы есть и другой путь,
+      строгая чистая жизнь. Брахманке нельзя сжигать себя позже, на отдельном костре; нельзя и матери малого ребёнка,
+      беременной, совсем юной. Вдовы из окружения Махапрабху — Шачи-мата, Вишнуприя — избрали путь брахмачарьи и
+      служения святому имени.
+    en: >-
+      Sixteenth-century Bengal knew the custom of a widow mounting her husband's funeral pyre (sahamarana).
+      Raghunandana sets out its rules in detail — and at once limits it: the praise of the pyre is only praise; a widow
+      has another path, a strict and pure life. A brahmana woman may not burn herself later on a separate pyre; nor may
+      the mother of a small child, a pregnant woman or a very young girl. The widows around Mahaprabhu — Shachi-mata
+      and Vishnupriya — chose the path of celibacy and service to the holy name.
+  hagiography: ["ЧБ Мадхья 26.174"]
+  sources: ["Śuddhitattvam, Калькутта 1908, с. 8–14 — ОД"]
+  images: []
+  game: {model: "нет модели — только кодекс", where: [], notes: "без игровых сцен; знание эпохи"}
+
+- id: mc-st-cloth-colours
+  title: {ru: "Красное — замужней, белое — девушке и вдове", en: "Red for the wife, white for the girl and the widow"}
+  rubric: dress
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ШТ 1908, с. 311–312: «Матсья-пурана» — замужняя носит крашеные (*ракта*) ткани, вдова — нет, девушка — белые;
+      Шанкха-Ликхита — «невестка рода» носит ткань от лодыжек до выше пупка, пупок и грудь не открывает, «способ
+      ношения — по обычаю страны»; Ратнакара — покрывать голову; Вьяса — после омовения заплетать косу (*вени*;
+      толкователь: узел-кхопа) с цветами и тканью, бережно хранить украшения; уттария женщины при поминальном
+      приношении — на правое плечо. С. 89–90: золото не носят на ногах. Ср. `mc-sari-names`, `mc-widow-dress`.
+    en: >-
+      Śuddhitattva 1908, pp. 311–312: married women wear coloured (rakta) cloth, widows not, girls white; a family
+      wife wears her cloth from ankles to above the navel, never baring navel or breasts, draped "according to local
+      custom"; the head is covered; after the bath the hair is braided (veni) and decked with flowers. Pp. 89–90: gold
+      is not worn on the feet.
+  text:
+    ru: >-
+      По цвету ткани в Надии сразу видно, кто перед тобой. Замужняя женщина носит крашеное, чаще красное; девушка до
+      свадьбы — белое; вдова — снова белое, без красок. Ткань у «невестки рода» закрывает тело от лодыжек до выше
+      пупка, голова покрыта краем ткани, а как именно драпировать — «по обычаю страны». После утреннего омовения
+      волосы заплетают и укладывают в узел с цветами. И ещё одно правило: золото — это огонь и все боги, поэтому на
+      ногах носят серебро, а золото — выше пояса.
+    en: >-
+      In Nadia the colour of a woman's cloth told you at once who she was. A married woman wore dyed cloth, most often
+      red; a girl before marriage wore white; a widow, white again, without colour. A family wife's cloth covered her
+      from the ankles to above the navel, the head veiled with its end, the exact draping "according to local custom".
+      After the morning bath the hair was braided and coiled into a knot with flowers. One more rule: gold is fire and
+      all the gods, so the feet wear silver, and gold is worn above the waist.
+  hagiography: ["ЧБ Ади 15.166–189"]
+  sources: ["Śuddhitattvam, Калькутта 1908, с. 89–90, 311–312 — ОД"]
+  images: []
+  game: {model: "скины женских персонажей: замужняя — красная/цветная ткань с краем на голове, узел волос с цветами,
+         серебряные ножные браслеты, золото на руках и шее; девушка — белая ткань; вдова — белая без каймы",
+         where: ["navadvipa/lane", "ganga-ghat"]}
