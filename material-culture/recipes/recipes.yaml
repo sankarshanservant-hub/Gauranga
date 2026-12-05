@@ -286,3 +286,307 @@
   notes:
     ru: "Сочетание «молоко + чёрный перец» засвидетельствовано житием прямо; приёмы варки — из книг XIX в. ⚠ «Гарам масалу» (корица, гвоздика) в конце, которую дают книги, опускаем; чили — нет. Тот же способ годится для кушманды (восковой тыквы)."
     en: "The pairing of milk and black pepper is attested by the hagiography itself; the cooking technique is from 19th-c. books. ⚠ The final ‘garam masala’ (cinnamon, clove) of the books is omitted; no chilli. The same method serves for kushmanda (ash gourd)."
+
+# ───────────────────────── Порция 2: бади, тыква, таро, дал, бады, кислое ─────────────────────────
+
+- id: rc-bari
+  title: {ru: "Бади — сушёные шарики из урада (пхула-бади и кумра-бади)", en: "Bari — sun-dried urad drops (phula-bari and kumra-bari)"}
+  card: mc-bari
+  served:
+    - {ref: "ЧЧ Мадхья 3.47", ru: "Шантипур: *пат̣ола-пхула-бад̣и-бха̄джа̄*", en: "Shantipur: *patola-phula-badi-bhaja*"}
+    - {ref: "ЧЧ Мадхья 15.212–213", ru: "Пури, Сарвабхаума: *вр̣ддха куш̣ма̄н̣д̣а-бад̣ӣ*, *пхула-бад̣ӣ*", en: "Puri, Sarvabhauma: *vriddha kushmanda-badi*, *phula-badi*"}
+    - {ref: "ЧЧ Антья 10.137", ru: "Пури: *бхр̣ш̣т̣а пхула-бад̣ӣ* — среди любимого Господом", en: "Puri: *bhrishta phula-badi* — among the Lord’s favourites"}
+  from_hagiography:
+    ru: "Бади бывают пышные (*пхула*) и с тыквой (*куш̣ма̄н̣д̣а-бад̣ӣ*); их жарят и кладут в овощные блюда. Как их делают, житие не говорит — это заготовка, которую хозяйка держит в доме весь год."
+    en: "Bari come puffy (*phula*) and with pumpkin (*kushmanda-badi*); they are fried and put into vegetable dishes. The hagiography does not say how they are made — it is a store the housewife keeps all year."
+  ingredients:
+    - {ru: "урад-дал без шелухи", en: "skinned urad dal", qty: "250 г"}
+    - {ru: "восковая тыква (для кумра-бади)", en: "ash gourd (for kumra-bari)", qty: "250 г"}
+    - {ru: "хинг", en: "hing", qty: "щепоть"}
+    - {ru: "тмин молотый", en: "ground cumin", qty: "1/2 ч. л."}
+    - {ru: "соль", en: "salt", qty: "1/2 ч. л."}
+    - {ru: "горчичное масло для ткани", en: "mustard oil for the cloth", qty: "1 ч. л."}
+  method:
+    ru:
+      - "Урад замочи на ночь; утром отмой остатки шелухи в большой воде (лучше в пруду)."
+      - "Разотри на камне-шиле в густую пасту, почти без воды."
+      - "Для пхула-бади: взбивай пасту горстью, пока она не побелеет и капля не станет держаться на воде."
+      - "Для кумра-бади: тыкву натри, слегка подсуши на веялке, отожми и вмешай в пасту с хингом, тмином и солью; тоже взбей."
+      - "Капай пасту пальцами на смазанную маслом ткань, острым хвостиком вверх; суши на солнце 2–3 дня, переворачивая."
+      - "Храни в глиняном горшке; перед едой жарь на слабом огне."
+    en:
+      - "Soak the urad overnight; in the morning wash off the last husks in plenty of water (a pond is best)."
+      - "Grind on the shil stone to a thick paste with hardly any water."
+      - "For phula-bari: whip the paste by the handful until it turns white and a drop floats on water."
+      - "For kumra-bari: grate the gourd, half-dry it on the winnowing fan, squeeze and work it into the paste with hing, cumin and salt; whip as well."
+      - "Drop the paste with your fingers onto an oiled cloth, peak upward; sun-dry 2–3 days, turning."
+      - "Store in a clay pot; fry over a low fire before eating."
+  source_of_method: "Амиш 1902, с. 351–354 («кумра-бари»); Пак-пранали, с. 59 (крепкие бади кладут в начале, пышные — в конце)"
+  evidence: later-reconstruction
+  offering:
+    ru: "Бади сами по себе не подносят — их жарят в день стряпни и кладут к патолам, в шукту, в тыкву. Сушат их в чистом дворе, накрыв от ворон и пыли."
+    en: "Bari are not offered on their own — they are fried on the cooking day and added to patol, shukta, pumpkin. They are dried in a clean yard, covered from crows and dust."
+  notes:
+    ru: "Бади ставят в начале холодного сезона, в ясные дни. Анахронизмов нет."
+    en: "Bari are made at the start of the cool season, on clear days. No anachronisms."
+
+- id: rc-kushmanda-bari
+  title: {ru: "Спелая тыква с бади", en: "Ripe pumpkin with bari"}
+  card: mc-bari
+  served:
+    - {ref: "ЧЧ Мадхья 3.45", ru: "Шантипур: *куш̣ма̄н̣д̣а-бад̣и*", en: "Shantipur: *kushmanda-badi*"}
+    - {ref: "ЧЧ Мадхья 15.212", ru: "Пури, Сарвабхаума: *вр̣ддха куш̣ма̄н̣д̣а-бад̣ӣра вйан̃джана апа̄ра* — без счёта блюд из спелой тыквы с бади", en: "Puri, Sarvabhauma: *vriddha kushmanda-badira vyanjana apara* — countless dishes of ripe pumpkin with bari"}
+  from_hagiography:
+    ru: "Спелую (*вр̣ддха*) тыкву-кушманду готовят с бади. Других подробностей нет."
+    en: "Ripe (*vriddha*) kushmanda pumpkin is cooked with bari. No other detail."
+  ingredients:
+    - {ru: "спелая тыква (кушманда, «мишти кумро»)", en: "ripe pumpkin (kushmanda, ‘mishti kumro’)", qty: "600 г"}
+    - {ru: "бади", en: "bari", qty: "12 шт."}
+    - {ru: "горчичное масло", en: "mustard oil", qty: "2 ст. л."}
+    - {ru: "пять пряностей (пхорон)", en: "five-spice phoron", qty: "1 ч. л."}
+    - {ru: "куркума, соль", en: "turmeric, salt", qty: "1/2 ч. л. / по вкусу"}
+    - {ru: "паста имбиря", en: "ginger paste", qty: "1 ч. л."}
+    - {ru: "гур", en: "gur", qty: "1 ч. л."}
+    - {ru: "гхи", en: "ghee", qty: "1 ч. л."}
+  method:
+    ru:
+      - "Тыкву нарежь кубиками с частью кожуры — так не разварится."
+      - "Обжарь бади в масле и отложи."
+      - "В масло брось пхорон, затем тыкву, куркуму и соль; жарь, пока края не зарумянятся."
+      - "Добавь имбирь и немного воды, накрой и томи, пока тыква не станет мягкой."
+      - "Положи бади и гур, дай им пропитаться; в конце — ложка гхи."
+    en:
+      - "Cut the pumpkin into cubes with some of the rind — it will not fall apart."
+      - "Fry the bari in the oil and set aside."
+      - "Drop phoron into the oil, then the pumpkin, turmeric and salt; fry till the edges brown."
+      - "Add the ginger and a little water, cover and cook until soft."
+      - "Add the bari and gur and let them soak; finish with a spoon of ghee."
+  source_of_method: "Реконструкция по житию и общему правилу «чхечки/гханта» Пак-пранали (с. 59–63); Мукундарам, изд. 1868, с. 140 (тыква в доме Кхулланы)"
+  evidence: later-reconstruction
+  offering:
+    ru: "В чашечку из банановой коры; бади — сверху, чтобы были видны. Лист туласи."
+    en: "Into a banana-bark cup, bari on top so that they show. A tulasi leaf."
+  notes:
+    ru: "Перевод ЧЧ Мадхья 15.212 даёт «кусочки горохового теста» — это и есть бади. Анахронизмов нет."
+    en: "The Russian rendering of CC Madhya 15.212 calls bari ‘bits of pea dough’. No anachronisms."
+
+- id: rc-mankachu
+  title: {ru: "Манакачу — размятое таро с горчицей", en: "Mankachu — mashed giant taro with mustard"}
+  card: mc-mankachu
+  served:
+    - {ref: "ЧЧ Мадхья 3.45, 3.47", ru: "Шантипур: *ма̄накачу*, *куш̣ма̄н̣д̣а-ма̄нача̄ки*", en: "Shantipur: *manakachu*, *kushmanda-manachaki*"}
+    - {ref: "ЧЧ Мадхья 15.213", ru: "Пури, Сарвабхаума: *куш̣ма̄н̣д̣а ма̄на-ча̄кӣ* — ломтики тыквы и ман-кочу", en: "Puri, Sarvabhauma: *kushmanda mana-chaki* — slices of pumpkin and man-kochu"}
+  from_hagiography:
+    ru: "Гигантское таро (*ма̄на-качу*) подавали ломтиками (*ча̄кӣ*), с тыквой."
+    en: "Giant taro (*mana-kachu*) was served in slices (*chaki*), with pumpkin."
+  ingredients:
+    - {ru: "клубень ман-качу (гигантского таро)", en: "man-kachu (giant taro) corm", qty: "250 г"}
+    - {ru: "паста горчицы", en: "mustard paste", qty: "1 ст. л. (≈ 12 г)"}
+    - {ru: "сырое горчичное масло", en: "raw mustard oil", qty: "1 ст. л."}
+    - {ru: "порошок сушёного зелёного манго (амчур) или ягод кул, либо сок лимона", en: "dried green-mango (amchur) or kul-berry powder, or lemon juice", qty: "1/2 ч. л. / 1 ст. л."}
+    - {ru: "тёртый имбирь (вместо чили)", en: "grated ginger (instead of chilli)", qty: "1 ч. л."}
+    - {ru: "соль", en: "salt", qty: "по вкусу"}
+  method:
+    ru:
+      - "Ман-качу очисти, смазав руки маслом, и нарежь на 4–5 кусков."
+      - "Вари около 20 минут до мягкости, откинь и разомни."
+      - "Смешай с пастой горчицы, маслом, солью, имбирём и кислым."
+      - "Для ломтиков-*ча̄кӣ*: отварные кружки обжарь в масле с солью и куркумой."
+    en:
+      - "Peel the man-kachu with oiled hands and cut into 4–5 pieces."
+      - "Boil about 20 minutes till soft, drain and mash."
+      - "Mix with the mustard paste, oil, salt, ginger and the sour element."
+      - "For *chaki* slices: fry boiled rounds in oil with salt and turmeric."
+  source_of_method: "Амиш 1902, с. 176–177 («манкачу бхате»)"
+  evidence: later-reconstruction
+  offering:
+    ru: "Ставят рядом с простым рисом. Ман-качу «щиплет рот», если сварено мало, — поэтому кислое и гур кладут не скупясь; пробовать нельзя, вари дольше."
+    en: "Set next to the plain rice. Under-cooked man-kachu ‘stings the mouth’, so be generous with the sour and the gur; you may not taste, so cook it longer."
+  notes:
+    ru: "Едят в начале трапезы, с простым рисом, а не с рисом в гхи (Амиш). Зимой кубики ман-качу кладут в мунг-дал. ⚠ Чили в книге заменён имбирём."
+    en: "Eaten at the start of the meal, with plain rice, not ghee-rice (Amish). In winter man-kachu cubes go into mung dal. ⚠ The book’s chilli is replaced by ginger."
+
+- id: rc-mudga-supa
+  title: {ru: "Мудга-супа — дал из жареного мунга", en: "Mudga-supa — roasted mung dal"}
+  card: mc-mudga-supa
+  served:
+    - {ref: "ЧЧ Мадхья 3.44", ru: "Шантипур: *мудга-сӯпа* вокруг горы риса", en: "Shantipur: *mudga-supa* around the rice mound"}
+    - {ref: "ЧЧ Мадхья 15.214", ru: "Пури, Сарвабхаума: *бхр̣ш̣т̣а-ма̄ш̣а-мудга-сӯпа амр̣та ниндайа* — суп из жареного урада и мунга «посрамляет нектар»", en: "Puri, Sarvabhauma: *bhrishta-masha-mudga-supa amrita nindaya* — soup of roasted urad and mung ‘puts nectar to shame’"}
+    - {ref: "ЧЧ Антья 10.137", ru: "Пури: *мудга-д̣а̄ли-сӯпа* — среди любимого Господом", en: "Puri: *mudga-dali-supa* — among the Lord’s favourites"}
+  from_hagiography:
+    ru: "Дал из мунга (и урада), зерно предварительно обжарено (*бхр̣ш̣т̣а*)."
+    en: "A dal of mung (and urad), the grain roasted first (*bhrishta*)."
+  ingredients:
+    - {ru: "мунг-дал («сона-муг», золотистый)", en: "mung dal (‘sona-mug’, golden)", qty: "200 г"}
+    - {ru: "вода", en: "water", qty: "1,2 л"}
+    - {ru: "паста куркумы", en: "turmeric paste", qty: "1/2 ч. л."}
+    - {ru: "паста имбиря", en: "ginger paste", qty: "1 ч. л."}
+    - {ru: "паста тмина с чёрным перцем", en: "cumin and black-pepper paste", qty: "1 ч. л."}
+    - {ru: "соль; гур", en: "salt; gur", qty: "по вкусу / 1 ч. л."}
+    - {ru: "молоко", en: "milk", qty: "50 мл"}
+    - {ru: "гхи, лавровый лист, цельный тмин", en: "ghee, bay leaf, whole cumin", qty: "1 ст. л. / 2 / 1/2 ч. л."}
+  method:
+    ru:
+      - "Мунг обжарь на сухой сковороде, помешивая, до золотистого запаха; промой."
+      - "Засыпь в уже кипящую воду; когда поднимется пена, сними её и добавь пасту куркумы."
+      - "Когда зёрна разварятся, взбей дал мутовкой."
+      - "Положи пасты тмина-перца и имбиря, соль, гур и молоко; дай вскипеть."
+      - "В гхи брось лавровый лист и тмин и влей в дал под крышку."
+    en:
+      - "Dry-roast the mung, stirring, until it smells golden; wash it."
+      - "Tip it into water already boiling; when the foam rises, skim it and add the turmeric paste."
+      - "When the grains are soft, whisk the dal with the churning stick."
+      - "Add the cumin-pepper and ginger pastes, salt, gur and milk; bring to the boil."
+      - "Fry bay leaf and cumin in ghee and pour it into the dal under the lid."
+  source_of_method: "Пак-пранали, с. 116 («сонамуг»: «немного сладкого и молока делают мунг-дал вкуснее»)"
+  evidence: later-reconstruction
+  offering:
+    ru: "Дал ставят в глиняной чашечке справа от риса. Камень, на котором растирали пасты, моют перед стряпнёй для Господа особо."
+    en: "The dal stands in a clay cup to the right of the rice. The stone for the pastes is washed specially before cooking for the Lord."
+  notes:
+    ru: "У Мукундарама Кхуллана варит мунг на соке сахарного тростника, а Шива — на воде молодого кокоса (изд. 1868, с. 18, 141) — так можно и для праздника. ⚠ Паста чили из книги опущена. Урад-дал (*ма̄ш̣а*) варят так же, но дольше, и с фенхелем и имбирём."
+    en: "In Mukundaram Khullana cooks mung in sugar-cane juice and Shiva wants it in green-coconut water (ed. 1868, pp. 18, 141) — a festive option. ⚠ The book’s chilli paste is omitted. Urad (*masha*) is cooked the same way, longer, with fennel and ginger."
+
+- id: rc-ada-lembu
+  title: {ru: "Свежий имбирь с лимоном и солью", en: "Fresh ginger with lemon and salt"}
+  card: mc-dadhi-bhat
+  served:
+    - {ref: "ЧЧ Мадхья 15.55", ru: "Навадвипа: Шачи подносит Шалаграме *лембу-а̄да̄-кхан̣д̣а* — кусочки имбиря с лимоном", en: "Navadvipa: Shachi offers Shalagrama *lembu-ada-khanda* — ginger pieces with lemon"}
+    - {ref: "ЧЧ Мадхья 3.45", ru: "Шантипур: *са̄рдрака* — «с имбирём» (в переводе — «имбирный салат»)", en: "Shantipur: *sardraka* — ‘with ginger’ (rendered as ‘ginger salad’)"}
+    - {ref: "ЧЧ Антья 10.135, 10.149", ru: "Пури: *а̄да̄, лаван̣а, лембу* на обедах у преданных; Чайтанья Дас приносит имбирь, лимон и соль — и Господь доволен", en: "Puri: *ada, lavana, lembu* at the devotees’ dinners; Chaitanya Das brings ginger, lemon and salt — and the Lord is pleased"}
+  from_hagiography:
+    ru: "Свежий имбирь (*а̄да̄*) кусочками (*кхан̣д̣а*) с лимоном (*лембу*) и солью — простая закуска, которую Господь любил больше дорогих яств."
+    en: "Fresh ginger (*ada*) in pieces (*khanda*) with lemon (*lembu*) and salt — a simple relish the Lord loved more than costly fare."
+  ingredients:
+    - {ru: "молодой свежий имбирь", en: "young fresh ginger", qty: "60 г"}
+    - {ru: "лимон-каламба или лайм", en: "kalamba lemon or lime", qty: "2 шт."}
+    - {ru: "соль (каменная или морская)", en: "salt (rock or sea)", qty: "1/2 ч. л."}
+  method:
+    ru:
+      - "Имбирь поскобли краем раковины или ножом, нарежь тонкими пластинками или соломкой."
+      - "Лимоны разрежь на четвертинки."
+      - "Сбрызни имбирь лимонным соком, посоли; лимоны положи рядом — каждый выжмет сам."
+    en:
+      - "Scrape the ginger with the edge of a shell or a knife; cut into thin slices or slivers."
+      - "Quarter the lemons."
+      - "Squeeze a little lemon over the ginger and salt it; lay the lemons beside it — each will squeeze his own."
+  source_of_method: "Житие (состав дан полностью)"
+  evidence: hagiography
+  offering:
+    ru: "Горсточку имбиря и дольки лимона кладут на край листа, у риса; соль — щепотью отдельно. Лист туласи."
+    en: "A little heap of ginger and the lemon wedges go at the edge of the leaf by the rice; salt in a separate pinch. A tulasi leaf."
+  notes:
+    ru: "Имбирь с солью перед едой будит аппетит; с простоквашей и рисом это любимая трапеза Господа (см. rc-dadhi-bhat)."
+    en: "Ginger with salt before a meal wakes the appetite; with curd and rice it is the Lord’s favourite meal (see rc-dadhi-bhat)."
+
+- id: rc-phula-bara
+  title: {ru: "Пхула-бада — пышные лепёшки из мунга и урада", en: "Phula-bada — puffy mung and urad fritters"}
+  card: mc-bara
+  served:
+    - {ref: "ЧЧ Мадхья 3.50", ru: "Шантипур: *мудгабад̣а̄, ма̄ш̣абад̣а̄, кала̄бад̣а̄ миш̣т̣а*", en: "Shantipur: *mudgabada, mashabada, kalabada mishta*"}
+    - {ref: "ЧЧ Мадхья 15.215", ru: "Пури, Сарвабхаума: *мудга-бад̣а̄, ма̄ш̣а-бад̣а̄, кала̄-бад̣а̄ миш̣т̣а*", en: "Puri, Sarvabhauma: the same three badas"}
+    - {ref: "ЧЧ Антья 10.149", ru: "Пури: Чайтанья Дас приносит *пхула-бад̣а̄* к простокваше и рису", en: "Puri: Chaitanya Das brings *phula-bada* with the curd and rice"}
+  from_hagiography:
+    ru: "Бады из мунга (*мудга*) и урада (*ма̄ш̣а*); есть и сладкие банановые (*кала̄-бад̣а̄*). Пышные бады (*пхула-бад̣а̄*) Господь ел с простоквашей и рисом."
+    en: "Badas of mung (*mudga*) and urad (*masha*); there are sweet banana ones too (*kala-bada*). Puffy badas (*phula-bada*) the Lord ate with curd and rice."
+  ingredients:
+    - {ru: "мунг-дал или урад-дал без шелухи", en: "skinned mung or urad dal", qty: "200 г"}
+    - {ru: "тёртый имбирь", en: "grated ginger", qty: "1 ч. л."}
+    - {ru: "хинг; соль", en: "hing; salt", qty: "щепоть / 1/2 ч. л."}
+    - {ru: "горчичное масло или гхи для жарки", en: "mustard oil or ghee for frying", qty: "300 мл"}
+    - {ru: "для кала-бады: спелые бананы, рисовая мука, гур", en: "for kala-bada: ripe bananas, rice flour, gur", qty: "3 шт. / 100 г / 1 ст. л."}
+  method:
+    ru:
+      - "Дал замочи на 4–6 часов, сними шелуху, разотри на камне в густую пасту."
+      - "Взбивай пасту рукой, пока не посветлеет и не станет воздушной."
+      - "Вмешай имбирь и хинг; соль клади перед самой жаркой — посоленная заранее паста даёт жёсткие бады."
+      - "Опускай пасту в горячее масло небольшими оладьями, жарь до золотистого, переворачивая."
+      - "Кала-бада: размятые бананы смешай с рисовой мукой и гуром до густоты и жарь так же."
+    en:
+      - "Soak the dal 4–6 hours, rub off the skins, grind on the stone to a thick paste."
+      - "Whip the paste by hand until pale and airy."
+      - "Work in the ginger and hing; salt only just before frying — paste salted early gives hard badas."
+      - "Drop small fritters into hot oil and fry golden, turning."
+      - "Kala-bada: mash ripe bananas with rice flour and gur to a thick batter and fry the same way."
+  source_of_method: "Пак-пранали, с. 415–416; Амиш 1902, с. 330 (о соли)"
+  evidence: later-reconstruction
+  offering:
+    ru: "Бады подносят тёплыми, горкой в чашечке из листа; масло, в котором жарили для Господа, ни для чего другого прежде не употребляют."
+    en: "Badas are offered warm, heaped in a leaf cup; the oil used for the Lord’s frying is not used for anything else beforehand."
+  notes:
+    ru: "Анахронизмов нет."
+    en: "No anachronisms."
+
+- id: rc-kanji-bara
+  title: {ru: "Канджи-бада — бады в кислой рисовой воде", en: "Kanji-bada — badas in sour rice water"}
+  card: mc-kanji
+  served:
+    - {ref: "ЧЧ Мадхья 15.216", ru: "Пури, Сарвабхаума: *ка̄̐джи-бад̣а̄*", en: "Puri, Sarvabhauma: *kanji-bada*"}
+  from_hagiography:
+    ru: "Бады в *ка̄̐джи* — кислой воде из-под риса. Способ не описан."
+    en: "Badas in *kanji* — sour rice water. The method is not described."
+  ingredients:
+    - {ru: "урад-дал", en: "urad dal", qty: "150 г"}
+    - {ru: "амани (канджи) — кислая вода из-под варёного риса", en: "amani (kanji) — the sour water of soaked cooked rice", qty: "600 мл"}
+    - {ru: "соль, куркума", en: "salt, turmeric", qty: "по вкусу / щепоть"}
+    - {ru: "горчичное масло для жарки; горчица (семя)", en: "mustard oil for frying; mustard seed", qty: "200 мл / 1/2 ч. л."}
+    - {ru: "листья лимона (для аромата)", en: "lemon leaves (for scent)", qty: "2–3"}
+  method:
+    ru:
+      - "За сутки до стряпни: остывший утренний рис залей водой на палец выше в глубоком горшке; к следующему дню вода (амани) закиснет. Для кислоты брось стручок тамаринда, для запаха — листья лимона."
+      - "Сделай урадовые бады (как rc-phula-bara) и обжарь."
+      - "Слей амани, посоли, подкрась куркумой; в ложке масла раскали горчицу и влей в амани."
+      - "Опусти горячие бады в амани и дай им напитаться час-другой."
+    en:
+      - "A day ahead: cover the cooled morning rice in a deep pot with water a finger above it; by the next day the water (amani) is sour. Add a tamarind pod for tartness, lemon leaves for scent."
+      - "Make urad badas (as rc-phula-bara) and fry them."
+      - "Pour off the amani, salt it, colour with turmeric; crackle mustard seed in a spoon of oil and pour it in."
+      - "Drop the hot badas into the amani and let them soak an hour or two."
+  source_of_method: "Амиш 1902, с. 45–47 (амани и канджи-бада)"
+  evidence: later-reconstruction
+  offering:
+    ru: "Горячий рис в воду не кладут — испортится. Для подношения Господу амани ставят из чистого риса, сваренного для этого, а не из остатков трапезы. Подавать в глиняной чашке."
+    en: "Hot rice is never put in water — it spoils. For an offering, the amani is set from clean rice cooked for the purpose, not from leftovers. Serve in a clay cup."
+  notes:
+    ru: "Кислое охлаждает в жару. В Ориссе тот же рис в воде — пакхал (см. mc-pakhala). ⚠ Зелёный чили «к пханта-бхату» в книге — опущен."
+    en: "Sourness cools in the heat. In Orissa the same rice-in-water is pakhal (see mc-pakhala). ⚠ The book’s green chilli is omitted."
+
+- id: rc-madhuramla
+  title: {ru: "Мадхурамла — кисло-сладкое из зелёного манго", en: "Madhuramla — sweet-and-sour green mango"}
+  card: mc-ambal
+  served:
+    - {ref: "ЧЧ Мадхья 3.49", ru: "Шантипур: *мадхура̄мла-бад̣а̄, амла̄ди па̄̐ча-чхайа* — бады в кисло-сладком и пять-шесть кислых", en: "Shantipur: *madhuramla-bada, amladi pancha-chhaya* — badas in sweet-sour and five or six sour dishes"}
+    - {ref: "ЧЧ Мадхья 15.214", ru: "Пури, Сарвабхаума: *мадхура̄мла, бад̣а̄мла̄ди амла па̄̐ча чхайа*", en: "Puri, Sarvabhauma: *madhuramla, badamladi amla pancha chhaya*"}
+    - {ref: "ЧЧ Антья 10.135", ru: "Пури: *мадхура̄мла* на обедах у преданных", en: "Puri: *madhuramla* at the devotees’ dinners"}
+  from_hagiography:
+    ru: "Кислых блюд в трапезе пять-шесть; одно из них — кисло-сладкое (*мадхура̄мла*), иногда с бадами. Кислое подают в конце, перед сладким."
+    en: "There are five or six sour dishes in the meal, one of them sweet-and-sour (*madhuramla*), sometimes with badas. The sour comes at the end, before the sweets."
+  ingredients:
+    - {ru: "зелёные манго (или ягоды кул, сырой тамаринд)", en: "green mangoes (or kul berries, raw tamarind)", qty: "2 шт. (≈ 300 г)"}
+    - {ru: "горчичное масло или гхи", en: "mustard oil or ghee", qty: "1 ст. л."}
+    - {ru: "семена горчицы и пажитника", en: "mustard and fenugreek seed", qty: "по 1/4 ч. л."}
+    - {ru: "куркума, соль", en: "turmeric, salt", qty: "щепоть / по вкусу"}
+    - {ru: "гур (финиковый или тростниковый)", en: "gur (date or cane)", qty: "60–80 г"}
+    - {ru: "вода", en: "water", qty: "500 мл"}
+    - {ru: "обжаренные бады или бади (по желанию)", en: "fried badas or bari (optional)", qty: "8 шт."}
+  method:
+    ru:
+      - "Манго очисти и нарежь дольками вместе с мягкой косточкой."
+      - "В масле, накрыв крышкой, дай отщёлкать горчице и пажитнику."
+      - "Положи манго, обжарь, добавь куркуму, соль и воду; вари, пока дольки не станут мягкими."
+      - "Всыпь гур и уваривай до густоты сиропа; в конце опусти бады."
+      - "Подавай остывшим."
+    en:
+      - "Peel the mangoes and cut into slices along with the soft stone."
+      - "Crackle the mustard and fenugreek seed in the oil under a lid."
+      - "Add the mango, fry, then turmeric, salt and water; cook until the slices are soft."
+      - "Add the gur and reduce to a syrup; drop in the badas at the end."
+      - "Serve cooled."
+  source_of_method: "Пак-пранали, с. 452 (амбал: «сырой тамаринд лучше, спелый чернит»), с. 453 (вариант на финиковом соке)"
+  evidence: later-reconstruction
+  offering:
+    ru: "Кислое ставят последним в ряду овощных чашечек, рядом со сладким. Лист туласи."
+    en: "The sour dish stands last in the row of vegetable cups, next to the sweets. A tulasi leaf."
+  notes:
+    ru: "Без гура — это просто амбал (кислое). Можно опустить бады в кисло-сладкое — так и выходит «мадхурамла-бада» Шантипура."
+    en: "Without gur it is plain ambal (sour). Put badas into the sweet-sour and you have the ‘madhuramla-bada’ of Shantipur."
