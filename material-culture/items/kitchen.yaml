@@ -591,11 +591,10 @@
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 52; перевод — primary/chandimangal/04-city.md",
             "Мукундарам, «Чанди-мангал» (ок. 1590-х), изд. 1868, с. 52 — крестьянин-поселенец просит у нового господина дхенки и кулу; пер.: material-culture/primary/chandimangal/04-city.md",
             "«Шунья-пурана», изд. Н. Васу 1907, с. 77–79 («Дхенки-мангала»: дхенки — колесница Нарады, рушат ногой ритуальный рис муктахар); перевод — primary/shunya-purana/02-dharma-rites.md; см. mc-sp-dhenki-mangala"]
-  see: [mc-rice-varieties, mc-sp-dhenki-mangala]
+  see: [mc-rice-varieties, mc-sp-dhenki-mangala, mc-kula]
   images: [{file: "material-culture/img/dhenki-rice-husker-assam-photo.jpg", license: "CC-BY-SA 3.0", author: "PranjalBorah / Wikimedia Commons, CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:Dhenki_(Side_view).jpg", note: "; Wikimedia Commons."}]
   game: {model: "бревно 2–2,5 м на развилке, пест с железным кольцом, ямка в полу под навесом",
          where: ["mishra-house/backyard"]}
-  todo: "есть ли дхенки в «Манаса-мангале»/«Чанди-мангале»? (research/pd-texts.md)"
 
 - id: mc-shil-nora
   title: {ru: "Шил-нора — камень для растирания пряностей", en: "Shil-nora — the spice-grinding stone"}
@@ -642,6 +641,7 @@
   hagiography: []
   sources: ["Bose 1881, с. 25–26 (стук по куле на 8-й день), 63, 70–71 (кула на свадьбе)",
             "Achaya, Indian Food: A Historical Companion (1994), p. 101"]
+  see: [mc-dhenki]
   images: []
   game: {model: "плетёная веялка 50×45 см, совкообразная", where: ["mishra-house/kitchen", "mishra-house/courtyard"]}
   todo: "PD-подтверждение ритуального употребления куле для эпохи"

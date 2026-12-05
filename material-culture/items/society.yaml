@@ -1063,11 +1063,11 @@
                 "ЧЧ Мадхья 19.17", "ЧБ Ади 4.53–55", "ЧБ Ади 6.64"]
   sources: ["Ain-i Akbari (1590-е), пер. Jarrett, т. III (1894), с. 251",
             "Tarafdar, Husain Shahi Bengal (1965), с. 291–294"]
+  see: [mc-gita-govinda-decree]
   images: []
   game: {model: "кодекс: рукописи Бхагаватам (толстая связка в красной ткани), Гита-говинда (тонкая, с иллюминированными листами — ориcсская традиция)",
          where: ["puri/gambhira", "navadvipa/shrivasa-house"],
          notes: "ежевечернее пение Гита-говинды в храме — традиция (надпись XV–XVI в.?) — проверить, в текст не вносить"}
-  todo: "надпись Пратапарудры (1499?) о пении Гита-говинды в храме — найти PD (Hunter, Orissa 1872; Mitra, Antiquities of Orissa)"
 
 - id: mc-brahma-samhita-manuscript
   title: {ru: "Найденные рукописи: Брахма-самхита и Кришна-карнамрита", en: "Manuscripts found: the Brahma-samhita and the Krishna-karnamrita"}

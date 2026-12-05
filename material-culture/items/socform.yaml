@@ -349,4 +349,3 @@
   visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11B (PDF 38)", "shows": "Сатгаон на Сарасвати у Тривени, Хугли, Чинсура; эстуарий Хугли, якорные стоянки у о. Сагар, опасные мели", "use": "расположение порта и устья для карты"}, {"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11A (PDF 37)", "shows": "саркары Сатгаон и Читтагонг; Читтагонг у Аракана", "use": "границы для политического слоя карты"}]
   game: {model: "речная пристань с навесами-складами; морская джонка у причала; лодки-перевозчики",
          where: ["saptagram/ghat"], notes: "см. mc-merchants-saptagram, mc-sea-trade-malacca, mc-river-trade"}
-  todo: "Описание порта Сатгаона у Пиреша (ed. Cortesão 1944, p. 91) — сверить с карточкой mc-merchants-saptagram."

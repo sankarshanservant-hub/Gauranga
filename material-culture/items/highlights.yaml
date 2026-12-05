@@ -1837,7 +1837,6 @@
   see: [mc-chandi-worship, mc-sacred-books, mc-house-kirtan, mc-dreams, mc-peasant-revenue]
   images: []
   game: {model: "—", where: ["navadvipa"], notes: "сводная карточка «знаете ли вы»"}
-  todo: "Привести текст поклона Чайтанье по изданию Мукундарама 1868 (наш перевод с бенгальского)."
 
 - id: mc-hl-harmad-armada
   kind: highlight
@@ -1877,7 +1876,7 @@
   see: [mc-foreign-merchants, mc-sea-trade-malacca, mc-bengal-neighbours, mc-languages, mc-boat-types]
   images: []
   game: {model: "—", where: ["ganga-ghat"], notes: "сводная карточка «знаете ли вы»"}
-  todo: "Сверить «Хармад» по изданию Мукундарама 1868 и Hobson-Jobson (s.v. ARMADA/HARMAD)."
+  todo: "Сверить этимологию «хармад» ← *armada* по Hobson-Jobson (s.v. ARMADA/HARMAD); место у Мукундарама — печатн. с. 149–150 изд. 1868."
 
 - id: mc-hl-bent-bamboo-roof
   kind: highlight

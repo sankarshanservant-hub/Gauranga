@@ -203,7 +203,7 @@
   images: [{file: "material-culture/img/belnos-1851-tilaka-signs-of-brahmins.jpg", license: "PD (Public Domain Mark 1.0)", author: "Sophie Charlotte Belnos", url: "https://wellcomecollection.org/works/f2877av8", note: "1851 (London: Day & Son).; Wellcome Collection — 580611i (b1580611x; image V0046127)."},
            {file: "material-culture/img/company-brahmin-japa-beads.jpg", license: "PD (Public Domain Mark 1.0)", author: "неизвестный индийский художник", url: "https://wellcomecollection.org/works/k2zgf6ww", note: "XIX в. (1800–1899?).; Wellcome Collection — 576052i (b15760522; image V0045540)."}]
   game: {model: "тилака — вертикальная (форма уточнить), шикха, шнур через левое плечо", where: []}
-  todo: "Норма урдхва-пундры — ХБВ 4 (см. mc-hbv-tilaka-rules); какой рисунок носили именно в Навадвипе XVI в. — вопрос к специалисту."
+  todo: "Какой рисунок урдхва-пундры носили именно в Навадвипе XVI в. (норма — ХБВ 4, см. mc-hbv-tilaka-rules) — вопрос к специалисту."
 
 - id: mc-shankha-bangles
   title: {ru: "Раковинные браслеты (шакха) и железный браслет", en: "Conch-shell bangles (shankha) and the iron bangle"}

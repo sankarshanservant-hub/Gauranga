@@ -37,7 +37,7 @@
       and things': "Durga's fare", "the prince's fare", "ant", "aubergine seed", "date cluster", "Mahipal".
   hagiography: []
   sources: ["«Шунья-пурана», изд. Н. Васу, Калькутта 1907 (archive.org in.ernet.dli.2015.351781), с. 113–115; словарь, с. 145–163; перевод — primary/shunya-purana/01-rice.md"]
-  see: [mc-rice-varieties]
+  see: [mc-rice-varieties, mc-rice-year]
   images: []
   game: {model: "кодекс-список: мешочки риса разных цветов (белый, красный, чёрный) с подписями; мини-игра «узнай сорт по описанию»",
          where: ["mishra-house/kitchen", "navadvipa/market"], notes: "см. mc-rice-varieties, mc-rice-year, mc-sp-muktahar, mc-sp-fragrant-rice"}
@@ -239,7 +239,6 @@
   images: []
   game: {model: "кузница под навесом: горн в земле, кожаные мехи, наковальня на коле, серп-каста (лезвие ок. 25–30 см, полукругом)",
          where: ["navadvipa/lane"], notes: "серп с мелкими зубцами — по этнографии XIX в."}
-  todo: "кузнецы в житиях Махапрабху — не найдены (см. README «Не найдено»)"
 
 - id: mc-sp-what-to-sow
   title: {ru: "Что сеять: совет Парвати — хлопок, кунжут, горчица, маш, тростник, бананы", en: "What to sow: Parvati's advice — cotton, sesame, mustard, mung, cane, bananas"}

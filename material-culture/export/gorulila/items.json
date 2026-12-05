@@ -2983,7 +2983,7 @@
   },
   "internal": {
    "visual_refs": [],
-   "todo": "Норма урдхва-пундры — ХБВ 4 (см. mc-hbv-tilaka-rules); какой рисунок носили именно в Навадвипе XVI в. — вопрос к специалисту.",
+   "todo": "Какой рисунок урдхва-пундры носили именно в Навадвипе XVI в. (норма — ХБВ 4, см. mc-hbv-tilaka-rules) — вопрос к специалисту.",
    "file": "dress.yaml"
   }
  },
@@ -3961,7 +3961,7 @@
   },
   "internal": {
    "visual_refs": [],
-   "todo": "Брили ли вдовы голову в Бенгалии XVI в.? (Сольвинс — кон. XVIII в.) Однократное питание вдов — подтвердить ранним текстом.",
+   "todo": "Брили ли вдовы голову в Бенгалии XVI в.? (Сольвинс — кон. XVIII в.; однократное питание вдов — подтверждено Рагхунанданой, см. mc-st-widow-life.)",
    "file": "dress2.yaml"
   }
  },
@@ -5753,7 +5753,8 @@
    "cc-4126"
   ],
   "see": [
-   "mc-hl-decree-on-the-gate"
+   "mc-hl-decree-on-the-gate",
+   "mc-sacred-books"
   ],
   "images": [],
   "audio": [],
@@ -17787,7 +17788,7 @@
   },
   "internal": {
    "visual_refs": [],
-   "todo": "Привести текст поклона Чайтанье по изданию Мукундарама 1868 (наш перевод с бенгальского).",
+   "todo": null,
    "file": "highlights.yaml"
   }
  },
@@ -17845,7 +17846,7 @@
   },
   "internal": {
    "visual_refs": [],
-   "todo": "Сверить «Хармад» по изданию Мукундарама 1868 и Hobson-Jobson (s.v. ARMADA/HARMAD).",
+   "todo": "Сверить этимологию «хармад» ← *armada* по Hobson-Jobson (s.v. ARMADA/HARMAD); место у Мукундарама — печатн. с. 149–150 изд. 1868.",
    "file": "highlights.yaml"
   }
  },
@@ -21042,7 +21043,8 @@
   "lilas": [],
   "see": [
    "mc-rice-varieties",
-   "mc-sp-dhenki-mangala"
+   "mc-sp-dhenki-mangala",
+   "mc-kula"
   ],
   "images": [
    {
@@ -21064,7 +21066,7 @@
   },
   "internal": {
    "visual_refs": [],
-   "todo": "есть ли дхенки в «Манаса-мангале»/«Чанди-мангале»? (research/pd-texts.md)",
+   "todo": null,
    "file": "kitchen.yaml"
   }
  },
@@ -21161,7 +21163,9 @@
    "Achaya, Indian Food: A Historical Companion (1994), p. 101"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-dhenki"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -22513,7 +22517,8 @@
   ],
   "see": [
    "mc-rice-dal",
-   "mc-rice-varieties"
+   "mc-rice-varieties",
+   "mc-sp-rice-names"
   ],
   "images": [],
   "audio": [],
@@ -22528,7 +22533,7 @@
   },
   "internal": {
    "visual_refs": [],
-   "todo": "Названия сортов риса эпохи — в «Манаса-мангале» 1494 (Sen 1911) или у Мукундарама; дхенки — mc-dhenki.",
+   "todo": null,
    "file": "life.yaml"
   }
  },
@@ -22999,7 +23004,7 @@
   },
   "internal": {
    "visual_refs": [],
-   "todo": "Вдовье белое без каймы — подтвердить по ранним источникам (Мукундарам? Ward 1815?).",
+   "todo": null,
    "file": "life.yaml"
   }
  },
@@ -28104,7 +28109,8 @@
   ],
   "lilas": [],
   "see": [
-   "mc-rice-varieties"
+   "mc-rice-varieties",
+   "mc-rice-year"
   ],
   "images": [],
   "audio": [],
@@ -28435,7 +28441,7 @@
   },
   "internal": {
    "visual_refs": [],
-   "todo": "кузнецы в житиях Махапрабху — не найдены (см. README «Не найдено»)",
+   "todo": null,
    "file": "shunya.yaml"
   }
  },
@@ -32162,7 +32168,7 @@
      "use": "границы для политического слоя карты"
     }
    ],
-   "todo": "Описание порта Сатгаона у Пиреша (ed. Cortesão 1944, p. 91) — сверить с карточкой mc-merchants-saptagram.",
+   "todo": null,
    "file": "socform.yaml"
   }
  },
@@ -33692,7 +33698,9 @@
    "cc-4151",
    "cc-4170"
   ],
-  "see": [],
+  "see": [
+   "mc-gita-govinda-decree"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -33707,7 +33715,7 @@
   },
   "internal": {
    "visual_refs": [],
-   "todo": "надпись Пратапарудры (1499?) о пении Гита-говинды в храме — найти PD (Hunter, Orissa 1872; Mitra, Antiquities of Orissa)",
+   "todo": null,
    "file": "society.yaml"
   }
  },

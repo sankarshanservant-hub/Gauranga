@@ -740,7 +740,7 @@
   sources: ["Banerji, History of Orissa (1930), т. I, с. 334, 336",
             "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Dash, p. 220",
             "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Mukherjee, p. 317"]
-  see: [mc-hl-decree-on-the-gate]
+  see: [mc-hl-decree-on-the-gate, mc-sacred-books]
   images: []
   game: {model: "каменная плита с орийской надписью у врат Джая-Виджая; вечерний свет лампад; храмовая певица с караталами",
          where: ["puri/jagannath-temple"]}
