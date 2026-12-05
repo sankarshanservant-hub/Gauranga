@@ -1874,15 +1874,24 @@
     ru: >-
       Устройство крыши бенгальской хижины — Fergusson (XIX в.), по Das Gupta (1914, с. 165–166): две плоские
       прямоугольные бамбуковые рамы при установке выгибают, и упругость бамбука держит все крепления в натяжении —
-      «единственный известный мне пример упругости в строительстве». Изогнутые карнизы и кровли кирпичных зданий
-      Гауды XVI в. (Сона-масджид при Хусейн-шахе и Нусрат-шахе) восходят к бамбуковым хижинам и перешли в зодчество
-      Моголов и Раджпутаны — Havell, по Das Gupta (с. 166–167). Хижина-чала в житиях — mc-chala-hut.
+      «единственный известный мне пример упругости в строительстве». Изогнутые карнизы и кровли кирпичных зданий Гауды
+      XVI в. (Сона-масджид при Хусейн-шахе и Нусрат-шахе) восходят к бамбуковым хижинам и перешли в зодчество Моголов
+      и Раджпутаны — Havell, по Das Gupta (с. 166–167). Хижина-чала в житиях — mc-chala-hut. McCutchion (1972):
+      изогнутый карниз мечетей султанов взят от выгнутых бамбуковых свесов хижины (с. 1); в кирпичных храмах повторены
+      подпорки фронтонов, бамбуковые стропила (на внутреннем своде) и столбы (на стенах) (с. 4–5); внутри
+      Чхота-Сона-масджид в Гауде, построенной при Хусейн-шахе, купола с изогнутыми краями подражают узору бамбуковых
+      стропил (с. 6); бангла-кровля ушла к Моголам — Дели, Лахор, затем Раджастхан (с. 7).
     en: >-
-      The Bengali hut roof — Fergusson (19th c.), after Das Gupta (1914, p. 165–166): two flat rectangular bamboo frames
-      are bent as they are fitted, and the bamboo's spring keeps every fastening in tension — 'the only instance I know
-      of elasticity being employed in building'. The curved cornices and roofs of the brick buildings of 16th-c. Gauda
-      (the Sona Masjid under Husain Shah and Nusrat Shah) derive from the bamboo hut and passed into Mughal and Rajput
-      architecture — Havell, after Das Gupta (p. 166–167). The chala hut in the hagiographies — mc-chala-hut.
+      The Bengali hut roof — Fergusson (19th c.), after Das Gupta (1914, p. 165–166): two flat rectangular bamboo
+      frames are bent as they are fitted, and the bamboo's spring keeps every fastening in tension — 'the only
+      instance I know of elasticity being employed in building'. The curved cornices and roofs of the brick buildings
+      of 16th-c. Gauda (the Sona Masjid under Husain Shah and Nusrat Shah) derive from the bamboo hut and passed into
+      Mughal and Rajput architecture — Havell, after Das Gupta (p. 166–167). The chala hut in the hagiographies —
+      mc-chala-hut. McCutchion (1972): the curved cornice of the sultans' mosques comes from the bent bamboo eaves of
+      the hut (p. 1); brick temples reproduce the gable struts, the bamboo rafters (on the inner vault) and the posts
+      (on the walls) (p. 4–5); inside the Chhota Sona Masjid at Gaur, built under Husain Shah, the curved-edged domes
+      imitate the pattern of bamboo rafters (p. 6); the bangla roof travelled to the Mughals — Delhi, Lahore, then
+      Rajasthan (p. 7).
   text:
     ru: >-
       Бенгальская хижина-чала держит крышу хитростью: на земле вяжут две плоские бамбуковые рамы, а поднимая их на стены,
@@ -1897,7 +1906,8 @@
       loved that it was repeated in brick: on the mosques and gates of Gauda under Husain Shah the cornices bend like
       the edge of a thatched roof, and later the same 'Bengal' roof appeared in the palaces of the Great Mughals.
   hagiography: []
-  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 165–167"]
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 165–167",
+            "McCutchion, Late Mediaeval Temples of Bengal (1972), p. 1, 4–7"]
   see: [mc-chala-hut, mc-bamboo, mc-gauda-citadel]
   images: []
   game: {model: "—", where: ["mishra-house/courtyard"], notes: "сводная карточка «знаете ли вы»; анимация сборки крыши"}

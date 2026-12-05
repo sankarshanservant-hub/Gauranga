@@ -57,12 +57,18 @@
   evidence_note:
     ru: >-
       Просторная чанди-мандапа во дворе Мукунды Санджая, где Нимай вёл уроки, — ЧБ Ади 10.40, 12.91, 15.7, Мадхья
-      1.126; помост святилища Дурги (дурга-мандапа) в доме Рамачандры Кхана, «тесный» для гостей, — ЧЧ Антья 3.149–152.
-      Облик (навес на столбах, глиняный помост) — реконструкция.
+      1.126; помост святилища Дурги (дурга-мандапа) в доме Рамачандры Кхана, «тесный» для гостей, — ЧЧ Антья
+      3.149–152. Облик (навес на столбах, глиняный помост) — реконструкция. McCutchion (1972, с. 7): до кирпичных
+      сводов бангла была, видимо, из резного дерева и соломы — как нарядные чанди-мандапы, строившиеся так до XVIII в.
+      (немногие уцелели: Атпур и Сукхира в Хугли, Бирнагар в Надии). Значит, в эпоху Махапрабху чанди-мандапа богатого
+      дома — деревянный резной павильон под соломенной кровлей-бангла.
     en: >-
       The spacious chandi-mandapa in Mukunda Sanjaya's yard where Nimai taught — CB Adi 10.40, 12.91, 15.7, Madhya
       1.126; the platform of the Durga shrine (durga-mandapa) in Ramachandra Khan's house, 'too cramped' for guests —
-      CC Antya 3.149–152. Its look (a roof on posts, a clay platform) is reconstructed.
+      CC Antya 3.149–152. Its look (a roof on posts, a clay platform) is reconstructed. McCutchion (1972, p. 7):
+      before brick vaults the bangla was probably of carved wood and thatch — like the ornate chandi-mandapas built
+      that way until the 18th c. (a few survive: Atpur and Sukhira in Hooghly, Birnagar in Nadia). So in Mahaprabhu's
+      time a rich household's chandi-mandapa was a carved wooden pavilion under a bangla thatch.
   text:
     ru: >-
       В зажиточном доме во внешнем дворе стоял открытый павильон на столбах с поднятым глиняным полом — чанди-мандапа.
@@ -78,9 +84,9 @@
       Nityananda once sat on such a platform in the house of the proud Ramachandra Khan — and the master would not
       come out to Him.
   hagiography: ["ЧБ Ади 10.40", "ЧБ Ади 12.91", "ЧБ Ади 15.7", "ЧБ Мадхья 1.126", "ЧЧ Антья 3.149–152"]
-  sources: []
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 7 (резные деревянные чанди-мандапы под соломой, дожившие до XVIII в.: Атпур, Сукхира, Бирнагар), p. 68 (ната-мандапа из бамбука и соломы)"]
   images: []
-  game: {model: "павильон 6×4 м: глиняный помост 60 см, деревянные/бамбуковые столбы, кровля чар-чала, без стен; циновки",
+  game: {model: "павильон 6×4 м: глиняный помост 60 см, резные деревянные столбы (у богатых) или бамбуковые, соломенная кровля чар-чала или бангла, без стен; циновки",
          where: ["navadvipa/tol"], notes: "дополняет карточку mc-tol-school (там — сама школа)"}
 
 - id: mc-household-servants

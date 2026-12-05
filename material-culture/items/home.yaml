@@ -21,7 +21,13 @@
       слухам): даже в столице все жилища — хижины из пальмовых листьев, лишь дом царя из сырцового кирпича (с. 91).
       Крыша — две плоские бамбуковые рамы, которые при установке выгибают: упругость бамбука держит все крепления в
       натяжении (Fergusson, по Das Gupta 1914, с. 165–166). Фитч (1586) в Сонаргаоне: дома маленькие, под соломой,
-      вокруг стен — несколько циновок, дверь от тигров и лис (с. 145).
+      вокруг стен — несколько циновок, дверь от тигров и лис (с. 145). McCutchion (1972, с. 4–6): в Восточной Бенгалии
+      хижина — бамбуковый каркас, заполненный стеблями джута, тростником или решёткой, соломенная кровля выгнута и по
+      краям, и по коньку («горбатая»); в Западной Бенгалии стены глиняные, двускатная до-чала редка, кровля обычно
+      четырёхскатная (чар-чала); большая жилая ат-чала — высокая центральная чар-чала с глиняными стенами и более
+      низкие кровли веранд на бамбуковых столбах; изогнутая кровля, говорят, лучше сбрасывает муссонный ливень;
+      большинство нынешних глиняных чар-чала — с прямыми карнизами. Самый ранний датированный храм, повторяющий
+      хижину, — Гхатал, 1490 (с. 5). Даты храмов Бишнупура (Шьяма-рай 1643, Кешта-рай 1655) подтверждены (с. 9, 28).
     en: >-
       The hagiographies mention only the "house" (ghara) and separate rooms; the look of the hut is reconstructed from
       17th-c. terracotta temples that copy thatched roofs and from 19th-c. ethnography. Thatch on bamboo posts is
@@ -35,7 +41,13 @@
       (1512–15, hearsay): even in the capital all dwellings are palm-leaf huts, only the king's house being of adobe
       (p. 91). The roof is two flat bamboo frames bent as they are fitted: the bamboo's spring keeps every fastening
       in tension (Fergusson, after Das Gupta 1914, p. 165–166). Fitch (1586) at Sonargaon: small houses under straw, a
-      few mats round the walls and a door against tigers and foxes (p. 145).
+      few mats round the walls and a door against tigers and foxes (p. 145). McCutchion (1972, p. 4–6): in East Bengal
+      the hut is a bamboo frame filled with jute stalks, reed or lattice, its thatch curved both at the edges and
+      along the ridge ('humped'); in West Bengal walls are of mud, the two-sloped do-chala is rare and the roof is
+      usually four-sloped (char-chala); a large domestic at-chala is a tall central mud-walled char-chala with lower
+      verandah roofs on bamboo poles; a curved roof is said to shed monsoon rain better; most present-day mud
+      char-chalas have straight eaves. The earliest dated temple copying the hut is at Ghatal, 1490 (p. 5). The
+      Bishnupur dates (Shyama Raya 1643, Keshta Raya 1655) are confirmed (p. 9, 28).
   text:
     ru: >-
       Бенгальский дом — не одно здание, а несколько хижин вокруг общего двора. Каждая стоит на поднятом глиняном
@@ -51,7 +63,7 @@
       Lochana Dasa, Jagannatha and Shachi had separate rooms.
   hagiography: ["Лочан, Ади-кханда, ч. 2, ст. 126 (Джаганнатха в одной комнате, Шачи — в другой)",
                 "ЧБ Ади 4.100–101 (Нимай забирается в соседские дома)"]
-  sources: ["Терракотовые храмы Бишнупура: Шьям-рай (1643), Джор-бангла (1655) — повторяют кровлю чала (проверить даты по изданию)",
+  sources: ["Терракотовые храмы Бишнупура: Шьям-рай (1643), Джор-бангла (1655) — повторяют кровлю чала (даты подтверждены по McCutchion 1972, с. 9, 28)",
             "см. research/pd-texts.md (Hunter 1875, Risley 1891 — описания жилищ)",
             "Sen, History of Bengali Language and Literature (1911), с. 295 (соломенные хижины и кирпичные молельни), 301 (хижина Пхуллары у Мукундарама, ок. 1590-х) — XVI в.",
             "Sen, Bengali Ramayanas (1920), с. 187–188 (Чандравати, XVI в.: соломенная кровля на бамбуковых столбах)",
@@ -65,7 +77,8 @@
             "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 218–219",
             "Karim, Social History of the Muslims in Bengal (1959), с. 190",
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 91",
-            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 145, 165–166"]
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 145, 165–166",
+            "McCutchion, Late Mediaeval Temples of Bengal (1972), p. 4–6 (до-чала, чар-чала, ат-чала; хижина Вост. Бенгалии), p. 5 (храм-чар-чала в Гхатале, 1490), p. 9, 28, 45 (Шьяма-рай 1643, Кешта-рай 1655 — даты подтверждены)"]
   images: [{file: "material-culture/img/hodges-1786-farmyard-bengal-huts.jpg", license: "PD (Public Domain Mark 1.0)", author: "William Hodges (1744–1797).", url: "https://wellcomecollection.org/works/xrs5r8g9", note: "1 августа 1786 (London: J. Wells), мягкий лак с акватинтой, сепия.; Wellcome Collection — 26670i (Sierra b11845168; image V0050414)."},
            {file: "material-culture/img/bengal-thatched-huts-dog-etching.jpg", license: "PD (Public Domain Mark 1.0)", author: "неизвестен (подписи по-французски; вероятно, из французского издания Сольвинса «Les Hindoûs», 1808–1812, или естественно-исторической серии).", url: "https://wellcomecollection.org/works/kmqst6k6", note: "нач. XIX в. (в каталоге без даты).; Wellcome Collection — 42184i (Sierra b12000036; image V0022885)."},
            {file: "material-culture/img/solvyns-1799-man-outside-hut.jpg", license: "PD (Public Domain Mark 1.0)", author: "François Balthazar Solvyns (1760–1824).", url: "https://wellcomecollection.org/works/kh93xg86", note: "1799 (Калькутта, серия «A Collection of Two Hundred and Fifty Coloured Etchings…»).; Wellcome Collection — 30574i (Sierra b11884149; image V0050381EL)."},
@@ -73,7 +86,7 @@
   game: {model: "хижина 5×4 м на цоколе 50–70 см, кровля чар-чала с выгнутым коньком, свес 0,8–1 м над верандой",
          where: ["mishra-house/courtyard"], codex: hs_chala,
          notes: "без окон со стёклами, без черепицы и кирпичных стен у жилых хижин"}
-  todo: "найти свободное фото храма-чала XVII в.; цоколь «5 футов» у Day — проверить, не преувеличение ли для Надии"
+  todo: "найти свободное фото храма-чала XVII в. (или Гхатала 1490); цоколь «5 футов» у Day — проверить, не преувеличение ли для Надии; в Надии стены глиняные или плетёные (Надия — на границе западного и восточного типа)"
 
 - id: mc-courtyard
   title: {ru: "Двор (ангина) и глиняный цоколь", en: "Courtyard (angina) and clay plinth"}
@@ -108,11 +121,16 @@
   era_evidence: hagiography
   evidence_note:
     ru: >-
-      Служение туласи (полив, обход, лист туласи в подношении) — в ЧБ и ЧЧ. Форма алтаря-манчи (глиняный постамент
-      с нишей для лампады) — реконструкция по позднейшему обычаю.
+      Служение туласи (полив, обход, лист туласи в подношении) — в ЧБ и ЧЧ. Форма алтаря-манчи (глиняный постамент с
+      нишей для лампады) — реконструкция по позднейшему обычаю. McCutchion (1972, с. 73, 75): туласи-манча —
+      квадратная, самая малая из «манч» (меньше дол-манчи), часто лишь профилированный цоколь без надстройки;
+      латеритная туласи-манча 4′5″ (≈ 1,35 м) в Госаибазаре (Чандракона) — XVII–XVIII в.
     en: >-
       Service to tulasi (watering, circumambulation, tulasi leaf in the offering) is in CB and CC. The shape of the
-      mancha (a clay pedestal with a niche for a lamp) is reconstructed from later custom.
+      mancha (a clay pedestal with a niche for a lamp) is reconstructed from later custom. McCutchion (1972, p. 73,
+      75): the tulasi-mancha is square, the smallest of the 'manchas' (smaller than a dol-mancha), often just a
+      moulded base without superstructure; a laterite tulasi-mancha of 4 ft 5 in (≈ 1.35 m) at Gosaibazar
+      (Chandrakona) — 17th–18th c.
   text:
     ru: >-
       Посреди вайшнавского двора на глиняном постаменте растёт туласи. Махапрабху в юности, совершив поклонение
@@ -126,7 +144,7 @@
       merely a plant: she is the Lord's eternal maidservant, and no offering to Vishnu is complete without her leaf.
   hagiography: ["ЧБ Ади 8.73", "ЧБ Ади 8.166", "ЧБ Ади 12.101", "ЧБ Ади 14.43", "ЧБ Ади 2.81",
                 "ЧЧ Ади 3.104–107", "ЧЧ Ади 13.70", "ЧЧ Мадхья 3.56 (цветы туласи на каждом блюде)"]
-  sources: []
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 73, 75 (туласи-манча — квадратная, меньше дол-манчи, часто лишь профилированный цоколь без надстройки; латеритная 4′5″ в Чандраконе, XVII–XVIII в.)"]
   images: [{file: "material-culture/img/tulasi-mancha-gour-nitai-temple-tejpal-bankura.jpg", license: "CC-BY 4.0", author: "Amitabha Gupta / Wikimedia Commons, CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Tulsi-Mancha-of-Gour-Nitai-Temple-Tejpal-Bankura.jpg", note: "; Wikimedia Commons; памятник под охраной ASI (храм Гаура-Нитай, Теджпал, округ Банкура)."}]
   game: {model: "глиняный побелённый постамент 70–90 см, квадратный, с нишей для лампады; куст туласи",
          where: ["mishra-house/courtyard"], codex: hs_tulasi,

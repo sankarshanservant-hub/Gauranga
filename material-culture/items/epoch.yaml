@@ -788,7 +788,8 @@
             "Баррош (1530-е), по прим. Бадджера в Varthema (1863), с. 211",
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 90–91",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 23, 43, 165–167",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 205, 208–210, 215–216, 226–227"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 205, 208–210, 215–216, 226–227",
+            "McCutchion, Late Mediaeval Temples of Bengal (1972), p. 6, 10 (Чхота-Сона-масджид при Хусейн-шахе; Кадам-расул, 1531)"]
   images: []
   game: {model: "земляной вал ~9 м и ров ~60 м; ворота Дакхил: проход 4,3 × 34,6 м, красный кирпич с рельефом; Фируз-минар ~25,6 м",
          where: ["gauda/citadel", "ramakeli"]}
