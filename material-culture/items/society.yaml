@@ -166,6 +166,7 @@
   hagiography: ["ЧЧ Ади 17.124–177", "ЧЧ Ади 17.195", "ЧБ Мадхья 23.101–420"]
   sources: ["Karim, Social History of the Muslims in Bengal (1959), с. 190",
             "Eaton, The Rise of Islam and the Bengal Frontier (1993), гл. 4"]
+  see: [mc-kazi-nagar-kirtan]
   images: []
   game: {model: "дом кази с садом за глинобитной стеной; разбитая мриданга (событие)", where: ["navadvipa/kazi-house"]}
 
@@ -322,6 +323,7 @@
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 71–72",
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 133–137",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 3; перевод — primary/chandimangal/07-intro.md"]
+  see: [mc-peasant-revenue]
   images: []
   game: {model: "помост-чанга из брёвен высотой 3–4 м, внизу — вбитые остриём вверх мечи (событие)", where: ["puri/palace"]}
 
@@ -378,6 +380,7 @@
             "Tarafdar, Husain Shahi Bengal (1965), с. 151–156",
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 93",
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 194–196"]
+  see: [mc-cowrie-money, mc-prices]
   images: []
   game: {model: "круглая серебряная монета Ø ок. 2,5–3 см, ≈10,6 г, арабская надпись с обеих сторон, без изображений (⚠ размеры проверить)",
          where: ["navadvipa/market"]}
@@ -509,6 +512,7 @@
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 88, 94",
             "Dimock & Stewart 1999, p. 554 (к ЧЧ Мадхья 15.70–72: ганда = 4 каури, пана = 20 ганд; крош ≈ 2 мили)"]
   aliases: [mc-food-prices]
+  see: [mc-cowrie-money, mc-hat-market, mc-silver-taka]
   images: []
   game:
     model: 'кучки каури по 4 (ганда) на тряпице у торговца кокосами; лоток прасада у храма: горшочки, счёт каури на
@@ -567,6 +571,7 @@
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 167, 230",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 45–46, 3; перевод — primary/chandimangal/02-market.md",
             "Raghunandana, Āhnika-tattva, in Smṛititattva, Calcutta 1895, vol. I, c. pp. 349–350 (законный процент 1/80 в месяц или 2 %) — ОД; см. mc-st-interest"]
+  see: [mc-cm-gold-to-moneychanger, mc-cowrie-money]
   images: []
   game: {model: "лавка менялы: низкий помост, коромысловые весы, гирьки-рати (семена абруса), мешочки каури, счётная книга",
          where: ["navadvipa/market"]}
@@ -627,6 +632,7 @@
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 135, 207, 223, 228",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31, 56, 98; перевод — primary/chandimangal/02-market.md",
             "«Шунья-пурана», изд. Н. Васу 1907, с. 38–40, 123 — ряды разносчиков-бесати, «рынок Дхармы» на крош дороги; перевод — primary/shunya-purana/02-dharma-rites.md; см. mc-sp-dharma-fair"]
+  see: [mc-cm-durbala-shopping, mc-cowrie-money, mc-phullara-market, mc-prices, mc-sp-dharma-fair]
   images: [{file: "material-culture/img/solvyns-1799-market-scene-calcutta.jpg", license: "PD (Public Domain Mark 1.0)",
             author: "F. B. Solvyns, 1799 (Калькутта — позднее, для облика)", url: "https://wellcomecollection.org/works/sdf7rm8x"}]
   game: {model: "хат: навесы на четырёх бамбуковых столбах, товар на циновках и листьях, корзины на коромыслах; большой баньян посередине",
@@ -737,6 +743,7 @@
   sources: ["Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 129",
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 438",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 157"]
+  see: [mc-st-scribe]
   images: []
   game: {model: "писец на циновке: связка пальмовых листьев на колене, железное стило или тростниковое перо, чернильница",
          where: ["puri/temple-office", "gauda/ramakeli"], notes: "о материале письма — mc-manuscript-ink"}
@@ -782,6 +789,7 @@
   sources: ["Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 438",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 157",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 54–55; перевод — primary/chandimangal/04-city.md"]
+  see: [mc-vaidya-pharmacy]
   images: []
   game: {model: "персонаж: Мурари Гупта с узелком трав и сосудиками масел; каменная ступка для лекарств",
          where: ["navadvipa/murari-house"]}
@@ -1011,6 +1019,7 @@
       retinue and riches.
   hagiography: ["ЧБ Ади 8.40–64", "ЧБ Ади 13.35–41", "ЧБ Ади 13.189–190", "ЧЧ Ади 16.25–100"]
   sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 25–28"]
+  see: [mc-hl-victory-scroll]
   images: []
   game: {model: "джая-патра: свиток или стопка листов с подписями побеждённых учёных; дигвиджайи в паланкине со свитой",
          where: ["ganga-ghat", "navadvipa/tol"], notes: "школьные потасовки у гхатов подробно — mc-schoolboy-disputes (life.yaml)"}
@@ -1129,6 +1138,7 @@
   hagiography: ["ЧЧ Антья 1.80–81", "ЧЧ Мадхья 1.61–66", "ЧЧ Антья 1.96–98", "ЧЧ Мадхья 6.250–251", "ЧЧ Мадхья 19.32–35", "ЧЧ Мадхья 20.3"]
   sources: ["Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 126",
             "Smṛititattva, Calcutta 1895, vol. I, Āhnika-tattva, c. pp. 347–348 — ОД"]
+  see: [mc-hl-verse-in-the-thatch]
   images: [{file: "material-culture/img/odisha-1700s-palm-leaf-chandrabhanu-incised-cma.jpg", license: "CC0 1.0",
             author: "ориcсский мастер-писец, кон. XVIII в. (позднее, для облика)", url: "https://clevelandart.org/art/1979.21"}]
   game: {model: "узкий лист пальмиры 30–40 × 4–5 см с процарапанным текстом; железное стило", where: ["puri/siddha-bakula", "puri/haridasa-hut"],
@@ -1252,6 +1262,7 @@
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 91",
             "Pires, Suma Oriental (ed. Cortesão 1944), vol. II, p. 270–271, 284",
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 166, 184–185, 221, 239"]
+  see: [mc-ports-chittagong-satgaon]
   images: []
   game: {model: "пристань Тривени-гхат: склады под соломой, купеческие суда у берега, кирпичный дом купца",
          where: ["saptagram/triveni-ghat"], notes: "купеческие суда — mc-river-trade"}
@@ -1323,6 +1334,7 @@
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 131–139, 147, 153–156",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 3, 52–53; перевод — primary/chandimangal/04-city.md",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 3; перевод — primary/chandimangal/07-intro.md"]
+  see: [mc-revenue-collector]
   images: []
   game: {model: "сцена: стражник у хижины, крестьянин с мотыгой-кодалом на продажу; землемер с мерной верёвкой",
          where: ["navadvipa/fields"], notes: "реалии конца XVI в. (Мукундарам) — переносить с пометкой"}

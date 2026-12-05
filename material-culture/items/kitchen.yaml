@@ -296,6 +296,7 @@
   sources: ["Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 439",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122",
             "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 119–120"]
+  see: [mc-mudga-supa, mc-rice-varieties, mc-rice-year]
   images: []
   game: {model: "корзины и глиняные кувшины с рисом, мунгом; рассыпанное зерно (эпизод шалости)",
          where: ["mishra-house/kitchen", "mishra-house/main-hut"]}
@@ -554,6 +555,7 @@
             "Pires, Suma Oriental (ed. Cortesão 1944), vol. II, p. 516 (письмо 1516 г.)",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 90, 93",
             "Smṛititattva, Calcutta 1895, vol. I, Āhnika-tattva, c. pp. 459–460 — ОД"]
+  see: [mc-betel-seller, mc-hbv-after-meal, mc-st-eight-parts-day]
   images: []
   game: {model: "свёрнутые листья бетеля на подносе, орехи арека", where: ["mishra-house/courtyard"]}
 
@@ -591,6 +593,7 @@
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 52; перевод — primary/chandimangal/04-city.md",
             "Мукундарам, «Чанди-мангал» (ок. 1590-х), изд. 1868, с. 52 — крестьянин-поселенец просит у нового господина дхенки и кулу; пер.: material-culture/primary/chandimangal/04-city.md",
             "«Шунья-пурана», изд. Н. Васу 1907, с. 77–79 («Дхенки-мангала»: дхенки — колесница Нарады, рушат ногой ритуальный рис муктахар); перевод — primary/shunya-purana/02-dharma-rites.md; см. mc-sp-dhenki-mangala"]
+  see: [mc-rice-varieties, mc-sp-dhenki-mangala]
   images: [{file: "material-culture/img/dhenki-rice-husker-assam-photo.jpg", license: "CC-BY-SA 3.0", author: "PranjalBorah / Wikimedia Commons, CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:Dhenki_(Side_view).jpg", note: "; Wikimedia Commons."}]
   game: {model: "бревно 2–2,5 м на развилке, пест с железным кольцом, ямка в полу под навесом",
          where: ["mishra-house/backyard"]}

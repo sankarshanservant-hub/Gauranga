@@ -86,6 +86,7 @@
   hagiography: ["ЧБ Ади 10.40", "ЧБ Ади 12.91", "ЧБ Ади 15.7", "ЧБ Мадхья 1.126", "ЧЧ Антья 3.149–152"]
   sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 7 (резные деревянные чанди-мандапы под соломой, дожившие до XVIII в.: Атпур, Сукхира, Бирнагар), p. 68 (ната-мандапа из бамбука и соломы)",
             "Michell (ed.), Brick Temples of Bengal (1983), p. 179; fig. 781, 784"]
+  see: [mc-nata-mandapa]
   images: []
   visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 781, 784 (PDF 362)", "shows": "деревянные мандапы Бирнагара (Надия) и Атпура, XVIII–XIX вв.: тяжёлые балки на столбах, резной кронштейн-фигура, наклонный подкос на круглом столбе с кольцевыми поясами", "use": "деревянный каркас открытого зала; ⚠ поздний и богатый образец"}]
   game: {model: "павильон 6×4 м: глиняный помост 60 см, резные деревянные столбы (у богатых) или бамбуковые, соломенная кровля чар-чала или бангла, без стен; циновки",
@@ -198,6 +199,7 @@
       the huts at flood time and hid in beds and pots.
   hagiography: ["ЧБ Мадхья 8.20–21", "ЧЧ Ади 17.153"]
   sources: ["Sen 1911, с. 252–253 (змеи в постелях и кувшинах в половодье) — через research/pd-texts.md"]
+  see: [mc-snakes]
   images: []
   game: {model: "кошка на веранде, бродячая собака у ворот; змея в углу хижины в сезон дождей (событие)",
          where: ["mishra-house/courtyard", "mishra-house/lane"], notes: "птицы — mc-parrots-mynas, змеи — mc-snakes, скот — mc-cattle-buffalo (fauna.yaml)"}

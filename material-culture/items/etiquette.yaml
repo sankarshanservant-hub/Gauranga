@@ -409,6 +409,7 @@
   hagiography: ["ЧБ Антья 8.150–153", "Лочан, Мадхья-кханда, ч. 16, ст. 52", "Мурари 3.3.13", "ЧЧ Мадхья 11.7",
                 "ЧЧ Антья 2.104–144", "ЧЧ Мадхья 6.72"]
   sources: []
+  see: [mc-sannyasa-katwa]
   images: []
   game: {model: "диалог-приветствие санньяси: «Намо нараяная»", where: ["puri/road", "katwa/keshava-bharati-ashram"]}
 

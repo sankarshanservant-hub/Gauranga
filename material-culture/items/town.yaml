@@ -168,6 +168,7 @@
   hagiography: ["ЧБ Ади 12.135–142", "ЧБ Ади 12.243–245"]
   sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 158",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 55–56; перевод — primary/chandimangal/04-city.md"]
+  see: [mc-pan]
   images: []
   game: {model: "лоток с листьями бетеля во влажной ткани, орехи, известь в коробочке", where: ["navadvipa/market"]}
 
@@ -364,6 +365,7 @@
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 187, 193, 196",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 98–99; перевод — primary/chandimangal/02-market.md",
             "«Шунья-пурана», изд. Н. Васу 1907, с. 38–40 — плата привратнику каури («золотыми, серебряными, медными» — ритуальный образ); перевод — primary/shunya-purana/02-dharma-rites.md §2"]
+  see: [mc-cm-gold-to-moneychanger, mc-hat-market, mc-mint-treasury, mc-moneylender, mc-prices, mc-silver-taka]
   images: []
   game: {model: "горсть белых раковин Cypraea moneta, нанизанных или в мешочке; счёт четвёрками",
          where: ["navadvipa/market"]}

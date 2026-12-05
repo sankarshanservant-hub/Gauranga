@@ -256,6 +256,7 @@
                 "ЧБ Мадхья 28.46"]
   sources: ["H. Yule, A. C. Burnell, Hobson-Jobson, 1903, s.v. GHURRY, PUHUR (Бабур, 1526)",
             "J. Prinsep, Essays on Indian Antiquities… Useful Tables, 1858, vol. II, p. 151"]
+  see: [mc-hl-sixty-dandas]
   images: []
   game: {model: "водяные часы: медная чаша-гхати ⌀ ≈ 15 см с отверстием в кадке с водой; гонг", where: ["puri/temple",
          "navadvipa/lane"], notes: "игровое время: 1 прахара = отрезок суток; UI-часы в данда/прахарах"}
@@ -376,6 +377,7 @@
   sources: ["J. Prinsep, Essays on Indian Antiquities… Useful Tables, 1858, vol. II, p. 122",
             "Hobson-Jobson, 1903, s.v. COSS",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 115–116"]
+  see: [mc-hl-measured-by-a-shout]
   images: []
   game: {model: "мерная бамбуковая палка в 1 хасту с зарубками-ангулами; придорожный камень-верста? (нет данных)",
          where: ["navadvipa/lane"], notes: "игровые расстояния в крошах: Навадвипа — Шантипур ≈ 6–7 крош (проверить)"}
@@ -570,6 +572,7 @@
                 "ЧБ Антья 8.21", "ЧБ Мадхья 18.11", "ЧЧ Антья 17.14", "ЧЧ Мадхья 13.82", "ЧЧ Мадхья 20.391",
                 "ЧБ Ади 15.144"]
   sources: ["Smṛititattva, Calcutta 1895, vol. I, Tithi-tattva, c. pp. 185–186 — ОД"]
+  see: [mc-st-torches-ancestors]
   images: []
   game: {model: "факел: бамбук 1,2–1,5 м, обмотка из тряпья 25–30 см; глиняный горшок с маслом на верёвочной ручке",
          where: ["navadvipa/lane", "shrivasa-house/courtyard"], notes: "динамический свет; частицы искр"}
@@ -886,6 +889,7 @@
             "Tarafdar, Husain Shahi Bengal (1965), с. 138–139",
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 157–160",
             "«Шунья-пурана», изд. Н. Васу 1907, с. 109–112 — пахота в мāгхе, рис кустится в шраване, созревает в агрохаяне, скирда; перевод — primary/shunya-purana/01-rice.md; см. mc-sp-farming-year"]
+  see: [mc-rice-dal, mc-rice-varieties]
   images: []
   game: {model: "плуг (дышло ≈ 2,5 м, рукоять, железный лемех), ярмо на пару волов, серп-каште; рисовое поле по сезонам",
          where: ["navadvipa/fields"], notes: "смена вида полей по игровому календарю"}
@@ -1119,6 +1123,7 @@
   hagiography: ["ЧБ Мадхья 18.6–101", "ЧЧ Ади 10.13", "ЧЧ Ади 17.241", "ЧЧ Ади 11.17"]
   sources: ["Tarafdar, Husain Shahi Bengal (1965), с. 332",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 187"]
+  see: [mc-hl-lord-as-lakshmi]
   images: []
   game: {model: "навес-шамиана над двором, факел, костюмы: накладная борода, тюрбан стража, шёлковые сари",
          where: ["chandrashekhara-house/courtyard"], notes: "сцена-спектакль; см. mc-pretend-lila-games"}
@@ -1162,6 +1167,7 @@
   hagiography: ["ЧЧ Антья 12.102–119", "ЧЧ Ади 6.67", "ЧЧ Антья 6.58", "ЧЧ Антья 1.180", "ЧЧ Антья 15.22",
                 "ЧЧ Мадхья 1.58", "ЧЧ Антья 4.197", "ЧЧ Антья 10.35", "ЧЧ Антья 6.316"]
   sources: []
+  see: [mc-scented-clay-vessels]
   images: []
   game: {model: "кодекс-«ароматы»: подписи к предметам (сандаловый камень, курильница-дхупа, камфора, гирлянда)",
          where: ["mishra-house/thakur-ghar", "mishra-house/kitchen"], notes: "в игре — текстовые описания запахов"}
@@ -1203,6 +1209,7 @@
   hagiography: ["ЧБ Мадхья 3.144", "Лочан, Мадхья-кханда, ч. 10, ст. 4", "ЧБ Антья 5.569", "ЧЧ Мадхья 18.185",
                 "ЧЧ Антья 18.83", "ЧЧ Ади 17.39", "ЧЧ Ади 3.39", "ЧЧ Ади 3.49"]
   sources: []
+  see: [mc-st-cloth-colours]
   images: []
   game: {model: "палитра персонажей: белый/кремовый хлопок, синий (индиго) Нитьянанды, охра санньяси, жёлтый
          (куркума), алый синдур", where: ["navadvipa/lane"], notes: "единая палитра для художников"}
@@ -1368,6 +1375,7 @@
                 "ЧЧ Антья 11.59–69"]
   sources: ["Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443",
             "Smṛititattva, Calcutta 1895, vol. I, Prāyaścitta-tattva, c. pp. 527–529 — ОД"]
+  see: [mc-bhavani-puja-items]
   images: []
   game: {model: "без визуализации насилия; тема — в диалогах NPC и кодексе", where: ["navadvipa/lane"],
          notes: "тон спокойный, без вражды; см. mc-cowshed"}
@@ -1534,6 +1542,7 @@
   hagiography: ["ЧЧ Мадхья 9.84–86", "ЧЧ Мадхья 1.110–111", "ЧЧ Мадхья 4.169", "ЧЧ Антья 10.133", "ЧЧ Мадхья 14.68",
                 "ЧЧ Антья 1.93", "ЧЧ Мадхья 16.86", "ЧЧ Мадхья 16.93–94", "ЧЧ Мадхья 16.9"]
   sources: ["Хари-бхакти-виласа 15.56–61 (изд. 1891, ОД)"]
+  see: [mc-srirangam-chaturmasya]
   images: []
   game: {model: "смена сезонов на карте: дожди → размытые дороги, разлив; партия паломников прибывает к Ратха-ятре",
          where: ["puri/temple", "travel/road"], notes: "игровой календарь: окно путешествий — после Виджая-дашами"}

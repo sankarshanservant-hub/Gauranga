@@ -172,6 +172,7 @@
       service to the Lord.
   hagiography: ["ЧБ Ади 8.109–121", "ЧБ Мадхья 26.174"]
   sources: ["Śuddhitattvam, Калькутта 1908, с. 8–10 — ОД"]
+  see: [mc-st-cloth-colours, mc-widow-dress]
   images: []
   game: {model: "у вдовы: глиняная/каменная тарелка или лист вместо бронзовой, циновка из тростника вместо кровати",
          where: ["mishra-house/courtyard"]}
@@ -240,6 +241,7 @@
       all the gods, so the feet wear silver, and gold is worn above the waist.
   hagiography: ["ЧБ Ади 15.166–189"]
   sources: ["Śuddhitattvam, Калькутта 1908, с. 89–90, 311–312 — ОД"]
+  see: [mc-colours, mc-st-widow-life, mc-widow-dress]
   images: []
   game: {model: "скины женских персонажей: замужняя — красная/цветная ткань с краем на голове, узел волос с цветами,
          серебряные ножные браслеты, золото на руках и шее; девушка — белая ткань; вдова — белая без каймы",
@@ -313,6 +315,7 @@
       but a cracked copper, silver or gold one did no harm.
   hagiography: []
   sources: ["Śuddhitattvam, Калькутта 1908, с. 271–274 — ОД"]
+  see: [mc-cleansers]
   images: []
   game: {model: "у пруда: горка золы, плошка тамариндовой мякоти, бронзовая тарелка-канса (Ø ~25–30 см), медный
          кувшин; глиняные горшки — в стороне; мини-игра «чем чистить»", where: ["mishra-house/pond", "mishra-house/kitchen"]}
@@ -417,6 +420,7 @@
   hagiography: ["ЧЧ Ади 15.9–10"]
   sources: ["Smṛititattva, ed. Jivananda Vidyasagara, Calcutta 1895, vol. II, Ekādaśī-tattva, c. pp. 36–55, 92–93 — ОД",
             "Ekādaśītattva с комм. Радхамохана Госвами, Хугли 1894 (archive.org AULd_ekadashi-tattva-…) — ОД"]
+  see: [mc-ekadashi, mc-hbv-fast-foods]
   images: []
   game: {model: "календарь-доска игрока: два значка экадаши (смартовый и вайшнавский) иногда на разных днях",
          where: ["mishra-house/courtyard"], notes: "квест «Какой сегодня день?» — спор соседей"}
@@ -450,6 +454,7 @@
       the shalagrama. But Shiva's offerings he forbids — unless they have touched the shalagrama.
   hagiography: ["ЧБ Ади 6.21–29"]
   sources: ["Smṛititattva, Calcutta 1895, vol. II, Ekādaśī-tattva, c. pp. 73–80 — ОД"]
+  see: [mc-mahaprasad, mc-shesha-prasad]
   images: []
   game: {model: "медная чашечка чаранамриты у алтаря в доме смарта", where: ["mishra-house/thakur-ghar"]}
 
@@ -482,6 +487,7 @@
       wedding of Nimai and Vishnupriya, with its auspicious day and hour fixed by astrologers, followed the same rules.
   hagiography: ["ЧБ Ади 15.166–189"]
   sources: ["Smṛititattva, Calcutta 1895, vol. II, Udvāha-tattva, c. pp. 125–130 — ОД"]
+  see: [mc-wedding-rite]
   images: []
   game: {model: "календарь сезонов: свадебные месяцы подсвечены", where: ["navadvipa/lane"]}
 
@@ -553,6 +559,7 @@
       and at sunset he went to the river for the evening prayer.
   hagiography: ["ЧБ Ади 4.21", "ЧБ Ади 10.87"]
   sources: ["Smṛititattva, Calcutta 1895, vol. I, Āhnika-tattva, c. pp. 325–326, 459–460 — ОД"]
+  see: [mc-pan]
   images: []
   game: {model: "лист бетеля с оторванным черешком и кончиком, срезанной средней жилкой; латунная коробочка для извести",
          where: ["mishra-house/courtyard"], notes: "суточный цикл NPC-смарта по 8 частям"}
@@ -652,6 +659,7 @@
       first hagiographies.
   hagiography: ["ЧЧ Мадхья 1.61–66", "ЧЧ Антья 1.80–81"]
   sources: ["Smṛititattva, Calcutta 1895, vol. I, Āhnika-tattva, c. pp. 347–348 — ОД"]
+  see: [mc-kayastha-scribe]
   images: []
   game: {model: "писец на циновке лицом на восток, лист ~40×5 см на колене, железный стилус, чернильница из раковины/глины",
          where: ["navadvipa/lane"]}
@@ -719,6 +727,7 @@
       the houses, Lakshmi the goddess of plenty was worshipped.
   hagiography: []
   sources: ["Smṛititattva, Calcutta 1895, vol. I, Tithi-tattva, c. pp. 185–186 — ОД"]
+  see: [mc-torches]
   images: []
   game: {model: "факел-*ульку* — пучок соломы/тряпки на бамбуковой палке; мужчины на улице лицом к югу", where: ["navadvipa/lane"],
          notes: "ночной ивент: глашатай днём, факелы в сумерки"}
@@ -925,6 +934,7 @@
       Mishra's death, He performed the shraddha "with the wealth laid by" and gave gifts to the brahmins.
   hagiography: ["Мурари 1.8.23", "ЧБ Ади 8.109–112", "ЧБ Ади 17.11"]
   sources: ["Smṛititattva, ed. Jivananda Vidyasagara, Calcutta 1895, vol. I, Śrāddha-tattva, c. pp. 190–196 — ОД"]
+  see: [mc-shraddha-gaya, mc-st-shraddha-meat, mc-st-shraddha-menu, mc-st-shraddha-serving, mc-st-shraddha-vessels]
   images: []
   game: {model: "белое дхоти и чадар на плече (вторая ткань), медный кувшинчик для полоскания рта у колодца",
          where: ["mishra-house/courtyard"], notes: "день шраддхи: нельзя «почистить зубы» веточкой — только полоскание"}
@@ -958,6 +968,7 @@
       inauspicious. So in one house a silver cup served the ancestors while copper and bronze stood at the altar.
   hagiography: []
   sources: ["Smṛititattva, Calcutta 1895, vol. I, Śrāddha-tattva, c. pp. 211–218 — ОД"]
+  see: [mc-shraddha-gaya, mc-st-shraddha-eve, mc-st-shraddha-meat, mc-st-shraddha-menu, mc-st-shraddha-serving]
   images: []
   game: {model: "серебряная чаша-патра (~12 см) и чашечка из тёмного рога; рядом — чашки из листьев", where: ["mishra-house/courtyard"]}
 
@@ -996,6 +1007,7 @@
       called at the Nadia market.
   hagiography: ["ЧЧ Антья 3.220"]
   sources: ["Smṛititattva, Calcutta 1895, vol. I, Śrāddha-tattva, c. pp. 224–229 — ОД"]
+  see: [mc-shraddha-gaya, mc-st-shraddha-eve, mc-st-shraddha-meat, mc-st-shraddha-serving, mc-st-shraddha-vessels]
   images: []
   game: {model: "банановый лист: горка риса, чёрный кунжут, пайас в глиняной чашке, бильва и гранат, лепёшки; рядом —
            запрещённое (лук, горлянка) в корзине «не для шраддхи»", where: ["mishra-house/kitchen"],
@@ -1035,6 +1047,8 @@
   hagiography: ["ЧЧ Антья 3.215–220", "ЧЧ Антья 11.30", "ЧЧ Ади 10.44"]
   sources: ["Smṛititattva, Calcutta 1895, vol. I, Śrāddha-tattva, c. pp. 225–226 — ОД",
             "«Чаритавали», с. 620 (о ХБВ 9 и «Сат-крия-сара-дипике») — по mc-shraddha-patra"]
+  see: [mc-shraddha-gaya, mc-shraddha-patra, mc-st-shraddha-eve, mc-st-shraddha-menu, mc-st-shraddha-serving,
+        mc-st-shraddha-vessels]
   images: []
   game: {model: "два двора рядом: у смарты — поминальные блюда с рыбой; у вайшнава — прасад на банановых листьях",
          where: ["navadvipa/lane"], notes: "см. mc-shraddha-patra"}
@@ -1073,6 +1087,7 @@
       ancestors — the sapindikarana.
   hagiography: ["ЧЧ Антья 3.220"]
   sources: ["Smṛititattva, Calcutta 1895, vol. I, Śrāddha-tattva, c. pp. 227–230, 249, 265–268, 276–290 — ОД"]
+  see: [mc-shraddha-gaya, mc-st-shraddha-eve, mc-st-shraddha-meat, mc-st-shraddha-menu, mc-st-shraddha-vessels]
   images: []
   game: {model: "брахманы на земле в ряд, перед каждым банановый лист; хозяин подаёт обеими руками из горшка,
            поставленного на землю", where: ["mishra-house/courtyard"], notes: "тишина за едой: «не хвалить блюда»"}
@@ -1183,6 +1198,7 @@
   hagiography: []
   sources: ["Smṛititattva, Calcutta 1895, vol. II, Vyavahāra-tattva, c. pp. 197–201 — ОД",
             "Raghunandana, Vyavahāra Tatwa, Calcutta, Education Press, 1828 (archive.org in.ernet.dli.2015.311993) — ОД"]
+  see: [mc-st-ordeals]
   images: []
   game: {model: "навес у дома старосты: судья-брахман на возвышении, трое заседателей на циновках, стороны стоят",
          where: ["navadvipa/lane"]}
@@ -1337,6 +1353,7 @@
       pot. The Vaishnava hagiographies know no such trials: there the Lord Himself comes as the Witness.
   hagiography: ["ЧЧ Мадхья 5.112"]
   sources: ["Smṛititattva, Calcutta 1895, vol. II, Divya-tattva, c. pp. 575–580 — ОД"]
+  see: [mc-st-court, mc-st-ordeal-objects]
   images: []
   game: {model: "площадка у царских ворот: шест со стягом Индры, круг из коровьего навоза", where: ["navadvipa/lane"],
          notes: "только как рассказ NPC-пандита, не как игровое испытание"}
@@ -1383,6 +1400,7 @@
       clay and hidden in a pot.
   hagiography: []
   sources: ["Smṛititattva, Calcutta 1895, vol. II, Divya-tattva, c. pp. 582–609 — ОД"]
+  see: [mc-st-ordeals]
   images: []
   game: {model: "весы: 2 столба ~2,7 м (над землёй ~1,8 м), промежуток ~0,9 м, коромысло ~1,8 м; железный шар ~1,9 кг
            (50 пал × ≈39 г); чаша Ø ~30 см, глубина ~7,5 см, ~0,8 кг гхи с маслом, золотое колечко ~0,6 г; лемех
@@ -1425,6 +1443,7 @@
       time Mahaprabhu lived in Puri.
   hagiography: ["ЧЧ Мадхья 5.3–4", "ЧБ Антья 2.280–285", "ЧЧ Мадхья 16.99", "ЧЧ Мадхья 1.121", "ЧЧ Мадхья 13–14"]
   sources: ["Smṛititattva, Calcutta 1895, vol. II, Puruṣottama-tattva, c. pp. 563–573 — ОД"]
+  see: [mc-road-to-puri]
   images: []
   game: {model: "свиток-путеводитель паломника; на карте — Джаджпур (Вираджа), Пури, Бхубанешвар, Конарк",
          where: ["puri/road"]}

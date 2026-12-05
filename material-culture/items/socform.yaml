@@ -284,6 +284,7 @@
       Arabic script with the sultan's name and titles.
   hagiography: ["ЧЧ Антья 6.17–20", "ЧЧ Антья 9.20–52", "ЧЧ Антья 9.124", "ЧЧ Мадхья 19.9"]
   sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 189–196, 205"]
+  see: [mc-cowrie-money]
   images: []
   game: {model: "серебряная тангка Ø ≈ 28–30 мм, ≈ 10,8 г, арабская надпись с двух сторон; кожаный мешок с монетами; весы менялы",
          where: ["gauda/city"], notes: "см. mc-silver-taka, mc-gold-mohur, mc-cowrie-money"}
@@ -343,6 +344,7 @@
   sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 176, 180–183, 212, 217–223",
             "Habib, An Atlas of the Mughal Empire (1982), листы 11A, 11B; Notes, с. 44–45, 47–48",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 123–124; перевод — primary/chandimangal/05-voyage.md"]
+  see: [mc-merchants-saptagram]
   images: []
   visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11B (PDF 38)", "shows": "Сатгаон на Сарасвати у Тривени, Хугли, Чинсура; эстуарий Хугли, якорные стоянки у о. Сагар, опасные мели", "use": "расположение порта и устья для карты"}, {"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11A (PDF 37)", "shows": "саркары Сатгаон и Читтагонг; Читтагонг у Аракана", "use": "границы для политического слоя карты"}]
   game: {model: "речная пристань с навесами-складами; морская джонка у причала; лодки-перевозчики",

@@ -45,6 +45,7 @@
   sources: ["Bhushan, The Costumes and Textiles of India (1958), p. 83, 86–87 (приложение S. Bhattacharjee)",
             "Sen, Folk-Literature of Bengal (1920), p. 71 (Meghadumbur, Mayurpekham)"]
   visual_refs: [{"source": "Bhushan, The Costumes and Textiles of India (1958)", "where": "таблицы «Baluchar butidar sari (old style)», «Lilac-coloured sari of silk, Bengal, 19th c.», «Dhonekhali sari» (List of Illustrations, p. xvii–xix)", "shows": "бенгальские шёлковые и хлопковые сари XIX–XX вв.: поле, кайма, анчал", "use": "цвета и пропорции каймы/анчала; ⚠ балучари — XVIII в., для 1500 г. не брать узор с фигурами"}]
+  see: [mc-sari]
   images: []
   game: {model: "сундук с пятью сари: белое тонкое (ганга-джали), огненно-красное шёлковое (агун-пат), чёрное шёлковое (кала-пат), тёмно-синее (мегх-дамбур), белое с вышитыми фигурками; каждое — полотно ≈ 4,5 × 1,1 м", where: ["mishra-house/courtyard"], notes: "подсказка при наведении — имя сари и его значение"}
   todo: "Найти имена сари в издании Виджая Гупты или Бипрадаса (1494–95), чтобы отделить имена XV в. от поздних редакций."

@@ -21,6 +21,7 @@
       Muslims mimicked the singers — and so repeated the name as well.
   hagiography: ["ЧБ Ади 3.2–5", "ЧЧ Ади 13.89–103"]
   sources: []
+  see: [mc-hl-born-in-eclipse]
   images: [{file: "material-culture/img/belnos-1851-brahmin-bathing-ganges.jpg", license: "PD (Public Domain Mark 1.0)", author: "S. C. Belnos («The Sundhya…»)", url: "https://wellcomecollection.org/works/vx4mta93", note: "1851.; Wellcome Collection — 587478i (b15874783)."}]
   game: {model: "толпа на гхате ночью, лампады, луна в затмении", where: ["ganga-ghat"],
          notes: "эпизод 1 тестового уровня"}
@@ -269,6 +270,7 @@
       familiar gift — tigers still roamed the jungles and marshes of Bengal then.
   hagiography: ["ЧЧ Ади 13.113"]
   sources: []
+  see: [mc-tiger]
   images: []
   game: {model: "изогнутый коготь 4–5 см в золотом колпачке с ушком, на красном шнурке", where: ["mishra-house/courtyard"]}
   todo: "PD-свидетельство обычая (Hobson-Jobson s.v. tiger-claw? Risley?)"
@@ -327,6 +329,7 @@
                 "Адвайта-пракаша 10.127"]
   sources: ["Sen, Chaitanya and His Age (1922), с. 109–110",
             "Bose 1881, с. 28 (отвращающие имена: Нафар, Тинкори, Дукхи…)"]
+  see: [mc-hl-bitter-name]
   images: []
   game: {model: "—", where: ["mishra-house/courtyard"], notes: "текстовая карточка, связана с mc-neem-tree"}
 
@@ -485,6 +488,7 @@
       will become a great Vaishnava."
   hagiography: ["ЧБ Ади 4.53–57"]
   sources: []
+  see: [mc-hl-baby-chooses-book]
   images: []
   game: {model: "на циновке: горсть риса, зерно, рукопись на пальмовых листьях между дощечками, монеты, украшения",
          where: ["mishra-house/courtyard"], notes: "мини-сцена; книга — рукопись, не печатная"}
@@ -569,6 +573,7 @@
       from school covered in dust, books in hand and drops of ink on His golden skin.
   hagiography: ["ЧЧ Ади 14.94", "ЧБ Ади 6.2", "ЧБ Ади 6.46 (*ликхана-ка̄лира бинду* — капли чернил)", "ЧБ Ади 6.112–113"]
   sources: ["Tarafdar, Husain Shahi Bengal (1965), с. 335"]
+  see: [mc-hl-baby-chooses-book]
   images: []
   game: {model: "кусочек белого мела, дощечка/расчищенная земля с буквами бенгальского письма",
          where: ["mishra-house/courtyard"]}
@@ -594,6 +599,7 @@
       put gifts into His bag.
   hagiography: ["ЧБ Ади 7.196", "ЧБ Ади 8.7–22"]
   sources: []
+  see: [mc-tilak-shikha-thread]
   images: []
   game: {model: "белый хлопковый шнур через левое плечо; бамбуковый посох; сума (джхули) из ткани",
          where: ["mishra-house/courtyard"]}
@@ -633,6 +639,7 @@
   sources: ["Tarafdar, Husain Shahi Bengal (1965), с. 324",
             "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 214–215",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 29–30, 76–78; перевод — primary/chandimangal/06-rites.md"]
+  see: [mc-wedding-rite]
   images: []
   game: {model: "двор под навесами; банановые деревца по углам; гирлянды манговых листьев; пурна-гхаты с ветвью манго",
          where: ["mishra-house/courtyard"]}
@@ -717,6 +724,7 @@
       ornaments, while the musicians of both parties began to compete.
   hagiography: ["ЧБ Ади 15.135–166"]
   sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 29–30, 76–78; перевод — primary/chandimangal/06-rites.md"]
+  see: [mc-hl-wedding-fireworks, mc-palanquin, mc-wedding-rite]
   images: [{file: "material-culture/img/palki-old-palanquin-bankura-photo.jpg", license: "CC-BY-SA 3.0", author: "Jonoikobangali / Wikimedia Commons, CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:PalkiBankura.JPG", note: "; Wikimedia Commons; предмет — семья Датта, Рамсагар, округ Банкура."}]
   game: {model: "паланкин-дола, факелы (масляные, на бамбуке), цепочка огней вдоль берега", where: ["navadvipa/ganga-bank"]}
 
@@ -758,6 +766,8 @@
             "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 214–215",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 29–30, 76–78; перевод — primary/chandimangal/06-rites.md",
             "Smṛititattva, Calcutta 1895, vol. II, Udvāha-tattva, c. pp. 120–150 — ОД"]
+  see: [mc-adhivasa, mc-cm-hunters-wedding, mc-cm-stri-achar, mc-cm-wedding-gifts, mc-hl-wedding-fireworks,
+        mc-st-wedding-months, mc-wedding-procession]
   images: [{file: "material-culture/img/shankha-pola-bengali-bride-hands-photo.jpg", license: "CC-BY-SA 4.0", author: "AnkitaaDeb / Wikimedia Commons, CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Bride_wearing_Shankha_Pola_at_a_Bengali_Wedding.jpg", note: "; Wikimedia Commons."}]
   game: {model: "невеста на деревянной доске-пиди, которую несут родственники; полотнище; гирлянды",
          where: ["navadvipa/bride-house"]}

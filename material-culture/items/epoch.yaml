@@ -40,6 +40,7 @@
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 436–437",
             "Tarafdar, Husain Shahi Bengal (1965), с. 129 (облик Пандуа по китайским описаниям)",
             "Eaton, The Rise of Islam and the Bengal Frontier (1993), гл. 4 (китайские посольства с 1415 г.)"]
+  see: [mc-hl-rose-water-embassy]
   images: []
   game: {model: "приёмный зал: плоская крыша, побелка, колонны в латуни с резьбой; трон с камнями; ряды павлиньих зонтов; золотые тазы и кувшины",
          where: ["gauda/palace"], notes: "фон для сцен двора Гауды; уклад XV в."}
@@ -76,6 +77,7 @@
   hagiography: []
   sources: ["Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 438",
             "Tarafdar, Husain Shahi Bengal (1965), с. 294–295 (китайское описание 1520 г.)"]
+  see: [mc-hl-dawn-music-and-the-poor]
   images: []
   game: {model: "трое музыкантов: зурна (≈50 см, раструб), малый и большой барабаны на ремне; предрассветные сумерки у кирпичных ворот",
          where: ["gauda/street", "navadvipa/lane"], notes: "звуковой фон рассвета в богатом квартале"}
@@ -105,6 +107,7 @@
       daredevil, and he went on with his tiger.
   hagiography: []
   sources: ["Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 438–439"]
+  see: [mc-tiger]
   images: []
   game: {model: "тигр на железной цепи, укротитель в набедренной ткани с палкой; толпа во дворе",
          where: ["navadvipa/market"], notes: "уличная сценка, можно в мини-событие рынка"}
@@ -135,6 +138,7 @@
       duty.
   hagiography: []
   sources: ["Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443"]
+  see: [mc-hl-dawn-music-and-the-poor]
   images: []
   game: {model: "у двери дома — бедняк с глиняной миской; хозяйка выносит рис на банановом листе",
          where: ["navadvipa/lane", "mishra-house/courtyard"]}
@@ -184,6 +188,7 @@
             "Eaton, The Rise of Islam and the Bengal Frontier (1993), гл. 4",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 92",
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 169, 174–175"]
+  see: [mc-hl-verse-in-the-thatch]
   images: []
   game: {model: "стопка белых глянцевых листов ≈ 30 × 40 см; рядом — пальмовые листья ≈ 4 × 40 см и железное стило",
          where: ["navadvipa/market", "gauda/palace"]}
@@ -218,6 +223,7 @@
   hagiography: []
   sources: ["Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 410–411",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 103–104"]
+  see: [mc-hl-burned-straw-village]
   images: []
   game: {model: "ряд лёгких соломенных лавок на бамбуковых шестах у воды; вдали — большие корабли на якоре",
          where: ["travel/ganga-bank"]}
@@ -261,6 +267,7 @@
             "Tarafdar, Husain Shahi Bengal (1965), с. 148–149",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 106, 115",
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 174, 181"]
+  see: [mc-hl-sugar-in-leather, mc-sugar, mc-sugarcane-gur]
   images: []
   game: {model: "тюк ≈ 60 × 40 × 30 см: ткань, обтянутая сыромятной кожей, грубый шов; рядом — горка белого сахара-порошка",
          where: ["travel/ganga-bank", "navadvipa/market"]}
@@ -444,6 +451,7 @@
   hagiography: ["ЧЧ Мадхья 5.5–8", "ЧЧ Мадхья 5.123–133", "ЧЧ Мадхья 12.5"]
   sources: ["Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 127",
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409"]
+  see: [mc-hl-nine-storey-palace]
   images: []
   game: {model: "каменная крепость на мысу между двумя реками; ступенчатый дворец в 9 ярусов (схематично)",
          where: ["travel/cuttack"]}
@@ -492,6 +500,7 @@
   hagiography: []
   sources: ["Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 35–36",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31; перевод — primary/chandimangal/02-market.md"]
+  see: [mc-cm-durbala-shopping, mc-hat-market, mc-hl-yak-tail-for-four-panas]
   images: []
   game: {model: "рыночный ряд: циновка с хвостами яков, рогами, тигровой шкурой и когтями; корзины с овощами; горсть каури",
          where: ["navadvipa/market"]}
@@ -545,6 +554,7 @@
             "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 57",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 20–21, s.v. Bengali food",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
+  see: [mc-hl-fifty-dishes]
   images: []
   game: {model: "золотое (латунное) блюдо с горкой риса и кругом чашечек: шукто, гханта, шак, дал, бари, сладкое",
          where: ["mishra-house/kitchen"], notes: "для дома Мишры — без рыбы"}
@@ -641,6 +651,7 @@
   sources: ["Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 149–150",
             "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Hein, p. 442 (XX в.)",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 148–149; перевод — primary/chandimangal/05-voyage.md"]
+  see: [mc-hl-prasad-market, mc-mahaprasad]
   images: []
   game: {model: "ряды лотков с глиняными горшками риса и сладостей; продавец жасмина с листовыми чашечками; бусы туласи",
          where: ["puri/lion-gate"]}
@@ -738,6 +749,7 @@
   sources: ["Banerji, History of Orissa (1930), т. I, с. 334, 336",
             "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Dash, p. 220",
             "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Mukherjee, p. 317"]
+  see: [mc-hl-decree-on-the-gate]
   images: []
   game: {model: "каменная плита с орийской надписью у врат Джая-Виджая; вечерний свет лампад; храмовая певица с караталами",
          where: ["puri/jagannath-temple"]}
@@ -818,6 +830,7 @@
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 205, 208–210, 215–216, 226–227",
             "McCutchion, Late Mediaeval Temples of Bengal (1972), p. 6, 10 (Чхота-Сона-масджид при Хусейн-шахе; Кадам-расул, 1531)",
             "Habib, An Atlas of the Mughal Empire (1982), листы 11A, 11B; Notes, с. 42, 46"]
+  see: [mc-hl-gauda-palm-huts]
   images: []
   visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11A (PDF 37)", "shows": "Гаур (Jannatabad), Танда, Малда, Раджмахал на рукавах Ганги и Махананды", "use": "положение Гауды среди рек"}]
   game: {model: "земляной вал ~9 м и ров ~60 м; ворота Дакхил: проход 4,3 × 34,6 м, красный кирпич с рельефом; Фируз-минар ~25,6 м",

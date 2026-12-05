@@ -50,6 +50,7 @@
             "Pires, Suma Oriental (ed. Cortesão 1944), vol. II, p. 265, 270–273, 284–285",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 114",
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 180–181"]
+  see: [mc-malacca-shahbandar]
   images: []
   game: {model: "бенгальская морская джонка: высокий корпус, циновочные паруса, тюки ткани и кувшины с вареньем на палубе",
          where: ["travel/ganga-bank"], notes: "календарь: отплытие из Малакки — август, из Бенгалии — 1 февраля"}
@@ -150,6 +151,7 @@
       or to a guest.
   hagiography: []
   sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 92"]
+  see: [mc-scents]
   images: []
   game: {model: "небольшой кувшин из тёмно-серой лощёной глины с узким горлом", where: ["mishra-house/kitchen"]}
   todo: "Способ ароматизации; связь с поздней чёрной лощёной керамикой Бенгалии — проверить."
@@ -187,6 +189,7 @@
       long among merchants overseas.
   hagiography: []
   sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 8, 88–89"]
+  see: [mc-hl-who-kills-the-king]
   images: []
   game: {model: "стражник-хабши у ворот дворца: тёмная кожа, тюрбан, длинный халат, меч",
          where: ["gauda/ramakeli"]}
@@ -314,6 +317,7 @@
       so the visitor was paid quickly and could catch the returning monsoon.
   hagiography: []
   sources: ["Pires, Suma Oriental (ed. Cortesão 1944), vol. II, p. 244 (прим. ред.: Comentários de Afonso de Albuquerque, 1557), 265, 268, 270, 272–274"]
+  see: [mc-sea-trade-malacca]
   images: []
   game: {model: "пристань Малакки: шахбандар в тюрбане, бенгальский капитан, слон с тюками, склад", where: ["travel/ganga-bank"],
          notes: "мини-сцена «за морем»; пошлина 6 % + подарки"}

@@ -60,6 +60,8 @@
             "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Hein, p. 442",
             "Хари-бхакти-виласа 9.326–356 (санскр., ОД)",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 148–149; перевод — primary/chandimangal/05-voyage.md"]
+  see: [mc-hl-mahaprasad-before-washing, mc-jagannatha-sweets, mc-prasad-bazar, mc-shesha-prasad,
+        mc-st-smarta-prasada]
   images: [{file: "material-culture/img/puri-painting-jagannath-temple-pilgrims.jpg", license: "PD (Public Domain Mark 1.0)", author: "живописец-читракар из Пури (патачитра, «карта храма»)", url: "https://wellcomecollection.org/works/ma8nvaca", note: "ок. 1880–1910.; Wellcome Collection — 45186i (b12029981), холст, темпера, 122 × 194,5 см."}]
   game: {model: "стопка новых глиняных горшков с рисом и овощами, перевязанных; корзины", where: ["puri/temple-kitchen"]}
 
@@ -164,6 +166,7 @@
   sources: ["Hunter, Orissa I (1872), с. 138 (XIX в.)",
             "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Kulke, p. 205–207",
             "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Dash, p. 215, 217–218"]
+  see: [mc-hl-king-sweeper]
   images: []
   game: {model: "метла из пальмовых волокон с золотой рукоятью; сосуд с сандаловой водой", where: ["puri/bada-danda"]}
 
@@ -198,6 +201,7 @@
   hagiography: ["ЧЧ Мадхья 13.29–49"]
   sources: ["Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Mukherjee, p. 314–315",
             "Michell (ed.), Brick Temples of Bengal (1983), p. 138; fig. 517"]
+  see: [mc-hl-fourteen-mridangas]
   images: [{file: "material-culture/img/wellcome-chaitanya-followers-kirtan-procession-lithograph.jpg", license: "PD (Public Domain Mark 1.0)", author: "неизвестный бенгальский мастер (Калькутта, батталская литография).", url: "https://wellcomecollection.org/works/gjy4r854", note: "XIX в. (в каталоге без даты; стиль — 1870–1890-е).; Wellcome Collection, London — 26179i (Sierra b11840262; image L0079921)."},
            {file: "material-culture/img/calcutta-art-studio-chaitanya-devotees-kirtan-chromolitho.jpg", license: "PD (Public Domain Mark 1.0)", author: "Calcutta Art Studio (185 Bowbazar Street, Calcutta)", url: "https://wellcomecollection.org/works/cqkxvkhr", note: "ок. 1880-х (в каталоге без даты; студия работала с 1878).; Wellcome Collection — 26213i (b11840602; image V0045019)."}]
   visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 517 (PDF 301)", "shows": "вереница пляшущих за шестируким Господом: караталы, кхол поперёк живота, согнутые колени, поднятые руки", "use": "анимация группы киртана; ⚠ терракота XIX в."}]
@@ -229,6 +233,7 @@
       Lord polished the altar with His own cloth — so is the heart cleansed for the Lord to sit there.
   hagiography: ["ЧЧ Мадхья 12.77–108"]
   sources: ["Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Mukherjee, p. 311"]
+  see: [mc-hbv-temple-cleaning]
   images: []
   game: {model: "новые красные кувшины рядами; метёлки из прутьев/пальмовых жилок; лужи на каменном полу",
          where: ["puri/gundicha"]}

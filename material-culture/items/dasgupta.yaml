@@ -84,6 +84,7 @@
   sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 158",
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 173, 228",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 55–56; перевод — primary/chandimangal/04-city.md"]
+  see: [mc-sp-village-smith]
   images: []
   game: {model: "кузня под соломенным навесом: горн в земле, кожаные мехи, каменная или железная наковальня, молот, клещи; ряд заступов и топоров",
          where: ["navadvipa/market"]}

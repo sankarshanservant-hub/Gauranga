@@ -32,6 +32,7 @@
       the Lord's staff Nityananda broke and threw into the river: 'You have no need of it.'
   hagiography: ["ЧЧ Мадхья 5.141–151", "ЧЧ Мадхья 17.19", "ЧЧ Мадхья 20.36", "ЧЧ Мадхья 5.146", "ЧЧ Мадхья 17.24"]
   sources: []
+  see: [mc-danda-kamandalu]
   images: []
   game: {model: "санньяси: бамбуковый посох 1,6–1,8 м, кувшин-камандалу из сушёной тыквы-горлянки или кокоса (⚠ материал проверить), свёрток ткани",
          where: ["road-to-puri"], notes: "данда и камандалу подробно — mc-danda-kamandalu (dress2.yaml); меры пути — mc-length-distance; крош ≈ 3 км (так в сноске к ЧЧ Мадхья 5.146); значение для эпохи проверить"}
@@ -179,6 +180,7 @@
       no one drowned.
   hagiography: ["ЧБ Антья 1.185–194", "ЧБ Антья 3.305–314", "ЧБ Антья 3.383–385"]
   sources: []
+  see: [mc-hl-banana-trunk-crossing]
   images: []
   game: {model: "плот из 4–6 стволов банана, связанных лианами; перевёрнутый горшок-ханди как поплавок",
          where: ["ganga-ghat"], notes: "событие толпы у Кулии (Видья-вачаспати)"}
@@ -230,6 +232,7 @@
   sources: ["Wang Dayuan, «Дао-и чжи-люэ» (1349), пер. Rockhill, T'oung Pao 16 (1915), с. 444–446",
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409",
             "Habib, An Atlas of the Mughal Empire (1982), листы 11B, 12A, 12B; Notes, с. 48, 50–51"]
+  see: [mc-st-puri-guide]
   images: []
   visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11B (PDF 38)", "shows": "дорога Хугли — Дханиакхали — Мидна­пур — Нараянгарх — Дантан — Джалесар, сходящаяся с дорогой из Бурдвана; переправы через Дамодар и Рупнараян", "use": "трасса пути паломников на карте игры (данные XVII в. — реконструкция)"}, {"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 12B (PDF 40)", "shows": "дорога Баласор — Бхадрак — Катак и прямой отрезок Катак — Джаганнатх-Пури; Чилка, Конарак", "use": "южная половина пути; положение Пури, Катака, Чилки"}]
   game: {model: "карта пути: Навадвипа — Шантипур — Чхатрабхога — Праяга-гхат — Ремуна — Яджапур — Катак — Бхуванешвар — Камалапур (Атхаранала) — Пури",

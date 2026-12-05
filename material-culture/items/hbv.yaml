@@ -177,6 +177,7 @@
       defile it. The best cloth is whole, "with a good border".
   hagiography: []
   sources: ["Хари-бхакти-виласа 4.144–161 (санскр., ОД)"]
+  see: [mc-silk-for-worship]
   images: []
   game: {model: "белое дхоти ~4,5 м × 1,1 м с узкой каймой + уттария ~2,5 м; шерстяная шаль", where: ["mishra-house/thakur-ghar"],
          notes: "предмет «стираное» vs «от прачки» — флаг чистоты для пуджи"}
@@ -210,6 +211,7 @@
       by night, and directly towards an installed Deity. A sannyasi uses a round white seat "like a tortoise shell".
   hagiography: []
   sources: ["Хари-бхакти-виласа 4.162–165, 5.18–27 (санскр., ОД)"]
+  see: [mc-hbv-puja-layout, mc-puja-copperware]
   images: []
   game: {model: "коврик-кушасана ~60×60 см (плетёная трава, светло-соломенный) поверх — шерстяной плед", where: ["mishra-house/thakur-ghar"]}
 
@@ -247,6 +249,7 @@
       gopi-chandana, tulasi, a conch, a shalagrama and a chakra stone from Dvaraka.
   hagiography: ["ЧЧ Мадхья 24.328"]
   sources: ["Хари-бхакти-виласа 4.166–169, 4.222–245 (санскр., ОД)"]
+  see: [mc-hbv-tilaka-rules, mc-tilak-shikha-thread]
   images: []
   game: {model: "кусок гопи-чанданы ~5×3×2 см, бледно-жёлтый, с гладкой стёртой гранью; медная чашечка с водой для
          растирания", where: ["mishra-house/thakur-ghar"]}
@@ -288,6 +291,7 @@
       crown. Horizontal stripes (tripundra) are the Shaivas' sign; a Vaishnava does not wear them.
   hagiography: ["ЧЧ Мадхья 24.327–328", "ЧБ Ади 12.245"]
   sources: ["Хари-бхакти-виласа 4.169–221 (санскр., ОД)"]
+  see: [mc-hbv-gopichandana, mc-tilak-shikha-thread]
   images: []
   game: {model: "персонаж: на лбу U/V-образная светлая тилака высотой ~8–10 пальцев (≈ от переносицы до линии волос),
          с промежутком; ещё 11 узких знаков на теле (видны у мужчин без верхней ткани)", where: ["mishra-house/thakur-ghar"],
@@ -366,6 +370,7 @@
       carries away sins; the entrance is decked with a garland of leaves and two banana stems.
   hagiography: ["ЧБ Ади 14.41"]
   sources: ["Хари-бхакти-виласа 4.4–54 (санскр., ОД)"]
+  see: [mc-gundicha-cleaning]
   images: []
   game: {model: "метла из прожилок кокосовых листьев; глиняный горшок с навозной смесью; пять мисочек с порошками;
          бамбуковый шест с треугольным флажком; у двери — 2 банановых ствола ~1,5 м и гирлянда из листьев манго",
@@ -444,6 +449,7 @@
       nutmeg, clove and cubeb; into the foot-water, a lotus, durva grass and a tulasi leaf.
   hagiography: ["ЧБ Мадхья 9.46–48"]
   sources: ["Хари-бхакти-виласа 5.29–52 (санскр., ОД)"]
+  see: [mc-hbv-puja-seat, mc-puja-copperware]
   images: []
   game: {model: "схема-раскладка: раковина на трёхногой подставке (front-left), 4 медные чашечки Ø 6–8 см с ложечками,
          справа поднос с туласи/сандалом/цветами, калаша ~25 см слева, две лампады (гхи справа, масло слева), сзади — чаша",
@@ -676,6 +682,7 @@
       is shared as prasada — in the Bengal heat there is no more welcome treat.
   hagiography: []
   sources: ["Хари-бхакти-виласа 8.197–200 (санскр., ОД)"]
+  see: [mc-pana-water]
   images: []
   game: {model: "глиняный кувшин с панакой, медные чашечки; кокос с отрубленной верхушкой", where: ["mishra-house/thakur-ghar"],
          notes: "рецепт-реконструкция: вода + гур/сахар + сок цитрона + кардамон + щепоть камфоры"}
@@ -712,6 +719,7 @@
       dressed, fanned with a chamara, an umbrella is opened over Him and a mirror is shown — as to a great king.
   hagiography: ["ЧЧ Мадхья 4.80"]
   sources: ["Хари-бхакти-виласа 3.145–149, 8.220–234 (санскр., ОД)"]
+  see: [mc-pan]
   images: []
   game: {model: "серебряная/медная коробочка для пана, свёрнутые листья бетеля; маленькое металлическое зеркальце на ручке;
          деревянные сандалии-падуки Божества (~6–10 см)", where: ["mishra-house/thakur-ghar"]}
@@ -789,6 +797,7 @@
       and neck malas are turned.
   hagiography: ["ЧЧ Антья 3.100"]
   sources: ["Хари-бхакти-виласа 9.98–199 (санскр., ОД); 7 (изд. 1909)"]
+  see: [mc-tulasi-in-worship]
   images: []
   game: {model: "грядка-роща туласи (кусты 40–80 см) у тхакур-гхара, глиняный кувшин для полива; рядом амалаки",
          where: ["mishra-house/courtyard", "mishra-house/backyard"], notes: "утренний полив и обход — повторяемое действие"}
@@ -835,6 +844,7 @@
   sources: ["Хари-бхакти-виласа 12.30–41, 13.3–5 (изд. 1891, санскр. с бенг. пер., ОД)",
             "Smṛititattva, Calcutta 1895, vol. II, Ekādaśī-tattva — ОД",
             "«Шунья-пурана», изд. Н. Васу 1907, с. 42.1, 60, 76.5 — пятничная хавишья, рис атап, клубеньки кешур и водяной орех (обет культа Дхармы); см. mc-sp-friday-vow"]
+  see: [mc-ekadashi, mc-st-smarta-ekadashi]
   images: []
   game: {model: "глиняный горшок хавишьи на одном очаге; на экадаши — блюдо фруктов (банан, манго, амалаки) и молоко",
          where: ["mishra-house/kitchen"], notes: "календарь: дашами → экадаши (без зерна) → двадаши-парана"}
@@ -878,6 +888,7 @@
   hagiography: ["ЧЧ Ади 13.89–95"]
   sources: ["Хари-бхакти-виласа 14.100–104 с комм. «Диг-даршини» (изд. 1891, ОД)",
             "Smṛititattva, Calcutta 1895, vol. I, Tithi-tattva, c. pp. 139–140 — ОД"]
+  see: [mc-palanquin]
   images: []
   game: {model: "дола-мандапа: помост ~1,5 м, два резных столба, сиденье-качели на шёлковых полотнищах, флажки, торана из
          листьев манго", where: ["navadvipa", "puri/jagannatha-temple"], notes: "событие Пхалгуна-пурнимы"}

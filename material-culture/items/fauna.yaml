@@ -30,6 +30,7 @@
       and deer walked beside Him, embraced and wept, while peacocks danced and parrots sang after Him.
   hagiography: ["ЧЧ Мадхья 17.1", "ЧЧ Мадхья 17.25–44", "ЧЧ Мадхья 17.197–218", "ЧЧ Антья 4.203 (Джхарикханда — плохая вода)"]
   sources: []
+  see: [mc-hl-tiger-sings-krishna]
   images: []
   game: {model: "лес сал и бамбука, тропа; тигр, слоны у реки, олени-читалы, павлины",
          where: ["travel/jharikhanda"], notes: "ключевой эпизод для уровня «Джхарикханда»"}
@@ -69,6 +70,7 @@
                 "ЧЧ Мадхья 24.239"]
   sources: ["Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 111, 113",
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 438–439"]
+  see: [mc-hl-tiger-door, mc-tiger-claw, mc-tiger-tamer]
   images: []
   game: {model: "тигр 2,7–3 м, полосатая шкура; следы на илистом берегу", where: ["travel/chhatrabhoga", "travel/jharikhanda"]}
 
@@ -300,6 +302,7 @@
       snake goddess Vishahari (see mc-manasa-vishahari); the Vaishnavas sought it from the Lord Himself.
   hagiography: ["ЧБ Ади 4.66–69", "ЧБ Ади 16.183–185", "ЧБ Ади 2.65", "ЧЧ Ади 11.20", "ЧБ Антья 5.725"]
   sources: ["Dutt 1877, с. 278 (Serpent poison — змеиный яд в лекарствах)"]
+  see: [mc-house-animals, mc-snakebite-cure]
   images: []
   game: {model: "кобра 1,5 м с раскрытым капюшоном; свёрнутая кольцами змея на глиняном полу",
          where: ["mishra-house/courtyard", "navadvipa/fields"]}

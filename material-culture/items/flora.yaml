@@ -620,6 +620,7 @@
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 240, s.v. sugarcane",
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 151, 158, 174",
             "Habib, An Atlas of the Mughal Empire (1982), листы 10B, 11B; Notes, с. 41, 49"]
+  see: [mc-sugar, mc-sugar-trade]
   images: []
   game: {model: "заросль тростника 3–4 м; деревянный пресс на быке; широкий железный котёл над ямным очагом",
          where: ["navadvipa/fields"]}
@@ -767,6 +768,7 @@
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 235, s.v. sitaphal",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 19–20, s.v. Bengali food",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 105, 121–122"]
+  see: [mc-hl-no-tea-no-tobacco]
   images: []
   game: {model: "—", where: [], notes: "правило для художников: не ставить эти растения в сцены эпохи"}
   todo: "уточнить страницы Watt о Capsicum и Nicotiana (PD-подтверждение к датам Ачаи)"

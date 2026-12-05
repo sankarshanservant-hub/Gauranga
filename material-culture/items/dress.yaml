@@ -75,6 +75,7 @@
   visual_refs: [{"source": "Bhushan, The Costumes and Textiles of India (1958)", "where": "полутоновые таблицы «Bengali Lady», «Bengali Costume», «Orissan Peasant Costume», «A Brahmin lady going to the temple» (List of Illustrations, p. xi–xiv)", "shows": "бенгальская и орисская манера драпировки сари (фото и рисунки XX в.)", "use": "драпировка: складки сзади, анчал вперёд/на голову; у орисских крестьянок — сари без лифа"},
                 {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 293 (PDF 249)", "shows": "Атпур, Радха-Говинда, XVIII в.: три женщины с младенцами на руках и на бедре, одежда до щиколоток с частыми вертикальными складками, узел волос на затылке, браслеты", "use": "длина и складки сари, как носят ребёнка"},
                 {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 593 (PDF 319)", "shows": "Кална, Пратапешвара, 1849: женщина с краем сари через плечо и кувшином у бедра; другая — с краем сари на голове", "use": "край сари на голове / через плечо, кувшин на бедре; ⚠ XIX в."}]
+  see: [mc-hl-unstitched-clothes, mc-sari-names]
   images: [{file: "material-culture/img/kalighat-1890-yashoda-and-krishna-cma.jpg", license: "CC0 1.0", author: "художник Калигхата", url: "https://clevelandart.org/art/2003.159", note: "ок. 1890.; The Cleveland Museum of Art — 2003.159; 42 × 26 см."}]
   sources: ["Sen 1911, с. 388–389 (канчули, одна, нивибандха — XV–XVIII вв.)",
             "Bose 1881, с. 293 (сари 5 ярдов с цветной каймой — XIX в.)",
@@ -198,6 +199,7 @@
             "De, Early History of the Vaishnava Faith and Movement in Bengal (1961), с. 424–425 (по «Хари-бхакти-виласе»)",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 131, 155, 157",
             "Хари-бхакти-виласа 4.165–306 (санскр., ОД)"]
+  see: [mc-hbv-gopichandana, mc-hbv-tilaka-rules, mc-upanayana]
   images: [{file: "material-culture/img/belnos-1851-tilaka-signs-of-brahmins.jpg", license: "PD (Public Domain Mark 1.0)", author: "Sophie Charlotte Belnos", url: "https://wellcomecollection.org/works/f2877av8", note: "1851 (London: Day & Son).; Wellcome Collection — 580611i (b1580611x; image V0046127)."},
            {file: "material-culture/img/company-brahmin-japa-beads.jpg", license: "PD (Public Domain Mark 1.0)", author: "неизвестный индийский художник", url: "https://wellcomecollection.org/works/k2zgf6ww", note: "XIX в. (1800–1899?).; Wellcome Collection — 576052i (b15760522; image V0045540)."}]
   game: {model: "тилака — вертикальная (форма уточнить), шикха, шнур через левое плечо", where: []}

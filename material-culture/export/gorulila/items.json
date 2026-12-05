@@ -101,7 +101,9 @@
    "cc-1030",
    "cc-4074"
   ],
-  "see": [],
+  "see": [
+   "mc-gopinatha-remuna"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -233,7 +235,10 @@
    "cc-3046",
    "cc-4163"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-winter-without-wool",
+   "mc-hot-season"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -362,7 +367,10 @@
    "cc-4136",
    "cc-4141"
   ],
-  "see": [],
+  "see": [
+   "mc-chamara-chhatra",
+   "mc-hot-season"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -416,7 +424,10 @@
    "Tarafdar, Husain Shahi Bengal (1965), с. 150"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-hl-snake-proof-mat",
+   "mc-hot-season"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -484,7 +495,14 @@
    "cc-4101",
    "cc-4172"
   ],
-  "see": [],
+  "see": [
+   "mc-cold-season",
+   "mc-hand-fan",
+   "mc-monsoon",
+   "mc-sandal-paste",
+   "mc-sital-pati",
+   "mc-six-seasons"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -555,7 +573,9 @@
    "lcm-0049",
    "lcm-0061"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-no-soap"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -618,7 +638,11 @@
    "cc-4099",
    "lcm-0061"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-no-soap",
+   "mc-st-vessel-cleaning",
+   "mc-teeth-cleaning"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -680,7 +704,9 @@
    "cc-3112",
    "cc-4066"
   ],
-  "see": [],
+  "see": [
+   "mc-cleansers"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -820,7 +846,9 @@
    "cc-2101",
    "cc-4105"
   ],
-  "see": [],
+  "see": [
+   "mc-hot-season"
+  ],
   "images": [
    {
     "file": "material-culture/img/bengal-1770-radha-krishna-storm-villagers-cma.jpg",
@@ -879,7 +907,10 @@
    "Пересчёт денег — material-culture/units.yaml (кахан = 1280 каури, пана = 80, буди = 20)"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-hat-market",
+   "mc-phullara-market"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -980,7 +1011,10 @@
    "Меры — units.yaml (рати ≈ 0,12 г; ганда = 4 каури)"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-cowrie-money",
+   "mc-moneylender"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -1465,7 +1499,9 @@
    "Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 77–78; перевод — primary/chandimangal/06-rites.md"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-wedding-rite"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -1516,7 +1552,9 @@
    "Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 29–30; перевод — primary/chandimangal/06-rites.md"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-wedding-rite"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -1676,7 +1714,9 @@
    "Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 76–78; перевод — primary/chandimangal/06-rites.md"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-wedding-rite"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -1787,7 +1827,9 @@
    "lcm-0072",
    "lcm-0087"
   ],
-  "see": [],
+  "see": [
+   "mc-sari"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -1971,7 +2013,9 @@
    "cc-2019",
    "cc-2020"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-lord-takes-ill"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -2081,7 +2125,9 @@
    "Banerji, History of Orissa (1930), т. I, с. 336"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-hl-decree-on-the-gate"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -2182,7 +2228,9 @@
    "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Kulke, p. 321–326"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-hl-lord-in-hiding"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -2296,7 +2344,9 @@
    "cb-3087",
    "cc-1027"
   ],
-  "see": [],
+  "see": [
+   "mc-sp-village-smith"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -2646,7 +2696,10 @@
    "lcm-0048",
    "lcm-0051"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-unstitched-clothes",
+   "mc-sari-names"
+  ],
   "images": [
    {
     "file": "material-culture/img/kalighat-1890-yashoda-and-krishna-cma.jpg",
@@ -2900,7 +2953,11 @@
    "cc-3002",
    "lcm-0036"
   ],
-  "see": [],
+  "see": [
+   "mc-hbv-gopichandana",
+   "mc-hbv-tilaka-rules",
+   "mc-upanayana"
+  ],
   "images": [
    {
     "file": "material-culture/img/belnos-1851-tilaka-signs-of-brahmins.jpg",
@@ -3240,7 +3297,9 @@
    "cb-0093",
    "cb-0109"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-running-water-muslin"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -3406,7 +3465,9 @@
    "cc-4094",
    "cc-4095"
   ],
-  "see": [],
+  "see": [
+   "mc-hbv-worship-cloth"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -3657,7 +3718,9 @@
    "cc-4125",
    "mkc-0145"
   ],
-  "see": [],
+  "see": [
+   "mc-danda-kamandalu"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -3728,7 +3791,12 @@
    "cc-1041",
    "cc-1061"
   ],
-  "see": [],
+  "see": [
+   "mc-aruna-vastra",
+   "mc-pilgrim-on-foot",
+   "mc-sannyasa-katwa",
+   "mc-sannyasa-shaving"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -3799,7 +3867,10 @@
    "cc-1020",
    "cc-3048"
   ],
-  "see": [],
+  "see": [
+   "mc-danda-kamandalu",
+   "mc-sannyasa-katwa"
+  ],
   "images": [
    {
     "file": "material-culture/img/tayler-1842-village-bengal-barber.jpg",
@@ -3874,7 +3945,10 @@
    "cc-4026",
    "cc-4031"
   ],
-  "see": [],
+  "see": [
+   "mc-st-cloth-colours",
+   "mc-st-widow-life"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -3930,7 +4004,9 @@
    "cc-3046",
    "cc-3048"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-winter-without-wool"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -4111,7 +4187,9 @@
    "cc-0344",
    "cc-2084"
   ],
-  "see": [],
+  "see": [
+   "mc-muslims-in-the-lilas"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -4261,7 +4339,9 @@
    "cc-1020",
    "lcm-0061"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-long-hair"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -4574,7 +4654,9 @@
    "cc-4127",
    "cc-4128"
   ],
-  "see": [],
+  "see": [
+   "mc-tulasi-in-worship"
+  ],
   "images": [
    {
     "file": "material-culture/img/company-brahmin-japa-beads.jpg",
@@ -4773,7 +4855,9 @@
    "Eaton, The Rise of Islam and the Bengal Frontier (1993), гл. 4 (китайские посольства с 1415 г.)"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-hl-rose-water-embassy"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -4825,7 +4909,9 @@
    "Tarafdar, Husain Shahi Bengal (1965), с. 294–295 (китайское описание 1520 г.)"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-hl-dawn-music-and-the-poor"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -4877,7 +4963,9 @@
    "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 438–439"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-tiger"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -4928,7 +5016,9 @@
    "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-hl-dawn-music-and-the-poor"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -4986,7 +5076,9 @@
    "Bhaduri, Social Formation in Medieval Bengal (2001), p. 169, 174–175"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-hl-verse-in-the-thatch"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -5038,7 +5130,9 @@
    "Das Gupta, Bengal in the Sixteenth Century (1914), p. 103–104"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-hl-burned-straw-village"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -5094,7 +5188,11 @@
    "Bhaduri, Social Formation in Medieval Bengal (2001), p. 174, 181"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-hl-sugar-in-leather",
+   "mc-sugar",
+   "mc-sugarcane-gur"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -5315,7 +5413,9 @@
    "cc-1039",
    "cc-2032"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-nine-storey-palace"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -5366,7 +5466,11 @@
    "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 31; перевод — primary/chandimangal/02-market.md"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-cm-durbala-shopping",
+   "mc-hat-market",
+   "mc-hl-yak-tail-for-four-panas"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -5425,7 +5529,9 @@
    "cc-1018",
    "cc-2080"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-fifty-dishes"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -5537,7 +5643,10 @@
    "cc-4074",
    "cc-4105"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-prasad-market",
+   "mc-mahaprasad"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -5647,7 +5756,9 @@
   "lilas": [
    "cc-4126"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-decree-on-the-gate"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -5709,7 +5820,9 @@
    "cc-0342",
    "cc-0343"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-gauda-palm-huts"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -6458,7 +6571,9 @@
    "cc-4022",
    "lcm-0175"
   ],
-  "see": [],
+  "see": [
+   "mc-sannyasa-katwa"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -6717,7 +6832,9 @@
    "cc-2125",
    "cc-4046"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-tiger-sings-krishna"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -6783,7 +6900,11 @@
    "cc-2116",
    "cc-3109"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-tiger-door",
+   "mc-tiger-claw",
+   "mc-tiger-tamer"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -7171,7 +7292,10 @@
    "cb-3089",
    "cc-0156"
   ],
-  "see": [],
+  "see": [
+   "mc-house-animals",
+   "mc-snakebite-cure"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -8965,7 +9089,10 @@
    "cc-3094",
    "cc-4052"
   ],
-  "see": [],
+  "see": [
+   "mc-sugar",
+   "mc-sugar-trade"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -9151,7 +9278,9 @@
    "cc-1018",
    "cc-4104"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-no-tea-no-tobacco"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -9895,7 +10024,9 @@
    "cc-2089",
    "cc-4104"
   ],
-  "see": [],
+  "see": [
+   "mc-rice-dal"
+  ],
   "images": [],
   "audio": [],
   "recipe": {
@@ -10103,7 +10234,9 @@
    "cc-2089",
    "cc-4066"
   ],
-  "see": [],
+  "see": [
+   "mc-gopinatha-remuna"
+  ],
   "images": [],
   "audio": [],
   "recipe": {
@@ -10165,7 +10298,9 @@
    "cc-2089",
    "cc-4065"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-panihati-chida"
+  ],
   "images": [],
   "audio": [],
   "recipe": {
@@ -10227,7 +10362,9 @@
    "cc-1027",
    "cc-2060"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-rice-not-bread"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -10361,7 +10498,10 @@
    "cc-4103",
    "cc-4104"
   ],
-  "see": [],
+  "see": [
+   "mc-sugar-trade",
+   "mc-sugarcane-gur"
+  ],
   "images": [],
   "audio": [],
   "recipe": {
@@ -10675,7 +10815,9 @@
    "cc-2089",
    "cc-4103"
   ],
-  "see": [],
+  "see": [
+   "mc-mahaprasad"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -10742,7 +10884,9 @@
    "cc-4103",
    "cc-4157"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-chhana-at-shantipur"
+  ],
   "images": [],
   "audio": [],
   "recipe": {
@@ -11142,7 +11286,9 @@
    "cc-4103",
    "cc-4121"
   ],
-  "see": [],
+  "see": [
+   "mc-hbv-panaka"
+  ],
   "images": [],
   "audio": [],
   "recipe": {
@@ -11280,7 +11426,15 @@
    "cc-4099",
    "cc-4121"
   ],
-  "see": [],
+  "see": [
+   "mc-dhenki",
+   "mc-rice-dal",
+   "mc-rice-year",
+   "mc-sp-fragrant-rice",
+   "mc-sp-muktahar",
+   "mc-sp-rice-by-land",
+   "mc-sp-rice-names"
+  ],
   "images": [],
   "audio": [],
   "recipe": {
@@ -11552,7 +11706,10 @@
    "cc-4117",
    "cc-4121"
   ],
-  "see": [],
+  "see": [
+   "mc-mahaprasad",
+   "mc-st-smarta-prasada"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -12694,7 +12851,9 @@
    "Хари-бхакти-виласа 4.144–161 (санскр., ОД)"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-silk-for-worship"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -12745,7 +12904,10 @@
    "Хари-бхакти-виласа 4.162–165, 5.18–27 (санскр., ОД)"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-hbv-puja-layout",
+   "mc-puja-copperware"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -12799,7 +12961,10 @@
   "lilas": [
    "cc-3112"
   ],
-  "see": [],
+  "see": [
+   "mc-hbv-tilaka-rules",
+   "mc-tilak-shikha-thread"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -12855,7 +13020,10 @@
    "cb-0093",
    "cc-3112"
   ],
-  "see": [],
+  "see": [
+   "mc-hbv-gopichandana",
+   "mc-tilak-shikha-thread"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -12964,7 +13132,9 @@
   "lilas": [
    "cb-0099"
   ],
-  "see": [],
+  "see": [
+   "mc-gundicha-cleaning"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -13070,7 +13240,10 @@
   "lilas": [
    "cb-1062"
   ],
-  "see": [],
+  "see": [
+   "mc-hbv-puja-seat",
+   "mc-puja-copperware"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -13406,7 +13579,9 @@
    "Хари-бхакти-виласа 8.197–200 (санскр., ОД)"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-pana-water"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -13461,7 +13636,9 @@
   "lilas": [
    "cc-1027"
   ],
-  "see": [],
+  "see": [
+   "mc-pan"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -13569,7 +13746,9 @@
   "lilas": [
    "cc-4031"
   ],
-  "see": [],
+  "see": [
+   "mc-tulasi-in-worship"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -13628,7 +13807,10 @@
   "lilas": [
    "cc-0220"
   ],
-  "see": [],
+  "see": [
+   "mc-ekadashi",
+   "mc-st-smarta-ekadashi"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -13684,7 +13866,9 @@
   "lilas": [
    "cc-0193"
   ],
-  "see": [],
+  "see": [
+   "mc-palanquin"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -13909,7 +14093,10 @@
    "cb-0074",
    "cc-4121"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-three-fruits",
+   "mc-vaidya-physician"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -14247,7 +14434,9 @@
    "cc-0231",
    "cc-3093"
   ],
-  "see": [],
+  "see": [
+   "mc-snakes"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -18201,7 +18390,9 @@
    "cb-0039",
    "lcm-0041"
   ],
-  "see": [],
+  "see": [
+   "mc-hut-temples"
+  ],
   "images": [
    {
     "file": "material-culture/img/hodges-1786-farmyard-bengal-huts.jpg",
@@ -18383,7 +18574,9 @@
    "cc-0190",
    "cc-1018"
   ],
-  "see": [],
+  "see": [
+   "mc-tulasi-in-worship"
+  ],
   "images": [
    {
     "file": "material-culture/img/tulasi-mancha-gour-nitai-temple-tejpal-bankura.jpg",
@@ -19041,7 +19234,9 @@
    "mkc-0025",
    "mkc-0026"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-new-pot-every-time"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -19235,7 +19430,9 @@
    "cb-1005",
    "cc-4032"
   ],
-  "see": [],
+  "see": [
+   "mc-nata-mandapa"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -19432,7 +19629,9 @@
    "cb-1052",
    "cc-0273"
   ],
-  "see": [],
+  "see": [
+   "mc-snakes"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -20394,7 +20593,11 @@
    "cc-1017",
    "cc-1018"
   ],
-  "see": [],
+  "see": [
+   "mc-mudga-supa",
+   "mc-rice-varieties",
+   "mc-rice-year"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -20796,7 +20999,11 @@
    "cb-1048",
    "lcm-0086"
   ],
-  "see": [],
+  "see": [
+   "mc-betel-seller",
+   "mc-hbv-after-meal",
+   "mc-st-eight-parts-day"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -20850,7 +21057,10 @@
    "«Шунья-пурана», изд. Н. Васу 1907, с. 77–79 («Дхенки-мангала»: дхенки — колесница Нарады, рушат ногой ритуальный рис муктахар); перевод — primary/shunya-purana/02-dharma-rites.md; см. mc-sp-dhenki-mangala"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-rice-varieties",
+   "mc-sp-dhenki-mangala"
+  ],
   "images": [
    {
     "file": "material-culture/img/dhenki-rice-husker-assam-photo.jpg",
@@ -21372,7 +21582,9 @@
    "cc-3063",
    "cc-4068"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-sixty-dandas"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -21606,7 +21818,9 @@
    "cc-4073",
    "cc-4128"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-measured-by-a-shout"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -21914,7 +22128,9 @@
    "cc-3063",
    "cc-4151"
   ],
-  "see": [],
+  "see": [
+   "mc-st-torches-ancestors"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -22312,7 +22528,10 @@
   "lilas": [
    "cb-1059"
   ],
-  "see": [],
+  "see": [
+   "mc-rice-dal",
+   "mc-rice-varieties"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -22641,7 +22860,9 @@
    "cc-0155",
    "cc-0280"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-lord-as-lakshmi"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -22710,7 +22931,9 @@
    "cc-4121",
    "cc-4140"
   ],
-  "see": [],
+  "see": [
+   "mc-scented-clay-vessels"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -22777,7 +23000,9 @@
    "cc-4157",
    "lcm-0149"
   ],
-  "see": [],
+  "see": [
+   "mc-st-cloth-colours"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -22976,7 +23201,9 @@
    "cc-4110",
    "cc-4111"
   ],
-  "see": [],
+  "see": [
+   "mc-bhavani-puja-items"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -23224,7 +23451,9 @@
    "cc-4009",
    "cc-4104"
   ],
-  "see": [],
+  "see": [
+   "mc-srirangam-chaturmasya"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -23278,7 +23507,9 @@
    "«Шунья-пурана», изд. Н. Васу 1907, с. 59, 61, 133 — постройка святыни Дхармы (столбы, бамбуковые/арековые планки, соломенная кровля, калас и флаг); перевод — primary/shunya-purana/02-dharma-rites.md; см. mc-sp-shrine-building"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-chala-hut"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -23637,7 +23868,9 @@
   "lilas": [
    "cc-4101"
   ],
-  "see": [],
+  "see": [
+   "mc-chandi-mandapa"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -24596,7 +24829,9 @@
    "Bhaduri, Social Formation in Medieval Bengal (2001), p. 180–181"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-malacca-shahbandar"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -24759,7 +24994,9 @@
    "Pires, Suma Oriental (ed. Cortesão 1944), p. 92"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-scents"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -24809,7 +25046,9 @@
    "Pires, Suma Oriental (ed. Cortesão 1944), p. 8, 88–89"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-hl-who-kills-the-king"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -24963,7 +25202,9 @@
    "Pires, Suma Oriental (ed. Cortesão 1944), vol. II, p. 244 (прим. ред.: Comentários de Afonso de Albuquerque, 1557), 265, 268, 270, 272–274"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-sea-trade-malacca"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -25132,7 +25373,13 @@
    "cc-1053",
    "cc-2022"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-mahaprasad-before-washing",
+   "mc-jagannatha-sweets",
+   "mc-prasad-bazar",
+   "mc-shesha-prasad",
+   "mc-st-smarta-prasada"
+  ],
   "images": [
    {
     "file": "material-culture/img/puri-painting-jagannath-temple-pilgrims.jpg",
@@ -25274,7 +25521,9 @@
   "lilas": [
    "cc-2044"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-king-sweeper"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -25329,7 +25578,9 @@
   "lilas": [
    "cc-2046"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-fourteen-mridangas"
+  ],
   "images": [
    {
     "file": "material-culture/img/wellcome-chaitanya-followers-kirtan-procession-lithograph.jpg",
@@ -25405,7 +25656,9 @@
   "lilas": [
    "cc-2036"
   ],
-  "see": [],
+  "see": [
+   "mc-hbv-temple-cleaning"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -25670,7 +25923,9 @@
    "cc-1101",
    "cc-1102"
   ],
-  "see": [],
+  "see": [
+   "mc-chaturmasya"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -26220,7 +26475,9 @@
    "cc-3005",
    "cc-3006"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-lord-in-hiding"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -26276,7 +26533,9 @@
    "cc-0193",
    "cc-0194"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-born-in-eclipse"
+  ],
   "images": [
    {
     "file": "material-culture/img/belnos-1851-brahmin-bathing-ganges.jpg",
@@ -26794,7 +27053,9 @@
   "lilas": [
    "cc-0197"
   ],
-  "see": [],
+  "see": [
+   "mc-tiger"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -26920,7 +27181,9 @@
    "lcm-0036",
    "mkc-0005"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-bitter-name"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -27269,7 +27532,9 @@
   "lilas": [
    "cb-0035"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-baby-chooses-book"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -27440,7 +27705,9 @@
    "cb-0048",
    "cc-0216"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-baby-chooses-book"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -27494,7 +27761,9 @@
    "cb-0055",
    "cb-0056"
   ],
-  "see": [],
+  "see": [
+   "mc-tilak-shikha-thread"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -27550,7 +27819,9 @@
   "lilas": [
    "cb-0108"
   ],
-  "see": [],
+  "see": [
+   "mc-wedding-rite"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -27712,7 +27983,11 @@
   "lilas": [
    "cb-0109"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-wedding-fireworks",
+   "mc-palanquin",
+   "mc-wedding-rite"
+  ],
   "images": [
    {
     "file": "material-culture/img/palki-old-palanquin-bankura-photo.jpg",
@@ -27782,7 +28057,15 @@
    "lcm-0073",
    "lcm-0088"
   ],
-  "see": [],
+  "see": [
+   "mc-adhivasa",
+   "mc-cm-hunters-wedding",
+   "mc-cm-stri-achar",
+   "mc-cm-wedding-gifts",
+   "mc-hl-wedding-fireworks",
+   "mc-st-wedding-months",
+   "mc-wedding-procession"
+  ],
   "images": [
    {
     "file": "material-culture/img/shankha-pola-bengali-bride-hands-photo.jpg",
@@ -27840,7 +28123,9 @@
    "«Шунья-пурана», изд. Н. Васу, Калькутта 1907 (archive.org in.ernet.dli.2015.351781), с. 113–115; словарь, с. 145–163; перевод — primary/shunya-purana/01-rice.md"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-rice-varieties"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -27892,7 +28177,9 @@
    "«Шунья-пурана», изд. Н. Васу 1907, с. 77–79, 113–114; перевод — primary/shunya-purana/01-rice.md, 02-dharma-rites.md §10"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-rice-varieties"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -27943,7 +28230,9 @@
    "«Шунья-пурана», изд. Н. Васу 1907, с. 113–114; перевод — primary/shunya-purana/01-rice.md"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-rice-varieties"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -27994,7 +28283,9 @@
    "«Шунья-пурана», изд. Н. Васу 1907, с. 110–115; перевод — primary/shunya-purana/01-rice.md"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-rice-varieties"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -28148,7 +28439,9 @@
    "«Шунья-пурана», изд. Н. Васу 1907, с. 80–81, 110–111; словарь (*каста*, *кхонта*, *паниал*, *тата*); перевод — primary/shunya-purana/01-rice.md, 02-dharma-rites.md §11"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-blacksmith"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -28251,7 +28544,9 @@
    "«Шунья-пурана», изд. Н. Васу 1907, с. 77–79; перевод — primary/shunya-purana/02-dharma-rites.md"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-dhenki"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -28353,7 +28648,9 @@
    "«Шунья-пурана», изд. Н. Васу 1907, с. 38–40, 94, 123; перевод — primary/shunya-purana/02-dharma-rites.md §2, §13"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-hat-market"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -28919,7 +29216,8 @@
   "see": [
    "mc-shraddha-gaya",
    "mc-banana-leaf-plate",
-   "mc-haridasa-samadhi"
+   "mc-haridasa-samadhi",
+   "mc-st-shraddha-meat"
   ],
   "images": [],
   "audio": [],
@@ -29509,7 +29807,10 @@
    "cb-0060",
    "cb-2066"
   ],
-  "see": [],
+  "see": [
+   "mc-st-cloth-colours",
+   "mc-widow-dress"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -29616,7 +29917,11 @@
   "lilas": [
    "cb-0109"
   ],
-  "see": [],
+  "see": [
+   "mc-colours",
+   "mc-st-widow-life",
+   "mc-widow-dress"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -29722,7 +30027,9 @@
    "Śuddhitattvam, Калькутта 1908, с. 271–274 — ОД"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-cleansers"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -29880,7 +30187,10 @@
   "lilas": [
    "cc-0220"
   ],
-  "see": [],
+  "see": [
+   "mc-ekadashi",
+   "mc-hbv-fast-foods"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -29935,7 +30245,10 @@
   "lilas": [
    "cb-0047"
   ],
-  "see": [],
+  "see": [
+   "mc-mahaprasad",
+   "mc-shesha-prasad"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -29989,7 +30302,9 @@
   "lilas": [
    "cb-0109"
   ],
-  "see": [],
+  "see": [
+   "mc-wedding-rite"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -30099,7 +30414,9 @@
    "cb-0032",
    "cb-0078"
   ],
-  "see": [],
+  "see": [
+   "mc-pan"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -30262,7 +30579,9 @@
    "cc-0302",
    "cc-4008"
   ],
-  "see": [],
+  "see": [
+   "mc-kayastha-scribe"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -30363,7 +30682,9 @@
    "Smṛititattva, Calcutta 1895, vol. I, Tithi-tattva, c. pp. 185–186 — ОД"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-torches"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -30680,7 +31001,13 @@
    "cb-0060",
    "cb-0119"
   ],
-  "see": [],
+  "see": [
+   "mc-shraddha-gaya",
+   "mc-st-shraddha-meat",
+   "mc-st-shraddha-menu",
+   "mc-st-shraddha-serving",
+   "mc-st-shraddha-vessels"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -30731,7 +31058,13 @@
    "Smṛititattva, Calcutta 1895, vol. I, Śrāddha-tattva, c. pp. 211–218 — ОД"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-shraddha-gaya",
+   "mc-st-shraddha-eve",
+   "mc-st-shraddha-meat",
+   "mc-st-shraddha-menu",
+   "mc-st-shraddha-serving"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -30785,7 +31118,13 @@
   "lilas": [
    "cc-4034"
   ],
-  "see": [],
+  "see": [
+   "mc-shraddha-gaya",
+   "mc-st-shraddha-eve",
+   "mc-st-shraddha-meat",
+   "mc-st-shraddha-serving",
+   "mc-st-shraddha-vessels"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -30845,7 +31184,14 @@
    "cc-4034",
    "cc-4109"
   ],
-  "see": [],
+  "see": [
+   "mc-shraddha-gaya",
+   "mc-shraddha-patra",
+   "mc-st-shraddha-eve",
+   "mc-st-shraddha-menu",
+   "mc-st-shraddha-serving",
+   "mc-st-shraddha-vessels"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -30900,7 +31246,13 @@
   "lilas": [
    "cc-4034"
   ],
-  "see": [],
+  "see": [
+   "mc-shraddha-gaya",
+   "mc-st-shraddha-eve",
+   "mc-st-shraddha-meat",
+   "mc-st-shraddha-menu",
+   "mc-st-shraddha-vessels"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -31052,7 +31404,9 @@
    "Raghunandana, Vyavahāra Tatwa, Calcutta, Education Press, 1828 (archive.org in.ernet.dli.2015.311993) — ОД"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-st-ordeals"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -31278,7 +31632,10 @@
   "lilas": [
    "cc-1038"
   ],
-  "see": [],
+  "see": [
+   "mc-st-court",
+   "mc-st-ordeal-objects"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -31329,7 +31686,9 @@
    "Smṛititattva, Calcutta 1895, vol. II, Divya-tattva, c. pp. 582–609 — ОД"
   ],
   "lilas": [],
-  "see": [],
+  "see": [
+   "mc-st-ordeals"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -31391,7 +31750,9 @@
    "cc-1036",
    "cc-2102"
   ],
-  "see": [],
+  "see": [
+   "mc-road-to-puri"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -31731,7 +32092,9 @@
    "cc-4092",
    "cc-4095"
   ],
-  "see": [],
+  "see": [
+   "mc-cowrie-money"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -31790,7 +32153,9 @@
    "cb-3083",
    "cc-4064"
   ],
-  "see": [],
+  "see": [
+   "mc-merchants-saptagram"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -32019,7 +32384,9 @@
    "cc-0273",
    "cc-0274"
   ],
-  "see": [],
+  "see": [
+   "mc-kazi-nagar-kirtan"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -32213,7 +32580,9 @@
    "cc-4094",
    "cc-4095"
   ],
-  "see": [],
+  "see": [
+   "mc-peasant-revenue"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -32281,7 +32650,10 @@
    "cc-4067",
    "cc-4071"
   ],
-  "see": [],
+  "see": [
+   "mc-cowrie-money",
+   "mc-prices"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -32436,7 +32808,11 @@
    "cc-4092",
    "cc-4105"
   ],
-  "see": [],
+  "see": [
+   "mc-cowrie-money",
+   "mc-hat-market",
+   "mc-silver-taka"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -32574,7 +32950,10 @@
    "cc-3023",
    "cc-3125"
   ],
-  "see": [],
+  "see": [
+   "mc-cm-gold-to-moneychanger",
+   "mc-cowrie-money"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -32641,7 +33020,13 @@
    "cc-4065",
    "cc-4111"
   ],
-  "see": [],
+  "see": [
+   "mc-cm-durbala-shopping",
+   "mc-cowrie-money",
+   "mc-phullara-market",
+   "mc-prices",
+   "mc-sp-dharma-fair"
+  ],
   "images": [
    {
     "file": "material-culture/img/solvyns-1799-market-scene-calcutta.jpg",
@@ -32789,7 +33174,9 @@
    "cc-4071",
    "cc-4127"
   ],
-  "see": [],
+  "see": [
+   "mc-st-scribe"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -32855,7 +33242,9 @@
    "cc-3022",
    "lcm-0002"
   ],
-  "see": [],
+  "see": [
+   "mc-vaidya-pharmacy"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -33249,7 +33638,9 @@
    "cc-0237",
    "cc-0238"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-victory-scroll"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -33455,7 +33846,9 @@
    "cc-4008",
    "cc-4009"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-verse-in-the-thatch"
+  ],
   "images": [
    {
     "file": "material-culture/img/odisha-1700s-palm-leaf-chandrabhanu-incised-cma.jpg",
@@ -33594,7 +33987,9 @@
    "cb-3083",
    "cc-4064"
   ],
-  "see": [],
+  "see": [
+   "mc-ports-chittagong-satgaon"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -33661,7 +34056,9 @@
    "cc-4032",
    "cc-4064"
   ],
-  "see": [],
+  "see": [
+   "mc-revenue-collector"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -33968,7 +34365,9 @@
    "cb-0089",
    "cb-0093"
   ],
-  "see": [],
+  "see": [
+   "mc-pan"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -34310,7 +34709,14 @@
   "lilas": [
    "cb-0089"
   ],
-  "see": [],
+  "see": [
+   "mc-cm-gold-to-moneychanger",
+   "mc-hat-market",
+   "mc-mint-treasury",
+   "mc-moneylender",
+   "mc-prices",
+   "mc-silver-taka"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -34388,7 +34794,9 @@
    "cc-2116",
    "cc-3045"
   ],
-  "see": [],
+  "see": [
+   "mc-danda-kamandalu"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -34620,7 +35028,9 @@
    "cb-3049",
    "cb-3050"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-banana-trunk-crossing"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -34696,7 +35106,9 @@
    "cc-2107",
    "cc-4002"
   ],
-  "see": [],
+  "see": [
+   "mc-st-puri-guide"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -34861,7 +35273,10 @@
    "cc-2102",
    "cc-4111"
   ],
-  "see": [],
+  "see": [
+   "mc-hbv-dola-swing",
+   "mc-wedding-procession"
+  ],
   "images": [
    {
     "file": "material-culture/img/gujarat-16c-wood-frieze-palanquin-bullock-cart-cma.jpg",
@@ -34958,7 +35373,9 @@
    "cc-4008",
    "cc-4172"
   ],
-  "see": [],
+  "see": [
+   "mc-hot-season"
+  ],
   "images": [],
   "audio": [
    {
@@ -35616,7 +36033,9 @@
    "cb-3104",
    "cb-3110"
   ],
-  "see": [],
+  "see": [
+   "mc-hand-fan"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -35679,7 +36098,10 @@
    "cc-1018",
    "cc-1027"
   ],
-  "see": [],
+  "see": [
+   "mc-hbv-puja-layout",
+   "mc-hbv-puja-seat"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -35746,7 +36168,9 @@
    "cc-1028",
    "cc-1031"
   ],
-  "see": [],
+  "see": [
+   "mc-hot-season"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -35809,7 +36233,11 @@
    "cc-0038",
    "cc-1018"
   ],
-  "see": [],
+  "see": [
+   "mc-hbv-tulasi-grove",
+   "mc-tulasi-mala",
+   "mc-tulasi-mancha"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -36021,7 +36449,11 @@
    "cc-1033",
    "cc-2094"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-deity-who-stole-khir",
+   "mc-kitchen-purity",
+   "mc-payasa"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -36151,7 +36583,9 @@
    "cb-3066",
    "cb-3087"
   ],
-  "see": [],
+  "see": [
+   "mc-bhavani-puja-items"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -36276,7 +36710,8 @@
   ],
   "see": [
    "mc-cow-and-purity",
-   "mc-house-kirtan"
+   "mc-house-kirtan",
+   "mc-chandi-worship"
   ],
   "images": [],
   "audio": [],
@@ -36344,7 +36779,9 @@
    "cc-0274",
    "cc-0275"
   ],
-  "see": [],
+  "see": [
+   "mc-kazi"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -36415,7 +36852,9 @@
    "cc-3006",
    "cc-4064"
   ],
-  "see": [],
+  "see": [
+   "mc-muslim-dress"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -36549,7 +36988,9 @@
    "cb-2005",
    "cc-0254"
   ],
-  "see": [],
+  "see": [
+   "mc-bhavani-puja-items"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -36689,7 +37130,10 @@
    "cc-3112",
    "lcm-0063"
   ],
-  "see": [],
+  "see": [
+   "mc-hbv-fast-foods",
+   "mc-st-smarta-ekadashi"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -37008,7 +37452,11 @@
    "cc-0285",
    "lcm-0180"
   ],
-  "see": [],
+  "see": [
+   "mc-danda-kamandalu",
+   "mc-sannyasa-shaving",
+   "mc-sannyasi-etiquette"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -37071,7 +37519,9 @@
    "cb-0060",
    "cc-4003"
   ],
-  "see": [],
+  "see": [
+   "mc-hl-dying-by-the-ganga"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -37136,7 +37586,14 @@
    "lcm-0090",
    "lcm-0202"
   ],
-  "see": [],
+  "see": [
+   "mc-shraddha-patra",
+   "mc-st-shraddha-eve",
+   "mc-st-shraddha-meat",
+   "mc-st-shraddha-menu",
+   "mc-st-shraddha-serving",
+   "mc-st-shraddha-vessels"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,
@@ -37189,7 +37646,9 @@
    "cc-4110",
    "cc-4111"
   ],
-  "see": [],
+  "see": [
+   "mc-shraddha-patra"
+  ],
   "images": [],
   "audio": [],
   "recipe": null,

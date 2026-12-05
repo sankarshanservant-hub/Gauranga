@@ -37,6 +37,7 @@
       and things': "Durga's fare", "the prince's fare", "ant", "aubergine seed", "date cluster", "Mahipal".
   hagiography: []
   sources: ["«Шунья-пурана», изд. Н. Васу, Калькутта 1907 (archive.org in.ernet.dli.2015.351781), с. 113–115; словарь, с. 145–163; перевод — primary/shunya-purana/01-rice.md"]
+  see: [mc-rice-varieties]
   images: []
   game: {model: "кодекс-список: мешочки риса разных цветов (белый, красный, чёрный) с подписями; мини-игра «узнай сорт по описанию»",
          where: ["mishra-house/kitchen", "navadvipa/market"], notes: "см. mc-rice-varieties, mc-rice-year, mc-sp-muktahar, mc-sp-fragrant-rice"}
@@ -67,6 +68,7 @@
       one with double yield and a "root" (mula) one. For Bengalis clean white rice for an offering is like a jewel.
   hagiography: []
   sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 77–79, 113–114; перевод — primary/shunya-purana/01-rice.md, 02-dharma-rites.md §10"]
+  see: [mc-rice-varieties]
   images: []
   game: {model: "горсть белого риса как жемчуг на банановом листе", where: ["mishra-house/kitchen"], notes: "см. mc-dhenki, mc-sp-dhenki-mangala"}
 
@@ -100,6 +102,7 @@
       fills the house with its fragrance.
   hagiography: []
   sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 113–114; перевод — primary/shunya-purana/01-rice.md"]
+  see: [mc-rice-varieties]
   images: []
   game: {model: "глиняный горшок с ароматным рисом; пар", where: ["mishra-house/kitchen"], notes: "см. mc-rice-varieties, mc-sp-rice-names"}
 
@@ -131,6 +134,7 @@
       Karttik, and the main crop is reaped in Agrahayan. So there are several harvests a year.
   hagiography: []
   sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 110–115; перевод — primary/shunya-purana/01-rice.md"]
+  see: [mc-rice-varieties]
   images: []
   game: {model: "поля разной высоты: сухое, мокрое, затопленное; рис разной высоты", where: ["navadvipa/fields"], notes: "см. mc-rice-year"}
 
@@ -231,6 +235,7 @@
       iron fittings for the ascetics' staves.
   hagiography: []
   sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 80–81, 110–111; словарь (*каста*, *кхонта*, *паниал*, *тата*); перевод — primary/shunya-purana/01-rice.md, 02-dharma-rites.md §11"]
+  see: [mc-blacksmith]
   images: []
   game: {model: "кузница под навесом: горн в земле, кожаные мехи, наковальня на коле, серп-каста (лезвие ок. 25–30 см, полукругом)",
          where: ["navadvipa/lane"], notes: "серп с мелкими зубцами — по этнографии XIX в."}
@@ -297,6 +302,7 @@
       anointing and adorning the dhenki before the first pounding of the new rice.
   hagiography: []
   sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 77–79; перевод — primary/shunya-purana/02-dharma-rites.md"]
+  see: [mc-dhenki]
   images: []
   game: {model: "дхенки с гирляндой и пятнами киновари на голове балки", where: ["mishra-house/backyard"], notes: "см. mc-dhenki, mc-sp-muktahar"}
   todo: "«украшают дхенки перед первым рушением» — обобщение по позднейшей традиции; уточнить по этнографии XIX в."
@@ -361,6 +367,7 @@
       one door, "silver" and "copper" at others. Women keeping a vow stand at the doors with flowers and water.
   hagiography: []
   sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 38–40, 94, 123; перевод — primary/shunya-purana/02-dharma-rites.md §2, §13"]
+  see: [mc-hat-market]
   images: []
   game: {model: "ряд прилавков-досок на кольях у храмовых ворот; привратник с горстью каури", where: ["navadvipa/market"], notes: "см. mc-hat-market, mc-cowrie-money"}
 

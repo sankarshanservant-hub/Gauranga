@@ -200,6 +200,7 @@
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 114–115, 145",
             "Bhushan, The Costumes and Textiles of India (1958), p. 64–69, 83–84 (по Taylor 1840)",
             "Habib, An Atlas of the Mughal Empire (1982), листы 11B, 12B; Notes, с. 49, 52"]
+  see: [mc-hl-running-water-muslin]
   images: []
   visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11B (PDF 38)", "shows": "значки «muslin» у Малды, Гаура, Барбакабада, Надии, Сатгаона, Сонаргаона–Дакки", "use": "слой «муслин» на карте округов"}]
   game: {model: "полупрозрачное белое полотно, сквозь которое видна ладонь; в лавке — свёрнутые отрезы 20 локтей",
@@ -296,6 +297,7 @@
       Mahaprabhu carrying it on his head as a sign of grace.
   hagiography: ["ЧБ Ади 4.133", "ЧЧ Антья 9.107", "ЧЧ Антья 9.132–134", "ЧБ Мадхья 9.66", "ЧБ Антья 10.96"]
   sources: ["N. G. Mukerji, Monograph on the Silk Fabrics of Bengal, 1903, §2; отчёт по Раджшахи (гарад-дхоти для молитвы)"]
+  see: [mc-hbv-worship-cloth]
   images: []
   game: {model: "белое шёлковое дхоти-гарад с узкой красной каймой; сложенная шёлковая накидка на голове Гопинатхи",
          where: ["puri/temple", "mishra-house/thakur-ghar"]}
@@ -449,6 +451,7 @@
                 "ЧБ Антья 6.19", "Мурари 3, сарга 4, ст. 14", "Карнапура, сарга 14, ст. 88"]
   sources: ["Mukharji 1888, с. 13 (геру — красная охра)",
             "Хари-бхакти-виласа 4.145–157, 6.250–260 (санскр., ОД)"]
+  see: [mc-danda-kamandalu]
   images: []
   game: {model: "ткань цвета зари/охры (≈ #C8582B…#E07B39), не ярко-оранжевая; та же ткань у Кешавы Бхарати",
          where: ["katwa", "puri/gambhira"]}
@@ -498,6 +501,7 @@
                 "ЧБ Мадхья 5.62–73", "ЧБ Мадхья 3.144", "ЧБ Антья 6.20", "ЧБ Антья 2.203–207"]
   sources: ["Michell (ed.), Brick Temples of Bengal (1983), p. 138; fig. 391"]
   aliases: [mc-danda]
+  see: [mc-aruna-vastra, mc-pilgrim-on-foot, mc-sannyasa-katwa, mc-sannyasa-shaving]
   images: []
   visual_refs:
   - source: Michell (ed.), Brick Temples of Bengal (1983)
@@ -544,6 +548,7 @@
       pared nails and took part in rites — neither a wedding nor a sannyasa could do without him.
   hagiography: ["ЧБ Мадхья 28.139–153", "ЧЧ Мадхья 3.152", "ЧЧ Мадхья 20.68–70", "ЧБ Ади 6.3"]
   sources: ["Sen 1911, с. 389", "Taylor 1840, с. 260 (цирюльник в свадебной смете бедняка)", "Bose 1881, с. 169 (лишить цирюльника — кастовое наказание)"]
+  see: [mc-danda-kamandalu, mc-sannyasa-katwa]
   images: [{file: "material-culture/img/tayler-1842-village-bengal-barber.jpg", license: "PD (Public Domain Mark 1.0)", author: "William Tayler, лит. O. Bouvier (1842); Wellcome Collection 37172i", url: "https://wellcomecollection.org/works/xdevqe2e"}]
   game: {model: "цирюльник с открытой бритвой, медной чашечкой воды и ящичком; сидит на корточках перед сидящим", where: ["katwa"]}
 
@@ -601,6 +606,7 @@
             "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 3–4",
             "Хари-бхакти-виласа 12.30–31 (изд. 1891, ОД)",
             "Śuddhitattvam, Calcutta 1908 (пер. Х. Шастри), с. 8–10, 311–312 — ОД"]
+  see: [mc-st-cloth-colours, mc-st-widow-life]
   images: []
   game: {model: "Шачи после смерти мужа: белое сари без каймы, голова покрыта краем, без шакхи и синдура; тонкие бусы",
          where: ["mishra-house/courtyard"]}
@@ -633,6 +639,7 @@
       blanket worth three coins (mudra) does not befit one who lives on alms.
   hagiography: ["ЧЧ Мадхья 20.36", "ЧЧ Мадхья 20.42–44", "ЧЧ Мадхья 20.82–92"]
   sources: []
+  see: [mc-hl-winter-without-wool]
   images: []
   game: {model: "плотный серо-бурый шерстяной плед с полосой, ≈1,5×2 м; рядом — выцветшая протёртая хлопковая накидка",
          where: ["kashi/ganga-ghat"]}
@@ -773,6 +780,7 @@
             "Bhushan, The Costumes and Textiles of India (1958), p. 28, 30",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 53–54; перевод — primary/chandimangal/04-city.md",
             "«Шунья-пурана», изд. Н. Васу 1907, с. 141 («Гнев Ниранджана», ⚠ поздн., XVIII в.?): чёрная шапка-тупи, лук-каман, конь, шаровары-иджар; перевод — primary/shunya-purana/03-rushma.md; см. mc-sp-niranjan-wrath"]
+  see: [mc-muslims-in-the-lilas]
   images: []
   game: {model: "кази: белая длинная рубаха-джама до щиколоток, шёлковый кушак, кинжал, белая шапочка/малая чалма, кожаные туфли; слуга с павлиньим опахалом",
          where: ["navadvipa/kazi-house", "gauda/court"]}
@@ -868,6 +876,7 @@
                 "ЧБ Мадхья 9.122", "ЧЧ Мадхья 3.152", "Лочан, Ади-кханда, ч. 7, ст. 531"]
   sources: ["Sen 1911, с. 389",
             "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 10–12"]
+  see: [mc-hl-long-hair]
   images: []
   game: {model: "Нимай-пандит: волосы до плеч, вьющиеся, собраны в узел на макушке; после санньясы — бритая голова",
          where: []}
@@ -1090,6 +1099,7 @@
   sources: ["Ward 1863, с. ~163, 356–357",
             "De, Early History of the Vaishnava Faith and Movement in Bengal (1961), с. 425 (по «Хари-бхакти-виласе»)",
             "Хари-бхакти-виласа 4.307–338, 9.199 (санскр., ОД)"]
+  see: [mc-tulasi-in-worship]
   images: [{file: "material-culture/img/company-brahmin-japa-beads.jpg", license: "PD (Public Domain Mark 1.0)", author: "неизв. индийский художник, XIX в.; Wellcome Collection 576052i", url: "https://wellcomecollection.org/works/k2zgf6ww"}]
   game: {model: "кантхи — двойная нитка мелких бусин туласи на шее (бусина Ø 3–4 мм); чётки-джапа-мала 108 бусин Ø 8–10 мм в мешочке",
          where: ["mishra-house/thakur-ghar", "puri/gambhira"]}

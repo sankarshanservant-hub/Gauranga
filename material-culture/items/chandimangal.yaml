@@ -35,6 +35,7 @@
   hagiography: []
   sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), с. 98–99; перевод — primary/chandimangal/02-market.md",
             "Пересчёт денег — material-culture/units.yaml (кахан = 1280 каури, пана = 80, буди = 20)"]
+  see: [mc-hat-market, mc-phullara-market]
   images: []
   game: {model: "диалог-счёт: корзина покупок с ценами в каури; мини-игра «проверь служанку»", where: ["navadvipa/market"],
          notes: "цены — только как ориентир ок. 1590; см. mc-prices, mc-cowrie-money, mc-hat-market"}
@@ -70,6 +71,7 @@
   hagiography: []
   sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 45–46; перевод — primary/chandimangal/02-market.md",
             "Меры — units.yaml (рати ≈ 0,12 г; ганда = 4 каури)"]
+  see: [mc-cowrie-money, mc-moneylender]
   images: []
   game: {model: "лавка менялы: весы-коромысло, пробирный камень, гири-семена гунджи", where: ["navadvipa/market"],
          notes: "см. mc-weights-scales, mc-moneylender, mc-silver-taka"}
@@ -395,6 +397,7 @@
       until they got their 'bed-rising money'.
   hagiography: []
   sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 77–78; перевод — primary/chandimangal/06-rites.md"]
+  see: [mc-wedding-rite]
   images: []
   game: {model: "свадебная сцена: ворота, светильники, тёща с подносом и нитью", where: ["mishra-house/courtyard"],
          notes: "см. mc-wedding-rite, mc-wedding-procession, mc-adhivasa"}
@@ -432,6 +435,7 @@
       lived in his father-in-law's house.
   hagiography: []
   sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 29–30; перевод — primary/chandimangal/06-rites.md"]
+  see: [mc-wedding-rite]
   images: []
   game: {model: "вариант свадебной сцены для деревни низших каст", where: ["map/villages"],
          notes: "см. mc-wedding-rite, mc-marriage-age, mc-adhivasa"}
@@ -546,6 +550,7 @@
       her daughter's hand. Friends gave the couple saris and a box full of cowries.
   hagiography: []
   sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 76–78; перевод — primary/chandimangal/06-rites.md"]
+  see: [mc-wedding-rite]
   images: []
   game: {model: "процессия даров (таттва): носильщики с коромыслами", where: ["navadvipa/lanes"],
          notes: "см. mc-wedding-rite, mc-wedding-procession, mc-adhivasa"}

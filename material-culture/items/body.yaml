@@ -86,6 +86,7 @@
             "Martin 1838, т. III, с. 103 (стёганое покрывало, двойная простыня *dohar*)",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 135",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 42–43; перевод — primary/chandimangal/03-baromasya.md"]
+  see: [mc-hl-winter-without-wool, mc-hot-season]
   images: []
   game: {model: "зимнее утро: туман над Гангой, люди в накидках на голове, костерок из соломы во дворе; у очага греют руки",
          where: ["mishra-house/courtyard", "ganga-ghat"]}
@@ -162,6 +163,7 @@
       sprinkled Him with water.
   hagiography: ["ЧБ Мадхья 7.62", "ЧЧ Мадхья 15.122", "ЧЧ Антья 15.92", "ЧБ Антья 9.49", "ЧЧ Мадхья 17.220", "ЧЧ Антья 14.97", "ЧБ Мадхья 9.45", "ЧБ Мадхья 20.16"]
   sources: ["Mukharji 1888, с. 313–314 (пальмовый лист, бамбук, кхаскхас, павлиньи перья; опахала в аюрведе)"]
+  see: [mc-chamara-chhatra, mc-hot-season]
   images: []
   game: {model: "веер из листа пальмы тал ≈35 см с черенком; плетёный бамбуковый флажок-веер; чамара — белый пучок ≈50 см на серебряной ручке; павлинье опахало ≈1,2 м",
          where: ["mishra-house/courtyard", "mishra-house/thakur-ghar", "puri/gambhira"]}
@@ -198,6 +200,7 @@
   sources: ["Mukharji 1888, с. 311–312",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122",
             "Tarafdar, Husain Shahi Bengal (1965), с. 150"]
+  see: [mc-hl-snake-proof-mat, mc-hot-season]
   images: []
   game: {model: "циновка ≈1×2 м из глянцевых светло-зелёно-золотистых полосок 3–4 мм, косое плетение, простой красный узор по краю",
          where: ["mishra-house/courtyard"]}
@@ -250,6 +253,7 @@
                 "ЧЧ Антья 4.118–124", "ЧЧ Мадхья 4.106"]
   sources: ["Mukharji 1888, с. 311–314"]
   aliases: [mc-summer-heat]
+  see: [mc-cold-season, mc-hand-fan, mc-monsoon, mc-sandal-paste, mc-sital-pati, mc-six-seasons]
   images: []
   game:
     model: 'полдень: пустая улица, люди дремлют на веранде на циновках; запотевший глиняный кувшин; сандаловая паста
@@ -309,6 +313,7 @@
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 63",
             "Хари-бхакти-виласа 11.166–167 (санскр., ОД)",
             "«Шунья-пурана», изд. Н. Васу 1907, с. 62.2 (масло Нараяна перед омовением, доска-пат), 88.1, 90.14 (масло и амалаки, душистый порошок); перевод — primary/shunya-purana/02-dharma-rites.md §5, §12"]
+  see: [mc-hl-no-soap]
   images: []
   game: {model: "глиняная/латунная плошка с горчичным маслом у двери; человек натирает плечи перед спуском к гхату",
          where: ["mishra-house/courtyard", "ganga-ghat"]}
@@ -353,6 +358,7 @@
             "Taylor 1840, с. 178",
             "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 48–50",
             "Хари-бхакти-виласа 3.278–280, 4.222 (санскр., ОД)"]
+  see: [mc-hl-no-soap, mc-st-vessel-cleaning, mc-teeth-cleaning]
   images: []
   game: {model: "плоские серые пластинки глины в мешочке (из «джхали Рагхавы»); плоды амалаки в плошке; горшок золы у пруда",
          where: ["mishra-house/courtyard", "puri/gambhira"]}
@@ -398,6 +404,7 @@
   hagiography: ["ЧЧ Мадхья 6.223", "ЧБ Мадхья 7.26", "ЧЧ Мадхья 24.327", "ЧЧ Антья 6.119"]
   sources: ["Bose 1881, с. 133",
             "Хари-бхакти-виласа 3.209–234 (санскр., ОД)"]
+  see: [mc-cleansers]
   images: []
   game: {model: "веточка нима ≈15–20 см с разжёванным концом; латунный лота с водой на ступени гхата", where: ["ganga-ghat", "mishra-house/courtyard"]}
 
@@ -495,6 +502,7 @@
   sources: ["Taylor 1840, с. 174",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 120, 126",
             "Eaton, The Rise of Islam and the Bengal Frontier (1993), гл. 1"]
+  see: [mc-hot-season]
   images: [{file: "material-culture/img/bengal-1770-radha-krishna-storm-villagers-cma.jpg", license: "CC0 1.0", author: "бенгальский художник, ок. 1770; Cleveland Museum of Art 2013.352", url: "https://clevelandart.org/art/2013.352"}]
   game: {model: "ливень, лужи во дворе, ткань сушится под навесом веранды; разлившаяся Ганга; путник под зонтом из листьев",
          where: ["mishra-house/courtyard", "ganga-ghat"]}

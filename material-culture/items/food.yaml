@@ -493,6 +493,7 @@
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 140–141",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 166–167, s.v. mung",
             "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 100–101; перевод — primary/chandimangal/01-kitchen.md"]
+  see: [mc-rice-dal]
   images: []
   game: {model: "глиняные чашечки с жёлтым жидким далом вокруг горки риса", where: ["mishra-house/kitchen"]}
 
@@ -643,6 +644,7 @@
             "Миштанна-пак 1898, гл. 10 (45 видов пайаса и питхи)",
             "Sen 1911, с. 247–248 (пайас — после жареного, перед кислым)",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 177, s.v. paramanna; p. 180, s.v. payasa"]
+  see: [mc-gopinatha-remuna]
   images: []
   game: {model: "новый глиняный горшок с густым белым пайасом, гхи сверху, бананы и дольки манго", where: ["mishra-house/kitchen"]}
 
@@ -685,6 +687,7 @@
       given; Pak-pranali p. 456 reduces the milk by half and rinses the chida once in water first.
   hagiography: ["ЧЧ Антья 6.77–80 (Нитьянанда призывает Махапрабху и кладёт Ему в рот из каждого горшка)", "ЧЧ Антья 6.48–80", "ЧЧ Мадхья 3.54", "ЧЧ Мадхья 15.216"]
   sources: ["Пак-пранали, с. 456 (чирар паес)"]
+  see: [mc-hl-panihati-chida]
   images: []
   game: {model: "ряды больших глиняных горшков на берегу Ганги под деревом; помост (чабутара) для Нитьянанды",
          where: ["panihati/ganga-bank"]}
@@ -726,6 +729,7 @@
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122",
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 88",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 218, s.v. roti"]
+  see: [mc-hl-rice-not-bread]
   images: []
   game: {model: "стопки круглых пресных лепёшек (15–18 см) на листьях палаша", where: ["vraja/govardhana"]}
 
@@ -821,6 +825,7 @@
             "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 110",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 110, s.v. jaggery",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 129, s.v. khand; p. 241–242, s.v. sugarcane products"]
+  see: [mc-sugar-trade, mc-sugarcane-gur]
   images: []
   game: {model: "связки сахарного тростника; тёмный гур в горшке; белые батасы и прозрачные кристаллы мисри на подносе",
          where: ["mishra-house/kitchen", "navadvipa/market"]}
@@ -1040,6 +1045,7 @@
   sources: ["«Анубхашья» к ЧЧ Мадхья 14.28–31 (манохара, кширса, амрити, набат, чандраканти, бияри, кадма, тиле-кхаджа)",
             "«Амрита-праваха-бхашья» к ЧЧ Мадхья 12.167 (амрита-гутика — толстые пури в кшире, «амрита-расавали»)",
             "«Амрита-праваха-бхашья» к ЧЧ Мадхья 14.25 (ни-сакри — молочное, фрукты и пр., не варёное)"]
+  see: [mc-mahaprasad]
   images: []
   game: {model: "лотки с горками сладостей у Львиных ворот: спирали, шарики, плитки, сахарные лотосы", where: ["puri/lion-gate", "puri/jagannatha-vallabha-garden"]}
   todo: "отождествить хари-валлабху, сеоти, кумда-кури, вияри (Hunter, Orissa 1872; Mitra 1880 — список храмовых сладостей)"
@@ -1097,6 +1103,7 @@
             "«Анубхашья» к ЧЧ Антья 10.109 (разночтение «падма-чини, чхана»), к Антья 18.106",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 40–41, s.v. chhana",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 22–23, s.v. Bengali sweets"]
+  see: [mc-hl-chhana-at-shantipur]
   images: []
   game: {model: "белые творожные комочки на листе; золотистые творожные оладьи", where: ["mishra-house/kitchen"],
          notes: "не рисовать узорный прессованный сандеш — его форма поздняя"}
@@ -1365,6 +1372,7 @@
                 "ЧЧ Антья 10.109", "ЧЧ Антья 10.125–126", "ЧЧ Антья 12.126", "ЧБ Мадхья 9.82"]
   sources: ["Миштанна-пак 1898, с. 273 (мисрир шарбат)", "Day 1874, с. 27 (пьют, не касаясь губами латунного гхати)",
             "«Анубхашья» к ЧЧ Мадхья 14.33 (расала — шербет, пана)"]
+  see: [mc-hbv-panaka]
   images: []
   game: {model: "глиняный кувшин-джхари с носиком; чашки с золотистым напитком", where: ["mishra-house/kitchen", "puri/gambhira"]}
 
@@ -1483,6 +1491,8 @@
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36, 140–141",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 19, s.v. Bengali food; p. 209, s.v. rice",
             "«Шунья-пурана», изд. Н. Васу 1907, с. 113–115 — перечень ок. 120 названий риса (≈115 без повторов); перевод — primary/shunya-purana/01-rice.md; см. mc-sp-rice-names"]
+  see: [mc-dhenki, mc-rice-dal, mc-rice-year, mc-sp-fragrant-rice, mc-sp-muktahar, mc-sp-rice-by-land,
+        mc-sp-rice-names]
   images: []
   game: {model: "большой глиняный горшок с рисом; горка белого риса на банановом листе с лужицами жёлтого гхи",
          where: ["mishra-house/kitchen"]}
@@ -1660,6 +1670,7 @@
       Govinda fed the destitute in the garden at Gundicha.
   hagiography: ["ЧЧ Мадхья 14.43–45", "ЧЧ Мадхья 15.230–237", "ЧЧ Антья 10.151", "ЧЧ Антья 12.53", "ЧЧ Антья 12.144–149"]
   sources: ["Хари-бхакти-виласа 9.326–356 (санскр., ОД)"]
+  see: [mc-mahaprasad, mc-st-smarta-prasada]
   images: []
   game: {model: "лист с остатками трапезы Господа, который бережно несут в руках", where: ["puri/gambhira"]}
 

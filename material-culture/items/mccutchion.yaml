@@ -48,6 +48,7 @@
   sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 4–7, 28, 33, 71",
             "Michell (ed.), Brick Temples of Bengal (1983), p. 6, 64–66; fig. 29, 32, 323",
             "«Шунья-пурана», изд. Н. Васу 1907, с. 59, 61, 133 — постройка святыни Дхармы (столбы, бамбуковые/арековые планки, соломенная кровля, калас и флаг); перевод — primary/shunya-purana/02-dharma-rites.md; см. mc-sp-shrine-building"]
+  see: [mc-chala-hut]
   images: []
   visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 29 (PDF 71)", "shows": "Пабна, Гопинатха, 1607: джор-бангла — две сросшиеся «хижины» с выгнутыми кровлями и острыми коньками, фасад с 3 арками на толстых круглых столбах, сплошная терракота", "use": "силуэт джор-бангла начала XVII в."},
                 {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 32 (PDF 71)", "shows": "Бишнупур, Кешта-рай, 1655: две кровли-бангла и башенка чар-чала, низкая платформа", "use": "пропорции кровель"},
@@ -299,6 +300,7 @@
       the altar; in the Charitamrita one prays that his head may bow there, in the kirtan hall.
   hagiography: ["ЧЧ Антья 10.68"]
   sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 68"]
+  see: [mc-chandi-mandapa]
   images: []
   game: {model: "навес 6×4 м на 6–8 бамбуковых шестах, кровля чала из соломы, земляной пол, без стен",
          where: ["navadvipa/lane"], notes: "место для сельского сказа-мангалы и праздника"}

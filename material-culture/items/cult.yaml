@@ -40,6 +40,7 @@
   hagiography: ["ЧЧ Мадхья 11.60–63", "ЧЧ Мадхья 1.122"]
   sources: ["Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Tripathi, p. 223–224",
             "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Mukherjee, p. 311"]
+  see: [mc-hl-lord-takes-ill]
   images: []
   game: {model: "помост Снана-ятры у храмовой стены, ряды кувшинов с водой; затем закрытые двери святилища; дорога вдоль моря в Алаланатху",
          where: ["puri/jagannatha-temple", "puri/alalanatha"],
@@ -126,6 +127,7 @@
   sources: ["Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Kulke, p. 204–208",
             "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Dash, p. 220",
             "Banerji, History of Orissa (1930), т. I, с. 336"]
+  see: [mc-hl-decree-on-the-gate]
   images: []
   game: {model: "каменный дверной проём с фигурами привратников и строками орийской надписи; масляные лампы",
          where: ["puri/jagannatha-temple"]}
@@ -215,6 +217,7 @@
       of His servants' faithfulness.
   hagiography: []
   sources: ["Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Kulke, p. 321–326"]
+  see: [mc-hl-lord-in-hiding]
   images: []
   game: {model: "не для сцен 1510–1534: справочная карточка (хронология после Махапрабху)", where: ["puri/jagannatha-temple"]}
   todo: "предание о спасении Брахма-падартхи (Бишара Моханти?) — найти источник до XX в."
