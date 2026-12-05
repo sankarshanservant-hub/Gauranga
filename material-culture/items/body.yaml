@@ -45,6 +45,7 @@
   sources: ["Taylor 1840, с. 334",
             "Martin 1838, т. III, с. 102–103",
             "Bhushan, The Costumes and Textiles of India (1958), p. 88 (приложение S. Bhattacharjee)"]
+  visual_refs: [{"source": "Bhushan, The Costumes and Textiles of India (1958)", "where": "таблица в конце приложения (PDF 275, после p. 86); подпись «Kantha embroidered in red, black, green and yellow»", "shows": "кантха: широкие каймы, ряд коней, разные цветочные узоры по четырём углам, большой цветок в центре; нить красная, чёрная, зелёная, жёлтая", "use": "композиция поля (центр-лотос, угловые мотивы, ряды фигур) для текстуры"}]
   images: []
   game: {model: "кантха ≈1,4×2 м, 4–6 слоёв старой белой ткани, частые ряды стежков, вышивка красной/синей нитью из каймы",
          where: ["mishra-house/courtyard", "puri/gambhira"]}

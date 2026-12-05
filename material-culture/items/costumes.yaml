@@ -44,6 +44,7 @@
   hagiography: ["ЧЧ Мадхья 8.167–168", "Лочан, Ади-кханда, ч. 10, ст. 84", "Лочан, Ади-кханда, ч. 14, ст. 135–137"]
   sources: ["Bhushan, The Costumes and Textiles of India (1958), p. 83, 86–87 (приложение S. Bhattacharjee)",
             "Sen, Folk-Literature of Bengal (1920), p. 71 (Meghadumbur, Mayurpekham)"]
+  visual_refs: [{"source": "Bhushan, The Costumes and Textiles of India (1958)", "where": "таблицы «Baluchar butidar sari (old style)», «Lilac-coloured sari of silk, Bengal, 19th c.», «Dhonekhali sari» (List of Illustrations, p. xvii–xix)", "shows": "бенгальские шёлковые и хлопковые сари XIX–XX вв.: поле, кайма, анчал", "use": "цвета и пропорции каймы/анчала; ⚠ балучари — XVIII в., для 1500 г. не брать узор с фигурами"}]
   images: []
   game: {model: "сундук с пятью сари: белое тонкое (ганга-джали), огненно-красное шёлковое (агун-пат), чёрное шёлковое (кала-пат), тёмно-синее (мегх-дамбур), белое с вышитыми фигурками; каждое — полотно ≈ 4,5 × 1,1 м", where: ["mishra-house/courtyard"], notes: "подсказка при наведении — имя сари и его значение"}
   todo: "Найти имена сари в издании Виджая Гупты или Бипрадаса (1494–95), чтобы отделить имена XV в. от поздних редакций."
@@ -87,6 +88,7 @@
       famous for them.
   hagiography: ["ЧЧ Ади 13.113"]
   sources: ["Bhushan, The Costumes and Textiles of India (1958), p. 35, 64, 85–86 (по Taylor 1840)"]
+  visual_refs: [{"source": "Bhushan, The Costumes and Textiles of India (1958)", "where": "цв. таблица в конце приложения (PDF 275, после p. 86)", "shows": "огненно-красное даккское сари: мелкие цветки-бутти по полю, кайма из жасминовых цветков в геометрическом порядке, узор серебряной нитью", "use": "раскладка бутти и каймы для текстуры узорного муслина (образец XX в.)"}]
   images: []
   game: {model: "станок с ямой (см. mc-loom), двое ткачей рядом; белое полупрозрачное полотно с рядами мелких цветков-бутти; бумажный образец под основой; бамбуковые щепки-иглы", where: ["navadvipa/weavers"], notes: "мини-игра «проложи нить по рисунку»"}
 
@@ -121,6 +123,7 @@
       dhotis and wraps.
   hagiography: []
   sources: ["Bhushan, The Costumes and Textiles of India (1958), p. 87"]
+  visual_refs: [{"source": "Bhushan, The Costumes and Textiles of India (1958)", "where": "таблица «Ceremonial shawl or Namabali» в конце приложения (List of Illustrations, p. xix)", "shows": "намабали XX в.", "use": "только для раздела «как сегодня» — ⚠ анахронизм для 1486–1534"}]
   images: []
   game: {model: "⚠ анахронизм для 1486–1534: не ставить на персонажей; допустимо только в разделе «как это выглядит сегодня»", where: [], notes: "карточка-предупреждение для художников"}
   todo: "Проверить, когда намабали впервые упоминается (XVIII–XIX вв.?) — в PD-описаниях Муршидабада и вайшнавских обычаев."
