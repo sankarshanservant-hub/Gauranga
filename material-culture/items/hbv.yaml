@@ -1,0 +1,294 @@
+# «Хари-бхакти-виласа» (Гопала Бхатта / Санатана Госвами, ок. 1541) — быт и практика вайшнава. Исполнитель hbv.
+# Свод правил составлен по указанию Шри Чайтаньи (ЧЧ Мадхья 24.320–340), поэтому era_evidence: epoch.
+# ХБВ — собрание цитат из Пуран и Агам: «как положено», а не репортаж из Надии; бытовые детали эпохи — с этой оговоркой.
+# Номера шлок: вил. 1–11 — GRETIL/Broo 2023; 7, 12–20 — изд. 1909/1891 (ОД). Подробные выписки — research/hbv-facts.md.
+
+- id: mc-hbv-book
+  title: {ru: "«Хари-бхакти-виласа» — книга правил вайшнава", en: "Hari-bhakti-vilasa — the Vaishnava's book of rules"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Сам текст XVI в. (ок. 1541; авторство — Гопала Бхатта Госвами, комментарий «Диг-даршини» — Санатана Госвами;
+      иногда весь свод приписывают Санатане). Задание Махапрабху — ЧЧ Мадхья 24.320–340 (перечень тем). Издания:
+      санскрит с бенг. пер. Рамнараяна Видьяратны, Бахрампур 1891 (ОД); санскрит с хинди, 1909 (ОД); санскрит — GRETIL
+      (вил. 1–11). Переводы: Broo 2023 (вил. 1–5, открытый доступ CC BY-NC-ND), Bhumipati Dasa 2005–06 (©).
+    en: >-
+      The text itself is 16th-century (c. 1541; author Gopala Bhatta Gosvami, the Dig-darshini commentary by Sanatana
+      Gosvami; sometimes the whole work is ascribed to Sanatana). Mahaprabhu's commission — CC Madhya 24.320–340 (list
+      of topics). Editions: Sanskrit with Bengali tr. by Ramnarayan Vidyaratna, Baharampur 1891 (PD); Sanskrit with
+      Hindi, 1909 (PD); Sanskrit — GRETIL (chs. 1–11). Translations: Broo 2023 (chs. 1–5, open access CC BY-NC-ND),
+      Bhumipati Dasa 2005–06 (©).
+  text:
+    ru: >-
+      В Варанаси Махапрабху два месяца наставлял Санатану и поручил ему написать книгу о том, как должен жить вайшнав:
+      как вставать и чистить зубы, омываться, наносить тилаку, поклоняться Божеству и шалаграме, соблюдать экадаши и
+      праздники. Так появилась «Хари-бхакти-виласа» — «Игры преданности Хари» — в двадцати главах-«виласах»: от выбора
+      гуру до постройки храма. Гопала Бхатта собрал в неё стихи из множества Пуран и Агам, а Санатана снабдил пояснениями.
+      Это «смрити» гаудия-вайшнавов: по ней и сегодня сверяют дни постов и порядок служения.
+    en: >-
+      In Varanasi Mahaprabhu instructed Sanatana for two months and asked him to write a book on how a Vaishnava should
+      live: how to rise and clean the teeth, bathe, apply tilaka, worship the Deity and the shalagrama, keep ekadashi
+      and the festivals. So the Hari-bhakti-vilasa — "the Pastimes of Devotion to Hari" — came to be, in twenty
+      chapters ("vilasas"), from choosing a guru to building a temple. Gopala Bhatta gathered verses from many Puranas
+      and Agamas, and Sanatana added explanations. It is the Gaudiya Vaishnavas' "smriti": fast days and the order of
+      service are still checked against it.
+  hagiography: ["ЧЧ Мадхья 24.320–340", "ЧЧ Мадхья 1.35"]
+  sources: ["Хари-бхакти-виласа 1.1–2 (посвящение Чайтанье; Гопала Бхатта, ученик Прабодхананды, пишет для Рупы, Санатаны и Рагхунатха Даса)",
+            "Śrī-śrī-hari-bhakti-vilāsa, изд. Рамнараяна Видьяратны, Бахрампур 1891, т. I–II (archive.org Shri-Shri-Haribhakti-vilas_01/_02) — ОД",
+            "Haribhaktivilāsa, санскр. с хинди бхаша-тикой, 1909 (archive.org shri-shri-hari-bhakti-vilasa-1909-shrimad-gopala-bhatta-goswami) — ОД",
+            "M. Broo, Haribhaktivilāsa of Sanātana Gosvāmin, vol. 1 (Brill 2023), CC BY-NC-ND"]
+  images: []
+  game: {model: "рукопись на пальмовых листьях между двумя дощечками, перевязанная шнуром (пуди), ~40×5 см",
+         where: ["vrindavana"], notes: "предмет-«справочник»: из карточки кликом — к правилам ХБВ"}
+
+- id: mc-hbv-morning-routine
+  title: {ru: "Утро вайшнава: брахма-мухурта", en: "A Vaishnava's morning: the brahma-muhurta"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 3.20–22 (подъём в брахма-мухурту с именем Кришны, руки-ноги, зубы, ачамана, смена ночной ткани); 3.130–133
+      (пробуждение Божества под колокольчик, снятие вчерашних цветов кроме туласи); 3.134–144 (нирмалью снять до
+      восхода — шкала по гхатикам); 3.150–152 (мангала-арати); 3.153–156 (к реке на заре, с именами); 4.2 (назад — с
+      цветами, дровами, кушей, водой). Распорядок предписан; в житиях — Господь купается в Ганге на заре и т. п.
+    en: >-
+      HBV 3.20–22 (rise in the brahma-muhurta with Krishna's name, hands and feet, teeth, achamana, change of the
+      night cloth); 3.130–133 (waking the Deity to a bell, removing yesterday's flowers except tulasi); 3.134–144
+      (remove the nirmalya before sunrise — scale in ghatikas); 3.150–152 (mangala-arati); 3.153–156 (to the river at
+      dawn, chanting names); 4.2 (home again with flowers, firewood, kusha, water). Prescriptive; the hagiographies
+      show the Lord bathing in the Ganga at dawn etc.
+  text:
+    ru: >-
+      Вайшнав встаёт затемно, в «час Брахмы» — около полутора часов до рассвета, — и первым словом произносит
+      «Кришна, Кришна». Моет руки и ноги, жуёт веточку для зубов, полощет рот, меняет ночную ткань на чистую. Потом
+      звенит колокольчиком у комнаты Божества, будит Господа молитвами, снимает вчерашние гирлянды (кроме туласи) и
+      показывает утреннее арати — его положено видеть всем домочадцам. На заре с кушей, глиной и чистой тканью он идёт
+      к реке, повторяя имена, а возвращается с цветами, дровами и кувшином воды.
+    en: >-
+      A Vaishnava rises in the dark, in the "hour of Brahma" — about an hour and a half before dawn — and his first
+      words are "Krishna, Krishna". He washes hands and feet, chews a tooth-twig, rinses his mouth and changes his
+      night cloth for a clean one. Then he rings a bell at the Deity's room, wakes the Lord with prayers, removes
+      yesterday's garlands (but not the tulasi) and offers the morning arati, which the whole household should see. At
+      dawn, carrying kusha grass, clay and a clean cloth, he walks to the river chanting names, and comes back with
+      flowers, firewood and a pot of water.
+  hagiography: ["ЧЧ Мадхья 24.327"]
+  sources: ["Хари-бхакти-виласа 3.20–23, 3.130–156, 4.2 (санскр., ОД; изд. 1909 / GRETIL)"]
+  images: []
+  game: {model: "утренний цикл: сумерки → колокольчик у тхакур-гхара → снятие увядших гирлянд в корзинку → лампада
+         арати → тропинка к гхату", where: ["mishra-house/thakur-ghar", "ganga-ghat"],
+         notes: "таймер «до восхода»: нирмалью снять до зари; время суток — брахма-мухурта ≈ 2 мухурты до рассвета"}
+
+- id: mc-hbv-achamana
+  title: {ru: "Ачамана — глоток воды для очищения", en: "Achamana — sipping water to purify oneself"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 3.185–207 (порядок: трижды отпить, дважды обтереть губы, касания носа, глаз, ушей, пупка, сердца, головы,
+      плеч; сидя, лицом на восток/север; не в обуви, не стоя в воде, не в тюрбане, не дождевой водой; вайшнава-ачамана
+      с 24 именами Вишну). Когда повторять — 3.196–199 (после еды, сна, омовения, выхода на улицу, чихания и пр.).
+    en: >-
+      HBV 3.185–207 (order: sip three times, wipe the lips twice, touch nose, eyes, ears, navel, heart, head,
+      shoulders; seated, facing east/north; not in shoes, not standing in water, not wearing a turban, not with
+      rainwater; the Vaishnava achamana with 24 names of Vishnu). When to repeat — 3.196–199 (after eating, sleep,
+      bathing, going into the street, sneezing etc.).
+  text:
+    ru: >-
+      Перед любым священным делом вайшнав совершает ачаману: садится на корточки лицом на восток или север, наливает в
+      правую ладонь, сложенную лодочкой, немного воды и трижды отпивает, произнося «Кешава», «Нараяна», «Мадхава».
+      Затем обтирает губы, касается пальцами носа, глаз, ушей, пупка, сердца, головы и плеч — каждое движение со своим
+      именем Вишну. Вода — прохладная, без пены; нельзя делать это в обуви, в тюрбане или стоя в реке. Ачаману
+      повторяют после еды, сна, чихания, выхода на улицу.
+    en: >-
+      Before any sacred act a Vaishnava performs achamana: squatting to face east or north, he pours a little water
+      into his cupped right palm and sips three times, saying "Keshava", "Narayana", "Madhava". Then he wipes his lips
+      and touches nose, eyes, ears, navel, heart, head and shoulders, each touch with its own name of Vishnu. The water
+      is cool and without froth; it is not done in shoes, wearing a turban or standing in the river. Achamana is
+      repeated after eating, sleeping, sneezing or coming in from the street.
+  hagiography: []
+  sources: ["Хари-бхакти-виласа 3.185–207 (санскр., ОД)"]
+  images: []
+  game: {model: "медный кувшинчик-гаду с носиком (~12 см) и чашечка-пончапатра с ложечкой-ачамани",
+         where: ["mishra-house/thakur-ghar", "ganga-ghat"], notes: "жест-анимация: три глотка из ладони + касания"}
+
+- id: mc-hbv-tirtha-snana
+  title: {ru: "Омовение в реке по правилам", en: "Bathing in the river by the rules"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 3.237–240 (где купаться; сколько раз в день — домохозяин 2, санньяси 3, брахмачари 1); 3.262–272 (на берегу —
+      стираная ткань, куша, глина; аргхья реке, «разрешение» войти, лицом против течения или к солнцу, 12 погружений с
+      именами); 3.276–280 (глина с мантрой «земля, пройденная конями и колесницами»); 3.281–290 (вода со стоп гуру;
+      из раковины — вода шалаграмы с туласи). Омовения Господа в Ганге — во многих местах житий.
+    en: >-
+      HBV 3.237–240 (where to bathe; how often — householder twice, sannyasi thrice, brahmachari once); 3.262–272 (on
+      the bank — washed cloth, kusha, clay; arghya to the river, "permission" to enter, facing upstream or the sun,
+      12 immersions with names); 3.276–280 (clay with the mantra "earth trodden by horses and chariots"); 3.281–290
+      (water from the guru's feet; from a conch — shalagrama water with tulasi). The Lord's baths in the Ganga — in
+      many places in the hagiographies.
+  text:
+    ru: >-
+      Придя к гхату, вайшнав кладёт на ступени выстиранную ткань, пучок травы куша и комок глины. Он моет ноги и руки,
+      подаёт реке пригоршню воды и просит у Господа позволения войти в Его святую воду. В реке становятся лицом против
+      течения, в пруду — к солнцу, и двенадцать раз окунаются, каждый раз называя имя: Кешава, Нараяна, Мадхава… Глиной
+      натирают тело с молитвой к Земле, а в конце льют на голову из раковины воду, омывшую шалаграму, с листиком туласи.
+      Домохозяину положено купаться утром и в полдень, санньяси — трижды в день.
+    en: >-
+      Reaching the ghat, a Vaishnava lays a washed cloth, a bunch of kusha grass and a lump of clay on the steps. He
+      washes his feet and hands, offers the river a palmful of water and asks the Lord's leave to enter His holy
+      water. In a river one faces upstream, in a pond the sun, and dips twelve times, each time saying a name:
+      Keshava, Narayana, Madhava… Clay is rubbed on the body with a prayer to the Earth, and at the end water that
+      has bathed the shalagrama, with a tulasi leaf, is poured over the head from a conch. A householder should bathe
+      in the morning and at midday, a sannyasi three times a day.
+  hagiography: ["ЧЧ Мадхья 24.327"]
+  sources: ["Хари-бхакти-виласа 3.237–240, 3.262–292 (санскр., ОД)"]
+  images: []
+  game: {model: "на ступенях гхата: сложенная белая ткань, пучок куши (~40 см), ком глины; раковина-шанкха (~15 см)",
+         where: ["ganga-ghat"], notes: "мини-игра: 12 погружений с именами; против течения"}
+
+- id: mc-hbv-worship-cloth
+  title: {ru: "Одежда для поклонения: две белые ткани", en: "Cloth for worship: two white cloths"}
+  rubric: dress
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 4.144 (вытираться не той тканью, в которой купался; две ткани — нижняя и верхняя); 4.145–152 (нельзя —
+      нестираную, от прачки, вчерашнюю, кашаю, грязную, одну каупину, мокрую, половинную, сложенную вдвое, красную,
+      сшитую, промасленную; в одной ткани не есть и не поклоняться; «всегда белое»); 4.153–160 (шерсть чиста всегда);
+      4.161 (целая, с хорошей каймой). Белые дхоти и чадры в житиях — повсеместно.
+    en: >-
+      HBV 4.144 (dry oneself with a cloth other than the bathing one; two cloths — lower and upper); 4.145–152 (not
+      unwashed, from the washerman, washed the day before, ochre, dirty, a kaupina alone, wet, half, doubled, red,
+      sewn, oily; not to eat or worship in one cloth; "always white"); 4.153–160 (wool is always pure); 4.161 (whole,
+      with a good border). White dhotis and wraps are everywhere in the hagiographies.
+  text:
+    ru: >-
+      К поклонению выходят в двух чистых белых тканях — дхоти и накидке-уттарии; в одной ткани нельзя ни молиться, ни
+      есть. Ткань стирают дома сами: принесённое от прачки считалось нечистым для пуджи, как и мокрое, рваное, сшитое
+      иглой, промасленное или красное. Домохозяину не надевать шафрановое — это цвет отречённых. Зато шерстяное покрывало
+      чисто всегда, его не оскверняет даже прикосновение. Хороша ткань целая, «с доброй каймой».
+    en: >-
+      One comes to worship in two clean white cloths — a dhoti and an upper wrap (uttariya); one may neither pray nor
+      eat in a single cloth. The cloth is washed at home by oneself: anything brought back from the washerman was held
+      impure for puja, as was anything wet, torn, stitched with a needle, oily or red. A householder should not put
+      on ochre — that is the renunciant's colour. A woollen shawl, by contrast, is always pure; even a touch does not
+      defile it. The best cloth is whole, "with a good border".
+  hagiography: []
+  sources: ["Хари-бхакти-виласа 4.144–161 (санскр., ОД)"]
+  images: []
+  game: {model: "белое дхоти ~4,5 м × 1,1 м с узкой каймой + уттария ~2,5 м; шерстяная шаль", where: ["mishra-house/thakur-ghar"],
+         notes: "предмет «стираное» vs «от прачки» — флаг чистоты для пуджи"}
+
+- id: mc-hbv-puja-seat
+  title: {ru: "Сиденье для пуджи (асана)", en: "The seat for worship (asana)"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 4.162–165 (санньяси — белое сиденье «как черепаха», прочим — квадратное на четырёх ножках; нельзя — из
+      навоза, расколотое, из палаши, пипала, скреплённое железом; не сидеть, подняв колени); 5.18–20 (днём лицом на
+      восток, ночью — на север); 5.23–27 (нельзя бамбук, камень, голая земля, дерево, трава, листья; хороши шкура
+      антилопы, шерстяной плед, дарбха, шёлк, тростник; Гита 6.11 — куша, шкура, ткань).
+    en: >-
+      HBV 4.162–165 (a sannyasi's white "tortoise-shaped" seat, others a square one on four legs; not of dung, split,
+      of palasha or pipal, bound with iron; not sitting with raised knees); 5.18–20 (east by day, north by night);
+      5.23–27 (not bamboo, stone, bare ground, wood, grass, leaves; good — antelope skin, woollen blanket, darbha,
+      silk, cane; Gita 6.11 — kusha, skin, cloth).
+  text:
+    ru: >-
+      На голой земле не поклоняются: под себя кладут коврик из травы куша, шерстяной плед или шкуру чёрной антилопы,
+      иногда шёлк или плетёнку из тростника. Бамбук, считалось, приносит бедность, камень — болезни, доска — неудачи, а
+      шерстяной плед «избавляет от горя». Садятся в позу лотоса или скрестив ноги, днём лицом на восток, ночью на север,
+      а перед установленным Божеством — прямо к Нему. Санньяси пользуется белым сиденьем округлой формы, «как панцирь
+      черепахи».
+    en: >-
+      One does not worship on bare ground: one sits on a mat of kusha grass, a woollen blanket or a black-antelope
+      skin, sometimes silk or woven cane. Bamboo, it was held, brings poverty, stone illness, a plank misfortune, while
+      a woollen blanket "frees one from sorrow". One sits in lotus posture or cross-legged, facing east by day and north
+      by night, and directly towards an installed Deity. A sannyasi uses a round white seat "like a tortoise shell".
+  hagiography: []
+  sources: ["Хари-бхакти-виласа 4.162–165, 5.18–27 (санскр., ОД)"]
+  images: []
+  game: {model: "коврик-кушасана ~60×60 см (плетёная трава, светло-соломенный) поверх — шерстяной плед", where: ["mishra-house/thakur-ghar"]}
+
+- id: mc-hbv-gopichandana
+  title: {ru: "Гопи-чандана и глина для тилаки", en: "Gopi-chandana and the clay for tilaka"}
+  rubric: dress
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 4.166–169 (наносить сидя, с дарбхой, гопи-чанданой; сначала — сандал со стоп Господа); 4.222–226 (откуда брать
+      глину: вершина горы, берег реки, корни бильвы, водоём, море, муравейник, святые места, туласи-вана); 4.227–240
+      (гопи-чандана — глина Двараки; подарить кусок вайшнаву — заслуга); 4.230 (пять святынь дома); 4.241–245 (поверх —
+      глина от корней туласи и сандал-прасад: «тилака трёх видов»). Привоз гопи-чанданы из Двараки в Бенгалию XVI в. —
+      ⚠ прямых данных нет; глина Ганги — ЧЧ Антья 10.35 (комм.).
+    en: >-
+      HBV 4.166–169 (apply seated, holding darbha, with gopi-chandana; first sandal from the Lord's feet); 4.222–226
+      (where to take clay: mountain top, river bank, bilva roots, a pond, the sea, an anthill, holy places, a tulasi
+      grove); 4.227–240 (gopi-chandana — the clay of Dvaraka; giving a piece to a Vaishnava is meritorious); 4.230 (five
+      sacred things in a house); 4.241–245 (over it, clay from tulasi roots and prasada sandal: "threefold tilaka").
+      Gopi-chandana reaching 16th-c. Bengal from Dvaraka — ⚠ no direct evidence; Ganga clay — CC Antya 10.35 (comm.).
+  text:
+    ru: >-
+      Гопи-чандана — светлая, желтовато-белая глина из Двараки, «сандал гопи»; её продают твёрдыми кусками, которые
+      растирают с водой на ладони или камне. Кусок гопи-чанданы — желанный подарок вайшнаву. Если её нет, годится глина
+      с берега реки, из-под корней бильвы, с муравейника или из святого места — лучше там, где стекает вода омовения
+      Господа. Самая чистая тилака — трёхслойная: гопи-чандана, поверх неё глина от корней туласи, а сверху сандал,
+      снятый со стоп Божества. В доме вайшнава должны быть пять святынь: гопи-чандана, туласи, раковина, шалаграма и
+      камень-чакра из Двараки.
+    en: >-
+      Gopi-chandana is a pale, yellowish-white clay from Dvaraka, "the gopis' sandal"; it is sold in hard lumps which
+      are rubbed with water on the palm or a stone. A lump of gopi-chandana is a welcome gift to a Vaishnava. If there
+      is none, clay from a river bank, from under bilva roots, from an anthill or a holy place will do — best where the
+      water of the Lord's bath flows away. The purest tilaka is threefold: gopi-chandana, then clay from tulasi roots,
+      and on top sandal taken from the Deity's feet. A Vaishnava's house should keep five sacred things:
+      gopi-chandana, tulasi, a conch, a shalagrama and a chakra stone from Dvaraka.
+  hagiography: ["ЧЧ Мадхья 24.328"]
+  sources: ["Хари-бхакти-виласа 4.166–169, 4.222–245 (санскр., ОД)"]
+  images: []
+  game: {model: "кусок гопи-чанданы ~5×3×2 см, бледно-жёлтый, с гладкой стёртой гранью; медная чашечка с водой для
+         растирания", where: ["mishra-house/thakur-ghar"]}
+
+- id: mc-hbv-tilaka-rules
+  title: {ru: "Урдхва-пундра: двенадцать знаков на теле", en: "Urdhva-pundra: the twelve marks on the body"}
+  rubric: dress
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 4.169–174 (12 мест и 12 имён: лоб — Кешава, живот — Нараяна, грудь — Мадхава, ямка шеи — Говинда, правый бок,
+      правая рука, правое плечо, левый бок, левая рука, левое плечо, верх спины, поясница; вода с пальцев — на макушку);
+      4.190 (формы: лист пипала, лист бамбука, бутон лотоса); 4.204–206 (глядя в зеркало или в воду; 10/9/8 пальцев;
+      не ногтем); 4.207–217 (с промежутком посередине, «как след стопы Хари»; от корня носа до волос; середина —
+      «храм Хари»; не замазывать); 4.209–210 (дурные формы); 4.221 (каким пальцем). Общая карточка о тилаке —
+      mc-tilak-shikha-thread (форма тилаки в Бенгалии XVI в. — вопрос к специалисту; ХБВ даёт норму).
+    en: >-
+      HBV 4.169–174 (12 places and 12 names: forehead — Keshava, belly — Narayana, chest — Madhava, pit of the throat —
+      Govinda, right side, right arm, right shoulder, left side, left arm, left shoulder, upper back, small of the
+      back; the finger-water on the crown); 4.190 (shapes: pipal leaf, bamboo leaf, lotus bud); 4.204–206 (looking
+      into a mirror or water; 10/9/8 fingers; not with a nail); 4.207–217 (with a gap in the middle, "like Hari's
+      footprint"; from the root of the nose to the hairline; the middle is "Hari's temple"; not to be smeared);
+      4.209–210 (faulty shapes); 4.221 (which finger). General tilaka card — mc-tilak-shikha-thread.
+  text:
+    ru: >-
+      Вайшнавская тилака — урдхва-пундра, «вертикальный знак»: две линии от переносицы до самых волос с чистым
+      промежутком посередине — «храмом Хари», где пребывают Вишну и Лакшми; середину не замазывают. Наносят её сидя,
+      глядя в медное зеркальце или в чашку с водой, кончиком пальца (не ногтем) — обычно безымянным. Лучшая высота знака
+      — десять пальцев, допустимая — восемь. Всего знаков двенадцать: на лбу, животе, груди, у основания шеи, по бокам,
+      на руках и плечах, на спине и пояснице — и каждый с именем Господа: Кешава, Нараяна, Мадхава… Остаток воды с
+      пальцев кладут на макушку. Поперечные полосы-трипундра — знак шиваитов; вайшнаву их не носить.
+    en: >-
+      The Vaishnava tilaka is the urdhva-pundra, the "upright mark": two lines from the bridge of the nose right up to
+      the hairline with a clean gap between them — "Hari's temple", where Vishnu and Lakshmi dwell; the middle is not
+      smeared. It is applied seated, looking into a small copper mirror or a cup of water, with a fingertip (not a
+      nail) — usually the ring finger. The best height is ten finger-breadths, the least eight. There are twelve marks
+      in all — on forehead, belly, chest, the base of the throat, the sides, arms and shoulders, back and small of the
+      back — each with a name of the Lord: Keshava, Narayana, Madhava… The water left on the fingers is touched to the
+      crown. Horizontal stripes (tripundra) are the Shaivas' sign; a Vaishnava does not wear them.
+  hagiography: ["ЧЧ Мадхья 24.327–328", "ЧБ Ади 12.245"]
+  sources: ["Хари-бхакти-виласа 4.169–221 (санскр., ОД)"]
+  images: []
+  game: {model: "персонаж: на лбу U/V-образная светлая тилака высотой ~8–10 пальцев (≈ от переносицы до линии волос),
+         с промежутком; ещё 11 узких знаков на теле (видны у мужчин без верхней ткани)", where: ["mishra-house/thakur-ghar"],
+         notes: "форма «как лист бамбука / пипала / бутон лотоса» — варианты скина"}
