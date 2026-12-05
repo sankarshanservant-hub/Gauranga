@@ -166,3 +166,200 @@
   images: []
   game: {model: "соха ок. 1,5–2 м (полоз+рукоять), дышло ок. 2,5 м, ярмо на двух быков с 4 штырями; маи — бамбуковая лестница ок. 2,5×0,6 м",
          where: ["navadvipa/fields"], notes: "размеры — ориентировочно по этнографии XIX в.; см. mc-plough-bullocks"}
+
+- id: mc-sp-farming-year
+  title: {ru: "Год земледельца: от пахоты в мāгхе до скирды в агрохāяне", en: "The farmer's year: from ploughing in Magh to the stack in Agrahayan"}
+  rubric: nature
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      «Шунья-пурана», изд. Васу 1907, с. 108.7 (ил пруда, ручной полив), 109.19 (пахота в мāгхе), 110.25–29 (сев, рис
+      кустится в шраване, хорош в бхадре, морось в ашвине, налив в карттике, созревание в агрохаяне), 111.41–42 (жатва
+      серпом, скирда-*палаи* под охраной), 112.45–47 (пожар скирды). Мифологическая рамка (Шива, Бхима, Ханума́н) —
+      но порядок работ деревенский.
+    en: >-
+      Shunya Purana, ed. Vasu 1907, pp. 108.7 (pond silt, hand watering), 109.19 (ploughing in Magh), 110.25–29 (sowing,
+      tillering in Shravan, lush in Bhadra, drizzle in Ashvin, filling in Karttik, ripening in Agrahayan), 111.41–42
+      (reaping with sickles, a guarded stack), 112.45–47 (the stack fire). A mythic frame (Shiva, Bhima, Hanuman), but
+      the round of work is a village one.
+  text:
+    ru: >-
+      В мāгхе (январь — февраль) поле пашут и боронят; лучший участок — тот, куда натаскали ила из пруда, а в засуху
+      воду черпают и плещут на поле руками. После дождей рис сеют; в шраване он «встаёт кустами», в бхадре низины и
+      высокие поля одинаково зелены, в ашвине моросит и полны реки и колодцы, в карттике колос наливается, в агрохаяне
+      клонится — пора жать. Сжатые снопы складывают на току в высокую скирду (*палаи*) и сторожат: пожар скирды —
+      беда, грозящая голодом всей деревне.
+    en: >-
+      In Magh (January–February) the field is ploughed and harrowed; the best plot is one enriched with silt from the
+      pond, and in drought water is scooped and splashed on by hand. After the rains the rice is sown; in Shravan it
+      "rises in clumps", in Bhadra low and high fields are equally green, in Ashvin there is drizzle and rivers and
+      wells are full, in Karttik the ear fills, in Agrahayan it bends — time to reap. The cut sheaves are piled on the
+      threshing floor in a tall stack (palai) and guarded: a stack fire is a disaster that threatens the whole village
+      with hunger.
+  hagiography: []
+  sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 108–112; перевод — primary/shunya-purana/01-rice.md",
+            "D. C. Sen, History of Bengali Language and Literature, 1911, с. 68–71 (пересказ «пахоты Шивы»)"]
+  images: []
+  game: {model: "сезонная смена поля: пашня → зелёные кусты → золотой колос → скирда на току", where: ["navadvipa/fields"], notes: "см. mc-rice-year, mc-six-seasons"}
+
+- id: mc-sp-village-smith
+  title: {ru: "Деревенский кузнец: мехи из шкуры, кол-наковальня, закалка серпа", en: "The village smith: hide bellows, stake anvil, tempering a sickle"}
+  rubric: town
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      «Шунья-пурана», изд. Васу 1907, с. 110.31–111.37 (Вишвакарма куёт серп: мехи-*джанта*, обтянутые шкурой, вбитый
+      кол, раскалённый металл, молот, «закалка водой семи кокосов»; кузнец жуёт бетель), с. 81.9–10 (кузнец Кану делает
+      «снаряжение» для гаджана; Васу цитирует «Дхарма-мангал»: кузнец рубит гамбхари и делает посохи санньяси).
+      Чтение *джанта* = мехи — наше, по контексту.
+    en: >-
+      Shunya Purana, ed. Vasu 1907, pp. 110.31–111.37 (Vishvakarma forges a sickle: janta bellows covered with hide, a
+      driven stake, heated metal, a hammer, "tempering in the water of seven coconuts"; the smith chews betel), pp.
+      81.9–10 (the smith Kanu makes the gajan "fittings"; Vasu quotes the Dharma-mangal: the smith fells a gambhari and
+      makes the ascetics' staves). Reading janta as bellows is ours, from context.
+  text:
+    ru: >-
+      Кузнец (*камар*) работает прямо во дворе: мехи — кожаный мешок, обтянутый шкурой (козы или лани), который качают
+      руками; наковальня насажена на вбитый в землю кол. Металл раскаляют в углях, бьют молотом, а готовое лезвие серпа
+      (*каста*, *да*) «дают воду» — закаливают; в сказке это вода семи кокосов. Пока работает, кузнец жуёт бетель. К нему
+      идут за серпами к жатве, за лемехами, а перед гаджаном — за железными частями к посохам санньяси.
+    en: >-
+      The smith (kamar) works right in his yard: the bellows are a leather bag of hide (goat or deer) pumped by hand;
+      the anvil sits on a stake driven into the ground. The metal is heated in charcoal and hammered, and the finished
+      sickle blade (kasta, da) is "given water" — tempered; in the tale, with the water of seven coconuts. As he works
+      the smith chews betel. People come to him for sickles before harvest, for plough-shares, and before the gajan for
+      iron fittings for the ascetics' staves.
+  hagiography: []
+  sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 80–81, 110–111; словарь (*каста*, *кхонта*, *паниал*, *тата*); перевод — primary/shunya-purana/01-rice.md, 02-dharma-rites.md §11"]
+  images: []
+  game: {model: "кузница под навесом: горн в земле, кожаные мехи, наковальня на коле, серп-каста (лезвие ок. 25–30 см, полукругом)",
+         where: ["navadvipa/lane"], notes: "серп с мелкими зубцами — по этнографии XIX в."}
+  todo: "кузнецы в житиях Махапрабху — не найдены (см. README «Не найдено»)"
+
+- id: mc-sp-what-to-sow
+  title: {ru: "Что сеять: совет Парвати — хлопок, кунжут, горчица, маш, тростник, бананы", en: "What to sow: Parvati's advice — cotton, sesame, mustard, mung, cane, bananas"}
+  rubric: nature
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      «Шунья-пурана», изд. Васу 1907, с. 108.4–109.13 (перевод — 01-rice.md; пересказ у Сена, HBLL 1911, с. 69–70).
+      Перечень культур деревенского хозяйства Рарха — рис, хлопок, кунжут, горчица, маш, горох (*батла*), сахарный
+      тростник, бананы; харитаки и бахера — еда бедняка.
+    en: >-
+      Shunya Purana, ed. Vasu 1907, pp. 108.4–109.13 (translation in 01-rice.md; summarised by Sen, HBLL 1911, pp. 69–70).
+      The crops of a Rarh village farm — rice, cotton, sesame, mustard, mung, peas (batla), sugar-cane, bananas;
+      myrobalans as a poor man's food.
+  text:
+    ru: >-
+      Парвати уговаривает мужа-нищего завести хозяйство: «Сколько можно жить подаянием и харитаки!» Посеешь рис — будешь
+      есть досыта; посеешь хлопок — будешь носить ткань, а не тигровую шкуру; кунжут и горчица дадут масло, чтобы мазать
+      тело вместо пепла; маш и горох — дал; сахарный тростник — сахар, и будет из чего сделать *панчамриту*; а бананы
+      посади, чтобы ко дню пуджи всё было под рукой. Вот полный набор деревенского двора: еда, одежда, масло, сладость
+      и всё нужное для подношения.
+    en: >-
+      Parvati urges her beggar husband to take up farming: "How long can we live on alms and myrobalans!" Sow rice and
+      you will eat your fill; sow cotton and you will wear cloth instead of a tiger skin; sesame and mustard give oil to
+      anoint the body instead of ash; mung and peas — dal; sugar-cane — sugar, so there will be the makings of
+      panchamrita; and plant bananas, so that everything is at hand on the day of worship. Here is the whole of a
+      village household: food, clothing, oil, sweetness, and all that an offering needs.
+  hagiography: []
+  sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 108–109; перевод — primary/shunya-purana/01-rice.md",
+            "D. C. Sen, History of Bengali Language and Literature, 1911, с. 69–70"]
+  images: []
+  game: {model: "огород-двор: банановая куща, кусты хлопка, грядки горчицы (жёлтые цветы зимой), тростник", where: ["mishra-house/backyard"], notes: "см. mc-bengal-cotton, mc-ghee-oil-salt"}
+
+- id: mc-sp-dhenki-mangala
+  title: {ru: "Почитание дхенки: рисорушка — колесница Нарады", en: "Worship of the dhenki: the rice-pounder as Narada's mount"}
+  rubric: rites
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      «Шунья-пурана», изд. Васу 1907, с. 77.1–79.9 («Дхенки-мангала», перевод — 02-dharma-rites.md §10): Нарада прилетает
+      к богам верхом на дхенки; боги ставят её на трон, надевают гирлянды, женщины кричат *улу*; под барабаны на ней
+      рушат рис *муктахар*, «нажимая правой ногой». Поверье «дхенки — вахана Нарады» живо и в позднейшей Бенгалии.
+    en: >-
+      Shunya Purana, ed. Vasu 1907, pp. 77.1–79.9 (Dhenki-mangala, translation in 02-dharma-rites.md §10): Narada flies
+      to the gods riding a dhenki; the gods set it on a throne and garland it, the women ululate; to drums muktahar rice
+      is pounded on it "pressing with the right foot". The belief that the dhenki is Narada's mount lives on in later
+      Bengal.
+  text:
+    ru: >-
+      *Дхенки* — не просто утварь: в деревне её почитают. В песне культа Дхармы мудрец Нарада летит к богам верхом на
+      рисорушке; боги усаживают её на трон, надевают гирлянды душистых цветов, обводят бетелем от сглаза, богини
+      кричат *улу-улу*. Потом под гром барабанов в яму засыпают ритуальный рис, и женщины, нажимая ногой на конец
+      балки, рушат его, пока зерно не станет белым, как жемчуг. Отсюда обычай: перед первым рушением нового риса
+      дхенки умащают и украшают.
+    en: >-
+      The dhenki is no mere tool: in the village it is honoured. In a Dharma-cult song the sage Narada flies to the gods
+      riding a rice-pounder; the gods seat it on a throne, garland it with fragrant flowers, wave betel round it against
+      the evil eye, and the goddesses ululate. Then, to thundering drums, the ritual rice is poured into the pit and the
+      women, pressing the end of the beam with the foot, pound it until the grain is white as pearls. Hence the custom of
+      anointing and adorning the dhenki before the first pounding of the new rice.
+  hagiography: []
+  sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 77–79; перевод — primary/shunya-purana/02-dharma-rites.md"]
+  images: []
+  game: {model: "дхенки с гирляндой и пятнами киновари на голове балки", where: ["mishra-house/backyard"], notes: "см. mc-dhenki, mc-sp-muktahar"}
+  todo: "«украшают дхенки перед первым рушением» — обобщение по позднейшей традиции; уточнить по этнографии XIX в."
+
+- id: mc-sp-gajan
+  title: {ru: "Гаджан Дхармы: дхуна, посохи санньяси, барабаны", en: "The gajan of Dharma: dhuna, ascetics' staves, drums"}
+  rubric: rites
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      «Шунья-пурана», изд. Васу 1907: с. 37.8 (ярмарка на гаджане, гирлянды), 67.1–68.11 (возжигание *дхуны* — смола,
+      сандал, гхи, «джая!»), 79.1–81.10 (шествие к дереву гамбхари, рубка, кузнец делает «снаряжение»), 62.6 и 123.1–5
+      (дхак, дхол, рога, гонги). Подробности позднейшего гаджана (обеты «санньяси» на месяц чайтра, испытания телом) — в
+      тексте не описаны.
+    en: >-
+      Shunya Purana, ed. Vasu 1907: pp. 37.8 (a fair at the gajan, garlands), 67.1–68.11 (burning dhuna — resin, sandal,
+      ghee, "jaya!"), 79.1–81.10 (procession to a gambhari tree, felling, the smith makes the "fittings"), 62.6 and
+      123.1–5 (dhak, dhol, horns, gongs). The details of the later gajan (month-long "sannyasi" vows in Chaitra, bodily
+      ordeals) are not described in the text.
+  text:
+    ru: >-
+      *Гаджан* — шумный праздник Дхармы (и Шивы) в деревнях Рарха. Преданные-«санньяси» под знамёнами и с раковинами идут
+      в лес, находят дерево гамбхари, кланяются ему с криком «Хари, Хари!», рубят в благой миг и несут к кузнецу — из
+      дерева делают посохи. Перед святыней на сандаловых поленьях с гхи возжигают смолу *дхуну* — дым и треск, все
+      кричат «джая!». Гремят *дхак* и *дхол*, трубят парные рога, вокруг — ярмарка и гуляние.
+    en: >-
+      The gajan is the noisy festival of Dharma (and Shiva) in the villages of Rarh. Devotee-"sannyasis" with banners and
+      conches go into the forest, find a gambhari tree, bow to it crying "Hari, Hari!", fell it at the auspicious moment
+      and carry it to the smith — staves are made from the wood. Before the shrine, dhuna resin is burnt on sandal logs
+      with ghee — smoke and crackle, everyone cries "jaya!". The dhak and dhol thunder, paired horns blow, and all around
+      there is a fair and merrymaking.
+  hagiography: []
+  sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 37, 62, 67–68, 79–81, 123; перевод — primary/shunya-purana/02-dharma-rites.md"]
+  images: []
+  game: {model: "шествие с бамбуковыми флагами и посохами; жаровня с дымящейся смолой", where: ["navadvipa/lane"], notes: "в житиях Махапрабху гаджан не описан; для фона деревни Рарха"}
+
+- id: mc-sp-dharma-fair
+  title: {ru: "Ярмарка у храма: «рынок Дхармы» и пошлина у ворот", en: "The temple fair: 'Dharma's market' and the gate fee"}
+  rubric: town
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      «Шунья-пурана», изд. Васу 1907: с. 123.1–5 («рынок Дхармы» на *крош* дороги: продают и покупают, поют и пляшут,
+      барабаны), с. 38.1–40.21 («Освобождение дверей»: у каждой двери — ряд торговцев *бесати* «на золотой доске»;
+      привратнику дают «золотые/серебряные/медные каури»), с. 94.6 («рынок на золотом ложе»). Образы ритуальные,
+      но списаны с храмовых ярмарок.
+    en: >-
+      Shunya Purana, ed. Vasu 1907: pp. 123.1–5 ("Dharma's market" along a krosh of road: buying and selling, singing,
+      dancing, drums), 38.1–40.21 ("Opening the doors": at each door a row of besati pedlars "on a golden board"; the
+      door-keeper is given "golden/silver/copper cowries"), 94.6. Ritual imagery, modelled on temple fairs.
+  text:
+    ru: >-
+      В праздник у святыни вырастает ярмарка (*хат*, *мела*): на целый *крош* вдоль дороги разносчики (*бесати*)
+      раскладывают товар на дощатых прилавках, кто продаёт, кто покупает, кто поёт и представляет, гремят барабаны и
+      трубят рога. У ворот храма сидит привратник со стражем-*котал*: чтобы войти, кладут ему в руку каури — в песне
+      «золотые» у одной двери, «серебряные» и «медные» у других. Женщины, соблюдающие обет, стоят у дверей с цветами и
+      водой.
+    en: >-
+      At festival time a fair (hat, mela) springs up by the shrine: for a whole krosh along the road pedlars (besati)
+      lay out goods on plank stalls, some sell, some buy, some sing and act, drums thunder and horns blow. At the temple
+      gate sits the door-keeper with a guard (kotal): to go in you put cowries into his hand — in the song "golden" at
+      one door, "silver" and "copper" at others. Women keeping a vow stand at the doors with flowers and water.
+  hagiography: []
+  sources: ["«Шунья-пурана», изд. Н. Васу 1907, с. 38–40, 94, 123; перевод — primary/shunya-purana/02-dharma-rites.md §2, §13"]
+  images: []
+  game: {model: "ряд прилавков-досок на кольях у храмовых ворот; привратник с горстью каури", where: ["navadvipa/market"], notes: "см. mc-hat-market, mc-cowrie-money"}
