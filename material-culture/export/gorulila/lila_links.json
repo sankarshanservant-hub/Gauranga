@@ -294,6 +294,7 @@
   "mc-betel-seller",
   "mc-dhoti-uttariya",
   "mc-dyes",
+  "mc-hbv-tilaka-rules",
   "mc-hl-running-water-muslin",
   "mc-hl-unstitched-clothes",
   "mc-manuscript-ink",
@@ -317,6 +318,7 @@
   "mc-alpana",
   "mc-clay-lamp",
   "mc-extended-household",
+  "mc-hbv-temple-cleaning",
   "mc-palanquin-rank",
   "mc-poor-brahmin-life",
   "mc-sandal-paste",
@@ -534,6 +536,8 @@
   "mc-diksha",
   "mc-fruits-offering",
   "mc-hand-fan",
+  "mc-hbv-dhupa",
+  "mc-hbv-puja-layout",
   "mc-hl-yak-tail-for-four-panas",
   "mc-jamun-jambu",
   "mc-jasmines",
@@ -1049,6 +1053,7 @@
  ],
  "cc-0193": [
   "mc-eclipse-bath",
+  "mc-hbv-dola-swing",
   "mc-hl-born-in-eclipse",
   "mc-horoscope",
   "mc-lunar-calendar",
@@ -1164,6 +1169,7 @@
  "cc-0220": [
   "mc-ekadashi",
   "mc-ekadashi-food",
+  "mc-hbv-fast-foods",
   "mc-lunar-calendar"
  ],
  "cc-0225": [
@@ -1293,6 +1299,9 @@
  "cc-0294": [
   "mc-lunar-calendar"
  ],
+ "cc-0297": [
+  "mc-hbv-book"
+ ],
  "cc-0301": [
   "mc-danda-prahara",
   "mc-hl-sixty-dandas",
@@ -1393,6 +1402,7 @@
   "mc-ghee-oil-salt",
   "mc-guest-reception",
   "mc-handi",
+  "mc-hbv-bhoga-rules",
   "mc-hl-chhana-at-shantipur",
   "mc-hl-fifty-dishes",
   "mc-hl-new-pot-every-time",
@@ -1453,6 +1463,10 @@
   "mc-dandavat",
   "mc-ghee-oil-salt",
   "mc-hari-bol",
+  "mc-hbv-after-meal",
+  "mc-hbv-bhoga-rules",
+  "mc-hbv-deity-garments",
+  "mc-hbv-murti-kinds",
   "mc-hl-rice-not-bread",
   "mc-mahotsava-feast",
   "mc-pana-water",
@@ -1733,19 +1747,31 @@
   "mc-jackal",
   "mc-jagannatha-sweets"
  ],
+ "cc-2043": [
+  "mc-hbv-prabodhini-ratha"
+ ],
  "cc-2044": [
   "mc-dayitas",
+  "mc-hbv-prabodhini-ratha",
   "mc-hl-king-sweeper",
   "mc-king-sweeper",
   "mc-rathayatra-chariots"
  ],
  "cc-2045": [
+  "mc-hbv-prabodhini-ratha",
   "mc-hl-king-sweeper",
   "mc-rathayatra-chariots"
  ],
  "cc-2046": [
+  "mc-hbv-prabodhini-ratha",
   "mc-hl-fourteen-mridangas",
   "mc-kirtan-groups"
+ ],
+ "cc-2047": [
+  "mc-hbv-prabodhini-ratha"
+ ],
+ "cc-2048": [
+  "mc-hbv-prabodhini-ratha"
  ],
  "cc-2049": [
   "mc-torches"
@@ -2211,6 +2237,17 @@
   "mc-ekadashi",
   "mc-ekadashi-food",
   "mc-festival-year",
+  "mc-hbv-bhoga-rules",
+  "mc-hbv-body-marks",
+  "mc-hbv-book",
+  "mc-hbv-dhupa",
+  "mc-hbv-flowers-allowed",
+  "mc-hbv-gopichandana",
+  "mc-hbv-morning-routine",
+  "mc-hbv-murti-kinds",
+  "mc-hbv-shalagrama",
+  "mc-hbv-tilaka-rules",
+  "mc-hbv-tirtha-snana",
   "mc-laundry",
   "mc-teeth-cleaning",
   "mc-tulasi-mala"
@@ -2290,6 +2327,7 @@
   "mc-widow-dress"
  ],
  "cc-4031": [
+  "mc-hbv-tulasi-grove",
   "mc-japa-counting",
   "mc-widow-dress"
  ],
