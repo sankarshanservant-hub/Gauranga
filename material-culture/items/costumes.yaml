@@ -1,0 +1,126 @@
+# Карточки исполнителя costumes (по Bhushan 1958 и сверке с PD и житиями). Только новые темы.
+
+- id: mc-sari-names
+  title: {ru: "Как звали сари: «вода Ганги», «искра пламени», «грозовая туча»", en: "What saris were called: 'Ganga water', 'spark of flame', 'storm cloud'"}
+  rubric: dress
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Имена сари из «Манаса-мангала» (Бехула выбирает наряд: *джатра-сиддхи*, «царь тканей», *манджа-пхул*, *агни-пхул*;
+      сари Падмы *ганга-джали*), из бенгальской «Рамаяны» (голубое с красной каймой и птицами) и вайшнавской поэзии
+      (синее *мегх-дамбур* Радхи поверх тонкой красной ткани), шёлковые *канча-пат*, *кала-пат*, *агун-пат*, *патер бхуни* —
+      Bhushan 1958, с. 83, 87 (приложение S. Bhattacharjee; редакции поэм не названы, ⚠ датировка каждого имени не
+      установлена: традиция «Манаса-мангала» начинается с Виджая Гупты, 1494, но многие редакции — XVI–XVIII вв.). Сверка
+      по PD: Sen 1920, с. 71 — ткани *мегхадамбур* («синие, как туча») и *маюрапекхам* («цвета павлиньего хвоста») в
+      бенгальских сказаниях. «Айн-и Акбари» (1590-е) знает бенгальскую ткань *гангаджал* (см. mc-muslin). Жития: Радха
+      облачена в тёмное (*шьяма*) шёлковое сари, второе одеяние — алое (*аруна-васана*), грудь покрыта лифом-*канчуликой* —
+      ЧЧ Мадхья 8.167–168; шёлковые сари женщин на свадьбе Вишвамбхары — Лочан, Ади ч. 10.84, ч. 14.135–137.
+    en: >-
+      Sari names from the Manasa-mangala (Behula chooses her dress: *jatra-siddhi*, the 'king of cloths', *manja-phul*,
+      *agni-phul*; Padma's *ganga-jali*), from the Bengali Ramayana (sky-blue with a red border with birds) and Vaishnava
+      poetry (Radha's dark-blue *megh-dambur* over a thin red cloth), and the silk *kancha-pat*, *kala-pat*, *agun-pat*,
+      *pater bhuni* — Bhushan 1958, pp. 83, 87 (appendix by S. Bhattacharjee; the recensions are not named; ⚠ the date of
+      each name is not established: the Manasa-mangala tradition begins with Vijay Gupta, 1494, but many recensions are
+      16th–18th c.). Checked in a PD book: Sen 1920, p. 71 — the cloths *meghadumbur* ('blue as a cloud') and
+      *mayurpekham* ('peacock-tail coloured') in Bengali tales. The Ain-i Akbari (1590s) knows the Bengal cloth
+      *gangajal* (see mc-muslin). Hagiography: Radha is clad in a dark (*shyama*) silk sari, her second garment is rosy
+      (*aruna-vasana*), and her breast is covered by a *kanchulika* bodice — CC Madhya 8.167–168; women in silk saris at
+      Vishvambhara's wedding — Lochana, Adi pt. 10.84, pt. 14.135–137.
+  text:
+    ru: >-
+      У бенгальского сари было имя, как у живого. В поэме о богине Манасе красавица Бехула перед танцем перебирает наряды:
+      сари «благополучного пути» с вышитыми плясунами, «царь тканей», белоснежное *манджа-пхул* — нить для него стоила
+      пятьдесят рупий за толу, — и останавливается на огненном *агни-пхул*, «искре пламени». Сама богиня опоясывается
+      тончайшим белым *ганга-джали* — «водой Ганги». Шёлковое сари звали *пат*: некрашеное — *канча-пат*, чёрное — *кала-пат*,
+      огненное — *агун-пат*. А любимое сари Радхи — тёмно-синее, «как скопище грозовых туч», *мегх-дамбур*: под ним — тонкая
+      алая ткань, как поют о Ней и поэты, и Кавираджа Госвами.
+    en: >-
+      A Bengali sari had a name, like a living thing. In the poem of the goddess Manasa the beautiful Behula, before her
+      dance, goes through her saris: the sari of 'a happy journey' embroidered with dancers, the 'king of cloths', the
+      snow-white *manja-phul*, whose thread cost fifty rupees a tola — and settles on the fiery *agni-phul*, the 'spark of
+      flame'. The goddess herself girds on the finest white *ganga-jali*, 'Ganga water'. A silk sari was a *pat*: undyed —
+      *kancha-pat*, black — *kala-pat*, flame-coloured — *agun-pat*. And Radha's beloved sari is dark blue, 'a gathering of
+      storm clouds', *megh-dambur*, with a thin rosy cloth beneath it, as the poets and Kaviraja Gosvami sing of Her.
+  hagiography: ["ЧЧ Мадхья 8.167–168", "Лочан, Ади-кханда, ч. 10, ст. 84", "Лочан, Ади-кханда, ч. 14, ст. 135–137"]
+  sources: ["Bhushan, The Costumes and Textiles of India (1958), p. 83, 86–87 (приложение S. Bhattacharjee)",
+            "Sen, Folk-Literature of Bengal (1920), p. 71 (Meghadumbur, Mayurpekham)"]
+  images: []
+  game: {model: "сундук с пятью сари: белое тонкое (ганга-джали), огненно-красное шёлковое (агун-пат), чёрное шёлковое (кала-пат), тёмно-синее (мегх-дамбур), белое с вышитыми фигурками; каждое — полотно ≈ 4,5 × 1,1 м", where: ["mishra-house/courtyard"], notes: "подсказка при наведении — имя сари и его значение"}
+  todo: "Найти имена сари в издании Виджая Гупты или Бипрадаса (1494–95), чтобы отделить имена XV в. от поздних редакций."
+
+- id: mc-jamdani
+  title: {ru: "Узор, вытканный на муслине (джамдани)", en: "Pattern woven into muslin (jamdani)"}
+  rubric: dress
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Техника — Bhushan 1958, с. 64, 85 (пересказ Taylor 1840, Дакка XIX в.): бумажный рисунок под основой, узорная нить
+      прокладывается бамбуковой щепкой, двое ткачей за одним станком; ровную кайму опытный мастер ткёт без образца.
+      Могольская казённая монополия на лучшие джамдани, центры Дакка, Надия, Шантипур — там же, с. 35, 85–86. ⚠ Слово
+      *джамдани* — персидское, могольского времени; для эпохи Махапрабху можно говорить лишь об узорчатых и расшитых тонких
+      тканях: «прекрасно расшитые сари» среди даров Ситы Тхакурани (ЧЧ Ади 13.113), вышитые шёлковые платки и парча
+      Бенгалии у Ма Хуаня (1433; см. mc-silk-kinds, mc-muslin). Ряды гусей-хамс, павлинов и журавлей на
+      тканях — в джайнских миниатюрах XV–XVI вв. (Bhushan, с. 85). Шантипур — город Адвайты Ачарьи.
+    en: >-
+      The technique — Bhushan 1958, pp. 64, 85 (retelling Taylor 1840, 19th-c. Dhaka): a paper design under the warp, the
+      pattern thread laid in with a bamboo splinter, two weavers at one loom; a regular border is woven by a skilled
+      master without a pattern. The Mughal state monopoly on the finest jamdani, the centres Dhaka, Nadia, Shantipur —
+      ibid., pp. 35, 85–86. ⚠ The word *jamdani* is Persian and Mughal-era; for Mahaprabhu's time one can speak only of
+      patterned and embroidered fine cloths: 'beautifully embroidered saris' among Sita Thakurani's gifts (CC Adi 13.113),
+      embroidered silk kerchiefs and brocade of Bengal in Ma Huan (1433; see mc-silk-kinds, mc-muslin).
+      Rows of hamsa geese, peacocks and cranes on cloth — in Jain miniatures of the 15th–16th c. (Bhushan, p. 85).
+      Shantipur is the town of Advaita Acharya.
+  text:
+    ru: >-
+      Самое дорогое, что ткали в Бенгалии, — тонкий муслин с узором, вытканным прямо на станке, а не вышитым потом иглой.
+      Под нити основы подкладывали рисунок на бумаге; дойдя до цветка, ткач бамбуковой щепкой проводил цветную или золотую
+      нить между нитями основы на ширину лепестка и прибивал бёрдом. Работали вдвоём, бок о бок, и лучший кусок ткали
+      месяцами. Позже, при Моголах, такие ткани назовут персидским словом *джамдани*; славились ими
+      Дакка, Надия и Шантипур — город Адвайты Ачарьи.
+    en: >-
+      The costliest thing woven in Bengal was fine muslin with a pattern woven in on the loom itself, not embroidered
+      afterwards with a needle. A paper design was laid under the warp; on reaching a flower the weaver ran a coloured or
+      gold thread with a bamboo splinter between the warp threads across the width of a petal and beat it in with the
+      reed. Two worked side by side, and the finest piece took
+      months. Later, under the Mughals, such
+      cloths would be called by the Persian word *jamdani*; Dhaka, Nadia and Shantipur, the town of Advaita Acharya, were
+      famous for them.
+  hagiography: ["ЧЧ Ади 13.113"]
+  sources: ["Bhushan, The Costumes and Textiles of India (1958), p. 35, 64, 85–86 (по Taylor 1840)"]
+  images: []
+  game: {model: "станок с ямой (см. mc-loom), двое ткачей рядом; белое полупрозрачное полотно с рядами мелких цветков-бутти; бумажный образец под основой; бамбуковые щепки-иглы", where: ["navadvipa/weavers"], notes: "мини-игра «проложи нить по рисунку»"}
+
+- id: mc-namabali
+  title: {ru: "Намабали — ткань с именами Бога (⚠ поздняя)", en: "Namabali — the cloth printed with God's names (⚠ later)"}
+  rubric: dress
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Bhushan 1958, с. 87: намабали — «самая традиционная» набивная ткань Бенгалии: стилизованные следы стоп, слова хвалы
+      Богу и цветочный узор, краска индийская красная по шафрановому полю; набивают в Муршидабаде; жрец набрасывает её на
+      плечи при свадебном обряде (XX в.). ⚠ Для эпохи Махапрабху не засвидетельствована: в житиях имена Бога пишут на теле
+      глиной-тилакой (см. mc-tilak-shikha-thread), а не набивают на ткани. В игре — только как поздний предмет или вовсе
+      не использовать в сценах 1486–1534 гг.
+    en: >-
+      Bhushan 1958, p. 87: the namabali is the 'most traditional' printed cloth of Bengal: stylised footprints, words in
+      praise of God and floral designs, printed in Indian red on a saffron ground; made in Murshidabad; the priest throws it
+      over his shoulders during the wedding rite (20th c.). ⚠ Not attested for Mahaprabhu's time: in the hagiographies the
+      names of God are written on the body with tilaka clay (see mc-tilak-shikha-thread), not printed on cloth. In the
+      game — only as a later object, or not used at all in scenes of 1486–1534.
+  text:
+    ru: >-
+      Нынешнего паломника легко узнать по шафрановой накидке, сплошь покрытой красными надписями «Харе Кришна» и следами
+      стоп Господа, — это *намабали*, «ряды имён». Её набивают деревянными штампами в Муршидабаде, и её же набрасывает на
+      плечи жрец на бенгальской свадьбе. Но во дни Махапрабху такой ткани, судя по житиям, не знали: преданные писали
+      имена Хари на собственном теле священной глиной, а носили простые белые или небелёные дхоти и накидки.
+    en: >-
+      A pilgrim today is easy to recognise by a saffron wrap covered all over with red 'Hare Krishna' and the Lord's
+      footprints — the *namabali*, 'rows of names'. It is printed with wooden blocks in Murshidabad, and a priest throws it
+      over his shoulders at a Bengali wedding. But in Mahaprabhu's day, judging by the hagiographies, there was no such
+      cloth: devotees wrote the names of Hari on their own bodies with sacred clay, and wore plain white or unbleached
+      dhotis and wraps.
+  hagiography: []
+  sources: ["Bhushan, The Costumes and Textiles of India (1958), p. 87"]
+  images: []
+  game: {model: "⚠ анахронизм для 1486–1534: не ставить на персонажей; допустимо только в разделе «как это выглядит сегодня»", where: [], notes: "карточка-предупреждение для художников"}
+  todo: "Проверить, когда намабали впервые упоминается (XVIII–XIX вв.?) — в PD-описаниях Муршидабада и вайшнавских обычаев."
