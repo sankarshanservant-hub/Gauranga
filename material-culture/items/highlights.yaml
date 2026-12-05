@@ -377,3 +377,324 @@
         mc-spirits-omens, mc-sutika-ghar]
   images: []
   game: {model: "—", where: ["mishra-house/sutika-ghar"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-prasad-market
+  kind: highlight
+  title: {ru: "Святыня на базаре: прасад, который продают", en: "Holiness at the market: prasada for sale"}
+  rubric: puri
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Продажа прасада лавочниками у Львиных ворот, Рагхунатха дас и прокисший прасад — ЧЧ Антья 6.315–322; угощение
+      Господа прасадом на 2 паны — Антья 10.154–156; амрита-гутика — Антья 10.118–126. Рынок прасада, «четыре варны
+      едят вместе» — Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 149–150 (через полвека после Господа);
+      20 000 вкушающих — «Айн-и Акбари» (1590-е).
+    en: >-
+      Sale of prasada by shopkeepers at the Lion Gate, Raghunatha Dasa and the soured prasada — CC Antya 6.315–322;
+      treating the Lord to 2 panas' worth of prasada — Antya 10.154–156; amrita-gutika — Antya 10.118–126. The prasada
+      market, 'the four varnas eat together' — Mukundaram, Chandi-mangal (c. 1590), ed. 1868, p. 149–150 (half a century
+      after the Lord); 20,000 partakers — the Ain-i Akbari (1590s).
+  text:
+    ru: >-
+      В Пури святыню продавали прямо на базаре: пищу, поднесённую Джаганнатхе, лавочники раскладывали у Львиных ворот, и
+      любой мог купить её на несколько пан каури. Поэт Мукундарам удивлялся, что здесь люди всех четырёх сословий едят
+      рис вместе, ведь прасад, говорит он, свят, как вода Ганги. Вокруг продавали дал, кхир, сахарные лотосы падма-чини,
+      хрустящие лепёшки, а рядом — жасмин в чашечках из листьев и бусы из туласи. По «Айн-и Акбари», остатками трапезы
+      Господа кормились двадцать тысяч человек. Непроданный рис лавочники через пару дней бросали коровам — и великий
+      отречённый Рагхунатха дас собирал его, отмывал и ел, а Махапрабху, отняв у него горсть, назвал это лакомством.
+    en: >-
+      In Puri holiness was sold right at the market: the food offered to Jagannatha was laid out by shopkeepers at the
+      Lion Gate, and anyone could buy it for a few panas of cowries. The poet Mukundaram marvelled that here people of
+      all four classes ate rice together, for prasada, he says, is as holy as Ganges water. Around it were sold dal,
+      khir, sugar lotuses (padma-chini), crisp wafers — and beside them jasmine in leaf cups and tulasi beads. By the Ain-i
+      Akbari, twenty thousand people fed on the remnants of the Lord's meals. Unsold rice the shopkeepers threw to the
+      cows after a couple of days — and the great renunciant Raghunatha Dasa gathered it, washed it and ate it, and
+      Mahaprabhu, snatching a handful from him, called it a delicacy.
+  hagiography: ["ЧЧ Антья 6.315–322", "ЧЧ Антья 10.146", "ЧЧ Антья 10.154–156", "ЧЧ Мадхья 6.39–45"]
+  sources: ["Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 149–150",
+            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 128"]
+  see: [mc-prasad-bazar, mc-mahaprasad, mc-jagannatha-sweets, mc-food-prices, mc-kitchen-purity, mc-shesha-prasad,
+        mc-hl-cowrie-chicken]
+  images: []
+  game: {model: "—", where: ["puri"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-king-sweeper
+  kind: highlight
+  title: {ru: "Царь с метлой перед колесницей", en: "A king with a broom before the chariot"}
+  rubric: puri
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Царь подметает дорогу золотой метлой и кропит сандаловой водой — ЧЧ Мадхья 13.15–18; колесницы — 13.8–28; уборка
+      Гундичи — 12.77–108. Обычай *чхера-панхара* как главная служба Гаджапати — The Cult of Jagannath (1978), Kulke,
+      Dash; раджа Кхурды во главе храмовых слуг — Hunter (1872, XIX в.); колесница о 16 колёсах — «Айн-и Акбари».
+    en: >-
+      The king sweeps the road with a golden broom and sprinkles sandal water — CC Madhya 13.15–18; the chariots —
+      13.8–28; cleaning the Gundicha — 12.77–108. The chhera-panhara rite as the Gajapati's chief service — The Cult of
+      Jagannath (1978), Kulke, Dash; the raja of Khurda heading the temple servants — Hunter (1872, 19th c.); the
+      sixteen-wheeled chariot — the Ain-i Akbari.
+  text:
+    ru: >-
+      Перед тем как огромная колесница Джаганнатхи сдвинется с места, дорогу перед ней подметает сам царь Ориссы.
+      Пратапарудра, владыка слонов и войск, брал метлу с золотой рукоятью и окроплял путь сандаловой водой — служение
+      самого низкого слуги, — и Махапрабху был счастлив видеть такое смирение. Обряд зовётся *чхера-панхара*, и в
+      Ориссе его считали главной службой царя перед Господом: по преданию, правитель Канчи когда-то отказал царю Ориссы,
+      презрительно назвав его «подметальщиком» Джаганнатхи. Накануне праздника и Сам Махапрабху с преданными мыл
+      храм Гундичи — выплёскивая воду из сотни новых кувшинов до самого потолка и натирая алтарь Своей одеждой.
+    en: >-
+      Before Jagannatha's huge chariot moves, the road in front of it is swept by the king of Orissa himself.
+      Prataparudra, lord of elephants and armies, took a broom with a golden handle and sprinkled the way with sandal
+      water — the service of the lowest servant — and Mahaprabhu rejoiced to see such humility. The rite is called
+      chhera-panhara, and in Orissa it was held to be the king's chief service before the Lord: legend says the ruler of
+      Kanchi once rebuffed the king of Orissa, scornfully calling him Jagannatha's 'sweeper'. On the eve of the
+      festival Mahaprabhu Himself with the devotees washed the Gundicha temple — throwing water from a hundred new jars up
+      to the very ceiling and polishing the altar with His own cloth.
+  hagiography: ["ЧЧ Мадхья 13.15–18", "ЧЧ Мадхья 13.8–28", "ЧЧ Мадхья 12.77–108"]
+  sources: ["Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Kulke, p. 205–207",
+            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Dash, p. 215, 217–218",
+            "Hunter, Orissa I (1872), с. 138 (XIX в.)",
+            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 128"]
+  see: [mc-king-sweeper, mc-rathayatra-chariots, mc-gundicha-cleaning, mc-kirtan-groups, mc-gajapati-court,
+        mc-king-attire, mc-dayitas]
+  images: []
+  game: {model: "—", where: ["puri"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-fourteen-mridangas
+  kind: highlight
+  title: {ru: "Четырнадцать мридангов разом", en: "Fourteen mridangas at once"}
+  rubric: music
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Семь групп и 14 мридангов — ЧЧ Мадхья 13.29–49; шествие против запрета Кази — ЧЧ Ади 17.121–226, ЧБ Мадхья 23;
+      устройство кхола (глиняный корпус) — по позднейшим данным (см. mc-mridanga-kartal); свидетельство Ачьютананды —
+      Mukherjee, The Cult of Jagannath (1978), p. 314–315.
+    en: >-
+      Seven parties and 14 mridangas — CC Madhya 13.29–49; the procession against the Kazi's ban — CC Adi 17.121–226,
+      CB Madhya 23; the build of the khol (clay body) — from later data (see mc-mridanga-kartal); Achyutananda's
+      testimony — Mukherjee, The Cult of Jagannath (1978), p. 314–315.
+  text:
+    ru: >-
+      На Ратха-ятре Махапрабху сам расставил преданных: семь групп киртана, в каждой — ведущий певец, пятеро
+      подпевающих, танцор и два игрока на мриданге. Четыре группы шли перед колесницей, две — по сторонам, одна позади, и
+      четырнадцать барабанов гремели разом. Мриданга-кхол — длинный барабан с двумя кожаными мембранами: широкая гудит
+      низко, узкая звенит высоко, а бронзовые караталы на шнурке держат ритм. Этот звук не всем нравился: в Навадвипе
+      Кази разбил мридангу и запретил киртан, — и тогда Господь вывел на улицы весь город с факелами и лампадами, и у
+      каждого порога стояли кувшины с водой, бананы и дурва. Орисский поэт Ачьютананда позже вспоминал, что и сам пел
+      в киртанах Гауранги.
+    en: >-
+      At the Ratha-yatra Mahaprabhu Himself arranged the devotees: seven kirtana parties, each with a lead singer, five
+      responders, a dancer and two mridanga players. Four parties went before the chariot, two at the sides, one behind,
+      and fourteen drums thundered at once. The mridanga or khol is a long drum with two skin heads: the wide one booms
+      low, the narrow one rings high, while bronze kartals on a cord keep the beat. Not everyone liked this sound: in
+      Navadvipa the Kazi broke a mridanga and banned kirtana — and then the Lord led the whole town into the streets with
+      torches and lamps, and at every threshold stood water jars, bananas and durva grass. The Oriya poet Achyutananda
+      later recalled that he too had sung in Gauranga's kirtanas.
+  hagiography: ["ЧЧ Мадхья 13.29–49", "ЧЧ Ади 17.121–150", "ЧЧ Ади 17.174–226", "ЧБ Мадхья 23.190",
+                "ЧБ Мадхья 23.251", "ЧБ Мадхья 23.303"]
+  sources: ["Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Mukherjee, p. 314–315"]
+  see: [mc-kirtan-groups, mc-mridanga-kartal, mc-kazi-nagar-kirtan, mc-house-kirtan, mc-torches, mc-wedding-instruments,
+        mc-rathayatra-chariots]
+  images: []
+  game: {model: "—", where: ["puri", "navadvipa"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-tiger-door
+  kind: highlight
+  title: {ru: "Дверь от тигров", en: "A door against tigers"}
+  rubric: nature
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Тигры и крокодилы у Чхатрабхоги — ЧБ Антья 2.135–136; Чайтанья дас и тигры — ЧБ Антья 5.426–429, ЧЧ Ади 11.20.
+      Хижины Сонаргаона с дверью «от тигров и лис», тигры у Танды — Фитч (1586); укротитель тигра — Ма Хуань (1433);
+      тигровые шкуры и когти на рынке — Мукундарам, «Чанди-мангал» (изд. 1868, с. 35–36).
+    en: >-
+      Tigers and crocodiles at Chhatrabhoga — CB Antya 2.135–136; Chaitanya Dasa and the tigers — CB Antya 5.426–429,
+      CC Adi 11.20. Sonargaon huts with a door 'against tigers and foxes', tigers near Tanda — Fitch (1586); the tiger
+      tamer — Ma Huan (1433); tiger skins and claws at market — Mukundaram, Chandi-mangal (ed. 1868, p. 35–36).
+  text:
+    ru: >-
+      Тигр в Бенгалии жил не только в далёком Сундарбане, но и в зарослях у рек, в двух шагах от деревень. Англичанин
+      Фитч видел у Сонаргаона хижины с маленькой дверцей — «от тигров и лис», а у Гауды — пустоши, где трава выше
+      человеческого роста и тигров множество. Лодочники на пути в Пури говорили: пристанешь к берегу — нападёт тигр,
+      перевернёшься — съедят крокодилы. На рынке тигровые шкуры покупали санньяси для сидения, а когти дети выменивали
+      на горсть рисовой сечки. По городам ходили укротители с тигром на железной цепи — бились со зверем во дворах
+      богатых домов и совали кулак ему в пасть. А Чайтанья дас, спутник Нитьянанды, опьянённый премой, гонялся за
+      тиграми и садился им на спину — и звери его не трогали.
+    en: >-
+      In Bengal the tiger lived not only in the distant Sundarbans but in the thickets by the rivers, a stone's throw
+      from the villages. The Englishman Fitch saw huts near Sonargaon with a small door — 'against tigers and foxes' —
+      and near Gauda wastelands where the grass grew taller than a man and tigers abounded. Boatmen on the way to Puri
+      said: land on the bank and a tiger attacks, capsize and the crocodiles eat you. At market sannyasis bought tiger
+      skins to sit on, and children bartered tiger claws for a handful of broken rice. Tamers roamed the towns with a
+      tiger on an iron chain, wrestling the beast in rich men's courtyards and thrusting a fist into its jaws. And
+      Chaitanya Dasa, a companion of Nityananda, intoxicated with prema, chased tigers and sat on their backs — and the
+      beasts did not touch him.
+  hagiography: ["ЧБ Антья 2.135–136", "ЧБ Антья 5.426–429", "ЧЧ Ади 11.20", "ЧЧ Мадхья 24.239"]
+  sources: ["Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 111, 113",
+            "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 438–439",
+            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 35–36"]
+  see: [mc-tiger, mc-tiger-tamer, mc-tiger-claw, mc-crocodiles, mc-phullara-market, mc-jharikhanda-animals,
+        mc-doors-bolts]
+  images: []
+  game: {model: "—", where: ["mishra-house/fence"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-measured-by-a-shout
+  kind: highlight
+  title: {ru: "Дорогу мерили криком, золото — семечком", en: "Roads measured by a shout, gold by a seed"}
+  rubric: town
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Меры в житиях — ЧЧ Ади 3.42, Антья 6.299, 13.123, Мадхья 5.146, Антья 6.153. Крош как расстояние слышимости крика —
+      Hobson-Jobson (1903), s.v. COSS; система мер — Prinsep (1858); весы *дата* — Пиреш (1512–15), с. 95; рати, маша,
+      тола, разный сер — Hobson-Jobson, Тарафдар (1965). Числа для XVI в. — частично реконструкция.
+    en: >-
+      Measures in the hagiographies — CC Adi 3.42, Antya 6.299, 13.123, Madhya 5.146, Antya 6.153. The krosh as the
+      distance a shout carries — Hobson-Jobson (1903), s.v. COSS; the system of measures — Prinsep (1858); the data
+      balance — Pires (1512–15), p. 95; ratti, masha, tola, the varying seer — Hobson-Jobson, Tarafdar (1965). Figures
+      for the 16th c. are partly reconstruction.
+  text:
+    ru: >-
+      Мерили телом и тем, что под рукой. Ширина пальца — ангула, пядь — витасти, локоть от сгиба до кончиков пальцев —
+      хаста: в Пури Говинда приносит Господу гирлянду Джаганнатхи «в четырнадцать локтей». Дорогу мерили крошами — а
+      крош изначально и есть расстояние, на которое долетает крик, три-четыре километра. Золото взвешивали на крошечных
+      весах, и гирькой служило алое с чёрным глазком семечко гунджи-рати; около ста рати составляли толу — Рагхунатха
+      посылает в дар «две толы золота». Рис и масло отвешивали серами и манами, но единого сера не было: в каждом
+      городе, а то и для каждого товара свой. Бенгальские весы-*дата*, по словам Пиреша, — просто деревянное коромысло
+      без чашек: товар подвязывали к концам.
+    en: >-
+      People measured with their bodies and with whatever was at hand. A finger's breadth was an angula, a span a
+      vitasti, the forearm from elbow to fingertips a hasta: in Puri Govinda brings the Lord a garland of Jagannatha
+      'fourteen cubits long'. Roads were measured in kroshas — and a krosh was originally the distance a shout carries,
+      three or four kilometres. Gold was weighed on tiny scales, and the weight was the scarlet, black-eyed seed of the
+      gunja, the ratti; about a hundred ratti made a tola — Raghunatha sends a gift of 'two tolas of gold'. Rice and oil
+      were weighed in seers and maunds, but there was no single seer: each town, even each commodity, had its own.
+      Bengal's data scales, says Pires, were simply a wooden beam without pans: the goods were tied to its ends.
+  hagiography: ["ЧЧ Ади 3.42", "ЧЧ Мадхья 5.146", "ЧЧ Антья 6.153", "ЧЧ Антья 6.299", "ЧЧ Антья 13.123"]
+  sources: ["Hobson-Jobson, 1903, s.v. COSS, RUTTEE, SEER, MAUND",
+            "J. Prinsep, Essays on Indian Antiquities… Useful Tables, 1858, vol. II, p. 96–97, 122",
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 95",
+            "Tarafdar, Husain Shahi Bengal (1965), с. 133, 152–156"]
+  see: [mc-length-distance, mc-weights-scales, mc-gunja, mc-gold-mohur, mc-road-to-puri, mc-hat-market]
+  images: []
+  game: {model: "—", where: ["navadvipa/market"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-new-pot-every-time
+  kind: highlight
+  title: {ru: "Горшок на один раз", en: "A pot used only once"}
+  rubric: kitchen
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Нимай на куче горшков — ЧЧ Ади 14.73–75, Мурари 1.6, Лочан Ади ч. 2.202–203; новые горшки для подношения — ЧЧ
+      Мадхья 3.53; уборка Гундичи сотней новых кувшинов — Мадхья 12.77–108. «Никогда не варят дважды в одном горшке» —
+      Линсхотен (1596). Правила чистой стряпни — по Achaya (1994), этнография и дхармашастры (см. mc-kitchen-purity).
+    en: >-
+      Nimai on the pot heap — CC Adi 14.73–75, Murari 1.6, Lochana Adi ch. 2.202–203; new pots for offering — CC Madhya
+      3.53; cleaning the Gundicha with a hundred new jars — Madhya 12.77–108. 'They never cook twice in the same pot' —
+      Linschoten (1596). The rules of pure cooking — after Achaya (1994), ethnography and dharmashastra (see
+      mc-kitchen-purity).
+  text:
+    ru: >-
+      Глиняные горшки-ханди стоили гроши, а чистота — дорого, поэтому осквернившийся горшок не отмывали, а выбрасывали.
+      Голландец Линсхотен удивлялся, что бенгальцы вообще не варят дважды в одном глиняном горшке, а всякий раз берут
+      новый, — отсюда у каждого дома росла куча битой посуды. Маленький Нимай, убегая от матери, уселся прямо на такую
+      кучу и в ответ на её упрёки произнёс речь о том, что чистое и нечистое — лишь представление ума, ведь всё
+      пронизано Господом; Шачи изумилась — но всё-таки отправила Его мыться в Ганге. Для Господа всегда брали новую
+      посуду: в Шантипуре угощение стояло в новых горшках, а храм Гундичи мыли водой из сотни новых кувшинов. И ели на
+      банановом листе, который после трапезы выбрасывали.
+    en: >-
+      Clay handi pots cost next to nothing while purity was precious, so a polluted pot was not washed but thrown away.
+      The Dutchman Linschoten was surprised that Bengalis never cook twice in the same clay pot but take a new one each
+      time — hence the heap of broken pottery that grew beside every house. Little Nimai, running from His mother, sat
+      down right on such a heap and, answering her reproaches, gave a speech that pure and impure are only notions of
+      the mind, since everything is pervaded by the Lord; Shachi was amazed — but sent Him to bathe in the Ganges all the
+      same. For the Lord new vessels were always used: at Shantipur the feast stood in new pots, and the Gundicha temple
+      was washed with water from a hundred new jars. And people ate from a banana leaf that was thrown away after the
+      meal.
+  hagiography: ["ЧЧ Ади 14.73–75", "Мурари 1, сарга 6 (ст. 9–16)", "Лочан, Ади-кханда, ч. 2, ст. 202–203",
+                "ЧЧ Мадхья 3.53", "ЧЧ Мадхья 12.77–108"]
+  sources: ["Linschoten (1596), Hakluyt Society 1885, т. I, с. 94",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 62–66",
+            "Hunter 1875, т. 2, с. 240–241 (глиняные горшки — ежемесячная статья расходов)"]
+  see: [mc-pot-heap, mc-handi, mc-kitchen-purity, mc-banana-leaf-plate, mc-potter-wheel, mc-leaf-cups,
+        mc-gundicha-cleaning]
+  images: []
+  game: {model: "—", where: ["mishra-house/backyard", "mishra-house/kitchen"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-banana-trunk-crossing
+  kind: highlight
+  title: {ru: "Через Гангу на банановом стволе", en: "Across the Ganges on a banana trunk"}
+  rubric: travel
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Переправа толпы — ЧБ Антья 1.185–194, 3.305–314, 3.383–385; лодочник и пёс, сборщики пошлин — ЧЧ Антья 1.18–20,
+      ЧБ Антья 2.164–185; 10–12 сборщиков — Пиреш (1512–15, со слов купцов), с. 95.
+    en: >-
+      The crowd's crossing — CB Antya 1.185–194, 3.305–314, 3.383–385; the boatman and the dog, toll-collectors — CC Antya
+      1.18–20, CB Antya 2.164–185; 10–12 collectors — Pires (1512–15, from merchants' reports), p. 95.
+  text:
+    ru: >-
+      Мостов через большие реки не было, и всё зависело от лодочника. Когда разнеслась весть, что Махапрабху пришёл к
+      Видья-вачаспати, к Ганге сбежались сотни тысяч людей: лодок не хватало, в каждую набивались сотни, и лодки
+      переворачивались. Тогда переправлялись как могли — вязали плоты, плыли, прижав к груди перевёрнутый глиняный горшок,
+      держались за срубленные стволы бананов, а за перевоз отдавали лодочнику свою верхнюю ткань. Вриндаван Дас пишет,
+      что под каждой тонущей лодкой по воле Господа вырастала отмель, и никто не утонул. На дороге в Пури у переправ
+      ждали сборщики пошлин — каждый со своей долей, — и однажды орисский лодочник ни за что не хотел пускать в лодку
+      собаку Шивананды Сена, пока тот не заплатил и за неё.
+    en: >-
+      There were no bridges over the great rivers, and everything depended on the boatman. When word spread that
+      Mahaprabhu had come to Vidya-vachaspati, hundreds of thousands rushed to the Ganges: there were not enough boats,
+      hundreds crammed into each, and the boats capsized. So people crossed however they could — they lashed rafts,
+      swam clutching an upturned clay pot to their chest, clung to felled banana trunks, and paid the boatman with their
+      upper cloth. Vrindavana Dasa writes that by the Lord's will a sandbank rose under every sinking boat and no one
+      drowned. On the road to Puri toll-collectors waited at the crossings — each with his own share — and once an Oriya
+      boatman flatly refused to let Shivananda Sena's dog into the boat until he paid for it too.
+  hagiography: ["ЧБ Антья 1.185–194", "ЧБ Антья 3.305–314", "ЧБ Антья 3.383–385", "ЧБ Антья 2.164–185",
+                "ЧЧ Антья 1.18–33"]
+  sources: ["Pires, Suma Oriental (ed. Cortesão 1944), p. 93, 95"]
+  see: [mc-crowd-crossing, mc-ferries-tolls, mc-boat-types, mc-banana-tree, mc-shivananda-dog, mc-road-to-puri,
+        mc-handi]
+  images: []
+  game: {model: "—", where: ["ganga-ghat"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-verse-in-the-thatch
+  kind: highlight
+  title: {ru: "Стих, спрятанный в соломенной крыше", en: "A verse hidden in the thatch"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Лист в кровле Рупы — ЧЧ Антья 1.80–81, 1.96–98; шлоки Сарвабхаумы — Мадхья 6.250–251; письмо Рупы — Мадхья
+      19.32–35; капли чернил Нимая — ЧБ Ади 6.46, 6.113. Бумага из коры — Ма Хуань (1433); бумажники-кагаджи —
+      Мукундарам (ок. 1590); стило в кулаке в Ориссе — «Айн-и Акбари» (1590-е).
+    en: >-
+      The leaf in Rupa's thatch — CC Antya 1.80–81, 1.96–98; Sarvabhauma's verses — Madhya 6.250–251; Rupa's letter —
+      Madhya 19.32–35; Nimai's ink drops — CB Adi 6.46, 6.113. Bark paper — Ma Huan (1433); kagaji paper-makers —
+      Mukundaram (c. 1590); the stylus held in the fist in Orissa — the Ain-i Akbari (1590s).
+  text:
+    ru: >-
+      Письма и стихи писали на пальмовых листьях: буквы процарапывали острым железным стилом и натирали сажей. В Ориссе,
+      по «Айн-и Акбари», стило держали в кулаке, а пером и чернилами почти не пользовались. Рупа Госвами, сочинив стих,
+      засунул лист в соломенную кровлю своей хижины и ушёл к морю — а Господь нашёл его, прочёл и пришёл в восторг; а почерк
+      Рупы, говорит «Чайтанья-чаритамрита», был подобен жемчужным ожерельям. В Бенгалии знали и бумагу: китайский посол писал, что её делают из
+      коры дерева и она гладкая, «как оленья кожа», а делали её мастера-*кагаджи*. Школьник Нимай писал тростниковым
+      пером и приходил домой в каплях чернил — Вриндаван Дас сравнивает их с пчёлами вокруг цветка чампаки.
+    en: >-
+      Letters and verses were written on palm leaves: the letters were scratched with a sharp iron stylus and rubbed
+      with soot. In Orissa, says the Ain-i Akbari, the stylus was held in the fist, and pen and ink were hardly used.
+      Rupa Gosvami, having composed a verse, tucked the leaf into the thatched roof of his hut and went off to the sea —
+      and the Lord found it, read it and was enraptured; and Rupa's handwriting, says the Chaitanya-charitamrita, was like strings of pearls. Bengal also
+      knew paper: a Chinese envoy wrote that it was made from tree bark and was smooth 'like deerskin', and it was made
+      by craftsmen called kagajis. The schoolboy Nimai wrote with a reed pen and came home spattered with ink — Vrindavana
+      Dasa likens the drops to bees around a champaka flower.
+  hagiography: ["ЧЧ Антья 1.80–81", "ЧЧ Антья 1.96–98", "ЧЧ Мадхья 6.250–251", "ЧЧ Мадхья 19.32–35",
+                "ЧБ Ади 6.46", "ЧБ Ади 6.113"]
+  sources: ["Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 440",
+            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 53–54",
+            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 126"]
+  see: [mc-palm-leaf-notes, mc-bark-paper, mc-manuscript-ink, mc-letters-riddles, mc-pathshala, mc-champaka]
+  images: []
+  game: {model: "—", where: ["puri"], notes: "сводная карточка «знаете ли вы»"}

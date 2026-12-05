@@ -15,3 +15,9 @@
 - mc-hl-bitter-name — имя «Нимай», тигриный коготь.
 
 Тупик: жираф в посольстве 1415 г. — в карточках и выписках нет (grep «жираф/giraffe» пуст), тема не взята.
+
+## Порция 2 (2026-12-05)
+- mc-hl-prasad-market, mc-hl-king-sweeper, mc-hl-fourteen-mridangas, mc-hl-tiger-door, mc-hl-measured-by-a-shout,
+  mc-hl-new-pot-every-time, mc-hl-banana-trunk-crossing, mc-hl-verse-in-the-thatch.
+- Легенда «Канчи-кавери» взята только как в mc-king-sweeper (отказ, «подметальщик»); подробностей о сватовстве в
+  карточках нет — не добавлялись.
