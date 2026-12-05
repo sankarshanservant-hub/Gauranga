@@ -66,6 +66,8 @@
 | R. Van M. Baumer (ed.), *Aspects of Bengali History and Society* (1975) | (доп.) | 65 МБ | сборник статей; есть ли главы о XV–XVI вв. — проверить оглавление | 2 |
 | *Social Formation in Medieval Bengal* (ISBN 8187337117) | (доп.) | 13 МБ | общество средневековой Бенгалии — автора и главы уточнить | 2 |
 
+Пиреш разобран 2026-12-05 (`research/pires-facts.md`): в файле только т. I; **нужен т. II** «Сумы» (глава о Малакке: бенгальский квартал, корабли, рис).
+
 Папка «Scriptures» пока пуста. **Всё ещё нет:** Zulekha Haque (№ 6), Moti Chandra (№ 7, если файл DLI — другая книга),
 M. A. Rahim (№ 8), O. M. Starza (№ 9), Haridas Das (№ 10), R. C. Majumdar (№ 12), Sanyal, Hasan, Mishra/Mahapatra,
 Hossain, *Tabaqat-i-Akbari* III.
