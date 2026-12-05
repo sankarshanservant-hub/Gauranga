@@ -173,14 +173,17 @@
       Форма вайшнавской тилаки в эпоху — проверить. Вне Бенгалии: Фитч (1586) на Ганге между Агрой и Бенаресом —
       брахманы каждое утро ставят метки на лоб, уши и горло «жёлтой массой», входят в реку со шнуром и перебирают его
       при молитве. «Хари-бхакти-виласа» (сер. XVI в., по De 1961): тело умащают сандалом и гопи-чанданой, рисуют
-      урдхва-пундру и знаки на двенадцати местах тела; формы — по обычаю своей сампрадаи.
+      урдхва-пундру и знаки на двенадцати местах тела; формы — по обычаю своей сампрадаи. Нормативное описание
+      урдхва-пундры (12 мест тела, промежуток посредине, глина-гопичандана) — ХБВ 4; карточки mc-hbv-gopichandana,
+      mc-hbv-tilaka-rules.
     en: >-
       Tilaka — CB Adi 12.245, 15.128; sacred thread — CB Adi 8.14, 8.186; Lochana, Adi-khanda pt. 1 v. 85 (gorochana
       tilaka). The form of Vaishnava tilaka in the period — to check. Outside Bengal: Fitch (1586) on the Ganga
       between Agra and Benares — Brahmins each morning mark forehead, ears and throat with 'a yellow paste', enter the
       river with the sacred thread and finger it in prayer. Hari-bhakti-vilasa (mid-16th c., after De 1961): the body
       is anointed with sandal and gopi-chandana, the urdhva-pundra and marks are drawn on twelve places of the body;
-      the forms follow one's sampradaya.
+      the forms follow one's sampradaya. Normative description of urdhva-pundra (12 places, a gap in the middle,
+      gopichandana clay) — HBV 4; cards mc-hbv-gopichandana, mc-hbv-tilaka-rules.
   text:
     ru: >-
       Облик брахмана-вайшнава: на лбу тилака — знак, нанесённый глиной, сандалом или горочаной; на макушке оставлен пучок
@@ -193,11 +196,12 @@
   hagiography: ["ЧБ Мадхья 7.63 (*ӯрдхва-пун̣д̣ра* из сандала)", "ЧЧ Мадхья 18.14 (тилака глиной Радха-кунды)", "ЧБ Ади 12.245", "ЧБ Ади 15.128", "ЧБ Ади 8.14", "ЧБ Ади 8.186", "Лочан, Ади-кханда, ч. 1, ст. 85"]
   sources: ["Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 100–101",
             "De, Early History of the Vaishnava Faith and Movement in Bengal (1961), с. 424–425 (по «Хари-бхакти-виласе»)",
-            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 131, 155, 157"]
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 131, 155, 157",
+            "Хари-бхакти-виласа 4.165–306 (санскр., ОД)"]
   images: [{file: "material-culture/img/belnos-1851-tilaka-signs-of-brahmins.jpg", license: "PD (Public Domain Mark 1.0)", author: "Sophie Charlotte Belnos", url: "https://wellcomecollection.org/works/f2877av8", note: "1851 (London: Day & Son).; Wellcome Collection — 580611i (b1580611x; image V0046127)."},
            {file: "material-culture/img/company-brahmin-japa-beads.jpg", license: "PD (Public Domain Mark 1.0)", author: "неизвестный индийский художник", url: "https://wellcomecollection.org/works/k2zgf6ww", note: "XIX в. (1800–1899?).; Wellcome Collection — 576052i (b15760522; image V0045540)."}]
   game: {model: "тилака — вертикальная (форма уточнить), шикха, шнур через левое плечо", where: []}
-  todo: "урдхва-пундра названа (ЧБ Мадхья 7.63); точный рисунок в XVI в. — вопрос к специалисту; см. также dress2.yaml"
+  todo: "Норма урдхва-пундры — ХБВ 4 (см. mc-hbv-tilaka-rules); какой рисунок носили именно в Навадвипе XVI в. — вопрос к специалисту."
 
 - id: mc-shankha-bangles
   title: {ru: "Раковинные браслеты (шакха) и железный браслет", en: "Conch-shell bangles (shankha) and the iron bangle"}

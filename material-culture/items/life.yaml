@@ -1495,14 +1495,17 @@
       близкие (ЧЧ Мадхья 14.68); бенгальцы приходят к Ратха-ятре и остаются на чатурмасью (ЧЧ Антья 1.93) или
       возвращаются сразу (ЧЧ Мадхья 16.86); «в сезон дождей идти нельзя — после Виджая-дашами», Господь уходит во
       Вриндаван в день Виджая-дашами (ЧЧ Мадхья 16.93–94); «в картику ещё холодно — лучше после Дола-ятры» (ЧЧ Мадхья
-      16.9). Календарь — mc-lunar-calendar.
+      16.9). Календарь — mc-lunar-calendar. ХБВ 15.61: в Шравану — без листовой зелени, в Бхадру — без простокваши, в
+      Ашвину — без молока, в Карттику — без «амиши» (для вайшнава — без бобов урад).
     en: >-
-      For the four months of the rainy season a sannyasi stays in one place: with Venkata Bhatta at Shrirangam (CC Madhya
-      9.84–86, 1.110–111), in Puri (CC Madhya 4.169 — Madhavendra; Antya 10.133); during chaturmasya only the closest
-      devotees invite the Lord (CC Madhya 14.68); the Bengalis come for the Ratha-yatra and stay for chaturmasya (CC
-      Antya 1.93) or go straight back (CC Madhya 16.86); 'one cannot travel in the rains — after Vijaya-dashami', and the
-      Lord sets out for Vrindavana on Vijaya-dashami (CC Madhya 16.93–94); 'Kartika is still cold — better after the
-      Dola-yatra' (CC Madhya 16.9). The calendar — mc-lunar-calendar.
+      For the four months of the rainy season a sannyasi stays in one place: with Venkata Bhatta at Shrirangam (CC
+      Madhya 9.84–86, 1.110–111), in Puri (CC Madhya 4.169 — Madhavendra; Antya 10.133); during chaturmasya only the
+      closest devotees invite the Lord (CC Madhya 14.68); the Bengalis come for the Ratha-yatra and stay for
+      chaturmasya (CC Antya 1.93) or go straight back (CC Madhya 16.86); 'one cannot travel in the rains — after
+      Vijaya-dashami', and the Lord sets out for Vrindavana on Vijaya-dashami (CC Madhya 16.93–94); 'Kartika is still
+      cold — better after the Dola-yatra' (CC Madhya 16.9). The calendar — mc-lunar-calendar. HBV 15.61: in Shravana
+      no leafy greens, in Bhadra no curd, in Ashvina no milk, in Karttika no 'amisha' (for a Vaishnava — no urad
+      beans).
   text:
     ru: >-
       Год странника подчинён дождям. С ашадхи по картику дороги размыты, реки разливаются, и санньяси на четыре месяца
@@ -1520,7 +1523,7 @@
       after the Dola-yatra — in winter, said His companions, 'it is still too cold'.
   hagiography: ["ЧЧ Мадхья 9.84–86", "ЧЧ Мадхья 1.110–111", "ЧЧ Мадхья 4.169", "ЧЧ Антья 10.133", "ЧЧ Мадхья 14.68",
                 "ЧЧ Антья 1.93", "ЧЧ Мадхья 16.86", "ЧЧ Мадхья 16.93–94", "ЧЧ Мадхья 16.9"]
-  sources: []
+  sources: ["Хари-бхакти-виласа 15.56–61 (изд. 1891, ОД)"]
   images: []
   game: {model: "смена сезонов на карте: дожди → размытые дороги, разлив; партия паломников прибывает к Ратха-ятре",
          where: ["puri/temple", "travel/road"], notes: "игровой календарь: окно путешествий — после Виджая-дашами"}

@@ -54,8 +54,14 @@
   rubric: rites
   era_evidence: hagiography
   evidence_note:
-    ru: "ЧБ Ади 2.211, 4.52; Лочан, Ади-кханда, ч. 2, ст. 130; торговец раковинами в Навадвипе — ЧБ Ади 12.146–149."
-    en: "CB Adi 2.211, 4.52; Lochana, Adi-khanda pt. 2 v. 130; a conch-seller in Navadvipa — CB Adi 12.146–149."
+    ru: >-
+      ЧБ Ади 2.211, 4.52; Лочан, Ади-кханда, ч. 2, ст. 130; торговец раковинами в Навадвипе — ЧБ Ади 12.146–149. ХБВ
+      6.155–175: колокольчик «вмещает все инструменты» — без музыки звонят в него; на нём изображения Гаруды и диска;
+      звонят при дхупе, арати, омовении (левой рукой — 8.2–6).
+    en: >-
+      CB Adi 2.211, 4.52; Lochana, Adi-khanda pt. 2 v. 130; a conch-seller in Navadvipa — CB Adi 12.146–149. HBV
+      6.155–175: the bell 'contains all instruments' — without music one rings it; it bears images of Garuda and the
+      discus; rung at dhupa, arati, bathing (with the left hand — 8.2–6).
   text:
     ru: >-
       Морская раковина-шанкха, в которую трубят, — голос благого начала: её звук открывает поклонение, праздник,
@@ -70,7 +76,8 @@
   hagiography: ["ЧЧ Мадхья 4.62 (омовение Божества ароматной водой из раковины)", "ЧБ Ади 2.211", "ЧБ Ади 4.52", "Лочан, Ади-кханда, ч. 2, ст. 130", "ЧБ Ади 12.146–149"]
   sources: ["Bose 1881, с. 24–25 (раковиной возвещают рождение мальчика; молчание раковины — знак горя)",
             "Sen 1911, с. 171 (женщины трубят в раковины при рождении)",
-            "Michell (ed.), Brick Temples of Bengal (1983), p. 157 (аскеты с колокольчиками и раковинами — терракота Баранагара, XVIII в.)"]
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 157 (аскеты с колокольчиками и раковинами — терракота Баранагара, XVIII в.)",
+            "Хари-бхакти-виласа 6.155–175, 8.2–6 (санскр., ОД)"]
   images: [{file: "material-culture/img/solvyns-1799-brahmin-conch-and-bell.jpg", license: "PD (Public Domain Mark 1.0)", author: "François Balthazar Solvyns", url: "https://wellcomecollection.org/works/c7q2nna4", note: "1799.; Wellcome Collection — 31179i (b11890186; image V0050393ER)."}]
   game: {model: "белая раковина Turbinella pyrum со срезанной верхушкой; медный колокольчик с рукоятью",
          where: ["mishra-house/thakur-ghar", "mishra-house/courtyard"]}
@@ -110,14 +117,17 @@
       проверить по PD. Отдельная временная хижина для родов — по Сену (1920), обычай «более шестисот лет»; железо у
       входа — Risley 1891 (Орисса). Исследования (по поэмам кон. XVI в.): в родильной хижине разжигают огонь соломой,
       выдернутой из кровли, у двери кладут коровий череп от сглаза; Шаштхи — при родах и на 6-й день — Raychaudhuri
-      1953.
+      1953. Тот же набор оберегов (пест у двери, огонь, светильник, меч, горчица, образ Шаштхи) ХБВ 15.416–431
+      предписывает для «родильной комнаты» Джанмаштами — см. mc-hbv-janmashtami-sutika.
     en: >-
       The fact itself — CB Adi 4.18 (the time to 'leave the mother's room for the first time' after a month) and CC
       Adi 13.118 (first outing and bath after childbirth). The arrangement (a separate hut, fire at the door, iron,
       the period of impurity) follows ethnography — to verify in PD sources. A separate temporary hut for childbirth —
       per Sen (1920), a custom 'for over six hundred years'; iron at the door — Risley 1891 (Orissa). Studies (after
       late-16th-c. poems): in the birth hut a fire is lit with straw pulled from the roof, and a cow's skull is laid
-      at the door against the evil eye; Shashthi at birth and on the 6th day — Raychaudhuri 1953.
+      at the door against the evil eye; Shashthi at birth and on the 6th day — Raychaudhuri 1953. HBV 15.416–431
+      prescribes the same guards (pestle at the door, fire, lamp, sword, mustard, Shashthi image) for the Janmashtami
+      'birth room'.
   text:
     ru: >-
       Роды проходили в особой комнате или наскоро поставленной хижине (сутика-гхар, атур-гхар). Мать с младенцем жила
@@ -134,7 +144,8 @@
             "Bose 1881, с. 22–25 (Sootikaghur/Antoorghur; мужчин не пускают; красная кайма; изображения Шаштхи из навоза у порога)",
             "Risley 1891, т. 1, с. 289 (Орисса: отдельный дом, тепло, железные гвозди в косяках, ветви у двери, 21 день)",
             "Day 1874, с. 29 (родильная — в хижине с дхенки)",
-            "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 213"]
+            "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 213",
+            "Хари-бхакти-виласа 15.416–431 (изд. 1891, ОД)"]
   images: []
   game: {model: "маленькая хижина-чала у дерева ним, у входа — горшок с тлеющим огнём, на двери — железный серп/нож?",
          where: ["mishra-house/sutika-ghar"], notes: "обереги показывать как народный обычай, не как веру Мишры"}

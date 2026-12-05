@@ -57,7 +57,8 @@
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 68–69, s.v. festival and temple foods; p. 250–251, s.v. temple foods",
             "Achaya, Indian Food: A Historical Companion (1994), p. 65, 68",
             "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Tripathi, p. 286–287, 300–302",
-            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Hein, p. 442"]
+            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Hein, p. 442",
+            "Хари-бхакти-виласа 9.326–356 (санскр., ОД)"]
   images: [{file: "material-culture/img/puri-painting-jagannath-temple-pilgrims.jpg", license: "PD (Public Domain Mark 1.0)", author: "живописец-читракар из Пури (патачитра, «карта храма»)", url: "https://wellcomecollection.org/works/ma8nvaca", note: "ок. 1880–1910.; Wellcome Collection — 45186i (b12029981), холст, темпера, 122 × 194,5 см."}]
   game: {model: "стопка новых глиняных горшков с рисом и овощами, перевязанных; корзины", where: ["puri/temple-kitchen"]}
 
@@ -78,7 +79,8 @@
       Ратха-ятре «Шри-суктой»; (p. 261, совр.) деревянные фигуры на колесницах — боковые божества, апсары, кони — при
       Наваколеваре хоронят вместе с прежними телами и режут заново. Kulke (p. 330–331): ок. 1607–1610 раджпут Кешо Дас
       Мару напал на Пури во время Ратха-ятры и сжёг колесницы; в 1633 г. Брутон видел на колеснице могольского
-      чиновника под навесом (XVII в.).
+      чиновника под навесом (XVII в.). ХБВ 14.104 велит гаудия-вайшнавам справлять Ратха-ятру в те же дни, что в Пури;
+      16.176–183 — колесница Господа на Прабодхини (см. mc-hbv-prabodhini-ratha).
     en: >-
       CC Madhya 13.8–28: three chariots, silk cloth, mirrors, a canopy, a banner, gongs and bells; the dayitas carry
       the Deity on silk ropes over tuli cushions; the road is strewn with white sand; the chariot is pulled by gaudas.
@@ -92,7 +94,8 @@
       wooden figures on the chariots — side deities, apsaras, horses — are buried with the former bodies at
       Navakalevara and carved anew. Kulke (pp. 330–331): c. 1607–1610 the Rajput Kesho Das Maru attacked Puri during
       Ratha-yatra and burnt the chariots; in 1633 Bruton saw a Mughal official sitting on the chariot under a canopy
-      (17th c.).
+      (17th c.). HBV 14.104 bids Gaudiya Vaishnavas keep Ratha-yatra on the same days as at Puri; 16.176–183 — the
+      Lord's chariot on Prabodhini.
   text:
     ru: >-
       На Ратха-ятру Джаганнатха, Баладева и Субхадра выезжают на трёх огромных деревянных колесницах, «высоких, как гора
@@ -111,7 +114,8 @@
             "Hunter, Orissa (1872), т. I, с. 132–133 (XIX в.)",
             "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Tripathi, p. 55, 261",
             "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Kulke, p. 330–331",
-            "Michell (ed.), Brick Temples of Bengal (1983), p. 179; fig. 783 (бенгальская колесница, XIX в.)"]
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 179; fig. 783 (бенгальская колесница, XIX в.)",
+            "Хари-бхакти-виласа 14.104, 16.175–183 (изд. 1891, ОД)"]
   images: [{file: "material-culture/img/puri-painting-jagannath-temple-pilgrims.jpg", license: "PD (Public Domain Mark 1.0)", author: "живописец-читракар из Пури (патачитра, «карта храма»)", url: "https://wellcomecollection.org/works/ma8nvaca", note: "ок. 1880–1910.; Wellcome Collection — 45186i (b12029981), холст, темпера, 122 × 194,5 см."}]
   visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 783 (PDF 362)", "shows": "пилястра процессионной колесницы Джаганнатхи (Бенгалия), сер. XIX в., V&A: ярусы всадников на конях с завитыми гривами", "use": "резное убранство колесницы; ⚠ бенгальская колесница XIX в., не Пури 1500 г."}]
   game: {model: "три колесницы (размеры — по PD XIX в., ждут проверки), канаты, песок на Бада-данде",

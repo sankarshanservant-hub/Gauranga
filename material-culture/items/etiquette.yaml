@@ -30,7 +30,8 @@
       a person gives up pride, and Mahaprabhu, the Lord Himself, set the example by bowing even to junior Vaishnavas.
       The noble Ramananda Raya, seeing the radiant sannyasi on the bank of the Godavari, at once fell flat before Him.
   hagiography: ["ЧЧ Мадхья 1.185", "ЧЧ Мадхья 4.66", "ЧЧ Мадхья 8.19", "ЧБ Антья 8.150–153"]
-  sources: ["Ward 1863, p. xlv (простирание, когда «восемь членов» касаются земли; так кланяются и знатным людям)"]
+  sources: ["Ward 1863, p. xlv (простирание, когда «восемь членов» касаются земли; так кланяются и знатным людям)",
+            "Хари-бхакти-виласа 8 (пранама), 10.319–325 (санскр., ОД)"]
   images: []
   game: {model: "анимация: полный поклон ниц; женский поклон на коленях (панчанга)", where: ["mishra-house/courtyard"],
          notes: "кнопка «поклониться» — базовый жест персонажа"}
@@ -134,7 +135,7 @@
       the disease vanished. In Vaishnava society the embrace is a sign that love of Krishna stands above birth.
   hagiography: ["ЧЧ Мадхья 8.20–27", "ЧЧ Мадхья 7.136–146", "ЧБ Ади 8.29", "ЧБ Мадхья 1.307", "ЧБ Мадхья 20.127",
                 "ЧЧ Ади 17.216"]
-  sources: []
+  sources: ["Хари-бхакти-виласа 10.319–325 (санскр., ОД)"]
   images: []
   game: {model: "анимация объятия", where: ["godavari/ghat", "navadvipa/lane"]}
 
@@ -493,7 +494,8 @@
                 "ЧЧ Мадхья 6.217", "ЧЧ Антья 16.89–90"]
   sources: ["Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 105–106",
             "Ganguly, Orissa and Her Remains (1912), с. 410–411",
-            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Tripathi, p. 286–287, 302"]
+            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Tripathi, p. 286–287, 302",
+            "Хари-бхакти-виласа 4.1–39, 8 (оскорбления в храме; санскр., ОД)"]
   images: []
   game: {model: "Львиные врата, раскалённый песок у моря (дорога Санатаны), роща Сиддха-бакула",
          where: ["puri/lion-gate", "puri/siddha-bakula"]}

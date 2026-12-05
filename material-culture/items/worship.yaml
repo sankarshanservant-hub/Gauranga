@@ -13,7 +13,10 @@
       различен. «Хари-бхакти-виласа» (сер. XVI в., по De 1961): утреннее служение — вода для полоскания рта и зубная
       палочка, ачаман, полотенце, растирание, новая одежда, сиденье, вода для стоп, сандал и агару, туласи и бетель с
       камфарой, тилак на теле Господа, царские одежды, чамара, зонт, обувь, зеркало, музыка, пение, танец, арати,
-      гимны, дандават.
+      гимны, дандават. ХБВ 11.120–121: 16 упачар — сиденье, приветствие, аргхья, падья, ачаманья, мадхупарка, ачамана,
+      омовение, одежда, украшения, паста, цветы, дхупа, светильник, найведья, поклон; 11.123 — 10 или 5 (паста, цветы,
+      дхупа, светильник, найведья); 11.126–128 — некоторые считают 64 (с утренним пробуждением под музыку и
+      зубочисткой). Порядок сверен — см. mc-hbv-puja-layout.
     en: >-
       The list of offerings — CB Madhya 9.46–48 (padya, arghya, achamani, gandha, pushpa, dhupa, pradipa, naivedya,
       vastra… shodasha upachara), CB Madhya 2.135–136, 6.105–110; CC Madhya 4.59–66, 4.80. The full order of the
@@ -21,7 +24,9 @@
       Hari-bhakti-vilasa (mid-16th c., after De 1961): the morning service — water for rinsing the mouth and a
       tooth-stick, achamana, towel, massage, new cloth, seat, water for the feet, sandal and agaru, tulasi and betel
       with camphor, tilaka on the Lord's body, royal garments, chamara, umbrella, shoes, mirror, music, song, dance,
-      arati, hymns, dandavat.
+      arati, hymns, dandavat. HBV 11.120–121: 16 upacharas — seat, welcome, arghya, padya, achamaniya, madhuparka,
+      achamana, bath, cloth, ornaments, paste, flowers, dhupa, lamp, naivedya, obeisance; 11.123 — 10 or 5 (paste,
+      flowers, dhupa, lamp, naivedya); 11.126–128 — some count 64 (starting with waking to music and a tooth-twig).
   text:
     ru: >-
       Божеству служат как самому дорогому и почётному Гостю. Сначала предлагают сиденье-престол, затем воду для
@@ -40,12 +45,12 @@
   hagiography: ["ЧБ Мадхья 9.46–50", "ЧБ Мадхья 2.135–136", "ЧБ Мадхья 6.105–110", "ЧБ Антья 10.98",
                 "ЧЧ Мадхья 4.59–66", "ЧЧ Мадхья 4.80", "ЧЧ Ади 3.103 (лист туласи и пригоршня воды)"]
   sources: ["Ward 1863, p. xliv–xlv (16 обрядов: престол, вода для стоп и рта, омовение из раковины под колокольчик, одежды, шнур, тилака, цветы, курение, лампада на гхи, еда, простирание, обход, прощание)",
-            "De, Early History of the Vaishnava Faith and Movement in Bengal (1961), с. 457 (по «Хари-бхакти-виласе»)"]
+            "De, Early History of the Vaishnava Faith and Movement in Bengal (1961), с. 457 (по «Хари-бхакти-виласе»)",
+            "Хари-бхакти-виласа 11.120–128 (санскр., ОД)"]
   images: []
   game: {model: "низкий престол (синхасана) с Божеством; перед ним медные чашечки для падьи, аргхьи, ачамании,
          поднос с цветами, сандалом, лампадой, курильницей", where: ["mishra-house/thakur-ghar"],
          notes: "мини-игра: подносить упачары в правильном порядке; Божество — Сам Господь"}
-  todo: "сверить порядок 16 упачар по «Хари-бхакти-виласе» (XVI в., Гопала Бхатта) — если есть ОД-перевод"
 
 - id: mc-abhisheka
   title: {ru: "Абхишека — омовение Господа", en: "Abhisheka — the bathing of the Lord"}
@@ -57,13 +62,15 @@
       гхи, вода из 100 сосудов, раковина) и ЧБ Мадхья 9.25–43 (вода Ганги, процеженная через ткань, с камфарой и
       «четырьмя равными» благовониями, мантры Пуруша-сукты, 108 кувшинов). Эпоха: «Айн-и Акбари» (1590-е) о Пури —
       Джаганнатху, Баладеву и Субхадру омывают шесть раз в день и каждый раз одевают заново (см.
-      mc-jagannatha-six-baths).
+      mc-jagannatha-six-baths). Нормы омовения Божества (пять нектаров, благовонные воды, вытирание тонкой тканью) —
+      ХБВ вил. 6.
     en: >-
       In detail — CC Madhya 4.55–63 (Madhavendra Puri installs Gopala: 900 pots, oil, panchagavya, panchamrita, ghee,
       water from 100 vessels, a conch) and CB Madhya 9.25–43 (Ganga water strained through cloth, with camphor and the
       "four equal" fragrances, the Purusha-sukta mantras, 108 pots). Period: Ain-i Akbari (1590s) on Puri —
       Jagannatha, Baladeva and Subhadra are bathed six times a day and dressed anew each time (see
-      mc-jagannatha-six-baths).
+      mc-jagannatha-six-baths). Norms for bathing the Deity (five nectars, scented waters, drying with fine cloth) —
+      HBV vilasa 6.
   text:
     ru: >-
       Торжественное омовение Божества — праздник для всей округи. Когда Мадхавендра Пури устанавливал Гопала, местные
@@ -81,7 +88,8 @@
       Purusha-sukta; even Shrivasa's servants carried water, and the Lord renamed the maid Duhkhi ("Sorrowful") as
       Sukhi — "Happy".
   hagiography: ["ЧЧ Мадхья 4.55–63", "ЧБ Мадхья 9.25–43"]
-  sources: ["Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 128"]
+  sources: ["Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 128",
+            "Хари-бхакти-виласа 6 (снапаника; санскр., ОД)"]
   images: []
   game: {model: "ряды глиняных кувшинов (гхата) с водой, белая раковина для омовения, медный таз (тамракунда),
          тонкая ткань для процеживания", where: ["navadvipa/shrivasa-house", "mishra-house/thakur-ghar"]}
@@ -95,12 +103,14 @@
       Арати в храмах и домах — ЧЧ Мадхья 3.58–59, 4.66, 4.80, 4.121–122, 4.209 (мангала-арати), 5.139; Антья 16.88
       (утреннее арати под раковины и колокола); лампада с пятью фитилями (*пан̃ча-ш́икха̄*) — ЧБ Мадхья 6.109; с семью
       — ЧБ Ади 15.168; арати панды Махапрабху в Пури — Лочан, Мадхья-кханда, ч. 22, ст. 210. Многорожковый медный
-      светильник для арати — Mukharji 1888 (поздн.).
+      светильник для арати — Mukharji 1888 (поздн.). ХБВ 8.39–46: светильник — на камфоре или коровьем гхи (иначе
+      душистое масло), без животного жира, фитиль не красный и не синий.
     en: >-
       Arati in temples and homes — CC Madhya 3.58–59, 4.66, 4.80, 4.121–122, 4.209 (mangala-arati), 5.139; Antya 16.88
       (morning arati with conches and bells); a five-flamed lamp (pancha-shikha) — CB Madhya 6.109; seven-wicked — CB
       Adi 15.168; a panda's arati to Mahaprabhu in Puri — Lochana, Madhya-khanda pt. 22 v. 210. The many-branched
-      copper arati lamp — Mukharji 1888 (later).
+      copper arati lamp — Mukharji 1888 (later). HBV 8.39–46: the lamp burns camphor or cow's ghee (else fragrant
+      oil), no animal fat, no red or blue wick.
   text:
     ru: >-
       После подношения пищи раздаётся звон колокольчика и голос раковины — начинается арати. Служитель медленно
@@ -119,7 +129,8 @@
   hagiography: ["ЧЧ Мадхья 3.58–59", "ЧЧ Мадхья 4.66", "ЧЧ Мадхья 4.80", "ЧЧ Мадхья 4.121–122", "ЧЧ Мадхья 4.209",
                 "ЧЧ Мадхья 5.139", "ЧЧ Антья 16.88", "ЧБ Мадхья 6.109", "ЧБ Ади 15.168",
                 "Лочан, Мадхья-кханда, ч. 22, ст. 210"]
-  sources: ["Mukharji 1888, p. 186–187 (медный светильник с одним или многими рожками для арати)"]
+  sources: ["Mukharji 1888, p. 186–187 (медный светильник с одним или многими рожками для арати)",
+            "Хари-бхакти-виласа 8.37–95 (санскр., ОД)"]
   images: []
   game: {model: "медный светильник-панчапрадипа на ручке (5 чашечек с фитилями), раковина на подставке, колокольчик,
          чамара", where: ["mishra-house/thakur-ghar", "puri/jagannatha-temple"],
@@ -160,7 +171,8 @@
                 "ЧБ Антья 9.49", "ЧБ Антья 8.104", "ЧБ Антья 8.110", "ЧБ Мадхья 7.62"]
   sources: ["HJ 1903, s.v. CHOWRY, p. 214–215 (чамара — хвост тибетского яка на украшенной рукояти, знак царской власти)",
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 181, 215",
-            "Michell (ed.), Brick Temples of Bengal (1983), p. 138, 144, 172 (гопи с опахалами и чамарами; гайен панчали с чамарой в правой руке)"]
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 138, 144, 172 (гопи с опахалами и чамарами; гайен панчали с чамарой в правой руке)",
+            "Хари-бхакти-виласа 8.227–234 (санскр., ОД)"]
   images: []
   game: {model: "чамара: белый пучок хвоста яка ~45 см на рукояти 25 см (дерево/серебро); зонт-чхатра с бахромой;
          веер из пальмового листа", where: ["mishra-house/thakur-ghar", "navadvipa/shrivasa-house"]}
@@ -176,14 +188,18 @@
       3.42; 4.62, 4.65; ЧБ Мадхья 9.46–47). Медь как металл чистоты для обрядов — по Mukharji (канса для этого «не
       достаточно чиста»). Эпоха: «Хари-бхакти-виласа» (сер. XVI в., по De 1961) — утварь для служения из золота,
       серебра, глины, колокольной бронзы, но предпочтительна медь (для мадхупарки — не медь: молочное в ней портится);
-      перед Божеством ставят мангала-гхату.
+      перед Божеством ставят мангала-гхату. ХБВ 4.57–71: медь чистят кислым (тамаринд), кансу — золой с водой, золото,
+      серебро, камень — водой, глину — обжигом; 8.115–117: посуда бхоги — золото, серебро, медь, канса, глина, листья
+      палаши и лотоса.
     en: >-
       The names and shapes — Mukharji 1888, p. 186–187 (19th-c. Bengal, traditional names). The hagiographies give the
       functions: water for feet and mouth, a conch for bathing, vessels of scented water, a metal tray (CC Madhya
       3.42; 4.62, 4.65; CB Madhya 9.46–47). Copper as the pure metal for ritual — per Mukharji (bell-metal is "not
       pure enough"). Period: Hari-bhakti-vilasa (mid-16th c., after De 1961) — vessels for worship of gold, silver,
       clay, bell-metal, but copper is preferred (not copper for madhuparka: milk products spoil in it); a
-      mangala-ghata is set before the Deity.
+      mangala-ghata is set before the Deity. HBV 4.57–71: copper is cleaned with sour (tamarind), kansa with ash and
+      water, gold, silver, stone with water, clay by firing; 8.115–117: bhoga vessels of gold, silver, copper, kansa,
+      clay, palasha and lotus leaves.
   text:
     ru: >-
       Для служения Божеству в Бенгалии брали медь: колокольную бронзу-кансу считали недостаточно чистой. На подносе
@@ -200,7 +216,8 @@
   hagiography: ["ЧЧ Мадхья 3.42", "ЧЧ Мадхья 4.62", "ЧЧ Мадхья 4.65", "ЧБ Мадхья 9.46–47"]
   sources: ["Mukharji 1888, p. 186–187 (kosha, kushi, tamrakunda, pushpa-patra, saji, чашечки для сандала, светильник для арати; медь — для обрядов)",
             "Mukharji 1888, p. 157, 186 (канса не годится для обрядов)",
-            "De, Early History of the Vaishnava Faith and Movement in Bengal (1961), с. 456 (по «Хари-бхакти-виласе»)"]
+            "De, Early History of the Vaishnava Faith and Movement in Bengal (1961), с. 456 (по «Хари-бхакти-виласе»)",
+            "Хари-бхакти-виласа 4.57–71, 8.115–117 (санскр., ОД)"]
   images: []
   game: {model: "коша ~20 см (вытянутая чаша-лепесток) с ложечкой кушӣ 12 см; тамракунда Ø 25–30 см; плетёная
          корзинка саджи с дугой-ручкой", where: ["mishra-house/thakur-ghar"]}
@@ -236,7 +253,7 @@
       temple servants ground sandal every day until it was used up.
   hagiography: ["ЧЧ Мадхья 4.106–107", "ЧЧ Мадхья 4.150–168", "ЧБ Мадхья 9.43", "ЧБ Мадхья 9.49",
                 "ЧБ Мадхья 6.106–107", "ЧБ Ади 14.42", "ЧБ Мадхья 7.63", "ЧЧ Ади 17.39"]
-  sources: []
+  sources: ["Хари-бхакти-виласа 6 (гандха), 8.220–230 (санскр., ОД)"]
   images: []
   game: {model: "плоский камень для растирания сандала (~25×20 см), палочка сандалового дерева, медная чашечка с
          пастой", where: ["mishra-house/thakur-ghar", "remuna/gopinatha-temple"]}
@@ -248,13 +265,16 @@
   era_evidence: hagiography
   evidence_note:
     ru: >-
-      Манджари в сандале на стопы — ЧБ Мадхья 6.107, 9.49; лист туласи на каждом блюде — ЧЧ Мадхья 3.56; туласи и
-      вода — ЧЧ Ади 3.103–107; Махапрабху сажает туласи в маленький горшок, её несут перед Ним во время счётной джапы
-      и ставят рядом — ЧБ Антья 8.154–161. Двор с туласи-манчей — см. mc-tulasi-mancha.
+      Манджари в сандале на стопы — ЧБ Мадхья 6.107, 9.49; лист туласи на каждом блюде — ЧЧ Мадхья 3.56; туласи и вода
+      — ЧЧ Ади 3.103–107; Махапрабху сажает туласи в маленький горшок, её несут перед Ним во время счётной джапы и
+      ставят рядом — ЧБ Антья 8.154–161. Двор с туласи-манчей — см. mc-tulasi-mancha. Полный свод правил о туласи
+      (сбор листьев, роща, полив, дерево туласи для огня и чёток) — ХБВ 7 и 9.98–199; см. mc-hbv-tulasi-grove.
     en: >-
       Buds in sandal placed on the feet — CB Madhya 6.107, 9.49; a tulasi leaf on every dish — CC Madhya 3.56; tulasi
       and water — CC Adi 3.103–107; Mahaprabhu plants tulasi in a small pot, which is carried before Him during His
-      counted japa and set beside Him — CB Antya 8.154–161. The courtyard tulasi platform — see mc-tulasi-mancha.
+      counted japa and set beside Him — CB Antya 8.154–161. The courtyard tulasi platform — see mc-tulasi-mancha. The
+      full code on tulasi (picking, grove, watering, tulasi wood for fire and beads) — HBV 7 and 9.98–199; see
+      mc-hbv-tulasi-grove.
   text:
     ru: >-
       Без туласи подношение Вишну не полно: лист кладут на каждое блюдо, а соцветия-манджари, обмакнутые в
@@ -269,7 +289,7 @@
       live, like a fish without water." When He walked chanting the holy names someone carried tulasi before Him, and
       when He sat down to chant the pot was set beside Him, and the Lord gazed at her unceasingly.
   hagiography: ["ЧБ Антья 8.154–161", "ЧБ Мадхья 6.107", "ЧБ Мадхья 9.49", "ЧЧ Мадхья 3.56", "ЧЧ Ади 3.103–107"]
-  sources: []
+  sources: ["Хари-бхакти-виласа 7 (изд. 1909), 9.98–199 (санскр., ОД)"]
   images: []
   game: {model: "маленький глиняный горшок с кустиком туласи (высота горшка ~15 см); манджари — фиолетовые колоски",
          where: ["puri/gambhira", "mishra-house/thakur-ghar"], codex: hs_tulasi}
@@ -672,18 +692,20 @@
   evidence_note:
     ru: >-
       Харидас — 300 000 имён в день как обет — ЧЧ Ади 10.43; Антья 3.113–125, 3.139, 3.175, 3.238; 4.101; 7.46;
-      11.19–24; «лакшешвара» (100 000 в день) — ЧБ Антья 9.118–125; Джагай и Мадхай — 200 000 (ЧБ Мадхья 15.5);
-      счёт на пальцах с отметками на теле — ЧЧ Антья 9.56–57; *сан̇кхйа̄-на̄ма* Махапрабху — ЧБ Антья 8.157–161; джапа на
+      11.19–24; «лакшешвара» (100 000 в день) — ЧБ Антья 9.118–125; Джагай и Мадхай — 200 000 (ЧБ Мадхья 15.5); счёт
+      на пальцах с отметками на теле — ЧЧ Антья 9.56–57; *сан̇кхйа̄-на̄ма* Махапрабху — ЧБ Антья 8.157–161; джапа на
       чётках в перечне практик — ЧЧ Мадхья 22.119, 24.332. Счёт по бусам ожерелья на улице — Ward 1863, p. xlvi
-      (поздн.). Как именно считал сам Харидас (бусы, узелки), жития не говорят.
-      См. также mc-tulasi-mala.
+      (поздн.). Как именно считал сам Харидас (бусы, узелки), жития не говорят. См. также mc-tulasi-mala. ХБВ
+      4.307–338 и 9.199: чётки и шейные бусы — из дерева туласи (также лотосовые семена, амалаки); 11.37–38: джапа 108
+      или 1008 раз на каждую из трёх пудж — норма эпохи (не житийное свидетельство).
     en: >-
       Haridasa — 300,000 names a day as a vow — CC Adi 10.43; Antya 3.113–125, 3.139, 3.175, 3.238; 4.101; 7.46;
       11.19–24; the "lakshesvara" (100,000 a day) — CB Antya 9.118–125; Jagai and Madhai — 200,000 (CB Madhya 15.5);
       counting on the fingers with marks on the body — CC Antya 9.56–57; Mahaprabhu's sankhya-nama — CB Antya
       8.157–161; japa on beads in the list of practices — CC Madhya 22.119, 24.332. Counting on necklace beads in the
       street — Ward 1863, p. xlvi (later). How Haridasa himself counted (beads, knots) the hagiographies do not say.
-      See also mc-tulasi-mala.
+      See also mc-tulasi-mala. HBV 4.307–338 and 9.199: japa and neck beads of tulasi wood (also lotus seeds,
+      amalaki); 11.37–38: japa 108 or 1008 times at each of three pujas — the period norm (not hagiographic evidence).
   text:
     ru: >-
       Святые имена повторяли не «сколько придётся», а давали обет определённого числа — санкхья-нама, «счётное
@@ -701,7 +723,8 @@
       of both hands, marking each thousand with a sign on his body — and Mahaprabhu was delighted to hear it.
   hagiography: ["ЧЧ Ади 10.43", "ЧЧ Антья 3.113–125", "ЧЧ Антья 3.238", "ЧЧ Антья 11.19–24", "ЧБ Антья 9.118–125",
                 "ЧБ Мадхья 15.5", "ЧЧ Антья 9.56–57", "ЧБ Антья 8.157–161", "ЧЧ Мадхья 22.119"]
-  sources: ["Ward 1863, p. xlvi (повторяют имена на улице и за работой, считая по бусам ожерелья)"]
+  sources: ["Ward 1863, p. xlvi (повторяют имена на улице и за работой, считая по бусам ожерелья)",
+            "Хари-бхакти-виласа 4.307–338, 9.199, 11.37–38 (санскр., ОД)"]
   images: []
   game: {model: "чётки из бусин туласи (108 бусин ~8 мм) в мешочке; пальцы с отметками", where: ["puri/siddha-bakula",
          "mishra-house/courtyard"], notes: "мини-игра счёта кругов; бусы туласи — пересечение с dress (знаки вайшнава)"}
@@ -788,14 +811,17 @@
   era_evidence: hagiography
   evidence_note:
     ru: >-
-      Нимай просит Шачи не есть зерна в экадаши — ЧЧ Ади 15.9–10; Лочан, Ади-кханда, ч. 8, ст. 618; Джагадиша и Хиранья
-      готовят для Вишну в экадаши, сами постясь — ЧБ Ади 6.21–29, ЧЧ Ади 14.39, 10.71; ночное бдение с именами Говинды —
-      ЧБ Ади 16.261; Хари-васара — ЧБ Мадхья 8.138; «чистый» и «смешанный» экадаши — ЧЧ Мадхья 24.337.
+      Нимай просит Шачи не есть зерна в экадаши — ЧЧ Ади 15.9–10; Лочан, Ади-кханда, ч. 8, ст. 618; Джагадиша и
+      Хиранья готовят для Вишну в экадаши, сами постясь — ЧБ Ади 6.21–29, ЧЧ Ади 14.39, 10.71; ночное бдение с именами
+      Говинды — ЧБ Ади 16.261; Хари-васара — ЧБ Мадхья 8.138; «чистый» и «смешанный» экадаши — ЧЧ Мадхья 24.337. ХБВ
+      12.30–31: пост для всех, вкл. женщин, от 8 до 80 лет; 12.40: не нарушают поста вода, плоды, корни, молоко, гхи;
+      13.3–5: хавишья на дашами — см. mc-hbv-fast-foods.
     en: >-
       Nimai asks Shachi not to eat grain on Ekadashi — CC Adi 15.9–10; Lochana, Adi-khanda pt. 8 v. 618; Jagadisha and
       Hiranya cook for Vishnu on Ekadashi while fasting themselves — CB Adi 6.21–29, CC Adi 14.39, 10.71; a night
-      vigil with the names of Govinda — CB Adi 16.261; Hari-vasara — CB Madhya 8.138; "pure" and "mixed" Ekadashi —
-      CC Madhya 24.337.
+      vigil with the names of Govinda — CB Adi 16.261; Hari-vasara — CB Madhya 8.138; "pure" and "mixed" Ekadashi — CC
+      Madhya 24.337. HBV 12.30–31: the fast for all, women included, from 8 to 80; 12.40: water, fruit, roots, milk,
+      ghee do not break it; 13.3–5: havishya on dashami — see mc-hbv-fast-foods.
   text:
     ru: >-
       Дважды в месяц, на одиннадцатый день после новолуния и полнолуния, вайшнавы постятся: не едят риса, дала и
@@ -812,7 +838,7 @@
       on Shachi fasted strictly.
   hagiography: ["ЧЧ Ади 15.9–10", "Лочан, Ади-кханда, ч. 8, ст. 618", "ЧБ Ади 6.21–29", "ЧЧ Ади 14.39", "ЧЧ Ади 10.71",
                 "ЧБ Ади 16.261", "ЧБ Мадхья 8.138", "ЧЧ Мадхья 24.337"]
-  sources: []
+  sources: ["Хари-бхакти-виласа 12.30–41, 13.3–5 (изд. 1891, ОД)"]
   images: []
   game: {model: "календарный значок: луна + пустой лист; в доме — бхога для Вишну без вкушения",
          where: ["mishra-house/kitchen", "navadvipa/jagadisha-house"],
@@ -848,7 +874,7 @@
       span long, and later told him to offer khaja sweets worth eight cowries — a simple service dearer than a
       splendid temple.
   hagiography: ["ЧЧ Антья 6.287–308"]
-  sources: []
+  sources: ["Хари-бхакти-виласа 5 (шалаграма; санскр., ОД)"]
   images: []
   game: {model: "серый камешек ~6–8 см на деревянной подставке, ткань 20 см; гирлянда из семян гунджи (красные с
          чёрным пятном, ~6 мм)", where: ["puri/gambhira"]}
@@ -867,7 +893,9 @@
       и Снана-ятра в джйештху — Ward 1863, p. 122, 128 (поздн.). Исследования: годовой круг по Рагхунандане (сер. XVI
       в.) — дары кувшинов в вайшакхе, Шаштхи в джьяйштхе, чатурмасья, Джанмаштами в бхадре, навання (новый рис) в
       аграхаяне, Шиваратри в пхалгуне, Рама-навами в чайтре и др. — Тарафдар 1965. Снана-ятра и анавасара подробнее —
-      mc-snana-anavasara (Tripathi и Mukherjee в The Cult of Jagannath, 1978).
+      mc-snana-anavasara (Tripathi и Mukherjee в The Cult of Jagannath, 1978). Годовой круг по ХБВ 14–16:
+      Васанта-панчами, Говинда-двадаши, Дола (14.100–104), Рама-навами, Акшая-тритья (14.134), Нрисимха-чатурдаши,
+      Шаяни и чатурмасья (15.61), Джанмаштами (15.246 сл.), Виджая-дашами, Карттика и Прабодхини (16).
     en: >-
       Puri: Dola-yatra — CC Madhya 7.5, 16.9, Antya 1.215, 4.114, Lochana, Madhya-khanda pt. 20 vv. 84, 95;
       Snana-yatra and Anavasara — CC Madhya 1.122, 11.60–61; Ratha-yatra and Hera-panchami — CC Madhya 13–14, 16.54;
@@ -878,7 +906,9 @@
       after Raghunandana (mid-16th c.) — gifts of water pots in Vaishakha, Shashthi in Jyaishtha, chaturmasya,
       Janmashtami in Bhadra, navanna (new rice) in Agrahayana, Shivaratri in Phalguna, Rama-navami in Chaitra and
       others — Tarafdar 1965. Snana-yatra and anavasara in more detail — mc-snana-anavasara (Tripathi and Mukherjee in
-      The Cult of Jagannath, 1978).
+      The Cult of Jagannath, 1978). The year by HBV 14–16: Vasanta-panchami, Govinda-dvadashi, Dola (14.100–104),
+      Rama-navami, Akshaya-tritiya (14.134), Nrisimha-chaturdashi, Shayani and chaturmasya (15.61), Janmashtami
+      (15.246 ff.), Vijaya-dashami, Karttika and Prabodhini (16).
   text:
     ru: >-
       Год Махапрабху в Пури был кругом праздников Джаганнатхи. Весной, в полнолуние пхалгуны, — Дола-ятра: Господа
@@ -902,12 +932,13 @@
             "Ward 1863, p. 128 (Снана-ятра в джйештху на помосте у храма)",
             "Tarafdar, Husain Shahi Bengal (1965), с. 337–338",
             "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Tripathi, p. 223–224",
-            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Mukherjee, p. 311"]
+            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Mukherjee, p. 311",
+            "Хари-бхакти-виласа 14–16 (изд. 1891, ОД)"]
   images: []
   game: {model: "календарь года: значки праздников по месяцам; качели-дола, помост Снана-ятры, лодка на озере",
          where: ["puri/jagannatha-temple", "puri/narendra-sarovara"],
          notes: "в житии праздник на озере Нарендра не назван; по традиции — Чандана-ятра (проверить)"}
-  todo: "Чандана-ятра: прямого упоминания в наших переводах не нашёл"
+  todo: "Чандана-ятра в житиях прямо не найдена; в ХБВ 14.104 лишь велено справлять её (с Дола-, Снана-, Ратха-ятрой) в те же дни, что в Пури."
 
 - id: mc-nandotsava
   title: {ru: "Нандотсава: Господь в одежде пастушка", en: "Nandotsava: the Lord dressed as a cowherd boy"}
@@ -965,7 +996,8 @@
       wept, repeating Krishna's name. The mantra is kept secret and repeated in solitude, and the guru is honoured as
       the Lord's representative.
   hagiography: ["ЧБ Ади 17.105–114", "ЧЧ Мадхья 4.111", "ЧБ Мадхья 9.50", "ЧБ Мадхья 28.155–159"]
-  sources: ["Ward 1863, p. xliv (слова посвящения скрывают; ученик простирается у стоп гуру)"]
+  sources: ["Ward 1863, p. xliv (слова посвящения скрывают; ученик простирается у стоп гуру)",
+            "Хари-бхакти-виласа 1–2 (санскр., ОД; пер. Broo 2023, CC BY-NC-ND — пересказ)"]
   images: []
   game: {model: "гуру и ученик, сидящие друг против друга; шёпот на ухо — анимация", where: ["gaya/vishnupada"]}
   todo: "«на правое ухо» — по обычаю; в ЧБ Ади 17.107 деталь не названа (в ЧБ Мадхья 28.156 — «на ухо»)"

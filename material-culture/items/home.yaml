@@ -184,10 +184,16 @@
   evidence_note:
     ru: >-
       ЧБ Ади 14.41: Лакшми рисует в комнате Божества свастики, раковины и диски (свастика-мандали, шанкха-чакра).
-      Название «алпана» и техника (рисовая паста) — по позднейшему обычаю, проверить.
+      Название «алпана» и техника (рисовая паста) — по позднейшему обычаю, проверить. ХБВ 4.30–42: пол перед Божеством
+      украшают мандалами, лотосами, свастиками пятью порошками — белым (рисовая мука), красным (кумкума, синдур,
+      охра), жёлтым (аурипигмент или куркума), чёрным (обугленное зерно), зелёным; женщины рисуют их ежедневно
+      (4.35–36). Бенгальского слова «алпана» там нет.
     en: >-
       CB Adi 14.41: Lakshmi draws svastikas, conches and discs in the Deity room. The name "alpana" and the technique
-      (rice paste) follow later custom — to be checked.
+      (rice paste) follow later custom — to be checked. HBV 4.30–42: the floor before the Deity is adorned with
+      mandalas, lotuses and svastikas in five powders — white (rice flour), red (kunkuma, sindur, ochre), yellow
+      (orpiment or turmeric), black (charred grain), green; women draw them daily (4.35–36). The Bengali word 'alpana'
+      does not occur.
   text:
     ru: >-
       Женщины украшали обмазанный глиной пол благоприятными узорами. Вриндаван Дас рассказывает, что Лакшмиприя с
@@ -200,7 +206,8 @@
       (alpana) are painted with a finger in liquid rice paste: lotuses, petals, the footprints of Lakshmi; they are
       drawn for festivals and rites and last until the floor is plastered again.
   hagiography: ["ЧБ Ади 14.41"]
-  sources: ["Sen, Folk-Literature of Bengal (1920), с. 74 (двор расписан алипаной к проводам купца — сказка)"]
+  sources: ["Sen, Folk-Literature of Bengal (1920), с. 74 (двор расписан алипаной к проводам купца — сказка)",
+            "Хари-бхакти-виласа 4.30–42 (санскр., ОД)"]
   images: []
   game: {model: "декаль на полу: белые узоры (свастика, раковина, диск, лотос) у порога и в комнате Божества",
          where: ["mishra-house/thakur-ghar", "mishra-house/courtyard"], codex: hs_alpana}
@@ -211,8 +218,14 @@
   rubric: home
   era_evidence: hagiography
   evidence_note:
-    ru: "Лампады в служении и на празднике — ЧБ, ЧЧ; форма глиняной чашечки — археология и этнография."
-    en: "Lamps in worship and at festivals — CB, CC; the clay-saucer form — archaeology and ethnography."
+    ru: >-
+      Лампады в служении и на празднике — ЧБ, ЧЧ; форма глиняной чашечки — археология и этнография. ХБВ 8.39–46, 8.87
+      (лампы Господа): камфора или коровье гхи, иначе душистое масло (кунжутное); жир запрещён; фитиль не с красной
+      или синей нитью, не из ветхой ткани; светильник — на подставке, не на земле. 16.138–149: ряды ламп в Карттику.
+    en: >-
+      Lamps in worship and at festivals — CB, CC; the clay-saucer form — archaeology and ethnography. HBV 8.39–46,
+      8.87 (lamps for the Lord): camphor or cow's ghee, else fragrant (sesame) oil; fat forbidden; no wick with red or
+      blue thread or of worn cloth; the lamp on a stand, not on the ground. 16.138–149: rows of lamps in Karttika.
   text:
     ru: >-
       Свет в доме — маленькая чашечка из обожжённой глины с маслом и хлопковым фитилём. Лампада — непременная часть
@@ -228,11 +241,12 @@
                 "ЧЧ Ади 17.134"]
   sources: ["Sen 1911, с. 382 (глиняный светильник сохранил старое имя «прадип» при персидских названиях люстр)",
             "Sen 1911, с. 23 («Дак-вачана»: вечером зажигают светильник)",
-            "Sen, Folk-Literature of Bengal (1920), с. 72 (светильники на гхи у богатых — сказки)"]
+            "Sen, Folk-Literature of Bengal (1920), с. 72 (светильники на гхи у богатых — сказки)",
+            "Хари-бхакти-виласа 8.39–46, 16.130–149 (санскр., ОД)"]
   images: [{file: "material-culture/img/devis-1797-bengal-potter-and-wares.jpg", license: "PD (Public Domain Mark 1.0)", author: "Arthur William Devis (1762–1822), гравёр John Wright", url: "https://wellcomecollection.org/works/ck4y7dp4", note: "ок. 1797 (по рисункам, сделанным в Бенгалии в 1790-е).; Wellcome Collection — 580109i (b15801093; image V0046114)."}]
   game: {model: "чашечка Ø 6–8 см с носиком для фитиля, обожжённая глина; тёплый огонёк",
          where: ["mishra-house/courtyard", "mishra-house/thakur-ghar", "mishra-house/sutika-ghar"], codex: hs_diya}
-  todo: "уточнить, какие масла названы в житиях для лампад (бенг. оригинал)"
+  todo: "Какие масла названы в самих житиях для домашних (не храмовых) ламп — бенг. оригинал."
 
 - id: mc-guest-reception
   title: {ru: "Приём гостя: омовение стоп и сиденье", en: "Receiving a guest: washing the feet, offering a seat"}
@@ -264,7 +278,8 @@
       best provisions made ready for him. Guests sat on a low wooden stool (pidi) or on a mat.
   hagiography: ["ЧБ Ади 5.22–31", "ЧЧ Мадхья 3.40 (Адвайта омыл стопы Махапрабху)", "ЧБ Ади 17.83"]
   sources: ["Tarafdar, Husain Shahi Bengal (1965), с. 329–330",
-            "Achaya, Indian Food: A Historical Companion (1994), p. 66 (Box 11: good host and honoured guest)"]
+            "Achaya, Indian Food: A Historical Companion (1994), p. 66 (Box 11: good host and honoured guest)",
+            "Хари-бхакти-виласа 9.289–292 (санскр., ОД)"]
   images: []
   game: {model: "латунный кувшин-гхати и широкая чаша для омовения стоп; пиди — доска 40×25 см на коротких ножках",
          where: ["mishra-house/courtyard"], codex: hs_stool}

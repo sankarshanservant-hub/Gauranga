@@ -444,7 +444,8 @@
       measure for Him.
   hagiography: ["ЧБ Мадхья 28.161", "ЧЧ Мадхья 7.79", "ЧЧ Мадхья 8.18", "ЧЧ Мадхья 10.108", "ЧЧ Антья 13.52–61",
                 "ЧБ Антья 6.19", "Мурари 3, сарга 4, ст. 14", "Карнапура, сарга 14, ст. 88"]
-  sources: ["Mukharji 1888, с. 13 (геру — красная охра)"]
+  sources: ["Mukharji 1888, с. 13 (геру — красная охра)",
+            "Хари-бхакти-виласа 4.145–157, 6.250–260 (санскр., ОД)"]
   images: []
   game: {model: "ткань цвета зари/охры (≈ #C8582B…#E07B39), не ярко-оранжевая; та же ткань у Кешавы Бхарати",
          where: ["katwa", "puri/gambhira"]}
@@ -536,7 +537,8 @@
       не выходит снова замуж (он прибавляет, что и вдовец не женится, — ⚠ вероятно, неточность). Исследования: вдова
       носила грубую ткань вместо шанкхи и киновари; сати не было всеобщим — Шачи после ухода Джаганнатхи Мишры не
       взошла на костёр (Тарафдар 1965); молоденьким вдовам родные иногда позволяли красный порошок и золотые браслеты
-      вместо киновари и шанкхи (Das Gupta 1935, по мангала-кавьям).
+      вместо киновари и шанкхи (Das Gupta 1935, по мангала-кавьям). Экадаши вдов: ХБВ 12.30–31 (XVI в.) велит
+      поститься всем женщинам, всех ашрамов, от 8 до 80 лет — пост вдов, таким образом, входил в общую норму.
     en: >-
       Period: the Manasa-mangal (Vijay Gupta, 1494, and others) — Chand's widowed daughters-in-law put on the widow's
       white sari, wipe away their sindur and break their shell bangles (Sen 1911, p. 262). Hagiographies: Shachi, "the
@@ -547,7 +549,8 @@
       does not either — ⚠ probably a misunderstanding). Studies: a widow wore coarse cloth in place of conch bangle
       and vermilion; sati was not universal — Shachi did not ascend the pyre after Jagannatha Mishra's passing
       (Tarafdar 1965); young widows were sometimes allowed red powder and gold bangles instead of vermilion and conch
-      (Das Gupta 1935, after mangal-kavyas).
+      (Das Gupta 1935, after mangal-kavyas). Widows' ekadashi: HBV 12.30–31 (16th c.) enjoins the fast on all women of
+      every ashrama, from 8 to 80.
   text:
     ru: >-
       Овдовев, бенгальская женщина стирала синдур с пробора, ломала раковинные браслеты и надевала белую ткань без
@@ -567,11 +570,12 @@
             "Taylor 1840, с. 265",
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443",
             "Tarafdar, Husain Shahi Bengal (1965), с. 327–328",
-            "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 3–4"]
+            "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 3–4",
+            "Хари-бхакти-виласа 12.30–31 (изд. 1891, ОД)"]
   images: []
   game: {model: "Шачи после смерти мужа: белое сари без каймы, голова покрыта краем, без шакхи и синдура; тонкие бусы",
          where: ["mishra-house/courtyard"]}
-  todo: "Брили ли вдовы голову в Бенгалии XVI в.? (Сольвинс — кон. XVIII в.) Однократное питание и экадаши вдов — подтвердить ранним текстом."
+  todo: "Брили ли вдовы голову в Бенгалии XVI в.? (Сольвинс — кон. XVIII в.) Однократное питание вдов — подтвердить ранним текстом."
 
 - id: mc-bhota-kambala
   title: {ru: "Шерстяной плед за три монеты", en: "The woollen blanket worth three coins"}
@@ -1027,14 +1031,17 @@
       24.332 (джапа на чётках); ЧБ Мадхья 5.1 (Господь, повторяющий имя на чётках). Бусы из дерева туласи для джапы —
       Ward 1863, с. ~163; вайшнав «в ожерелье из туласи» — там же, с. 356–357 [поздн.]. «Хари-бхакти-виласа» (по De
       1961): чётки и гирлянды — из листьев и бусин туласи, семян лотоса или плодов амалаки; освящают панчагавьей и
-      мантрой.
+      мантрой. Материал канти: ХБВ 4.307–338 и 9.199 — бусы, сначала поднесённые Кришне, из дерева или листьев туласи,
+      а также из семян лотоса и амалаки; новую малу омывают и освящают (4.309–315).
     en: >-
       CC Antya 13.114 (the Lord takes the beads from His own neck and puts them on Raghunatha Bhatta), 13.123
       (Jagannatha's long tulasi-mala), 13.134; CC Madhya 24.328 (wearing tulasi beads — a topic of
       Hari-bhakti-vilasa), 22.119 and 24.332 (japa on beads); CB Madhya 5.1 (the Lord chanting the name on beads).
       Tulasi-wood beads for japa — Ward 1863, p. ~163; a Vaishnava "in a necklace of tulasi beads" — ibid., pp.
       356–357 [later]. Hari-bhakti-vilasa (after De 1961): beads and garlands of tulasi leaves and beads, lotus seeds
-      or amalaki fruits, consecrated with panchagavya and mantra.
+      or amalaki fruits, consecrated with panchagavya and mantra. Material of the kanthi: HBV 4.307–338 and 9.199 —
+      beads first offered to Krishna, of tulasi wood or leaves, also of lotus seeds and amalaki; a new mala is washed
+      and consecrated (4.309–315).
   text:
     ru: >-
       Из дерева священной туласи вытачивали маленькие бусины. Ожерелье из них вайшнав носил на шее не снимая — как знак
@@ -1050,13 +1057,14 @@
       Gosvami wrote on wearing tulasi beads in his code of Vaishnava practice.
   hagiography: ["ЧЧ Антья 13.114", "ЧЧ Антья 13.123", "ЧЧ Антья 13.134", "ЧЧ Мадхья 24.328", "ЧЧ Мадхья 22.119", "ЧБ Мадхья 5.1"]
   sources: ["Ward 1863, с. ~163, 356–357",
-            "De, Early History of the Vaishnava Faith and Movement in Bengal (1961), с. 425 (по «Хари-бхакти-виласе»)"]
+            "De, Early History of the Vaishnava Faith and Movement in Bengal (1961), с. 425 (по «Хари-бхакти-виласе»)",
+            "Хари-бхакти-виласа 4.307–338, 9.199 (санскр., ОД)"]
   images: [{file: "material-culture/img/company-brahmin-japa-beads.jpg", license: "PD (Public Domain Mark 1.0)", author: "неизв. индийский художник, XIX в.; Wellcome Collection 576052i", url: "https://wellcomecollection.org/works/k2zgf6ww"}]
   game: {model: "кантхи — двойная нитка мелких бусин туласи на шее (бусина Ø 3–4 мм); чётки-джапа-мала 108 бусин Ø 8–10 мм в мешочке",
          where: ["mishra-house/thakur-ghar", "puri/gambhira"]}
-  todo: "ЧЧ Антья 13.114 — *кан̣т̣ха-ма̄ла̄*, материал не назван (туласи — по смыслу). Форма бусин в XVI в. — вопрос к специалисту."
 
 # --- Порция 5: накидка, детская одежда ---
+  todo: "Форма бусин в XVI в. — вопрос к специалисту."
 
 - id: mc-cloth-end-uses
   title: {ru: "Край накидки: узелок, веер, знак смирения", en: "The end of the cloth: bundle, fan, sign of humility"}

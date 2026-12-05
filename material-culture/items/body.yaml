@@ -99,13 +99,15 @@
       с ватой *шимула*; отказ; постель из разорванных ногтями сухих банановых листьев в двух старых накидках); ЧЧ
       Антья 13.15 («сплю лишь на полу»); ЧБ Мадхья 7.59 (кровать Пундарики под шёлком); Лочан Ади ч. 2.123 (шёлковое
       покрывало и тюфячок). Постель бедняка — Taylor 1840, с. 334. Эпоха: Пиреш (1512–15) — богатые бенгальские пологи
-      для кроватей с вырезной цветной работой (с. 92; см. mc-bed-canopies).
+      для кроватей с вырезной цветной работой (с. 92; см. mc-bed-canopies). ХБВ 11.159–161: ложе — из цельного куска
+      дерева, ровное, застеленное; спать головой на восток или юг.
     en: >-
       CC Antya 13.4–20 (the Lord sleeps on dry banana bark; Jagadananda's mattress and pillow of cloth dyed with
       *geri* and stuffed with *simul* floss; refused; a bed of dry banana leaves torn fine with the fingernails inside
       two old outer cloths); CC Antya 13.15 ("I sleep only on the floor"); CB Madhya 7.59 (Pundarika's bed under
       silk); Lochana Adi pt. 2.123 (a silk coverlet and small mattress). A poor man's bedding — Taylor 1840, p. 334.
       Period: Pires (1512–15) — rich Bengal bed-canopies with coloured cut-cloth work (p. 92; see mc-bed-canopies).
+      HBV 11.159–161: the bed of a single piece of wood, even, spread; sleep with the head east or south.
   text:
     ru: >-
       Богатые спали на деревянной кровати с тюфяком и подушками под шёлковым покрывалом, а большинство — на полу, на
@@ -121,7 +123,8 @@
       two of the Lord's old outer cloths with them — this bed He accepted, though with difficulty.
   hagiography: ["ЧЧ Антья 13.4–20", "ЧБ Мадхья 7.59", "Лочан, Ади-кханда, ч. 2, ст. 123"]
   sources: ["Taylor 1840, с. 334",
-            "Pires, Suma Oriental (ed. Cortesão 1944), p. 92"]
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 92",
+            "Хари-бхакти-виласа 11.159–161 (санскр., ОД)"]
   images: []
   game: {model: "на полу Гамбхиры — подстилка из двух старых охряных накидок, набитых сухими банановыми волокнами (≈0,8×1,9 м), подушка того же; рядом пласты сухой банановой коры",
          where: ["puri/gambhira"]}
@@ -251,7 +254,8 @@
       горчичным маслом и купаются в прудах и реках (поздн.). Исследования: знатные женщины перед омовением натирались
       маслом «нараяна», голову мыли амалаки; воду для омовения приносили — роскошь, обычно купались в реке или пруду
       (Raychaudhuri 1953). Мукундарам (ок. 1590, по Das Gupta 1914, с. 63), описывая бегство и нужду, первым называет
-      «омовение без масла».
+      «омовение без масла». ХБВ 11.166–167: в новолуние, полнолуние, 8-ю и 14-ю титхи и санкранти телом маслом не
+      натираются.
     en: >-
       CB Adi 6.114 ("Mother, give Me fragrant oil — I am going to bathe"), 6.131 (dry hair — had not bathed),
       12.126–127 (oil from the perfumer: fragrance "after the bath"); Lochana Adi pt. 3.305 (the mother anoints the
@@ -261,7 +265,8 @@
       Bengalis daily rub on mustard oil and bathe in tanks and rivers (late). Studies: noblewomen rubbed on 'narayana'
       oil before bathing and washed their hair with amalaki; water fetched for bathing was a luxury, people usually
       bathed in river or tank (Raychaudhuri 1953). Mukundaram (c. 1590, after Das Gupta 1914, p. 63), describing
-      flight and want, names first 'a bath without oil'.
+      flight and want, names first 'a bath without oil'. HBV 11.166–167: no oiling of the body on new and full moon,
+      the 8th and 14th tithis and sankranti.
   text:
     ru: >-
       Перед купанием тело натирали маслом — чаще всего горчичным, а волосы смазывали отдельно, у богатых душистым маслом
@@ -279,7 +284,8 @@
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 126",
             "Riyaz-us-Salatin (1788), пер. Abdus Salam 1902, с. 22 (⚠ XVIII в.)",
             "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 221",
-            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 63"]
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 63",
+            "Хари-бхакти-виласа 11.166–167 (санскр., ОД)"]
   images: []
   game: {model: "глиняная/латунная плошка с горчичным маслом у двери; человек натирает плечи перед спуском к гхату",
          where: ["mishra-house/courtyard", "ganga-ghat"]}
@@ -295,14 +301,16 @@
       Лочан Ади ч. 7.531. Масляные пасты и щёлок (*alkaly*) в туалете знатной дамы — сказки (Sen 1920, с. 71); мыло —
       «осквернение» в религиозном смысле, XIX в. (Bose 1881, с. 16); мыльная вода при отбеливании — Taylor 1840, с.
       178. Мыльный орех (*ритха*) в просмотренных PD-книгах не найден. Das Gupta (1935): мыла не знали — голову мыли
-      харитаки (миробаланами); волосы сушили и душили дымом благовоний.
+      харитаки (миробаланами); волосы сушили и душили дымом благовоний. ХБВ: глину берут и для омовения (натирание
+      тела глиной у реки, 3.278–280), и для тилаки (глина Ганги и святых мест, 4.222) — оба употребления нормативны.
     en: >-
       CC Antya 10.35: Damayanti strains Ganga clay through cloth and makes thin scented tablets (*panca kudi*; variant
       readings in the translation's note); their purpose is not stated. Amalaki for the hair — CB Madhya 7.64, Lochana
       Adi pt. 7.531. Oil pastes and lye (*alkaly*) at a noble lady's toilet — folk tales (Sen 1920, p. 71); soap as
       "desecration" in a religious sense, 19th c. (Bose 1881, p. 16); soapy water in bleaching — Taylor 1840, p. 178.
       Soapnut (*ritha*) was not found in the PD books examined. Das Gupta (1935): soap was unknown — hair was washed
-      with haritaki (myrobalans), dried and scented over incense smoke.
+      with haritaki (myrobalans), dried and scented over incense smoke. HBV: clay is used both for bathing (rubbing
+      the body with river clay, 3.278–280) and for tilaka (clay of the Ganga and holy places, 4.222).
   text:
     ru: >-
       Мыла в нынешнем смысле индусы для тела почти не знали, а позже считали его нечистым. Волосы мыли отваром плодов
@@ -320,11 +328,12 @@
   sources: ["Sen, Folk-Literature of Bengal, 1920, с. 71",
             "Bose 1881, с. 16",
             "Taylor 1840, с. 178",
-            "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 48–50"]
+            "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 48–50",
+            "Хари-бхакти-виласа 3.278–280, 4.222 (санскр., ОД)"]
   images: []
   game: {model: "плоские серые пластинки глины в мешочке (из «джхали Рагхавы»); плоды амалаки в плошке; горшок золы у пруда",
          where: ["mishra-house/courtyard", "puri/gambhira"]}
-  todo: "Для чего пластинки из глины Ганги — тилака или мытьё? (комментарии ЧЧ Антья 10.35). Мыльный орех и *кхаил* (жмых) — искать в PD."
+  todo: "Мыльный орех и *кхаил* (жмых) — искать в PD."
 
 - id: mc-teeth-cleaning
   title: {ru: "Чистка зубов и полоскание рта", en: "Cleaning teeth and rinsing the mouth"}
@@ -333,16 +342,22 @@
   evidence_note:
     ru: >-
       ЧЧ Мадхья 6.223 (Сарвабхаума «ещё не успел почистить зубы и омыться», но вкусил прасад); ЧБ Мадхья 7.26
-      (непочтительно полоскать рот, чистить зубы и мыть волосы в самой Ганге); ЧЧ Мадхья 24.327 (как чистить зубы — тема
-      «Хари-бхакти-виласы»); омовение рта и рук после еды — ЧЧ Антья 6.119, Мадхья 15.254. Веточка ним/бабул (*дантакаштха*)
-      — общая индийская практика, в просмотренных PD-книгах о Бенгалии описания не найдено; «чёрный порошок для зубов» —
-      Bose 1881, с. 133 [XIX в.].
+      (непочтительно полоскать рот, чистить зубы и мыть волосы в самой Ганге); ЧЧ Мадхья 24.327 (как чистить зубы —
+      тема «Хари-бхакти-виласы»); омовение рта и рук после еды — ЧЧ Антья 6.119, Мадхья 15.254. Веточка ним/бабул
+      (*дантакаштха*) — общая индийская практика, в просмотренных PD-книгах о Бенгалии описания не найдено; «чёрный
+      порошок для зубов» — Bose 1881, с. 133 [XIX в.]. Ответ на вопрос о дантакаштхе — ХБВ 3.209–234 (XVI в., ОД):
+      свежая прямая веточка с корой, толщиной с мизинец, длиной 12 пальцев, от колючего или млечного дерева (не
+      баньяна, пипала, палаши); затем изогнутый скребок для языка; в запретные дни (новолуние, экадаши и др.) —
+      травой, листьями или двенадцатью полосканиями (см. mc-hbv-morning-routine).
     en: >-
       CC Madhya 6.223 (Sarvabhauma "had not yet cleaned his teeth or bathed" yet honoured the prasada); CB Madhya 7.26
-      (it is disrespectful to rinse the mouth, clean the teeth or wash the hair in the Ganga itself); CC Madhya 24.327 (how
-      to clean the teeth — a topic of Hari-bhakti-vilasa); rinsing mouth and hands after meals — CC Antya 6.119, Madhya
-      15.254. The neem/babul twig (*dantakashtha*) — general Indian practice; no Bengal description found in the PD books
-      examined; "black powder for the teeth" — Bose 1881, p. 133 [19th c.].
+      (it is disrespectful to rinse the mouth, clean the teeth or wash the hair in the Ganga itself); CC Madhya 24.327
+      (how to clean the teeth — a topic of Hari-bhakti-vilasa); rinsing mouth and hands after meals — CC Antya 6.119,
+      Madhya 15.254. The neem/babul twig (*dantakashtha*) — general Indian practice; no Bengal description found in
+      the PD books examined; "black powder for the teeth" — Bose 1881, p. 133 [19th c.]. Answer on danta-kashtha — HBV
+      3.209–234 (16th c., PD): a fresh straight twig with bark, little-finger thick, 12 fingers long, of a thorny or
+      milky tree (not banyan, pipal or palasha); then a curved tongue-scraper; on barred days (new moon, ekadashi
+      etc.) grass, leaves or twelve mouth-rinses (see mc-hbv-morning-routine).
   text:
     ru: >-
       Утро начиналось с чистки зубов: срывали свежую веточку нима или бабула, разжёвывали конец в кисточку и тёрли зубы,
@@ -358,10 +373,10 @@
       of a Vaishnava too. But love stands above rules: Sarvabhauma, just risen, his teeth uncleaned, accepted prasada
       from Mahaprabhu's hands — and so especially pleased Him.
   hagiography: ["ЧЧ Мадхья 6.223", "ЧБ Мадхья 7.26", "ЧЧ Мадхья 24.327", "ЧЧ Антья 6.119"]
-  sources: ["Bose 1881, с. 133"]
+  sources: ["Bose 1881, с. 133",
+            "Хари-бхакти-виласа 3.209–234 (санскр., ОД)"]
   images: []
   game: {model: "веточка нима ≈15–20 см с разжёванным концом; латунный лота с водой на ступени гхата", where: ["ganga-ghat", "mishra-house/courtyard"]}
-  todo: "Найти PD-описание дантакаштхи в Бенгалии (Ward? Hari-bhakti-vilasa в пер. XIX в.?)."
 
 - id: mc-laundry
   title: {ru: "Стирка и прачка (дхоба)", en: "Laundry and the washerman (dhoba)"}

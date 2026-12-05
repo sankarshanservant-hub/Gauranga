@@ -1600,7 +1600,9 @@
       Дханапати пьёт воду омовения шалаграмы, после еды — полоскание рта (*ачаман*). Общие нормы смрити по обзору Ачаи
       (1994, p. 65–66), не свидетельство эпохи: есть сидя на земле, лицом на восток или север, молча; лист кропят
       водой, на рис — несколько капель гхи; у каждого блюда на листе своё место; едят только правой рукой, левая — для
-      нечистых дел; хозяин кормит гостей, детей, беременных и стариков прежде себя, а сам ест позже.
+      нечистых дел; хозяин кормит гостей, детей, беременных и стариков прежде себя, а сам ест позже. Норма трапезы по
+      ХБВ 9.350–387: сначала чаранамрита и лист туласи, есть с мокрыми руками и ногами, лицом на восток или север,
+      посуда на земле, вкусы от сладкого к горькому; нельзя — в тюрбане, в обуви, из треснувшей посуды, из ладоней.
     en: >-
       Washing the guest's feet before the meal — CC Madhya 15.223, Antya 12.124; rows — Madhya 14.39, Antya 6.60–70;
       no one starts before the Lord — Madhya 14.40–41; the Lord will not eat without Jagadananda — Antya 12.127–129;
@@ -1612,7 +1614,9 @@
       65–66), not period evidence: eat seated on the ground, facing east or north, in silence; the leaf is sprinkled
       with water and a few drops of ghee go on the rice; every item has its place on the leaf; only the right hand is
       used, the left being for unclean tasks; the host feeds guests, children, pregnant women and the old before
-      himself and eats later.
+      himself and eats later. The meal norm by HBV 9.350–387: first charanamrita and a tulasi leaf, eat with wet hands
+      and feet, facing east or north, the dish on the ground, tastes from sweet to bitter; not in a turban, in shoes,
+      from cracked ware or from the palms.
   text:
     ru: >-
       Гостю сперва омывают стопы и усаживают на пиди или циновку; едят, сидя на полу рядами или кругом, перед каждым — свой
@@ -1633,7 +1637,8 @@
             "Day 1874, с. 40–42 (ряды на веранде, лист, кувшин, полоскание у пруда, пан)",
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36, 141",
-            "Achaya, Indian Food: A Historical Companion (1994), p. 65–66 (eating rituals; Box 11: good host and honoured guest)"]
+            "Achaya, Indian Food: A Historical Companion (1994), p. 65–66 (eating rituals; Box 11: good host and honoured guest)",
+            "Хари-бхакти-виласа 9.357–387 (санскр., ОД)"]
   images: []
   game: {model: "ряды сидящих на полу с листами; хозяйка с корзиной и половником обходит ряд", where: ["mishra-house/courtyard"]}
   todo: "PD-цитата о еде правой рукой именно для Бенгалии (Ward 1817?); пока — общая норма по Achaya 1994, p. 66."
@@ -1667,7 +1672,7 @@
       daily to Shivananda Sena's wife and children in Puri. What is left of the prasada at a feast goes to the poor — so
       Govinda fed the destitute in the garden at Gundicha.
   hagiography: ["ЧЧ Мадхья 14.43–45", "ЧЧ Мадхья 15.230–237", "ЧЧ Антья 10.151", "ЧЧ Антья 12.53", "ЧЧ Антья 12.144–149"]
-  sources: []
+  sources: ["Хари-бхакти-виласа 9.326–356 (санскр., ОД)"]
   images: []
   game: {model: "лист с остатками трапезы Господа, который бережно несут в руках", where: ["puri/gambhira"]}
 
