@@ -44,6 +44,10 @@ STYPE = {'P': 'partial', 'A': 'annular', 'T': 'total', 'H': 'hybrid'}
 TYPE_RU = {'penumbral': 'полутеневое', 'partial': 'частное', 'total': 'полное', 'annular': 'кольцеобразное',
            'hybrid': 'гибридное'}
 VIS_ALT = -0.8
+# затмения, связанные с лилами (событие истории hv-…, события lila-db ev-…, стихи житий)
+LINKS = {'ecl-1486-02-18-l': {'history_event': 'hv-1486-lunar-eclipse-advent', 'lila_events': ['ev-gaura-appearance'],
+                              'hagiography': ['ЧЧ Ади 13.20', 'ЧЧ Ади 13.89–103', 'ЧБ Ади 2.197–233', 'Мурари 1, сарга 5, 20',
+                                              'Карнапура, «Махакавья», сарга 2, 39–40']}}
 
 
 def fetch(cache):
@@ -264,6 +268,7 @@ def main():
         if e['kind'] == 'lunar' and h < 6:  # после полуночи: «ночь с … на …» (индийские сутки — от восхода)
             r['night_of'] = A.WEEKDAY_RU[A.weekday(lj - 1)]
         r['core'] = CORE[0] <= int(r['date_julian'][:4]) <= CORE[1]
+        r.update(LINKS.get(r['id'], {}))
         r['visible'] = any(v['status'] in ('visible', 'partly') for v in r['local'].values())
         out.append(r)
     os.makedirs(os.path.join(HIST, 'data'), exist_ok=True)

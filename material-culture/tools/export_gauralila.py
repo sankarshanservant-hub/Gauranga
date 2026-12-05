@@ -194,9 +194,29 @@ def main():
         ev = yaml.safe_load(open(os.path.join(hist, 'events.yaml'), encoding='utf-8')) or []
         pe = yaml.safe_load(open(os.path.join(hist, 'persons.yaml'), encoding='utf-8')) or []
         ev.sort(key=lambda e: (e.get('date') or {}).get('year') or 0)
+        for e in ev:  # связь с лилами для сайта: у событий — lila_events
+            e.setdefault('lila_links', e.get('lila_events') or [])
         dump('history_events.json', ev)
         dump('history_persons.json', pe)
+        # слои: lila — сама Гаура-лила (Господь и спутники); context — фон эпохи (отдельная тема сайта)
+        dump('lila_events_history.json', [e for e in ev if e.get('layer') == 'lila'])
+        dump('context_events.json', [e for e in ev if e.get('layer') == 'context'])
+        dump('lila_persons.json', [p for p in pe if p.get('layer') == 'lila'])
+        dump('context_persons.json', [p for p in pe if p.get('layer') == 'context'])
         meta['history_events'], meta['history_persons'] = len(ev), len(pe)
+        meta['history_layers'] = {
+            'events': {k: sum(1 for e in ev if e.get('layer') == k) for k in ('lila', 'context')},
+            'persons': {k: sum(1 for p in pe if p.get('layer') == k) for k in ('lila', 'context')}}
+        for name in ('eclipses', 'calendar'):  # расчётные данные (history/tools/eclipses.py, festivals.py)
+            f = os.path.join(hist, 'data', name + '.json')
+            if os.path.exists(f):
+                data = json.load(open(f, encoding='utf-8'))
+                dump(name + '.json', data)
+                if name == 'eclipses':
+                    meta['eclipses'] = len(data)
+                    meta['eclipses_visible'] = sum(1 for x in data if x.get('visible'))
+                else:
+                    meta['calendar_feasts'] = len(data.get('feasts') or [])
     art_dir = os.path.join(BASE, 'articles')
     if os.path.isdir(art_dir):
         arts = {}

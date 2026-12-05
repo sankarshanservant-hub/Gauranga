@@ -12425,6 +12425,17 @@
   "local_date_navadvipa": "1486-02-18",
   "weekday_navadvipa": "суббота",
   "core": true,
+  "history_event": "hv-1486-lunar-eclipse-advent",
+  "lila_events": [
+   "ev-gaura-appearance"
+  ],
+  "hagiography": [
+   "ЧЧ Ади 13.20",
+   "ЧЧ Ади 13.89–103",
+   "ЧБ Ади 2.197–233",
+   "Мурари 1, сарга 5, 20",
+   "Карнапура, «Махакавья», сарга 2, 39–40"
+  ],
   "visible": true
  },
  {
