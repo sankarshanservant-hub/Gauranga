@@ -177,6 +177,18 @@ manual of household rites for Vaishnavas ascribed to Gopala Bhatta Gosvami, excl
 other gods as a separate cult — they are honoured along the way, by serving Krishna, with the remnants of His food;
 it also forbids the smarta *nandimukha-shraddha* before a wedding[^39].
 
+What the neighbours' shraddha looked like is shown by Raghunandana's *Shraddha-tattva*. The night before —
+continence; on the day — no tooth-twig, twelve rinses of the mouth and without fail a second cloth; silver vessels for
+the ancestors ("in rites for the gods silver is inauspicious"); on the leaves — black urad, sesame, winter rice, bilva
+and pomegranate, payasa, flattened rice with sugar and milk; masur lentils, onion, garlic and bottle gourd forbidden;
+the pindas of rice with curd and honey, barley and jujubes, "the size of a bilva fruit". Food is served with both
+hands and hot, and the brahmins eat in silence[^69]. Much of this agrees with Vaishnava prohibitions, but at one point
+the paths part sharply: by the smriti the ancestors may be fed meat too — fish satisfies them for two months, venison
+for three — and Raghunandana, arguing only over whether meat may be given raw, remarks: "so it is done in Gauda and
+in the south"[^70]. The Vaishnava rite of the ancestors is the remnants of food offered to Vishnu, and the share of
+honour goes not by birth: Advaita served the *shraddha-patra* — due, by the smarta digest, to the most learned
+brahmin — to Haridasa, who was born in a Muslim family.
+
 How foreign to the Vaishnavas was the cult the neighbours thought normal is shown by the story of Gopala Chapala.
 Wishing to defame Shrivasa, this "irascible, loose-tongued brahmana" left at his door one night the requisites for
 worshipping Durga — a banana leaf with an *oda* flower, turmeric, vermilion, red sandal and rice — and a jar of wine.
@@ -190,6 +202,14 @@ leprosy; Mahaprabhu forgave him only when, after the Lord's sannyasa, he fell at
 morning he met Nimai by the Ganga: "You have insulted me! I curse You!" — and in his anger tore his sacred thread:
 "May You lose all worldly happiness!" Hearing this, the Lord rejoiced: worldly happiness was exactly what He did not
 seek. Krishnadasa Kaviraja adds that whoever hears this story is freed from all brahmanical curses[^41].
+
+**A witness accepted by both sides.** By Raghunandana's *Vyavahara-tattva* at least three witnesses of the parties'
+own caste are needed, but "one is enough if both sides accept him"; and "whoever knows and does not testify is equal
+to a false witness". Ordeals — the balance, fire, water, the lot — were set only when human proof was lacking[^71].
+This legal background can be heard in the story of Sakshi-Gopala: the young brahmana tells the Lord, "Whoever knows the
+truth and keeps silent is drawn into sin", and the elder brahmana agrees before the whole assembly to accept Gopala as
+the one witness. Where the smarta waits for the "judgment of the gods", in the hagiography the Lord Himself comes as
+the Witness[^72].
 
 **"Gopi! Gopi!"** In separation from Krishna, Mahaprabhu was calling: "Gopi! Gopi!" A student who had dropped in
 reproached Him: why call the gopis instead of repeating Krishna's names? The Lord, in the mood of the gopis angry
@@ -414,3 +434,10 @@ by birth alone[^65].
     *Hari-bhakti-vilasa* 12.31 (both halves of the month, for everyone).
 [^67]: Ibid., vol. II, c. p. 47–55; on the danda see `material-culture/units.yaml`.
 [^68]: Ibid., vol. II, c. p. 73–80 (Bhag. 11.6.46 and others).
+[^69]: Raghunandana, *Shraddha-tattva*, in *Smṛititattva*, ed. Jivananda Vidyasagara, Calcutta, 1895, vol. I, c.
+    pp. 190–230, 312 (page numbers approximate); more in `material-culture/research/smriti-facts.md`, section 11.
+[^70]: Ibid., vol. I, c. pp. 225–226 (Manu 3.267 ff., Yajnavalkya 1.257–259). The Vaishnava norm — a shraddha with
+    Vishnu's remnants, see note 39; Advaita and Haridasa — CC Antya 3.215–220.
+[^71]: Raghunandana, *Vyavahara-tattva* and *Divya-tattva*, ibid., vol. II, c. pp. 211–216, 575–609; separate edition
+    of the *Vyavahara-tattva* — Calcutta, 1828; more in `smriti-facts.md`, sections 13–14.
+[^72]: CC Madhya 5.77–80, 5.90, 5.112.
