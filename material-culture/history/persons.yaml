@@ -169,3 +169,80 @@
     en: "In 1498 he brought his ships round Africa to Calicut. Later he returned to India with a war fleet and in 1524 as viceroy, dying at Cochin. His voyage began the Portuguese presence in Indian seas, which reached Bengal in Mahaprabhu's lifetime."
   sources: ["Campos, History of the Portuguese in Bengal (1919), p. 12–13"]
   events: []
+
+- id: hp-albuquerque
+  ru: "Афонсу де Албукерки"
+  en: "Afonso de Albuquerque"
+  life: "ок. 1453–1515; губернатор португальской Индии 1509–1515"
+  role: {ru: "строитель португальской морской державы на Востоке", en: "builder of the Portuguese maritime empire in the East"}
+  summary:
+    ru: "Взял Гоа (1510), Малакку (1511) и Ормуз (1515), поставив под контроль главные морские пути Индийского океана. В письме королю (1513) писал, что Бенгалия нуждается во всех португальских товарах, но сам до неё не дошёл. С его завоеваний начался путь португальцев в Бенгальский залив."
+    en: "He took Goa (1510), Malacca (1511) and Ormuz (1515), gaining control of the main sea lanes of the Indian Ocean. In a letter to the king (1513) he wrote that Bengal needed all Portuguese goods, but never reached it himself. His conquests opened the Portuguese way into the Bay of Bengal."
+  sources: ["Campos, History of the Portuguese in Bengal (1919), p. 13–14, 26"]
+  events: []
+
+- id: hp-tome-pires
+  ru: "Томе Пиреш"
+  en: "Tomé Pires"
+  life: "ок. 1465 – ок. 1540; в Малакке 1512–1515"
+  role: {ru: "португальский аптекарь и счетовод, автор «Сума ориенталь»", en: "Portuguese apothecary and factor, author of the Suma Oriental"}
+  summary:
+    ru: "Секретарь и счетовод фактории в Малакке. В «Сума ориенталь» (1512–1515) по рассказам купцов описал Бенгалию, Ориссу, их товары, деньги и двор — одно из главных современных Махапрабху описаний этих стран. Затем был послом в Китай и умер там."
+    en: "Secretary and accountant of the Malacca factory. In the Suma Oriental (1512–1515) he described Bengal and Orissa, their goods, money and court from merchants' accounts — one of the main descriptions of these lands contemporary with Mahaprabhu. He later went as envoy to China and died there."
+  sources: ["Pires, Suma Oriental, ed. Cortesão (Hakluyt, 1944), I–II (через pires-facts, pires2-facts)"]
+  events: []
+
+- id: hp-varthema
+  ru: "Лодовико ди Вартема"
+  en: "Ludovico di Varthema"
+  life: "ок. 1470 – 1517; на Востоке 1503–1508"
+  role: {ru: "итальянский путешественник", en: "Italian traveller"}
+  summary:
+    ru: "Путешествовал по Аравии, Персии и Индии; в книге 1510 г. описал «Бангеллу» как богатейший город с купцами и кораблями. Был ли он в Бенгалии сам — спорят."
+    en: "Travelled through Arabia, Persia and India; in his book of 1510 he described 'Banghella' as a very rich city of merchants and ships. Whether he was in Bengal himself is debated."
+  sources: ["Varthema, Travels, tr. Jones, ed. Badger (Hakluyt, 1863), p. 211–214"]
+  events: []
+
+- id: hp-quli-qutb-shah
+  ru: "Султан Кули Кутб-шах"
+  en: "Sultan Quli Qutb Shah"
+  life: "правил в Голконде ок. 1512–1543"
+  role: {ru: "основатель династии Кутб-шахов Голконды", en: "founder of the Qutb Shahi dynasty of Golconda"}
+  summary:
+    ru: "Наместник бахманидов в Телингане, ставший независимым правителем. Около 1522 г. совершил набег на южные владения Ориссы. Вместе с Бенгалией и Виджаянагарой он сжимал Ориссу Пратапарудры с трёх сторон."
+    en: "A Bahmani governor in Telingana who became an independent ruler. Around 1522 he raided Orissa's southern territories. Together with Bengal and Vijayanagara he pressed Prataparudra's Orissa from three sides."
+  sources: ["Banerji, History of Orissa I (1930), p. 329–330", "Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 321"]
+  events: []
+
+- id: hp-govinda-vidyadhara
+  ru: "Говинда Видьядхара"
+  en: "Govinda Vidyadhara"
+  life: "ум. ок. 1549; правил Ориссой ок. 1541–1549"
+  role: {ru: "министр и полководец Пратапарудры, основатель династии Бхои", en: "minister and general of Prataparudra, founder of the Bhoi dynasty"}
+  summary:
+    ru: "По «Мадала-панджи», изменил царю при осаде Мандарана. Пережив Пратапарудру, истребил его сыновей и сам занял трон, основав династию Бхои. Его правление открыло смутные десятилетия, закончившиеся падением Ориссы в 1568 г."
+    en: "According to the Madala Panji he betrayed the king at the siege of Mandaran. Outliving Prataparudra, he killed his sons and took the throne himself, founding the Bhoi dynasty. His reign opened the troubled decades that ended with Orissa's fall in 1568."
+  sources: ["Banerji, History of Orissa I (1930), p. 327–328, 334", "Stirling, As. Res. XV (1825), p. 122–123"]
+  events: []
+
+- id: hp-gopinath-basu
+  ru: "Гопинатх Басу (Пурандар-хан)"
+  en: "Gopinath Basu (Purandar Khan)"
+  life: "кон. XV — нач. XVI в."
+  role: {ru: "визирь Хусейн-шаха, каястх", en: "vizier of Husain Shah, a Kayastha"}
+  summary:
+    ru: "Индус-каястх, первый министр султана под титулом Пурандар-хан. Пример того, как Хусейн-шах опирался на местных людей; по преданию, покровительствовал бенгальской словесности."
+    en: "A Hindu Kayastha, the sultan's first minister under the title Purandar Khan. An example of Husain Shah's reliance on local men; by tradition a patron of Bengali letters."
+  sources: ["Abid Ali, Memoirs of Gaur and Pandua (1931), p. 34", "Sarkar (ed.), History of Bengal II (1948), p. 151–152"]
+  events: []
+
+- id: hp-nusrat-shah
+  ru: "Насир-ад-дин Нусрат-шах (Насрат-шах)"
+  en: "Nasir-ud-din Nusrat (Nasrat) Shah"
+  life: "правил 1519–1532 (монеты наследника с 1515)"
+  role: {ru: "султан Бенгалии, сын Хусейн-шаха", en: "Sultan of Bengal, son of Husain Shah"}
+  summary:
+    ru: "Старший из восемнадцати сыновей Хусейн-шаха; ещё при отце отвоевал Читтагонг у Аракана. Взял Тирхут и Хаджипур, принимал афганских беглецов после Панипата, женился на дочери Ибрахима Лоди, воевал с Бабуром на Гогре и заключил с ним мир. Строил в Гауде Большую Золотую мечеть и Кадам-расул, в Саптаграме — соборную мечеть. Убит дворцовыми евнухами у гробницы отца. Правил в годы, когда Махапрабху жил в Пури."
+    en: "Eldest of Husain Shah's eighteen sons; while his father lived he recovered Chittagong from Arakan. He took Tirhut and Hajipur, sheltered Afghan fugitives after Panipat, married Ibrahim Lodi's daughter, fought Babur on the Gogra and made peace with him. He built the Great Golden Mosque and the Qadam Rasul at Gauda and a congregational mosque at Saptagram. He was killed by palace eunuchs at his father's tomb. He reigned in the years Mahaprabhu lived in Puri."
+  sources: ["Stewart, History of Bengal (1813), p. 114–118", "Sarkar (ed.), History of Bengal II (1948), p. 152–160", "Babur-nama, tr. Beveridge, II (1922), p. 482–483, 671–676"]
+  events: []

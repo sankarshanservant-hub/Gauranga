@@ -416,3 +416,250 @@
   period: P05
   evidence: scholarship
   disputed: {ru: "Монеты с титулом «завоеватель Камру и Камата» — с 1498/99 г.; Эйтон упоминает добычу Камрупы под 1494 г.; рассказ о хитрости при взятии — поздний ассамский.", en: "Coins with the title 'conqueror of Kamru and Kamata' appear from 1498/99; Eaton mentions Kamarupa spoils under 1494; the story of the stratagem is a later Assamese tradition."}
+
+# ───────────── 1500–1512: двор Хусейн-шаха, война с Ориссой, юг, португальцы ─────────────
+- id: hv-1500-hindu-officials-court
+  date: {year: 1500, precision: range, to: 1514}
+  title: {ru: "Индусы при дворе Хусейн-шаха: Рупа, Санатана и другие", en: "Hindus at Husain Shah's court: Rupa, Sanatana and others"}
+  text:
+    ru: "Султан опирается на местных людей. Визирь — каястх Гопинатх Басу по прозвищу Пурандар-хан; начальник телохранителей — Кешава Чхатри; глава монетного двора — Ануп; личный лекарь — Мукунда Дас из Шрикханды. Братья-брахманы, будущие Рупа и Санатана, служат под персидскими титулами — Дабир-и-хас (личный секретарь) и Сакар-маллик — и живут в Рамакели у столицы, где ещё видны их пруды «Рупа-сагар» и «Санатана-сагар». Однажды лекарь Мукунда, беседуя с султаном на высоком помосте, увидел над царём опахало из павлиньих перьев и, вспомнив Кришну, упал без чувств; султан сам привёл его в себя и понял, что перед ним святая душа."
+    en: "The sultan leans on local men. The vizier is the Kayastha Gopinath Basu, called Purandar Khan; the captain of the bodyguard is Keshava Chhatri; the master of the mint is Anup; the personal physician is Mukunda Dasa of Shrikhanda. Two brahmana brothers, the future Rupa and Sanatana, serve under Persian titles — Dabir-i-khas (private secretary) and Sakar Mallik — and live at Ramakeli near the capital, where their ponds Rupa-sagar and Sanatana-sagar can still be seen. Once the physician Mukunda, talking with the sultan on a high dais, saw a peacock-feather fan held over the king, remembered Krishna and fell senseless; the sultan himself brought him round and understood that this was a saintly soul."
+  kind: political
+  region: bengal
+  persons: [hp-husain-shah, "@gauda-sultan", "@rupa-gosvami", "@sanatana-gosvami", "@keshava-vasu", "@mukunda-dasa", hp-gopinath-basu]
+  places: ["#gauda", "#ramakeli"]
+  sources: ["Sarkar (ed.), History of Bengal II (1948), p. 151–152 (через scholarship-facts № 96)", "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 34", "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 3–4 (через scholarship-facts № 115, 121)"]
+  hagiography: ["ЧЧ Мадхья 1.175–181", "ЧЧ Мадхья 15.121–127", "ЧЧ Мадхья 19.18–30"]
+  lila_events: [ev-ramakeli-rupa-sanatana]
+  items: [mc-ramakeli, mc-sultan-gauda, mc-mint-treasury]
+  period: P05
+  evidence: scholarship
+  disputed: {ru: "Кто из братьев был Дабир-и-хасом, а кто Сакар-малликом, источники называют по-разному: ЧЧ — Рупа Дабир Кхас, Санатана Сакар Маллик; Абид Али — наоборот.", en: "Sources differ on which brother was Dabir-i-khas and which Sakar Mallik: the CC makes Rupa Dabir Khas and Sanatana Sakar Mallik; Abid Ali the reverse."}
+
+- id: hv-1500-chhota-sona-masjid
+  date: {year: 1500, precision: range, to: 1519}
+  title: {ru: "Малая Золотая мечеть (Чхота-Сона-масджид)", en: "The Small Golden Mosque (Chhota Sona Masjid)"}
+  text:
+    ru: "При Хусейн-шахе в Гауде возводят Малую Золотую мечеть — кирпичную, облицованную камнем, около 25 × 16 м снаружи, с тремя нефами и пятью арочными дверями по фасаду; её купола некогда сияли позолотой, отсюда и имя. Строят в местном вкусе: изогнутые карнизы повторяют кровли бенгальских хижин, а камень покрыт тонкой резьбой из лиан и розеток. Каменщиками чаще были индусы, ткачами — мусульмане, говорили тогда. Мимо таких построек ходили министры султана, жившие в Рамакели."
+    en: "Under Husain Shah the Small Golden Mosque is raised at Gauda — brick faced with stone, about 25 × 16 m outside, with three aisles and five arched doors on the front; its domes once shone with gilding, hence the name. It is built in the local manner: curved cornices echo the roofs of Bengali huts, and the stone is covered with fine carving of creepers and rosettes. Masons, people said then, were mostly Hindus, weavers mostly Muslims. The sultan's ministers who lived at Ramakeli passed such buildings every day."
+  kind: building
+  region: bengal
+  persons: [hp-husain-shah]
+  places: ["#gauda"]
+  sources: ["Abid Ali, Memoirs of Gaur and Pandua (1931), p. 79–80", "Bhaduri, Social Formation in Medieval Bengal (2001), p. 171–172", "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 3"]
+  hagiography: []
+  lila_events: []
+  items: [mc-gauda-citadel, mc-masons-terracotta]
+  period: P05
+  evidence: epoch-source
+  disputed: {ru: "Надпись называет султана Хусейн-шаха и строителя Вали Мухаммада; год в надписи повреждён — обычно ставят 1493–1519.", en: "The inscription names Sultan Husain Shah and the builder Wali Muhammad; the year is damaged — usually given as 1493–1519."}
+
+- id: hv-1500-haridasa-mulukpati
+  date: {year: 1500, precision: circa}
+  title: {ru: "Харидаса бьют на двадцати двух базарах", en: "Haridasa beaten in twenty-two marketplaces"}
+  text:
+    ru: "Местной властью над деревнями Бенгалии были не султан, а кази и наместники-мулукпати. Когда Харидас, рождённый мусульманином, стал петь имена Кришны, кази донёс наместнику, и того привели к правителю в Пхулии. Харидас спокойно ответил, что Бог един, а люди зовут Его по-разному, — и отказался оставить Имя. Тогда его приказали гнать и бить на двадцати двух базарах, пока не умрёт; но Харидас лишь молился о милости к своим мучителям, и правитель в конце концов отпустил его, признав святым."
+    en: "Local power over Bengal's villages lay not with the sultan but with the qazis and the governors (mulukpati). When Haridasa, born a Muslim, took to chanting Krishna's names, the qazi reported it, and he was brought before the governor at Phulia. Haridasa calmly answered that God is one though people call Him by different names — and refused to give up the Name. He was ordered to be driven and beaten through twenty-two marketplaces until he died; but Haridasa only prayed for mercy on his tormentors, and the governor finally let him go, acknowledging him a saint."
+  kind: religious
+  region: bengal
+  persons: ["@haridasa-thakura"]
+  places: ["#phulia"]
+  sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 237–238 (кази и мулукпати решают споры на местах; через socform-facts)", "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 4 (кази и порядок; через scholarship-facts № 119)"]
+  hagiography: ["ЧБ Ади 16.36–171", "ЧЧ Ади 10"]
+  lila_events: [ev-haridasa-muslim-governor]
+  items: [mc-kazi]
+  period: P05
+  evidence: hagiography
+  disputed: {ru: "Жития не дают даты; эпизод случился до встречи Харидаса с Господом в Навадвипе, вероятно в 1490-х — нач. 1500-х.", en: "The hagiographies give no date; the episode precedes Haridasa's meeting with the Lord in Navadvipa, probably in the 1490s or early 1500s."}
+
+- id: hv-1504-gauda-orissa-war-begins
+  date: {year: 1504, precision: circa}
+  title: {ru: "Начало войны Гауды с Ориссой: монеты «покорителя Джаджнагара»", en: "The Gauda–Orissa war begins: coins of the 'conqueror of Jajnagar'"}
+  text:
+    ru: "С 1504–05 г. Хусейн-шах бьёт монеты с титулом покорителя «Джаджнагара и Ориссы» — так мусульманские хроники называли царство гаджапати. Граница двух держав шла по рекам юго-западной Бенгалии, у Мединипура и Мандарана, и на четверть века стала линией тревоги: на дорогах ставили заставы, вкопанные пики, путников хватали как лазутчиков. Вриндаван Дас скажет об этом просто: два царства живут на грани войны, и повсюду бесчинствуют лихие люди."
+    en: "From 1504–05 Husain Shah strikes coins with the title of conqueror of 'Jajnagar and Orissa' — as Muslim chronicles called the Gajapati kingdom. The frontier of the two states ran along the rivers of south-west Bengal, near Medinipur and Mandaran, and for a quarter-century it became a line of alarm: posts stood on the roads, stakes were planted, travellers were seized as spies. Vrindavana Dasa puts it simply: the two kingdoms live on the brink of war, and lawless men run riot everywhere."
+  kind: war
+  region: [bengal, orissa]
+  persons: [hp-husain-shah, "@prataparudra"]
+  places: []
+  sources: ["Sarkar (ed.), History of Bengal II (1948), p. 147–148 (через scholarship-facts № 93)"]
+  hagiography: ["ЧБ Антья 2.11–13", "ЧЧ Мадхья 16.156–161"]
+  lila_events: []
+  items: [mc-gauda-orissa-war]
+  period: P05
+  evidence: epoch-source
+
+- id: hv-1505-varthema-bengal
+  date: {year: 1505, precision: circa}
+  title: {ru: "Вартема описывает «Бангеллу»", en: "Varthema describes 'Banghella'"}
+  text:
+    ru: "Итальянский путешественник Лодовико ди Вартема, плававший по индийским морям в 1503–1508 гг., рассказывает о городе «Бангелла» как об одном из лучших, что он видел. Султан там мусульманин, войско его — двести тысяч, все мусульмане; страна изобилует зерном, сахаром, имбирём и хлопком, а полсотни кораблей каждый год грузят хлопковые и шёлковые ткани для Персии, Аравии, Эфиопии и всей Индии. В городе живут богатейшие купцы, каких он встречал, а оттуда ходит корабль в Пегу. Таким Бенгалия выглядела глазами чужеземца в годы, когда Нимай был молодым учителем в Навадвипе."
+    en: "The Italian traveller Ludovico di Varthema, who sailed Indian waters in 1503–1508, describes the city of 'Banghella' as one of the best he had seen. Its sultan is a Muslim with an army of two hundred thousand, all Muslims; the land abounds in grain, sugar, ginger and cotton, and fifty ships a year load cotton and silk cloth for Persia, Arabia, Ethiopia and all India. The richest merchants he ever met live there, and a ship sails from there to Pegu. So Bengal looked to a foreigner in the years when Nimai was a young teacher in Navadvipa."
+  kind: foreign
+  region: [bengal, sea]
+  persons: [hp-varthema]
+  places: []
+  sources: ["Varthema, Travels, tr. Jones, ed. Badger (Hakluyt, 1863), p. 211–214 (через primary-facts P04)", "J. N. Das Gupta, Bengal in the Sixteenth Century (1914), p. 117–118", "Bhaduri, Social Formation in Medieval Bengal (2001), p. 162"]
+  hagiography: []
+  lila_events: []
+  items: [mc-ports-chittagong-satgaon]
+  period: P05
+  evidence: epoch-source
+  disputed: {ru: "Был ли Вартема в Бенгалии сам или описывал по рассказам — спорно; где стоял его город «Бангелла» (Гауда? Читтагонг? Сонаргаон?) — неясно.", en: "Whether Varthema visited Bengal himself or wrote from hearsay is disputed; where his city 'Banghella' stood (Gauda? Chittagong? Sonargaon?) is unclear."}
+
+- id: hv-1508-yusuf-zulaikha-miniatures
+  date: {year: 1507, precision: range, to: 1508}
+  title: {ru: "Персидская миниатюра в Гауде: «Юсуф и Зулейха»", en: "Persian miniature at Gauda: 'Yusuf and Zulaikha'"}
+  text:
+    ru: "При дворе Хусейн-шаха переписывают и украшают двадцатью шестью миниатюрами поэму Джами «Юсуф и Зулейха». Двор Гауды говорит и читает по-персидски, держит каллиграфов, художников и золотошвеев. Через четверть века для его сына Нусрат-шаха так же иллюстрируют «Искандар-наме» Низами. Рядом, в бенгальских деревнях, в те же годы поют «мангалы» о богинях и пады о Кришне — двор и деревня живут разными, но соприкасающимися мирами."
+    en: "At Husain Shah's court Jami's poem 'Yusuf and Zulaikha' is copied and adorned with twenty-six miniatures. The court of Gauda speaks and reads Persian and keeps calligraphers, painters and gold-embroiderers. A quarter-century later Nizami's Iskandar-nama is illustrated in the same way for his son Nusrat Shah. Nearby, in the Bengali villages of those same years, people sing mangal poems to the goddesses and padas of Krishna — court and village live in different but touching worlds."
+  kind: cultural
+  region: bengal
+  persons: [hp-husain-shah, hp-nusrat-shah]
+  places: ["#gauda"]
+  sources: ["Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 3, n. 97 (через scholarship-facts № 117)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P05
+  evidence: scholarship
+
+- id: hv-1509-krishnadeva-accession
+  date: {year: 1509, precision: year}
+  title: {ru: "Кришнадева Рая — царь Виджаянагары", en: "Krishnadeva Raya, King of Vijayanagara"}
+  text:
+    ru: "На престол Виджаянагары, великой индусской державы юга, восходит Кришнадева Рая из династии Тулува. Воин и поэт, покровитель вайшнавов и учёных, он сразу берётся за возвращение земель, отнятых бахманидами и Ориссой. Его столица Хампи на Тунгабхадре поражает чужеземцев размерами и богатством. Скоро он поведёт войска на север — против гаджапати Пратапарудры."
+    en: "Krishnadeva Raya of the Tuluva dynasty ascends the throne of Vijayanagara, the great Hindu empire of the south. A warrior and poet, patron of Vaishnavas and scholars, he sets out at once to regain the lands lost to the Bahmanis and to Orissa. His capital Hampi on the Tungabhadra astonishes foreigners with its size and wealth. Soon he will lead his armies north — against the Gajapati Prataparudra."
+  kind: political
+  region: south-india
+  persons: ["@krishnadeva-raya"]
+  places: ["#vijayanagara"]
+  sources: ["Banerji, History of Orissa I (1930), p. 323 (через scholarship-facts № 139)", "Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 321 (через cult-facts)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P07
+  evidence: scholarship
+  disputed: {ru: "Банерджи: на престоле «с декабря 1509 / января 1510»; в справочниках чаще — коронация 8 августа 1509 г.", en: "Banerji: on the throne 'from December 1509 / January 1510'; reference works more often give the coronation as 8 August 1509."}
+
+- id: hv-1509-ismail-gazi-raid
+  date: {year: 1509, precision: year}
+  title: {ru: "Набег Исмаила Гази на Пури; Божества укрыты у Чилики", en: "Ismail Gazi's raid on Puri; the Deities hidden by Chilika"}
+  text:
+    ru: "Пока Пратапарудра воюет на юге, полководец Хусейн-шаха Исмаил Гази («Сурастхана» орийской хроники) врывается в Ориссу, доходит до Катака и Пури, грабит город и разрушает храмы. Служители Джаганнатхи заранее, тайной южной дверью, уносят Божества и на лодках через озеро Чилика укрывают их в горной крепости. Царь спешит назад «за несколько дней путём многих месяцев» и гонит врага до самой Ганги. Вриндаван Дас запомнит Хусейн-шаха как того, кто «разрушил божества и храмы по всей Ориссе», — а через год в этот же Пури придёт Махапрабху."
+    en: "While Prataparudra fights in the south, Husain Shah's general Ismail Gazi (the 'Surasthana' of the Oriya chronicle) bursts into Orissa, reaches Cuttack and Puri, plunders the town and destroys temples. Jagannatha's servants have already carried the Deities out by a secret southern door and, crossing Lake Chilika by boat, hidden Them in a hill fort. The king hurries back, 'in a few days, a journey of many months', and drives the enemy as far as the Ganga. Vrindavana Dasa remembers Husain Shah as the one who 'destroyed deities and temples all over Orissa' — and a year later Mahaprabhu will come to this same Puri."
+  kind: war
+  region: orissa
+  persons: ["@ismail-gazi", hp-husain-shah, "@gauda-sultan", "@prataparudra", "@jagannatha-deity"]
+  places: ["#puri", "#cuttack", "#chilika"]
+  sources: ["Sarkar (ed.), History of Bengal II (1948), p. 147–148", "Banerji, History of Orissa I (1930), p. 327–328", "Stirling, As. Res. XV (1825), p. 122–123 (через primary-facts № 139)", "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 16–17 n."]
+  hagiography: ["ЧБ Антья 4.67", "«Махабхава-пракаша» 3.11–40", "«Вайшнава-лиламрита» 4.1–27"]
+  lila_events: [ev-ismail-gazi-raid-deities-hidden]
+  items: [mc-gauda-orissa-war, mc-sultan-gauda]
+  period: P07
+  evidence: later-chronicle
+  disputed: {ru: "Год 1509 — по «Мадала-панджи» (поздняя храмовая хроника) и расчёту историков; примечание к Riyaz говорит о разграблении Катака. Орийские жития называют врага по-разному («Гази Исмаил», «Сурастхана» — искажённое «султан»).", en: "The year 1509 rests on the Madala Panji (a late temple chronicle) and historians' reckoning; the Riyaz translator's note speaks of the sack of Cuttack. Oriya hagiographies name the enemy variously ('Gazi Ismail', 'Surasthana' — a corruption of 'sultan')."}
+
+- id: hv-1509-chand-kazi-kirtan
+  date: {year: 1509, precision: range, to: 1510}
+  title: {ru: "Кази Навадвипы запрещает киртан; шествие к его дому", en: "The qazi of Navadvipa bans kirtan; the procession to his house"}
+  text:
+    ru: "Навадвипа входила в саркар Сатгаон, и правил ею кази — судья и наместник султана. Когда по городу зазвучали мриданги, мусульмане пожаловались, и Чханд Кази разбил мридангу в доме, где пели, пригрозив отнять касту и имущество. Махапрабху ответил открыто: к вечеру весь город зажёг светильники и факелы, и киртан тремя толпами двинулся к дому кази. Испуганный кази вышел, назвал Нимая «племянником» — по деревенскому обычаю он звал Ниламбару Чакраварти «дядей», — после долгой беседы о писаниях признал Господа и обещал, что никто в его роду не помешает киртану."
+    en: "Navadvipa lay in the sarkar of Satgaon and was governed by a qazi — the sultan's judge and deputy. When mridangas sounded through the town, Muslims complained, and Chand Kazi broke a mridanga in a house where people were singing, threatening loss of caste and property. Mahaprabhu answered openly: by evening the whole town lit lamps and torches, and the kirtan moved in three great groups to the qazi's house. The frightened qazi came out, called Nimai 'nephew' — by village custom he had called Nilambara Chakravarti 'uncle' — and after a long talk about scripture acknowledged the Lord and promised that no one of his line would hinder kirtan."
+  kind: religious
+  region: bengal
+  persons: ["@mahaprabhu", "@chand-kazi"]
+  places: ["#navadvipa"]
+  sources: ["Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 4 (через scholarship-facts № 119)", "Bhaduri, Social Formation in Medieval Bengal (2001), p. 229, 237–238"]
+  hagiography: ["ЧЧ Ади 17.121–226", "ЧБ Мадхья 23.101–420"]
+  lila_events: [ev-nagara-kirtana-kazi]
+  items: [mc-kazi, mc-kazi-nagar-kirtan]
+  period: P07
+  evidence: hagiography
+
+- id: hv-1510-mandaran-siege
+  date: {year: 1510, precision: circa}
+  title: {ru: "Осада Мандарана и измена Говинды Видьядхары", en: "The siege of Mandaran and Govinda Vidyadhara's treachery"}
+  text:
+    ru: "Догнав бенгальцев у пограничной крепости Мандаран на реке у Хугли, Пратапарудра осаждает её. Но военачальник Говинда Видьядхара, по хронике, тайно держит сторону врага, и царь вынужден снять осаду, не добившись победы. Тем не менее в медных грамотах 1510–11 г. гаджапати называет себя «победителем царя Гауды». Орийское житие связывает эту осаду с переменой в сердце царя: во сне Кришна говорит ему, и с того дня Пратапарудра принимает вайшнавское посвящение и опирается на святое имя."
+    en: "Catching up with the Bengalis at the frontier fort of Mandaran on a river near the Hugli, Prataparudra besieges it. But his commander Govinda Vidyadhara, the chronicle says, secretly favours the enemy, and the king has to raise the siege without victory. Even so, in copper grants of 1510–11 the Gajapati calls himself 'conqueror of the king of Gauda'. An Oriya hagiography links this siege with a change in the king's heart: Krishna speaks to him in a dream, and from that day Prataparudra takes Vaishnava initiation and relies on the holy name."
+  kind: war
+  region: [bengal, orissa]
+  persons: ["@prataparudra", hp-govinda-vidyadhara, "@ismail-gazi"]
+  places: []
+  sources: ["Banerji, History of Orissa I (1930), p. 327–328", "Sarkar (ed.), History of Bengal II (1948), p. 147–148"]
+  hagiography: ["«Махабхава-пракаша» 3.41–48"]
+  lila_events: [ev-prataparudra-dream-vaishnava-initiation]
+  items: [mc-gauda-orissa-war]
+  period: P10
+  evidence: later-chronicle
+  disputed: {ru: "Мандаран (Гарх-Мандаран, ныне округ Хугли) в житии назван «Мадара». Измена Видьядхары известна лишь из поздней «Мадала-панджи».", en: "Mandaran (Garh Mandaran, now Hugli district) appears in the hagiography as 'Madara'. Vidyadhara's treachery is known only from the late Madala Panji."}
+
+- id: hv-1510-chhatrabhoga-border
+  date: {year: 1510, month: 2, precision: circa}
+  title: {ru: "Закрытая граница у Чхатрабхоги: Рамачандра Кхан переправляет Господа", en: "The closed frontier at Chhatrabhoga: Ramachandra Khan ferries the Lord"}
+  text:
+    ru: "Южная граница Бенгалии с Ориссой проходила у Чхатрабхоги на Ганге, близ нынешнего Даймонд-Харбора; её держал от султана правитель Рамачандра Кхан. Из-за войны путников не пропускали, на реке хозяйничали лихие люди. Когда после санньясы Махапрабху шёл в Пури и остановился у Амбулинга-гхата, Рамачандра Кхан, увидев Его в слезах любви, сказал, что рискует головой, но ночью тайно переправил Его с преданными на лодке в Ориссу."
+    en: "Bengal's southern frontier with Orissa lay at Chhatrabhoga on the Ganga, near present Diamond Harbour; it was held for the sultan by the governor Ramachandra Khan. Because of the war no travellers were let through, and lawless men ruled the river. When after sannyasa Mahaprabhu went toward Puri and stopped at Ambulinga-ghat, Ramachandra Khan, seeing Him weeping with love, said he was risking his head — and by night secretly ferried Him and His devotees across by boat into Orissa."
+  kind: war
+  region: [bengal, orissa]
+  persons: ["@mahaprabhu", "@ramachandra-khan-chhatrabhoga"]
+  places: ["#chhatrabhoga"]
+  sources: ["Sarkar (ed.), History of Bengal II (1948), p. 148 n., 151 n. (через scholarship-facts № 94)"]
+  hagiography: ["ЧБ Антья 2.82–149", "ЧБ Антья 2.11–13"]
+  lila_events: [ev-chhatrabhoga-ramachandra-khan]
+  items: [mc-gauda-orissa-war, mc-road-to-puri]
+  period: P09
+  evidence: hagiography
+
+- id: hv-1510-goa-taken
+  date: {year: 1510, month: 11, precision: year}
+  title: {ru: "Португальцы берут Гоа", en: "The Portuguese take Goa"}
+  text:
+    ru: "Афонсу де Албукерки окончательно захватывает Гоа у биджапурского султана, и город становится столицей португальской «Индии». Отсюда португальцы будут слать флоты в Ормуз, Малакку и, позже, в Бенгалию. В эти месяцы Махапрабху странствует по югу Индии; Гоа лежит в стороне от Его пути, но слухи о фиринги — чужеземцах в шляпах, с пушками на кораблях — уже идут по побережью."
+    en: "Afonso de Albuquerque finally seizes Goa from the Sultan of Bijapur, and the city becomes the capital of Portuguese 'India'. From here the Portuguese will send fleets to Ormuz, Malacca and, later, Bengal. In these months Mahaprabhu is travelling in South India; Goa lies off His road, but rumours of the firingi — hatted foreigners with cannon on their ships — are already running along the coast."
+  kind: foreign
+  region: [sea, south-india]
+  persons: [hp-albuquerque]
+  places: []
+  sources: ["Campos, History of the Portuguese in Bengal (1919), p. 13–14"]
+  hagiography: []
+  lila_events: []
+  items: [mc-hl-harmad-armada]
+  period: P11
+  evidence: scholarship
+  disputed: {ru: "Первый захват — март 1510 г., потеря, окончательное взятие — 25 ноября 1510 г.", en: "First taken in March 1510, lost, and finally captured on 25 November 1510."}
+
+- id: hv-1511-malacca-taken
+  date: {year: 1511, month: 8, precision: year}
+  title: {ru: "Падение Малакки; бенгальские купцы теряют рынок", en: "The fall of Malacca; Bengali merchants lose a market"}
+  text:
+    ru: "Албукерки берёт Малакку — главный рынок пролива, куда бенгальские суда ежегодно везли ткани, рис и сахар и где жили целые общины бенгальских купцов. Гуджаратцы, персы, арабы и бенгальцы ещё прежде уговаривали малаккского султана перебить португальцев. Секретарь португальской фактории Томе Пиреш в 1512–1515 гг. запишет здесь со слов купцов всё, что слышал о Бенгалии и Ориссе: о султане, у которого «24 сына», о стране евнухов и о дорогих тканях."
+    en: "Albuquerque takes Malacca — the chief market of the Straits, to which Bengali ships brought cloth, rice and sugar every year and where whole communities of Bengali merchants lived. Gujaratis, Persians, Arabs and Bengalis had earlier urged the Sultan of Malacca to kill the Portuguese. The Portuguese factory's secretary Tomé Pires will record here in 1512–1515 all he heard from merchants about Bengal and Orissa: a sultan with '24 sons', a land of eunuchs, costly cloth."
+  kind: foreign
+  region: sea
+  persons: [hp-albuquerque, hp-tome-pires]
+  places: []
+  sources: ["Campos, History of the Portuguese in Bengal (1919), p. 13–14", "Pires, Suma Oriental II (1944), p. 24–35 (через pires2-facts)", "Pires, Suma Oriental I (1944), p. 95 (через pires-facts № 37)"]
+  hagiography: []
+  lila_events: []
+  items: [mc-habshi-court]
+  period: P11
+  evidence: epoch-source
+
+- id: hv-1512-golconda-rises
+  date: {year: 1512, precision: circa}
+  title: {ru: "Голконда — третий сильный сосед Ориссы", en: "Golconda — Orissa's third strong neighbour"}
+  text:
+    ru: "Наместник бахманидов в Телингане Кули Кутб-шах становится фактически независимым правителем Голконды. Теперь Ориссу окружают три сильные державы: Бенгалия Хусейн-шаха на севере, Виджаянагара Кришнадевы Раи на юге и Голконда на юго-западе. Пратапарудре приходится держать войска на всех границах сразу — и именно в эти годы он ищет встречи с Шри Чайтаньей."
+    en: "The Bahmani governor of Telingana, Quli Qutb Shah, becomes in effect the independent ruler of Golconda. Orissa is now surrounded by three strong powers: Husain Shah's Bengal to the north, Krishnadeva Raya's Vijayanagara to the south and Golconda to the south-west. Prataparudra has to keep troops on every frontier at once — and these are the very years he seeks to meet Sri Chaitanya."
+  kind: political
+  region: south-india
+  persons: [hp-quli-qutb-shah, "@prataparudra", "@krishnadeva-raya", hp-husain-shah]
+  places: []
+  sources: ["Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 321 (через cult-facts)", "Banerji, History of Orissa I (1930), p. 329–330"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P12
+  evidence: scholarship
