@@ -2098,3 +2098,48 @@
   see: [mc-hut-temples, mc-chaitanya-temples, mc-thakur-ghar]
   images: []
   game: {model: "—", where: ["mishra-house/thakur-ghar"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-blue-cloth
+  kind: highlight
+  title: {ru: "Синяя ткань: запретная для брахмана — и знак Баладевы", en: "Blue cloth: forbidden to a brahmin — and the sign of Baladeva"}
+  rubric: dress
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Смрити о синем: Ману — брахману не торговать крашеной тканью, индиго и лаком; «Апастамба-смрити» — кто сеет индиго
+      и наживается на нём, падает и очищается постами, а тому, кто носит синюю одежду, не приносят плода омовение, пуджа,
+      изучение Вед и шраддха; поле после индиго нечисто 12 лет (по Bhushan 1958, с. 60; тексты смрити не сверены).
+      Жития: Махапрабху во сне видит Нитьянанду «подобно Баладеве» в синей одежде (*нила-вастра*) и синем тюрбане — ЧБ Мадхья 3.144;
+      Халаюдха и Гаура в облике Баларамы — «в синих одеждах» (Лочан, Мадхья ч. 10.4; Мурари 2.9.12); разбойники перед
+      набегом на Нитьянанду «облачились в синие одежды, как герои» — ЧБ Антья 5.569; дед Махапрабху — Ниламбара
+      Чакраварти (ЧЧ Ади 13.60). *Ниламбара*, «облачённый в синее», — имя Баларамы.
+    en: >-
+      The smritis on blue: Manu — a brahmin must not trade in dyed cloth, indigo or lac; the Apastamba-smriti — whoever
+      grows indigo and profits by it falls and is purified by fasts, and for one who wears blue clothing bathing, puja,
+      Vedic study and shraddha bear no fruit; a field is impure for 12 years after indigo (after Bhushan 1958, p. 60; the
+      smriti texts not checked). Hagiography: in a dream Mahaprabhu sees Nityananda 'like Baladeva' in blue cloth (*nila-vastra*) and a blue
+      turban — CB Madhya 3.144; Halayudha and Gaura in the mood of Balarama — 'in blue garments' (Lochana, Madhya pt.
+      10.4; Murari 2.9.12); before their raid on Nityananda the robbers 'put on blue clothes and looked like heroes' — CB
+      Antya 5.569; Mahaprabhu's grandfather is Nilambara Chakravarti (CC Adi 13.60). *Nilambara*, 'clad in blue', is a
+      name of Balarama.
+  text:
+    ru: >-
+      Индиго давало самый прочный цвет, но благочестивый брахман синего не носил: смрити учат, что тому, кто ходит в синей
+      одежде, не приносят плода ни омовение, ни пуджа, ни поминальный обряд, а поле, где сеяли индиго, нечисто двенадцать
+      лет. Тем удивительнее Нитьянанда: перед встречей с Ним Махапрабху увидел Его во сне в синей одежде и синем
+      тюрбане — «подобно Баладеве».
+      Для Него это не нарушение, а Его собственный облик: Баларама зовётся *Ниламбара*, «облачённый в синее». Так же звали
+      и деда Махапрабху — Ниламбару Чакраварти. А разбойники, шедшие грабить Нитьянанду, тоже надели синее — «как герои».
+    en: >-
+      Indigo gave the fastest colour, but a pious brahmin did not wear blue: the smritis teach that for one who goes in blue
+      clothing neither bathing, nor puja, nor the rite for the ancestors bears fruit, and that a field once sown with indigo
+      is impure for twelve years. All the more wonderful is Nityananda: before meeting Him, Mahaprabhu saw Him
+      in a dream in blue cloth and a blue turban — 'like Baladeva'. For Him this is no breach but His own form: Balarama is called *Nilambara*, 'clad in
+      blue'. That was also the name of Mahaprabhu's grandfather, Nilambara Chakravarti. And the robbers who went to rob
+      Nityananda also put on blue — 'like heroes'.
+  hagiography: ["ЧБ Мадхья 3.144", "ЧБ Антья 5.569", "ЧЧ Ади 13.60", "Лочан, Мадхья-кханда, ч. 10, ст. 4", "Мурари 2.9.12"]
+  sources: ["Bhushan, The Costumes and Textiles of India (1958), p. 56, 60"]
+  see: [mc-dyes, mc-turban, mc-dhoti-uttariya, mc-sari-names]
+  images: []
+  game: {model: "—", where: ["navadvipa/lanes"], notes: "сводная карточка «знаете ли вы»"}
+  todo: "Сверить ссылки на Ману и «Апастамба-смрити» по PD-переводам (Бюлер, SBE)."
