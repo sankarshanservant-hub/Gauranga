@@ -15,7 +15,9 @@
       мира»; Барбоза (ок. 1516): много хлопка; Федеричи (1569): хлопковые ткани разных сортов — главный груз кораблей
       Ориссы и Сатгаона; Фитч (1586): «лучшая и тончайшая хлопковая ткань во всей Индии» — Сонаргаон. Пиреш (1512–15,
       по слухам): в подвластной Трипуре «бесконечно много хлопка»; богатые ткани Бенгалии делаются и в подвластных
-      горных царствах (с. 89–90).
+      горных царствах (с. 89–90). Bhaduri (2001): хлопкороб — *кабаше-чаши*, хлопковая земля южной Радхи — *кабасе*
+      (с. 151, 157); Вартема — ежегодно 50 кораблей с хлопковыми и шёлковыми тканями на запад (с. 176); Васко да Гама
+      — ткань, купленная в Бенгалии за 22 шилл. 6 п., в Каликуте шла за 90 шилл. (с. 181).
     en: >-
       Period: Duarte Barbosa (c. 1514–1518) — "much cotton in the country", fine cloths coloured for local use and
       white for export (tr. Stanley 1866, p. 179). Varieties, harvest seasons and cleaning — Taylor 1840 (Dacca, 19th
@@ -23,7 +25,9 @@
       'than any country in the world'; Barbosa (c. 1516): much cotton; Federici (1569): cotton cloths of many sorts
       are the main cargo of Orissa and Satgaon; Fitch (1586): 'the best and finest cloth of cotton in all India' —
       Sonargaon. Pires (1512–15, hearsay): tributary Tripura has 'an infinite amount of cotton'; Bengal's rich cloths
-      are also made in the subject hill kingdoms (pp. 89–90).
+      are also made in the subject hill kingdoms (pp. 89–90). Bhaduri (2001): the cotton grower — *kabashe-chashi*,
+      the cotton land of southern Radha — *kabase* (p. 151, 157); Varthema — 50 ships a year westward with cotton and
+      silk cloth (p. 176); Vasco da Gama — cloth bought in Bengal for 22s. 6d. sold for 90s. in Calicut (p. 181).
   text:
     ru: >-
       Почти вся одежда Бенгалии — хлопковая. Местный хлопок (*деши*) рос на сухих полях; собирали его дважды в год,
@@ -44,7 +48,8 @@
             "Barbosa (ок. 1516), пер. Stanley 1866, с. 179",
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409–411",
             "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 119–120",
-            "Pires, Suma Oriental (ed. Cortesão 1944), p. 89–90"]
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 89–90",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 151, 157, 176–177, 180–181"]
   images: []
   game: {model: "куст хлопчатника с раскрытыми коробочками; корзина хлопка; доска с валиком; бамбуковый лук для взбивания (≈1 м)",
          where: ["mishra-house/backyard", "navadvipa/market"]}
@@ -57,10 +62,14 @@
   evidence_note:
     ru: >-
       Подробности — Taylor 1840 (Дакка, 1830-е). Для эпохи: Барбоза (ок. 1515) видел, что ткань «прядёт мужчина на
-      колесе» (Stanley 1866, с. 179). Прядение в житиях не описано.
+      колесе» (Stanley 1866, с. 179). Прядение в житиях не описано. Bhaduri (2001, с. 171): к старым орудиям — очистке
+      хлопка валиком на доске (*чаркхи*), лучку для взбивания, веретену — при султанах прибавились прялка-колесо с
+      рукоятью-кривошипом и мотовило; Барбоза и Вартема видели прядение на колёсах (с. 177).
     en: >-
       Details — Taylor 1840 (Dacca, 1830s). For the period: Barbosa (c. 1515) saw the cloth "spun by a man with a
-      wheel" (Stanley 1866, p. 179). Spinning is not described in the hagiographies.
+      wheel" (Stanley 1866, p. 179). Spinning is not described in the hagiographies. Bhaduri (2001, p. 171): to the
+      old tools — the roller-and-board cotton gin (*charkhi*), the carding bow and the spindle — the sultanate period
+      added the spinning wheel with a crank handle and the reel; Barbosa and Varthema saw spinning on wheels (p. 177).
   text:
     ru: >-
       Нить пряли дома, чаще всего женщины в свободные часы — утром и под вечер, когда свет не слепит, а влажный
@@ -75,7 +84,9 @@
       shell. The cotton was held in the left hand and drawn out with the fingers; an expert could spin from a pinch of
       cotton weighing one coin a thread several kilometres long.
   hagiography: []
-  sources: ["Taylor 1840, с. 167–168", "Barbosa, пер. Stanley 1866, с. 179"]
+  sources: ["Taylor 1840, с. 167–168",
+            "Barbosa, пер. Stanley 1866, с. 179",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 171, 177"]
   images: [{file: "material-culture/img/devis-1797-bengal-spinning-and-weaving.jpg", license: "PD (Public Domain Mark 1.0)", author: "A. W. Devis, грав. P. W. Tomkins (1797); Wellcome Collection 46141i", url: "https://wellcomecollection.org/works/p42s3muw"}]
   game: {model: "чаркха — деревянное колесо Ø 50–60 см на раме, сидя на полу; веретено-такли ≈25 см с глиняным грузиком в половинке каури",
          where: ["mishra-house/courtyard", "navadvipa/weavers"]}
@@ -86,11 +97,15 @@
   era_evidence: later-reconstruction
   evidence_note:
     ru: >-
-      Устройство станка — Taylor 1840 (Дакка, XIX в.); ткачи Навадвипы и их ткани — ЧБ Ади 12 (см. mc-weaver).
-      Станок с ямой — древний тип, но датированного описания XVI в. в просмотренных PD-книгах нет.
+      Устройство станка — Taylor 1840 (Дакка, XIX в.); ткачи Навадвипы и их ткани — ЧБ Ади 12 (см. mc-weaver). Станок
+      с ямой — древний тип, но датированного описания XVI в. в просмотренных PD-книгах нет. Bhaduri (2001, с. 171): в
+      султанское время у станка появились подножки-педали; станки делали особые мастера — *санакар* (Мукундарам,
+      позже; с. 169).
     en: >-
       Loom construction — Taylor 1840 (Dacca, 19th c.); Navadvipa's weavers and their cloth — CB Adi 12 (see
       mc-weaver). The pit loom is an old type, but no dated 16th-c. description was found in the PD books examined.
+      Bhaduri (2001, p. 171): treadles were added to the loom in the sultanate period; looms were made by special
+      craftsmen — *sanakar* (Mukundaram, later; p. 169).
   text:
     ru: >-
       Ткач работал не под деревом, а в своей хижине, открытой со всех сторон ради света. В полу вырыта яма: в неё
@@ -105,7 +120,8 @@
       warp was sized with water of parched rice and stretched between stakes in the yard. Fine cloth was best woven in
       the rains; in the dry heat shallow dishes of water were set beneath the web.
   hagiography: ["ЧБ Ади 12.108–112 (ткач и Нимай; см. mc-weaver)"]
-  sources: ["Taylor 1840, с. 172–174"]
+  sources: ["Taylor 1840, с. 172–174",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 169, 171"]
   images: []
   game: {model: "низкий горизонтальный станок над ямой (≈1×2 м), ткач сидит на краю ямы; бамбуковый навес-циновка; колья для основы во дворе",
          where: ["navadvipa/weavers"]}
@@ -180,7 +196,8 @@
       вышитые платки и парчовую тафту; Федеричи (1569) из Ориссы — «ткань из трав», род шёлка, что растёт в лесах без
       труда человека (вероятно, тасар; см. mc-grass-cloth). Мукундарам (ок. 1590, по Das Gupta 1914, с. 159):
       шелкомотальщикам давали землю без подати, а правитель радовался первому красному пат-сари, сотканному в его
-      городе.
+      городе. Bhaduri (2001, с. 177): тасар, эри и муга — исконно бенгальские; шелководство на шелковице, по Ма Хуаню
+      (1433), — «есть шелковица, черви и коконы»; Вартема называет шёлк одной из главных статей вывоза.
     en: >-
       Silk in the hagiographies: silk saris at the wedding (Lochana, Adi pt. 10.84, pt. 14.135–148), a silk bedspread
       (Lochana Adi pt. 2.123), a silk dhoti as a gift (Lochana Adi pt. 6.500), the silk ropes of Ratha-yatra. Kinds
@@ -188,7 +205,8 @@
       embroidered silk kerchiefs and brocaded taffeta; Federici (1569) from Orissa — 'cloth of herbs', a kind of silk
       growing in the woods without human labour (probably tasar; see mc-grass-cloth). Mukundaram (c. 1590, after Das
       Gupta 1914, p. 159): silk-reelers were given rent-free land, and the ruler rejoiced at the first red pat-sari
-      woven in his town.
+      woven in his town. Bhaduri (2001, p. 177): tasar, eri and muga are native to Bengal; mulberry sericulture, per
+      Ma Huan (1433) — 'they have mulberry trees, silkworms and cocoons'; Varthema names silk among the chief exports.
   text:
     ru: >-
       Шёлк в Бенгалии был трёх главных родов. *Пат* — шёлк тутового шелкопряда из долины Ганга (Малда, Муршидабад,
@@ -208,7 +226,8 @@
             "Taylor 1840, с. 176 (вышивка мунгой и тасаром)",
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 440",
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409–410",
-            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 103, 159"]
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 103, 159",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 177"]
   images: []
   game: {model: "три мотка: белый блестящий (пат), золотисто-бурый (тасар), жёлтый (мунга); сари гарад — белое с красной каймой",
          where: ["navadvipa/market"]}

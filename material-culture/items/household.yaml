@@ -229,11 +229,15 @@
     ru: >-
       Тёща Шриваса прячется за *д̣ола* — большой корзиной для зерна в углу комнаты — ЧБ Мадхья 16.5; «коробочка с
       паном» — ЧБ Ади 15.85. Набор утвари лавочника: деревянный сундук и плетёные короба *петара* — Hunter 1875, т. 2,
-      с. 240 (XIX в.); зерно в глиняных сосудах в кладовой — Bose 1881, с. 155 (XIX в.).
+      с. 240 (XIX в.); зерно в глиняных сосудах в кладовой — Bose 1881, с. 155 (XIX в.). Bhaduri (2001, с. 159) по
+      старой бенгальской литературе: от крыс и вредителей рис хранили в *марае*, хлопок и масличные — в *доле* и
+      *малу*.
     en: >-
       Shrivasa's mother-in-law hides behind a dola — a big grain basket in the corner of the room — CB Madhya 16.5; 'a
       little box of pan' — CB Adi 15.85. A shopkeeper's household goods: a wooden chest and cane-work petara boxes —
       Hunter 1875, vol. 2, p. 240 (19th c.); grain in clay jars in the storeroom — Bose 1881, p. 155 (19th c.).
+      Bhaduri (2001, p. 159) from old Bengali literature: against rats and pests rice was kept in a *marai*, cotton
+      and oilseeds in a *dole* and a *malu*.
   text:
     ru: >-
       Шкафов в хижине не было: всё хранили в корзинах, коробах и горшках. Рис держали в огромной плетёной корзине-дола,
@@ -249,7 +253,8 @@
       in rope slings to keep it from cats and rats.
   hagiography: ["ЧБ Мадхья 16.4–15", "ЧБ Ади 15.85"]
   sources: ["Hunter 1875, т. 2, с. 240 (сундук, короба-петара) — через research/pd-texts.md",
-            "Bose 1881, с. 155 (сундуки, короба, зерно в кладовой) — через research/pd-texts.md"]
+            "Bose 1881, с. 155 (сундуки, короба, зерно в кладовой) — через research/pd-texts.md",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 159"]
   images: []
   game: {model: "дола: корзина из расщеплённого бамбука Ø 1–1,2 м, высота 1,2–1,5 м, обмазанная глиной с навозом; петара: короб из ротанга 50×35×30 см с крышкой; подвесная сетка-шика",
          where: ["mishra-house/storeroom", "mishra-house/main-hut"]}

@@ -54,14 +54,20 @@
       Мукундарам, «Чанди-мангал» (ок. 1590), по пересказу Das Gupta (1914, с. 158): в восточном конце нового города
       кузнец со своей кузней делает заступы, топоры, оружие и удила. В житиях кузнец как лицо не появляется; железные
       орудия — топоры и лопаты для расчистки пути (ЧЧ Мадхья 4.49), топоры, ножи и трезубцы разбойников (ЧБ Антья
-      5.663). Плуг и железный инвентарь от кузнеца в деревенской системе обмена услуг — см. research/scholarship-facts.md.
-      Устройство кузни (горн, мехи, наковальня) — реконструкция по этнографии XIX в.
+      5.663). Плуг и железный инвентарь от кузнеца в деревенской системе обмена услуг — см.
+      research/scholarship-facts.md. Устройство кузни (горн, мехи, наковальня) — реконструкция по этнографии XIX в.
+      Bhaduri (2001, с. 173, 228): кузнецы и золотых дел мастера — особые касты с хорошим положением; крестьяне
+      постоянно нуждались в кузнеце; железо шло и на суда; кузнецы ковали бритвы, замки и ключи, клинки; Ма Хуань
+      (1433) видел на рынке Пандуа ножи и ножницы; утварь — из латуни.
     en: >-
       Mukundaram, Chandi-mangala (c. 1590), as retold by Das Gupta (1914, p. 158): at the east end of a new town the
-      blacksmith with his smithy makes spades, axes, weapons and bridle-bits. In the hagiographies no blacksmith appears
-      in person; iron tools do — axes and spades to clear a path (CC Madhya 4.49), the robbers' axes, knives and tridents
-      (CB Antya 5.663). The plough and iron implements from the smith in the village exchange of services — see
-      research/scholarship-facts.md. The smithy itself (forge, bellows, anvil) is reconstructed from 19th-c. ethnography.
+      blacksmith with his smithy makes spades, axes, weapons and bridle-bits. In the hagiographies no blacksmith
+      appears in person; iron tools do — axes and spades to clear a path (CC Madhya 4.49), the robbers' axes, knives
+      and tridents (CB Antya 5.663). The plough and iron implements from the smith in the village exchange of services
+      — see research/scholarship-facts.md. The smithy itself (forge, bellows, anvil) is reconstructed from 19th-c.
+      ethnography. Bhaduri (2001, p. 173, 228): blacksmiths and goldsmiths were distinct castes of good standing;
+      peasants constantly needed the smith; iron went into boats too; smiths made razors, locks and keys, blades; Ma
+      Huan (1433) saw knives and scissors in the Pandua market; vessels were of brass.
   text:
     ru: >-
       Кузнец-камар жил не среди брахманов, а на рабочей окраине, рядом с маслобоями и гончарами. В его кузне рождалось
@@ -75,7 +81,8 @@
       harvest. When the Lord's companions had to pass through thickets they were told to take axes and spades — forged
       by just such a kamar.
   hagiography: ["ЧЧ Мадхья 4.49", "ЧБ Антья 5.663"]
-  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 158"]
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 158",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 173, 228"]
   images: []
   game: {model: "кузня под соломенным навесом: горн в земле, кожаные мехи, каменная или железная наковальня, молот, клещи; ряд заступов и топоров",
          where: ["navadvipa/market"]}

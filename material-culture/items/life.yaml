@@ -830,7 +830,10 @@
       Эпоха: Ван Даюань (1349) — в Бенгалии и Ориссе «три урожая в год», пустующей земли нет; Ма Хуань (1433) и Фэй
       Синь (1436) — два урожая риса, поля не полют; «Айн-и Акбари» (1590-е) — на одном поле сеют и жнут трижды в год,
       стебель растёт вместе с подъёмом воды (глубоководный рис). Названия *аус, аман, боро* и сроки — по Day 1874.
-      Тарафдар (1965): рассаду обычно высаживали в шраване и жали в аграхаяне — нынешний аман.
+      Тарафдар (1965): рассаду обычно высаживали в шраване и жали в аграхаяне — нынешний аман. Bhaduri (2001, с.
+      157–160): *аман* назван уже в «Чарьяпадах», *боро* сеяли на низинах у рек; в литературе больше сотни названий
+      риса; песни-*баромаси* описывают крестьянский год помесячно и поля в два и три урожая (*дофасали, тефасали*);
+      изречения Кханы — приметы погоды, полевые обычаи, хранение зерна, домашние удобрения.
     en: >-
       The hagiographies hardly mention field work; disgruntled townsmen blame kirtan for drought: 'the gods send no
       rain, the rice fields have dried up, no one can earn anything' — CB Madhya 8.246–247; 'the *shasa* harvest' —
@@ -842,7 +845,10 @@
       Orissa, no land lying idle; Ma Huan (1433) and Fei Xin (1436) — two rice crops, fields not weeded; Ain-i Akbari
       (1590s) — a field sown and reaped three times a year, the stalk rising with the water (deep-water rice). The
       names *aus, aman, boro* and their seasons are after Day 1874. Tarafdar (1965): seedlings were usually planted in
-      Shravana and reaped in Agrahayana — today's aman.
+      Shravana and reaped in Agrahayana — today's aman. Bhaduri (2001, p. 157–160): *aman* is named already in the
+      Charyapadas, *boro* was sown in low land by rivers; literature knows over a hundred names of rice; the
+      *baromasi* songs describe the peasant year month by month and fields with two and three crops (*dofasali,
+      tefasali*); Khana's sayings — weather signs, field customs, grain storage, home-made manure.
   text:
     ru: >-
       Жизнь Бенгалии подчинена рису. Весной, после первой грозы, крестьянин выходит в поле с деревянным плугом с
@@ -865,7 +871,8 @@
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 439",
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 121",
-            "Tarafdar, Husain Shahi Bengal (1965), с. 138–139"]
+            "Tarafdar, Husain Shahi Bengal (1965), с. 138–139",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 157–160"]
   images: []
   game: {model: "плуг (дышло ≈ 2,5 м, рукоять, железный лемех), ярмо на пару волов, серп-каште; рисовое поле по сезонам",
          where: ["navadvipa/fields"], notes: "смена вида полей по игровому календарю"}

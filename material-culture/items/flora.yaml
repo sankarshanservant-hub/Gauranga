@@ -630,14 +630,16 @@
       Ади 3.44. Сведения о маслобойне (гхани) — по описаниям XIX в. Эпоха: Ма Хуань (1433) — кунжут и горчица среди
       культур Бенгалии; Федеричи (1569) — кунжутное масло (*zerzeline*) из Ориссы и Сатгаона, «очень хорошее в пищу и
       рыбу на нём жарить». Ачая (1998): семена горчицы найдены в Чанхударо; «горчичное» масло давят из смеси семян
-      нескольких видов; кунжут — индийского происхождения (обугленный кунжут в Хараппе).
+      нескольких видов; кунжут — индийского происхождения (обугленный кунжут в Хараппе). Bhaduri (2001, с. 151, 158):
+      горчица и кунжут (чёрный и белый) — на масло, давили его на дому; маслобои-*тели* одновременно пахали землю.
     en: >-
       Mustard oil among gifts to the women after the Lord's birth — CB Adi 4.21; mustard oil for massage for the
       Bengali Vaishnavas — CC Madhya 25.199; sesame sweets — CC Madhya 14.31; a nose "like a sesame flower" — CC Adi
       3.44. The oil-press (ghani) after 19th-c. accounts. Period: Ma Huan (1433) — sesame and mustard among Bengal's
       crops; Federici (1569) — sesame oil (*zerzeline*) from Orissa and Satgaon, 'very good to eat and to fry fish
       with'. Achaya (1998): mustard seed is found at Chanhudaro; 'mustard' oil is pressed from a blend of several seed
-      kinds; sesame is of Indian origin (charred sesame at Harappa).
+      kinds; sesame is of Indian origin (charred sesame at Harappa). Bhaduri (2001, p. 151, 158): mustard and sesame
+      (black and white) for oil, pressed at home; the *teli* oil-pressers also tilled the land.
   text:
     ru: >-
       Зимой поля Бенгалии становятся ярко-жёлтыми: цветёт горчица (бенг. сориша). Из её семян давят острое горчичное
@@ -655,7 +657,8 @@
   sources: ["Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 439",
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409–411",
             "Achaya, A Historical Dictionary of Indian Food (1998), p. 167–168, s.v. mustard oil; mustard seeds",
-            "Achaya, A Historical Dictionary of Indian Food (1998), p. 230, s.v. sesame"]
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 230, s.v. sesame",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 151, 158"]
   images: []
   game: {model: "поле жёлтой горчицы; деревянная маслобойня-гхани с волом и шестом", where: ["navadvipa/fields", "navadvipa/oil-press"]}
   todo: "проверить в житиях маслобойщиков (тели); источник XIX в. о гхани (Risley? Martin?)"
@@ -669,12 +672,16 @@
       Watt, т. II (1889), s.v. Corchorus capsularis / olitorius («Jute», §1839–1848 сл.): ко времени автора джут —
       главная волокнистая культура Бенгалии, но дикорастущим там не найден, а определённого санскритского имени у него
       нет — древность культуры неясна. ⚠ Для XVI в. в житиях не засвидетельствован; описание вымочки и использования —
-      по XIX в. Хлопок и краски — см. mc-bengal-cotton и mc-dyes. Массовое экспортное выращивание — с XIX в.
+      по XIX в. Хлопок и краски — см. mc-bengal-cotton и mc-dyes. Массовое экспортное выращивание — с XIX в. Bhaduri
+      (2001): грубая джутовая ткань (*паттабастра*) — одежда простого люда (с. 177); у бедняка тело прикрыто лишь
+      клочком джутовой ткани — *кхуйан* (с. 160).
     en: >-
       Watt, vol. II (1889), s.v. Corchorus capsularis / olitorius ("Jute", §1839–1848 ff.): by his time jute was
       Bengal's chief fibre crop, yet not found wild there, and it has no definite Sanskrit name — its antiquity is
       unclear. ⚠ Not attested for the 16th c. in the hagiographies; retting and uses described from the 19th c. Cotton
-      and dyes — see mc-bengal-cotton and mc-dyes. Mass export cultivation dates from the 19th c.
+      and dyes — see mc-bengal-cotton and mc-dyes. Mass export cultivation dates from the 19th c. Bhaduri (2001):
+      coarse jute cloth (*pattabastra*) — the dress of common folk (p. 177); the poor man's body covered only by a
+      scrap of jute cloth, *khuian* (p. 160).
   text:
     ru: >-
       Джут (Corchorus, бенг. пат) растёт на низких заливных полях высокими, в два-три человеческих роста, тонкими
@@ -688,7 +695,8 @@
       young leaves (nalte shak) are eaten as a slightly bitter green.
   hagiography: []
   sources: ["Watt, A Dictionary of the Economic Products of India, т. II (1889), s.v. Corchorus (Jute), §1839–1848 сл. (archive.org DictionaryOfTheEconomicProductsOfIndia2)",
-            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 104–105"]
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 104–105",
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 160, 177"]
   images: []
   game: {model: "поле высоких стеблей 3 м; снопы в пруду; золотистые пряди волокна на жердях", where: ["navadvipa/fields", "mishra-house/pond"]}
   todo: "найти джут/верёвки из пата в житиях или в «Манаса-мангале» — подтвердить, что культура была в XVI в."
