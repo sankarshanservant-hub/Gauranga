@@ -1,6 +1,7 @@
 [
  {
   "id": "hv-1450-kapilendra-gita-govinda-order",
+  "layer": "context",
   "date": {
    "year": 1450,
    "month": 4,
@@ -33,10 +34,12 @@
    "mc-gita-govinda-decree"
   ],
   "period": "P01",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": []
  },
  {
   "id": "hv-1450-sarala-mahabharata",
+  "layer": "context",
   "date": {
    "year": 1450,
    "precision": "circa"
@@ -52,7 +55,7 @@
   "kind": "cultural",
   "region": "orissa",
   "persons": [
-   "hp-sarala-dasa",
+   "@sarala-dasa",
    "@kapilendra"
   ],
   "places": [
@@ -71,10 +74,14 @@
   "disputed": {
    "ru": "Датировка — по традиции и сводкам историков (правление Капилендры, 1435–1467); колофона с годом нет.",
    "en": "The dating follows tradition and historians' surveys (reign of Kapilendra, 1435–1467); there is no dated colophon."
-  }
+  },
+  "lila_links": [
+   "ev-jhankad-sarala-rasa"
+  ]
  },
  {
   "id": "hv-1459-barbak-shah",
+  "layer": "context",
   "date": {
    "year": 1459,
    "precision": "year"
@@ -109,10 +116,12 @@
   "disputed": {
    "ru": "Годы Барбака по надписям и монетам — ок. 1459–1474; у Стюарта смерть в 879 г. х. (1474).",
    "en": "Barbak's dates from inscriptions and coins are c. 1459–1474; Stewart gives his death in AH 879 (1474)."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1459-khan-jahan-bagerhat",
+  "layer": "context",
   "date": {
    "year": 1459,
    "precision": "year"
@@ -129,9 +138,11 @@
   "region": "bengal",
   "persons": [
    "hp-khan-jahan-ali",
-   "hp-nusrat-shah"
+   "@nusrat-shah"
   ],
-  "places": [],
+  "places": [
+   "#bagerhat"
+  ],
   "sources": [
    "Blochmann, Contributions to the Geography and History of Bengal (1873), p. 19 (Хан Джахан ум. 1459; Халифатабад, монетный двор Нусрата)",
    "Blochmann 1873, p. 89 (монеты Нусрата-наследника из Халифатабада)"
@@ -144,10 +155,12 @@
   "disputed": {
    "ru": "Год смерти — по надписи на гробнице (1459), которую Блохман приводит по Уэстленду; «расчистки» Хан Джахана известны из местного предания.",
    "en": "The year of death is from the tomb inscription (1459) cited by Blochmann after Westland; Khan Jahan's 'clearances' are known from local tradition."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1459-arakan-chittagong",
+  "layer": "context",
   "date": {
    "year": 1459,
    "precision": "circa"
@@ -170,7 +183,8 @@
    "hp-barbak-shah"
   ],
   "places": [
-   "#chattagrama"
+   "#chattagrama",
+   "#mrauk-u"
   ],
   "sources": [
    "Phayre, History of Burma (1883), p. 77–79",
@@ -180,10 +194,12 @@
   "lila_events": [],
   "items": [],
   "period": "P01",
-  "evidence": "later-chronicle"
+  "evidence": "later-chronicle",
+  "lila_links": []
  },
  {
   "id": "hv-1466-kapilendra-ornaments",
+  "layer": "context",
   "date": {
    "year": 1466,
    "month": 12,
@@ -213,10 +229,12 @@
   "lila_events": [],
   "items": [],
   "period": "P01",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": []
  },
  {
   "id": "hv-1467-purushottama-accession",
+  "layer": "context",
   "date": {
    "year": 1467,
    "precision": "range",
@@ -254,10 +272,12 @@
   "disputed": {
    "ru": "Местная традиция ставит смерть Капилендры в 1467 г.; персидские хроники — в 875 г. х. (1470). Второй анка Пурушоттамы приходится на апрель 1470 г.",
    "en": "Local tradition dates Kapilendra's death to 1467; Persian chronicles to AH 875 (1470). Purushottama's second anka falls in April 1470."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1474-yusuf-shah",
+  "layer": "context",
   "date": {
    "year": 1474,
    "precision": "circa"
@@ -294,10 +314,12 @@
   "disputed": {
    "ru": "Правление — ок. 1474–1481; Стюарт даёт ему 7,5 лет и смерть в 887 г. х. (1482). «Шри Кришна-виджая» начата, по колофону, в 1473 г. (Шака 1395).",
    "en": "Reign c. 1474–1481; Stewart gives 7½ years and death in AH 887 (1482). The Sri Krishna-vijaya was begun, by its colophon, in 1473 (Shaka 1395)."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1476-jaunpur-bahlul",
+  "layer": "context",
   "date": {
    "year": 1476,
    "precision": "circa"
@@ -315,7 +337,7 @@
   "persons": [
    "hp-bahlul-lodi",
    "hp-husain-sharqi",
-   "hp-sikandar-lodi"
+   "@sikandar-lodi"
   ],
   "places": [
    "#prayaga",
@@ -332,10 +354,12 @@
   "disputed": {
    "ru": "Бабур даёт 881 г. х. (1476); поздние историки относят окончательное взятие Джаунпура к 1479 г.",
    "en": "Babur gives 881 AH (1476); later historians place the final capture of Jaunpur in 1479."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1480-srihatta-plague",
+  "layer": "lila",
   "date": {
    "year": 1480,
    "precision": "circa"
@@ -364,17 +388,23 @@
    "Джаянанда, «Чайтанья-мангала» (по пересказу Н. Васу 1897 г.)",
    "ЧБ Ади 12 (насмешки Нимая над говором бангалов)"
   ],
-  "lila_events": [],
+  "lila_events": [
+   "ev-mishra-family-migrates-navadvipa"
+  ],
   "items": [],
   "period": "P01",
   "evidence": "hagiography",
   "disputed": {
    "ru": "Дата мора не указана; Васу относит его ко времени перед рождением Чайтаньи. Переселение Упендры Мишры и Джаганнатхи в Навадвипу жития объясняют учёбой, а не мором.",
    "en": "The date is not given; Vasu places it before Chaitanya's birth. The hagiographies explain the move of Jagannatha Mishra's family by study, not by the plague."
-  }
+  },
+  "lila_links": [
+   "ev-mishra-family-migrates-navadvipa"
+  ]
  },
  {
   "id": "hv-1480-purushottama-kanchi",
+  "layer": "lila",
   "date": {
    "year": 1480,
    "precision": "circa"
@@ -422,10 +452,15 @@
   "disputed": {
    "ru": "Поэма «Канчи-Кавери» — поздний романтический рассказ; виджаянагарские панегирики («Салувабхьюдая») говорят о победах Салувы Нарасимхи над орийцами. Достоверно по надписям лишь то, что к концу правления Пурушоттама вернул земли до Гунтура (надпись 1489 г.).",
    "en": "The Kanchi-Kaveri poem is a late romance; Vijayanagara panegyrics (Saluvabhyudaya) claim Saluva Narasimha's victories over the Oriyas. Inscriptions only confirm that by the end of his reign Purushottama regained lands as far as Guntur (inscription of 1489)."
-  }
+  },
+  "lila_links": [
+   "ev-sakshi-gopala",
+   "ev-purushottama-chhera-panhara-kanchi"
+  ]
  },
  {
   "id": "hv-1481-fath-shah",
+  "layer": "lila",
   "date": {
    "year": 1481,
    "precision": "circa"
@@ -441,8 +476,7 @@
   "kind": "political",
   "region": "bengal",
   "persons": [
-   "hp-fath-shah",
-   "@gauda-sultan",
+   "@fath-shah",
    "@sarvabhauma"
   ],
   "places": [
@@ -466,10 +500,14 @@
   "disputed": {
    "ru": "Джаянанда не называет имени султана; отождествление с Фатх-шахом — догадка историков (Бхадури). Годы Фатх-шаха — 1481–1487 (по Стюарту — 7,5 лет, гибель в 892 г. х.).",
    "en": "Jayananda does not name the sultan; identifying him with Fath Shah is the historians' surmise (Bhaduri). Fath Shah reigned 1481–1487 (Stewart: 7½ years, killed AH 892)."
-  }
+  },
+  "lila_links": [
+   "ev-gauda-king-persecutes-navadvipa"
+  ]
  },
  {
   "id": "hv-1486-drought-advent",
+  "layer": "lila",
   "date": {
    "year": 1486,
    "month": 2,
@@ -509,10 +547,77 @@
    "mc-rain-at-birth"
   ],
   "period": "P01",
-  "evidence": "hagiography"
+  "evidence": "hagiography",
+  "lila_links": [
+   "ev-gaura-appearance"
+  ]
+ },
+ {
+  "id": "hv-1486-lunar-eclipse-advent",
+  "layer": "lila",
+  "date": {
+   "year": 1486,
+   "month": 2,
+   "day": 18,
+   "precision": "exact"
+  },
+  "title": {
+   "ru": "Полное лунное затмение в ночь явления Господа",
+   "en": "The total lunar eclipse on the night of the Lord's Advent"
+  },
+  "text": {
+   "ru": "Вечером в пхалгуна-пурниму Шака 1407 — в субботу 18 февраля 1486 г. по юлианскому календарю — над Навадвипой взошла полная луна, а через три часа на неё легла тень: с 20:57 до 00:26 по местному солнечному времени шло затмение, с 22:13 до 23:11 — полное, при луне высоко в небе. По обычаю при затмении люди спешили к Ганге омыться, раздавали дары и громко пели имена Хари; жития говорят, что так, по воле провидения, Господь ещё до Своего явления заставил весь мир воспевать Святое Имя. В Шантипуре Адвайта и Харидас, видя затмение, смеялись от радости и омылись в Ганге. Расчёт подтверждает сказанное в житиях: в ту пурниму действительно было полное лунное затмение, видимое целиком, и луна стояла в созвездии Льва.",
+   "en": "On the evening of the Phalguna full moon of Shaka 1407 — Saturday, 18 February 1486 by the Julian calendar — the full moon rose over Navadvipa, and three hours later the shadow fell on it: the eclipse lasted from 20:57 to 00:26 local solar time, total from 22:13 to 23:11, with the moon high in the sky. As was the custom during an eclipse, people hurried to bathe in the Ganga, gave gifts and loudly sang the names of Hari; the hagiographies say that thus, by providence, the Lord made the whole world chant the Holy Name even before His appearance. In Shantipura Advaita and Haridasa, seeing the eclipse, laughed with joy and bathed in the Ganga. Calculation confirms the hagiographies: on that full moon there was indeed a total lunar eclipse, visible from beginning to end, with the moon in Leo."
+  },
+  "kind": "natural",
+  "region": [
+   "bengal",
+   "orissa"
+  ],
+  "persons": [
+   "@mahaprabhu",
+   "@shachi",
+   "@jagannatha-mishra",
+   "@advaita",
+   "@haridasa-thakura"
+  ],
+  "places": [
+   "#navadvipa",
+   "#house-jagannatha-mishra",
+   "#shantipura",
+   "#ganga"
+  ],
+  "sources": [
+   "NASA Five Millennium Canon of Lunar Eclipses (Espenak, Meeus 2009), каталог LE1401-1500, № 08401 (1486 Feb 18, TD 16:51:51, ΔT 210 с, полное, теневая фаза 1,147)",
+   "Расчёт местных обстоятельств и календаря: material-culture/history/eclipses.md, tools/eclipses.py (ephem)"
+  ],
+  "hagiography": [
+   "ЧЧ Ади 13.20",
+   "ЧЧ Ади 13.89–103",
+   "ЧБ Ади 1.95",
+   "ЧБ Ади 2.197–233",
+   "ЧБ Ади 3.2–5",
+   "Мурари 1, сарга 5, 20",
+   "Карнапура, «Махакавья», сарга 2, 39–40",
+   "Лочан, Ади-кханда, ч. 1, ст. 49"
+  ],
+  "lila_events": [
+   "ev-gaura-appearance"
+  ],
+  "items": [],
+  "period": "P01",
+  "evidence": "computed",
+  "disputed": {
+   "ru": "Час явления: ЧЧ Ади 13.89–90 — вечер (сандхья), восходящий Лев (по расчёту ≈16:20–18:30); Мурари — полночь; теневая фаза по расчёту — 20:57–00:26. У поэтов «Раху поглотил восходящую луну» — по расчёту Луна к началу тени поднялась на ~40°. Расчёт показывает небо той ночи и не решает вопроса о часе.",
+   "en": "The hour of the Advent: CC Adi 13.89–90 — evening (sandhya) with Leo rising (computed ≈16:20–18:30); Murari — midnight; the computed umbral phase — 20:57–00:26. Poets say 'Rahu swallowed the rising moon' — by calculation the Moon was ~40° high when the umbra began. The calculation shows the sky of that night and does not settle the hour."
+  },
+  "lila_links": [
+   "ev-gaura-appearance"
+  ]
  },
  {
   "id": "hv-1487-shahzada-coup",
+  "layer": "context",
   "date": {
    "year": 1487,
    "precision": "year"
@@ -528,7 +633,7 @@
   "kind": "political",
   "region": "bengal",
   "persons": [
-   "hp-fath-shah",
+   "@fath-shah",
    "hp-sultan-shahzada"
   ],
   "places": [
@@ -549,10 +654,12 @@
   "disputed": {
    "ru": "Стюарт ставит переворот в 896 г. х. (1490/91); по монетам и надписям Фатх-шах погиб в 1487 г.",
    "en": "Stewart dates the coup AH 896 (1490/91); coins and inscriptions put Fath Shah's death in 1487."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1487-saifuddin-firuz",
+  "layer": "context",
   "date": {
    "year": 1487,
    "precision": "year"
@@ -588,10 +695,12 @@
   "disputed": {
    "ru": "Стюарт: 896 г. х. (1491); современные — 1487–1489/90 (монеты Фируз-шаха с 892 г. х.). Banerji (т. I, с. 320) называет его современником Пурушоттамы — «1486–89».",
    "en": "Stewart: AH 896 (1491); modern dating 1487–1489/90 (Firuz Shah's coins from AH 892). Banerji (vol. I, p. 320) lists him as Purushottama's contemporary, '1486–89'."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1489-firuz-minar",
+  "layer": "context",
   "date": {
    "year": 1489,
    "precision": "circa"
@@ -629,10 +738,12 @@
   "disputed": {
    "ru": "Строителем некоторые считают Хусейн-шаха; надписи нет, приписывание Фируз-шаху — по преданию и Абид Али.",
    "en": "Some credit Husain Shah; there is no inscription, and the attribution to Firuz Shah rests on tradition and Abid Ali."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1489-sikandar-lodi",
+  "layer": "context",
   "date": {
    "year": 1489,
    "precision": "year"
@@ -648,7 +759,7 @@
   "kind": "political",
   "region": "north-india",
   "persons": [
-   "hp-sikandar-lodi"
+   "@sikandar-lodi"
   ],
   "places": [
    "#agra",
@@ -662,10 +773,12 @@
   "lila_events": [],
   "items": [],
   "period": "P03",
-  "evidence": "scholarship"
+  "evidence": "scholarship",
+  "lila_links": []
  },
  {
   "id": "hv-1490-deccan-sultanates",
+  "layer": "context",
   "date": {
    "year": 1489,
    "precision": "range",
@@ -698,10 +811,12 @@
   "lila_events": [],
   "items": [],
   "period": "P03",
-  "evidence": "scholarship"
+  "evidence": "scholarship",
+  "lila_links": []
  },
  {
   "id": "hv-1490-mahmud-shah-ii",
+  "layer": "context",
   "date": {
    "year": 1490,
    "precision": "circa"
@@ -737,10 +852,12 @@
   "disputed": {
    "ru": "По Стюарту — сын Фируз-шаха; по хронике Хаджи Мухаммада Кандахари — малолетний сын Фатх-шаха. Banerji даёт «1489».",
    "en": "Stewart makes him Firuz Shah's son; the chronicle of Haji Muhammad Qandahari makes him Fath Shah's infant son. Banerji gives '1489'."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1491-muzaffar-shah",
+  "layer": "context",
   "date": {
    "year": 1491,
    "precision": "circa"
@@ -757,7 +874,7 @@
   "region": "bengal",
   "persons": [
    "hp-muzaffar-shah",
-   "hp-husain-shah"
+   "@gauda-sultan"
   ],
   "places": [
    "#gauda"
@@ -777,10 +894,12 @@
   "disputed": {
    "ru": "Стюарт: воцарение в 900 г. х. (1494/95), правление 3 г. 5 мес.; современная датировка — ок. 1490/91–1493.",
    "en": "Stewart: accession AH 900 (1494/95), reign 3 years 5 months; modern dating c. 1490/91–1493."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1493-husain-shah-accession",
+  "layer": "context",
   "date": {
    "year": 1493,
    "precision": "year"
@@ -796,7 +915,6 @@
   "kind": "political",
   "region": "bengal",
   "persons": [
-   "hp-husain-shah",
    "@gauda-sultan",
    "hp-muzaffar-shah",
    "@subuddhi-raya"
@@ -824,10 +942,14 @@
   "disputed": {
    "ru": "Монета 899 г. х. и надписи дают 1493 (или начало 1494) г.; Стюарт по хиджре 903–904 — 1498/99. Сейидское происхождение подчёркивают монеты; Бабур ошибочно назвал отца Насрата абиссинцем в одном месте и сейидом в другом.",
    "en": "The AH 899 coin and inscriptions give 1493 (or early 1494); Stewart, counting AH 903–904, gives 1498/99. The coins stress Sayyid descent; Babur once calls Nasrat's father a Sayyid and elsewhere confuses him with the Abyssinians."
-  }
+  },
+  "lila_links": [
+   "ev-subuddhi-raya-holy-name"
+  ]
  },
  {
   "id": "hv-1494-plunder-paiks-habshis",
+  "layer": "context",
   "date": {
    "year": 1494,
    "precision": "circa"
@@ -843,7 +965,7 @@
   "kind": "political",
   "region": "bengal",
   "persons": [
-   "hp-husain-shah"
+   "@gauda-sultan"
   ],
   "places": [
    "#gauda"
@@ -864,10 +986,12 @@
   "disputed": {
    "ru": "Число 12 000 и 1300 блюд — из поздней хроники (Riyaz, 1788); у Стюарта примечание о том, что грабили главным образом индусов, — оценка самого Стюарта.",
    "en": "The figures 12,000 and 1,300 dishes come from a late chronicle (Riyaz, 1788); Stewart's note that the victims were mainly Hindus is his own comment."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1494-ekdala-residence",
+  "layer": "context",
   "date": {
    "year": 1494,
    "precision": "circa"
@@ -883,11 +1007,13 @@
   "kind": "building",
   "region": "bengal",
   "persons": [
-   "hp-husain-shah"
+   "@gauda-sultan"
   ],
   "places": [
    "#gauda",
-   "#ramakeli"
+   "#ramakeli",
+   "#ekdala",
+   "#pandua"
   ],
   "sources": [
    "Stewart, History of Bengal (1813), p. 111–113",
@@ -905,10 +1031,12 @@
   "disputed": {
    "ru": "Где именно была Экдала (Динаджпур? Дакка?) — спорно; перенос ставки — по Стюарту и надписям, датированным «из Экдалы».",
    "en": "Where exactly Ekdala lay (Dinajpur? Dhaka?) is disputed; the move rests on Stewart and on documents dated 'from Ekdala'."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1494-vijay-gupta-manasa",
+  "layer": "context",
   "date": {
    "year": 1494,
    "precision": "circa"
@@ -925,7 +1053,7 @@
   "region": "bengal",
   "persons": [
    "hp-vijay-gupta",
-   "hp-husain-shah"
+   "@gauda-sultan"
   ],
   "places": [],
   "sources": [
@@ -941,10 +1069,12 @@
   "disputed": {
    "ru": "Хронограмма поэмы читается как Шака 1406 (1484) или 1416 (1494); большинство принимает 1494 г.",
    "en": "The poem's chronogram reads as Shaka 1406 (1484) or 1416 (1494); most accept 1494."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1495-sharqi-refuge-barh-treaty",
+  "layer": "context",
   "date": {
    "year": 1495,
    "precision": "circa"
@@ -963,13 +1093,14 @@
    "north-india"
   ],
   "persons": [
-   "hp-husain-shah",
+   "@gauda-sultan",
    "hp-husain-sharqi",
-   "hp-sikandar-lodi",
+   "@sikandar-lodi",
    "hp-prince-daniyal"
   ],
   "places": [
-   "#tirhut"
+   "#tirhut",
+   "#kahalgaon"
   ],
   "sources": [
    "Sarkar (ed.), History of Bengal II (1948), p. 145–146 (через scholarship-facts № 91)",
@@ -983,10 +1114,12 @@
   "disputed": {
    "ru": "Стюарт датирует поход Сикандара на Бихар и договор 905 г. х. (1499); Саркар (Хабибулла) — 1494–95.",
    "en": "Stewart dates Sikandar's Bihar campaign and the treaty AH 905 (1499); Sarkar (Habibullah) gives 1494–95."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1495-bipradas-manasa-vijaya",
+  "layer": "context",
   "date": {
    "year": 1495,
    "precision": "circa"
@@ -1003,7 +1136,7 @@
   "region": "bengal",
   "persons": [
    "hp-bipradas-piplai",
-   "hp-husain-shah"
+   "@gauda-sultan"
   ],
   "places": [
    "#navadvipa",
@@ -1023,10 +1156,12 @@
   "disputed": {
    "ru": "Дата по хронограмме — Шака 1417 (1495); подлинность некоторых мест текста (напр. упоминаний Калькутты) оспаривается как поздние вставки.",
    "en": "The date by chronogram is Shaka 1417 (1495); some passages (e.g. mentions of Calcutta) are disputed as later interpolations."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1495-sikandar-jaunpur-kabir",
+  "layer": "context",
   "date": {
    "year": 1495,
    "precision": "year"
@@ -1042,8 +1177,8 @@
   "kind": "religious",
   "region": "north-india",
   "persons": [
-   "hp-sikandar-lodi",
-   "hp-kabir-hist",
+   "@sikandar-lodi",
+   "@kabir",
    "hp-bodhan"
   ],
   "places": [
@@ -1060,10 +1195,12 @@
   "disputed": {
    "ru": "Встреча Кабира с Сикандаром известна только из предания; Уэсткотт лишь допускает, что она пришлась на приход султана в Джаунпур в 1495 г.",
    "en": "Kabir's meeting with Sikandar is known only from tradition; Westcott merely suggests that it fell during the sultan's visit to Jaunpur in 1495."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1497-prataparudra-accession",
+  "layer": "context",
   "date": {
    "year": 1497,
    "precision": "circa"
@@ -1108,10 +1245,14 @@
   "disputed": {
    "ru": "Последняя надпись Пурушоттамы — октябрь 1495 г.; воцарение Пратапарудры — 1496/97. Стерлинг по «Мадала-панджи» дал 1503–1524 (ошибка хроники).",
    "en": "Purushottama's last inscription is of October 1495; Prataparudra's accession 1496/97. Stirling, following the Madala Panji, gave 1503–1524 (an error of the chronicle)."
-  }
+  },
+  "lila_links": [
+   "ev-prataparudra-mercy"
+  ]
  },
  {
   "id": "hv-1502-husain-shah-bihar",
+  "layer": "context",
   "date": {
    "year": 1497,
    "precision": "range",
@@ -1131,14 +1272,15 @@
    "north-india"
   ],
   "persons": [
-   "hp-husain-shah",
+   "@gauda-sultan",
    "hp-prince-daniyal",
-   "hp-nusrat-shah"
+   "@nusrat-shah"
   ],
   "places": [
    "#munger",
    "#chhapra",
-   "#hajipur"
+   "#hajipur",
+   "#kahalgaon"
   ],
   "sources": [
    "Blochmann 1873, p. 11 (Монгхир 903, Бонхара 908, Черан 909; уступка и возврат Бихара; Гархи — ключ к Бенгалии)",
@@ -1148,10 +1290,12 @@
   "lila_events": [],
   "items": [],
   "period": "P05",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": []
  },
  {
   "id": "hv-1497-suhungmung-accession",
+  "layer": "context",
   "date": {
    "year": 1497,
    "precision": "year"
@@ -1167,7 +1311,7 @@
   "kind": "political",
   "region": "other",
   "persons": [
-   "hp-suhungmung"
+   "@suhungmung"
   ],
   "places": [],
   "sources": [
@@ -1181,10 +1325,12 @@
   "disputed": {
    "ru": "Даты — по ахомским хроникам-буранджи (в пересказе Гейта); у Гейта год восшествия в OCR искажён («1407»), смерть — 1539.",
    "en": "Dates follow the Ahom buranji chronicles (as retold by Gait); the accession year is garbled in the OCR ('1407'), death 1539."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1498-vasco-da-gama",
+  "layer": "context",
   "date": {
    "year": 1498,
    "month": 5,
@@ -1206,7 +1352,9 @@
   "persons": [
    "hp-vasco-da-gama"
   ],
-  "places": [],
+  "places": [
+   "#calicut"
+  ],
   "sources": [
    "Campos, History of the Portuguese in Bengal (1919), p. 12–13"
   ],
@@ -1218,10 +1366,12 @@
   "disputed": {
    "ru": "Кампос пишет «август 1498» — это время пребывания; прибытие — 20 мая 1498 г. по португальским хроникам.",
    "en": "Campos writes 'August 1498' for the stay; arrival was 20 May 1498 by the Portuguese chronicles."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1498-kamata-conquest",
+  "layer": "context",
   "date": {
    "year": 1498,
    "precision": "range",
@@ -1238,11 +1388,12 @@
   "kind": "war",
   "region": "other",
   "persons": [
-   "hp-husain-shah",
+   "@gauda-sultan",
    "hp-nilambar-kamata"
   ],
   "places": [
-   "#goalpara"
+   "#goalpara",
+   "#kamata"
   ],
   "sources": [
    "Sarkar (ed.), History of Bengal II (1948), p. 146–147 (через scholarship-facts № 92)",
@@ -1260,10 +1411,12 @@
   "disputed": {
    "ru": "Монеты с титулом «завоеватель Камру и Камата» — с 1498/99 г.; Эйтон упоминает добычу Камрупы под 1494 г.; рассказ о хитрости при взятии — поздний ассамский.",
    "en": "Coins with the title 'conqueror of Kamru and Kamata' appear from 1498/99; Eaton mentions Kamarupa spoils under 1494; the story of the stratagem is a later Assamese tradition."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1499-gita-govinda-decree",
+  "layer": "context",
   "date": {
    "year": 1499,
    "month": 7,
@@ -1299,10 +1452,12 @@
    "mc-jaya-vijaya-gate"
   ],
   "period": "P05",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": []
  },
  {
   "id": "hv-1500-hindu-officials-court",
+  "layer": "lila",
   "date": {
    "year": 1500,
    "precision": "range",
@@ -1319,13 +1474,12 @@
   "kind": "political",
   "region": "bengal",
   "persons": [
-   "hp-husain-shah",
    "@gauda-sultan",
    "@rupa-gosvami",
    "@sanatana-gosvami",
    "@keshava-vasu",
    "@mukunda-dasa",
-   "hp-gopinath-basu",
+   "@gopinath-basu",
    "hp-anup-mint",
    "hp-gaur-mallik",
    "@gunaraja-khan",
@@ -1360,10 +1514,14 @@
   "disputed": {
    "ru": "Кто из братьев был Дабир-и-хасом, а кто Сакар-малликом, источники называют по-разному: ЧЧ — Рупа Дабир Кхас, Санатана Сакар Маллик; Абид Али — наоборот.",
    "en": "Sources differ on which brother was Dabir-i-khas and which Sakar Mallik: the CC makes Rupa Dabir Khas and Sanatana Sakar Mallik; Abid Ali the reverse."
-  }
+  },
+  "lila_links": [
+   "ev-ramakeli-rupa-sanatana"
+  ]
  },
  {
   "id": "hv-1500-chhota-sona-masjid",
+  "layer": "context",
   "date": {
    "year": 1500,
    "precision": "range",
@@ -1380,7 +1538,7 @@
   "kind": "building",
   "region": "bengal",
   "persons": [
-   "hp-husain-shah"
+   "@gauda-sultan"
   ],
   "places": [
    "#gauda"
@@ -1401,10 +1559,12 @@
   "disputed": {
    "ru": "Надпись называет султана Хусейн-шаха и строителя Вали Мухаммада; год в надписи повреждён — обычно ставят 1493–1519.",
    "en": "The inscription names Sultan Husain Shah and the builder Wali Muhammad; the year is damaged — usually given as 1493–1519."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1500-haridasa-mulukpati",
+  "layer": "lila",
   "date": {
    "year": 1500,
    "precision": "circa"
@@ -1444,10 +1604,14 @@
   "disputed": {
    "ru": "Жития не дают даты; эпизод случился до встречи Харидаса с Господом в Навадвипе, вероятно в 1490-х — нач. 1500-х.",
    "en": "The hagiographies give no date; the episode precedes Haridasa's meeting with the Lord in Navadvipa, probably in the 1490s or early 1500s."
-  }
+  },
+  "lila_links": [
+   "ev-haridasa-muslim-governor"
+  ]
  },
  {
   "id": "hv-1501-machain-mosque",
+  "layer": "context",
   "date": {
    "year": 1501,
    "month": 12,
@@ -1465,7 +1629,7 @@
   "kind": "building",
   "region": "bengal",
   "persons": [
-   "hp-husain-shah"
+   "@gauda-sultan"
   ],
   "places": [
    "#dhaka"
@@ -1477,10 +1641,12 @@
   "lila_events": [],
   "items": [],
   "period": "P05",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": []
  },
  {
   "id": "hv-1502-malda-madrasa-kamata",
+  "layer": "context",
   "date": {
    "year": 1501,
    "precision": "range",
@@ -1500,12 +1666,13 @@
    "other"
   ],
   "persons": [
-   "hp-husain-shah",
+   "@gauda-sultan",
    "hp-nilambar-kamata"
   ],
   "places": [
    "#maldah",
-   "#gauda"
+   "#gauda",
+   "#kamata"
   ],
   "sources": [
    "Gait, A History of Assam (1906), p. 43–45 (захват Каматапура, сын в Хаджо, медресе в Малде 1501–02; надпись 907 г. х. упоминает лишь Камруп и Камату)"
@@ -1518,10 +1685,12 @@
   "disputed": {
    "ru": "У Гейта надпись сначала отнесена к Малде, в сноске — к Гауру; дата 907 г. х. = 1501–02.",
    "en": "Gait first places the inscription at Malda, in a footnote at Gaur; the date AH 907 = 1501–02."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1505-vira-narasimha-tuluva",
+  "layer": "context",
   "date": {
    "year": 1503,
    "precision": "range",
@@ -1538,12 +1707,13 @@
   "kind": "political",
   "region": "south-india",
   "persons": [
-   "hp-vira-narasimha",
+   "@vira-narasimha",
    "@saluva-narasimha",
    "@krishnadeva-raya"
   ],
   "places": [
-   "#vijayanagara"
+   "#vijayanagara",
+   "#raichur"
   ],
   "sources": [
    "Sewell, A Forgotten Empire (1900), p. 109–111 (Нуниш о Нарасе и «Бусбалрао»; Кришнадева с 1509)"
@@ -1556,10 +1726,12 @@
   "disputed": {
    "ru": "Надписи противоречат друг другу о родстве Нарасы, Виры Нарасимхи и Кришнадевы; Сьюэлл даёт Нарасе ок. 1498–1503 (по догадке), Вире Нарасимхе — ок. 1503–1509.",
    "en": "The inscriptions contradict each other on the relationship of Narasa, Vira Narasimha and Krishnadeva; Sewell gives Narasa c. 1498–1503 (a guess) and Vira Narasimha c. 1503–1509."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1504-gauda-orissa-war-begins",
+  "layer": "context",
   "date": {
    "year": 1504,
    "precision": "circa"
@@ -1578,10 +1750,12 @@
    "orissa"
   ],
   "persons": [
-   "hp-husain-shah",
+   "@gauda-sultan",
    "@prataparudra"
   ],
-  "places": [],
+  "places": [
+   "#mandaran"
+  ],
   "sources": [
    "Sarkar (ed.), History of Bengal II (1948), p. 147–148 (через scholarship-facts № 93)"
   ],
@@ -1594,10 +1768,12 @@
    "mc-gauda-orissa-war"
   ],
   "period": "P05",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": []
  },
  {
   "id": "hv-1505-varthema-bengal",
+  "layer": "context",
   "date": {
    "year": 1505,
    "precision": "circa"
@@ -1634,10 +1810,12 @@
   "disputed": {
    "ru": "Был ли Вартема в Бенгалии сам или описывал по рассказам — спорно; где стоял его город «Бангелла» (Гауда? Читтагонг? Сонаргаон?) — неясно.",
    "en": "Whether Varthema visited Bengal himself or wrote from hearsay is disputed; where his city 'Banghella' stood (Gauda? Chittagong? Sonargaon?) is unclear."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1505-ramananda-governor",
+  "layer": "lila",
   "date": {
    "year": 1505,
    "precision": "range",
@@ -1685,10 +1863,14 @@
   "disputed": {
    "ru": "Где именно была Видьянагара Рамананды — Раджамахендри или Коввур на Годавари — спорно; по «Вайшнава-лиламрите», он был наместником с 9-го анка Пратапарудры.",
    "en": "Where Ramananda's Vidyanagara lay — Rajahmundry or Kovvur on the Godavari — is disputed; by the Vaishnava-lilamrita he was governor from Prataparudra's 9th anka."
-  }
+  },
+  "lila_links": [
+   "ev-ramananda-governor-rajamahendri"
+  ]
  },
  {
   "id": "hv-1505-navya-nyaya-didhiti",
+  "layer": "context",
   "date": {
    "year": 1505,
    "precision": "circa"
@@ -1731,10 +1913,12 @@
   "disputed": {
    "ru": "Рассказ о Митхиле — предание; часть историков в нём сомневается. Годы Рагхунатхи Широмани и «Дидхити» известны лишь приблизительно (ок. 1500–1510).",
    "en": "The Mithila story is a tradition that some historians doubt. Raghunatha Shiromani's dates and those of the Didhiti are only approximate (c. 1500–1510)."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1505-shah-jalal-sylhet",
+  "layer": "context",
   "date": {
    "year": 1505,
    "precision": "year"
@@ -1750,7 +1934,7 @@
   "kind": "building",
   "region": "bengal",
   "persons": [
-   "hp-husain-shah",
+   "@gauda-sultan",
    "hp-khalis-khan"
   ],
   "places": [
@@ -1764,10 +1948,12 @@
   "lila_events": [],
   "items": [],
   "period": "P05",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": []
  },
  {
   "id": "hv-1505-malda-jami-mosque",
+  "layer": "context",
   "date": {
    "year": 1505,
    "precision": "year"
@@ -1783,7 +1969,7 @@
   "kind": "building",
   "region": "bengal",
   "persons": [
-   "hp-husain-shah"
+   "@gauda-sultan"
   ],
   "places": [
    "#maldah",
@@ -1798,10 +1984,14 @@
   ],
   "items": [],
   "period": "P05",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": [
+   "ev-gauda-sultan-sees-crowds"
+  ]
  },
  {
   "id": "hv-1505-hijli-taj-khan",
+  "layer": "context",
   "date": {
    "year": 1505,
    "precision": "circa"
@@ -1844,10 +2034,14 @@
   "disputed": {
    "ru": "Дата — по устному преданию округа; документальных свидетельств эпохи нет. Отождествление Малджхатты «Айна» с «Малджятха-дандапатой» ЧЧ — по совпадению названия и места.",
    "en": "The date rests on district oral tradition; there is no contemporary record. Identifying the Ain's Maljhatta with the CC's 'Maljyatha-dandapata' rests on the name and location."
-  }
+  },
+  "lila_links": [
+   "ev-gopinatha-pattanayaka-pardoned"
+  ]
  },
  {
   "id": "hv-1505-kabul-agra-earthquake",
+  "layer": "context",
   "date": {
    "year": 1505,
    "month": 7,
@@ -1868,8 +2062,8 @@
    "other"
   ],
   "persons": [
-   "hp-babur",
-   "hp-sikandar-lodi"
+   "@babur",
+   "@sikandar-lodi"
   ],
   "places": [
    "#agra"
@@ -1886,10 +2080,12 @@
   "disputed": {
    "ru": "Тождество кабульского землетрясения и толчка в Агре — догадка Эрскина.",
    "en": "That the Kabul earthquake and the shock at Agra were the same is Erskine's conjecture."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1506-nanak-at-puri",
+  "layer": "context",
   "date": {
    "year": 1506,
    "precision": "circa"
@@ -1908,7 +2104,7 @@
    "north-india"
   ],
   "persons": [
-   "hp-nanak",
+   "@nanak",
    "@jagannatha-deity"
   ],
   "places": [
@@ -1927,10 +2123,12 @@
   "disputed": {
    "ru": "Джанамсакхи не дают года; сикхские хронологии относят восточное странствие Нанака примерно к 1500–1510 гг. Историчность похода в Пури не подтверждена документами.",
    "en": "The janamsakhis give no year; Sikh chronologies place Nanak's eastern journey roughly in 1500–1510. The visit to Puri is not confirmed by documents."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1508-yusuf-zulaikha-miniatures",
+  "layer": "context",
   "date": {
    "year": 1507,
    "precision": "range",
@@ -1947,8 +2145,8 @@
   "kind": "cultural",
   "region": "bengal",
   "persons": [
-   "hp-husain-shah",
-   "hp-nusrat-shah"
+   "@gauda-sultan",
+   "@nusrat-shah"
   ],
   "places": [
    "#gauda"
@@ -1960,10 +2158,12 @@
   "lila_events": [],
   "items": [],
   "period": "P05",
-  "evidence": "scholarship"
+  "evidence": "scholarship",
+  "lila_links": []
  },
  {
   "id": "hv-1509-krishnadeva-accession",
+  "layer": "context",
   "date": {
    "year": 1509,
    "precision": "year"
@@ -1996,10 +2196,12 @@
   "disputed": {
    "ru": "Банерджи: на престоле «с декабря 1509 / января 1510»; в справочниках чаще — коронация 8 августа 1509 г.",
    "en": "Banerji: on the throne 'from December 1509 / January 1510'; reference works more often give the coronation as 8 August 1509."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1509-ismail-gazi-raid",
+  "layer": "lila",
   "date": {
    "year": 1509,
    "precision": "year"
@@ -2016,7 +2218,6 @@
   "region": "orissa",
   "persons": [
    "@ismail-gazi",
-   "hp-husain-shah",
    "@gauda-sultan",
    "@prataparudra",
    "@jagannatha-deity"
@@ -2049,10 +2250,14 @@
   "disputed": {
    "ru": "Год 1509 — по «Мадала-панджи» (поздняя храмовая хроника) и расчёту историков; примечание к Riyaz говорит о разграблении Катака. Орийские жития называют врага по-разному («Гази Исмаил», «Сурастхана» — искажённое «султан»).",
    "en": "The year 1509 rests on the Madala Panji (a late temple chronicle) and historians' reckoning; the Riyaz translator's note speaks of the sack of Cuttack. Oriya hagiographies name the enemy variously ('Gazi Ismail', 'Surasthana' — a corruption of 'sultan')."
-  }
+  },
+  "lila_links": [
+   "ev-ismail-gazi-raid-deities-hidden"
+  ]
  },
  {
   "id": "hv-1509-chand-kazi-kirtan",
+  "layer": "lila",
   "date": {
    "year": 1509,
    "precision": "range",
@@ -2091,10 +2296,14 @@
    "mc-kazi-nagar-kirtan"
   ],
   "period": "P07",
-  "evidence": "hagiography"
+  "evidence": "hagiography",
+  "lila_links": [
+   "ev-nagara-kirtana-kazi"
+  ]
  },
  {
   "id": "hv-1510-mandaran-siege",
+  "layer": "lila",
   "date": {
    "year": 1510,
    "precision": "circa"
@@ -2114,10 +2323,12 @@
   ],
   "persons": [
    "@prataparudra",
-   "hp-govinda-vidyadhara",
+   "@govinda-vidyadhara",
    "@ismail-gazi"
   ],
-  "places": [],
+  "places": [
+   "#mandaran"
+  ],
   "sources": [
    "Banerji, History of Orissa I (1930), p. 327–328",
    "Sarkar (ed.), History of Bengal II (1948), p. 147–148"
@@ -2136,10 +2347,14 @@
   "disputed": {
    "ru": "Мандаран (Гарх-Мандаран, ныне округ Хугли) в житии назван «Мадара». Измена Видьядхары известна лишь из поздней «Мадала-панджи».",
    "en": "Mandaran (Garh Mandaran, now Hugli district) appears in the hagiography as 'Madara'. Vidyadhara's treachery is known only from the late Madala Panji."
-  }
+  },
+  "lila_links": [
+   "ev-prataparudra-dream-vaishnava-initiation"
+  ]
  },
  {
   "id": "hv-1510-chhatrabhoga-border",
+  "layer": "lila",
   "date": {
    "year": 1510,
    "month": 2,
@@ -2180,10 +2395,14 @@
    "mc-road-to-puri"
   ],
   "period": "P09",
-  "evidence": "hagiography"
+  "evidence": "hagiography",
+  "lila_links": [
+   "ev-chhatrabhoga-ramachandra-khan"
+  ]
  },
  {
   "id": "hv-1510-goa-taken",
+  "layer": "context",
   "date": {
    "year": 1510,
    "month": 11,
@@ -2205,7 +2424,9 @@
   "persons": [
    "hp-albuquerque"
   ],
-  "places": [],
+  "places": [
+   "#goa"
+  ],
   "sources": [
    "Campos, History of the Portuguese in Bengal (1919), p. 13–14"
   ],
@@ -2219,10 +2440,12 @@
   "disputed": {
    "ru": "Первый захват — март 1510 г., потеря, окончательное взятие — 25 ноября 1510 г.",
    "en": "First taken in March 1510, lost, and finally captured on 25 November 1510."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1510-akhi-sirajuddin-tomb",
+  "layer": "context",
   "date": {
    "year": 1510,
    "precision": "year"
@@ -2238,7 +2461,7 @@
   "kind": "building",
   "region": "bengal",
   "persons": [
-   "hp-husain-shah"
+   "@gauda-sultan"
   ],
   "places": [
    "#gauda"
@@ -2254,10 +2477,12 @@
   "disputed": {
    "ru": "В OCR дата первой из двух надписей читается то как 910, то как 916 г. х.; Блохман в общем списке даёт для Гаура две надписи 916 г. х. и одну 918 г. х.",
    "en": "In the OCR the first of the two inscriptions reads as AH 910 or 916; Blochmann's summary list gives two Gaur inscriptions of AH 916 and one of 918."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1510-kavali-plates",
+  "layer": "context",
   "date": {
    "year": 1510,
    "precision": "range",
@@ -2278,10 +2503,11 @@
   ],
   "persons": [
    "@prataparudra",
-   "hp-ismail-gazi"
+   "@ismail-gazi"
   ],
   "places": [
-   "#godavari"
+   "#godavari",
+   "#udayagiri-nellore"
   ],
   "sources": [
    "Banerji, History of Orissa I (1930), p. 327–328, 335 (пластины из Кавали, 1432 г. шаки)"
@@ -2290,10 +2516,12 @@
   "lila_events": [],
   "items": [],
   "period": "P11",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": []
  },
  {
   "id": "hv-1510-horses-for-vijayanagara",
+  "layer": "context",
   "date": {
    "year": 1510,
    "precision": "year"
@@ -2314,10 +2542,11 @@
   "persons": [
    "hp-albuquerque",
    "@krishnadeva-raya",
-   "hp-ismail-adil-shah"
+   "@ismail-adil-shah"
   ],
   "places": [
-   "#vijayanagara"
+   "#vijayanagara",
+   "#goa"
   ],
   "sources": [
    "Sewell, A Forgotten Empire (1900), p. 123–127 (посольства фра Луиша и Шанока; кони; гибель фра Луиша)"
@@ -2326,10 +2555,12 @@
   "lila_events": [],
   "items": [],
   "period": "P09",
-  "evidence": "later-chronicle"
+  "evidence": "later-chronicle",
+  "lila_links": []
  },
  {
   "id": "hv-1511-malacca-taken",
+  "layer": "context",
   "date": {
    "year": 1511,
    "month": 8,
@@ -2349,7 +2580,9 @@
    "hp-albuquerque",
    "hp-tome-pires"
   ],
-  "places": [],
+  "places": [
+   "#malacca"
+  ],
   "sources": [
    "Campos, History of the Portuguese in Bengal (1919), p. 13–14",
    "Pires, Suma Oriental II (1944), p. 24–35 (через pires2-facts)",
@@ -2361,10 +2594,12 @@
    "mc-habshi-court"
   ],
   "period": "P11",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": []
  },
  {
   "id": "hv-1512-golconda-rises",
+  "layer": "context",
   "date": {
    "year": 1512,
    "precision": "circa"
@@ -2383,7 +2618,7 @@
    "hp-quli-qutb-shah",
    "@prataparudra",
    "@krishnadeva-raya",
-   "hp-husain-shah"
+   "@gauda-sultan"
   ],
   "places": [],
   "sources": [
@@ -2394,10 +2629,12 @@
   "lila_events": [],
   "items": [],
   "period": "P12",
-  "evidence": "scholarship"
+  "evidence": "scholarship",
+  "lila_links": []
  },
  {
   "id": "hv-1512-gauda-fort-gate",
+  "layer": "context",
   "date": {
    "year": 1512,
    "precision": "year"
@@ -2413,7 +2650,7 @@
   "kind": "building",
   "region": "bengal",
   "persons": [
-   "hp-husain-shah"
+   "@gauda-sultan"
   ],
   "places": [
    "#gauda",
@@ -2436,10 +2673,14 @@
   "disputed": {
    "ru": "Какие именно ворота (Дакхил-дарваза, Гумти и т. п.) — по надписи не установлено.",
    "en": "Which gate it was (Dakhil Darwaza, Gumti, etc.) cannot be settled from the inscription."
-  }
+  },
+  "lila_links": [
+   "ev-gauda-sultan-sees-crowds"
+  ]
  },
  {
   "id": "hv-1513-udayagiri-fall",
+  "layer": "context",
   "date": {
    "year": 1513,
    "precision": "year"
@@ -2461,7 +2702,9 @@
    "@krishnadeva-raya",
    "@prataparudra"
   ],
-  "places": [],
+  "places": [
+   "#udayagiri-nellore"
+  ],
   "sources": [
    "Banerji, History of Orissa I (1930), p. 323–327 (через scholarship-facts № 139)"
   ],
@@ -2473,10 +2716,14 @@
   ],
   "items": [],
   "period": "P12",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": [
+   "ev-lord-warns-prataparudra-war"
+  ]
  },
  {
   "id": "hv-1513-tripura-chittagong",
+  "layer": "context",
   "date": {
    "year": 1513,
    "precision": "circa"
@@ -2495,7 +2742,7 @@
    "other"
   ],
   "persons": [
-   "hp-husain-shah",
+   "@gauda-sultan",
    "hp-dhanya-manikya"
   ],
   "places": [
@@ -2516,10 +2763,12 @@
   "disputed": {
    "ru": "Захват Читтагонга Трипурой — 1512 (Кампос по «Раджмале») или 1513 (Бхадури); чей был порт в 1517 г. — Аракана или Бенгалии — португальские и английские авторы спорят.",
    "en": "Tripura's capture of Chittagong is dated 1512 (Campos after the Rajmala) or 1513 (Bhaduri); whose port it was in 1517 — Arakan's or Bengal's — Portuguese and English authors dispute."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1513-ramakeli-sultan-order",
+  "layer": "lila",
   "date": {
    "year": 1513,
    "month": 11,
@@ -2537,7 +2786,6 @@
   "region": "bengal",
   "persons": [
    "@mahaprabhu",
-   "hp-husain-shah",
    "@gauda-sultan",
    "@rupa-gosvami",
    "@sanatana-gosvami",
@@ -2571,10 +2819,16 @@
   "disputed": {
    "ru": "По расчёту Б. Маджумдара, Господь вышел из Пури на Виджая-дашами 1435 г. шаки (осень 1513) и был в Рамакели в конце 1513 г.; другие относят приход к 1514 г.; ежегодная ярмарка в джйештху (июнь) — по местному преданию (Абид Али). Чураманидас (кон. XVI в.) пишет, будто султан сам приходил к Господу, — другие жития этого не подтверждают.",
    "en": "By B. Majumdar's reckoning the Lord left Puri on Vijaya-dashami of Shaka 1435 (autumn 1513) and was at Ramakeli late in 1513; others place the visit in 1514; the annual June (Jyaishtha) fair follows local tradition (Abid Ali). Chudamanidasa (late 16th c.) says the sultan came to the Lord in person — other hagiographies do not confirm this."
-  }
+  },
+  "lila_links": [
+   "ev-ramakeli-rupa-sanatana",
+   "ev-gauda-sultan-sees-crowds",
+   "ev-lord-calls-narottama-ramakeli"
+  ]
  },
  {
   "id": "hv-1513-pichhalda-truce",
+  "layer": "lila",
   "date": {
    "year": 1513,
    "month": 10,
@@ -2615,10 +2869,14 @@
    "mc-gauda-orissa-war"
   ],
   "period": "P13",
-  "evidence": "hagiography"
+  "evidence": "hagiography",
+  "lila_links": [
+   "ev-yavana-governor-boat"
+  ]
  },
  {
   "id": "hv-1513-ahom-chutiya-war",
+  "layer": "context",
   "date": {
    "year": 1513,
    "precision": "range",
@@ -2635,7 +2893,7 @@
   "kind": "war",
   "region": "other",
   "persons": [
-   "hp-suhungmung"
+   "@suhungmung"
   ],
   "places": [],
   "sources": [
@@ -2649,10 +2907,12 @@
   "disputed": {
    "ru": "Годы в OCR Гейта искажены («1618», «1620»); по общепринятой хронологии буранджи — нападение чутиев 1513 г., окончательное присоединение 1523 г.",
    "en": "The years are garbled in Gait's OCR ('1618', '1620'); by the accepted buranji chronology the Chutiya attack was in 1513 and the final annexation in 1523."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1513-udayagiri-balakrishna",
+  "layer": "context",
   "date": {
    "year": 1513,
    "precision": "range",
@@ -2676,7 +2936,8 @@
    "@prataparudra"
   ],
   "places": [
-   "#vijayanagara"
+   "#vijayanagara",
+   "#udayagiri-nellore"
   ],
   "sources": [
    "Sewell, A Forgotten Empire (1900), p. 130–131 (Удаягири 1513; Божество Кришны из храма на горе; храм Кришнасвами; надпись)"
@@ -2689,10 +2950,12 @@
   "disputed": {
    "ru": "Сьюэлл относит поход к 1513 г., надпись храма Кришнасвами — к 1515 г.",
    "en": "Sewell dates the campaign to 1513 and the Krishnasvami temple inscription to 1515."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1520-vitthala-temple-hampi",
+  "layer": "context",
   "date": {
    "year": 1513,
    "precision": "range",
@@ -2710,7 +2973,7 @@
   "region": "south-india",
   "persons": [
    "@krishnadeva-raya",
-   "hp-achyuta-raya"
+   "@achyuta-raya"
   ],
   "places": [
    "#vijayanagara",
@@ -2725,10 +2988,14 @@
   ],
   "items": [],
   "period": "P14",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": [
+   "ev-ranga-puri-pandharpur"
+  ]
  },
  {
   "id": "hv-1514-sanatana-imprisoned",
+  "layer": "lila",
   "date": {
    "year": 1514,
    "precision": "range",
@@ -2748,7 +3015,6 @@
    "orissa"
   ],
   "persons": [
-   "hp-husain-shah",
    "@gauda-sultan",
    "@sanatana-gosvami",
    "@rupa-gosvami"
@@ -2779,10 +3045,15 @@
   "disputed": {
    "ru": "Сумма подкупа: ЧЧ — семь тысяч золотых; по местному преданию у Абид Али тюремщиком был шейх Хаббу из Фатхпура; «Чуринджиттак-калика» — лакх рупий.",
    "en": "The bribe: the CC says seven thousand gold coins; local tradition in Abid Ali names the jailer as Shaikh Habbu of Fatehpur; the Churinjittak-kalika speaks of a lakh of rupees."
-  }
+  },
+  "lila_links": [
+   "ev-rupa-sanatana-renunciation",
+   "ev-sanatana-escape-kashi"
+  ]
  },
  {
   "id": "hv-1514-hajipur-horse-trade",
+  "layer": "lila",
   "date": {
    "year": 1514,
    "precision": "range",
@@ -2804,7 +3075,7 @@
   "persons": [
    "@shrikanta-hajipur",
    "@sanatana-gosvami",
-   "hp-husain-shah"
+   "@gauda-sultan"
   ],
   "places": [
    "#hajipur",
@@ -2824,10 +3095,14 @@
    "mc-bhota-kambala"
   ],
   "period": "P13",
-  "evidence": "hagiography"
+  "evidence": "hagiography",
+  "lila_links": [
+   "ev-sanatana-escape-kashi"
+  ]
  },
  {
   "id": "hv-1515-kondavidu-fall",
+  "layer": "lila",
   "date": {
    "year": 1515,
    "month": 6,
@@ -2870,10 +3145,14 @@
   "disputed": {
    "ru": "По Банерджи и виджаянагарским надписям — 23 июня 1515 г.; по «Вайшнава-лиламрите» царевич погиб, по историкам — взят в плен.",
    "en": "By Banerji and the Vijayanagara inscriptions, 23 June 1515; the Vaishnava-lilamrita says the prince died, the historians that he was captured."
-  }
+  },
+  "lila_links": [
+   "ev-kondavidu-fall-virabhadra"
+  ]
  },
  {
   "id": "hv-1515-orissa-famine",
+  "layer": "lila",
   "date": {
    "year": 1515,
    "precision": "circa"
@@ -2912,10 +3191,14 @@
   "disputed": {
    "ru": "Точный год голода не известен; хроника говорит лишь «в начале века».",
    "en": "The exact year of the famine is unknown; the chronicle says only 'at the beginning of the century'."
-  }
+  },
+  "lila_links": [
+   "ev-kondavidu-fall-virabhadra"
+  ]
  },
  {
   "id": "hv-1515-nusrat-heir",
+  "layer": "context",
   "date": {
    "year": 1515,
    "precision": "circa"
@@ -2931,8 +3214,8 @@
   "kind": "political",
   "region": "bengal",
   "persons": [
-   "hp-nusrat-shah",
-   "hp-husain-shah"
+   "@nusrat-shah",
+   "@gauda-sultan"
   ],
   "places": [
    "#gauda"
@@ -2947,10 +3230,12 @@
    "mc-hl-new-sultan-new-coins"
   ],
   "period": "P13",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": []
  },
  {
   "id": "hv-1515-biswa-singha-koch",
+  "layer": "context",
   "date": {
    "year": 1515,
    "precision": "circa"
@@ -2969,7 +3254,10 @@
    "hp-biswa-singha",
    "hp-nilambar-kamata"
   ],
-  "places": [],
+  "places": [
+   "#kamata",
+   "#koch-bihar"
+  ],
   "sources": [
    "Gait, A History of Assam (1906), p. 45–48 (бхуяны после Каматы; Бишу — Бишва Сингха ок. 1515; столица в Коч-Бихаре; смерть ок. 1540)"
   ],
@@ -2981,10 +3269,12 @@
   "disputed": {
    "ru": "Год возвышения в OCR Гейта читается «1616» — опечатка за 1515. Гейт пишет, что Бишва Сингха восстановил храм Камакхьи, но храмовая надпись относит постройку к 1565 г. при Нара-Нараяне (см. hv-1565-kamakhya-rebuilt).",
    "en": "The year reads '1616' in Gait's OCR — a misprint for 1515. Gait says Bishva Singha rebuilt the Kamakhya temple, but the temple inscription dates the building to 1565 under Nara-Narayana (see hv-1565-kamakhya-rebuilt)."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1516-barbosa-bengal-orissa",
+  "layer": "context",
   "date": {
    "year": 1516,
    "precision": "circa"
@@ -3019,10 +3309,12 @@
    "mc-ports-chittagong-satgaon"
   ],
   "period": "P14",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": []
  },
  {
   "id": "hv-1516-gopinatha-pattanayaka-debt",
+  "layer": "lila",
   "date": {
    "year": 1516,
    "precision": "range",
@@ -3062,10 +3354,14 @@
    "mc-mint-treasury"
   ],
   "period": "P14",
-  "evidence": "hagiography"
+  "evidence": "hagiography",
+  "lila_links": [
+   "ev-gopinatha-pattanayaka-pardoned"
+  ]
  },
  {
   "id": "hv-1525-ramachandra-khan-ruined",
+  "layer": "lila",
   "date": {
    "year": 1516,
    "precision": "range",
@@ -3103,10 +3399,14 @@
    "mc-mint-treasury"
   ],
   "period": "P14",
-  "evidence": "hagiography"
+  "evidence": "hagiography",
+  "lila_links": [
+   "ev-nityananda-ramachandra-khan"
+  ]
  },
  {
   "id": "hv-1517-silveira-chittagong",
+  "layer": "context",
   "date": {
    "year": 1517,
    "precision": "circa"
@@ -3146,10 +3446,12 @@
   "disputed": {
    "ru": "Кампос — 1517; в ряде сводок — 1518. Кто владел Читтагонгом в тот год — Бенгалия (Баррош: царь Аракана — вассал Бенгалии) или Аракан (О'Мэлли) — спорно.",
    "en": "Campos gives 1517; some summaries 1518. Who held Chittagong that year — Bengal (Barros: the King of Arakan was Bengal's vassal) or Arakan (O'Malley) — is disputed."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1517-chittagong-recovered-paragal",
+  "layer": "context",
   "date": {
    "year": 1517,
    "precision": "circa"
@@ -3165,7 +3467,7 @@
   "kind": "cultural",
   "region": "bengal",
   "persons": [
-   "hp-nusrat-shah",
+   "@nusrat-shah",
    "hp-paragal-khan"
   ],
   "places": [
@@ -3182,10 +3484,12 @@
    "mc-ports-chittagong-satgaon"
   ],
   "period": "P14",
-  "evidence": "scholarship"
+  "evidence": "scholarship",
+  "lila_links": []
  },
  {
   "id": "hv-1517-krishnadeva-peace",
+  "layer": "lila",
   "date": {
    "year": 1517,
    "precision": "range",
@@ -3212,7 +3516,8 @@
   ],
   "places": [
    "#godavari",
-   "#vijayanagara"
+   "#vijayanagara",
+   "#kondapalle"
   ],
   "sources": [
    "Banerji, History of Orissa I (1930), p. 323–327 (через scholarship-facts № 139)"
@@ -3229,10 +3534,14 @@
   "disputed": {
    "ru": "Был ли брак с Джаганмохини условием мира или частью легенды — спорно; виджаянагарские источники упоминают царевну, орийские — нет.",
    "en": "Whether the marriage with Jaganmohini was a peace term or legend is disputed; Vijayanagara sources mention the princess, Oriya ones do not."
-  }
+  },
+  "lila_links": [
+   "ev-kondavidu-fall-virabhadra"
+  ]
  },
  {
   "id": "hv-1518-kabir-maghar",
+  "layer": "context",
   "date": {
    "year": 1518,
    "precision": "circa"
@@ -3248,10 +3557,11 @@
   "kind": "religious",
   "region": "north-india",
   "persons": [
-   "hp-kabir-hist"
+   "@kabir"
   ],
   "places": [
-   "#kashi"
+   "#kashi",
+   "#maghar"
   ],
   "sources": [
    "Westcott, Kabir and the Kabir Panth (1907), p. 22–24 (Магхар), p. 97 (матх в Пури), хронол. таблица (1440–1518)"
@@ -3266,10 +3576,14 @@
   "disputed": {
    "ru": "Даты жизни Кабира спорны (Уэсткотт: 1440–1518). Орийская «Вайшнава-лиламрита» приводит Кабира в Пури в 24-й анк Пратапарудры (≈1520/21) — позже этой даты.",
    "en": "Kabir's dates are disputed (Westcott: 1440–1518). The Oriya Vaishnava-lilamrita brings Kabir to Puri in Prataparudra's 24th anka (≈1520/21) — later than this date."
-  }
+  },
+  "lila_links": [
+   "ev-kabir-in-puri"
+  ]
  },
  {
   "id": "hv-1519-husain-shah-death",
+  "layer": "context",
   "date": {
    "year": 1519,
    "month": 8,
@@ -3286,9 +3600,8 @@
   "kind": "political",
   "region": "bengal",
   "persons": [
-   "hp-husain-shah",
    "@gauda-sultan",
-   "hp-nusrat-shah"
+   "@nusrat-shah"
   ],
   "places": [
    "#gauda"
@@ -3309,10 +3622,12 @@
   "disputed": {
    "ru": "Стюарт ставит смерть в 927 г. х. (1520/21) и воцарение Нусрата в 1521 г.; Бабур-наме (прим. Бевериджа) — правление Нусрата с 1518 г.",
    "en": "Stewart places the death in AH 927 (1520/21) and Nusrat's accession in 1521; the Babur-nama (Beveridge's note) dates Nusrat's reign from 1518."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1520-saptagrama-revenue-farm",
+  "layer": "lila",
   "date": {
    "year": 1520,
    "precision": "circa"
@@ -3353,10 +3668,14 @@
   "disputed": {
    "ru": "Год не указан; событие — до бегства Рагхунатхи в Пури (обычно относят к 1517–1520 гг.).",
    "en": "The year is not given; it precedes Raghunatha's flight to Puri (usually placed in 1517–1520)."
-  }
+  },
+  "lila_links": [
+   "ev-raghunatha-dasa-saptagrama-arrest"
+  ]
  },
  {
   "id": "hv-1520-raichur",
+  "layer": "context",
   "date": {
    "year": 1520,
    "month": 5,
@@ -3375,10 +3694,12 @@
   "region": "south-india",
   "persons": [
    "@krishnadeva-raya",
-   "hp-ismail-adil-shah",
+   "@ismail-adil-shah",
    "hp-fernao-nuniz"
   ],
-  "places": [],
+  "places": [
+   "#raichur"
+  ],
   "sources": [
    "Sewell, A Forgotten Empire (1900), p. 137–147 (осада и битва при Райчуре; дата 19.5.1520; числа Нуниша)"
   ],
@@ -3386,10 +3707,12 @@
   "lila_events": [],
   "items": [],
   "period": "P14",
-  "evidence": "later-chronicle"
+  "evidence": "later-chronicle",
+  "lila_links": []
  },
  {
   "id": "hv-1520-paes-vijayanagara",
+  "layer": "context",
   "date": {
    "year": 1520,
    "month": 9,
@@ -3419,10 +3742,12 @@
   "lila_events": [],
   "items": [],
   "period": "P14",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": []
  },
  {
   "id": "hv-1520-saiyidpur",
+  "layer": "context",
   "date": {
    "year": 1520,
    "precision": "circa"
@@ -3438,10 +3763,12 @@
   "kind": "war",
   "region": "north-india",
   "persons": [
-   "hp-babur",
-   "hp-nanak"
+   "@babur",
+   "@nanak"
   ],
-  "places": [],
+  "places": [
+   "#saiyidpur"
+  ],
   "sources": [
    "Macauliffe, The Sikh Religion I (1909), p. 109–119"
   ],
@@ -3453,10 +3780,12 @@
   "disputed": {
    "ru": "Год взятия Сайидпура в источниках не указан точно; обычно — 1520–1521 гг.",
    "en": "The year of the sack of Saiyidpur is not stated precisely in the sources; usually 1520–1521."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1522-golconda-raid",
+  "layer": "context",
   "date": {
    "year": 1522,
    "precision": "circa"
@@ -3488,10 +3817,12 @@
   "lila_events": [],
   "items": [],
   "period": "P14",
-  "evidence": "scholarship"
+  "evidence": "scholarship",
+  "lila_links": []
  },
  {
   "id": "hv-1524-mangalkot-mosque",
+  "layer": "context",
   "date": {
    "year": 1523,
    "precision": "range",
@@ -3508,7 +3839,7 @@
   "kind": "building",
   "region": "bengal",
   "persons": [
-   "hp-nusrat-shah"
+   "@nusrat-shah"
   ],
   "places": [
    "#mangalkot",
@@ -3522,10 +3853,12 @@
   "lila_events": [],
   "items": [],
   "period": "P14",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": []
  },
  {
   "id": "hv-1524-nusrat-tirhut-hajipur",
+  "layer": "context",
   "date": {
    "year": 1524,
    "precision": "circa"
@@ -3544,7 +3877,7 @@
    "north-india"
   ],
   "persons": [
-   "hp-nusrat-shah",
+   "@nusrat-shah",
    "hp-makhdum-i-alam"
   ],
   "places": [
@@ -3563,10 +3896,12 @@
   "disputed": {
    "ru": "Стюарт не даёт года; поход относят ко времени между смертью Сикандара Лоди (1517) и Панипатом (1526).",
    "en": "Stewart gives no year; the campaign is placed between Sikandar Lodi's death (1517) and Panipat (1526)."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1526-panipat",
+  "layer": "context",
   "date": {
    "year": 1526,
    "month": 4,
@@ -3584,12 +3919,14 @@
   "kind": "war",
   "region": "north-india",
   "persons": [
-   "hp-babur",
+   "@babur",
    "hp-ibrahim-lodi",
    "hp-mahmud-lodi",
-   "hp-nusrat-shah"
+   "@nusrat-shah"
   ],
-  "places": [],
+  "places": [
+   "#panipat"
+  ],
   "sources": [
    "Babur-nama, tr. Beveridge, II (1922), p. 472–475",
    "Stewart, History of Bengal (1813), p. 115",
@@ -3599,10 +3936,12 @@
   "lila_events": [],
   "items": [],
   "period": "P14",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": []
  },
  {
   "id": "hv-1526-bara-sona-masjid",
+  "layer": "context",
   "date": {
    "year": 1526,
    "precision": "circa"
@@ -3618,7 +3957,7 @@
   "kind": "building",
   "region": "bengal",
   "persons": [
-   "hp-nusrat-shah"
+   "@nusrat-shah"
   ],
   "places": [
    "#gauda"
@@ -3638,10 +3977,12 @@
   "disputed": {
    "ru": "Стюарт: «закончена в 932 г. х.» (1525/26); иногда постройку приписывают Хусейн-шаху, начавшему её.",
    "en": "Stewart: 'finished AH 932' (1525/26); the building is sometimes credited to Husain Shah, who began it."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1526-ahom-kachari-dimapur",
+  "layer": "context",
   "date": {
    "year": 1526,
    "month": 11,
@@ -3658,9 +3999,11 @@
   "kind": "war",
   "region": "other",
   "persons": [
-   "hp-suhungmung"
+   "@suhungmung"
   ],
-  "places": [],
+  "places": [
+   "#dimapur"
+  ],
   "sources": [
    "Gait, A History of Assam (1906), p. 87–89 (поход на качари, Димапур)"
   ],
@@ -3668,10 +4011,12 @@
   "lila_events": [],
   "items": [],
   "period": "P14",
-  "evidence": "later-chronicle"
+  "evidence": "later-chronicle",
+  "lila_links": []
  },
  {
   "id": "hv-1526-babur-rulers-of-hindustan",
+  "layer": "context",
   "date": {
    "year": 1526,
    "precision": "year"
@@ -3691,11 +4036,11 @@
    "south-india"
   ],
   "persons": [
-   "hp-babur",
-   "hp-nusrat-shah",
+   "@babur",
+   "@nusrat-shah",
    "hp-muzaffar-shah-gujarat",
    "hp-mahmud-khilji-malwa",
-   "hp-rana-sanga",
+   "@rana-sanga",
    "@krishnadeva-raya"
   ],
   "places": [],
@@ -3706,10 +4051,12 @@
   "lila_events": [],
   "items": [],
   "period": "P14",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": []
  },
  {
   "id": "hv-1526-afghans-around-mathura",
+  "layer": "context",
   "date": {
    "year": 1526,
    "precision": "year"
@@ -3725,14 +4072,15 @@
   "kind": "political",
   "region": "north-india",
   "persons": [
-   "hp-babur",
+   "@babur",
    "@rupa-gosvami",
    "@sanatana-gosvami"
   ],
   "places": [
    "#agra",
    "#mathura",
-   "#vrindavana"
+   "#vrindavana",
+   "#gokula"
   ],
   "sources": [
    "Babur-nama, tr. Beveridge II (1922), p. 523"
@@ -3741,10 +4089,12 @@
   "lila_events": [],
   "items": [],
   "period": "P14",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": []
  },
  {
   "id": "hv-1526-ruy-vaz-pereira",
+  "layer": "context",
   "date": {
    "year": 1526,
    "precision": "year"
@@ -3776,10 +4126,12 @@
   "lila_events": [],
   "items": [],
   "period": "P14",
-  "evidence": "later-chronicle"
+  "evidence": "later-chronicle",
+  "lila_links": []
  },
  {
   "id": "hv-1527-sikandarpur-kharid",
+  "layer": "context",
   "date": {
    "year": 1527,
    "month": 4,
@@ -3800,9 +4152,11 @@
    "north-india"
   ],
   "persons": [
-   "hp-nusrat-shah"
+   "@nusrat-shah"
   ],
-  "places": [],
+  "places": [
+   "#kharid"
+  ],
   "sources": [
    "Blochmann 1873, p. 88–89 (надпись № 33 из Сикандарпура, 27 раджаба 933 г. х. = 29.4.1527)",
    "Blochmann 1873, p. 11 (Нусрат за Гандаком)"
@@ -3811,10 +4165,12 @@
   "lila_events": [],
   "items": [],
   "period": "P14",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": []
  },
  {
   "id": "hv-1527-ahom-gauda-war",
+  "layer": "context",
   "date": {
    "year": 1527,
    "precision": "range",
@@ -3834,8 +4190,8 @@
    "other"
   ],
   "persons": [
-   "hp-suhungmung",
-   "hp-nusrat-shah"
+   "@suhungmung",
+   "@nusrat-shah"
   ],
   "places": [],
   "sources": [
@@ -3849,10 +4205,12 @@
   "disputed": {
    "ru": "«Рияз ас-салатин» сливает поход на Камату (1498) и на ахомов в одно предприятие Хусейн-шаха; Гейт по ахомским хроникам разделяет их и относит войну с ахомами к 1527–1533 гг. Точные годы отдельных боёв в OCR искажены.",
    "en": "The Riyaz merges the Kamata campaign (1498) and the Ahom war into one expedition of Husain Shah; Gait, following the Ahom chronicles, separates them and dates the Ahom war to 1527–1533. The exact years of individual battles are garbled in the OCR."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1527-khanwa",
+  "layer": "context",
   "date": {
    "year": 1527,
    "month": 3,
@@ -3870,12 +4228,13 @@
   "kind": "war",
   "region": "north-india",
   "persons": [
-   "hp-babur",
-   "hp-rana-sanga",
+   "@babur",
+   "@rana-sanga",
    "hp-mahmud-lodi"
   ],
   "places": [
-   "#agra"
+   "#agra",
+   "#khanwa"
   ],
   "sources": [
    "Babur-nama, tr. Beveridge II (1922), p. 557–576 (Кханва), p. 483, 589–598 (Чандери)"
@@ -3888,10 +4247,12 @@
   "disputed": {
    "ru": "Беверидж приравнивает 13 джумада II к 17 марта 1527 г., в примечании — к 16 марта.",
    "en": "Beveridge equates 13 Jumada II with 17 March 1527, in a note with 16 March."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1528-melo-captivity",
+  "layer": "context",
   "date": {
    "year": 1528,
    "precision": "range",
@@ -3916,7 +4277,8 @@
    "hp-shihabuddin-merchant"
   ],
   "places": [
-   "#chattagrama"
+   "#chattagrama",
+   "#chakaria"
   ],
   "sources": [
    "Campos, History of the Portuguese in Bengal (1919), p. 30–33"
@@ -3931,10 +4293,12 @@
   "disputed": {
    "ru": "Кампос, вслед за Баррошем, называет сюзереном наместника Махмуд-шаха, хотя в 1528 г. правил Нусрат-шах; рассказ о жертвоприношении — со слов португальских хронистов (Коуту объясняет его подкупом «мавров»).",
    "en": "Campos, following Barros, names Mahmud Shah as the governor's overlord, though Nusrat Shah reigned in 1528; the sacrifice story comes from Portuguese chroniclers (Couto explains it by bribery of the 'Moors')."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1529-ghaghra",
+  "layer": "context",
   "date": {
    "year": 1529,
    "month": 5,
@@ -3955,8 +4319,8 @@
    "north-india"
   ],
   "persons": [
-   "hp-babur",
-   "hp-nusrat-shah",
+   "@babur",
+   "@nusrat-shah",
    "hp-mahmud-lodi"
   ],
   "places": [],
@@ -3972,10 +4336,12 @@
   "disputed": {
    "ru": "Стюарт ставит бегство афганцев «у Хидери» и мир в 936 г. х. (1529/30); Бабур даёт день боя — 6 мая 1529 г. (по ночным событиям 5 мая).",
    "en": "Stewart places the Afghan rout 'at Hideri' and the peace in AH 936 (1529/30); Babur gives the battle day as 6 May 1529 (after the events of the night of 5 May)."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1530-achyuta-accession",
+  "layer": "context",
   "date": {
    "year": 1529,
    "precision": "range",
@@ -3993,12 +4359,13 @@
   "region": "south-india",
   "persons": [
    "@krishnadeva-raya",
-   "hp-achyuta-raya",
+   "@achyuta-raya",
    "hp-fernao-nuniz",
    "@jagamohini"
   ],
   "places": [
-   "#vijayanagara"
+   "#vijayanagara",
+   "#raichur"
   ],
   "sources": [
    "Sewell, A Forgotten Empire (1900), p. 109, 165–173 (Ачьюта с 1530; его правление по Нунишу)"
@@ -4007,10 +4374,12 @@
   "lila_events": [],
   "items": [],
   "period": "P14",
-  "evidence": "later-chronicle"
+  "evidence": "later-chronicle",
+  "lila_links": []
  },
  {
   "id": "hv-1530-kadam-rasul",
+  "layer": "context",
   "date": {
    "year": 1530,
    "precision": "circa"
@@ -4026,7 +4395,7 @@
   "kind": "building",
   "region": "bengal",
   "persons": [
-   "hp-nusrat-shah"
+   "@nusrat-shah"
   ],
   "places": [
    "#gauda",
@@ -4047,10 +4416,12 @@
   "disputed": {
    "ru": "Абид Али — 1530 г. (937 г. х.); Стюарт — «воздвигнут в 939 г.» (1532/33).",
    "en": "Abid Ali gives 1530 (AH 937); Stewart 'erected in 939' (1532/33)."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1530-saptagram-mosque",
+  "layer": "context",
   "date": {
    "year": 1530,
    "precision": "year"
@@ -4066,7 +4437,7 @@
   "kind": "building",
   "region": "bengal",
   "persons": [
-   "hp-nusrat-shah",
+   "@nusrat-shah",
    "@nityananda",
    "@uddharana-datta"
   ],
@@ -4084,10 +4455,12 @@
    "mc-ports-chittagong-satgaon"
   ],
   "period": "P14",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": []
  },
  {
   "id": "hv-1530-babur-death",
+  "layer": "context",
   "date": {
    "year": 1530,
    "month": 12,
@@ -4104,11 +4477,11 @@
   "kind": "political",
   "region": "north-india",
   "persons": [
-   "hp-babur",
+   "@babur",
    "hp-humayun",
    "hp-mahmud-lodi",
    "hp-sher-shah",
-   "hp-nusrat-shah"
+   "@nusrat-shah"
   ],
   "places": [
    "#agra"
@@ -4120,10 +4493,12 @@
   "lila_events": [],
   "items": [],
   "period": "P14",
-  "evidence": "later-chronicle"
+  "evidence": "later-chronicle",
+  "lila_links": []
  },
  {
   "id": "hv-1531-min-bin-arakan",
+  "layer": "context",
   "date": {
    "year": 1531,
    "precision": "year"
@@ -4145,7 +4520,8 @@
    "hp-min-bin"
   ],
   "places": [
-   "#chattagrama"
+   "#chattagrama",
+   "#mrauk-u"
   ],
   "sources": [
    "Phayre, History of Burma (1883), p. 78–79 (Мраук-У с 1430; мусульманские титулы и калима на монетах; Мен Бенг — 1531; валы и ров)",
@@ -4155,10 +4531,12 @@
   "lila_events": [],
   "items": [],
   "period": "P14",
-  "evidence": "later-chronicle"
+  "evidence": "later-chronicle",
+  "lila_links": []
  },
  {
   "id": "hv-1532-nusrat-death",
+  "layer": "context",
   "date": {
    "year": 1532,
    "precision": "year"
@@ -4174,7 +4552,7 @@
   "kind": "political",
   "region": "bengal",
   "persons": [
-   "hp-nusrat-shah",
+   "@nusrat-shah",
    "hp-firuz-shah-iii",
    "hp-mahmud-shah-iii"
   ],
@@ -4196,10 +4574,12 @@
   "disputed": {
    "ru": "Саркар: Нусрат — до 1532 г., Фируз — 1532–33, Махмуд — с 1533; Стюарт: убийство Нусрата в 940 г. х. (1533/34), иные историки — в 943 г. х.",
    "en": "Sarkar: Nusrat until 1532, Firuz 1532–33, Mahmud from 1533; Stewart puts Nusrat's murder in AH 940 (1533/34), other historians in AH 943."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1532-turbak-invasion",
+  "layer": "context",
   "date": {
    "year": 1532,
    "month": 4,
@@ -4220,10 +4600,10 @@
    "other"
   ],
   "persons": [
-   "hp-turbak",
-   "hp-suhungmung",
+   "@turbak",
+   "@suhungmung",
    "hp-suklenmung",
-   "hp-nusrat-shah"
+   "@nusrat-shah"
   ],
   "places": [],
   "sources": [
@@ -4237,10 +4617,12 @@
   "disputed": {
    "ru": "Имя Турбака в мусульманских хрониках не найдено (Гейт). Поход начат при Нусрат-шахе (убит в 1532), завершился при его преемниках.",
    "en": "Turbak's name is not found in Muslim chronicles (Gait). The campaign began under Nusrat Shah (killed 1532) and ended under his successors."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1532-vidagdha-madhava",
+  "layer": "lila",
   "date": {
    "year": 1532,
    "precision": "year"
@@ -4276,10 +4658,14 @@
   "disputed": {
    "ru": "Самват 1589 соответствует 1532–1533 гг.; «Чаритавали» даёт 1532 г.",
    "en": "Samvat 1589 corresponds to 1532–1533; the Charitavali gives 1532."
-  }
+  },
+  "lila_links": [
+   "ev-rupa-puri-dramas"
+  ]
  },
  {
   "id": "hv-1550-vijaya-manikya-tripura",
+  "layer": "context",
   "date": {
    "year": 1532,
    "precision": "range",
@@ -4316,10 +4702,12 @@
   "disputed": {
    "ru": "Блохман отмечает, что «Раджмалу» и «Айн» о времени Виджая Маникьи согласовать нельзя; годы правления 1532–1564 — по поздним спискам.",
    "en": "Blochmann notes that the Rajmala and the Ain cannot be reconciled on Vijaya Manikya's time; the reign 1532–1564 follows later lists."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1533-mahaprabhu-disappearance",
+  "layer": "lila",
   "date": {
    "year": 1533,
    "month": 6,
@@ -4361,10 +4749,15 @@
   "disputed": {
    "ru": "Б. Маджумдар переводит традиционную дату (31 ашадха 1455 г. шаки) в 29 июня 1533 г. (юлиан.); жития называют разные лунные дни и разные обстоятельства ухода.",
    "en": "B. Majumdar converts the traditional date (31 Ashadha, Shaka 1455) to 29 June 1533 (Julian); the hagiographies give different lunar days and circumstances of the departure."
-  }
+  },
+  "lila_links": [
+   "ev-lord-disappearance",
+   "ev-devotees-lament-after-disappearance"
+  ]
  },
  {
   "id": "hv-1533-melo-embassy-seized",
+  "layer": "context",
   "date": {
    "year": 1533,
    "precision": "circa"
@@ -4405,10 +4798,12 @@
   "disputed": {
    "ru": "Год экспедиции: Корреа — 1533, Баррош — 1534, Фариа-и-Соуза — 1538 (Кампос следует Корреа).",
    "en": "The year of the expedition: Correa 1533, Barros 1534, Faria y Sousa 1538 (Campos follows Correa)."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1533-kalna-inscription",
+  "layer": "context",
   "date": {
    "year": 1533,
    "precision": "circa"
@@ -4441,10 +4836,12 @@
   "disputed": {
    "ru": "В OCR дата читается «959» — это опечатка: Блохман сам говорит, что монета 939 г. х. того же года, что и надпись. «Рияз» в рукописи Азиатского общества даёт Фирузу три года правления, Стюарт — три месяца.",
    "en": "The OCR reads '959' — a misprint: Blochmann himself says a coin of AH 939 is of the same year as the inscription. The Asiatic Society MS of the Riyaz gives Firuz three years, Stewart three months."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1534-chittagong-burned",
+  "layer": "context",
   "date": {
    "year": 1534,
    "precision": "circa"
@@ -4480,10 +4877,12 @@
    "mc-hl-harmad-armada"
   ],
   "period": "P15",
-  "evidence": "scholarship"
+  "evidence": "scholarship",
+  "lila_links": []
  },
  {
   "id": "hv-1534-surajgarh",
+  "layer": "context",
   "date": {
    "year": 1534,
    "precision": "circa"
@@ -4520,10 +4919,12 @@
   "disputed": {
    "ru": "Стюарт ставит разгром в конец 942 г. х. (1535/36); обычно битву у Сураджгарха датируют 1534 г.",
    "en": "Stewart puts the rout at the end of AH 942 (1535/36); the battle of Surajgarh is usually dated 1534."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1535-teliagarhi-portuguese",
+  "layer": "context",
   "date": {
    "year": 1535,
    "precision": "circa"
@@ -4550,7 +4951,8 @@
   ],
   "places": [
    "#saptagrama",
-   "#gauda"
+   "#gauda",
+   "#teliagarhi"
   ],
   "sources": [
    "Campos, History of the Portuguese in Bengal (1919), p. 36–39",
@@ -4564,10 +4966,12 @@
   "disputed": {
    "ru": "Выкуп — «тринадцать лакхов золотом» (Каштаньеда); Кампос обсуждает, в какой монете считать. Даты похода у португальцев и Стюарта расходятся на год-два (1535–1537).",
    "en": "The ransom was 'thirteen lakhs of gold' (Castanheda); Campos discusses which coin is meant. Portuguese and Stewart's dates differ by a year or two (1535–1537)."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1535-chaitanya-bhagavata",
+  "layer": "lila",
   "date": {
    "year": 1535,
    "precision": "circa"
@@ -4600,10 +5004,12 @@
   "disputed": {
    "ru": "Колофона с годом нет: 1535 г. (1457 Шака) — по поздним справочникам; «Према-виласа» даёт 1495 г. Шака (1573).",
    "en": "There is no dated colophon: 1535 (Shaka 1457) follows later handbooks; the Prema-vilasa gives Shaka 1495 (1573)."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1536-portuguese-customs-houses",
+  "layer": "context",
   "date": {
    "year": 1536,
    "precision": "range",
@@ -4641,10 +5047,12 @@
    "mc-ports-chittagong-satgaon"
   ],
   "period": "P15",
-  "evidence": "scholarship"
+  "evidence": "scholarship",
+  "lila_links": []
  },
  {
   "id": "hv-1537-lalita-madhava",
+  "layer": "lila",
   "date": {
    "year": 1537,
    "precision": "year"
@@ -4676,10 +5084,14 @@
   ],
   "items": [],
   "period": "P15",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": [
+   "ev-rupa-puri-dramas"
+  ]
  },
  {
   "id": "hv-1538-gauda-falls",
+  "layer": "context",
   "date": {
    "year": 1538,
    "month": 4,
@@ -4721,10 +5133,12 @@
   "disputed": {
    "ru": "Саркар — 6 апреля 1538 г.; Стюарт — 13 фарвардина 944 г. х. (весна 1537/38). Население по Баррошу — «1 200 000 семейств» — явное преувеличение; Пиреш и Барбоза писали о ~40 тыс. жителей.",
    "en": "Sarkar: 6 April 1538; Stewart: 13 Farwardin AH 944 (spring 1537/38). Barros's '1,200,000 families' is plainly exaggerated; Pires and Barbosa wrote of ~40,000 inhabitants."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1538-humayun-jannatabad",
+  "layer": "context",
   "date": {
    "year": 1538,
    "precision": "year"
@@ -4756,10 +5170,12 @@
    "mc-gauda-citadel"
   ],
   "period": "P15",
-  "evidence": "later-chronicle"
+  "evidence": "later-chronicle",
+  "lila_links": []
  },
  {
   "id": "hv-1539-chausa",
+  "layer": "context",
   "date": {
    "year": 1539,
    "month": 6,
@@ -4779,7 +5195,9 @@
    "hp-sher-shah",
    "hp-humayun"
   ],
-  "places": [],
+  "places": [
+   "#chausa"
+  ],
   "sources": [
    "Stewart, History of Bengal (1813), p. 124–125",
    "Campos, History of the Portuguese in Bengal (1919), p. 41"
@@ -4792,10 +5210,12 @@
   "disputed": {
    "ru": "Кампос по португальским хроникам смешивает Чаусу и битву при Каннаудже (1540); Стюарт описывает Чаусу как «Chowsar».",
    "en": "Campos, following the Portuguese chroniclers, conflates Chausa with the battle of Kannauj (1540); Stewart calls Chausa 'Chowsar'."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1539-nanak-death",
+  "layer": "context",
   "date": {
    "year": 1539,
    "month": 9,
@@ -4812,7 +5232,7 @@
   "kind": "religious",
   "region": "north-india",
   "persons": [
-   "hp-nanak"
+   "@nanak"
   ],
   "places": [],
   "sources": [
@@ -4827,10 +5247,12 @@
   "disputed": {
    "ru": "Сикхские источники дают 1538 или 1539 г. (Асу самвата 1595/1596).",
    "en": "Sikh sources give 1538 or 1539 (Assu, Sambat 1595/1596)."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1540-prataparudra-death",
+  "layer": "lila",
   "date": {
    "year": 1540,
    "precision": "circa"
@@ -4871,10 +5293,14 @@
   "disputed": {
    "ru": "По расчёту М. Чакраварти — начало 1540 г.; в заголовке главы у Банерджи — 1497–1541; Стерлинг по хронике — 1524.",
    "en": "By M. Chakravarti's reckoning, early 1540; Banerji's chapter title has 1497–1541; Stirling, following the chronicle, 1524."
-  }
+  },
+  "lila_links": [
+   "ev-prataparudra-mercy"
+  ]
  },
  {
   "id": "hv-1540-naranarayana-koch",
+  "layer": "context",
   "date": {
    "year": 1540,
    "precision": "circa"
@@ -4895,7 +5321,8 @@
    "hp-chilarai"
   ],
   "places": [
-   "#kashi"
+   "#kashi",
+   "#koch-bihar"
   ],
   "sources": [
    "Gait, A History of Assam (1906), p. 48–50 (смерть Бишва Сингхи ок. 1540; Нара-Нараяна и Чиларай)"
@@ -4904,10 +5331,12 @@
   "lila_events": [],
   "items": [],
   "period": "P15",
-  "evidence": "later-chronicle"
+  "evidence": "later-chronicle",
+  "lila_links": []
  },
  {
   "id": "hv-1550-shankaradeva-barpeta",
+  "layer": "context",
   "date": {
    "year": 1540,
    "precision": "range",
@@ -4924,11 +5353,12 @@
   "kind": "religious",
   "region": "other",
   "persons": [
-   "hp-shankaradeva",
+   "@shankaradeva",
    "hp-naranarayana"
   ],
   "places": [
-   "#puri"
+   "#puri",
+   "#barpeta"
   ],
   "sources": [
    "Gait, A History of Assam (1906), p. 57–58 (Шанкарадева: род. по преданию 1449, ум. 1569; гонения у ахомов; Барпета при Нара-Нараяне; Мадхавадева)"
@@ -4941,10 +5371,12 @@
   "disputed": {
    "ru": "Традиция даёт годы жизни 1449–1569 (120 лет); Гейт считает дату смерти верной, а рождения — завышенной на 30–40 лет. Паломничество в Пури — по ассамским житиям (у Гейта не упомянуто).",
    "en": "Tradition gives 1449–1569 (120 years); Gait accepts the death date and thinks the birth date 30–40 years too early. The pilgrimage to Puri rests on Assamese hagiographies (not mentioned by Gait)."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1541-govinda-vidyadhara-usurps",
+  "layer": "context",
   "date": {
    "year": 1541,
    "precision": "circa"
@@ -4960,7 +5392,7 @@
   "kind": "political",
   "region": "orissa",
   "persons": [
-   "hp-govinda-vidyadhara",
+   "@govinda-vidyadhara",
    "@purushottama-jana"
   ],
   "places": [
@@ -4980,10 +5412,12 @@
   "disputed": {
    "ru": "Хроника говорит о 32 сыновьях Пратапарудры и истреблении всех — вероятно, преувеличение; имена двух царевичей-преемников (Калуа-дева, Какхаруа-дева) известны из поздних источников.",
    "en": "The chronicle speaks of Prataparudra's 32 sons all being killed — probably exaggerated; the names of two successor princes (Kalua Deva, Kakharua Deva) come from late sources."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1541-hari-bhakti-vilasa",
+  "layer": "lila",
   "date": {
    "year": 1541,
    "precision": "circa"
@@ -5013,17 +5447,23 @@
    "ЧЧ Мадхья 24.325–340",
    "ЧЧ Ади 1.35 (Гопала Бхатта)"
   ],
-  "lila_events": [],
+  "lila_events": [
+   "ev-hari-bhakti-vilasa"
+  ],
   "items": [],
   "period": "P15",
   "evidence": "scholarship",
   "disputed": {
    "ru": "Точный год не известен; обычно — ок. 1541. Доли авторства Гопалы Бхатты и Санатаны обсуждаются.",
    "en": "The exact year is unknown; usually c. 1541. The shares of Gopala Bhatta and Sanatana are debated."
-  }
+  },
+  "lila_links": [
+   "ev-hari-bhakti-vilasa"
+  ]
  },
  {
   "id": "hv-1541-bhakti-rasamrita-sindhu",
+  "layer": "lila",
   "date": {
    "year": 1541,
    "precision": "year"
@@ -5056,10 +5496,14 @@
   ],
   "items": [],
   "period": "P15",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": [
+   "ev-gosvami-works-vraja"
+  ]
  },
  {
   "id": "hv-1541-sher-shah-road",
+  "layer": "context",
   "date": {
    "year": 1541,
    "precision": "range",
@@ -5092,10 +5536,12 @@
   "lila_events": [],
   "items": [],
   "period": "P15",
-  "evidence": "later-chronicle"
+  "evidence": "later-chronicle",
+  "lila_links": []
  },
  {
   "id": "hv-1542-satgaon-sur",
+  "layer": "context",
   "date": {
    "year": 1542,
    "precision": "circa"
@@ -5126,10 +5572,12 @@
    "mc-ports-chittagong-satgaon"
   ],
   "period": "P15",
-  "evidence": "scholarship"
+  "evidence": "scholarship",
+  "lila_links": []
  },
  {
   "id": "hv-1542-sadashiva-rama-raya",
+  "layer": "context",
   "date": {
    "year": 1542,
    "precision": "year"
@@ -5146,7 +5594,7 @@
   "region": "south-india",
   "persons": [
    "hp-rama-raya",
-   "hp-achyuta-raya"
+   "@achyuta-raya"
   ],
   "places": [
    "#vijayanagara"
@@ -5158,10 +5606,12 @@
   "lila_events": [],
   "items": [],
   "period": "P15",
-  "evidence": "scholarship"
+  "evidence": "scholarship",
+  "lila_links": []
  },
  {
   "id": "hv-1542-karnapura-mahakavya",
+  "layer": "context",
   "date": {
    "year": 1542,
    "month": 6,
@@ -5192,10 +5642,12 @@
   "disputed": {
    "ru": "Часть знатоков (по «Анубхашье» к ЧЧ Ади 10.62) приписывает махакавью старшему брату, Чайтанье Дасу.",
    "en": "Some scholars (per the Anubhashya on CC Adi 10.62) ascribe the mahakavya to the elder brother, Chaitanya Dasa."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1545-sher-shah-death",
+  "layer": "context",
   "date": {
    "year": 1545,
    "month": 5,
@@ -5222,10 +5674,12 @@
   "lila_events": [],
   "items": [],
   "period": "P15",
-  "evidence": "later-chronicle"
+  "evidence": "later-chronicle",
+  "lila_links": []
  },
  {
   "id": "hv-1545-golconda-orissa-raghu-bhanja",
+  "layer": "context",
   "date": {
    "year": 1545,
    "precision": "range",
@@ -5245,7 +5699,7 @@
    "south-india"
   ],
   "persons": [
-   "hp-govinda-vidyadhara",
+   "@govinda-vidyadhara",
    "hp-raghu-bhanja"
   ],
   "places": [
@@ -5258,10 +5712,12 @@
   "lila_events": [],
   "items": [],
   "period": "P15",
-  "evidence": "later-chronicle"
+  "evidence": "later-chronicle",
+  "lila_links": []
  },
  {
   "id": "hv-1557-bhoi-strife",
+  "layer": "context",
   "date": {
    "year": 1549,
    "precision": "range",
@@ -5278,9 +5734,9 @@
   "kind": "political",
   "region": "orissa",
   "persons": [
-   "hp-govinda-vidyadhara",
+   "@govinda-vidyadhara",
    "hp-chakrapratapa",
-   "hp-mukunda-deva-harichandana"
+   "@mukunda-deva-harichandana"
   ],
   "places": [
    "#cuttack",
@@ -5297,10 +5753,12 @@
   "disputed": {
    "ru": "Две редакции «Мадала-панджи» дают Говинде 7 или 11,5 лет, Чакрапратапе — 8 или 12,5 лет; Чакраварти принимает краткие сроки (смерть Говинды ок. 1549, Чакрапратапы ок. 1557).",
    "en": "The two recensions of the Madala Panji give Govinda 7 or 11½ years and Chakrapratapa 8 or 12½; Chakravarti accepts the shorter (Govinda's death c. 1549, Chakrapratapa's c. 1557)."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1550-ganga-shifts-east",
+  "layer": "context",
   "date": {
    "year": 1550,
    "precision": "circa"
@@ -5338,10 +5796,12 @@
   "disputed": {
    "ru": "Сроки смещения русла и его причины (тектоника, наносы) обсуждаются; процесс шёл столетиями, а не в один год.",
    "en": "The timing and causes of the shift (tectonics, silting) are debated; the process took centuries, not a single year."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1554-brihad-vaishnava-toshani",
+  "layer": "lila",
   "date": {
    "year": 1554,
    "precision": "year"
@@ -5375,10 +5835,14 @@
   ],
   "items": [],
   "period": "P15",
-  "evidence": "later-chronicle"
+  "evidence": "later-chronicle",
+  "lila_links": [
+   "ev-gosvami-works-vraja"
+  ]
  },
  {
   "id": "hv-1555-raghunandana-tattva",
+  "layer": "context",
   "date": {
    "year": 1555,
    "precision": "circa"
@@ -5394,7 +5858,7 @@
   "kind": "religious",
   "region": "bengal",
   "persons": [
-   "hp-raghunandana-smarta",
+   "@raghunandana-smarta",
    "@sarvabhauma",
    "@raghunatha-shiromani"
   ],
@@ -5419,10 +5883,12 @@
   "disputed": {
    "ru": "Годы жизни Рагхунанданы и время свода известны приблизительно (ок. 1540–1570).",
    "en": "Raghunandana's dates and those of the code are approximate (c. 1540–1570)."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1556-akbar-accession",
+  "layer": "context",
   "date": {
    "year": 1556,
    "month": 1,
@@ -5453,10 +5919,12 @@
    "mc-puri-purushottama-khetra"
   ],
   "period": "P15",
-  "evidence": "later-chronicle"
+  "evidence": "later-chronicle",
+  "lila_links": []
  },
  {
   "id": "hv-1559-mukunda-deva",
+  "layer": "context",
   "date": {
    "year": 1559,
    "precision": "circa"
@@ -5472,7 +5940,7 @@
   "kind": "political",
   "region": "orissa",
   "persons": [
-   "hp-mukunda-deva-harichandana",
+   "@mukunda-deva-harichandana",
    "hp-akbar",
    "hp-sulaiman-karrani"
   ],
@@ -5495,10 +5963,12 @@
   "disputed": {
    "ru": "Начало правления — 1557 или 1559 г. по разным расчётам.",
    "en": "His reign began in 1557 or 1559 by different reckonings."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1560-sur-jajpur-mint",
+  "layer": "context",
   "date": {
    "year": 1560,
    "precision": "year"
@@ -5517,7 +5987,7 @@
    "orissa"
   ],
   "persons": [
-   "hp-mukunda-deva-harichandana",
+   "@mukunda-deva-harichandana",
    "hp-ghiyasuddin-jalal-shah-sur"
   ],
   "places": [
@@ -5531,10 +6001,12 @@
   "lila_events": [],
   "items": [],
   "period": "P15",
-  "evidence": "epoch-source"
+  "evidence": "epoch-source",
+  "lila_links": []
  },
  {
   "id": "hv-1565-kamakhya-rebuilt",
+  "layer": "context",
   "date": {
    "year": 1565,
    "precision": "year"
@@ -5554,7 +6026,9 @@
    "hp-chilarai"
   ],
   "places": [
-   "#guwahati"
+   "#guwahati",
+   "#koch-bihar",
+   "#kamakhya"
   ],
   "sources": [
    "Gait, A History of Assam (1906), p. 55–56 (надпись в храме Камакхьи, 1487 г. шаки)"
@@ -5567,10 +6041,12 @@
   "disputed": {
    "ru": "Гейт переводит год надписи как 1566; 1487 г. шаки соответствует 1565–66 гг.",
    "en": "Gait renders the inscription's year as 1566; Shaka 1487 corresponds to 1565–66."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1565-talikota",
+  "layer": "context",
   "date": {
    "year": 1565,
    "month": 1,
@@ -5600,10 +6076,12 @@
   "lila_events": [],
   "items": [],
   "period": "P15",
-  "evidence": "later-chronicle"
+  "evidence": "later-chronicle",
+  "lila_links": []
  },
  {
   "id": "hv-1568-kalapahar-orissa-falls",
+  "layer": "context",
   "date": {
    "year": 1568,
    "precision": "year"
@@ -5620,8 +6098,8 @@
   "region": "orissa",
   "persons": [
    "hp-sulaiman-karrani",
-   "hp-kalapahar",
-   "hp-mukunda-deva-harichandana",
+   "@kalapahar",
+   "@mukunda-deva-harichandana",
    "@jagannatha-deity",
    "@indradyumna"
   ],
@@ -5645,10 +6123,12 @@
   "disputed": {
    "ru": "Судьба Божества: по одним хроникам, сожжено у моря; по орийским — увезено на слоне к Ганге и сожжено там; предание о спасённом «брахма-падартхе» связывает обновление Божества при Рамачандре с прежним. Дата возвращения в Пури — 1575 (К. Н. Махапатра) или ок. 1590–91 (Кульке, П. Мукерджи).",
    "en": "The Deity's fate: by some chronicles burnt by the sea; by Oriya ones carried on an elephant to the Ganga and burnt there; the tradition of the rescued brahma-padartha links Ramachandra's renewal of the Deity with the former one. The return to Puri is dated 1575 (K. N. Mahapatra) or c. 1590–91 (Kulke, P. Mukherjee)."
-  }
+  },
+  "lila_links": []
  },
  {
   "id": "hv-1572-chaitanya-chandrodaya",
+  "layer": "context",
   "date": {
    "year": 1572,
    "precision": "year"
@@ -5685,6 +6165,7 @@
   "disputed": {
    "ru": "Пратапарудра умер ок. 1540 г.; указание пролога на его повеление расходится с датой колофона (1572) — это рамка драмы, а не хроника.",
    "en": "Prataparudra died c. 1540; the prologue's reference to his order conflicts with the colophon date (1572) — it is the drama's frame, not a chronicle."
-  }
+  },
+  "lila_links": []
  }
 ]

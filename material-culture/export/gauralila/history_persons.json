@@ -1,6 +1,7 @@
 [
  {
   "id": "hp-barbak-shah",
+  "layer": "context",
   "ru": "Рукн-ад-дин Барбак-шах",
   "en": "Rukn-ud-din Barbak Shah",
   "life": "правил ок. 1459–1474",
@@ -23,6 +24,7 @@
  },
  {
   "id": "hp-yusuf-shah",
+  "layer": "context",
   "ru": "Шамс-ад-дин Юсуф-шах",
   "en": "Shams-ud-din Yusuf Shah",
   "life": "правил ок. 1474–1481",
@@ -43,6 +45,7 @@
  },
  {
   "id": "hp-fath-shah",
+  "layer": "context",
   "ru": "Джалал-ад-дин Фатх-шах",
   "en": "Jalal-ud-din Fath Shah",
   "life": "правил ок. 1481–1487; убит в 1487",
@@ -58,6 +61,10 @@
    "Stewart, History of Bengal (1813), p. 102–103",
    "Bhaduri, Social Formation in Medieval Bengal (2001), p. 236–237"
   ],
+  "same_as": "@fath-shah",
+  "lila_links": [
+   "ev-gauda-king-persecutes-navadvipa"
+  ],
   "events": [
    "hv-1481-fath-shah",
    "hv-1487-shahzada-coup"
@@ -65,6 +72,7 @@
  },
  {
   "id": "hp-sultan-shahzada",
+  "layer": "context",
   "ru": "Султан Шахзада (евнух Барбак)",
   "en": "Sultan Shahzada (the eunuch Barbak)",
   "life": "правил 1487, около 8 месяцев",
@@ -86,6 +94,7 @@
  },
  {
   "id": "hp-saifuddin-firuz",
+  "layer": "context",
   "ru": "Сайф-ад-дин Фируз-шах (Малик Андиль)",
   "en": "Saif-ud-din Firuz Shah (Malik Andil)",
   "life": "правил 1487–ок. 1490",
@@ -108,6 +117,7 @@
  },
  {
   "id": "hp-mahmud-shah-ii",
+  "layer": "context",
   "ru": "Насир-ад-дин Махмуд-шах II",
   "en": "Nasir-ud-din Mahmud Shah II",
   "life": "правил ок. 1490–1491",
@@ -129,6 +139,7 @@
  },
  {
   "id": "hp-muzaffar-shah",
+  "layer": "context",
   "ru": "Шамс-ад-дин Музаффар-шах (Сиди Бадр «Дивана»)",
   "en": "Shams-ud-din Muzaffar Shah (Sidi Badr 'Diwana')",
   "life": "правил ок. 1491–1493",
@@ -144,6 +155,9 @@
    "Stewart, History of Bengal (1813), p. 108–109",
    "Babur-nama, tr. Beveridge, II (1922), p. 483"
   ],
+  "lila_links": [
+   "ev-subuddhi-raya-holy-name"
+  ],
   "events": [
    "hv-1490-mahmud-shah-ii",
    "hv-1491-muzaffar-shah",
@@ -152,6 +166,7 @@
  },
  {
   "id": "hp-husain-shah",
+  "layer": "lila",
   "ru": "Ала-ад-дин Хусейн-шах (Сейид Хусейн; в житиях — Хусейн Хан, «Набоб Хусейн Шах», «владыка Гауды»)",
   "en": "Ala-ud-din Husain Shah (Sayyid Husain; in the hagiographies Husain Khan, 'Nawab Husain Shah', 'the lord of Gauda')",
   "life": "правил 1493/94–1519",
@@ -195,6 +210,7 @@
  },
  {
   "id": "hp-prince-daniyal",
+  "layer": "context",
   "ru": "Царевич Даниял",
   "en": "Prince Daniyal",
   "life": "кон. XV — нач. XVI в.",
@@ -216,6 +232,7 @@
  },
  {
   "id": "hp-nilambar-kamata",
+  "layer": "context",
   "ru": "Ниламбар, раджа Камата",
   "en": "Nilambar, Raja of Kamata",
   "life": "правил в последней четверти XV в.; низложен ок. 1498–1502",
@@ -236,6 +253,7 @@
  },
  {
   "id": "hp-vijay-gupta",
+  "layer": "context",
   "ru": "Виджай Гупта",
   "en": "Vijay Gupta",
   "life": "кон. XV в.; поэма — ок. 1494",
@@ -257,6 +275,7 @@
  },
  {
   "id": "hp-bipradas-piplai",
+  "layer": "context",
   "ru": "Бипрадас Пиплай",
   "en": "Bipradas Piplai",
   "life": "кон. XV в.; поэма — 1495",
@@ -278,6 +297,7 @@
  },
  {
   "id": "hp-sikandar-lodi",
+  "layer": "context",
   "ru": "Сикандар Лоди",
   "en": "Sikandar Lodi",
   "life": "правил 1489–1517",
@@ -293,6 +313,7 @@
    "Stewart, History of Bengal (1813), p. 113–114",
    "Sarkar (ed.), History of Bengal II (1948), p. 145–146"
   ],
+  "same_as": "@sikandar-lodi",
   "events": [
    "hv-1489-sikandar-lodi",
    "hv-1495-sharqi-refuge-barh-treaty",
@@ -303,6 +324,7 @@
  },
  {
   "id": "hp-husain-sharqi",
+  "layer": "context",
   "ru": "Хусейн-шах Шарки",
   "en": "Husain Shah Sharqi",
   "life": "правил в Джаунпуре 1458–1479; ум. ок. 1505 в Бенгалии",
@@ -325,6 +347,7 @@
  },
  {
   "id": "hp-vasco-da-gama",
+  "layer": "context",
   "ru": "Васко да Гама",
   "en": "Vasco da Gama",
   "life": "ок. 1469–1524",
@@ -345,6 +368,7 @@
  },
  {
   "id": "hp-albuquerque",
+  "layer": "context",
   "ru": "Афонсу де Албукерки",
   "en": "Afonso de Albuquerque",
   "life": "ок. 1453–1515; губернатор португальской Индии 1509–1515",
@@ -367,6 +391,7 @@
  },
  {
   "id": "hp-tome-pires",
+  "layer": "context",
   "ru": "Томе Пиреш",
   "en": "Tomé Pires",
   "life": "ок. 1465 – ок. 1540; в Малакке 1512–1515",
@@ -387,6 +412,7 @@
  },
  {
   "id": "hp-varthema",
+  "layer": "context",
   "ru": "Лодовико ди Вартема",
   "en": "Ludovico di Varthema",
   "life": "ок. 1470 – 1517; на Востоке 1503–1508",
@@ -407,6 +433,7 @@
  },
  {
   "id": "hp-quli-qutb-shah",
+  "layer": "context",
   "ru": "Султан Кули Кутб-шах",
   "en": "Sultan Quli Qutb Shah",
   "life": "правил в Голконде ок. 1512–1543",
@@ -429,6 +456,7 @@
  },
  {
   "id": "hp-govinda-vidyadhara",
+  "layer": "context",
   "ru": "Говинда Видьядхара",
   "en": "Govinda Vidyadhara",
   "life": "ум. ок. 1549; правил Ориссой ок. 1541–1549",
@@ -444,6 +472,10 @@
    "Banerji, History of Orissa I (1930), p. 327–328, 334",
    "Stirling, As. Res. XV (1825), p. 122–123"
   ],
+  "same_as": "@govinda-vidyadhara",
+  "lila_links": [
+   "ev-prataparudra-dream-vaishnava-initiation"
+  ],
   "events": [
    "hv-1510-mandaran-siege",
    "hv-1541-govinda-vidyadhara-usurps",
@@ -453,6 +485,7 @@
  },
  {
   "id": "hp-gopinath-basu",
+  "layer": "context",
   "ru": "Гопинатх Басу (Пурандар-хан)",
   "en": "Gopinath Basu (Purandar Khan)",
   "life": "кон. XV — нач. XVI в.",
@@ -468,12 +501,17 @@
    "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 34",
    "Sarkar (ed.), History of Bengal II (1948), p. 151–152"
   ],
+  "same_as": "@gopinath-basu",
+  "lila_links": [
+   "ev-ramakeli-rupa-sanatana"
+  ],
   "events": [
    "hv-1500-hindu-officials-court"
   ]
  },
  {
   "id": "hp-nusrat-shah",
+  "layer": "context",
   "ru": "Насир-ад-дин Нусрат-шах (Насрат-шах)",
   "en": "Nasir-ud-din Nusrat (Nasrat) Shah",
   "life": "правил 1519–1532 (монеты наследника с 1515)",
@@ -490,6 +528,7 @@
    "Sarkar (ed.), History of Bengal II (1948), p. 152–160",
    "Babur-nama, tr. Beveridge, II (1922), p. 482–483, 671–676"
   ],
+  "same_as": "@nusrat-shah",
   "events": [
    "hv-1508-yusuf-zulaikha-miniatures",
    "hv-1515-nusrat-heir",
@@ -508,6 +547,7 @@
  },
  {
   "id": "hp-dhanya-manikya",
+  "layer": "context",
   "ru": "Дханья Маникья",
   "en": "Dhanya Manikya",
   "life": "правил в Трипуре ок. 1490–1515",
@@ -530,6 +570,7 @@
  },
  {
   "id": "hp-paragal-khan",
+  "layer": "context",
   "ru": "Парагал-хан",
   "en": "Paragal Khan",
   "life": "нач. XVI в.",
@@ -550,6 +591,7 @@
  },
  {
   "id": "hp-joao-de-silveira",
+  "layer": "context",
   "ru": "Жуан да Силвейра",
   "en": "João da Silveira",
   "life": "нач. XVI в.; в Бенгалии 1517–1518",
@@ -570,6 +612,7 @@
  },
  {
   "id": "hp-duarte-barbosa",
+  "layer": "context",
   "ru": "Дуарте Барбоза",
   "en": "Duarte Barbosa",
   "life": "ок. 1480 – 1521",
@@ -591,6 +634,7 @@
  },
  {
   "id": "hp-makhdum-i-alam",
+  "layer": "context",
   "ru": "Махдум-и-Алам",
   "en": "Makhdum-i-Alam",
   "life": "ум. ок. 1533",
@@ -613,6 +657,7 @@
  },
  {
   "id": "hp-firuz-shah-iii",
+  "layer": "context",
   "ru": "Ала-ад-дин Фируз-шах (III)",
   "en": "Ala-ud-din Firuz Shah (III)",
   "life": "правил 1532–1533, около трёх месяцев",
@@ -634,6 +679,7 @@
  },
  {
   "id": "hp-mahmud-shah-iii",
+  "layer": "context",
   "ru": "Гияс-ад-дин Махмуд-шах (III)",
   "en": "Ghiyas-ud-din Mahmud Shah (III)",
   "life": "правил 1533–1538; ум. 1538",
@@ -650,6 +696,10 @@
    "Campos, History of the Portuguese in Bengal (1919), p. 31–41",
    "Sarkar (ed.), History of Bengal II (1948), p. 152–160"
   ],
+  "lila_links": [
+   "ev-lord-disappearance",
+   "ev-devotees-lament-after-disappearance"
+  ],
   "events": [
    "hv-1532-nusrat-death",
    "hv-1533-mahaprabhu-disappearance",
@@ -663,6 +713,7 @@
  },
  {
   "id": "hp-babur",
+  "layer": "context",
   "ru": "Захир-ад-дин Мухаммад Бабур",
   "en": "Zahir-ud-din Muhammad Babur",
   "life": "1483–1530; падишах Индостана 1526–1530",
@@ -677,6 +728,7 @@
   "sources": [
    "Babur-nama, tr. Beveridge, II (1922), p. 472–475, 482–483, 667–676"
   ],
+  "same_as": "@babur",
   "events": [
    "hv-1526-panipat",
    "hv-1529-ghaghra",
@@ -690,6 +742,7 @@
  },
  {
   "id": "hp-humayun",
+  "layer": "context",
   "ru": "Насир-ад-дин Хумаюн",
   "en": "Nasir-ud-din Humayun",
   "life": "1508–1556; падишах 1530–1540 и 1555–1556",
@@ -715,6 +768,7 @@
  },
  {
   "id": "hp-ibrahim-lodi",
+  "layer": "context",
   "ru": "Ибрахим Лоди",
   "en": "Ibrahim Lodi",
   "life": "правил 1517–1526; погиб при Панипате",
@@ -736,6 +790,7 @@
  },
  {
   "id": "hp-mahmud-lodi",
+  "layer": "context",
   "ru": "Махмуд Лоди",
   "en": "Mahmud Lodi",
   "life": "ум. ок. 1542",
@@ -760,6 +815,7 @@
  },
  {
   "id": "hp-sher-shah",
+  "layer": "context",
   "ru": "Шер-шах Сур (Шер-хан)",
   "en": "Sher Shah Sur (Sher Khan)",
   "life": "ок. 1486–1545; падишах 1540–1545",
@@ -788,6 +844,7 @@
  },
  {
   "id": "hp-martim-afonso-de-melo",
+  "layer": "context",
   "ru": "Мартин Афонсу де Мелу (Жузарте)",
   "en": "Martim Afonso de Melo (Jusarte)",
   "life": "в Бенгалии 1528–1529 и 1533–1536",
@@ -812,6 +869,7 @@
  },
  {
   "id": "hp-islam-shah-sur",
+  "layer": "context",
   "ru": "Ислам-шах Сур (Салим-шах)",
   "en": "Islam Shah Sur (Salim Shah)",
   "life": "правил 1545–1553",
@@ -833,6 +891,7 @@
  },
  {
   "id": "hp-akbar",
+  "layer": "context",
   "ru": "Джалал-ад-дин Акбар",
   "en": "Jalal-ud-din Akbar",
   "life": "1542–1605; падишах с 1556",
@@ -855,6 +914,7 @@
  },
  {
   "id": "hp-sulaiman-karrani",
+  "layer": "context",
   "ru": "Сулейман Каррани",
   "en": "Sulaiman Karrani",
   "life": "правил Бенгалией 1563/65–1572",
@@ -879,6 +939,7 @@
  },
  {
   "id": "hp-kalapahar",
+  "layer": "context",
   "ru": "Калапахар",
   "en": "Kalapahar",
   "life": "ум. ок. 1583",
@@ -894,12 +955,14 @@
    "Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 322",
    "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 16–17 n."
   ],
+  "same_as": "@kalapahar",
   "events": [
    "hv-1568-kalapahar-orissa-falls"
   ]
  },
  {
   "id": "hp-mukunda-deva-harichandana",
+  "layer": "context",
   "ru": "Мукунда-дева Харичандана",
   "en": "Mukunda Deva Harichandana",
   "life": "правил ок. 1557/59–1568",
@@ -915,6 +978,7 @@
    "Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 322",
    "J. N. Das Gupta, Bengal in the Sixteenth Century (1914), p. 103"
   ],
+  "same_as": "@mukunda-deva-harichandana",
   "events": [
    "hv-1557-bhoi-strife",
    "hv-1559-mukunda-deva",
@@ -924,6 +988,7 @@
  },
  {
   "id": "hp-rupa-dabir-khas",
+  "layer": "lila",
   "ru": "Рупа (Дабир Кхас, «личный секретарь»)",
   "en": "Rupa (Dabir Khas, 'private secretary')",
   "life": "ок. 1489/93 – ок. 1564 (по преданию); на службе в Гауде до 1514",
@@ -948,6 +1013,7 @@
  },
  {
   "id": "hp-sanatana-sakar-mallik",
+  "layer": "lila",
   "ru": "Санатана (Сакар Маллик)",
   "en": "Sanatana (Sakar Mallik)",
   "life": "ок. 1488 – ок. 1558 (по преданию); на службе в Гауде до 1514",
@@ -974,6 +1040,7 @@
  },
  {
   "id": "hp-mukunda-physician",
+  "layer": "lila",
   "ru": "Мукунда Дас — лекарь султана",
   "en": "Mukunda Dasa, the sultan's physician",
   "life": "кон. XV — нач. XVI в.",
@@ -996,6 +1063,7 @@
  },
  {
   "id": "hp-keshava-chhatri",
+  "layer": "lila",
   "ru": "Кешава Чхатри (Кешава Хан)",
   "en": "Keshava Chhatri (Keshava Khan)",
   "life": "кон. XV — нач. XVI в.",
@@ -1019,6 +1087,7 @@
  },
  {
   "id": "hp-anup-mint",
+  "layer": "context",
   "ru": "Ануп — глава монетного двора",
   "en": "Anup, master of the mint",
   "life": "нач. XVI в.",
@@ -1035,12 +1104,16 @@
    "Eaton (1993), ch. 4 (через scholarship-facts № 118)",
    "Blochmann 1873, p. 84–89 (монетные дворы Хусейн-шахов)"
   ],
+  "lila_links": [
+   "ev-ramakeli-rupa-sanatana"
+  ],
   "events": [
    "hv-1500-hindu-officials-court"
   ]
  },
  {
   "id": "hp-gaur-mallik",
+  "layer": "context",
   "ru": "Гаур Маллик",
   "en": "Gaur Mallik",
   "life": "нач. XVI в.",
@@ -1055,12 +1128,16 @@
   "sources": [
    "Sarkar (ed.), History of Bengal II (1948), p. 151–152 (через scholarship-facts № 96)"
   ],
+  "lila_links": [
+   "ev-ramakeli-rupa-sanatana"
+  ],
   "events": [
    "hv-1500-hindu-officials-court"
   ]
  },
  {
   "id": "hp-ismail-gazi",
+  "layer": "lila",
   "ru": "Исмаил Гази («Сурастхана» орийской хроники)",
   "en": "Ismail Ghazi ('Surasthana' of the Oriya chronicle)",
   "life": "нач. XVI в.; набег на Пури — 1509",
@@ -1084,6 +1161,7 @@
  },
  {
   "id": "hp-khan-jahan-ali",
+  "layer": "context",
   "ru": "Хан Джахан (Хан Джахан Али)",
   "en": "Khan Jahan (Khan Jahan Ali)",
   "life": "ум. 1459",
@@ -1104,6 +1182,7 @@
  },
  {
   "id": "hp-khalis-khan",
+  "layer": "context",
   "ru": "Халис-хан",
   "en": "Khalis Khan",
   "life": "нач. XVI в.; надпись 1505",
@@ -1124,6 +1203,7 @@
  },
  {
   "id": "hp-taj-khan-hijli",
+  "layer": "context",
   "ru": "Тадж-хан Маснад-и-Али",
   "en": "Taj Khan Masnad-i-Ali",
   "life": "ок. 1505",
@@ -1138,12 +1218,16 @@
   "sources": [
    "Blochmann 1873, p. 17"
   ],
+  "lila_links": [
+   "ev-gopinatha-pattanayaka-pardoned"
+  ],
   "events": [
    "hv-1505-hijli-taj-khan"
   ]
  },
  {
   "id": "hp-chand-kazi-hist",
+  "layer": "lila",
   "ru": "Чанд Кази — кази Навадвипы",
   "en": "Chand Kazi, the qazi of Navadvipa",
   "life": "кон. XV — нач. XVI в.",
@@ -1167,6 +1251,7 @@
  },
  {
   "id": "hp-hiranya-majumdar",
+  "layer": "lila",
   "ru": "Хиранья Маджумдар",
   "en": "Hiranya Majumdar",
   "life": "кон. XV — сер. XVI в.",
@@ -1190,6 +1275,7 @@
  },
  {
   "id": "hp-govardhana-majumdar",
+  "layer": "lila",
   "ru": "Говардхана Маджумдар",
   "en": "Govardhana Majumdar",
   "life": "кон. XV — сер. XVI в.",
@@ -1213,6 +1299,7 @@
  },
  {
   "id": "hp-buddhimanta-khan",
+  "layer": "lila",
   "ru": "Буддхиманта Кхан",
   "en": "Buddhimanta Khan",
   "life": "кон. XV — нач. XVI в.",
@@ -1236,6 +1323,7 @@
  },
  {
   "id": "hp-ramachandra-khan-chhatrabhoga-hist",
+  "layer": "lila",
   "ru": "Рамачандра Хан — правитель Чхатрабхоги",
   "en": "Ramachandra Khan, governor of Chhatrabhoga",
   "life": "нач. XVI в.; встреча с Господом — 1510",
@@ -1258,6 +1346,7 @@
  },
  {
   "id": "hp-ramachandra-khan-benapol",
+  "layer": "lila",
   "ru": "Рамачандра Хан из Бенапола",
   "en": "Ramachandra Khan of Benapol",
   "life": "нач. XVI в.",
@@ -1280,6 +1369,7 @@
  },
  {
   "id": "hp-pichhalda-governor",
+  "layer": "lila",
   "ru": "Мусульманский правитель пограничья (до Пичхалды)",
   "en": "The Muslim frontier governor (up to Pichhalda)",
   "life": "ок. 1513",
@@ -1302,6 +1392,7 @@
  },
  {
   "id": "hp-suhungmung",
+  "layer": "context",
   "ru": "Сухунгмунг (Сварга-Нараяна, «Дихингия-раджа»)",
   "en": "Suhungmung (Svarga-Narayana, 'the Dihingia Raja')",
   "life": "правил 1497–1539",
@@ -1316,6 +1407,7 @@
   "sources": [
    "Gait, A History of Assam (1906), p. 84–98"
   ],
+  "same_as": "@suhungmung",
   "events": [
    "hv-1497-suhungmung-accession",
    "hv-1513-ahom-chutiya-war",
@@ -1326,6 +1418,7 @@
  },
  {
   "id": "hp-suklenmung",
+  "layer": "context",
   "ru": "Суклен (Сукленмунг)",
   "en": "Suklen (Suklenmung)",
   "life": "царевич при Сухунгмунге; царь ахомов 1539–1552",
@@ -1346,6 +1439,7 @@
  },
  {
   "id": "hp-turbak",
+  "layer": "context",
   "ru": "Турбак",
   "en": "Turbak",
   "life": "ум. 1533",
@@ -1360,12 +1454,14 @@
   "sources": [
    "Gait, A History of Assam (1906), p. 89–92"
   ],
+  "same_as": "@turbak",
   "events": [
    "hv-1532-turbak-invasion"
   ]
  },
  {
   "id": "hp-biswa-singha",
+  "layer": "context",
   "ru": "Бишва Сингха (Бишу)",
   "en": "Bishva Singha (Bisu)",
   "life": "правил ок. 1515 – ок. 1540",
@@ -1387,6 +1483,7 @@
  },
  {
   "id": "hp-naranarayana",
+  "layer": "context",
   "ru": "Нара-Нараяна (Малла-дев)",
   "en": "Nara-Narayana (Malla-deva)",
   "life": "правил ок. 1540–1587",
@@ -1409,6 +1506,7 @@
  },
  {
   "id": "hp-chilarai",
+  "layer": "context",
   "ru": "Чиларай (Шукладхваджа)",
   "en": "Chilarai (Shukladhvaja)",
   "life": "ум. ок. 1571",
@@ -1430,6 +1528,7 @@
  },
  {
   "id": "hp-shankaradeva",
+  "layer": "context",
   "ru": "Шанкарадева",
   "en": "Shankaradeva",
   "life": "по преданию 1449–1569",
@@ -1444,12 +1543,14 @@
   "sources": [
    "Gait, A History of Assam (1906), p. 37–38, 57–58"
   ],
+  "same_as": "@shankaradeva",
   "events": [
    "hv-1550-shankaradeva-barpeta"
   ]
  },
  {
   "id": "hp-min-bin",
+  "layer": "context",
   "ru": "Мин Бин (Мен Бенг)",
   "en": "Min Bin (Meng Beng)",
   "life": "правил 1531–1554",
@@ -1470,6 +1571,7 @@
  },
  {
   "id": "hp-kapilendra-hist",
+  "layer": "context",
   "ru": "Капилендра-дева (Капилешвара)",
   "en": "Kapilendra-deva (Kapileshvara)",
   "life": "правил ок. 1435–1467",
@@ -1485,6 +1587,11 @@
    "Banerji, History of Orissa I (1930), p. 289–301"
   ],
   "same_as": "@kapilendra",
+  "lila_links": [
+   "ev-meghanada-wall",
+   "ev-purushottama-chhera-panhara-kanchi",
+   "ev-lord-ancestors-jajpur"
+  ],
   "events": [
    "hv-1450-kapilendra-gita-govinda-order",
    "hv-1466-kapilendra-ornaments",
@@ -1493,6 +1600,7 @@
  },
  {
   "id": "hp-prataparudra-hist",
+  "layer": "lila",
   "ru": "Пратапарудра-дева",
   "en": "Prataparudra-deva",
   "life": "правил 1497–1540",
@@ -1519,6 +1627,7 @@
  },
  {
   "id": "hp-sarala-dasa",
+  "layer": "context",
   "ru": "Сарала Дас",
   "en": "Sarala Dasa",
   "life": "сер. XV в.",
@@ -1533,12 +1642,17 @@
   "sources": [
    "material-culture/research/primary-sources.md, P30"
   ],
+  "same_as": "@sarala-dasa",
+  "lila_links": [
+   "ev-jhankad-sarala-rasa"
+  ],
   "events": [
    "hv-1450-sarala-mahabharata"
   ]
  },
  {
   "id": "hp-chakrapratapa",
+  "layer": "context",
   "ru": "Чакрапратапа",
   "en": "Chakrapratapa",
   "life": "правил ок. 1549–1557",
@@ -1559,6 +1673,7 @@
  },
  {
   "id": "hp-raghu-bhanja",
+  "layer": "context",
   "ru": "Рагху Бханджа Чхота Рая",
   "en": "Raghu Bhanja Chhota Raya",
   "life": "сер. XVI в.",
@@ -1579,6 +1694,7 @@
  },
  {
   "id": "hp-ghiyasuddin-jalal-shah-sur",
+  "layer": "context",
   "ru": "Гияс-ад-дин Джалал-шах Сур",
   "en": "Ghiyas-ud-din Jalal Shah Sur",
   "life": "правил Бенгалией ок. 1560–1563",
@@ -1599,6 +1715,7 @@
  },
  {
   "id": "hp-krishnadeva-hist",
+  "layer": "context",
   "ru": "Кришнадева Рая",
   "en": "Krishnadeva Raya",
   "life": "правил 1509–1529/30",
@@ -1614,6 +1731,11 @@
    "Sewell, A Forgotten Empire (1900), p. 112–165, 236–290"
   ],
   "same_as": "@krishnadeva-raya",
+  "lila_links": [
+   "ev-kondavidu-fall-virabhadra",
+   "ev-ranga-puri-pandharpur",
+   "ev-ismail-gazi-raid-deities-hidden"
+  ],
   "events": [
    "hv-1509-krishnadeva-accession",
    "hv-1513-udayagiri-balakrishna",
@@ -1625,6 +1747,7 @@
  },
  {
   "id": "hp-saluva-narasimha-hist",
+  "layer": "context",
   "ru": "Салува Нарасимха",
   "en": "Saluva Narasimha",
   "life": "ум. ок. 1490–93",
@@ -1640,12 +1763,16 @@
    "Sewell, A Forgotten Empire (1900), p. 99–110"
   ],
   "same_as": "@saluva-narasimha",
+  "lila_links": [
+   "ev-purushottama-chhera-panhara-kanchi"
+  ],
   "events": [
    "hv-1505-vira-narasimha-tuluva"
   ]
  },
  {
   "id": "hp-vira-narasimha",
+  "layer": "context",
   "ru": "Вира Нарасимха (Тулува)",
   "en": "Vira Narasimha (Tuluva)",
   "life": "правил ок. 1503–1509",
@@ -1660,12 +1787,14 @@
   "sources": [
    "Sewell, A Forgotten Empire (1900), p. 109–112"
   ],
+  "same_as": "@vira-narasimha",
   "events": [
    "hv-1505-vira-narasimha-tuluva"
   ]
  },
  {
   "id": "hp-achyuta-raya",
+  "layer": "context",
   "ru": "Ачьюта Рая",
   "en": "Achyuta Raya",
   "life": "правил 1529/30–1542",
@@ -1680,6 +1809,10 @@
   "sources": [
    "Sewell, A Forgotten Empire (1900), p. 165–180"
   ],
+  "same_as": "@achyuta-raya",
+  "lila_links": [
+   "ev-ranga-puri-pandharpur"
+  ],
   "events": [
    "hv-1530-achyuta-accession",
    "hv-1542-sadashiva-rama-raya",
@@ -1688,6 +1821,7 @@
  },
  {
   "id": "hp-rama-raya",
+  "layer": "context",
   "ru": "Рама Рая (Арвиду)",
   "en": "Rama Raya (Aravidu)",
   "life": "ум. 23 января 1565",
@@ -1709,6 +1843,7 @@
  },
  {
   "id": "hp-yusuf-adil-shah",
+  "layer": "context",
   "ru": "Юсуф Адил-шах",
   "en": "Yusuf Adil Shah",
   "life": "правил Биджапуром 1489–1510",
@@ -1729,6 +1864,7 @@
  },
  {
   "id": "hp-ismail-adil-shah",
+  "layer": "context",
   "ru": "Исмаил Адил-шах",
   "en": "Ismail Adil Shah",
   "life": "правил Биджапуром 1510–1534",
@@ -1743,6 +1879,7 @@
   "sources": [
    "Sewell, A Forgotten Empire (1900), p. 137–149, 408"
   ],
+  "same_as": "@ismail-adil-shah",
   "events": [
    "hv-1510-horses-for-vijayanagara",
    "hv-1520-raichur"
@@ -1750,6 +1887,7 @@
  },
  {
   "id": "hp-mahmud-shah-bahmani",
+  "layer": "context",
   "ru": "Махмуд-шах II Бахмани",
   "en": "Mahmud Shah II Bahmani",
   "life": "правил 1482/83–1518",
@@ -1771,6 +1909,7 @@
  },
  {
   "id": "hp-ahmad-nizam-shah",
+  "layer": "context",
   "ru": "Ахмад Низам-шах",
   "en": "Ahmad Nizam Shah",
   "life": "правил Ахмаднагаром 1490–1508",
@@ -1791,6 +1930,7 @@
  },
  {
   "id": "hp-domingos-paes",
+  "layer": "context",
   "ru": "Домингуш Паиш",
   "en": "Domingos Paes",
   "life": "в Виджаянагаре ок. 1520–22",
@@ -1811,6 +1951,7 @@
  },
  {
   "id": "hp-fernao-nuniz",
+  "layer": "context",
   "ru": "Фернан Нуниш",
   "en": "Fernão Nuniz",
   "life": "в Виджаянагаре ок. 1535–37",
@@ -1832,6 +1973,7 @@
  },
  {
   "id": "hp-bahlul-lodi",
+  "layer": "context",
   "ru": "Бахлул Лоди",
   "en": "Bahlul Lodi",
   "life": "правил Дели 1451–1489",
@@ -1852,6 +1994,7 @@
  },
  {
   "id": "hp-kabir-hist",
+  "layer": "context",
   "ru": "Кабир",
   "en": "Kabir",
   "life": "ок. 1440 – ок. 1518 (по Уэсткотту)",
@@ -1867,6 +2010,9 @@
    "Westcott, Kabir and the Kabir Panth (1907), p. 22–34, 97"
   ],
   "same_as": "@kabir",
+  "lila_links": [
+   "ev-kabir-in-puri"
+  ],
   "events": [
    "hv-1495-sikandar-jaunpur-kabir",
    "hv-1518-kabir-maghar"
@@ -1874,6 +2020,7 @@
  },
  {
   "id": "hp-bodhan",
+  "layer": "context",
   "ru": "Бодхан (Джодхан), пандит",
   "en": "Bodhan (Jodhan), the pandit",
   "life": "казнён ок. 1490-х",
@@ -1894,6 +2041,7 @@
  },
  {
   "id": "hp-nanak",
+  "layer": "context",
   "ru": "Гуру Нанак",
   "en": "Guru Nanak",
   "life": "1469 – 1538/39",
@@ -1908,6 +2056,7 @@
   "sources": [
    "Macauliffe, The Sikh Religion I (1909), p. 1–191"
   ],
+  "same_as": "@nanak",
   "events": [
    "hv-1506-nanak-at-puri",
    "hv-1520-saiyidpur",
@@ -1916,6 +2065,7 @@
  },
  {
   "id": "hp-rana-sanga",
+  "layer": "context",
   "ru": "Рана Санга (Санграма Сингх)",
   "en": "Rana Sanga (Sangram Singh)",
   "life": "правил Меваром 1508–1528",
@@ -1930,6 +2080,7 @@
   "sources": [
    "Babur-nama, tr. Beveridge II (1922), p. 482–483, 557–576"
   ],
+  "same_as": "@rana-sanga",
   "events": [
    "hv-1526-babur-rulers-of-hindustan",
    "hv-1527-khanwa"
@@ -1937,6 +2088,7 @@
  },
  {
   "id": "hp-muzaffar-shah-gujarat",
+  "layer": "context",
   "ru": "Музаффар-шах II Гуджаратский",
   "en": "Muzaffar Shah II of Gujarat",
   "life": "правил 1511–1526",
@@ -1957,6 +2109,7 @@
  },
  {
   "id": "hp-mahmud-khilji-malwa",
+  "layer": "context",
   "ru": "Махмуд II Хилджи Малвский",
   "en": "Mahmud II Khilji of Malwa",
   "life": "правил 1511–1531",
@@ -1977,6 +2130,7 @@
  },
  {
   "id": "hp-joao-coelho",
+  "layer": "context",
   "ru": "Жуан Коэлью",
   "en": "João Coelho",
   "life": "в Бенгалии ок. 1516–1518",
@@ -1997,6 +2151,7 @@
  },
  {
   "id": "hp-lopo-soares",
+  "layer": "context",
   "ru": "Лопу Соариш ди Албергария",
   "en": "Lopo Soares de Albergaria",
   "life": "губернатор Португальской Индии 1515–1518",
@@ -2018,6 +2173,7 @@
  },
  {
   "id": "hp-ruy-vaz-pereira",
+  "layer": "context",
   "ru": "Руй Ваш Перейра",
   "en": "Ruy Vaz Pereira",
   "life": "в Бенгалии 1526",
@@ -2038,6 +2194,7 @@
  },
  {
   "id": "hp-shihabuddin-merchant",
+  "layer": "context",
   "ru": "Ходжа Шихаб-ад-дин",
   "en": "Khwaja Shihab-ud-din",
   "life": "в Бенгалии ок. 1526–1533",
@@ -2059,6 +2216,7 @@
  },
  {
   "id": "hp-khuda-bakhsh-khan",
+  "layer": "context",
   "ru": "Худа-Бахш-хан (Кодавашкан)",
   "en": "Khuda Bakhsh Khan (Codavascam)",
   "life": "наместник Чакарии ок. 1528",
@@ -2079,6 +2237,7 @@
  },
  {
   "id": "hp-nuno-da-cunha",
+  "layer": "context",
   "ru": "Нуну да Кунья",
   "en": "Nuno da Cunha",
   "life": "губернатор Португальской Индии 1529–1538",
@@ -2102,6 +2261,7 @@
  },
  {
   "id": "hp-antonio-da-silva-menezes",
+  "layer": "context",
   "ru": "Антониу да Силва Менезеш",
   "en": "António da Silva Menezes",
   "life": "в Бенгалии 1534",
@@ -2122,6 +2282,7 @@
  },
  {
   "id": "hp-diogo-rebelo",
+  "layer": "context",
   "ru": "Диогу Ребелу",
   "en": "Diogo Rebelo",
   "life": "в Бенгалии 1535–36",
@@ -2142,6 +2303,7 @@
  },
  {
   "id": "hp-maladhar-basu",
+  "layer": "context",
   "ru": "Малладхар Басу (Гунараджа-хан)",
   "en": "Maladhar Basu (Gunaraja Khan)",
   "life": "XV в.; поэма — 1473–1480",
@@ -2158,6 +2320,10 @@
    "Stewart, History of Bengal (1813), p. 101–102"
   ],
   "same_as": "@gunaraja-khan",
+  "lila_links": [
+   "ev-ramakeli-rupa-sanatana",
+   "ev-kulinagrama-glory"
+  ],
   "events": [
    "hv-1474-yusuf-shah",
    "hv-1500-hindu-officials-court"
@@ -2165,6 +2331,7 @@
  },
  {
   "id": "hp-raghunatha-shiromani-hist",
+  "layer": "context",
   "ru": "Рагхунатха Широмани",
   "en": "Raghunatha Shiromani",
   "life": "кон. XV – XVI в.",
@@ -2188,6 +2355,7 @@
  },
  {
   "id": "hp-raghunandana-smarta",
+  "layer": "context",
   "ru": "Рагхунандана Бхаттачарья (смарта)",
   "en": "Raghunandana Bhattacharya (the smarta)",
   "life": "XVI в.",
@@ -2203,12 +2371,14 @@
    "D. C. Sen, History of Bengali Language and Literature (1911), p. 74–75",
    "material-culture/research/smriti-facts.md"
   ],
+  "same_as": "@raghunandana-smarta",
   "events": [
    "hv-1555-raghunandana-tattva"
   ]
  },
  {
   "id": "hp-basoahpyu",
+  "layer": "context",
   "ru": "Басоахпью (Калима-шах)",
   "en": "Basoahpyu (Kalima Shah)",
   "life": "правил Араканом с ок. 1459",
@@ -2229,6 +2399,7 @@
  },
  {
   "id": "hp-vijaya-manikya",
+  "layer": "context",
   "ru": "Виджая Маникья",
   "en": "Vijaya Manikya",
   "life": "XVI в.; правил ок. 1532–1564",

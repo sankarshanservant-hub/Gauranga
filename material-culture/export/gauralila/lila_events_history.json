@@ -1,0 +1,1475 @@
+[
+ {
+  "id": "hv-1480-srihatta-plague",
+  "layer": "lila",
+  "date": {
+   "year": 1480,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Мор в Шрихатте: переселенцы идут в Навадвипу",
+   "en": "Pestilence in Srihatta: settlers move to Navadvipa"
+  },
+  "text": {
+   "ru": "Джаянанда сохранил память о великом море в Шрихатте (Силхете): жители бросали дома и разбегались кто куда. Многие брахманские семьи с востока осели на берегах Ганги — у Навадвипы, где учились и жили их земляки. Так в Навадвипе оказались выходцы из Шрихатты — среди них предки самого Господа и многие Его будущие спутники. Шрихаттские говор и обычаи потом не раз дают повод для шуток Нимая.",
+   "en": "Jayananda preserves the memory of a great pestilence in Srihatta (Sylhet): people abandoned their homes and fled wherever they could. Many brahmana families from the east settled on the Ganga near Navadvipa, where their countrymen already studied and lived. So Navadvipa came to hold settlers from Srihatta — among them the Lord's own forefathers and many of His future companions. Their Srihatta speech and ways would later give Nimai many a chance to tease."
+  },
+  "kind": "natural",
+  "region": "bengal",
+  "persons": [
+   "@jagannatha-mishra"
+  ],
+  "places": [
+   "#shrihatta",
+   "#navadvipa"
+  ],
+  "sources": [
+   "N. Vasu, статья 1897 г. о «Чайтанья-мангале» Джаянанды (наш перевод: jayananda/ru/02-vasu-1897.md)"
+  ],
+  "hagiography": [
+   "Джаянанда, «Чайтанья-мангала» (по пересказу Н. Васу 1897 г.)",
+   "ЧБ Ади 12 (насмешки Нимая над говором бангалов)"
+  ],
+  "lila_events": [
+   "ev-mishra-family-migrates-navadvipa"
+  ],
+  "items": [],
+  "period": "P01",
+  "evidence": "hagiography",
+  "disputed": {
+   "ru": "Дата мора не указана; Васу относит его ко времени перед рождением Чайтаньи. Переселение Упендры Мишры и Джаганнатхи в Навадвипу жития объясняют учёбой, а не мором.",
+   "en": "The date is not given; Vasu places it before Chaitanya's birth. The hagiographies explain the move of Jagannatha Mishra's family by study, not by the plague."
+  },
+  "lila_links": [
+   "ev-mishra-family-migrates-navadvipa"
+  ]
+ },
+ {
+  "id": "hv-1480-purushottama-kanchi",
+  "layer": "lila",
+  "date": {
+   "year": 1480,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Поход Пурушоттамы на Канчи; Сакши-гопала и самоцветный трон в Ориссе",
+   "en": "Purushottama's march on Kanchi; Sakshi-gopala and the jewelled throne come to Orissa"
+  },
+  "text": {
+   "ru": "Царь Канчи отказал Пурушоттаме в руке дочери, назвав его «подметальщиком» — ведь гаджапати метёт путь перед колесницей Джаганнатхи. Орийский царь пошёл войной, и, по преданию, Джаганнатха и Баларама сами ехали впереди войска на конях, тёмном и белом. Пурушоттама победил, привёз царевну Падмавати, а заодно — Божество Сакши-гопалы и самоцветный трон, поднесённый Джаганнатхе. Кришнадас Кавирадж передаёт рассказ о Сакши-гопале, а историк Банерджи считал, что резной каменный постамент под Божествами Пури и поныне хранит узор, похожий на работу мастеров Виджаянагары.",
+   "en": "The king of Kanchi refused Purushottama his daughter's hand, calling him a 'sweeper' — for the Gajapati sweeps the road before Jagannatha's chariot. The Oriya king went to war, and tradition says Jagannatha and Balarama themselves rode before the army on a dark and a white horse. Purushottama won and brought back the princess Padmavati — and with her the Deity Sakshi-gopala and a jewelled throne offered to Jagannatha. Krishnadasa Kaviraja tells the story of Sakshi-gopala, and the historian Banerji held that the carved stone platform beneath the Deities of Puri still bears ornament like that of Vijayanagara's craftsmen."
+  },
+  "kind": "war",
+  "region": [
+   "orissa",
+   "south-india"
+  ],
+  "persons": [
+   "@purushottama-deva",
+   "@saluva-narasimha",
+   "@sakshi-gopala",
+   "@jagannatha-deity"
+  ],
+  "places": [
+   "#kanchi",
+   "#cuttack",
+   "#puri"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 316–317",
+   "Banerji, History of Orissa I (1930), p. 308–315 (войны с Салувой Нарасимхой и бахманидами 1470–1489)"
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 5.120–124"
+  ],
+  "lila_events": [
+   "ev-sakshi-gopala",
+   "ev-purushottama-chhera-panhara-kanchi"
+  ],
+  "items": [
+   "mc-king-sweeper"
+  ],
+  "period": "P01",
+  "evidence": "hagiography",
+  "disputed": {
+   "ru": "Поэма «Канчи-Кавери» — поздний романтический рассказ; виджаянагарские панегирики («Салувабхьюдая») говорят о победах Салувы Нарасимхи над орийцами. Достоверно по надписям лишь то, что к концу правления Пурушоттама вернул земли до Гунтура (надпись 1489 г.).",
+   "en": "The Kanchi-Kaveri poem is a late romance; Vijayanagara panegyrics (Saluvabhyudaya) claim Saluva Narasimha's victories over the Oriyas. Inscriptions only confirm that by the end of his reign Purushottama regained lands as far as Guntur (inscription of 1489)."
+  },
+  "lila_links": [
+   "ev-sakshi-gopala",
+   "ev-purushottama-chhera-panhara-kanchi"
+  ]
+ },
+ {
+  "id": "hv-1481-fath-shah",
+  "layer": "lila",
+  "date": {
+   "year": 1481,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Фатх-шах: тревога в Навадвипе перед явлением",
+   "en": "Fath Shah: alarm in Navadvipa before the Advent"
+  },
+  "text": {
+   "ru": "Дядя юного Сикандара, Джалал-ад-дин Фатх-шах, через два месяца смещает племянника и правит около семи лет. Он пытается обуздать зазнавшихся евнухов и абиссинцев, урезая их власть. По рассказу Джаянанды, при нём яваны из соседней деревни Пиралья донесли владыке Гауды, что из Навадвипы выйдет брахман-царь; на брахманов обрушились гонения, и Сарвабхаума с роднёй ушёл в Ориссу, пока сон не устрашил царя и он не велел снова заселить город. Вриндаван Дас тоже помнит страх: громкий киртан мог навлечь гнев мусульманского правителя.",
+   "en": "Jalal-ud-din Fath Shah, uncle of the boy-king Sikandar, sets his nephew aside after two months and rules for about seven years. He tries to curb the overbearing eunuchs and Abyssinians by cutting down their power. In Jayananda's account, under him the yavanas of nearby Piralya told the lord of Gauda that a brahmana-king would rise from Navadvipa; the brahmanas were persecuted and Sarvabhauma left with his family for Orissa, until a dream frightened the king and he ordered the town resettled. Vrindavana Dasa too remembers the fear: loud kirtan might bring down the Muslim ruler's anger."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "@fath-shah",
+   "@sarvabhauma"
+  ],
+  "places": [
+   "#gauda",
+   "#navadvipa"
+  ],
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 102–103",
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 236–238 (через socform-facts)"
+  ],
+  "hagiography": [
+   "Джаянанда, «Чайтанья-мангала», Надия-кханда, разд. 4, 17–51 (фрагм. 4)",
+   "ЧБ Ади 2.113–115"
+  ],
+  "lila_events": [
+   "ev-gauda-king-persecutes-navadvipa"
+  ],
+  "items": [],
+  "period": "P01",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Джаянанда не называет имени султана; отождествление с Фатх-шахом — догадка историков (Бхадури). Годы Фатх-шаха — 1481–1487 (по Стюарту — 7,5 лет, гибель в 892 г. х.).",
+   "en": "Jayananda does not name the sultan; identifying him with Fath Shah is the historians' surmise (Bhaduri). Fath Shah reigned 1481–1487 (Stewart: 7½ years, killed AH 892)."
+  },
+  "lila_links": [
+   "ev-gauda-king-persecutes-navadvipa"
+  ]
+ },
+ {
+  "id": "hv-1486-drought-advent",
+  "layer": "lila",
+  "date": {
+   "year": 1486,
+   "month": 2,
+   "precision": "exact"
+  },
+  "title": {
+   "ru": "Засуха и дождь в год явления Господа",
+   "en": "Drought and rain in the year of the Lord's Advent"
+  },
+  "text": {
+   "ru": "В фалгуна-пурниму 1486 г. (Шака 1407), в ночь лунного затмения, в Навадвипе в доме Джаганнатхи Мишры является Шри Гауранга. В округе тогда стояла засуха и люди голодали; соседи вспоминали, что с рождением мальчика пошли долгожданные дожди. Оттого, говорили они, Его и нарекли Вишвамбхарой — «питающим мир». Для Бенгалии, жившей от муссона до муссона, запоздавший дождь означал голод, а вовремя пришедший — жизнь.",
+   "en": "On the Phalguna full moon of 1486 (Shaka 1407), on a night of lunar eclipse, Sri Gauranga appears in Navadvipa in the house of Jagannatha Mishra. The countryside was then in drought and people were hungry; neighbours recalled that with the boy's birth the long-awaited rains came. That, they said, is why He was named Vishvambhara — 'the sustainer of the world'. For Bengal, living from monsoon to monsoon, late rain meant famine and timely rain meant life."
+  },
+  "kind": "natural",
+  "region": "bengal",
+  "persons": [
+   "@mahaprabhu",
+   "@jagannatha-mishra",
+   "@shachi"
+  ],
+  "places": [
+   "#navadvipa",
+   "#house-jagannatha-mishra"
+  ],
+  "sources": [
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 153 (засухи и голод в бенгальских текстах султанского времени; через socform-facts)"
+  ],
+  "hagiography": [
+   "ЧБ Ади 4.47",
+   "ЧЧ Ади 3.33",
+   "ЧЧ Ади 13.89–98"
+  ],
+  "lila_events": [
+   "ev-gaura-appearance"
+  ],
+  "items": [
+   "mc-rain-at-birth"
+  ],
+  "period": "P01",
+  "evidence": "hagiography",
+  "lila_links": [
+   "ev-gaura-appearance"
+  ]
+ },
+ {
+  "id": "hv-1486-lunar-eclipse-advent",
+  "layer": "lila",
+  "date": {
+   "year": 1486,
+   "month": 2,
+   "day": 18,
+   "precision": "exact"
+  },
+  "title": {
+   "ru": "Полное лунное затмение в ночь явления Господа",
+   "en": "The total lunar eclipse on the night of the Lord's Advent"
+  },
+  "text": {
+   "ru": "Вечером в пхалгуна-пурниму Шака 1407 — в субботу 18 февраля 1486 г. по юлианскому календарю — над Навадвипой взошла полная луна, а через три часа на неё легла тень: с 20:57 до 00:26 по местному солнечному времени шло затмение, с 22:13 до 23:11 — полное, при луне высоко в небе. По обычаю при затмении люди спешили к Ганге омыться, раздавали дары и громко пели имена Хари; жития говорят, что так, по воле провидения, Господь ещё до Своего явления заставил весь мир воспевать Святое Имя. В Шантипуре Адвайта и Харидас, видя затмение, смеялись от радости и омылись в Ганге. Расчёт подтверждает сказанное в житиях: в ту пурниму действительно было полное лунное затмение, видимое целиком, и луна стояла в созвездии Льва.",
+   "en": "On the evening of the Phalguna full moon of Shaka 1407 — Saturday, 18 February 1486 by the Julian calendar — the full moon rose over Navadvipa, and three hours later the shadow fell on it: the eclipse lasted from 20:57 to 00:26 local solar time, total from 22:13 to 23:11, with the moon high in the sky. As was the custom during an eclipse, people hurried to bathe in the Ganga, gave gifts and loudly sang the names of Hari; the hagiographies say that thus, by providence, the Lord made the whole world chant the Holy Name even before His appearance. In Shantipura Advaita and Haridasa, seeing the eclipse, laughed with joy and bathed in the Ganga. Calculation confirms the hagiographies: on that full moon there was indeed a total lunar eclipse, visible from beginning to end, with the moon in Leo."
+  },
+  "kind": "natural",
+  "region": [
+   "bengal",
+   "orissa"
+  ],
+  "persons": [
+   "@mahaprabhu",
+   "@shachi",
+   "@jagannatha-mishra",
+   "@advaita",
+   "@haridasa-thakura"
+  ],
+  "places": [
+   "#navadvipa",
+   "#house-jagannatha-mishra",
+   "#shantipura",
+   "#ganga"
+  ],
+  "sources": [
+   "NASA Five Millennium Canon of Lunar Eclipses (Espenak, Meeus 2009), каталог LE1401-1500, № 08401 (1486 Feb 18, TD 16:51:51, ΔT 210 с, полное, теневая фаза 1,147)",
+   "Расчёт местных обстоятельств и календаря: material-culture/history/eclipses.md, tools/eclipses.py (ephem)"
+  ],
+  "hagiography": [
+   "ЧЧ Ади 13.20",
+   "ЧЧ Ади 13.89–103",
+   "ЧБ Ади 1.95",
+   "ЧБ Ади 2.197–233",
+   "ЧБ Ади 3.2–5",
+   "Мурари 1, сарга 5, 20",
+   "Карнапура, «Махакавья», сарга 2, 39–40",
+   "Лочан, Ади-кханда, ч. 1, ст. 49"
+  ],
+  "lila_events": [
+   "ev-gaura-appearance"
+  ],
+  "items": [],
+  "period": "P01",
+  "evidence": "computed",
+  "disputed": {
+   "ru": "Час явления: ЧЧ Ади 13.89–90 — вечер (сандхья), восходящий Лев (по расчёту ≈16:20–18:30); Мурари — полночь; теневая фаза по расчёту — 20:57–00:26. У поэтов «Раху поглотил восходящую луну» — по расчёту Луна к началу тени поднялась на ~40°. Расчёт показывает небо той ночи и не решает вопроса о часе.",
+   "en": "The hour of the Advent: CC Adi 13.89–90 — evening (sandhya) with Leo rising (computed ≈16:20–18:30); Murari — midnight; the computed umbral phase — 20:57–00:26. Poets say 'Rahu swallowed the rising moon' — by calculation the Moon was ~40° high when the umbra began. The calculation shows the sky of that night and does not settle the hour."
+  },
+  "lila_links": [
+   "ev-gaura-appearance"
+  ]
+ },
+ {
+  "id": "hv-1500-hindu-officials-court",
+  "layer": "lila",
+  "date": {
+   "year": 1500,
+   "precision": "range",
+   "to": 1514
+  },
+  "title": {
+   "ru": "Индусы при дворе Хусейн-шаха: Рупа, Санатана и другие",
+   "en": "Hindus at Husain Shah's court: Rupa, Sanatana and others"
+  },
+  "text": {
+   "ru": "Султан опирается на местных людей. Визирь — каястх Гопинатх Басу по прозвищу Пурандар-хан; начальник телохранителей — Кешава Чхатри; глава монетного двора — Ануп; личный лекарь — Мукунда Дас из Шрикханды. Братья-брахманы, будущие Рупа и Санатана, служат под персидскими титулами — Дабир-и-хас (личный секретарь) и Сакар-маллик — и живут в Рамакели у столицы, где ещё видны их пруды «Рупа-сагар» и «Санатана-сагар». Однажды лекарь Мукунда, беседуя с султаном на высоком помосте, увидел над царём опахало из павлиньих перьев и, вспомнив Кришну, упал без чувств; султан сам привёл его в себя и понял, что перед ним святая душа. Титул «хан» султаны жаловали и индусской знати вне двора: Гунараджа-хан (Малладхар Басу) в Кулинаграме, Буддхиманта-хан в Навадвипе, оплативший свадьбу Господа с Вишнуприей.",
+   "en": "The sultan leans on local men. The vizier is the Kayastha Gopinath Basu, called Purandar Khan; the captain of the bodyguard is Keshava Chhatri; the master of the mint is Anup; the personal physician is Mukunda Dasa of Shrikhanda. Two brahmana brothers, the future Rupa and Sanatana, serve under Persian titles — Dabir-i-khas (private secretary) and Sakar Mallik — and live at Ramakeli near the capital, where their ponds Rupa-sagar and Sanatana-sagar can still be seen. Once the physician Mukunda, talking with the sultan on a high dais, saw a peacock-feather fan held over the king, remembered Krishna and fell senseless; the sultan himself brought him round and understood that this was a saintly soul. The sultans gave the title 'khan' to Hindu notables outside the court too: Gunaraja Khan (Maladhar Basu) at Kulinagrama, and Buddhimanta Khan at Navadvipa, who paid for the Lord's wedding to Vishnupriya."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "@gauda-sultan",
+   "@rupa-gosvami",
+   "@sanatana-gosvami",
+   "@keshava-vasu",
+   "@mukunda-dasa",
+   "@gopinath-basu",
+   "hp-anup-mint",
+   "hp-gaur-mallik",
+   "@gunaraja-khan",
+   "@buddhimanta-khan"
+  ],
+  "places": [
+   "#gauda",
+   "#ramakeli"
+  ],
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 151–152 (через scholarship-facts № 96)",
+   "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 34",
+   "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 3–4 (через scholarship-facts № 115, 121)",
+   "Bhaduri, Social Formation in Medieval Bengal (2001) (титулы «хан» у индусской знати; через socform-facts)",
+   "ЧБ Ади 15 (свадьба; Буддхиманта-хан)"
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 1.175–181",
+   "ЧЧ Мадхья 15.121–127",
+   "ЧЧ Мадхья 19.18–30"
+  ],
+  "lila_events": [
+   "ev-ramakeli-rupa-sanatana"
+  ],
+  "items": [
+   "mc-ramakeli",
+   "mc-sultan-gauda",
+   "mc-mint-treasury"
+  ],
+  "period": "P05",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Кто из братьев был Дабир-и-хасом, а кто Сакар-малликом, источники называют по-разному: ЧЧ — Рупа Дабир Кхас, Санатана Сакар Маллик; Абид Али — наоборот.",
+   "en": "Sources differ on which brother was Dabir-i-khas and which Sakar Mallik: the CC makes Rupa Dabir Khas and Sanatana Sakar Mallik; Abid Ali the reverse."
+  },
+  "lila_links": [
+   "ev-ramakeli-rupa-sanatana"
+  ]
+ },
+ {
+  "id": "hv-1500-haridasa-mulukpati",
+  "layer": "lila",
+  "date": {
+   "year": 1500,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Харидаса бьют на двадцати двух базарах",
+   "en": "Haridasa beaten in twenty-two marketplaces"
+  },
+  "text": {
+   "ru": "Местной властью над деревнями Бенгалии были не султан, а кази и наместники-мулукпати. Когда Харидас, рождённый мусульманином, стал петь имена Кришны, кази донёс наместнику, и того привели к правителю в Пхулии. Харидас спокойно ответил, что Бог един, а люди зовут Его по-разному, — и отказался оставить Имя. Тогда его приказали гнать и бить на двадцати двух базарах, пока не умрёт; но Харидас лишь молился о милости к своим мучителям, и правитель в конце концов отпустил его, признав святым.",
+   "en": "Local power over Bengal's villages lay not with the sultan but with the qazis and the governors (mulukpati). When Haridasa, born a Muslim, took to chanting Krishna's names, the qazi reported it, and he was brought before the governor at Phulia. Haridasa calmly answered that God is one though people call Him by different names — and refused to give up the Name. He was ordered to be driven and beaten through twenty-two marketplaces until he died; but Haridasa only prayed for mercy on his tormentors, and the governor finally let him go, acknowledging him a saint."
+  },
+  "kind": "religious",
+  "region": "bengal",
+  "persons": [
+   "@haridasa-thakura"
+  ],
+  "places": [
+   "#phulia"
+  ],
+  "sources": [
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 237–238 (кази и мулукпати решают споры на местах; через socform-facts)",
+   "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 4 (кази и порядок; через scholarship-facts № 119)"
+  ],
+  "hagiography": [
+   "ЧБ Ади 16.36–171",
+   "ЧЧ Ади 10"
+  ],
+  "lila_events": [
+   "ev-haridasa-muslim-governor"
+  ],
+  "items": [
+   "mc-kazi"
+  ],
+  "period": "P05",
+  "evidence": "hagiography",
+  "disputed": {
+   "ru": "Жития не дают даты; эпизод случился до встречи Харидаса с Господом в Навадвипе, вероятно в 1490-х — нач. 1500-х.",
+   "en": "The hagiographies give no date; the episode precedes Haridasa's meeting with the Lord in Navadvipa, probably in the 1490s or early 1500s."
+  },
+  "lila_links": [
+   "ev-haridasa-muslim-governor"
+  ]
+ },
+ {
+  "id": "hv-1505-ramananda-governor",
+  "layer": "lila",
+  "date": {
+   "year": 1505,
+   "precision": "range",
+   "to": 1512
+  },
+  "title": {
+   "ru": "Рамананда Рай — наместник Пратапарудры на Годавари",
+   "en": "Ramananda Raya, Prataparudra's governor on the Godavari"
+  },
+  "text": {
+   "ru": "Южную окраину державы гаджапати, по Годавари, держат наместники из семьи сановника Бхавананды Рая. Его сын Рамананда правит в Видьянагаре (Раджамахендри) — с войском, свитой, слонами и придворными поэтами. Здесь, на берегу Годавари, в 1510 г. Махапрабху встретит его и проведёт с ним знаменитые беседы о высшей цели жизни. Через несколько лет война с Виджаянагарой отодвинет границу Ориссы к самой Годавари, и Рамананда, по воле Господа, оставит службу и переселится в Пури.",
+   "en": "The southern march of the Gajapati realm along the Godavari is held by governors from the family of the official Bhavananda Raya. His son Ramananda rules at Vidyanagara (Rajahmundry) — with troops, retinue, elephants and court poets. Here on the bank of the Godavari in 1510 Mahaprabhu will meet him and hold with him the famous talks on life's highest goal. A few years later the war with Vijayanagara will push Orissa's frontier back to the Godavari itself, and Ramananda, by the Lord's wish, will leave office and settle in Puri."
+  },
+  "kind": "political",
+  "region": [
+   "orissa",
+   "south-india"
+  ],
+  "persons": [
+   "@ramananda-raya",
+   "@bhavananda-raya",
+   "@prataparudra",
+   "@mahaprabhu"
+  ],
+  "places": [
+   "#vidyanagara",
+   "#rajamahendri",
+   "#godavari"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 322 (пределы державы до Гунтура)"
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 8.14–30",
+   "«Вайшнава-лиламрита» 3.132–151"
+  ],
+  "lila_events": [
+   "ev-ramananda-governor-rajamahendri"
+  ],
+  "items": [
+   "mc-gajapati-court"
+  ],
+  "period": "P05",
+  "evidence": "hagiography",
+  "disputed": {
+   "ru": "Где именно была Видьянагара Рамананды — Раджамахендри или Коввур на Годавари — спорно; по «Вайшнава-лиламрите», он был наместником с 9-го анка Пратапарудры.",
+   "en": "Where Ramananda's Vidyanagara lay — Rajahmundry or Kovvur on the Godavari — is disputed; by the Vaishnava-lilamrita he was governor from Prataparudra's 9th anka."
+  },
+  "lila_links": [
+   "ev-ramananda-governor-rajamahendri"
+  ]
+ },
+ {
+  "id": "hv-1509-ismail-gazi-raid",
+  "layer": "lila",
+  "date": {
+   "year": 1509,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Набег Исмаила Гази на Пури; Божества укрыты у Чилики",
+   "en": "Ismail Gazi's raid on Puri; the Deities hidden by Chilika"
+  },
+  "text": {
+   "ru": "Пока Пратапарудра воюет на юге, полководец Хусейн-шаха Исмаил Гази («Сурастхана» орийской хроники) врывается в Ориссу, доходит до Катака и Пури, грабит город и разрушает храмы. Служители Джаганнатхи заранее, тайной южной дверью, уносят Божества и на лодках через озеро Чилика укрывают их в горной крепости. Царь спешит назад «за несколько дней путём многих месяцев» и гонит врага до самой Ганги. Вриндаван Дас запомнит Хусейн-шаха как того, кто «разрушил божества и храмы по всей Ориссе», — а через год в этот же Пури придёт Махапрабху.",
+   "en": "While Prataparudra fights in the south, Husain Shah's general Ismail Gazi (the 'Surasthana' of the Oriya chronicle) bursts into Orissa, reaches Cuttack and Puri, plunders the town and destroys temples. Jagannatha's servants have already carried the Deities out by a secret southern door and, crossing Lake Chilika by boat, hidden Them in a hill fort. The king hurries back, 'in a few days, a journey of many months', and drives the enemy as far as the Ganga. Vrindavana Dasa remembers Husain Shah as the one who 'destroyed deities and temples all over Orissa' — and a year later Mahaprabhu will come to this same Puri."
+  },
+  "kind": "war",
+  "region": "orissa",
+  "persons": [
+   "@ismail-gazi",
+   "@gauda-sultan",
+   "@prataparudra",
+   "@jagannatha-deity"
+  ],
+  "places": [
+   "#puri",
+   "#cuttack",
+   "#chilika"
+  ],
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 147–148",
+   "Banerji, History of Orissa I (1930), p. 327–328",
+   "Stirling, As. Res. XV (1825), p. 122–123 (через primary-facts № 139)",
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 16–17 n."
+  ],
+  "hagiography": [
+   "ЧБ Антья 4.67",
+   "«Махабхава-пракаша» 3.11–40",
+   "«Вайшнава-лиламрита» 4.1–27"
+  ],
+  "lila_events": [
+   "ev-ismail-gazi-raid-deities-hidden"
+  ],
+  "items": [
+   "mc-gauda-orissa-war",
+   "mc-sultan-gauda"
+  ],
+  "period": "P07",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Год 1509 — по «Мадала-панджи» (поздняя храмовая хроника) и расчёту историков; примечание к Riyaz говорит о разграблении Катака. Орийские жития называют врага по-разному («Гази Исмаил», «Сурастхана» — искажённое «султан»).",
+   "en": "The year 1509 rests on the Madala Panji (a late temple chronicle) and historians' reckoning; the Riyaz translator's note speaks of the sack of Cuttack. Oriya hagiographies name the enemy variously ('Gazi Ismail', 'Surasthana' — a corruption of 'sultan')."
+  },
+  "lila_links": [
+   "ev-ismail-gazi-raid-deities-hidden"
+  ]
+ },
+ {
+  "id": "hv-1509-chand-kazi-kirtan",
+  "layer": "lila",
+  "date": {
+   "year": 1509,
+   "precision": "range",
+   "to": 1510
+  },
+  "title": {
+   "ru": "Кази Навадвипы запрещает киртан; шествие к его дому",
+   "en": "The qazi of Navadvipa bans kirtan; the procession to his house"
+  },
+  "text": {
+   "ru": "Навадвипа входила в саркар Сатгаон, и правил ею кази — судья и наместник султана. Когда по городу зазвучали мриданги, мусульмане пожаловались, и Чханд Кази разбил мридангу в доме, где пели, пригрозив отнять касту и имущество. Махапрабху ответил открыто: к вечеру весь город зажёг светильники и факелы, и киртан тремя толпами двинулся к дому кази. Испуганный кази вышел, назвал Нимая «племянником» — по деревенскому обычаю он звал Ниламбару Чакраварти «дядей», — после долгой беседы о писаниях признал Господа и обещал, что никто в его роду не помешает киртану.",
+   "en": "Navadvipa lay in the sarkar of Satgaon and was governed by a qazi — the sultan's judge and deputy. When mridangas sounded through the town, Muslims complained, and Chand Kazi broke a mridanga in a house where people were singing, threatening loss of caste and property. Mahaprabhu answered openly: by evening the whole town lit lamps and torches, and the kirtan moved in three great groups to the qazi's house. The frightened qazi came out, called Nimai 'nephew' — by village custom he had called Nilambara Chakravarti 'uncle' — and after a long talk about scripture acknowledged the Lord and promised that no one of his line would hinder kirtan."
+  },
+  "kind": "religious",
+  "region": "bengal",
+  "persons": [
+   "@mahaprabhu",
+   "@chand-kazi"
+  ],
+  "places": [
+   "#navadvipa"
+  ],
+  "sources": [
+   "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 4 (через scholarship-facts № 119)",
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 229, 237–238"
+  ],
+  "hagiography": [
+   "ЧЧ Ади 17.121–226",
+   "ЧБ Мадхья 23.101–420"
+  ],
+  "lila_events": [
+   "ev-nagara-kirtana-kazi"
+  ],
+  "items": [
+   "mc-kazi",
+   "mc-kazi-nagar-kirtan"
+  ],
+  "period": "P07",
+  "evidence": "hagiography",
+  "lila_links": [
+   "ev-nagara-kirtana-kazi"
+  ]
+ },
+ {
+  "id": "hv-1510-mandaran-siege",
+  "layer": "lila",
+  "date": {
+   "year": 1510,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Осада Мандарана и измена Говинды Видьядхары",
+   "en": "The siege of Mandaran and Govinda Vidyadhara's treachery"
+  },
+  "text": {
+   "ru": "Догнав бенгальцев у пограничной крепости Мандаран на реке у Хугли, Пратапарудра осаждает её. Но военачальник Говинда Видьядхара, по хронике, тайно держит сторону врага, и царь вынужден снять осаду, не добившись победы. Тем не менее в медных грамотах 1510–11 г. гаджапати называет себя «победителем царя Гауды». Орийское житие связывает эту осаду с переменой в сердце царя: во сне Кришна говорит ему, и с того дня Пратапарудра принимает вайшнавское посвящение и опирается на святое имя.",
+   "en": "Catching up with the Bengalis at the frontier fort of Mandaran on a river near the Hugli, Prataparudra besieges it. But his commander Govinda Vidyadhara, the chronicle says, secretly favours the enemy, and the king has to raise the siege without victory. Even so, in copper grants of 1510–11 the Gajapati calls himself 'conqueror of the king of Gauda'. An Oriya hagiography links this siege with a change in the king's heart: Krishna speaks to him in a dream, and from that day Prataparudra takes Vaishnava initiation and relies on the holy name."
+  },
+  "kind": "war",
+  "region": [
+   "bengal",
+   "orissa"
+  ],
+  "persons": [
+   "@prataparudra",
+   "@govinda-vidyadhara",
+   "@ismail-gazi"
+  ],
+  "places": [
+   "#mandaran"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 327–328",
+   "Sarkar (ed.), History of Bengal II (1948), p. 147–148"
+  ],
+  "hagiography": [
+   "«Махабхава-пракаша» 3.41–48"
+  ],
+  "lila_events": [
+   "ev-prataparudra-dream-vaishnava-initiation"
+  ],
+  "items": [
+   "mc-gauda-orissa-war"
+  ],
+  "period": "P10",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Мандаран (Гарх-Мандаран, ныне округ Хугли) в житии назван «Мадара». Измена Видьядхары известна лишь из поздней «Мадала-панджи».",
+   "en": "Mandaran (Garh Mandaran, now Hugli district) appears in the hagiography as 'Madara'. Vidyadhara's treachery is known only from the late Madala Panji."
+  },
+  "lila_links": [
+   "ev-prataparudra-dream-vaishnava-initiation"
+  ]
+ },
+ {
+  "id": "hv-1510-chhatrabhoga-border",
+  "layer": "lila",
+  "date": {
+   "year": 1510,
+   "month": 2,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Закрытая граница у Чхатрабхоги: Рамачандра Кхан переправляет Господа",
+   "en": "The closed frontier at Chhatrabhoga: Ramachandra Khan ferries the Lord"
+  },
+  "text": {
+   "ru": "Южная граница Бенгалии с Ориссой проходила у Чхатрабхоги на Ганге, близ нынешнего Даймонд-Харбора; её держал от султана правитель Рамачандра Кхан. Из-за войны путников не пропускали, на реке хозяйничали лихие люди. Когда после санньясы Махапрабху шёл в Пури и остановился у Амбулинга-гхата, Рамачандра Кхан, увидев Его в слезах любви, сказал, что рискует головой, но ночью тайно переправил Его с преданными на лодке в Ориссу.",
+   "en": "Bengal's southern frontier with Orissa lay at Chhatrabhoga on the Ganga, near present Diamond Harbour; it was held for the sultan by the governor Ramachandra Khan. Because of the war no travellers were let through, and lawless men ruled the river. When after sannyasa Mahaprabhu went toward Puri and stopped at Ambulinga-ghat, Ramachandra Khan, seeing Him weeping with love, said he was risking his head — and by night secretly ferried Him and His devotees across by boat into Orissa."
+  },
+  "kind": "war",
+  "region": [
+   "bengal",
+   "orissa"
+  ],
+  "persons": [
+   "@mahaprabhu",
+   "@ramachandra-khan-chhatrabhoga"
+  ],
+  "places": [
+   "#chhatrabhoga"
+  ],
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 148 n., 151 n. (через scholarship-facts № 94)"
+  ],
+  "hagiography": [
+   "ЧБ Антья 2.82–149",
+   "ЧБ Антья 2.11–13"
+  ],
+  "lila_events": [
+   "ev-chhatrabhoga-ramachandra-khan"
+  ],
+  "items": [
+   "mc-gauda-orissa-war",
+   "mc-road-to-puri"
+  ],
+  "period": "P09",
+  "evidence": "hagiography",
+  "lila_links": [
+   "ev-chhatrabhoga-ramachandra-khan"
+  ]
+ },
+ {
+  "id": "hv-1513-ramakeli-sultan-order",
+  "layer": "lila",
+  "date": {
+   "year": 1513,
+   "month": 11,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Махапрабху в Рамакели; султан велит не чинить Ему препятствий",
+   "en": "Mahaprabhu at Ramakeli; the sultan orders that He be left unhindered"
+  },
+  "text": {
+   "ru": "Направляясь к Вриндавану, Махапрабху приходит к столице и несколько дней живёт в Рамакели; на киртан сбегается вся округа, и даже мусульмане кланяются издали. Котвал доносит султану, описывая Господа так, будто сам стал Его поклонником. Хусейн-шах рассуждает: за кем без жалованья идут тысячи — тот не простой человек, — и велит, чтобы ни кази, ни стражник не мешали Ему идти куда угодно. Ночью к Господу тайно приходят министры Дабир Кхас и Сакар Маллик — будущие Рупа и Санатана. В память об этом в Рамакели и поныне каждый июнь бывает большая ярмарка.",
+   "en": "On His way toward Vrindavana Mahaprabhu comes to the capital and stays some days at Ramakeli; the whole countryside runs to the kirtan, and even Muslims bow from afar. The kotwal reports to the sultan, describing the Lord as if he had become His devotee. Husain Shah reasons that one whom thousands follow without wages is no ordinary man, and orders that neither qazi nor watchman hinder Him wherever He goes. By night the ministers Dabir Khas and Sakar Mallik — the future Rupa and Sanatana — come to the Lord in secret. In memory of this a great fair is held at Ramakeli every June to this day."
+  },
+  "kind": "religious",
+  "region": "bengal",
+  "persons": [
+   "@mahaprabhu",
+   "@gauda-sultan",
+   "@rupa-gosvami",
+   "@sanatana-gosvami",
+   "@keshava-vasu"
+  ],
+  "places": [
+   "#ramakeli",
+   "#gauda"
+  ],
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 152 (через scholarship-facts № 98)",
+   "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 34–35",
+   "Majumdar, Śrīcaitanyacaritera upādāna (1959), гл. 1 (через scholarship-facts № 109)"
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 1.166–218",
+   "ЧЧ Мадхья 16.85",
+   "ЧБ Антья 4.5–78"
+  ],
+  "lila_events": [
+   "ev-ramakeli-rupa-sanatana",
+   "ev-gauda-sultan-sees-crowds",
+   "ev-lord-calls-narottama-ramakeli"
+  ],
+  "items": [
+   "mc-ramakeli",
+   "mc-sultan-gauda"
+  ],
+  "period": "P13",
+  "evidence": "hagiography",
+  "disputed": {
+   "ru": "По расчёту Б. Маджумдара, Господь вышел из Пури на Виджая-дашами 1435 г. шаки (осень 1513) и был в Рамакели в конце 1513 г.; другие относят приход к 1514 г.; ежегодная ярмарка в джйештху (июнь) — по местному преданию (Абид Али). Чураманидас (кон. XVI в.) пишет, будто султан сам приходил к Господу, — другие жития этого не подтверждают.",
+   "en": "By B. Majumdar's reckoning the Lord left Puri on Vijaya-dashami of Shaka 1435 (autumn 1513) and was at Ramakeli late in 1513; others place the visit in 1514; the annual June (Jyaishtha) fair follows local tradition (Abid Ali). Chudamanidasa (late 16th c.) says the sultan came to the Lord in person — other hagiographies do not confirm this."
+  },
+  "lila_links": [
+   "ev-ramakeli-rupa-sanatana",
+   "ev-gauda-sultan-sees-crowds",
+   "ev-lord-calls-narottama-ramakeli"
+  ]
+ },
+ {
+  "id": "hv-1513-pichhalda-truce",
+  "layer": "lila",
+  "date": {
+   "year": 1513,
+   "month": 10,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Перемирие на границе: мусульманский правитель везёт Господа через реку",
+   "en": "Truce on the frontier: the Muslim governor ferries the Lord across the river"
+  },
+  "text": {
+   "ru": "Когда Махапрабху шёл из Пури в Бенгалию, путь преграждала пограничная река; дальше начинались владения султана, где правил мусульманин, известный как пьяница и злодей. Его шпион, переодевшись, пробрался на орийскую заставу, увидел Господа и вернулся с рассказом, перевернувшим сердце господина. Правитель сам пришёл без оружия, с семью слугами, в одежде индуса, заключил перемирие с наместником Пратапарудры, склонился к стопам Господа и на десяти судах с охраной перевёз Его через опасные воды до Пичхалды. Ненадолго война отступила перед киртаном.",
+   "en": "When Mahaprabhu went from Puri toward Bengal, a frontier river barred the way; beyond it began the sultan's lands, governed by a Muslim known as a drunkard and a villain. His spy, in disguise, slipped into the Oriya post, saw the Lord and came back with an account that turned his master's heart. The governor came himself, unarmed, with seven servants, dressed as a Hindu, made a truce with Prataparudra's officer, bowed at the Lord's feet and on ten guarded boats carried Him across the dangerous waters to Pichhalda. For a while the war gave way to kirtan."
+  },
+  "kind": "war",
+  "region": [
+   "bengal",
+   "orissa"
+  ],
+  "persons": [
+   "@mahaprabhu",
+   "@yavana-governor-pichhalda",
+   "@oriya-border-governor",
+   "@prataparudra"
+  ],
+  "places": [
+   "#pichhalda"
+  ],
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 148 n., 151 n."
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 16.156–200"
+  ],
+  "lila_events": [
+   "ev-yavana-governor-boat"
+  ],
+  "items": [
+   "mc-gauda-orissa-war"
+  ],
+  "period": "P13",
+  "evidence": "hagiography",
+  "lila_links": [
+   "ev-yavana-governor-boat"
+  ]
+ },
+ {
+  "id": "hv-1514-sanatana-imprisoned",
+  "layer": "lila",
+  "date": {
+   "year": 1514,
+   "precision": "range",
+   "to": 1515
+  },
+  "title": {
+   "ru": "Султан у постели Санатаны; поход на Ориссу и темница",
+   "en": "The sultan at Sanatana's bedside; the campaign to Orissa and the prison"
+  },
+  "text": {
+   "ru": "Санатана перестал являться ко двору, сказавшись больным, а сам с брахманами изучал «Бхагавату». Однажды Хусейн-шах сам приехал к нему с одним спутником и, застав здорового министра среди пандитов, потребовал вернуться к делам — тем более что султан собирался в поход на Ориссу. Санатана отказался: «Ты идёшь причинять боль Джаганнатхе — я с тобой не пойду». Султан заключил его в темницу и ушёл на войну. Санатана подкупил тюремщика семью тысячами золотых и бежал к Господу в Каши.",
+   "en": "Sanatana stopped attending court, pleading illness, while he studied the Bhagavata with brahmanas. One day Husain Shah came to him in person with a single companion and, finding his minister well and among pandits, demanded that he return to duty — all the more since the sultan was setting out against Orissa. Sanatana refused: 'You go to cause pain to Jagannatha; I will not go with you.' The sultan threw him into prison and marched to war. Sanatana bribed the jailer with seven thousand gold coins and escaped to the Lord at Kashi."
+  },
+  "kind": "political",
+  "region": [
+   "bengal",
+   "orissa"
+  ],
+  "persons": [
+   "@gauda-sultan",
+   "@sanatana-gosvami",
+   "@rupa-gosvami"
+  ],
+  "places": [
+   "#gauda",
+   "#ramakeli",
+   "#kashi"
+  ],
+  "sources": [
+   "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 34–35",
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 121–122 (через socform-facts)"
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 19.17–31",
+   "ЧЧ Мадхья 20.1–36"
+  ],
+  "lila_events": [
+   "ev-rupa-sanatana-renunciation",
+   "ev-sanatana-escape-kashi"
+  ],
+  "items": [
+   "mc-sultan-gauda",
+   "mc-gauda-orissa-war"
+  ],
+  "period": "P13",
+  "evidence": "hagiography",
+  "disputed": {
+   "ru": "Сумма подкупа: ЧЧ — семь тысяч золотых; по местному преданию у Абид Али тюремщиком был шейх Хаббу из Фатхпура; «Чуринджиттак-калика» — лакх рупий.",
+   "en": "The bribe: the CC says seven thousand gold coins; local tradition in Abid Ali names the jailer as Shaikh Habbu of Fatehpur; the Churinjittak-kalika speaks of a lakh of rupees."
+  },
+  "lila_links": [
+   "ev-rupa-sanatana-renunciation",
+   "ev-sanatana-escape-kashi"
+  ]
+ },
+ {
+  "id": "hv-1514-hajipur-horse-trade",
+  "layer": "lila",
+  "date": {
+   "year": 1514,
+   "precision": "range",
+   "to": 1515
+  },
+  "title": {
+   "ru": "Кони для султана: Шриканта в Хаджипуре",
+   "en": "Horses for the sultan: Shrikanta at Hajipur"
+  },
+  "text": {
+   "ru": "Конница была главной силой бенгальского войска, а своих хороших коней в стране было мало: их гнали с запада и севера и продавали на ярмарках вроде Хаджипура и Гхорагхата, а казна брала с каждой головы особый сбор — «цену коня». Зять Санатаны, Шриканта, сидел в Хаджипуре с тремя сотнями тысяч золотых султанских денег и закупал коней для Гауды. Сюда, бежав из темницы, вечером пришёл Санатана; Шриканта уговаривал его остаться отдохнуть, но тот лишь принял тёплый плед и переправился через Гангу — на запад, к Господу.",
+   "en": "Cavalry was the main strength of the Bengal army, yet the country had few good horses of its own: they were driven in from the west and north and sold at fairs such as Hajipur and Ghoraghat, and the treasury levied a special due on every head — the 'horse price'. Sanatana's brother-in-law Shrikanta sat at Hajipur with three hundred thousand gold coins of the sultan's money, buying horses for Gauda. Here Sanatana arrived one evening after escaping from prison; Shrikanta begged him to stay and rest, but he only accepted a warm blanket and crossed the Ganga — westward, to the Lord."
+  },
+  "kind": "economic",
+  "region": [
+   "bengal",
+   "north-india"
+  ],
+  "persons": [
+   "@shrikanta-hajipur",
+   "@sanatana-gosvami",
+   "@gauda-sultan"
+  ],
+  "places": [
+   "#hajipur",
+   "#ganga"
+  ],
+  "sources": [
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 135, 166–167 (через socform-facts)"
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 20.37–44"
+  ],
+  "lila_events": [
+   "ev-sanatana-escape-kashi"
+  ],
+  "items": [
+   "mc-elephants-horses",
+   "mc-bhota-kambala"
+  ],
+  "period": "P13",
+  "evidence": "hagiography",
+  "lila_links": [
+   "ev-sanatana-escape-kashi"
+  ]
+ },
+ {
+  "id": "hv-1515-kondavidu-fall",
+  "layer": "lila",
+  "date": {
+   "year": 1515,
+   "month": 6,
+   "day": 23,
+   "precision": "exact"
+  },
+  "title": {
+   "ru": "Падение Кондавиду; царевич Вирабхадра в плену",
+   "en": "Fall of Kondavidu; Prince Virabhadra captured"
+  },
+  "text": {
+   "ru": "После долгой осады Кришнадева Рая берёт Кондавиду — главную крепость Ориссы в долине Кистны. В плен попадает сын Пратапарудры, царевич Вирабхадра, оборонявший крепость. Орийское житие рассказывает о тех днях иначе: паводки и засухи губили урожай, в стране был голод, и пятеро друзей-поэтов (Панчасакха) ходили с киртаном по деревням. Для Пури это было время тревожного ожидания: Махапрабху жил там, а царь то и дело уходил с войском на юг.",
+   "en": "After a long siege Krishnadeva Raya takes Kondavidu, Orissa's chief fortress in the Kistna valley. Prataparudra's son, Prince Virabhadra, who defended it, is captured. An Oriya hagiography tells of those days differently: floods and droughts ruined the harvests, there was famine in the land, and the five poet-friends (Panchasakha) went through the villages with kirtan. For Puri it was a time of anxious waiting: Mahaprabhu lived there, while the king kept marching south with his army."
+  },
+  "kind": "war",
+  "region": [
+   "south-india",
+   "orissa"
+  ],
+  "persons": [
+   "@krishnadeva-raya",
+   "@prataparudra",
+   "@virabhadra-gajapati"
+  ],
+  "places": [
+   "#kondavidu"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 323–327 (через scholarship-facts № 139)"
+  ],
+  "hagiography": [
+   "«Вайшнава-лиламрита» 7.31–92"
+  ],
+  "lila_events": [
+   "ev-kondavidu-fall-virabhadra"
+  ],
+  "items": [],
+  "period": "P13",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "По Банерджи и виджаянагарским надписям — 23 июня 1515 г.; по «Вайшнава-лиламрите» царевич погиб, по историкам — взят в плен.",
+   "en": "By Banerji and the Vijayanagara inscriptions, 23 June 1515; the Vaishnava-lilamrita says the prince died, the historians that he was captured."
+  },
+  "lila_links": [
+   "ev-kondavidu-fall-virabhadra"
+  ]
+ },
+ {
+  "id": "hv-1515-orissa-famine",
+  "layer": "lila",
+  "date": {
+   "year": 1515,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Голод в Ориссе в годы войны",
+   "en": "Famine in Orissa in the war years"
+  },
+  "text": {
+   "ru": "Храмовая хроника Пури помнит, что в начале XVI в. Ориссу снова постиг голод, а орийские жития — что «то паводок, то засуха» губили урожай как раз когда войско воевало на юге. Голод в Ориссе означал наплыв нищих паломников в Пури, где кормил храм: махапрасад раздавали всем. Махапрабху в эти годы жил в Пури и ежедневно видел этот поток людей у Львиных врат.",
+   "en": "Puri's temple chronicle remembers that early in the sixteenth century famine struck Orissa again, and the Oriya hagiographies that 'now flood, now drought' destroyed the harvest just when the army was fighting in the south. Famine in Orissa meant a flood of poor pilgrims into Puri, where the temple fed everyone: mahaprasada was given out to all. Mahaprabhu lived in Puri in those years and every day saw this stream of people at the Lion Gate."
+  },
+  "kind": "natural",
+  "region": "orissa",
+  "persons": [
+   "@prataparudra"
+  ],
+  "places": [
+   "#puri"
+  ],
+  "sources": [
+   "Stirling, As. Res. XV (1825), p. 122–123 (через primary-facts № 140)",
+   "Hunter, Orissa I (1872), p. 147–148 (храмовая кухня; через scholarship-facts № 133)"
+  ],
+  "hagiography": [
+   "«Вайшнава-лиламрита» 7.31–92"
+  ],
+  "lila_events": [
+   "ev-kondavidu-fall-virabhadra"
+  ],
+  "items": [
+   "mc-prasad-bazar"
+  ],
+  "period": "P13",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Точный год голода не известен; хроника говорит лишь «в начале века».",
+   "en": "The exact year of the famine is unknown; the chronicle says only 'at the beginning of the century'."
+  },
+  "lila_links": [
+   "ev-kondavidu-fall-virabhadra"
+  ]
+ },
+ {
+  "id": "hv-1516-gopinatha-pattanayaka-debt",
+  "layer": "lila",
+  "date": {
+   "year": 1516,
+   "precision": "range",
+   "to": 1533
+  },
+  "title": {
+   "ru": "Долг Гопинатхи Паттанаяка орийской казне",
+   "en": "Gopinatha Pattanayaka's debt to the Orissan treasury"
+  },
+  "text": {
+   "ru": "Брат Рамананды Рая, Гопинатха Паттанаяк, собирал подати в округе Маладжатха-дандапата (у Мединипура) и сдавал их в царскую казну. Он задолжал около двух лакхов каханов каури, а предложенных взамен коней казна оценила дёшево; разгневанный наследник, Бада Джана, приговорил его к казни — по обычаю, бросить на мечи. Господь не вмешивался в царские дела, но, узнав о беде, лишь вздохнул; царь же сам простил долг, вернул Гопинатхе должность и прибавил жалованье. История показывает, как жила орийская казна: откупщик собирал подать в каури, а за недоимку мог поплатиться головой.",
+   "en": "Ramananda Raya's brother Gopinatha Pattanayaka collected revenue in the district of Malajatha-dandapata (near Medinipur) and paid it into the royal treasury. He owed about two lakhs of kahans of cowries, and the horses he offered in payment were valued low; the angry heir, Bada Jana, sentenced him to death — to be thrown on swords, as was the custom. The Lord would not interfere in royal affairs, but on hearing of the trouble only sighed; the king himself remitted the debt, restored Gopinatha to his post and raised his salary. The story shows how the Orissan treasury lived: the revenue farmer collected tax in cowries and could pay with his head for arrears."
+  },
+  "kind": "economic",
+  "region": "orissa",
+  "persons": [
+   "@gopinatha-pattanayaka",
+   "@prataparudra",
+   "@purushottama-jana",
+   "@ramananda-raya",
+   "@mahaprabhu"
+  ],
+  "places": [
+   "#puri"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 333 (через scholarship-facts № 142)"
+  ],
+  "hagiography": [
+   "ЧЧ Антья 9.13–54"
+  ],
+  "lila_events": [
+   "ev-gopinatha-pattanayaka-pardoned"
+  ],
+  "items": [
+   "mc-gajapati-court",
+   "mc-mint-treasury"
+  ],
+  "period": "P14",
+  "evidence": "hagiography",
+  "lila_links": [
+   "ev-gopinatha-pattanayaka-pardoned"
+  ]
+ },
+ {
+  "id": "hv-1525-ramachandra-khan-ruined",
+  "layer": "lila",
+  "date": {
+   "year": 1516,
+   "precision": "range",
+   "to": 1533
+  },
+  "title": {
+   "ru": "Разорение Рамачандры Хана за недоимку",
+   "en": "Ramachandra Khan ruined for unpaid revenue"
+  },
+  "text": {
+   "ru": "Заминдар Бенаполя Рамачандра Хан, подославший блудницу к Харидасу и оскорбивший Нитьянанду, не внёс подать в казну султана. Мусульманский сановник явился в его дом, заточил хозяина с семьёй, забрал имущество и осквернил дом, а деревню разорил. Кришнадас Кавирадж видит в этом плод оскорбления вайшнавов; историки — обычную расправу казны с неплательщиком. В тех же главах ЧЧ говорится о брахмане Гопале Чакраварти — главном сборщике податей, отвозившем двенадцать лакхов в Гауду.",
+   "en": "Ramachandra Khan, landholder of Benapol, who had sent a prostitute to tempt Haridasa and insulted Nityananda, failed to pay his revenue to the sultan's treasury. A Muslim official came to his house, imprisoned him and his family, seized his property and defiled the house, and ruined the village. Krishnadasa Kaviraja sees here the fruit of offending Vaishnavas; historians see the treasury's usual reprisal against a defaulter. In the same chapter the CC mentions the brahmana Gopala Chakravarti, chief revenue collector, who took twelve lakhs to Gauda."
+  },
+  "kind": "economic",
+  "region": "bengal",
+  "persons": [
+   "@ramachandra-khan",
+   "@nityananda",
+   "@haridasa-thakura"
+  ],
+  "places": [
+   "#benapola"
+  ],
+  "sources": [
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 136–137 (через socform-facts)"
+  ],
+  "hagiography": [
+   "ЧЧ Антья 3.143–163",
+   "ЧЧ Антья 3.188"
+  ],
+  "lila_events": [
+   "ev-nityananda-ramachandra-khan"
+  ],
+  "items": [
+   "mc-mint-treasury"
+  ],
+  "period": "P14",
+  "evidence": "hagiography",
+  "lila_links": [
+   "ev-nityananda-ramachandra-khan"
+  ]
+ },
+ {
+  "id": "hv-1517-krishnadeva-peace",
+  "layer": "lila",
+  "date": {
+   "year": 1517,
+   "precision": "range",
+   "to": 1519
+  },
+  "title": {
+   "ru": "Кондапалле, столп в Симхачаламе и мир с Виджаянагарой",
+   "en": "Kondapalle, the pillar at Simhachalam and peace with Vijayanagara"
+  },
+  "text": {
+   "ru": "В 1517 г. Кришнадева Рая берёт Кондапалле и доходит до Симхачалама у моря, где ставит столп победы у храма Нарасимхи. Пратапарудра уступает все земли к югу от Годавари и отдаёт свою дочь Джаганмохини (в народе — Тукка) в жёны победителю; война с югом заканчивается браком. Орийские жития с грустью помнят царевну, уехавшую в далёкую Виджаянагару. Северная граница Ориссы теперь проходит там, где когда-то правил Рамананда Рай.",
+   "en": "In 1517 Krishnadeva Raya takes Kondapalle and reaches Simhachalam by the sea, where he raises a pillar of victory at the temple of Narasimha. Prataparudra cedes all lands south of the Godavari and gives his daughter Jaganmohini (popularly Tukka) in marriage to the victor; the war with the south ends in a wedding. Oriya hagiographies remember with sadness the princess who went away to distant Vijayanagara. Orissa's frontier now runs where Ramananda Raya once governed."
+  },
+  "kind": "war",
+  "region": [
+   "south-india",
+   "orissa"
+  ],
+  "persons": [
+   "@krishnadeva-raya",
+   "@prataparudra",
+   "@jagamohini",
+   "@ramananda-raya"
+  ],
+  "places": [
+   "#godavari",
+   "#vijayanagara",
+   "#kondapalle"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 323–327 (через scholarship-facts № 139)"
+  ],
+  "hagiography": [
+   "«Вайшнава-лиламрита» 7.31–92"
+  ],
+  "lila_events": [
+   "ev-kondavidu-fall-virabhadra"
+  ],
+  "items": [],
+  "period": "P14",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Был ли брак с Джаганмохини условием мира или частью легенды — спорно; виджаянагарские источники упоминают царевну, орийские — нет.",
+   "en": "Whether the marriage with Jaganmohini was a peace term or legend is disputed; Vijayanagara sources mention the princess, Oriya ones do not."
+  },
+  "lila_links": [
+   "ev-kondavidu-fall-virabhadra"
+  ]
+ },
+ {
+  "id": "hv-1520-saptagrama-revenue-farm",
+  "layer": "lila",
+  "date": {
+   "year": 1520,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Откуп Саптаграма: двадцать лакхов, двенадцать — в казну",
+   "en": "The Saptagram revenue farm: twenty lakhs collected, twelve to the treasury"
+  },
+  "text": {
+   "ru": "Братья Хиранья и Говардхана Маджумдары держали на откупе Саптаграм: собирали около двадцати лакхов, а в казну султана сдавали двенадцать, оставляя прочее себе. Мусульманский чаудхури, прежде собиравший эту подать, обиделся, что его обделили, донёс в Гауду, и, пока братья скрывались, схватил и запер юного Рагхунатху Даса. Рагхунатха кротко уговорил его, напомнив, что тот — словно брат его отцу и дяде, и дело кончилось миром. Так выглядело хозяйство Бенгалии изнутри: откупщики, их соперники, казна в далёкой Гауде.",
+   "en": "The brothers Hiranya and Govardhana Majumdar held Saptagram in revenue farm: they collected about twenty lakhs and paid twelve into the sultan's treasury, keeping the rest. The Muslim chaudhuri who had formerly collected this revenue, aggrieved at being left out, complained to Gauda and, while the brothers hid, seized and locked up young Raghunatha Dasa. Raghunatha gently won him over, reminding him that he was like a brother to his father and uncle, and the matter ended in peace. So Bengal's economy looked from inside: revenue farmers, their rivals, and the treasury far off in Gauda."
+  },
+  "kind": "economic",
+  "region": "bengal",
+  "persons": [
+   "@hiranya-majumdar",
+   "@govardhana-majumdar",
+   "@raghunatha-dasa"
+  ],
+  "places": [
+   "#saptagrama"
+  ],
+  "sources": [
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 136–137 (через socform-facts)"
+  ],
+  "hagiography": [
+   "ЧЧ Антья 6.16–41"
+  ],
+  "lila_events": [
+   "ev-raghunatha-dasa-saptagrama-arrest"
+  ],
+  "items": [
+   "mc-mint-treasury",
+   "mc-ports-chittagong-satgaon"
+  ],
+  "period": "P14",
+  "evidence": "hagiography",
+  "disputed": {
+   "ru": "Год не указан; событие — до бегства Рагхунатхи в Пури (обычно относят к 1517–1520 гг.).",
+   "en": "The year is not given; it precedes Raghunatha's flight to Puri (usually placed in 1517–1520)."
+  },
+  "lila_links": [
+   "ev-raghunatha-dasa-saptagrama-arrest"
+  ]
+ },
+ {
+  "id": "hv-1532-vidagdha-madhava",
+  "layer": "lila",
+  "date": {
+   "year": 1532,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Рупа Госвами завершает «Видагдха-мадхаву» в Гокуле",
+   "en": "Rupa Gosvami completes the Vidagdha-madhava at Gokula"
+  },
+  "text": {
+   "ru": "В заключительных стихах драмы о Враджа-лиле Кришны Рупа Госвами называет место и время её окончания: Шри Гокула, по истечении 1589 г. эры Викрамы (1454 г. Шака, 1532/33 г.). Драму, задуманную ещё по пути и прочитанную Махапрабху, Раманандой Раей и Сварупой Дамодарой в Пури, Рупа завершил во Врадже — ещё при явленных играх Господа в Нилачале, незадолго до Его сокрытия.",
+   "en": "In the closing verses of the drama on Krishna's Vraja-lila Rupa Gosvami names the place and time of its completion: Shri Gokula, after the expiry of Vikrama year 1589 (Shaka 1454, 1532/33). The drama, conceived on the road and heard by Mahaprabhu, Ramananda Raya and Svarupa Damodara at Puri, Rupa completed in Vraja — while the Lord's pastimes in Nilachala were still manifest, shortly before His disappearance."
+  },
+  "kind": "cultural",
+  "region": "north-india",
+  "persons": [
+   "@rupa-gosvami"
+  ],
+  "places": [
+   "#gokula"
+  ],
+  "sources": [
+   "Колофон «Видагдха-мадхавы» по: «Шри Гаура-паршада о Гаудия-ачарьяганера чаритавали» (Майяпур, 2019), с. 365–366 (через parshadas/facts/rupa-gosvami.md, F476–F477)"
+  ],
+  "hagiography": [
+   "ЧЧ Антья 1 (чтение драмы перед Махапрабху в Пури)"
+  ],
+  "lila_events": [
+   "ev-rupa-puri-dramas"
+  ],
+  "items": [],
+  "period": "P14",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Самват 1589 соответствует 1532–1533 гг.; «Чаритавали» даёт 1532 г.",
+   "en": "Samvat 1589 corresponds to 1532–1533; the Charitavali gives 1532."
+  },
+  "lila_links": [
+   "ev-rupa-puri-dramas"
+  ]
+ },
+ {
+  "id": "hv-1533-mahaprabhu-disappearance",
+  "layer": "lila",
+  "date": {
+   "year": 1533,
+   "month": 6,
+   "day": 29,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Сокрытие Махапрабху в Пури",
+   "en": "Mahaprabhu's disappearance in Puri"
+  },
+  "text": {
+   "ru": "В месяц ашадха 1533 г. (Шака 1455) в Пури Шри Чайтанья Махапрабху скрывается от глаз мира; жития по-разному говорят о том, как это произошло, и единодушны в одном — Господь вошёл в Свою вечную лилу. В Гауде в том же году новый султан Махмуд-шах, убивший племянника, принимает португальских послов и вскоре велит их схватить; Пратапарудре, утратившему южные земли, остаётся несколько лет жизни. Для преданных Бенгалии и Ориссы начинается время разлуки, и они собирают воспоминания, из которых родятся жития.",
+   "en": "In the month of Ashadha 1533 (Shaka 1455) Sri Chaitanya Mahaprabhu withdraws from the world's sight in Puri; the hagiographies speak differently of how it happened and agree on one thing — the Lord entered His eternal lila. In Gauda that same year the new sultan Mahmud Shah, who has killed his nephew, receives Portuguese envoys and soon orders them seized; Prataparudra, bereft of his southern lands, has a few years left to live. For the devotees of Bengal and Orissa the time of separation begins, and they gather the memories from which the hagiographies will be born."
+  },
+  "kind": "religious",
+  "region": "orissa",
+  "persons": [
+   "@mahaprabhu",
+   "@prataparudra",
+   "hp-mahmud-shah-iii"
+  ],
+  "places": [
+   "#puri"
+  ],
+  "sources": [
+   "Majumdar, Śrīcaitanyacaritera upādāna (1959), гл. 1 (хронология; через scholarship-facts № 106–110)"
+  ],
+  "hagiography": [
+   "Лочан Дас, «Чайтанья-мангала» (изд. 1983), заключительная часть",
+   "ЧЧ Антья 20 (последние лилы)"
+  ],
+  "lila_events": [
+   "ev-lord-disappearance",
+   "ev-devotees-lament-after-disappearance"
+  ],
+  "items": [],
+  "period": "P15",
+  "evidence": "hagiography",
+  "disputed": {
+   "ru": "Б. Маджумдар переводит традиционную дату (31 ашадха 1455 г. шаки) в 29 июня 1533 г. (юлиан.); жития называют разные лунные дни и разные обстоятельства ухода.",
+   "en": "B. Majumdar converts the traditional date (31 Ashadha, Shaka 1455) to 29 June 1533 (Julian); the hagiographies give different lunar days and circumstances of the departure."
+  },
+  "lila_links": [
+   "ev-lord-disappearance",
+   "ev-devotees-lament-after-disappearance"
+  ]
+ },
+ {
+  "id": "hv-1535-chaitanya-bhagavata",
+  "layer": "lila",
+  "date": {
+   "year": 1535,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Вриндаван Дас пишет «Чайтанья-бхагавату»",
+   "en": "Vrindavana Dasa writes the Chaitanya-bhagavata"
+  },
+  "text": {
+   "ru": "Вскоре после сокрытия Господа ученик Нитьянанды Вриндаван Дас слагает в Бенгалии первую большую бенгальскую поэму о Махапрабху — «Чайтанья-бхагавату» (сперва «Чайтанья-мангалу»). Она рассказывает прежде всего о навадвипских играх и о Нитьянанде; позже Кришнадас Кавираджа назовёт её автора «Вьясой лилы Чайтаньи» и будет дополнять то, о чём тот сказал кратко.",
+   "en": "Soon after the Lord's disappearance Nityananda's disciple Vrindavana Dasa composes in Bengal the first great Bengali poem on Mahaprabhu — the Chaitanya-bhagavata (first called Chaitanya-mangala). It tells above all of the Navadvipa pastimes and of Nityananda; later Krishnadasa Kaviraja would call its author 'the Vyasa of Chaitanya's lila' and fill in what he had told briefly."
+  },
+  "kind": "cultural",
+  "region": "bengal",
+  "persons": [
+   "@vrindavana-dasa",
+   "@krishnadasa-kaviraja"
+  ],
+  "places": [],
+  "sources": [
+   "parshadas/facts/vrindavana-dasa.md, F25 (T, с. 191 — 1535 г.; ГВА — 1457 г. Шака)"
+  ],
+  "hagiography": [
+   "ЧЧ Ади 8.34 (Вриндаван Дас — Вьяса лилы Чайтаньи)"
+  ],
+  "lila_events": [],
+  "items": [],
+  "period": "P15",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Колофона с годом нет: 1535 г. (1457 Шака) — по поздним справочникам; «Према-виласа» даёт 1495 г. Шака (1573).",
+   "en": "There is no dated colophon: 1535 (Shaka 1457) follows later handbooks; the Prema-vilasa gives Shaka 1495 (1573)."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1537-lalita-madhava",
+  "layer": "lila",
+  "date": {
+   "year": 1537,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "«Лалита-мадхава» завершена в Бхадраване",
+   "en": "The Lalita-madhava completed at Bhadravana"
+  },
+  "text": {
+   "ru": "В предпоследнем стихе второй драмы Рупа Госвами пишет, что завершил её в Бхадраване, поклонившись Хари, в 1459 г. Шака (1537), в месяц шукра (джьештха), в четвёртую титхи, в воскресенье. Это драма о лилах Кришны в Двараке и Матхуре — та вторая половина замысла, которую Махапрабху велел Рупе отделить от враджской.",
+   "en": "In the penultimate verse of his second drama Rupa Gosvami writes that he completed it at Bhadravana, bowing to Hari, in Shaka 1459 (1537), in the month of Shukra (Jyeshtha), on the fourth tithi, a Sunday. This is the drama of Krishna's pastimes in Dvaraka and Mathura — the second half of the plan which Mahaprabhu told Rupa to separate from the Vraja drama."
+  },
+  "kind": "cultural",
+  "region": "north-india",
+  "persons": [
+   "@rupa-gosvami"
+  ],
+  "places": [
+   "#bhadravana"
+  ],
+  "sources": [
+   "Колофон «Лалита-мадхавы» по: «Шри Гаура-паршада…» (Майяпур, 2019), с. 369 (через parshadas/facts/rupa-gosvami.md, F491)"
+  ],
+  "hagiography": [
+   "ЧЧ Антья 1 (Господь велит разделить драму на две)"
+  ],
+  "lila_events": [
+   "ev-rupa-puri-dramas"
+  ],
+  "items": [],
+  "period": "P15",
+  "evidence": "epoch-source",
+  "lila_links": [
+   "ev-rupa-puri-dramas"
+  ]
+ },
+ {
+  "id": "hv-1540-prataparudra-death",
+  "layer": "lila",
+  "date": {
+   "year": 1540,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Кончина Пратапарудры",
+   "en": "Death of Prataparudra"
+  },
+  "text": {
+   "ru": "Пратапарудра переживает Махапрабху примерно на шесть лет. Храмовая хроника помнит его мудрым и учёным царём, любителем богословских бесед и строителем храмов; при нём, по той же хронике, «Чайтанья Махапрабху пришёл из Надии к храму Джаганнатхи». Для вайшнавов он — царь, которому Господь даровал объятие на Ратха-ятре, когда тот, переодетый простым служителем, читал стихи «Гопи-гиты». С его смертью кончается золотой век Пури, а держава гаджапати клонится к смуте.",
+   "en": "Prataparudra outlives Mahaprabhu by about six years. The temple chronicle remembers him as a wise and learned king, fond of theological discussion and a builder of temples; in his time, the same chronicle says, 'Chaitanya Mahaprabhu came from Nadia to the temple of Jagannatha'. For Vaishnavas he is the king whom the Lord embraced at the Ratha-yatra when, dressed as a humble servant, he recited verses of the Gopi-gita. With his death Puri's golden age ends, and the Gajapati state leans toward turmoil."
+  },
+  "kind": "political",
+  "region": "orissa",
+  "persons": [
+   "@prataparudra",
+   "@mahaprabhu"
+  ],
+  "places": [
+   "#puri",
+   "#cuttack"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 334 (через scholarship-facts № 143)",
+   "Stirling, As. Res. XV (1825), p. 121–122 (через primary-facts № 138)"
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 14.4–18"
+  ],
+  "lila_events": [
+   "ev-prataparudra-mercy"
+  ],
+  "items": [
+   "mc-gajapati-court"
+  ],
+  "period": "P15",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "По расчёту М. Чакраварти — начало 1540 г.; в заголовке главы у Банерджи — 1497–1541; Стерлинг по хронике — 1524.",
+   "en": "By M. Chakravarti's reckoning, early 1540; Banerji's chapter title has 1497–1541; Stirling, following the chronicle, 1524."
+  },
+  "lila_links": [
+   "ev-prataparudra-mercy"
+  ]
+ },
+ {
+  "id": "hv-1541-hari-bhakti-vilasa",
+  "layer": "lila",
+  "date": {
+   "year": 1541,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "«Хари-бхакти-виласа» — вайшнавская смрити",
+   "en": "The Hari-bhakti-vilasa, a Vaishnava smriti"
+  },
+  "text": {
+   "ru": "По указанию Махапрабху, данному Санатане Госвами в Варанаси, во Вриндаване составлен свод правил жизни и поклонения вайшнава — «Хари-бхакти-виласа» (Гопала Бхатта Госвами, с участием Санатаны). Распорядок дня, тилака, дикша, поклонение Божеству, экадаши и праздники описаны в нём по шастрам, но с вайшнавской опорой. Для гаудия-вайшнавов он стал своей смрити, отдельной от сводов смарта-пандитов.",
+   "en": "On Mahaprabhu's instruction to Sanatana Gosvami at Varanasi, a code of the Vaishnava's life and worship is compiled in Vrindavana: the Hari-bhakti-vilasa (Gopala Bhatta Gosvami, with Sanatana). The daily round, tilaka, initiation, Deity worship, ekadashi and festivals are set out according to scripture but on a Vaishnava footing. For Gaudiya Vaishnavas it became their own smriti, distinct from the codes of the smarta pandits."
+  },
+  "kind": "religious",
+  "region": "north-india",
+  "persons": [
+   "@sanatana-gosvami",
+   "@gopala-bhatta"
+  ],
+  "places": [
+   "#vrindavana"
+  ],
+  "sources": [
+   "material-culture/research/hbv-facts.md",
+   "статья material-culture/articles/smarta-vaishnava.ru.md"
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 24.325–340",
+   "ЧЧ Ади 1.35 (Гопала Бхатта)"
+  ],
+  "lila_events": [
+   "ev-hari-bhakti-vilasa"
+  ],
+  "items": [],
+  "period": "P15",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Точный год не известен; обычно — ок. 1541. Доли авторства Гопалы Бхатты и Санатаны обсуждаются.",
+   "en": "The exact year is unknown; usually c. 1541. The shares of Gopala Bhatta and Sanatana are debated."
+  },
+  "lila_links": [
+   "ev-hari-bhakti-vilasa"
+  ]
+ },
+ {
+  "id": "hv-1541-bhakti-rasamrita-sindhu",
+  "layer": "lila",
+  "date": {
+   "year": 1541,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "«Бхакти-расамрита-синдху» завершена в Гокуле",
+   "en": "The Bhakti-rasamrita-sindhu completed at Gokula"
+  },
+  "text": {
+   "ru": "В 1463 г. Шака (1541) Рупа Госвами, живя в Гокуле, завершает «Бхакти-расамрита-синдху» — «Океан нектара расы преданности», учение о садхане, бхаве и пяти основных расах, полученное им от Махапрабху в Праяге. В том же году во Вриндаване составлена и «Хари-бхакти-виласа». Так через восемь лет после сокрытия Господа Его наставления получили во Врадже стройное письменное изложение.",
+   "en": "In Shaka 1463 (1541) Rupa Gosvami, living at Gokula, completes the Bhakti-rasamrita-sindhu — the 'Ocean of the Nectar of Devotional Rasa', the teaching on sadhana, bhava and the five principal rasas that he received from Mahaprabhu at Prayaga. In the same year the Hari-bhakti-vilasa was compiled in Vrindavana. So eight years after the Lord's disappearance His instructions received an ordered written form in Vraja."
+  },
+  "kind": "cultural",
+  "region": "north-india",
+  "persons": [
+   "@rupa-gosvami"
+  ],
+  "places": [
+   "#gokula"
+  ],
+  "sources": [
+   "Заключительный стих «Бхакти-расамрита-синдху» (хронограмма 1463 г. Шака)",
+   "«Шри Гаура-паршада…» (Майяпур, 2019), с. 373 (через parshadas/facts/rupa-gosvami.md, F510)"
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 19 (наставления Рупе в Праяге)"
+  ],
+  "lila_events": [
+   "ev-gosvami-works-vraja"
+  ],
+  "items": [],
+  "period": "P15",
+  "evidence": "epoch-source",
+  "lila_links": [
+   "ev-gosvami-works-vraja"
+  ]
+ },
+ {
+  "id": "hv-1554-brihad-vaishnava-toshani",
+  "layer": "lila",
+  "date": {
+   "year": 1554,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Санатана завершает «Вайшнава-тошани» на Десятую песнь",
+   "en": "Sanatana completes the Vaishnava-toshani on the Tenth Canto"
+  },
+  "text": {
+   "ru": "По стиху «Лагху-тошани», который приводит «Бхакти-ратнакара», Санатана Госвами завершает свой комментарий к Десятой песни «Бхагаваты» в 1476 г. Шака (1554). Он отдаёт труд племяннику Дживе, и тот по его велению сокращает его в «Лагху-тошани» (1504 г. Шака, 1582); отсюда и название первого — «Брихад-вайшнава-тошани». В начале комментария Санатана чтит своих учителей, среди них Сарвабхауму Бхаттачарью.",
+   "en": "By a verse of the Laghu-toshani quoted in the Bhakti-ratnakara, Sanatana Gosvami completes his commentary on the Tenth Canto of the Bhagavata in Shaka 1476 (1554). He gives the work to his nephew Jiva, who at his bidding abridges it as the Laghu-toshani (Shaka 1504, 1582); hence the name of the first, Brihad-vaishnava-toshani. At the beginning of the commentary Sanatana honours his teachers, among them Sarvabhauma Bhattacharya."
+  },
+  "kind": "cultural",
+  "region": "north-india",
+  "persons": [
+   "@sanatana-gosvami",
+   "@jiva-gosvami",
+   "@sarvabhauma"
+  ],
+  "places": [
+   "#vrindavana"
+  ],
+  "sources": [
+   "«Шри Гаура-паршада…» (Майяпур, 2019), с. 407, 475, 489, 492 (через parshadas/facts/sanatana-gosvami.md, F29, F477)"
+  ],
+  "hagiography": [
+   "«Бхакти-ратнакара» 1.803"
+  ],
+  "lila_events": [
+   "ev-gosvami-works-vraja"
+  ],
+  "items": [],
+  "period": "P15",
+  "evidence": "later-chronicle",
+  "lila_links": [
+   "ev-gosvami-works-vraja"
+  ]
+ }
+]

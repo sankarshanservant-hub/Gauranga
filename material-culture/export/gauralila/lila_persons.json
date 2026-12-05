@@ -1,0 +1,361 @@
+[
+ {
+  "id": "hp-husain-shah",
+  "layer": "lila",
+  "ru": "Ала-ад-дин Хусейн-шах (Сейид Хусейн; в житиях — Хусейн Хан, «Набоб Хусейн Шах», «владыка Гауды»)",
+  "en": "Ala-ud-din Husain Shah (Sayyid Husain; in the hagiographies Husain Khan, 'Nawab Husain Shah', 'the lord of Gauda')",
+  "life": "правил 1493/94–1519",
+  "role": {
+   "ru": "султан Бенгалии при Махапрабху, основатель династии Хусейн-шахи",
+   "en": "Sultan of Bengal in Mahaprabhu's time, founder of the Husain Shahi dynasty"
+  },
+  "summary": {
+   "ru": "Сейид арабского рода, визирь Музаффар-шаха, избранный знатью на трон. Навёл порядок после абиссинской смуты, завоевал Камату, воевал с Ориссой, Трипурой и Араканом; при нём на службе — индусы Рупа и Санатана, Кешава Чхатри, лекарь Мукунда, визирь Гопинатх Басу. Хвалим бенгальскими поэтами как «Хусейн-раджа», а в ЧБ помянут как разрушитель храмов Ориссы. Услышав о Шри Чайтанье в Рамакели, велел не чинить Ему препятствий; по ЧЧ, в юности служил у Субуддхи Рая. Это тот, кого lila-db называет @gauda-sultan.",
+   "en": "A Sayyid of Arab descent, vizier of Muzaffar Shah, elected to the throne by the nobles. He restored order after the Abyssinian turmoil, conquered Kamata and fought Orissa, Tripura and Arakan; in his service were the Hindus Rupa and Sanatana, Keshava Chhatri, the physician Mukunda and the vizier Gopinath Basu. Bengali poets praise him as 'Husain-raja', while the CB remembers him as the destroyer of Orissa's temples. Hearing of Sri Chaitanya at Ramakeli he ordered that no one hinder Him; by the CC, in youth he had served Subuddhi Raya. He is the person lila-db tags as @gauda-sultan."
+  },
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 143–152",
+   "Stewart, History of Bengal (1813), p. 109–114",
+   "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 33–35",
+   "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 3"
+  ],
+  "same_as": "@gauda-sultan",
+  "events": [
+   "hv-1491-muzaffar-shah",
+   "hv-1493-husain-shah-accession",
+   "hv-1494-plunder-paiks-habshis",
+   "hv-1494-ekdala-residence",
+   "hv-1495-sharqi-refuge-barh-treaty",
+   "hv-1494-vijay-gupta-manasa",
+   "hv-1495-bipradas-manasa-vijaya",
+   "hv-1498-kamata-conquest",
+   "hv-1500-hindu-officials-court",
+   "hv-1500-chhota-sona-masjid",
+   "hv-1504-gauda-orissa-war-begins",
+   "hv-1508-yusuf-zulaikha-miniatures",
+   "hv-1509-ismail-gazi-raid",
+   "hv-1512-golconda-rises",
+   "hv-1513-tripura-chittagong",
+   "hv-1513-ramakeli-sultan-order",
+   "hv-1514-sanatana-imprisoned",
+   "hv-1515-nusrat-heir",
+   "hv-1519-husain-shah-death",
+   "hv-1514-hajipur-horse-trade"
+  ]
+ },
+ {
+  "id": "hp-rupa-dabir-khas",
+  "layer": "lila",
+  "ru": "Рупа (Дабир Кхас, «личный секретарь»)",
+  "en": "Rupa (Dabir Khas, 'private secretary')",
+  "life": "ок. 1489/93 – ок. 1564 (по преданию); на службе в Гауде до 1514",
+  "role": {
+   "ru": "дабир-и-хас — личный секретарь султана Хусейн-шаха; позднее Рупа Госвами",
+   "en": "dabir-i-khas — private secretary of Sultan Husain Shah; later Rupa Gosvami"
+  },
+  "summary": {
+   "ru": "Брахман из рода карнатских переселенцев, живших в Бенгалии; вместе с братом служил султану под персидским титулом дабир-и-хас — «личный писец, секретарь». Жил в Рамакели у самой столицы, где поныне показывают пруд «Рупа-сагар». По ЧЧ, султан советовался с ним наедине о Шри Чайтанье; после встречи с Господом в Рамакели (осень 1513) Рупа оставил службу, разделил богатство и ушёл к Нему. Историки (Саркар) называют братьев среди индусских сановников Хусейн-шаха.",
+   "en": "A brahmana of a family of Karnatic settlers in Bengal; with his brother he served the sultan under the Persian title dabir-i-khas, 'private scribe, secretary'. He lived at Ramakeli close to the capital, where the 'Rupa-sagar' tank is still shown. By the CC, the sultan consulted him privately about Sri Chaitanya; after meeting the Lord at Ramakeli (autumn 1513) Rupa left the service, divided his wealth and went to Him. Historians (Sarkar) count the brothers among Husain Shah's Hindu dignitaries."
+  },
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 151–152 (через scholarship-facts № 96)",
+   "ЧЧ Мадхья 1.175–181, 1.207"
+  ],
+  "same_as": "@rupa-gosvami",
+  "events": [
+   "hv-1500-hindu-officials-court",
+   "hv-1513-ramakeli-sultan-order",
+   "hv-1514-sanatana-imprisoned"
+  ]
+ },
+ {
+  "id": "hp-sanatana-sakar-mallik",
+  "layer": "lila",
+  "ru": "Санатана (Сакар Маллик)",
+  "en": "Sanatana (Sakar Mallik)",
+  "life": "ок. 1488 – ок. 1558 (по преданию); на службе в Гауде до 1514",
+  "role": {
+   "ru": "сановник Хусейн-шаха с титулом «сакар маллик»; позднее Санатана Госвами",
+   "en": "Husain Shah's dignitary titled 'Sakar Mallik'; later Sanatana Gosvami"
+  },
+  "summary": {
+   "ru": "Старший брат Рупы, служил при дворе Гауды под титулом «Сакар Маллик» (значение титула спорно — «малый владыка» или глава ведомства). По ЧЧ, в 1514 г. он перестал являться на службу и сидел дома над «Бхагаватой»; султан сам пришёл к нему и, не уговорив идти в поход на Ориссу, заключил в темницу. Санатана подкупил тюремщика и бежал через Хаджипур в Каши к Господу. Его искусство в делах управления видно и по тому, что султан не хотел отпускать его ни под каким предлогом.",
+   "en": "Rupa's elder brother, served at the court of Gauda under the title 'Sakar Mallik' (the meaning is disputed — 'lesser lord' or head of a department). By the CC, in 1514 he stopped attending and sat at home over the Bhagavata; the sultan came to him in person and, failing to persuade him to join the campaign against Orissa, imprisoned him. Sanatana bribed the jailer and escaped through Hajipur to the Lord in Kashi. His standing in affairs of state shows in the sultan's refusal to let him go on any account."
+  },
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 151–152",
+   "ЧЧ Мадхья 19.17–31, 20.1–36",
+   "QUESTIONS.md (значение «Сакар Маллик» — открытый вопрос)"
+  ],
+  "same_as": "@sanatana-gosvami",
+  "events": [
+   "hv-1500-hindu-officials-court",
+   "hv-1513-ramakeli-sultan-order",
+   "hv-1514-sanatana-imprisoned",
+   "hv-1514-hajipur-horse-trade"
+  ]
+ },
+ {
+  "id": "hp-mukunda-physician",
+  "layer": "lila",
+  "ru": "Мукунда Дас — лекарь султана",
+  "en": "Mukunda Dasa, the sultan's physician",
+  "life": "кон. XV — нач. XVI в.",
+  "role": {
+   "ru": "личный лекарь (вайдья) Хусейн-шаха из Шрикханды",
+   "en": "Husain Shah's personal physician (vaidya) from Shrikhanda"
+  },
+  "summary": {
+   "ru": "Вайдья из Шрикханды, отец Рагхунанданы и брат Нарахари Саркара. Историки называют его личным лекарем Хусейн-шаха. ЧЧ рассказывает, как, беседуя с «мусульманским царём» о лечении на высоком помосте, он увидел опахало из павлиньих перьев, вспомнил Кришну и упал без чувств; царь сам заботился о нём и понял, что перед ним чистый преданный. Пример того, как вайшнавы-вайдьи служили при дворе, не скрывая веры.",
+   "en": "A vaidya of Shrikhanda, father of Raghunandana and brother of Narahari Sarakara. Historians name him as Husain Shah's personal physician. The CC tells how, talking with 'the Muslim king' about treatment on a high platform, he saw a fan of peacock feathers, remembered Krishna and fell unconscious; the king himself tended him and understood that he was a pure devotee. An example of how Vaishnava vaidyas served at court without hiding their faith."
+  },
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 151–152 (через scholarship-facts № 96)",
+   "ЧЧ Мадхья 15.119–127"
+  ],
+  "same_as": "@mukunda-dasa",
+  "events": [
+   "hv-1500-hindu-officials-court"
+  ]
+ },
+ {
+  "id": "hp-keshava-chhatri",
+  "layer": "lila",
+  "ru": "Кешава Чхатри (Кешава Хан)",
+  "en": "Keshava Chhatri (Keshava Khan)",
+  "life": "кон. XV — нач. XVI в.",
+  "role": {
+   "ru": "начальник телохранителей Хусейн-шаха",
+   "en": "head of Husain Shah's bodyguard"
+  },
+  "summary": {
+   "ru": "Каястх из рода Басу, начальник личной стражи султана (чхатри — «держатель зонта», знак близости к государю). По ЧЧ, когда султан спросил его о Шри Чайтанье, пришедшем в Рамакели, Кешава, боясь за Господа, нарочно умалил Его — «простой странствующий санньяси» — и тайно послал брахмана просить Его поскорее уйти. Позднее он упоминается среди преданных Господа.",
+   "en": "A kayastha of the Basu family, head of the sultan's personal guard (chhatri — 'umbrella-bearer', a mark of nearness to the ruler). By the CC, when the sultan asked him about Sri Chaitanya, who had come to Ramakeli, Keshava, fearing for the Lord, deliberately belittled Him — 'just a wandering sannyasi' — and secretly sent a brahmana to beg Him to leave soon. Later he is counted among the Lord's devotees."
+  },
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 151–152",
+   "ЧЧ Мадхья 1.171–174"
+  ],
+  "same_as": "@keshava-vasu",
+  "events": [
+   "hv-1500-hindu-officials-court",
+   "hv-1513-ramakeli-sultan-order"
+  ]
+ },
+ {
+  "id": "hp-ismail-gazi",
+  "layer": "lila",
+  "ru": "Исмаил Гази («Сурастхана» орийской хроники)",
+  "en": "Ismail Ghazi ('Surasthana' of the Oriya chronicle)",
+  "life": "нач. XVI в.; набег на Пури — 1509",
+  "role": {
+   "ru": "полководец Хусейн-шаха, разоритель Пури",
+   "en": "Husain Shah's general who sacked Puri"
+  },
+  "summary": {
+   "ru": "Бенгальский полководец, которого храмовая хроника Пури «Мадала-панджи» зовёт «Сурастхана» (искажённое «султан»). В 1509 г., когда Пратапарудра воевал на юге, он дошёл до Пури, разграбил город и повредил храмы; Божества заранее укрыли за Чиликой. Пратапарудра гнал его до Ганги и осадил в Мандаране, но снял осаду из-за измены Говинды Видьядхары. Позднее бенгальское предание чтит Исмаила Гази как святого-воителя.",
+   "en": "A Bengal general whom the Puri temple chronicle Madala Panji calls 'Surasthana' (a corruption of 'sultan'). In 1509, while Prataparudra was at war in the south, he reached Puri, sacked the town and damaged temples; the Deities had been hidden beyond the Chilika beforehand. Prataparudra pursued him to the Ganga and besieged him in Mandaran, but lifted the siege through Govinda Vidyadhara's treachery. Later Bengali tradition honours Ismail Ghazi as a warrior saint."
+  },
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 327–328",
+   "Sarkar (ed.), History of Bengal II (1948), p. 147–148"
+  ],
+  "same_as": "@ismail-gazi",
+  "events": [
+   "hv-1509-ismail-gazi-raid",
+   "hv-1510-mandaran-siege"
+  ]
+ },
+ {
+  "id": "hp-chand-kazi-hist",
+  "layer": "lila",
+  "ru": "Чанд Кази — кази Навадвипы",
+  "en": "Chand Kazi, the qazi of Navadvipa",
+  "life": "кон. XV — нач. XVI в.",
+  "role": {
+   "ru": "кази (судья и блюститель порядка) Навадвипы при Хусейн-шахе",
+   "en": "qazi (judge and keeper of order) of Navadvipa under Husain Shah"
+  },
+  "summary": {
+   "ru": "Кази в султанате отвечали не только за суд по шариату, но и за общественный порядок, в том числе среди индусов. Когда громкий киртан вызвал жалобы, кази Навадвипы разбил мриданги и пригрозил отнять имущество; после ночного шествия Господа он склонился перед Ним и обещал, что его потомки не будут мешать санкиртане. По ЧЧ, его называли родственником (по преданию — учителем) султана Гауды; гаудия-вайшнавы чтут его могилу в Навадвипе.",
+   "en": "In the sultanate qazis were responsible not only for sharia justice but for public order, including among Hindus. When loud kirtan drew complaints, the qazi of Navadvipa broke the mridangas and threatened confiscation of property; after the Lord's night procession he bowed to Him and promised that his descendants would never obstruct sankirtana. By the CC he was said to be a relative (by tradition, a teacher) of the sultan of Gauda; Gaudiya Vaishnavas honour his grave in Navadvipa."
+  },
+  "sources": [
+   "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 4 (через scholarship-facts № 119)",
+   "ЧЧ Ади 17.121–226",
+   "ЧБ Мадхья 23.101–420"
+  ],
+  "same_as": "@chand-kazi",
+  "events": [
+   "hv-1509-chand-kazi-kirtan"
+  ]
+ },
+ {
+  "id": "hp-hiranya-majumdar",
+  "layer": "lila",
+  "ru": "Хиранья Маджумдар",
+  "en": "Hiranya Majumdar",
+  "life": "кон. XV — сер. XVI в.",
+  "role": {
+   "ru": "откупщик податей Саптаграма (маджумдар), дядя Рагхунатхи Даса",
+   "en": "revenue farmer (majumdar) of Saptagrama, uncle of Raghunatha Dasa"
+  },
+  "summary": {
+   "ru": "Вместе с младшим братом Говардханой держал на откупе подати Саптаграма: по ЧЧ, собирали двадцать лакхов, двенадцать отдавали в казну султана. Богатство и власть семьи вызвали зависть: прежний откупщик-мусульманин донёс на них, и братьям пришлось скрываться, а юный Рагхунатха мудро уладил дело. Титул «маджумдар» (перс. «счетовод») показывает, что индусская знать вела налоговое дело султаната.",
+   "en": "With his younger brother Govardhana he held the revenue farm of Saptagrama: by the CC they collected twenty lakhs and paid twelve into the sultan's treasury. The family's wealth and power drew envy: the previous Muslim revenue farmer denounced them, the brothers had to hide, and young Raghunatha wisely settled the affair. The title 'majumdar' (Persian 'accountant') shows that Hindu gentry ran the sultanate's revenue business."
+  },
+  "sources": [
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 136–137 (через socform-facts)",
+   "ЧЧ Антья 6.16–41",
+   "ЧЧ Мадхья 16.217"
+  ],
+  "same_as": "@hiranya-majumdar",
+  "events": [
+   "hv-1520-saptagrama-revenue-farm"
+  ]
+ },
+ {
+  "id": "hp-govardhana-majumdar",
+  "layer": "lila",
+  "ru": "Говардхана Маджумдар",
+  "en": "Govardhana Majumdar",
+  "life": "кон. XV — сер. XVI в.",
+  "role": {
+   "ru": "откупщик податей Саптаграма, отец Рагхунатхи Даса Госвами",
+   "en": "revenue farmer of Saptagrama, father of Raghunatha Dasa Gosvami"
+  },
+  "summary": {
+   "ru": "Младший из братьев-откупщиков Саптаграма; их доход, по ЧЧ, превышал миллион в год. Отец Рагхунатхи, который оставил это богатство ради Господа. Через семейного жреца Баларама Ачарью братья принимали у себя Харидаса Тхакура.",
+   "en": "The younger of the revenue-farmer brothers of Saptagrama; their income, by the CC, exceeded a million a year. Father of Raghunatha, who left all this wealth for the Lord. Through their family priest Balarama Acharya the brothers received Haridasa Thakura."
+  },
+  "sources": [
+   "ЧЧ Мадхья 16.217",
+   "ЧЧ Антья 3.165–167",
+   "ЧЧ Антья 6.16–41"
+  ],
+  "same_as": "@govardhana-majumdar",
+  "events": [
+   "hv-1520-saptagrama-revenue-farm"
+  ]
+ },
+ {
+  "id": "hp-buddhimanta-khan",
+  "layer": "lila",
+  "ru": "Буддхиманта Кхан",
+  "en": "Buddhimanta Khan",
+  "life": "кон. XV — нач. XVI в.",
+  "role": {
+   "ru": "богатый горожанин Навадвипы с султанским титулом «хан»",
+   "en": "a wealthy townsman of Navadvipa with a sultanate title 'Khan'"
+  },
+  "summary": {
+   "ru": "Титул «хан» в Бенгалии Хусейн-шахи жаловали и индусам — землевладельцам, чиновникам, откупщикам. По ЧБ, Буддхиманта Кхан взял на себя все расходы на вторую свадьбу Господа (с Вишнуприей) и устроил её с царской пышностью, прислав паланкин; ЧЧ числит его тридцать шестой ветвью древа Чайтаньи. Его фигура показывает зажиточную верхушку Навадвипы, связанную с султанской службой.",
+   "en": "In Husain Shahi Bengal the title 'khan' was given to Hindus as well — landholders, officials, revenue farmers. By the CB, Buddhimanta Khan took on all the expenses of the Lord's second wedding (to Vishnupriya) and arranged it with royal splendour, sending a palanquin; the CC counts him the thirty-sixth branch of the Chaitanya tree. He represents the prosperous upper stratum of Navadvipa connected with the sultan's service."
+  },
+  "sources": [
+   "ЧБ Ади 15.69–71, 15.137",
+   "ЧЧ Ади 10.74",
+   "Bhaduri, Social Formation in Medieval Bengal (2001) (титулы «хан» у индусской знати; через socform-facts)"
+  ],
+  "same_as": "@buddhimanta-khan",
+  "events": [
+   "hv-1500-hindu-officials-court"
+  ]
+ },
+ {
+  "id": "hp-ramachandra-khan-chhatrabhoga-hist",
+  "layer": "lila",
+  "ru": "Рамачандра Хан — правитель Чхатрабхоги",
+  "en": "Ramachandra Khan, governor of Chhatrabhoga",
+  "life": "нач. XVI в.; встреча с Господом — 1510",
+  "role": {
+   "ru": "индус-наместник султана на пограничной переправе Чхатрабхога",
+   "en": "the sultan's Hindu governor at the frontier crossing of Chhatrabhoga"
+  },
+  "summary": {
+   "ru": "Держал от имени Гауды пограничный край у устья Ганги (ныне у Даймонд-Харбора), где из-за войны с Ориссой путников не пропускали. По ЧБ, увидев Шри Чайтанью, он, рискуя головой, тайно ночью переправил Его на лодке в орийские земли. Историки (Саркар) приводят этот рассказ как свидетельство закрытой военной границы.",
+   "en": "Held for Gauda the frontier tract at the mouth of the Ganga (near present Diamond Harbour), where because of the war with Orissa travellers were not allowed through. By the CB, on seeing Sri Chaitanya he risked his life and secretly ferried Him by boat at night into Oriya territory. Historians (Sarkar) cite this account as evidence of a closed military frontier."
+  },
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 148 n., 151 n. (через scholarship-facts № 94)",
+   "ЧБ Антья 2.82–149"
+  ],
+  "same_as": "@ramachandra-khan-chhatrabhoga",
+  "events": [
+   "hv-1510-chhatrabhoga-border"
+  ]
+ },
+ {
+  "id": "hp-ramachandra-khan-benapol",
+  "layer": "lila",
+  "ru": "Рамачандра Хан из Бенапола",
+  "en": "Ramachandra Khan of Benapol",
+  "life": "нач. XVI в.",
+  "role": {
+   "ru": "заминдар Бенапола (Джессор), разорённый за недоимку",
+   "en": "zamindar of Benapol (Jessore), ruined for arrears"
+  },
+  "summary": {
+   "ru": "Землевладелец, оскорбивший Харидаса Тхакура и позднее грубо отказавший в приёме Нитьянанде. По ЧЧ, за недоплаченные подати в его дом вошли люди султанского вазира: семью и слуг взяли под стражу, имущество отобрали, а деревню на три дня отдали на разграбление. Историки приводят эпизод как пример того, как взыскивали недоимки с заминдаров султаната.",
+   "en": "A landholder who offended Haridasa Thakura and later rudely refused to receive Nityananda. By the CC, for unpaid revenue the men of the sultan's vizier entered his house: family and servants were arrested, his property seized and the village given over to plunder for three days. Historians cite the episode as an example of how arrears were exacted from the sultanate's zamindars."
+  },
+  "sources": [
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 136–137 (через socform-facts)",
+   "ЧЧ Антья 3.143–163"
+  ],
+  "same_as": "@ramachandra-khan",
+  "events": [
+   "hv-1525-ramachandra-khan-ruined"
+  ]
+ },
+ {
+  "id": "hp-pichhalda-governor",
+  "layer": "lila",
+  "ru": "Мусульманский правитель пограничья (до Пичхалды)",
+  "en": "The Muslim frontier governor (up to Pichhalda)",
+  "life": "ок. 1513",
+  "role": {
+   "ru": "наместник Гауды на южной границе с Ориссой",
+   "en": "the Gauda governor of the southern frontier with Orissa"
+  },
+  "summary": {
+   "ru": "Безымянный в ЧЧ мусульманский правитель пограничной области, враждовавший с орийским наместником. По ЧЧ, услышав о Господе, он пришёл к Нему, стал преданным, дал десять лодок и сам с войском проводил Господа по реке до Пичхалды. Историки видят в рассказе картину перемирия на фронте затяжной войны Гауды с Ориссой осенью 1513 г.",
+   "en": "A Muslim governor of the frontier, unnamed in the CC, at enmity with the Oriya governor. By the CC, hearing of the Lord he came to Him, became a devotee, provided ten boats and with his troops escorted the Lord by river as far as Pichhalda. Historians see in the account a picture of a truce on the front of the long war between Gauda and Orissa in autumn 1513."
+  },
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 148 n., 151 n.",
+   "ЧЧ Мадхья 16.156–200"
+  ],
+  "same_as": "@yavana-governor-pichhalda",
+  "events": [
+   "hv-1513-pichhalda-truce"
+  ]
+ },
+ {
+  "id": "hp-prataparudra-hist",
+  "layer": "lila",
+  "ru": "Пратапарудра-дева",
+  "en": "Prataparudra-deva",
+  "life": "правил 1497–1540",
+  "role": {
+   "ru": "гаджапати Ориссы",
+   "en": "Gajapati of Orissa"
+  },
+  "summary": {
+   "ru": "Историческая справка; о нём как о преданном Махапрабху — в базе лил. Его правление прошло в войнах на два фронта: с Бенгалией Хусейн-шаха на севере и с Виджаянагарой Кришнадевы на юге. Грамота из Кавали (1510–11) величает его «победителем царя Гауды»; в 1513–1519 гг. он потерял земли южнее Годавари и заключил мир, выдав дочь за Кришнадеву. В 1499 г. подтвердил указ о пении в храме одной лишь «Гита-говинды». Умер на рубеже 1539–1540 гг.; вскоре его род был истреблён министром Говиндой Видьядхарой.",
+   "en": "Historical note; as Mahaprabhu's devotee he is in the lila database. His reign was spent in wars on two fronts: with Husain Shah's Bengal in the north and Krishnadeva's Vijayanagara in the south. The Kavali charter (1510–11) styles him 'victor over the king of Gauda'; in 1513–1519 he lost the lands south of the Godavari and made peace, giving his daughter to Krishnadeva. In 1499 he confirmed the order that only the Gita-govinda be sung in the temple. He died at the turn of 1539–1540; soon afterwards his line was destroyed by the minister Govinda Vidyadhara."
+  },
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 318–338",
+   "Sewell, A Forgotten Empire (1900), p. 130–132"
+  ],
+  "same_as": "@prataparudra",
+  "events": [
+   "hv-1497-prataparudra-accession",
+   "hv-1499-gita-govinda-decree",
+   "hv-1510-kavali-plates",
+   "hv-1517-krishnadeva-peace",
+   "hv-1540-prataparudra-death"
+  ]
+ }
+]
