@@ -1629,3 +1629,156 @@
         mc-sastra-subjects, mc-palanquin-rank]
   images: []
   game: {model: "—", where: ["ganga-ghat", "navadvipa"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-wedding-fireworks
+  kind: highlight
+  title: {ru: "Фейерверк на свадьбе Вишвамбхары", en: "Fireworks at Vishvambhara's wedding"}
+  rubric: rites
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Паланкин от Буддхиманты Кхана, *сахасра дӣпа* (тысяча лампад), *на̄на̄-видха ба̄джи* («разные огненные потехи»),
+      встреча у дома невесты — ЧБ Ади 15.135–166 (житие ок. 1540-х о событии ок. 1508 г.); обряд — ЧБ Ади 15.166–189,
+      Лочан, Ади ч. 11.105–112. Ранняя история пороховых потех
+      в Бенгалии — не проверена (см. mc-wedding-procession).
+    en: >-
+      The palanquin from Buddhimanta Khan, sahasra dīpa (a thousand lamps), nānā-vidha bāji ('fiery amusements of many
+      kinds'), the welcome at the bride's house — CB Adi 15.135–166 (a hagiography of c. 1540s about an event of c. 1508);
+      the rite — CB Adi 15.166–189, Lochana, Adi ch. 11.105–112. The early history of gunpowder displays in Bengal is unverified (see mc-wedding-procession).
+  text:
+    ru: >-
+      Свадьба юного Вишвамбхары с Вишнуприей была праздником на всю Навадвипу. К вечеру богач Буддхиманта Кхан привёз для
+      жениха роскошный паланкин, но процессия не пошла прямо к невесте: при свете заката она обошла город и двинулась
+      вдоль Ганги под молодым месяцем. Люди зажгли тысячи лампад и факелов, пускали «разные огненные потехи», дети
+      плясали под музыку, а музыканты жениха и невесты, сойдясь, принялись состязаться, кто громче. У дома невесты
+      Санатана Мишра снял Господа с паланкина и встретил Его, как встречают почётного гостя, — омовением стоп, аргхьей,
+      тканью и украшениями. Мать невесты вышла к жениху с дурвой, рисом и лампадой о семи
+      фитилях; невеста семь раз обошла вокруг Господа за полотнищем-занавесом, а когда занавес убрали, они впервые
+      взглянули друг на друга и обменялись гирляндами — и всё это под переливчатый благой клич женщин «улу-улу».
+    en: >-
+      The wedding of young Vishvambhara and Vishnupriya was a festival for all Navadvipa. Towards evening the wealthy
+      Buddhimanta Khan brought a splendid palanquin for the groom, but the procession did not go straight to the bride: in
+      the light of sunset it wound round the town and moved along the Ganges under a young moon. People lit thousands of
+      lamps and torches and set off 'fiery amusements of many kinds', children danced to the music, and the groom's and
+      bride's musicians, on meeting, began to compete in loudness. At the bride's house Sanatana Mishra lifted the Lord
+      down from the palanquin and received Him as one receives an honoured guest — washing His feet, offering arghya,
+      cloth and ornaments. The bride's mother came out to the groom with durva grass, rice and a lamp of seven
+      wicks; the bride circled the Lord seven times behind a cloth screen, and when the screen was removed they looked
+      at each other for the first time and exchanged garlands — all to the women's trilling auspicious cry of 'ulu-ulu'.
+  hagiography: ["ЧБ Ади 15.135–166", "ЧБ Ади 15.166–189", "Лочан, Ади-кханда, ч. 11, ст. 105–112"]
+  sources: []
+  see: [mc-wedding-procession, mc-wedding-rite, mc-groom-attire, mc-palanquin, mc-wedding-instruments, mc-ulu-dhvani,
+        mc-adhivasa, mc-durva-blessing]
+  images: []
+  game: {model: "—", where: ["navadvipa"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-deity-who-stole-khir
+  kind: highlight
+  title: {ru: "Господь, укравший горшочек кхира", en: "The Lord who stole a pot of khir"}
+  rubric: rites
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Рассказ Махапрабху о Мадхавендре Пури и Гопинатхе в Ремуне — ЧЧ Мадхья 4.112–168; Махапрабху получает кхир — Мадхья
+      4.204–207, 16.30. Правило не пробовать прежде Господа — ЧЧ Мадхья 4.119–121 (см. mc-kitchen-purity). О самом блюде —
+      mc-gopinatha-kshira.
+    en: >-
+      Mahaprabhu's account of Madhavendra Puri and Gopinatha at Remuna — CC Madhya 4.112–168; Mahaprabhu receives the khir —
+      Madhya 4.204–207, 16.30. The rule against tasting before the Lord — CC Madhya 4.119–121 (see mc-kitchen-purity). On
+      the dish itself — mc-gopinatha-kshira.
+  text:
+    ru: >-
+      В орисской деревне Ремуна Гопинатхе каждый вечер подносили сладкий рис в двенадцати глиняных горшочках —
+      знаменитый «амрита-кели». Странствующий санньяси Мадхавендра Пури лишь на миг пожелал отведать его, чтобы готовить
+      такой же для своего Гопалы, — и устыдился: ведь прежде Господа пищу не пробуют, даже в мыслях. Он ушёл и сел петь
+      святое имя на пустом базаре. А ночью Гопинатха явился пуджари во сне: «Я спрятал горшочек под Своей одеждой для
+      санньяси Мадхавендры — найди его и отнеси ему». С тех пор Божество зовут «Кхира-чора» — «Укравший сладкий рис».
+      Мадхавендра съел угощение, а черепки горшочка завязал в край одежды и каждый день съедал по кусочку — как святыню.
+      Махапрабху, проходя Ремуну, тоже получил двенадцать горшочков этого кхира.
+    en: >-
+      In the Oriya village of Remuna, every evening Gopinatha was offered sweet rice in twelve clay pots — the famous
+      'amrita-keli'. The wandering sannyasi Madhavendra Puri merely wished for a moment to taste it so as to cook the same
+      for his Gopala — and was ashamed: for food is not tasted before the Lord, not even in thought. He went away and sat
+      chanting the holy name in the empty market. But at night Gopinatha appeared to the priest in a dream: 'I have hidden
+      a pot under My cloth for the sannyasi Madhavendra — find it and take it to him.' Since then the Deity is called
+      'Khira-chora', 'He who stole the sweet rice'. Madhavendra ate the gift, tied the potsherds in the end of his cloth
+      and ate a piece each day — as something holy. Mahaprabhu, passing through Remuna, also received twelve pots of this
+      khir.
+  hagiography: ["ЧЧ Мадхья 4.112–168", "ЧЧ Мадхья 4.204–207", "ЧЧ Мадхья 16.30"]
+  sources: []
+  see: [mc-gopinatha-remuna, mc-gopinatha-kshira, mc-payasa, mc-kitchen-purity, mc-handi, mc-cooking-for-vishnu]
+  images: []
+  game: {model: "—", where: ["remuna"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-tiger-sings-krishna
+  kind: highlight
+  title: {ru: "Тигр, который запел «Кришна!»", en: "The tiger that sang 'Krishna!'"}
+  rubric: nature
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Путь через Джхарикханду, тигр, слоны, олени, павлины и попугаи — ЧЧ Мадхья 17.25–44, 17.197–218; плохая вода
+      Джхарикханды — ЧЧ Антья 4.203. Позднее житие (ок. 1615), рассказ восходит к Балабхадре Бхаттачарье. Звери
+      Бенгалии и лесов — см. связанные карточки.
+    en: >-
+      The journey through Jharikhanda, the tiger, elephants, deer, peacocks and parrots — CC Madhya 17.25–44, 17.197–218;
+      Jharikhanda's bad water — CC Antya 4.203. A later hagiography (c. 1615), the account going back to Balabhadra
+      Bhattacharya. Animals of Bengal and its forests — see the linked cards.
+  text:
+    ru: >-
+      Из Пури во Вриндаван Махапрабху шёл не торной дорогой, а через дикие леса Джхарикханды — с одним-единственным
+      спутником, Балабхадрой Бхаттачарьей. Там водились тигры, слоны, носороги и вепри, а вода, говорили, была дурная.
+      Однажды Господь в экстазе наступил на спящего тигра и воскликнул: «Пой: Кришна!» — и тигр поднялся, запел «Кришна!»
+      и пустился в пляс. Стадо диких слонов, которых Он обрызгал водой из реки, затрубило и закружилось в танце; тигры и
+      олени шли рядом с Ним, обнимались и плакали, олени лизали Его тело, павлины танцевали, а попугаи пели вслед. Для
+      бенгальца того времени, знавшего тигра как соседа, опасного для деревни, это было чудо из чудес.
+    en: >-
+      From Puri to Vrindavana Mahaprabhu went not by the beaten road but through the wild forests of Jharikhanda — with a
+      single companion, Balabhadra Bhattacharya. Tigers, elephants, rhinoceroses and boars lived there, and the water,
+      people said, was bad. Once the Lord in ecstasy stepped on a sleeping tiger and cried, 'Sing: Krishna!' — and the
+      tiger rose, sang 'Krishna!' and began to dance. A herd of wild elephants He sprinkled with river water trumpeted and
+      whirled in dance; tigers and deer walked beside Him, embracing and weeping, the deer licked His body, peacocks
+      danced and parrots sang after Him. For a Bengali of that time, who knew the tiger as a neighbour dangerous to the
+      village, this was the wonder of wonders.
+  hagiography: ["ЧЧ Мадхья 17.25–44", "ЧЧ Мадхья 17.197–218", "ЧЧ Антья 4.203"]
+  sources: []
+  see: [mc-jharikhanda-animals, mc-tiger, mc-elephants-horses, mc-deer, mc-peacock, mc-parrots-mynas, mc-sal-forest,
+        mc-hl-tiger-door]
+  images: []
+  game: {model: "—", where: ["jharikhanda"], notes: "сводная карточка «знаете ли вы»"}
+
+- id: mc-hl-lord-as-lakshmi
+  kind: highlight
+  title: {ru: "Театр без театра: Господь в облике Лакшми", en: "Theatre without a theatre: the Lord as Lakshmi"}
+  rubric: town
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Представление в доме Чандрашекхары: шатёр, костюмы от Буддхиманты Кхана и Садашивы, роли — ЧБ Мадхья 18.6–101; см.
+      также ЧЧ Ади 10.13, 17.241. Шатёр — ЧБ Мадхья 18.7–16; о драме эпохи — Tarafdar (1965), с. 332.
+    en: >-
+      The performance in Chandrashekhara's house: the awning, costumes from Buddhimanta Khan and Sadashiva, the roles —
+      CB Madhya 18.6–101; see also CC Adi 10.13, 17.241. The awning — CB Madhya 18.7–16; on drama of the period — Tarafdar
+      (1965), p. 332.
+  text:
+    ru: >-
+      Театральных зданий в Бенгалии не было: играли во дворе или в доме, под натянутым шатром-навесом, а зрители
+      рассаживались вокруг. Однажды Махапрабху объявил, что сегодня будет «танцевать действо», и Буддхиманта
+      Кхан собрал для всех костюмы — шёлковые сари, корсажи, раковинные браслеты и украшения. Первым вышел Харидас —
+      грозный стражник с подкрученными усами, в большом тюрбане и с палкой: «Братья, будьте бдительны!» — и все смеялись.
+      За ним Шривас — Нарада с белой бородой, потом Гададхара в облике Рукмини и, наконец, Сам Господь в облачении
+      Лакшми. Матери и жёны вайшнавов, пришедшие посмотреть, не узнавали Его и плакали от любви.
+    en: >-
+      Bengal had no theatre buildings: plays were staged in a courtyard or a house, under a stretched awning, with
+      the audience seated around. One day Mahaprabhu announced that He would 'dance a drama',
+      and Buddhimanta Khan gathered costumes for everyone — silk saris, bodices, conch-shell bangles and ornaments. First
+      came Haridasa — a fierce watchman with twirled moustaches, a big turban and a staff: 'Brothers, be on your guard!' —
+      and everyone laughed. After him came Shrivasa as Narada with a white beard, then Gadadhara as Rukmini and, at last,
+      the Lord Himself dressed as Lakshmi. The mothers and wives of the Vaishnavas who had come to watch did not recognise
+      Him and wept with love.
+  hagiography: ["ЧБ Мадхья 18.6–101", "ЧЧ Ади 10.13", "ЧЧ Ади 17.241"]
+  sources: ["Tarafdar, Husain Shahi Bengal (1965), с. 332"]
+  see: [mc-house-drama, mc-pretend-lila-games, mc-shankha-bangles, mc-turban, mc-wealthy-householder,
+        mc-watchmen]
+  images: []
+  game: {model: "—", where: ["navadvipa"], notes: "сводная карточка «знаете ли вы»"}
