@@ -39886,13 +39886,12 @@
   "id": "@gauda-sultan",
   "ru": "Владыка Гауды (султан)",
   "en": "the Sultan of Gauda",
-  "note": "мусульманский правитель Бенгалии (Хусейн-шах); «Шуратрана» у Карнапуры",
+  "note": "мусульманский правитель Бенгалии (Хусейн-шах); «Шуратрана» у Карнапуры; Ала-ад-дин Хусейн-шах (1493/94–1519), Хусейн Хан (ЧЧ Мадхья 25), «Набоб Хусейн Шах» (ЧЧ Мадхья 19.18); султан до явления у Джаянанды — @fath-shah (предположительно), сын — @nusrat-shah; история: `hp-husain-shah`",
   "section": "Спутники",
   "lilas": [
    "cb-0112",
    "cb-0113",
    "cb-0114",
-   "jcm-0016",
    "cc-2084",
    "jcm-0082",
    "cb-3057",
@@ -39909,7 +39908,6 @@
   ],
   "events": [
    "ev-haridasa-muslim-governor",
-   "ev-gauda-king-persecutes-navadvipa",
    "ev-mukunda-dasa-peacock",
    "ev-lord-warns-prataparudra-war",
    "ev-gauda-sultan-sees-crowds",
@@ -77040,7 +77038,7 @@
   "id": "@mukundadeva-gangamata",
   "ru": "Мукундадева (царь Пури, ученик Гангаматы)",
   "en": "Mukundadeva (King of Puri, Gangamata's disciple)",
-  "note": "по сну Джаганнатхи дал ей место у #shveta-ganga, после чуда Ганги принял у неё посвящение (B 966–968; T 217–218; M 29–31); не путать с Мукундадевой, дедом Рупы и Санатаны",
+  "note": "по сну Джаганнатхи дал ей место у #shveta-ganga, после чуда Ганги принял у неё посвящение (B 966–968; T 217–218; M 29–31); не путать с Мукундадевой, дедом Рупы и Санатаны, и с @mukunda-deva-harichandana (последний независимый царь Ориссы, 1557/59–1568; Гангамата жила позже)",
   "section": "Спутники и другие лица (дополнения)",
   "lilas": [],
   "events": [],
@@ -78435,5 +78433,171 @@
   "events": [
    "ev-ismail-gazi-raid-deities-hidden"
   ]
+ },
+ {
+  "id": "@fath-shah",
+  "ru": "Джалал-ад-дин Фатх-шах",
+  "en": "Jalal-ud-din Fath Shah",
+  "note": "султан Бенгалии ок. 1481–1487, убит в 1487; по догадке историков (Бхадури) — тот «владыка Гауды» у Джаянанды, при котором по навету из Пиральи гнали брахманов Навадвипы до явления Господа (в житиях имя не названо); не путать с @gauda-sultan (Хусейн-шах); история: `hp-fath-shah`",
+  "section": "Исторические лица эпохи (история GauraLila, `material-culture/history/`)",
+  "lilas": [
+   "jcm-0016"
+  ],
+  "events": [
+   "ev-gauda-king-persecutes-navadvipa"
+  ]
+ },
+ {
+  "id": "@nusrat-shah",
+  "ru": "Насир-ад-дин Нусрат-шах (Насрат-шах)",
+  "en": "Nasir-ud-din Nusrat (Nasrat) Shah",
+  "note": "султан Бенгалии 1519–1532 (монеты наследника с 1515), сын Хусейн-шаха (@gauda-sultan); правил в годы Господа в Пури; мечеть в Саптаграме; история: `hp-nusrat-shah`",
+  "section": "Исторические лица эпохи (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "@govinda-vidyadhara",
+  "ru": "Говинда Видьядхара",
+  "en": "Govinda Vidyadhara",
+  "note": "министр и полководец Пратапарудры (по орийским хроникам — измена при осаде Мандарана), после смерти царевичей — царь Ориссы ок. 1541–1549, основатель династии Бхои; история: `hp-govinda-vidyadhara`",
+  "section": "Исторические лица эпохи (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "@gopinath-basu",
+  "ru": "Гопинатх Басу (Пурандар-хан)",
+  "en": "Gopinath Basu (Purandar Khan)",
+  "note": "каястх, визирь Хусейн-шаха; не путать с @gopinatha-pattanayaka и @gopinatha-acharya; история: `hp-gopinath-basu`",
+  "section": "Исторические лица эпохи (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "@kalapahar",
+  "ru": "Калапахар",
+  "en": "Kalapahar",
+  "note": "афганский военачальник Сулеймана Каррани; в 1568 г. разорил Пури и осквернил храм, найденное им Божество Джаганнатхи предал огню; ок. 1590 г. Джаганнатха возвращён на престол царём Кхурды Рамачандрой; ум. ок. 1583; история: `hp-kalapahar`",
+  "section": "Исторические лица эпохи (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "@mukunda-deva-harichandana",
+  "ru": "Мукунда-дева Харичандана",
+  "en": "Mukunda Deva Harichandana",
+  "note": "последний независимый царь Ориссы (ок. 1557/59–1568); не путать с @mukundadeva-gangamata (позднейший царь Пури, ученик Гангаматы); история: `hp-mukunda-deva-harichandana`",
+  "section": "Исторические лица эпохи (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "@nanak",
+  "ru": "Гуру Нанак",
+  "en": "Guru Nanak",
+  "note": "1469–1538/39, основатель сикхской традиции; по сикхским житиям побывал в Пури у Джаганнатхи (ок. 1506); история: `hp-nanak`",
+  "section": "Исторические лица эпохи (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "@shankaradeva",
+  "ru": "Шанкарадева",
+  "en": "Shankaradeva",
+  "note": "вайшнавский проповедник и поэт Ассама (по преданию 1449–1568), современник Махапрабху; история: `hp-shankaradeva`",
+  "section": "Исторические лица эпохи (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "@babur",
+  "ru": "Захир-ад-дин Мухаммад Бабур",
+  "en": "Zahir-ud-din Muhammad Babur",
+  "note": "1483–1530, падишах Индостана с 1526 (Панипат), автор «Бабур-наме»; история: `hp-babur`",
+  "section": "Исторические лица эпохи (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "@rana-sanga",
+  "ru": "Рана Санга (Санграма Сингх)",
+  "en": "Rana Sanga (Sangram Singh)",
+  "note": "раджпутский государь Мевара (Читор) 1508–1528, разбит Бабуром при Кханве (1527); история: `hp-rana-sanga`",
+  "section": "Исторические лица эпохи (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "@sikandar-lodi",
+  "ru": "Сикандар Лоди",
+  "en": "Sikandar Lodi",
+  "note": "афганский султан Дели 1489–1517; суд над Кабиром (по преданию); история: `hp-sikandar-lodi`",
+  "section": "Исторические лица эпохи (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "@suhungmung",
+  "ru": "Сухунгмунг (Сварга-Нараяна)",
+  "en": "Suhungmung (Svarga-Narayana)",
+  "note": "царь ахомов (Верхний Ассам) 1497–1539; войны с Гаудой; история: `hp-suhungmung`",
+  "section": "Исторические лица эпохи (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "@turbak",
+  "ru": "Турбак",
+  "en": "Turbak",
+  "note": "полководец Гауды, вторгшийся в землю ахомов (1532–1533), погиб; история: `hp-turbak`",
+  "section": "Исторические лица эпохи (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "@vira-narasimha",
+  "ru": "Вира Нарасимха (Тулува)",
+  "en": "Vira Narasimha (Tuluva)",
+  "note": "царь Виджаянагары ок. 1503–1509, старший брат @krishnadeva-raya; история: `hp-vira-narasimha`",
+  "section": "Исторические лица эпохи (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "@achyuta-raya",
+  "ru": "Ачьюта Рая",
+  "en": "Achyuta Raya",
+  "note": "царь Виджаянагары 1529/30–1542, брат @krishnadeva-raya; история: `hp-achyuta-raya`",
+  "section": "Исторические лица эпохи (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "@ismail-adil-shah",
+  "ru": "Исмаил Адил-шах",
+  "en": "Ismail Adil Shah",
+  "note": "султан Биджапура 1510–1534, противник Кришнадевы Раи (Райчур, 1520); история: `hp-ismail-adil-shah`",
+  "section": "Исторические лица эпохи (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "@raghunandana-smarta",
+  "ru": "Рагхунандана Бхаттачарья (смарта)",
+  "en": "Raghunandana Bhattacharya (the smarta)",
+  "note": "законовед Навадвипы XVI в., автор «Двадцати восьми таттв»; не путать с @raghunandana (Шрикханда); история: `hp-raghunandana-smarta`",
+  "section": "Исторические лица эпохи (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "@sarala-dasa",
+  "ru": "Сарала Дас",
+  "en": "Sarala Dasa",
+  "note": "орийский поэт сер. XV в., автор орийской «Махабхараты»; не путать с богиней Сарала (Джханкад); история: `hp-sarala-dasa`",
+  "section": "Исторические лица эпохи (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
  }
 ]

@@ -14186,5 +14186,234 @@
   "section": "",
   "lilas": [],
   "events": []
+ },
+ {
+  "id": "#mandaran",
+  "ru": "Мандаран (Гарх-Мандаран, «Мадара»)",
+  "en": "Mandaran (Garh Mandaran)",
+  "note": "округ Хугли (Арамбаг); пограничная крепость Ориссы против Гауды, осада ок. 1510 («Махабхава-пракаша»: Мадара); на пути Господа в Гауду у Джаянанды («Мандарана»); не путать с #mandara (гора)",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [
+   "jcm-0084"
+  ],
+  "events": [
+   "ev-jayananda-named"
+  ]
+ },
+ {
+  "id": "#ekdala",
+  "ru": "Экдала",
+  "en": "Ekdala",
+  "note": "крепость-ставка Хусейн-шаха на острове близ Пандуи (округ Малда / Динаджпур, Бенгалия)",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#pandua",
+  "ru": "Пандуа (Фирузабад)",
+  "en": "Pandua (Firuzabad)",
+  "note": "прежняя столица султанов Бенгалии, к северу от Гауды (округ Малда)",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#teliagarhi",
+  "ru": "Телиагархи",
+  "en": "Teliagarhi",
+  "note": "проход между Гангой и Раджмахальскими холмами — «ворота Бенгалии» (ср. #rajmahal)",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#chausa",
+  "ru": "Чауса",
+  "en": "Chausa",
+  "note": "на Ганге у впадения Кармнасы (Бихар); битва Шер-шаха с Хумаюном 1539",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#panipat",
+  "ru": "Панипат",
+  "en": "Panipat",
+  "note": "к северу от Дели; битва Бабура с Ибрахимом Лоди (1526)",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#kahalgaon",
+  "ru": "Кахалгаон (Колгонг)",
+  "en": "Kahalgaon (Colgong)",
+  "note": "на Ганге в Бихаре, ниже Бхагалпура; путь от Гауды на запад",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#goa",
+  "ru": "Гоа",
+  "en": "Goa",
+  "note": "западный берег Индии; взят португальцами в 1510",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#malacca",
+  "ru": "Малакка",
+  "en": "Malacca",
+  "note": "порт на Малайском полуострове; взят португальцами в 1511; рынок бенгальских купцов",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#calicut",
+  "ru": "Каликут (Кожикоде)",
+  "en": "Calicut (Kozhikode)",
+  "note": "Малабар; Васко да Гама (1498)",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#udayagiri-nellore",
+  "ru": "Удаягири (близ Неллора)",
+  "en": "Udayagiri (Nellore)",
+  "note": "крепость Гаджапати на юге, взята Кришнадевой Раей (1513–1514); не путать с поэтическим «Удаягири» (восточная гора)",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#kondapalle",
+  "ru": "Кондапалли",
+  "en": "Kondapalle",
+  "note": "крепость на Кистне (Кришне) близ Виджаявады, взята Кришнадевой Раей (1515–1516)",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#kamata",
+  "ru": "Камата (Камата-Камрупа)",
+  "en": "Kamata (Kamata-Kamarupa)",
+  "note": "царство кхенов в Северной Бенгалии и Западном Ассаме, взято Хусейн-шахом ок. 1498; ср. #goalpara",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#bagerhat",
+  "ru": "Багерхат (Халифатабад)",
+  "en": "Bagerhat (Khalifatabad)",
+  "note": "Восточная Бенгалия; мечети и гробница Хан Джахана (ум. 1459)",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#koch-bihar",
+  "ru": "Коч-Бихар",
+  "en": "Cooch Behar",
+  "note": "Северная Бенгалия; столица царства Коч (Бишва Сингха, Нара-Нараяна)",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#dimapur",
+  "ru": "Димапур",
+  "en": "Dimapur",
+  "note": "столица качари (Нагаленд), разорена ахомами (1526)",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#mrauk-u",
+  "ru": "Мраук-У",
+  "en": "Mrauk U",
+  "note": "столица Аракана (с 1430)",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#raichur",
+  "ru": "Райчур",
+  "en": "Raichur",
+  "note": "крепость в доабе Кришны и Тунгабхадры; битва Кришнадевы Раи с Биджапуром (1520)",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#maghar",
+  "ru": "Магхар",
+  "en": "Maghar",
+  "note": "близ Горакхпура; место ухода Кабира (по преданию)",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#saiyidpur",
+  "ru": "Сайидпур (Эминабад)",
+  "en": "Saiyidpur (Eminabad)",
+  "note": "Пенджаб; разорён Бабуром, свидетель — Гуру Нанак",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#kharid",
+  "ru": "Харид (Сикандарпур)",
+  "en": "Kharid (Sikandarpur)",
+  "note": "на Гогре (Баллия, Уттар-Прадеш); надпись Нусрат-шаха 1527",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#barpeta",
+  "ru": "Барпета",
+  "en": "Barpeta",
+  "note": "Западный Ассам; сатра Шанкарадевы и Мадхавадевы",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#kamakhya",
+  "ru": "Камакхья (Нилачал у Гувахати)",
+  "en": "Kamakhya",
+  "note": "Ассам; храм Богини, восстановлен Нара-Нараяной (1565)",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#khanwa",
+  "ru": "Кханва",
+  "en": "Khanwa",
+  "note": "близ Фатехпур-Сикри; битва Бабура с Раной Сангой (1527)",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
+ },
+ {
+  "id": "#chakaria",
+  "ru": "Чакария",
+  "en": "Chakaria",
+  "note": "к югу от Читтагонга; наместник Худа-Бахш-хан, плен Мелу (1528)",
+  "section": "Места исторических событий (история GauraLila, `material-culture/history/`)",
+  "lilas": [],
+  "events": []
  }
 ]

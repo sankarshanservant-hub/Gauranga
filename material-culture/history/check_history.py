@@ -5,7 +5,8 @@
 Проверяет: YAML читается; id событий (hv-…) и лиц (hp-…) уникальны; обязательные поля;
 persons — тег из lila-db/PERSONS.md или id из persons.yaml; places — теги PLACES.md;
 items — существующие карточки mc-…; lila_events — события lila-db; period — P00–P15/PX;
-events в persons.yaml — существующие hv-…; same_as — тег PERSONS.md.
+events в persons.yaml — существующие hv-…; same_as — тег PERSONS.md;
+layer (обязательно у событий и лиц): lila | context; lila_links — события lila-db.
 """
 import glob
 import json
@@ -20,7 +21,8 @@ H = os.path.join(ROOT, 'material-culture', 'history')
 
 KINDS = {'political', 'war', 'religious', 'cultural', 'economic', 'natural', 'foreign', 'building'}
 REGIONS = {'bengal', 'orissa', 'north-india', 'south-india', 'sea', 'other'}
-EVIDENCE = {'epoch-source', 'later-chronicle', 'scholarship', 'hagiography'}
+EVIDENCE = {'epoch-source', 'later-chronicle', 'scholarship', 'hagiography', 'computed'}
+LAYERS = {'lila', 'context'}
 PRECISION = {'exact', 'year', 'circa', 'range'}
 
 
@@ -84,6 +86,13 @@ def main():
         for r in (regs if isinstance(regs, list) else [regs]):
             if r not in REGIONS:
                 errs.append(f'{i}: region {r!r}')
+        if e.get('layer') not in LAYERS:
+            errs.append(f'{i}: layer {e.get("layer")!r} (нужно lila | context)')
+        if e.get('layer') == 'lila' and not (e.get('lila_events') or e.get('hagiography')):
+            warns.append(f'{i}: слой lila без lila_events и без стихов житий')
+        for le in e.get('lila_links') or []:
+            if le not in lila_ev:
+                errs.append(f'{i}: lila_links: события lila-db {le} нет')
         if e.get('evidence') not in EVIDENCE:
             errs.append(f'{i}: evidence {e.get("evidence")!r}')
         if e.get('period') not in periods:
@@ -116,6 +125,13 @@ def main():
             v = p.get(k) or {}
             if not (isinstance(v, dict) and v.get('ru') and v.get('en')):
                 errs.append(f'{i}: {k} без ru/en')
+        if p.get('layer') not in LAYERS:
+            errs.append(f'{i}: layer {p.get("layer")!r} (нужно lila | context)')
+        if p.get('layer') == 'lila' and not p.get('same_as'):
+            errs.append(f'{i}: слой lila без same_as (участник лил должен иметь тег lila-db)')
+        for le in p.get('lila_links') or []:
+            if le not in lila_ev:
+                errs.append(f'{i}: lila_links: события lila-db {le} нет')
         sa = p.get('same_as')
         if sa and sa not in persons_tags:
             errs.append(f'{i}: same_as {sa} нет в PERSONS.md')

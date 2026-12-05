@@ -3,6 +3,7 @@
 
 # ───────────── Султаны Гауды ─────────────
 - id: hp-barbak-shah
+  layer: context
   ru: "Рукн-ад-дин Барбак-шах"
   en: "Rukn-ud-din Barbak Shah"
   life: "правил ок. 1459–1474"
@@ -14,6 +15,7 @@
   events: [hv-1459-barbak-shah, hv-1459-arakan-chittagong]
 
 - id: hp-yusuf-shah
+  layer: context
   ru: "Шамс-ад-дин Юсуф-шах"
   en: "Shams-ud-din Yusuf Shah"
   life: "правил ок. 1474–1481"
@@ -25,6 +27,7 @@
   events: [hv-1474-yusuf-shah]
 
 - id: hp-fath-shah
+  layer: context
   ru: "Джалал-ад-дин Фатх-шах"
   en: "Jalal-ud-din Fath Shah"
   life: "правил ок. 1481–1487; убит в 1487"
@@ -33,9 +36,12 @@
     ru: "Сын Махмуд-шаха I, дядя Сикандара. Образованный правитель, пытался урезать власть евнухов и абиссинцев — и был убит ими руками подкупленной стражи-пайков. Историки (Бхадури) предполагают, что именно при нём, по Джаянанде, владыка Гауды по навету из Пиральи притеснял брахманов Навадвипы; в житиях имя султана не названо."
     en: "Son of Mahmud Shah I, uncle of Sikandar. An educated ruler, he tried to curb the eunuchs and Abyssinians — and was killed by them through the bribed paik guard. Historians (Bhaduri) suggest that it was under him that, in Jayananda's account, the lord of Gauda persecuted the brahmanas of Navadvipa on a slander from Piralya; the hagiographies do not name the sultan."
   sources: ["Stewart, History of Bengal (1813), p. 102–103", "Bhaduri, Social Formation in Medieval Bengal (2001), p. 236–237"]
+  same_as: "@fath-shah"
+  lila_links: [ev-gauda-king-persecutes-navadvipa]
   events: [hv-1481-fath-shah, hv-1487-shahzada-coup]
 
 - id: hp-sultan-shahzada
+  layer: context
   ru: "Султан Шахзада (евнух Барбак)"
   en: "Sultan Shahzada (the eunuch Barbak)"
   life: "правил 1487, около 8 месяцев"
@@ -47,6 +53,7 @@
   events: [hv-1487-shahzada-coup, hv-1487-saifuddin-firuz]
 
 - id: hp-saifuddin-firuz
+  layer: context
   ru: "Сайф-ад-дин Фируз-шах (Малик Андиль)"
   en: "Saif-ud-din Firuz Shah (Malik Andil)"
   life: "правил 1487–ок. 1490"
@@ -58,6 +65,7 @@
   events: [hv-1487-saifuddin-firuz, hv-1489-firuz-minar]
 
 - id: hp-mahmud-shah-ii
+  layer: context
   ru: "Насир-ад-дин Махмуд-шах II"
   en: "Nasir-ud-din Mahmud Shah II"
   life: "правил ок. 1490–1491"
@@ -69,6 +77,7 @@
   events: [hv-1490-mahmud-shah-ii]
 
 - id: hp-muzaffar-shah
+  layer: context
   ru: "Шамс-ад-дин Музаффар-шах (Сиди Бадр «Дивана»)"
   en: "Shams-ud-din Muzaffar Shah (Sidi Badr 'Diwana')"
   life: "правил ок. 1491–1493"
@@ -77,9 +86,11 @@
     ru: "Абиссинец, пробившийся к трону через два убийства. Правил жестоко, казнил знать и грабил подвластных раджей. Осаждённый восставшими вельможами, четыре месяца держал Гауду и погиб; на трон взошёл его визирь — Хусейн. Бабур приводит его в пример бенгальского обычая «кто убил царя — тот царь»."
     en: "An Abyssinian who reached the throne through two murders. He ruled harshly, executing nobles and plundering subject rajas. Besieged by the rebel nobles, he held Gauda for four months and fell; his vizier Husain took the throne. Babur cites him as an example of the Bengali custom 'whoever kills the king is king'."
   sources: ["Stewart, History of Bengal (1813), p. 108–109", "Babur-nama, tr. Beveridge, II (1922), p. 483"]
+  lila_links: [ev-subuddhi-raya-holy-name]
   events: [hv-1490-mahmud-shah-ii, hv-1491-muzaffar-shah, hv-1493-husain-shah-accession]
 
 - id: hp-husain-shah
+  layer: lila
   ru: "Ала-ад-дин Хусейн-шах (Сейид Хусейн; в житиях — Хусейн Хан, «Набоб Хусейн Шах», «владыка Гауды»)"
   en: "Ala-ud-din Husain Shah (Sayyid Husain; in the hagiographies Husain Khan, 'Nawab Husain Shah', 'the lord of Gauda')"
   life: "правил 1493/94–1519"
@@ -92,6 +103,7 @@
   events: [hv-1491-muzaffar-shah, hv-1493-husain-shah-accession, hv-1494-plunder-paiks-habshis, hv-1494-ekdala-residence, hv-1495-sharqi-refuge-barh-treaty, hv-1494-vijay-gupta-manasa, hv-1495-bipradas-manasa-vijaya, hv-1498-kamata-conquest, hv-1500-hindu-officials-court, hv-1500-chhota-sona-masjid, hv-1504-gauda-orissa-war-begins, hv-1508-yusuf-zulaikha-miniatures, hv-1509-ismail-gazi-raid, hv-1512-golconda-rises, hv-1513-tripura-chittagong, hv-1513-ramakeli-sultan-order, hv-1514-sanatana-imprisoned, hv-1515-nusrat-heir, hv-1519-husain-shah-death, hv-1514-hajipur-horse-trade]
 
 - id: hp-prince-daniyal
+  layer: context
   ru: "Царевич Даниял"
   en: "Prince Daniyal"
   life: "кон. XV — нач. XVI в."
@@ -103,6 +115,7 @@
   events: [hv-1495-sharqi-refuge-barh-treaty]
 
 - id: hp-nilambar-kamata
+  layer: context
   ru: "Ниламбар, раджа Камата"
   en: "Nilambar, Raja of Kamata"
   life: "правил в последней четверти XV в.; низложен ок. 1498–1502"
@@ -114,6 +127,7 @@
   events: [hv-1498-kamata-conquest]
 
 - id: hp-vijay-gupta
+  layer: context
   ru: "Виджай Гупта"
   en: "Vijay Gupta"
   life: "кон. XV в.; поэма — ок. 1494"
@@ -125,6 +139,7 @@
   events: [hv-1494-vijay-gupta-manasa]
 
 - id: hp-bipradas-piplai
+  layer: context
   ru: "Бипрадас Пиплай"
   en: "Bipradas Piplai"
   life: "кон. XV в.; поэма — 1495"
@@ -137,6 +152,7 @@
 
 # ───────────── Северная Индия ─────────────
 - id: hp-sikandar-lodi
+  layer: context
   ru: "Сикандар Лоди"
   en: "Sikandar Lodi"
   life: "правил 1489–1517"
@@ -145,9 +161,11 @@
     ru: "Сын Бахлула Лоди. Покорил Джаунпур и Бихар, вышел к границам Бенгалии и заключил с Хусейн-шахом договор о ненападении. Перенёс столицу в Агру."
     en: "Son of Bahlul Lodi. He subdued Jaunpur and Bihar, reached the borders of Bengal and made a non-aggression treaty with Husain Shah. He moved the capital to Agra."
   sources: ["Stewart, History of Bengal (1813), p. 113–114", "Sarkar (ed.), History of Bengal II (1948), p. 145–146"]
+  same_as: "@sikandar-lodi"
   events: [hv-1489-sikandar-lodi, hv-1495-sharqi-refuge-barh-treaty, hv-1476-jaunpur-bahlul, hv-1495-sikandar-jaunpur-kabir, hv-1505-kabul-agra-earthquake]
 
 - id: hp-husain-sharqi
+  layer: context
   ru: "Хусейн-шах Шарки"
   en: "Husain Shah Sharqi"
   life: "правил в Джаунпуре 1458–1479; ум. ок. 1505 в Бенгалии"
@@ -160,6 +178,7 @@
 
 # ───────────── Португальцы ─────────────
 - id: hp-vasco-da-gama
+  layer: context
   ru: "Васко да Гама"
   en: "Vasco da Gama"
   life: "ок. 1469–1524"
@@ -171,6 +190,7 @@
   events: [hv-1498-vasco-da-gama]
 
 - id: hp-albuquerque
+  layer: context
   ru: "Афонсу де Албукерки"
   en: "Afonso de Albuquerque"
   life: "ок. 1453–1515; губернатор португальской Индии 1509–1515"
@@ -182,6 +202,7 @@
   events: [hv-1510-goa-taken, hv-1510-horses-for-vijayanagara, hv-1511-malacca-taken]
 
 - id: hp-tome-pires
+  layer: context
   ru: "Томе Пиреш"
   en: "Tomé Pires"
   life: "ок. 1465 – ок. 1540; в Малакке 1512–1515"
@@ -193,6 +214,7 @@
   events: [hv-1511-malacca-taken]
 
 - id: hp-varthema
+  layer: context
   ru: "Лодовико ди Вартема"
   en: "Ludovico di Varthema"
   life: "ок. 1470 – 1517; на Востоке 1503–1508"
@@ -204,6 +226,7 @@
   events: [hv-1505-varthema-bengal]
 
 - id: hp-quli-qutb-shah
+  layer: context
   ru: "Султан Кули Кутб-шах"
   en: "Sultan Quli Qutb Shah"
   life: "правил в Голконде ок. 1512–1543"
@@ -215,6 +238,7 @@
   events: [hv-1512-golconda-rises, hv-1522-golconda-raid]
 
 - id: hp-govinda-vidyadhara
+  layer: context
   ru: "Говинда Видьядхара"
   en: "Govinda Vidyadhara"
   life: "ум. ок. 1549; правил Ориссой ок. 1541–1549"
@@ -223,9 +247,12 @@
     ru: "По «Мадала-панджи», изменил царю при осаде Мандарана. Пережив Пратапарудру, истребил его сыновей и сам занял трон, основав династию Бхои. Его правление открыло смутные десятилетия, закончившиеся падением Ориссы в 1568 г."
     en: "According to the Madala Panji he betrayed the king at the siege of Mandaran. Outliving Prataparudra, he killed his sons and took the throne himself, founding the Bhoi dynasty. His reign opened the troubled decades that ended with Orissa's fall in 1568."
   sources: ["Banerji, History of Orissa I (1930), p. 327–328, 334", "Stirling, As. Res. XV (1825), p. 122–123"]
+  same_as: "@govinda-vidyadhara"
+  lila_links: [ev-prataparudra-dream-vaishnava-initiation]
   events: [hv-1510-mandaran-siege, hv-1541-govinda-vidyadhara-usurps, hv-1545-golconda-orissa-raghu-bhanja, hv-1557-bhoi-strife]
 
 - id: hp-gopinath-basu
+  layer: context
   ru: "Гопинатх Басу (Пурандар-хан)"
   en: "Gopinath Basu (Purandar Khan)"
   life: "кон. XV — нач. XVI в."
@@ -234,9 +261,12 @@
     ru: "Индус-каястх, первый министр султана под титулом Пурандар-хан. Пример того, как Хусейн-шах опирался на местных людей; по преданию, покровительствовал бенгальской словесности."
     en: "A Hindu Kayastha, the sultan's first minister under the title Purandar Khan. An example of Husain Shah's reliance on local men; by tradition a patron of Bengali letters."
   sources: ["Abid Ali, Memoirs of Gaur and Pandua (1931), p. 34", "Sarkar (ed.), History of Bengal II (1948), p. 151–152"]
+  same_as: "@gopinath-basu"
+  lila_links: [ev-ramakeli-rupa-sanatana]
   events: [hv-1500-hindu-officials-court]
 
 - id: hp-nusrat-shah
+  layer: context
   ru: "Насир-ад-дин Нусрат-шах (Насрат-шах)"
   en: "Nasir-ud-din Nusrat (Nasrat) Shah"
   life: "правил 1519–1532 (монеты наследника с 1515)"
@@ -245,9 +275,11 @@
     ru: "Старший из восемнадцати сыновей Хусейн-шаха; ещё при отце отвоевал Читтагонг у Аракана. Взял Тирхут и Хаджипур, принимал афганских беглецов после Панипата, женился на дочери Ибрахима Лоди, воевал с Бабуром на Гогре и заключил с ним мир. Строил в Гауде Большую Золотую мечеть и Кадам-расул, в Саптаграме — соборную мечеть. Убит дворцовыми евнухами у гробницы отца. Правил в годы, когда Махапрабху жил в Пури."
     en: "Eldest of Husain Shah's eighteen sons; while his father lived he recovered Chittagong from Arakan. He took Tirhut and Hajipur, sheltered Afghan fugitives after Panipat, married Ibrahim Lodi's daughter, fought Babur on the Gogra and made peace with him. He built the Great Golden Mosque and the Qadam Rasul at Gauda and a congregational mosque at Saptagram. He was killed by palace eunuchs at his father's tomb. He reigned in the years Mahaprabhu lived in Puri."
   sources: ["Stewart, History of Bengal (1813), p. 114–118", "Sarkar (ed.), History of Bengal II (1948), p. 152–160", "Babur-nama, tr. Beveridge, II (1922), p. 482–483, 671–676"]
+  same_as: "@nusrat-shah"
   events: [hv-1508-yusuf-zulaikha-miniatures, hv-1515-nusrat-heir, hv-1517-chittagong-recovered-paragal, hv-1519-husain-shah-death, hv-1524-nusrat-tirhut-hajipur, hv-1526-panipat, hv-1526-bara-sona-masjid, hv-1529-ghaghra, hv-1530-kadam-rasul, hv-1530-saptagram-mosque, hv-1530-babur-death, hv-1532-nusrat-death, hv-1526-babur-rulers-of-hindustan]
 
 - id: hp-dhanya-manikya
+  layer: context
   ru: "Дханья Маникья"
   en: "Dhanya Manikya"
   life: "правил в Трипуре ок. 1490–1515"
@@ -259,6 +291,7 @@
   events: [hv-1513-tripura-chittagong]
 
 - id: hp-paragal-khan
+  layer: context
   ru: "Парагал-хан"
   en: "Paragal Khan"
   life: "нач. XVI в."
@@ -270,6 +303,7 @@
   events: [hv-1517-chittagong-recovered-paragal]
 
 - id: hp-joao-de-silveira
+  layer: context
   ru: "Жуан да Силвейра"
   en: "João da Silveira"
   life: "нач. XVI в.; в Бенгалии 1517–1518"
@@ -281,6 +315,7 @@
   events: [hv-1517-silveira-chittagong]
 
 - id: hp-duarte-barbosa
+  layer: context
   ru: "Дуарте Барбоза"
   en: "Duarte Barbosa"
   life: "ок. 1480 – 1521"
@@ -292,6 +327,7 @@
   events: [hv-1516-barbosa-bengal-orissa]
 
 - id: hp-makhdum-i-alam
+  layer: context
   ru: "Махдум-и-Алам"
   en: "Makhdum-i-Alam"
   life: "ум. ок. 1533"
@@ -303,6 +339,7 @@
   events: [hv-1524-nusrat-tirhut-hajipur, hv-1534-surajgarh]
 
 - id: hp-firuz-shah-iii
+  layer: context
   ru: "Ала-ад-дин Фируз-шах (III)"
   en: "Ala-ud-din Firuz Shah (III)"
   life: "правил 1532–1533, около трёх месяцев"
@@ -314,6 +351,7 @@
   events: [hv-1532-nusrat-death]
 
 - id: hp-mahmud-shah-iii
+  layer: context
   ru: "Гияс-ад-дин Махмуд-шах (III)"
   en: "Ghiyas-ud-din Mahmud Shah (III)"
   life: "правил 1533–1538; ум. 1538"
@@ -322,10 +360,12 @@
     ru: "Сын Хусейн-шаха, захвативший трон, убив племянника Фируз-шаха. Сначала враждовал с португальцами — велел схватить посольство Мелу, — затем, теснимый Шер-ханом, просил их помощи и дал им таможни в Читтагонге и Саптаграме. Откупился от Шер-хана, но в 1538 г. потерял Гауду и умер от ран в стане Хумаюна. По португальским слухам, при его дворе было десять тысяч женщин."
     en: "A son of Husain Shah who seized the throne by killing his nephew Firuz Shah. At first hostile to the Portuguese — he had Melo's embassy seized — then, pressed by Sher Khan, he begged their help and gave them the custom-houses of Chittagong and Saptagram. He bought off Sher Khan but in 1538 lost Gauda and died of his wounds in Humayun's camp. Portuguese gossip credited his court with ten thousand women."
   sources: ["Stewart, History of Bengal (1813), p. 118–121", "Campos, History of the Portuguese in Bengal (1919), p. 31–41", "Sarkar (ed.), History of Bengal II (1948), p. 152–160"]
+  lila_links: [ev-lord-disappearance, ev-devotees-lament-after-disappearance]
   events: [hv-1532-nusrat-death, hv-1533-mahaprabhu-disappearance, hv-1533-melo-embassy-seized, hv-1534-chittagong-burned, hv-1534-surajgarh, hv-1535-teliagarhi-portuguese, hv-1536-portuguese-customs-houses, hv-1538-gauda-falls]
 
 # ───────────── Моголы и Суры ─────────────
 - id: hp-babur
+  layer: context
   ru: "Захир-ад-дин Мухаммад Бабур"
   en: "Zahir-ud-din Muhammad Babur"
   life: "1483–1530; падишах Индостана 1526–1530"
@@ -334,9 +374,11 @@
     ru: "Правитель Кабула, разбивший Ибрахима Лоди при Панипате (1526). В записках оставил наблюдения о Бенгалии: о «чтимой должности» вместо наследственной власти, о государе, обязанном собрать собственную казну, о бенгальских пушкарях. В 1529 г. на Гогре разбил афганцев и бенгальцев и заключил мир с Нусрат-шахом."
     en: "Ruler of Kabul who defeated Ibrahim Lodi at Panipat (1526). His memoirs record observations on Bengal: the honour paid to the office rather than to hereditary right, the king bound to gather his own treasure, the Bengali gunners. In 1529 on the Gogra he defeated the Afghans and Bengalis and made peace with Nusrat Shah."
   sources: ["Babur-nama, tr. Beveridge, II (1922), p. 472–475, 482–483, 667–676"]
+  same_as: "@babur"
   events: [hv-1526-panipat, hv-1529-ghaghra, hv-1530-babur-death, hv-1505-kabul-agra-earthquake, hv-1520-saiyidpur, hv-1526-babur-rulers-of-hindustan, hv-1526-afghans-around-mathura, hv-1527-khanwa]
 
 - id: hp-humayun
+  layer: context
   ru: "Насир-ад-дин Хумаюн"
   en: "Nasir-ud-din Humayun"
   life: "1508–1556; падишах 1530–1540 и 1555–1556"
@@ -348,6 +390,7 @@
   events: [hv-1530-babur-death, hv-1538-gauda-falls, hv-1538-humayun-jannatabad, hv-1539-chausa, hv-1556-akbar-accession]
 
 - id: hp-ibrahim-lodi
+  layer: context
   ru: "Ибрахим Лоди"
   en: "Ibrahim Lodi"
   life: "правил 1517–1526; погиб при Панипате"
@@ -359,6 +402,7 @@
   events: [hv-1526-panipat]
 
 - id: hp-mahmud-lodi
+  layer: context
   ru: "Махмуд Лоди"
   en: "Mahmud Lodi"
   life: "ум. ок. 1542"
@@ -370,6 +414,7 @@
   events: [hv-1526-panipat, hv-1529-ghaghra, hv-1530-babur-death, hv-1527-khanwa]
 
 - id: hp-sher-shah
+  layer: context
   ru: "Шер-шах Сур (Шер-хан)"
   en: "Sher Shah Sur (Sher Khan)"
   life: "ок. 1486–1545; падишах 1540–1545"
@@ -382,6 +427,7 @@
 
 # ───────────── Португальцы (продолжение) ─────────────
 - id: hp-martim-afonso-de-melo
+  layer: context
   ru: "Мартин Афонсу де Мелу (Жузарте)"
   en: "Martim Afonso de Melo (Jusarte)"
   life: "в Бенгалии 1528–1529 и 1533–1536"
@@ -393,6 +439,7 @@
   events: [hv-1528-melo-captivity, hv-1533-melo-embassy-seized, hv-1534-chittagong-burned, hv-1535-teliagarhi-portuguese, hv-1536-portuguese-customs-houses]
 
 - id: hp-islam-shah-sur
+  layer: context
   ru: "Ислам-шах Сур (Салим-шах)"
   en: "Islam Shah Sur (Salim Shah)"
   life: "правил 1545–1553"
@@ -404,6 +451,7 @@
   events: [hv-1542-satgaon-sur]
 
 - id: hp-akbar
+  layer: context
   ru: "Джалал-ад-дин Акбар"
   en: "Jalal-ud-din Akbar"
   life: "1542–1605; падишах с 1556"
@@ -415,6 +463,7 @@
   events: [hv-1556-akbar-accession, hv-1559-mukunda-deva]
 
 - id: hp-sulaiman-karrani
+  layer: context
   ru: "Сулейман Каррани"
   en: "Sulaiman Karrani"
   life: "правил Бенгалией 1563/65–1572"
@@ -426,6 +475,7 @@
   events: [hv-1557-bhoi-strife, hv-1559-mukunda-deva, hv-1560-sur-jajpur-mint, hv-1568-kalapahar-orissa-falls]
 
 - id: hp-kalapahar
+  layer: context
   ru: "Калапахар"
   en: "Kalapahar"
   life: "ум. ок. 1583"
@@ -434,9 +484,11 @@
     ru: "Разгромил войска Ориссы в 1568 г., вошёл в беззащитный Пури, разграбил храмовую казну и, по хроникам, предал огню Божество Джаганнатхи. В памяти Ориссы и Бенгалии — образ осквернителя святынь; позднее бенгальское предание делает его отступником-брахманом, но это легенда."
     en: "He routed Orissa's armies in 1568, entered defenceless Puri, plundered the temple treasury and, by the chronicles, committed the Deity of Jagannatha to the fire. In the memory of Orissa and Bengal he is the desecrator of shrines; later Bengali tradition makes him an apostate brahmana, but that is legend."
   sources: ["Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 322", "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 16–17 n."]
+  same_as: "@kalapahar"
   events: [hv-1568-kalapahar-orissa-falls]
 
 - id: hp-mukunda-deva-harichandana
+  layer: context
   ru: "Мукунда-дева Харичандана"
   en: "Mukunda Deva Harichandana"
   life: "правил ок. 1557/59–1568"
@@ -445,6 +497,7 @@
     ru: "Военачальник из Телинганы, захвативший трон после смут династии Бхои. Строитель девятиярусного дворца в Катаке; союзник Акбара против Сулеймана Каррани. Погиб в смуте 1568 г., после чего Орисса пала. Вероятно, не тот Мукунда-дева, что в lila-db (@mukundadeva-gangamata) — царь Пури, ученик Гангаматы (XVII в.)."
     en: "A general from Telingana who seized the throne after the turmoil of the Bhoi dynasty. Builder of a nine-storeyed palace at Cuttack; Akbar's ally against Sulaiman Karrani. He died in the turmoil of 1568, after which Orissa fell. Probably not the Mukunda Deva of lila-db (@mukundadeva-gangamata), the king of Puri who was Gangamata's disciple (17th c.)."
   sources: ["Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 322", "J. N. Das Gupta, Bengal in the Sixteenth Century (1914), p. 103"]
+  same_as: "@mukunda-deva-harichandana"
   events: [hv-1557-bhoi-strife, hv-1559-mukunda-deva, hv-1560-sur-jajpur-mint, hv-1568-kalapahar-orissa-falls]
 
 # ═════════════ Этап 2 (2026-12-05) ═════════════
@@ -452,6 +505,7 @@
 
 # ───────────── Двор и чиновники Гауды; люди султаната из житий ─────────────
 - id: hp-rupa-dabir-khas
+  layer: lila
   ru: "Рупа (Дабир Кхас, «личный секретарь»)"
   en: "Rupa (Dabir Khas, 'private secretary')"
   life: "ок. 1489/93 – ок. 1564 (по преданию); на службе в Гауде до 1514"
@@ -464,6 +518,7 @@
   events: [hv-1500-hindu-officials-court, hv-1513-ramakeli-sultan-order, hv-1514-sanatana-imprisoned]
 
 - id: hp-sanatana-sakar-mallik
+  layer: lila
   ru: "Санатана (Сакар Маллик)"
   en: "Sanatana (Sakar Mallik)"
   life: "ок. 1488 – ок. 1558 (по преданию); на службе в Гауде до 1514"
@@ -476,6 +531,7 @@
   events: [hv-1500-hindu-officials-court, hv-1513-ramakeli-sultan-order, hv-1514-sanatana-imprisoned, hv-1514-hajipur-horse-trade]
 
 - id: hp-mukunda-physician
+  layer: lila
   ru: "Мукунда Дас — лекарь султана"
   en: "Mukunda Dasa, the sultan's physician"
   life: "кон. XV — нач. XVI в."
@@ -488,6 +544,7 @@
   events: [hv-1500-hindu-officials-court]
 
 - id: hp-keshava-chhatri
+  layer: lila
   ru: "Кешава Чхатри (Кешава Хан)"
   en: "Keshava Chhatri (Keshava Khan)"
   life: "кон. XV — нач. XVI в."
@@ -500,6 +557,7 @@
   events: [hv-1500-hindu-officials-court, hv-1513-ramakeli-sultan-order]
 
 - id: hp-anup-mint
+  layer: context
   ru: "Ануп — глава монетного двора"
   en: "Anup, master of the mint"
   life: "нач. XVI в."
@@ -508,9 +566,11 @@
     ru: "Историки называют Анупа среди индусских сановников Хусейн-шаха: он ведал чеканкой серебряных танок, которые расходились по всей Бенгалии и за её пределы. При Хусейн-шахах монеты чеканили не только в Гауде, но и в Фатхабаде, Хусейнабаде, Халифатабаде; каждое завоевание давало всплеск чеканки из захваченного серебра."
     en: "Historians name Anup among Husain Shah's Hindu dignitaries: he was in charge of striking the silver tankas that circulated throughout Bengal and beyond. Under the Husain Shahis coins were struck not only at Gauda but at Fathabad, Husainabad and Khalifatabad; every conquest brought a burst of minting from captured silver."
   sources: ["Sarkar (ed.), History of Bengal II (1948), p. 151–152 (через scholarship-facts № 96)", "Eaton (1993), ch. 4 (через scholarship-facts № 118)", "Blochmann 1873, p. 84–89 (монетные дворы Хусейн-шахов)"]
+  lila_links: [ev-ramakeli-rupa-sanatana]
   events: [hv-1500-hindu-officials-court]
 
 - id: hp-gaur-mallik
+  layer: context
   ru: "Гаур Маллик"
   en: "Gaur Mallik"
   life: "нач. XVI в."
@@ -519,9 +579,11 @@
     ru: "Один из индусских военачальников султана, которого историки называют вместе с визирем Пурандар-ханом и начальником стражи Кешавой Чхатри. Подробности его походов неизвестны; само имя показывает, что и войска Гауды водили не только мусульмане."
     en: "One of the sultan's Hindu commanders, named by historians together with the vizier Purandar Khan and the guard commander Keshava Chhatri. The details of his campaigns are unknown; the name itself shows that the armies of Gauda were not led by Muslims alone."
   sources: ["Sarkar (ed.), History of Bengal II (1948), p. 151–152 (через scholarship-facts № 96)"]
+  lila_links: [ev-ramakeli-rupa-sanatana]
   events: [hv-1500-hindu-officials-court]
 
 - id: hp-ismail-gazi
+  layer: lila
   ru: "Исмаил Гази («Сурастхана» орийской хроники)"
   en: "Ismail Ghazi ('Surasthana' of the Oriya chronicle)"
   life: "нач. XVI в.; набег на Пури — 1509"
@@ -534,6 +596,7 @@
   events: [hv-1509-ismail-gazi-raid, hv-1510-mandaran-siege]
 
 - id: hp-khan-jahan-ali
+  layer: context
   ru: "Хан Джахан (Хан Джахан Али)"
   en: "Khan Jahan (Khan Jahan Ali)"
   life: "ум. 1459"
@@ -545,6 +608,7 @@
   events: [hv-1459-khan-jahan-bagerhat]
 
 - id: hp-khalis-khan
+  layer: context
   ru: "Халис-хан"
   en: "Khalis Khan"
   life: "нач. XVI в.; надпись 1505"
@@ -556,6 +620,7 @@
   events: [hv-1505-shah-jalal-sylhet]
 
 - id: hp-taj-khan-hijli
+  layer: context
   ru: "Тадж-хан Маснад-и-Али"
   en: "Taj Khan Masnad-i-Ali"
   life: "ок. 1505"
@@ -564,9 +629,11 @@
     ru: "По местному преданию, при Хусейн-шахе вместе с братом Сикандаром Пахлаваном обосновался у устья реки Расулпур напротив острова Сагар и подчинил Хиджли (Малджхатту); его род держал край около восьмидесяти лет."
     en: "By local tradition, under Husain Shah he and his brother Sikandar Pahlawan settled at the mouth of the Rasulpur river opposite Sagar Island and subdued Hijli (Maljhatta); his family held the tract for some eighty years."
   sources: ["Blochmann 1873, p. 17"]
+  lila_links: [ev-gopinatha-pattanayaka-pardoned]
   events: [hv-1505-hijli-taj-khan]
 
 - id: hp-chand-kazi-hist
+  layer: lila
   ru: "Чанд Кази — кази Навадвипы"
   en: "Chand Kazi, the qazi of Navadvipa"
   life: "кон. XV — нач. XVI в."
@@ -579,6 +646,7 @@
   events: [hv-1509-chand-kazi-kirtan]
 
 - id: hp-hiranya-majumdar
+  layer: lila
   ru: "Хиранья Маджумдар"
   en: "Hiranya Majumdar"
   life: "кон. XV — сер. XVI в."
@@ -591,6 +659,7 @@
   events: [hv-1520-saptagrama-revenue-farm]
 
 - id: hp-govardhana-majumdar
+  layer: lila
   ru: "Говардхана Маджумдар"
   en: "Govardhana Majumdar"
   life: "кон. XV — сер. XVI в."
@@ -603,6 +672,7 @@
   events: [hv-1520-saptagrama-revenue-farm]
 
 - id: hp-buddhimanta-khan
+  layer: lila
   ru: "Буддхиманта Кхан"
   en: "Buddhimanta Khan"
   life: "кон. XV — нач. XVI в."
@@ -615,6 +685,7 @@
   events: [hv-1500-hindu-officials-court]
 
 - id: hp-ramachandra-khan-chhatrabhoga-hist
+  layer: lila
   ru: "Рамачандра Хан — правитель Чхатрабхоги"
   en: "Ramachandra Khan, governor of Chhatrabhoga"
   life: "нач. XVI в.; встреча с Господом — 1510"
@@ -627,6 +698,7 @@
   events: [hv-1510-chhatrabhoga-border]
 
 - id: hp-ramachandra-khan-benapol
+  layer: lila
   ru: "Рамачандра Хан из Бенапола"
   en: "Ramachandra Khan of Benapol"
   life: "нач. XVI в."
@@ -639,6 +711,7 @@
   events: [hv-1525-ramachandra-khan-ruined]
 
 - id: hp-pichhalda-governor
+  layer: lila
   ru: "Мусульманский правитель пограничья (до Пичхалды)"
   en: "The Muslim frontier governor (up to Pichhalda)"
   life: "ок. 1513"
@@ -652,6 +725,7 @@
 
 # ───────────── Северо-восток: ахомы, Коч, Аракан ─────────────
 - id: hp-suhungmung
+  layer: context
   ru: "Сухунгмунг (Сварга-Нараяна, «Дихингия-раджа»)"
   en: "Suhungmung (Svarga-Narayana, 'the Dihingia Raja')"
   life: "правил 1497–1539"
@@ -660,9 +734,11 @@
     ru: "Первый ахомский царь с индусским именем. Перенёс столицу в Бакату на Дихинге, провёл перепись подданных, покорил чутиев (к 1523) и качари (1526), отбил все походы войск Гауды (1527–1533), в том числе армию Турбака. Убит в 1539 г. в результате заговора. Его правление совпало почти точно с годами Пратапарудры в Ориссе и с жизнью Махапрабху."
     en: "The first Ahom king with a Hindu name. He moved the capital to Bakata on the Dihing, held a census of his subjects, subdued the Chutiyas (by 1523) and the Kacharis (1526), and beat back every expedition from Gauda (1527–1533), including Turbak's army. Killed in 1539 in a conspiracy. His reign coincided almost exactly with Prataparudra's years in Orissa and with Mahaprabhu's life."
   sources: ["Gait, A History of Assam (1906), p. 84–98"]
+  same_as: "@suhungmung"
   events: [hv-1497-suhungmung-accession, hv-1513-ahom-chutiya-war, hv-1526-ahom-kachari-dimapur, hv-1527-ahom-gauda-war, hv-1532-turbak-invasion]
 
 - id: hp-suklenmung
+  layer: context
   ru: "Суклен (Сукленмунг)"
   en: "Suklen (Suklenmung)"
   life: "царевич при Сухунгмунге; царь ахомов 1539–1552"
@@ -674,6 +750,7 @@
   events: [hv-1532-turbak-invasion]
 
 - id: hp-turbak
+  layer: context
   ru: "Турбак"
   en: "Turbak"
   life: "ум. 1533"
@@ -682,9 +759,11 @@
     ru: "Известен только по ахомским хроникам: в апреле 1532 г. с слонами, конницей и артиллерией вторгся в Ассам, разбил царевича Суклена, зимовал у Колиабара, но в 1533 г. после поражения на реке погиб от копья в бою у Бхарали. Его имя не найдено в мусульманских летописях."
     en: "Known only from the Ahom chronicles: in April 1532 he invaded Assam with elephants, cavalry and artillery, defeated prince Suklen and wintered at Koliabar, but in 1533, after a defeat on the river, he fell to a spear in battle near the Bharali. His name is not found in Muslim chronicles."
   sources: ["Gait, A History of Assam (1906), p. 89–92"]
+  same_as: "@turbak"
   events: [hv-1532-turbak-invasion]
 
 - id: hp-biswa-singha
+  layer: context
   ru: "Бишва Сингха (Бишу)"
   en: "Bishva Singha (Bisu)"
   life: "правил ок. 1515 – ок. 1540"
@@ -696,6 +775,7 @@
   events: [hv-1515-biswa-singha-koch, hv-1540-naranarayana-koch]
 
 - id: hp-naranarayana
+  layer: context
   ru: "Нара-Нараяна (Малла-дев)"
   en: "Nara-Narayana (Malla-deva)"
   life: "правил ок. 1540–1587"
@@ -707,6 +787,7 @@
   events: [hv-1540-naranarayana-koch, hv-1550-shankaradeva-barpeta, hv-1565-kamakhya-rebuilt]
 
 - id: hp-chilarai
+  layer: context
   ru: "Чиларай (Шукладхваджа)"
   en: "Chilarai (Shukladhvaja)"
   life: "ум. ок. 1571"
@@ -718,6 +799,7 @@
   events: [hv-1540-naranarayana-koch, hv-1565-kamakhya-rebuilt]
 
 - id: hp-shankaradeva
+  layer: context
   ru: "Шанкарадева"
   en: "Shankaradeva"
   life: "по преданию 1449–1569"
@@ -726,9 +808,11 @@
     ru: "Каястх из Бардовы (Ногаон), из рода бхуянов-переселенцев. Учил поклонению Вишну-Кришне верой, молитвой и пением имён, отвергая жертвоприношения; гонимый при дворе ахомов, нашёл приют у Нара-Нараяны в Барпете. Его преемник — Мадхавадева; от него идут сатры Ассама. Старший современник Махапрабху; гаудия-жития о нём не упоминают."
     en: "A kayastha of Bardowa (Nowgong), of a family of settler bhuiyas. He taught the worship of Vishnu-Krishna through faith, prayer and the singing of names, rejecting sacrifices; persecuted at the Ahom court, he found refuge with Nara-Narayana at Barpeta. His successor was Madhavadeva; the satras of Assam descend from him. An elder contemporary of Mahaprabhu; the Gaudiya hagiographies do not mention him."
   sources: ["Gait, A History of Assam (1906), p. 37–38, 57–58"]
+  same_as: "@shankaradeva"
   events: [hv-1550-shankaradeva-barpeta]
 
 - id: hp-min-bin
+  layer: context
   ru: "Мин Бин (Мен Бенг)"
   en: "Min Bin (Meng Beng)"
   life: "правил 1531–1554"
@@ -741,6 +825,7 @@
 
 # ── Этап 2: Орисса (гаджапати и их окружение — исторические справки) ──
 - id: hp-kapilendra-hist
+  layer: context
   ru: "Капилендра-дева (Капилешвара)"
   en: "Kapilendra-deva (Kapileshvara)"
   life: "правил ок. 1435–1467"
@@ -750,9 +835,11 @@
     en: "Historical note (his hagiographic portrait is in the lila database). A general who took the throne of Orissa and extended it from the Ganga to the Kaveri. His orders survive on the Jaya-Vijaya gate at Puri: remission of the salt and cowrie taxes (1436), dances and the singing of the Gita-govinda before Jagannatha (1450), gifts of vessels and ornaments to the Lord (1466). Prataparudra's grandfather."
   sources: ["Banerji, History of Orissa I (1930), p. 289–301"]
   same_as: "@kapilendra"
+  lila_links: [ev-meghanada-wall, ev-purushottama-chhera-panhara-kanchi, ev-lord-ancestors-jajpur]
   events: [hv-1450-kapilendra-gita-govinda-order, hv-1466-kapilendra-ornaments, hv-1467-purushottama-accession]
 
 - id: hp-prataparudra-hist
+  layer: lila
   ru: "Пратапарудра-дева"
   en: "Prataparudra-deva"
   life: "правил 1497–1540"
@@ -765,6 +852,7 @@
   events: [hv-1497-prataparudra-accession, hv-1499-gita-govinda-decree, hv-1510-kavali-plates, hv-1517-krishnadeva-peace, hv-1540-prataparudra-death]
 
 - id: hp-sarala-dasa
+  layer: context
   ru: "Сарала Дас"
   en: "Sarala Dasa"
   life: "сер. XV в."
@@ -773,9 +861,12 @@
     ru: "Поэт из Канакпура близ Джханкада, почитатель богини Сарала; по преданию — простой земледелец. При Капилендре сложил на ория «Махабхарату», «Виланка-Рамаяну» и «Чанди-пурану», положив начало орийской литературе. Его «Махабхарата» вольно пересказывает эпос, вплетая в него жизнь Ориссы своего века."
     en: "A poet from Kanakpur near Jhankad, devotee of the goddess Sarala; by tradition a simple farmer. Under Kapilendra he composed in Oriya the Mahabharata, the Vilanka-Ramayana and the Chandi-purana, beginning Oriya literature. His Mahabharata retells the epic freely, weaving in the Orissan life of his age."
   sources: ["material-culture/research/primary-sources.md, P30"]
+  same_as: "@sarala-dasa"
+  lila_links: [ev-jhankad-sarala-rasa]
   events: [hv-1450-sarala-mahabharata]
 
 - id: hp-chakrapratapa
+  layer: context
   ru: "Чакрапратапа"
   en: "Chakrapratapa"
   life: "правил ок. 1549–1557"
@@ -787,6 +878,7 @@
   events: [hv-1557-bhoi-strife]
 
 - id: hp-raghu-bhanja
+  layer: context
   ru: "Рагху Бханджа Чхота Рая"
   en: "Raghu Bhanja Chhota Raya"
   life: "сер. XVI в."
@@ -798,6 +890,7 @@
   events: [hv-1545-golconda-orissa-raghu-bhanja]
 
 - id: hp-ghiyasuddin-jalal-shah-sur
+  layer: context
   ru: "Гияс-ад-дин Джалал-шах Сур"
   en: "Ghiyas-ud-din Jalal Shah Sur"
   life: "правил Бенгалией ок. 1560–1563"
@@ -810,6 +903,7 @@
 
 # ── Этап 2: Виджаянагара и Деккан ──
 - id: hp-krishnadeva-hist
+  layer: context
   ru: "Кришнадева Рая"
   en: "Krishnadeva Raya"
   life: "правил 1509–1529/30"
@@ -819,9 +913,11 @@
     en: "Historical note (as in the hagiographies — in the lila database). The greatest sovereign of Vijayanagara. He took Udayagiri (1513), Kondavidu (1515) and Kondapalle from Orissa and reached Rajamahendri and Simhachalam; he sealed peace by marrying Prataparudra's daughter. In 1520 he defeated Bijapur at Raichur. He brought the Bala-Krishna Deity from Udayagiri to his capital and built a temple for Him; he patronised poets and wrote in Telugu and Sanskrit himself. The Portuguese Paes and Nuniz described him."
   sources: ["Sewell, A Forgotten Empire (1900), p. 112–165, 236–290"]
   same_as: "@krishnadeva-raya"
+  lila_links: [ev-kondavidu-fall-virabhadra, ev-ranga-puri-pandharpur, ev-ismail-gazi-raid-deities-hidden]
   events: [hv-1509-krishnadeva-accession, hv-1513-udayagiri-balakrishna, hv-1517-krishnadeva-peace, hv-1520-raichur, hv-1530-achyuta-accession, hv-1520-vitthala-temple-hampi]
 
 - id: hp-saluva-narasimha-hist
+  layer: context
   ru: "Салува Нарасимха"
   en: "Saluva Narasimha"
   life: "ум. ок. 1490–93"
@@ -831,9 +927,11 @@
     en: "Governor of Chandragiri who took power in Vijayanagara from the weak heirs of the old dynasty (Nuniz calls him a usurper). He fought Purushottama's Orissa for the coast. After his death power passed to his minister Narasa Nayaka and his Tuluva sons."
   sources: ["Sewell, A Forgotten Empire (1900), p. 99–110"]
   same_as: "@saluva-narasimha"
+  lila_links: [ev-purushottama-chhera-panhara-kanchi]
   events: [hv-1505-vira-narasimha-tuluva]
 
 - id: hp-vira-narasimha
+  layer: context
   ru: "Вира Нарасимха (Тулува)"
   en: "Vira Narasimha (Tuluva)"
   life: "правил ок. 1503–1509"
@@ -842,9 +940,11 @@
     ru: "Сын Нарасы Наяка; у Нуниша — «Бусбалрао». Около шести лет воевал с Биджапуром и мятежными наместниками. Перед смертью, по Нунишу, хотел оставить трон сыну, но власть перешла к брату Кришнадеве."
     en: "Son of Narasa Nayaka; Nuniz's 'Busbalrao'. For about six years he fought Bijapur and rebellious governors. Before his death, by Nuniz, he wished to leave the throne to his son, but power passed to his brother Krishnadeva."
   sources: ["Sewell, A Forgotten Empire (1900), p. 109–112"]
+  same_as: "@vira-narasimha"
   events: [hv-1505-vira-narasimha-tuluva]
 
 - id: hp-achyuta-raya
+  layer: context
   ru: "Ачьюта Рая"
   en: "Achyuta Raya"
   life: "правил 1529/30–1542"
@@ -853,9 +953,12 @@
     ru: "Наследовал Кришнадеве. Хронист Нуниш, писавший при нём, рисует его слабым и жестоким; при нём Биджапур вернул Райчур, а придворные Рама Рая и его братья набрали силу."
     en: "Succeeded Krishnadeva. The chronicler Nuniz, writing in his reign, paints him as weak and cruel; under him Bijapur regained Raichur, and the courtiers Rama Raya and his brothers grew powerful."
   sources: ["Sewell, A Forgotten Empire (1900), p. 165–180"]
+  same_as: "@achyuta-raya"
+  lila_links: [ev-ranga-puri-pandharpur]
   events: [hv-1530-achyuta-accession, hv-1542-sadashiva-rama-raya, hv-1520-vitthala-temple-hampi]
 
 - id: hp-rama-raya
+  layer: context
   ru: "Рама Рая (Арвиду)"
   en: "Rama Raya (Aravidu)"
   life: "ум. 23 января 1565"
@@ -867,6 +970,7 @@
   events: [hv-1542-sadashiva-rama-raya, hv-1565-talikota]
 
 - id: hp-yusuf-adil-shah
+  layer: context
   ru: "Юсуф Адил-шах"
   en: "Yusuf Adil Shah"
   life: "правил Биджапуром 1489–1510"
@@ -878,6 +982,7 @@
   events: [hv-1490-deccan-sultanates]
 
 - id: hp-ismail-adil-shah
+  layer: context
   ru: "Исмаил Адил-шах"
   en: "Ismail Adil Shah"
   life: "правил Биджапуром 1510–1534"
@@ -886,9 +991,11 @@
     ru: "Сын Юсуфа. Главный противник Кришнадевы; разбит им при Райчуре 19 мая 1520 г., но при Ачьюте вернул Райчур. Соперник португальцев за Гоа и торговлю конями."
     en: "Son of Yusuf. Krishnadeva's chief opponent; defeated by him at Raichur on 19 May 1520, but under Achyuta regained Raichur. A rival of the Portuguese for Goa and the horse trade."
   sources: ["Sewell, A Forgotten Empire (1900), p. 137–149, 408"]
+  same_as: "@ismail-adil-shah"
   events: [hv-1510-horses-for-vijayanagara, hv-1520-raichur]
 
 - id: hp-mahmud-shah-bahmani
+  layer: context
   ru: "Махмуд-шах II Бахмани"
   en: "Mahmud Shah II Bahmani"
   life: "правил 1482/83–1518"
@@ -900,6 +1007,7 @@
   events: [hv-1490-deccan-sultanates]
 
 - id: hp-ahmad-nizam-shah
+  layer: context
   ru: "Ахмад Низам-шах"
   en: "Ahmad Nizam Shah"
   life: "правил Ахмаднагаром 1490–1508"
@@ -911,6 +1019,7 @@
   events: [hv-1490-deccan-sultanates]
 
 - id: hp-domingos-paes
+  layer: context
   ru: "Домингуш Паиш"
   en: "Domingos Paes"
   life: "в Виджаянагаре ок. 1520–22"
@@ -922,6 +1031,7 @@
   events: [hv-1520-paes-vijayanagara]
 
 - id: hp-fernao-nuniz
+  layer: context
   ru: "Фернан Нуниш"
   en: "Fernão Nuniz"
   life: "в Виджаянагаре ок. 1535–37"
@@ -934,6 +1044,7 @@
 
 # ── Этап 2: Северная Индия ──
 - id: hp-bahlul-lodi
+  layer: context
   ru: "Бахлул Лоди"
   en: "Bahlul Lodi"
   life: "правил Дели 1451–1489"
@@ -945,6 +1056,7 @@
   events: [hv-1476-jaunpur-bahlul]
 
 - id: hp-kabir-hist
+  layer: context
   ru: "Кабир"
   en: "Kabir"
   life: "ок. 1440 – ок. 1518 (по Уэсткотту)"
@@ -954,9 +1066,11 @@
     en: "Historical note (his meeting with Jagannatha Dasa is in the lila database). A weaver of a Muslim family, by tradition a disciple of Ramananda; he sang of Rama-Hari and His Name, denouncing both brahmanical formalism and the Muslim legalists. By tradition he was brought before Sikandar Lodi; he died at Maghar. His followers kept a math in Puri."
   sources: ["Westcott, Kabir and the Kabir Panth (1907), p. 22–34, 97"]
   same_as: "@kabir"
+  lila_links: [ev-kabir-in-puri]
   events: [hv-1495-sikandar-jaunpur-kabir, hv-1518-kabir-maghar]
 
 - id: hp-bodhan
+  layer: context
   ru: "Бодхан (Джодхан), пандит"
   en: "Bodhan (Jodhan), the pandit"
   life: "казнён ок. 1490-х"
@@ -968,6 +1082,7 @@
   events: [hv-1495-sikandar-jaunpur-kabir]
 
 - id: hp-nanak
+  layer: context
   ru: "Гуру Нанак"
   en: "Guru Nanak"
   life: "1469 – 1538/39"
@@ -976,9 +1091,11 @@
     ru: "Уроженец Пенджаба, проповедник единого Бога и памятования Его Имени. По сикхским житиям, обошёл Индию; в восточном странствии побывал в Бенаресе, Гае, Камарупе и Пури, где пел гимн-арати. Пережил разорение Сайидпура Бабуром; умер в Картарпуре."
     en: "A native of the Panjab, preacher of the one God and remembrance of His Name. By the Sikh lives he travelled across India; on his eastern journey he visited Benares, Gaya, Kamarupa and Puri, where he sang his arati hymn. He lived through Babur's sack of Saiyidpur and died at Kartarpur."
   sources: ["Macauliffe, The Sikh Religion I (1909), p. 1–191"]
+  same_as: "@nanak"
   events: [hv-1506-nanak-at-puri, hv-1520-saiyidpur, hv-1539-nanak-death]
 
 - id: hp-rana-sanga
+  layer: context
   ru: "Рана Санга (Санграма Сингх)"
   en: "Rana Sanga (Sangram Singh)"
   life: "правил Меваром 1508–1528"
@@ -987,9 +1104,11 @@
     ru: "Сильнейший индусский государь севера в 1520-е гг.: разбил Махмуда Хилджи Малвского и отнял его земли. Бабур считал его вторым из двух великих индусских царей после раджи Виджаянагары. Возглавил союз раджпутов против Бабура и был разбит при Кханве (1527)."
     en: "The strongest Hindu ruler of the north in the 1520s: he defeated Mahmud Khilji of Malwa and took his lands. Babur counted him the second of the two great Hindu kings after the raja of Vijayanagara. He led the Rajput alliance against Babur and was defeated at Khanwa (1527)."
   sources: ["Babur-nama, tr. Beveridge II (1922), p. 482–483, 557–576"]
+  same_as: "@rana-sanga"
   events: [hv-1526-babur-rulers-of-hindustan, hv-1527-khanwa]
 
 - id: hp-muzaffar-shah-gujarat
+  layer: context
   ru: "Музаффар-шах II Гуджаратский"
   en: "Muzaffar Shah II of Gujarat"
   life: "правил 1511–1526"
@@ -1001,6 +1120,7 @@
   events: [hv-1526-babur-rulers-of-hindustan]
 
 - id: hp-mahmud-khilji-malwa
+  layer: context
   ru: "Махмуд II Хилджи Малвский"
   en: "Mahmud II Khilji of Malwa"
   life: "правил 1511–1531"
@@ -1013,6 +1133,7 @@
 
 # ── Этап 2: португальцы и их бенгальские собеседники ──
 - id: hp-joao-coelho
+  layer: context
   ru: "Жуан Коэлью"
   en: "João Coelho"
   life: "в Бенгалии ок. 1516–1518"
@@ -1024,6 +1145,7 @@
   events: [hv-1517-silveira-chittagong]
 
 - id: hp-lopo-soares
+  layer: context
   ru: "Лопу Соариш ди Албергария"
   en: "Lopo Soares de Albergaria"
   life: "губернатор Португальской Индии 1515–1518"
@@ -1035,6 +1157,7 @@
   events: [hv-1517-silveira-chittagong]
 
 - id: hp-ruy-vaz-pereira
+  layer: context
   ru: "Руй Ваш Перейра"
   en: "Ruy Vaz Pereira"
   life: "в Бенгалии 1526"
@@ -1046,6 +1169,7 @@
   events: [hv-1526-ruy-vaz-pereira]
 
 - id: hp-shihabuddin-merchant
+  layer: context
   ru: "Ходжа Шихаб-ад-дин"
   en: "Khwaja Shihab-ud-din"
   life: "в Бенгалии ок. 1526–1533"
@@ -1057,6 +1181,7 @@
   events: [hv-1526-ruy-vaz-pereira, hv-1528-melo-captivity]
 
 - id: hp-khuda-bakhsh-khan
+  layer: context
   ru: "Худа-Бахш-хан (Кодавашкан)"
   en: "Khuda Bakhsh Khan (Codavascam)"
   life: "наместник Чакарии ок. 1528"
@@ -1068,6 +1193,7 @@
   events: [hv-1528-melo-captivity]
 
 - id: hp-nuno-da-cunha
+  layer: context
   ru: "Нуну да Кунья"
   en: "Nuno da Cunha"
   life: "губернатор Португальской Индии 1529–1538"
@@ -1079,6 +1205,7 @@
   events: [hv-1533-melo-embassy-seized, hv-1534-chittagong-burned, hv-1535-teliagarhi-portuguese, hv-1536-portuguese-customs-houses]
 
 - id: hp-antonio-da-silva-menezes
+  layer: context
   ru: "Антониу да Силва Менезеш"
   en: "António da Silva Menezes"
   life: "в Бенгалии 1534"
@@ -1090,6 +1217,7 @@
   events: [hv-1534-chittagong-burned]
 
 - id: hp-diogo-rebelo
+  layer: context
   ru: "Диогу Ребелу"
   en: "Diogo Rebelo"
   life: "в Бенгалии 1535–36"
@@ -1102,6 +1230,7 @@
 
 # ── Этап 2: учёные и поэты эпохи (исторические справки) ──
 - id: hp-maladhar-basu
+  layer: context
   ru: "Малладхар Басу (Гунараджа-хан)"
   en: "Maladhar Basu (Gunaraja Khan)"
   life: "XV в.; поэма — 1473–1480"
@@ -1111,9 +1240,11 @@
     en: "Historical note (as in the hagiographies — in the lila database). A kayastha of Kulinagrama who received from the sultan of Gauda the title 'Gunaraja Khan'. In 1473–1480 he rendered in Bengali the Tenth and Eleventh Cantos of the Bhagavata — the first Bengali retelling of the Bhagavata. Mahaprabhu praised his book and the Basu family of Kulinagrama."
   sources: ["material-culture/research/primary-sources.md, P21", "Stewart, History of Bengal (1813), p. 101–102"]
   same_as: "@gunaraja-khan"
+  lila_links: [ev-ramakeli-rupa-sanatana, ev-kulinagrama-glory]
   events: [hv-1474-yusuf-shah, hv-1500-hindu-officials-court]
 
 - id: hp-raghunatha-shiromani-hist
+  layer: context
   ru: "Рагхунатха Широмани"
   en: "Raghunatha Shiromani"
   life: "кон. XV – XVI в."
@@ -1126,6 +1257,7 @@
   events: [hv-1505-navya-nyaya-didhiti, hv-1555-raghunandana-tattva]
 
 - id: hp-raghunandana-smarta
+  layer: context
   ru: "Рагхунандана Бхаттачарья (смарта)"
   en: "Raghunandana Bhattacharya (the smarta)"
   life: "XVI в."
@@ -1134,9 +1266,11 @@
     ru: "Навадвипский смарта, сведший в «Аштавимшати-таттву» правила календаря, чистоты, брака, шраддхи и наследства; его свод стал законом бенгальских индусов на века. Не путать с Рагхунанданой Тхакуром из Шрикханды. Предание о его учёбе у Сарвабхаумы вместе с Чайтаньей житиями не подтверждается."
     en: "A smarta of Navadvipa who gathered into the Ashtavimshati-tattva the rules of the calendar, purity, marriage, shraddha and inheritance; his code became the law of Bengali Hindus for centuries. Not to be confused with Raghunandana Thakura of Shrikhanda. The tradition of his studying under Sarvabhauma together with Chaitanya is not confirmed by the hagiographies."
   sources: ["D. C. Sen, History of Bengali Language and Literature (1911), p. 74–75", "material-culture/research/smriti-facts.md"]
+  same_as: "@raghunandana-smarta"
   events: [hv-1555-raghunandana-tattva]
 
 - id: hp-basoahpyu
+  layer: context
   ru: "Басоахпью (Калима-шах)"
   en: "Basoahpyu (Kalima Shah)"
   life: "правил Араканом с ок. 1459"
@@ -1148,6 +1282,7 @@
   events: [hv-1459-arakan-chittagong]
 
 - id: hp-vijaya-manikya
+  layer: context
   ru: "Виджая Маникья"
   en: "Vijaya Manikya"
   life: "XVI в.; правил ок. 1532–1564"
