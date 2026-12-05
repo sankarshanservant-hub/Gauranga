@@ -19,7 +19,7 @@
 | 5 | road-to-puri | **Дорога в Пури: путь, переправы, сборщики пошлин, опасности.** Маршрут вдоль Ганги и через Орисcу, граница Гауды и Ориссы, Ремуна, Яджапур, Катак; ежегодный поход бенгальских преданных. | Путь после санньясы, ежегодные походы преданных с Шиванандой | `transport.yaml`, `puri.yaml` (ferries-tolls, raghava-jhali), `life.yaml` (gauda-orissa-war, dacoits), `regions.yaml`, `worship.yaml` (Ремуна, Сакши-Гопал) | 1 | ✅ |
 | 6 | tols-navadvipa | **Толы Навадвипы: как учились.** Пашшала и мел, тол при доме пандита, Калапа и ньяя, рукописи и пальмовый лист, диспуты и «свиток победы». | Учёба Нимая у Гангадаса, своя школа, победа над Кешавой Кашмири | `society.yaml` (pathshala, sastra-subjects, scholars-debate, sacred-books), `town.yaml` (tol-school, manuscript-ink), `rites.yaml` (vidyarambha), `etiquette.yaml` (scholar-titles) | 1 | ✅ |
 | 7 | bengali-year | **Год бенгальца: сезоны, праздники, работы.** Шесть времён года, лунный календарь, рисовый год, праздники вайшнавов и соседей, чатурмасья. | Календарь игры, сезонные события, праздники | `weather.yaml`, `life.yaml` (lunar-calendar, rice-year, chaturmasya), `worship.yaml` (festival-year), `food.yaml` (food-calendar), `shunya.yaml` (sp-farming-year), `hbv.yaml` (karttika, dola) | 1 | ✅ |
-| 8 | puri-prataparudra | **Пури при Пратапарудре: храм, махапрасад, Ратха-ятра.** Царь-метельщик, дайты, снана-ятра, базар прасада, Гундича. | Все лилы в Пури | `puri.yaml`, `cult.yaml`, `epoch.yaml` (prasad-bazar, jagannatha-six-baths), `worship.yaml` (jagannatha-darshan) | 2 | ⬜ |
+| 8 | puri-prataparudra | **Пури при Пратапарудре: храм, махапрасад, Ратха-ятра.** Царь-метельщик, дайты, снана-ятра, базар прасада, Гундича. | Все лилы в Пури | `puri.yaml`, `cult.yaml`, `epoch.yaml` (prasad-bazar, jagannatha-six-baths), `worship.yaml` (jagannatha-darshan) | 2 | ✅ |
 | 9 | hussain-shah-bengal | **Бенгалия Хусейн-шаха и вайшнавы.** Султан, Гауда, Рамакели, Рупа и Санатана на службе, Кази, сборщики податей. | Рамакели 1514, тюрьма Санатаны, Кази, Гопинатха Паттанаяк | `society.yaml`, `epoch.yaml` (gauda-citadel), `pires.yaml` (habshi-court), `history/rulers.md` (только чтение) | 2 | ⬜ |
 | 10 | clothes-and-look | **Одежда и облик.** Дхоти и уттарья, сари без блузы, ткани и краски, тилака и шикха, украшения, кудри Нимая. | Облик персонажей игры | `dress.yaml`, `dress2.yaml`, `costumes.yaml`, `hbv.yaml` (тилака) | 1 | ⬜ |
 | 11 | womens-life | **Жизнь женщины.** Шачи, Лакшмиприя, Вишнуприя, Малини, Сита Тхакурани: дом, обеты, улу-дхвани, роды, вдовство. | Женская половина дома, свадьбы, рождение | `rites.yaml`, `chandimangal.yaml`, `smriti.yaml` (widow-life), `etiquette.yaml` (women-modesty) | 2 | ⬜ |
@@ -43,3 +43,8 @@
 ## Журнал
 
 - 2026-12-05 — план составлен (28 тем, из них 1 написана ранее). Статусы обновляются после каждой статьи.
+- 2026-12-05 — написаны 8 статей (RU+EN, по 1600–2750 слов): day-in-navadvipa, mishra-house, shachi-kitchen,
+  money-prices, road-to-puri, tols-navadvipa, bengali-year, puri-prataparudra. Новых карточек не понадобилось.
+  Замечено для владельцев карточек: в `mc-king-attire` (dress2.yaml) ЧЧ Мадхья 14.129–130 описывает шествие Лакшми
+  на Хера-панчами, а не царское; в переводе ЧЧ Мадхья 3.56 «розовая вода» — в оригинале *сува̄сита джала*
+  («благоуханная вода»). Следующие по приоритету: clothes-and-look, childhood-nimai, sannyasi-life.
