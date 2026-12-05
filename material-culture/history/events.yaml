@@ -2503,3 +2503,73 @@
   period: P15
   evidence: epoch-source
   disputed: {ru: "Пратапарудра умер ок. 1540 г.; указание пролога на его повеление расходится с датой колофона (1572) — это рамка драмы, а не хроника.", en: "Prataparudra died c. 1540; the prologue's reference to his order conflicts with the colophon date (1572) — it is the drama's frame, not a chronicle."}
+
+# ═════════════ Этап 2: дополнения — Аракан, Трипура, дороги, храм Виттхалы ═════════════
+- id: hv-1459-arakan-chittagong
+  date: {year: 1459, precision: circa}
+  title: {ru: "Аракан занимает Читтагонг", en: "Arakan occupies Chittagong"}
+  text:
+    ru: "Около 1459 г., когда Бенгалией правил Барбак-шах, араканский царь Басоахпью из Мраук-У (столица с 1430 г.) захватывает Читтагонг. С тех пор буддийские цари Аракана носят наряду со своими мусульманские титулы и чеканят монету с мусульманским символом веры — знак власти над Читтагонгом. Главный морской порт Бенгалии на век становится спорной землёй между Гаудой, Араканом и Трипурой."
+    en: "Around 1459, while Barbak Shah ruled Bengal, the Arakanese king Basoahpyu of Mrauk-U (capital since 1430) seizes Chittagong. From then on the Buddhist kings of Arakan bear Muslim titles beside their own and strike coins with the Muslim creed — a token of sovereignty over Chittagong. Bengal's chief seaport becomes for a century a disputed land between Gauda, Arakan and Tripura."
+  kind: war
+  region: [bengal, other]
+  persons: [hp-basoahpyu, hp-barbak-shah]
+  places: ["#chattagrama"]
+  sources: ["Phayre, History of Burma (1883), p. 77–79", "Blochmann 1873, p. 28–29"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P01
+  evidence: later-chronicle
+
+- id: hv-1550-vijaya-manikya-tripura
+  date: {year: 1532, precision: range, to: 1564}
+  title: {ru: "Трипура при Виджая Маникье", en: "Tripura under Vijaya Manikya"}
+  text:
+    ru: "Горное царство Трипура на юго-востоке Бенгалии остаётся независимым; при Виджая Маникье, по «Айн-и Акбари», его войско исчисляется в двести тысяч пехоты и тысячу слонов, а столица — Удайпур (Рангамати) на Гумти. Летопись «Раджмала» говорит, что титул «Маникья» царям Трипуры пожаловали владыки Гауды, и помнит многочисленные набеги трипурских раджей на Силхет и Сонаргаон. Ещё в 1512–13 гг. Трипура отнимала у Гауды Читтагонг."
+    en: "The hill kingdom of Tripura in south-eastern Bengal remains independent; under Vijaya Manikya, by the Ain-i Akbari, its army numbers two hundred thousand foot and a thousand elephants, and its capital is Udaipur (Rangamati) on the Gumti. The chronicle Rajmala says that the title 'Manikya' was conferred on the Tripura kings by the lords of Gauda, and records many raids by the Tripura rajas on Sylhet and Sonargaon. As early as 1512–13 Tripura had taken Chittagong from Gauda."
+  kind: political
+  region: [bengal, other]
+  persons: [hp-vijaya-manikya]
+  places: ["#shrihatta", "#chattagrama"]
+  sources: ["Blochmann 1873, p. 25, 28–29 (по «Айн-и Акбари» и «Раджмале»)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P15
+  evidence: later-chronicle
+  disputed: {ru: "Блохман отмечает, что «Раджмалу» и «Айн» о времени Виджая Маникьи согласовать нельзя; годы правления 1532–1564 — по поздним спискам.", en: "Blochmann notes that the Rajmala and the Ain cannot be reconciled on Vijaya Manikya's time; the reign 1532–1564 follows later lists."}
+
+- id: hv-1541-sher-shah-road
+  date: {year: 1541, precision: range, to: 1545}
+  title: {ru: "Шер-шах строит большую дорогу от Сонаргаона до Инда", en: "Sher Shah builds the great road from Sonargaon to the Indus"}
+  text:
+    ru: "Став падишахом, Шер-шах проводит дорогу от Сонаргаона в Бенгалии до Нилаба на Инде — полторы тысячи косов. На каждой стоянке он ставит караван-сарай, у каждого коса роет колодец, сажает вдоль пути плодовые деревья для тени и велит кормить всех путников за казённый счёт, «без различия страны и веры». По этой дороге через Бихар, Каши и Праягу пойдут во Врадж и обратно бенгальские вайшнавы следующих поколений."
+    en: "Having become padishah, Sher Shah lays a road from Sonargaon in Bengal to the Nilab on the Indus — fifteen hundred kos. At every stage he builds a caravanserai, at every kos digs a well, plants fruit trees along the way for shade, and orders all travellers to be fed at public expense, 'without distinction of country or religion'. Along this road through Bihar, Kashi and Prayaga the Bengal Vaishnavas of the next generations would travel to Vraja and back."
+  kind: economic
+  region: [bengal, north-india]
+  persons: [hp-sher-shah]
+  places: ["#kashi", "#prayaga"]
+  sources: ["Stewart, History of Bengal (1813), p. 144"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P15
+  evidence: later-chronicle
+
+- id: hv-1520-vitthala-temple-hampi
+  date: {year: 1513, precision: range, to: 1565}
+  title: {ru: "Храм Виттхалы в Виджаянагаре", en: "The Vitthala temple at Vijayanagara"}
+  text:
+    ru: "Ещё до 1520 г. Кришнадева Рая начинает на берегу Тунгабхадры храм Виттхаласвами — Господа Виттхалы, Которому поклоняются и в Пандарпуре; храм стал самым богато украшенным в царстве. Строили его и при Ачьюте, и при Садашиве; 12 октября 1540 г. у этого храма Ачьюта жалует деревню близ Мадраса брахманам, знающим Веды. Работы, вероятно, прервало лишь разорение столицы в 1565 г.; каменная колесница храма стоит и поныне."
+    en: "Before 1520 Krishnadeva Raya begins on the bank of the Tungabhadra the temple of Vitthalasvami — Lord Vitthala, who is also worshipped at Pandharpur; it became the most ornate temple of the kingdom. It was built on under Achyuta and Sadashiva; on 12 October 1540 at this temple Achyuta grants a village near Madras to brahmanas learned in the Vedas. The work was probably stopped only by the destruction of the capital in 1565; the temple's stone chariot stands to this day."
+  kind: building
+  region: south-india
+  persons: ["@krishnadeva-raya", hp-achyuta-raya]
+  places: ["#vijayanagara", "#pandharpur"]
+  sources: ["Sewell, A Forgotten Empire (1900), p. 163, 178 (храм Виттхаласвами; надпись 12.10.1540 по Кильхорну)"]
+  hagiography: []
+  lila_events: [ev-ranga-puri-pandharpur]
+  items: []
+  period: P14
+  evidence: epoch-source

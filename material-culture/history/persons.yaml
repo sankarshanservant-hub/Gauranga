@@ -11,7 +11,7 @@
     ru: "Сын Насир-ад-дина Махмуд-шаха I. Первым стал в большом числе покупать абиссинских рабов и ставить их на высокие должности — так при дворе Гауды выросла сила хабши. Его именем назван саркар Барбакабад. Покровительствовал учёным и поэтам; при нём начинал Малладхар Басу."
     en: "Son of Nasir-ud-din Mahmud Shah I. He was the first to buy Abyssinian slaves in large numbers and give them high office — so the Habshi power grew at the court of Gauda. The sarkar of Barbakabad bears his name. He patronised scholars and poets; Maladhar Basu began his work under him."
   sources: ["Stewart, History of Bengal (1813), p. 100–101", "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 43–44 n."]
-  events: [hv-1459-barbak-shah]
+  events: [hv-1459-barbak-shah, hv-1459-arakan-chittagong]
 
 - id: hp-yusuf-shah
   ru: "Шамс-ад-дин Юсуф-шах"
@@ -378,7 +378,7 @@
     ru: "Сверстник Махапрабху, начинавший мелким джагирдаром в Бихаре. Разбил бенгальские войска у Сураджгарха (ок. 1534), взял Гауду (1538), изгнал Хумаюна после Чаусы (1539) и Каннауджа (1540) и стал падишахом. Устроил дороги с караван-сараями, почту и новую серебряную рупию. Погиб при осаде Калинджара в 1545 г. Не путать с @sher-khan — патханом, наместником в Уткале, обращённым Шьямананандой."
     en: "A contemporary of Mahaprabhu who began as a minor jagirdar in Bihar. He defeated Bengal's armies near Surajgarh (c. 1534), took Gauda (1538), drove out Humayun after Chausa (1539) and Kannauj (1540) and became emperor. He built roads with caravanserais, a post and a new silver rupee. He was killed besieging Kalinjar in 1545. Not to be confused with @sher-khan, the Pathan governor in Utkala converted by Shyamananda."
   sources: ["Stewart, History of Bengal (1813), p. 118–125, 144", "Campos, History of the Portuguese in Bengal (1919), p. 36–41"]
-  events: [hv-1530-babur-death, hv-1534-surajgarh, hv-1535-teliagarhi-portuguese, hv-1538-gauda-falls, hv-1538-humayun-jannatabad, hv-1539-chausa, hv-1545-sher-shah-death]
+  events: [hv-1530-babur-death, hv-1534-surajgarh, hv-1535-teliagarhi-portuguese, hv-1538-gauda-falls, hv-1538-humayun-jannatabad, hv-1539-chausa, hv-1545-sher-shah-death, hv-1541-sher-shah-road]
 
 # ───────────── Португальцы (продолжение) ─────────────
 - id: hp-martim-afonso-de-melo
@@ -819,7 +819,7 @@
     en: "Historical note (as in the hagiographies — in the lila database). The greatest sovereign of Vijayanagara. He took Udayagiri (1513), Kondavidu (1515) and Kondapalle from Orissa and reached Rajamahendri and Simhachalam; he sealed peace by marrying Prataparudra's daughter. In 1520 he defeated Bijapur at Raichur. He brought the Bala-Krishna Deity from Udayagiri to his capital and built a temple for Him; he patronised poets and wrote in Telugu and Sanskrit himself. The Portuguese Paes and Nuniz described him."
   sources: ["Sewell, A Forgotten Empire (1900), p. 112–165, 236–290"]
   same_as: "@krishnadeva-raya"
-  events: [hv-1509-krishnadeva-accession, hv-1513-udayagiri-balakrishna, hv-1517-krishnadeva-peace, hv-1520-raichur, hv-1530-achyuta-accession]
+  events: [hv-1509-krishnadeva-accession, hv-1513-udayagiri-balakrishna, hv-1517-krishnadeva-peace, hv-1520-raichur, hv-1530-achyuta-accession, hv-1520-vitthala-temple-hampi]
 
 - id: hp-saluva-narasimha-hist
   ru: "Салува Нарасимха"
@@ -853,7 +853,7 @@
     ru: "Наследовал Кришнадеве. Хронист Нуниш, писавший при нём, рисует его слабым и жестоким; при нём Биджапур вернул Райчур, а придворные Рама Рая и его братья набрали силу."
     en: "Succeeded Krishnadeva. The chronicler Nuniz, writing in his reign, paints him as weak and cruel; under him Bijapur regained Raichur, and the courtiers Rama Raya and his brothers grew powerful."
   sources: ["Sewell, A Forgotten Empire (1900), p. 165–180"]
-  events: [hv-1530-achyuta-accession, hv-1542-sadashiva-rama-raya]
+  events: [hv-1530-achyuta-accession, hv-1542-sadashiva-rama-raya, hv-1520-vitthala-temple-hampi]
 
 - id: hp-rama-raya
   ru: "Рама Рая (Арвиду)"
@@ -1135,3 +1135,25 @@
     en: "A smarta of Navadvipa who gathered into the Ashtavimshati-tattva the rules of the calendar, purity, marriage, shraddha and inheritance; his code became the law of Bengali Hindus for centuries. Not to be confused with Raghunandana Thakura of Shrikhanda. The tradition of his studying under Sarvabhauma together with Chaitanya is not confirmed by the hagiographies."
   sources: ["D. C. Sen, History of Bengali Language and Literature (1911), p. 74–75", "material-culture/research/smriti-facts.md"]
   events: [hv-1555-raghunandana-tattva]
+
+- id: hp-basoahpyu
+  ru: "Басоахпью (Калима-шах)"
+  en: "Basoahpyu (Kalima Shah)"
+  life: "правил Араканом с ок. 1459"
+  role: {ru: "царь Аракана, захвативший Читтагонг", en: "king of Arakan who took Chittagong"}
+  summary:
+    ru: "Сын Менг Кхари (Али-хана). Около 1459 г. занял Читтагонг, воспользовавшись слабостью Барбак-шаха; чеканил монету с мусульманским символом веры и потому известен в араканских хрониках как «Калима». Погиб при мятеже собственного сына."
+    en: "Son of Meng Khari (Ali Khan). Around 1459 he took Chittagong, exploiting Barbak Shah's weakness; he struck coins with the Muslim creed and is therefore known in Arakanese chronicles as 'Kalima'. He died in a rebellion by his own son."
+  sources: ["Phayre, History of Burma (1883), p. 78–79"]
+  events: [hv-1459-arakan-chittagong]
+
+- id: hp-vijaya-manikya
+  ru: "Виджая Маникья"
+  en: "Vijaya Manikya"
+  life: "XVI в.; правил ок. 1532–1564"
+  role: {ru: "царь Трипуры", en: "king of Tripura"}
+  summary:
+    ru: "Царь независимой Трипуры, названный в «Айн-и Акбари» с огромным войском пехоты и слонов; столица — Удайпур на Гумти. Трипурские раджи при нём и его предшественниках совершали набеги на Силхет и Сонаргаон и спорили с Гаудой и Араканом за Читтагонг."
+    en: "King of independent Tripura, credited in the Ain-i Akbari with a huge army of foot and elephants; capital Udaipur on the Gumti. The Tripura rajas in his and his predecessors' time raided Sylhet and Sonargaon and contended with Gauda and Arakan for Chittagong."
+  sources: ["Blochmann 1873, p. 28–29"]
+  events: [hv-1550-vijaya-manikya-tripura]
