@@ -1,0 +1,89 @@
+# Карточки по K. T. Achaya, Indian Food: A Historical Companion (1994) — исполнитель achaya-comp.
+# Выписки — research/achaya-comp-facts.md; журнал — research/achaya-comp-log.md.
+
+- id: mc-kaccha-pakka
+  title: {ru: "Пища «на воде» и пища «на гхи»: что можно делить с чужими", en: "Food cooked in water and food cooked in ghee: what may be shared"}
+  rubric: kitchen
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Разделение пищи на сваренную в воде (сев.-инд. *каччи*) и приготовленную на гхи (*пакки*) описано Ачаей по
+      этнографии XX в. (канъякубджи Уттар-Прадеша) и дхармашастрам — Achaya 1994, p. 62–65. В Бенгалии эпохи эти
+      северные термины не засвидетельствованы (в наших переводах житий их нет), поэтому карточка — реконструкция. Жития
+      показывают следствия: сладости и жареное в гхи Дамаянти хранятся долго и едут в Пури за сотни миль (ЧЧ Антья
+      10.25, 10.39); махапрасад Джаганнатхи принимают из любых рук (см. mc-mahaprasad), а домашний рис и дал готовят
+      только «свои» и только для Господа (ЧБ Ади 5.18–31).
+    en: >-
+      The division of food into that boiled in water (N. Indian *kaccha*) and that cooked with ghee (*pakka*) is
+      described by Achaya from 20th-century ethnography (the Kanyakubjas of Uttar Pradesh) and the dharmashastras —
+      Achaya 1994, pp. 62–65. These northern terms are not attested for Bengal of the period (they do not occur in our
+      translations of the hagiographies), so the card is a reconstruction. The hagiographies show its consequences:
+      Damayanti's sweets and ghee-fried foods keep for a long time and travel hundreds of miles to Puri (CC Antya 10.25,
+      10.39); Jagannatha's mahaprasada is accepted from any hand (see mc-mahaprasad), while home rice and dal are cooked
+      only by "one's own" and only for the Lord (CB Adi 5.18–31).
+  text:
+    ru: >-
+      Индийская кухня делит пищу не только по вкусу, но и по чистоте. Рис, дал, кхичри, сваренные в воде на домашнем
+      очаге, — самая «строгая» еда: её варят заново к каждой трапезе и едят только в своём кругу, а вчерашняя считается
+      нечистой. Пища, которая первым делом коснулась гхи, — жареные сладости, пури, обжаренный рис, — выше и прочнее: её
+      можно везти в дорогу, хранить месяцами и принимать из других рук. Так, угощений из мешков Рагхавы, приготовленных
+      на гхи, Господу хватало в Пури на целый год. Для вайшнава же над всеми этими правилами — прасад: махапрасад Джаганнатхи чист
+      всегда и для всех.
+    en: >-
+      Indian cooking divides food not only by taste but by purity. Rice, dal and khichri boiled in water on the home
+      hearth are the "strictest" food: cooked afresh for every meal and eaten only within one's own circle, while
+      yesterday's is counted impure. Food whose first contact was with ghee — fried sweets, puris, rice parched in ghee —
+      ranks higher and keeps better: it can be taken on a journey, stored for months and accepted from other hands. So
+      the ghee-cooked delicacies from Raghava's bags lasted the Lord in Puri for a whole year. For a Vaishnava, though, prasada stands
+      above all these rules: Jagannatha's mahaprasada is always pure, for everyone.
+  hagiography: ["ЧЧ Антья 10.14–25", "ЧЧ Антья 10.39", "ЧБ Ади 5.18–31"]
+  sources: ["Achaya, Indian Food: A Historical Companion (1994), p. 62–63 (kaccha and pucca foods)",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 65 (Box 10: Hindu food taxonomy)"]
+  images: []
+  game: {model: "два подноса: глиняный горшок с варёным рисом (только для своих) и корзинка с жареными в гхи сладостями (в дорогу)", where: ["mishra-house/kitchen"]}
+  todo: "Бенгальские названия этого разделения в текстах XVI–XIX вв. (Bose 1881? Ward 1817?) — найти PD-подтверждение."
+
+- id: mc-kitchen-purity
+  title: {ru: "Правила чистой стряпни: не пробовать, не прерываться, не оставлять на завтра", en: "Rules of pure cooking: no tasting, no leaving, nothing kept for tomorrow"}
+  rubric: kitchen
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Правила по Achaya 1994, p. 63–65 (этнография XX в. и дхармашастры): повар омывается и надевает выстиранную
+      несшитую одежду; кухню ставят рядом с местом поклонения, вдали от нечистот; повар не пробует еду во время готовки;
+      начав варить, не выходит до конца трапезы; воду пьют, не касаясь сосуда губами; вчерашняя пища нечиста; едят на
+      листьях, чтобы посуда не передавала осквернения. Жития эпохи подтверждают дух этих правил: кухню моют перед
+      стряпнёй для Вишну (ЧБ Ади 5.29–30, 5.48–49, 5.112); Мадхавендра Пури устыдился даже желания попробовать кхир
+      Гопинатхи прежде, чем его поднесли (ЧЧ Мадхья 4.119–121); прокисший рис, который у Львиных врат не едят и коровы,
+      Рагхунатха моет и ест как прасад — и Господь отбирает у него горсть (ЧЧ Антья 6.316–322). Подробности (несшитая
+      одежда, выход из кухни) для Бенгалии XVI в. прямо не засвидетельствованы.
+    en: >-
+      Rules after Achaya 1994, pp. 63–65 (20th-century ethnography and the dharmashastras): the cook bathes and puts on
+      washed unstitched cloth; the kitchen stands beside the place of worship, away from refuse; the cook does not taste
+      while cooking; once cooking has begun, he does not leave until the meal is over; water is drunk without the lips
+      touching the vessel; yesterday's food is impure; meals are eaten on leaves so that no vessel carries pollution.
+      The hagiographies confirm the spirit of these rules: the kitchen is washed before cooking for Vishnu (CB Adi
+      5.29–30, 5.48–49, 5.112); Madhavendra Puri was ashamed of even wishing to taste Gopinatha's kshira before it was
+      offered (CC Madhya 4.119–121); stale rice that even cows at the Lion Gate will not eat Raghunatha washes and eats as
+      prasada — and the Lord snatches a handful from him (CC Antya 6.316–322). Details (unstitched cloth, leaving the
+      kitchen) are not directly attested for 16th-c. Bengal.
+  text:
+    ru: >-
+      Стряпня в доме вайшнава — служение, и у неё строгие правила. Готовит тот, кто омылся и надел чистую ткань, на
+      вымытой кухне; ничего не пробуют: первым вкушает Господь. Даже великий Мадхавендра Пури, лишь пожелав узнать вкус
+      кхира прежде подношения, устыдился и ушёл из храма. Воду пьют, не касаясь кувшина губами, а едят на свежем листе,
+      который потом выбрасывают. Вчерашняя еда считалась нечистой — но для прасада нет «вчерашнего»: Рагхунатха Даса
+      собирал у Львиных врат прокисший прасад, отмывал его и ел, а Махапрабху, отняв горсть, назвал это лакомством.
+    en: >-
+      Cooking in a Vaishnava home is service, and it has strict rules. The cook has bathed and put on clean cloth, the
+      kitchen is washed, and nothing is tasted: the Lord eats first. Even the great Madhavendra Puri, merely wishing to
+      know the taste of the kshira before it was offered, felt ashamed and left the temple. Water is drunk without the
+      lips touching the jug, and food is eaten from a fresh leaf that is thrown away afterwards. Yesterday's food was
+      counted impure — but for prasada there is no "yesterday": Raghunatha Dasa gathered stale prasada at the Lion Gate,
+      washed it and ate it, and Mahaprabhu, snatching a handful, called it a delicacy.
+  hagiography: ["ЧБ Ади 5.29–30", "ЧБ Ади 5.48–49", "ЧБ Ади 5.112", "ЧЧ Мадхья 4.119–121", "ЧЧ Антья 6.316–322"]
+  sources: ["Achaya, Indian Food: A Historical Companion (1994), p. 62–64 (kaccha food, pollution and food, domestic cooking practices)",
+            "Achaya, Indian Food: A Historical Companion (1994), p. 65–66 (eating rituals)"]
+  images: []
+  game: {model: "повар в несшитой ткани у чулы; кувшин, из которого льют воду в рот, не касаясь губами", where: ["mishra-house/kitchen"]}
+  todo: "PD-подтверждение для Бенгалии (Ward 1817, Bose 1881: кухонная одежда, запрет пробовать)."
