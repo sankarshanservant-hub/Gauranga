@@ -124,8 +124,9 @@ def main():
                 errs.append(f'{i}: события {ev_id} нет в events.yaml')
     # лица из persons.yaml, не упомянутые ни в одном событии
     used = {p for e in events for p in (e.get('persons') or [])}
+    sa_of = {p.get('id'): p.get('same_as') for p in persons}
     for p in hp:
-        if p not in used:
+        if p not in used and sa_of.get(p) not in used:
             warns.append(f'{p}: не упомянут ни в одном событии')
 
     for w in warns:

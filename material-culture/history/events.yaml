@@ -426,7 +426,7 @@
     en: "The sultan leans on local men. The vizier is the Kayastha Gopinath Basu, called Purandar Khan; the captain of the bodyguard is Keshava Chhatri; the master of the mint is Anup; the personal physician is Mukunda Dasa of Shrikhanda. Two brahmana brothers, the future Rupa and Sanatana, serve under Persian titles — Dabir-i-khas (private secretary) and Sakar Mallik — and live at Ramakeli near the capital, where their ponds Rupa-sagar and Sanatana-sagar can still be seen. Once the physician Mukunda, talking with the sultan on a high dais, saw a peacock-feather fan held over the king, remembered Krishna and fell senseless; the sultan himself brought him round and understood that this was a saintly soul."
   kind: political
   region: bengal
-  persons: [hp-husain-shah, "@gauda-sultan", "@rupa-gosvami", "@sanatana-gosvami", "@keshava-vasu", "@mukunda-dasa", hp-gopinath-basu]
+  persons: [hp-husain-shah, "@gauda-sultan", "@rupa-gosvami", "@sanatana-gosvami", "@keshava-vasu", "@mukunda-dasa", hp-gopinath-basu, hp-anup-mint, hp-gaur-mallik]
   places: ["#gauda", "#ramakeli"]
   sources: ["Sarkar (ed.), History of Bengal II (1948), p. 151–152 (через scholarship-facts № 96)", "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 34", "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 3–4 (через scholarship-facts № 115, 121)"]
   hagiography: ["ЧЧ Мадхья 1.175–181", "ЧЧ Мадхья 15.121–127", "ЧЧ Мадхья 19.18–30"]
@@ -1515,3 +1515,214 @@
   period: P15
   evidence: scholarship
   disputed: {ru: "Годы жизни Рагхунанданы и время свода известны приблизительно (ок. 1540–1570).", en: "Raghunandana's dates and those of the code are approximate (c. 1540–1570)."}
+
+# ═════════════ Этап 2 (2026-12-05): датированные надписи Хусейн-шахи по Блохману (1873) и края султаната ═════════════
+- id: hv-1459-khan-jahan-bagerhat
+  date: {year: 1459, precision: year}
+  title: {ru: "Кончина Хан Джахана — расчистителя Сундарбанов", en: "Death of Khan Jahan, the clearer of the Sundarbans"}
+  text:
+    ru: "В 1459 г. в Багерхате, среди проток и джунглей южной дельты, умирает Хан Джахан — воин и подвижник, которого местное предание считает первым расчистителем лесов Сундарбанов под пашню. Его мечеть и гробница стоят у реки Бхайрав; вся округа ещё при Акбаре звалась «Хавели Халифатабад» — «расчистка наместника». Сюда не мог подойти всадник, и позднее именно здесь царевич Нусрат при жизни отца чеканил свою монету. Для Бенгалии времени Махапрабху Хан Джахан — образ того, как пашня и мечеть шли рука об руку на восток дельты."
+    en: "In 1459 at Bagerhat, among the creeks and jungles of the southern delta, dies Khan Jahan — warrior and ascetic, whom local tradition remembers as the first to clear the Sundarban forests for the plough. His mosque and tomb stand by the Bhairab river; even under Akbar the district was called 'Haveli Khalifatabad', 'the vicegerent's clearance'. No horseman could reach it, and later Prince Nusrat struck his own coins here in his father's lifetime. For the Bengal of Mahaprabhu's day Khan Jahan stands for the way the plough and the mosque moved together into the eastern delta."
+  kind: religious
+  region: bengal
+  persons: [hp-khan-jahan-ali, hp-nusrat-shah]
+  places: []
+  sources: ["Blochmann, Contributions to the Geography and History of Bengal (1873), p. 19 (Хан Джахан ум. 1459; Халифатабад, монетный двор Нусрата)", "Blochmann 1873, p. 89 (монеты Нусрата-наследника из Халифатабада)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P01
+  evidence: later-chronicle
+  disputed: {ru: "Год смерти — по надписи на гробнице (1459), которую Блохман приводит по Уэстленду; «расчистки» Хан Джахана известны из местного предания.", en: "The year of death is from the tomb inscription (1459) cited by Blochmann after Westland; Khan Jahan's 'clearances' are known from local tradition."}
+
+- id: hv-1501-machain-mosque
+  date: {year: 1501, month: 12, day: 3, precision: exact}
+  title: {ru: "Соборная мечеть в Мачайне (Дакка): надпись Хусейн-шаха", en: "The congregational mosque at Machain (Dhaka): Husain Shah's inscription"}
+  text:
+    ru: "3 декабря 1501 г. в Мачайне, в парагане Баллалпур округа Дакка, освящают соборную (джами) мечеть; надпись на камне называет строителем «великого и щедрого царя Ала-ад-дунья ва-д-дина Абу-л-Музаффара Хусейн-шаха, сына Сейида Ашрафа аль-Хусейни». Это самая ранняя из точно датированных надписей Хусейн-шаха, найденных на востоке страны. От его царствования осталось больше надписей, чем от любого другого правителя Бенгалии: народ и через триста лет помнил «доброго Хусейн-шаха» от границ Ориссы до Брахмапутры. В эти годы юный Нимай учится в Навадвипе, а Рупа и Санатана уже служат при дворе."
+    en: "On 3 December 1501 at Machain, in pargana Ballalpur of the Dhaka district, a congregational (jami) mosque is consecrated; its inscription names the builder as 'the great and liberal king Ala-ud-dunya wa-ud-din Abul Muzaffar Husain Shah, son of Sayyid Ashraf al-Husaini'. It is the earliest exactly dated inscription of Husain Shah found in the east of the country. More inscriptions survive from his reign than from any other ruler of Bengal: three centuries later people still remembered 'good Husain Shah' from the Orissan border to the Brahmaputra. In these years young Nimai is studying in Navadvipa, and Rupa and Sanatana are already serving at court."
+  kind: building
+  region: bengal
+  persons: [hp-husain-shah]
+  places: ["#dhaka"]
+  sources: ["Blochmann 1873, p. 83–86 (список надписей Хусейн-шаха; надпись № 25 из Мачайна, 22 джумада I 907 г. х. = 3.12.1501)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P05
+  evidence: epoch-source
+
+- id: hv-1502-malda-madrasa-kamata
+  date: {year: 1501, precision: range, to: 1502}
+  title: {ru: "Медресе в Малде в память о покорении Камрупа и Каматы", en: "A madrasa at Malda commemorating the conquest of Kamrup and Kamata"}
+  text:
+    ru: "Взяв столицу Каматы и пройдя до реки Бар-Нади, Хусейн-шах оставил сына наместником в Хаджо, а победу отметил постройкой медресе в Малде; надпись на ней, датированная 907 г. х. (1501–02), называет покорёнными «Камруп и Камату». О походе на ахомов надпись ещё молчит — он, видимо, был позже и окончился гибелью всего войска в половодье. Малда лежит у самой Гауды; медресе было частью того учёного мира султаната, где готовили кази и чиновников."
+    en: "Having taken the capital of Kamata and advanced to the Bar Nadi river, Husain Shah left his son as governor at Hajo and marked the victory by building a madrasa at Malda; its inscription, dated AH 907 (1501–02), names 'Kamrup and Kamata' as conquered. Of a campaign against the Ahoms the inscription is still silent — it apparently came later and ended in the loss of the whole army in the floods. Malda lies close to Gauda; the madrasa belonged to the learned world of the sultanate where qazis and officials were trained."
+  kind: building
+  region: [bengal, other]
+  persons: [hp-husain-shah, hp-nilambar-kamata]
+  places: ["#maldah", "#gauda"]
+  sources: ["Gait, A History of Assam (1906), p. 43–45 (захват Каматапура, сын в Хаджо, медресе в Малде 1501–02; надпись 907 г. х. упоминает лишь Камруп и Камату)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P05
+  evidence: epoch-source
+  disputed: {ru: "У Гейта надпись сначала отнесена к Малде, в сноске — к Гауру; дата 907 г. х. = 1501–02.", en: "Gait first places the inscription at Malda, in a footnote at Gaur; the date AH 907 = 1501–02."}
+
+- id: hv-1502-husain-shah-bihar
+  date: {year: 1497, precision: range, to: 1503}
+  title: {ru: "Хусейн-шах в Бихаре: надписи в Монгхире, Бонхаре и Черане", en: "Husain Shah in Bihar: inscriptions at Monghyr, Bonhara and Cheran"}
+  text:
+    ru: "Надписи показывают, как далеко на запад шла власть Гауды в юность Нимая. В Монгхире на Ганге надпись 903 г. х. (1497–98) называет царевича Данияла; в Бонхаре (908 г. х., 1502–03) и Черане у Сарана (909 г. х., 1503–04) стоят постройки «при Хусейн-шахе» — значит, ему подчинялись почти весь Северный Бихар и западные края Южного Бихара. Ключом к Бенгалии с запада считали крепость Гархи у Кахалгаона — «как Сехван для Синда». Хроники потом говорят, что Бихар, Саран и Тирхут были уступлены, а Нусрат-шах вернул их; к тому времени, когда Санатана бежал через Хаджипур, это была пограничная земля между Гаудой и державой Лоди."
+    en: "Inscriptions show how far west the power of Gauda reached in Nimai's boyhood. At Monghyr on the Ganga an inscription of AH 903 (1497–98) names Prince Daniyal; at Bonhara (AH 908, 1502–03) and Cheran near Saran (AH 909, 1503–04) buildings rise 'in the reign of Husain Shah' — so nearly all of North Bihar and the western parts of South Bihar obeyed him. The fort of Garhi near Kahalgaon was reckoned the key to Bengal from the west, 'like Sehwan for Sind'. The chronicles later speak of Bihar, Saran and Tirhut being ceded and then recovered by Nusrat Shah; by the time Sanatana fled through Hajipur this was a borderland between Gauda and the Lodi realm."
+  kind: political
+  region: [bengal, north-india]
+  persons: [hp-husain-shah, hp-prince-daniyal, hp-nusrat-shah]
+  places: ["#munger", "#chhapra", "#hajipur"]
+  sources: ["Blochmann 1873, p. 11 (Монгхир 903, Бонхара 908, Черан 909; уступка и возврат Бихара; Гархи — ключ к Бенгалии)", "Blochmann 1873, p. 84 (список надписей № 1, 3, 4)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P05
+  evidence: epoch-source
+
+- id: hv-1505-shah-jalal-sylhet
+  date: {year: 1505, precision: year}
+  title: {ru: "Постройка при святилище Шах Джалала в Силхете", en: "A building at the shrine of Shah Jalal in Sylhet"}
+  text:
+    ru: "В 911 г. х. (1505) у дома-святилища шейха Джалала в Силхете (Шрихатте) возводят «благословенное здание»; надпись говорит, что строил его «великий хан Халис-хан, хранитель гардероба вне дворца, полководец и вазир округа Муаззамабад», в царствование Хусейн-шаха, а «повелел» — сам давно почивший святой, то есть по сновидению. Шрихатта — родина предков Господа и многих Его спутников; в Навадвипе жили целые улицы выходцев оттуда. Святилище Шах Джалала было для мусульман Шрихатты тем же, чем для индусов — тиртхи: местом паломничества и обетов."
+    en: "In AH 911 (1505) a 'blessed building' is raised beside the house-shrine of Shaikh Jalal at Sylhet (Srihatta); the inscription says it was built by 'the great Khan Khalis Khan, keeper of the wardrobe outside the palace, commander and vizier of the district of Muazzamabad', in Husain Shah's reign, and that the long-departed saint himself 'ordered' it — that is, in a dream. Srihatta was the homeland of the Lord's forefathers and of many of His companions; whole streets of Navadvipa were settled from there. For the Muslims of Srihatta the shrine of Shah Jalal was what the tirthas were for Hindus — a place of pilgrimage and vows."
+  kind: building
+  region: bengal
+  persons: [hp-husain-shah, hp-khalis-khan]
+  places: ["#shrihatta"]
+  sources: ["Blochmann 1873, p. 85–86 (надпись № 26 из Силхета, 911 г. х.)", "Blochmann 1873, p. 26 (Муаззамабад — округ между Мегхной и Силхетом)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P05
+  evidence: epoch-source
+
+- id: hv-1505-malda-jami-mosque
+  date: {year: 1505, precision: year}
+  title: {ru: "Соборная мечеть в Малде", en: "The congregational mosque at Malda"}
+  text:
+    ru: "В том же 911 г. х. (1505) в Малде, в нескольких милях от Гауды и Рамакели, освящают соборную мечеть с надписью от имени Хусейн-шаха. Малда — торговый город на Махананде, где ткали шёлк и бумажные ткани; по нему шли дороги к столице. Через восемь лет, осенью 1513 г., толпы, шедшие за Махапрабху в Рамакели, проходили этими же местами."
+    en: "In the same AH 911 (1505) a congregational mosque bearing Husain Shah's name is consecrated at Malda, a few miles from Gauda and Ramakeli. Malda was a market town on the Mahananda where silk and cotton cloth were woven, and the roads to the capital passed through it. Eight years later, in the autumn of 1513, the crowds following Mahaprabhu to Ramakeli passed through these same parts."
+  kind: building
+  region: bengal
+  persons: [hp-husain-shah]
+  places: ["#maldah", "#ramakeli"]
+  sources: ["Blochmann 1873, p. 85–86 (надпись № 27 из Малды, 911 г. х.)"]
+  hagiography: []
+  lila_events: [ev-gauda-sultan-sees-crowds]
+  items: []
+  period: P05
+  evidence: epoch-source
+
+- id: hv-1505-hijli-taj-khan
+  date: {year: 1505, precision: circa}
+  title: {ru: "Мусульманская округа в Хиджли у устья Хугли", en: "A Muslim lordship at Hijli at the mouth of the Hugli"}
+  text:
+    ru: "По преданию округа, около 1505 г., при Хусейн-шахе, Тадж-хан Маснад-и-Али и его брат Сикандар Пахлаван обосновались у устья реки Расулпур напротив острова Сагар и подчинили весь Хиджли; их род держал его около восьмидесяти лет. В росписи Тодар Мала этот край назван Малджхатта — то самое пограничье «Малджятха-дандапата», которым позднее правил брат Рамананды Гопинатха Паттанаяк. Устье Ганги было зыбкой границей: рядом Чхатрабхога, где в 1510 г. Господа переправляли в Ориссу тайком."
+    en: "According to district tradition, about 1505, under Husain Shah, Taj Khan Masnad-i-Ali and his brother Sikandar Pahlawan settled at the mouth of the Rasulpur river opposite Sagar Island and subdued all of Hijli; their family held it for some eighty years. In Todar Mal's rent-roll this tract is called Maljhatta — the very borderland, 'Maljyatha-dandapata', later governed by Ramananda's brother Gopinatha Pattanayaka. The mouth of the Ganga was a shifting frontier: close by lay Chhatrabhoga, where in 1510 the Lord was ferried secretly into Orissa."
+  kind: political
+  region: [bengal, orissa]
+  persons: [hp-taj-khan-hijli, "@gopinatha-pattanayaka"]
+  places: ["#hijli", "#malajathya-dandapata", "#chhatrabhoga", "#gangasagara"]
+  sources: ["Blochmann 1873, p. 17 (Хиджли = Малджхатта «Айн-и Акбари»; поселение Тадж-хана ок. 1505 по местным легендам)"]
+  hagiography: ["ЧЧ Антья 9.13–28 (Гопинатха Паттанаяк, правитель Малджятхи)"]
+  lila_events: [ev-gopinatha-pattanayaka-pardoned]
+  items: []
+  period: P05
+  evidence: later-chronicle
+  disputed: {ru: "Дата — по устному преданию округа; документальных свидетельств эпохи нет. Отождествление Малджхатты «Айна» с «Малджятха-дандапатой» ЧЧ — по совпадению названия и места.", en: "The date rests on district oral tradition; there is no contemporary record. Identifying the Ain's Maljhatta with the CC's 'Maljyatha-dandapata' rests on the name and location."}
+
+- id: hv-1510-akhi-sirajuddin-tomb
+  date: {year: 1510, precision: year}
+  title: {ru: "Врата гробницы шейха Ахи Сирадж-ад-дина в Гауде", en: "The gate of Shaikh Akhi Siraj-ud-din's tomb at Gauda"}
+  text:
+    ru: "В 916 г. х. (1510) Хусейн-шах ставит ворота к гробнице почитаемого шейха Ахи Сирадж-ад-дина — одного из первых суфийских наставников Гауды. Султан, сам из сейидов, щедро чтил святых своей веры, и надписи этих лет — больше о гробницах, вратах и мечетях, чем о войнах. Это тот же 1510 год, когда Нимай принял санньясу и ушёл в Пури, а война Гауды с Ориссой закрыла границу."
+    en: "In AH 916 (1510) Husain Shah builds the gate of the tomb of the venerated Shaikh Akhi Siraj-ud-din, one of the earliest Sufi teachers of Gauda. The sultan, himself of sayyid descent, honoured the saints of his faith generously, and the inscriptions of these years speak more of tombs, gates and mosques than of wars. It is the same year 1510 in which Nimai took sannyasa and went to Puri, while the war between Gauda and Orissa closed the frontier."
+  kind: building
+  region: bengal
+  persons: [hp-husain-shah]
+  places: ["#gauda"]
+  sources: ["Blochmann 1873, p. 86–87 (надписи № 28–29 из Гаура, 916 г. х.: двери гробниц, одна — шейха Ахи Сирадж-ад-дина)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P08
+  evidence: epoch-source
+  disputed: {ru: "В OCR дата первой из двух надписей читается то как 910, то как 916 г. х.; Блохман в общем списке даёт для Гаура две надписи 916 г. х. и одну 918 г. х.", en: "In the OCR the first of the two inscriptions reads as AH 910 or 916; Blochmann's summary list gives two Gaur inscriptions of AH 916 and one of 918."}
+
+- id: hv-1512-gauda-fort-gate
+  date: {year: 1512, precision: year}
+  title: {ru: "Новые ворота крепости Гауды", en: "A new gate of the Gauda fort"}
+  text:
+    ru: "В 918 г. х. (1512) в Гауде воздвигнуты ворота крепости с надписью: «Эти врата крепости построены в царствование возвышенного и щедрого царя... Хусейн-шаха». Столица одевалась в кирпич и терракоту; ворота цитадели вели к дворцу, сокровищнице и монетному двору. Через год с небольшим, осенью 1513 г., к этим стенам подойдёт с огромной толпой Махапрабху, и султан, расспросив о Нём, велит не чинить Ему препятствий."
+    en: "In AH 918 (1512) a gate of the fort is raised at Gauda with the inscription: 'This gate of the fort was built in the reign of the exalted and liberal king... Husain Shah'. The capital was clothing itself in brick and terracotta; the citadel gates led to the palace, the treasury and the mint. A little over a year later, in the autumn of 1513, Mahaprabhu would come near these walls with a vast crowd, and the sultan, having asked about Him, would order that no one hinder Him."
+  kind: building
+  region: bengal
+  persons: [hp-husain-shah]
+  places: ["#gauda", "#ramakeli"]
+  sources: ["Blochmann 1873, p. 87 (надпись № 30 из Гаура, 918 г. х. — «ворота крепости»)"]
+  hagiography: ["ЧЧ Мадхья 1.166–181"]
+  lila_events: [ev-gauda-sultan-sees-crowds]
+  items: [mc-gauda-citadel]
+  period: P12
+  evidence: epoch-source
+  disputed: {ru: "Какие именно ворота (Дакхил-дарваза, Гумти и т. п.) — по надписи не установлено.", en: "Which gate it was (Dakhil Darwaza, Gumti, etc.) cannot be settled from the inscription."}
+
+- id: hv-1524-mangalkot-mosque
+  date: {year: 1523, precision: range, to: 1524}
+  title: {ru: "Соборная мечеть в Мангалкоте", en: "The congregational mosque at Mangalkot"}
+  text:
+    ru: "В 930 г. х. (1523–24), в царствование «возвышенного царя, сына царя» Насир-ад-дина Нусрат-шаха, сына Хусейн-шаха, в Мангалкоте (округ Бардхаман) хан Мийан Муаззам, сын Мурада Хайдар-хана, строит соборную мечеть; плита чёрного базальта с надписью дожила до XIX в. Мангалкот — древний город на Аджае в Радха-деше, в нескольких часах пути от Катвы, где Господь принял санньясу, и от шрипатов Его спутников. Мечеть свидетельствует, что султанские наместники сидели и в глубине западной Бенгалии."
+    en: "In AH 930 (1523–24), in the reign of 'the exalted king, son of a king' Nasir-ud-din Nusrat Shah, son of Husain Shah, Khan Miyan Muazzam, son of Murad Haidar Khan, builds a congregational mosque at Mangalkot (Burdwan district); its black basalt slab with the inscription survived into the nineteenth century. Mangalkot is an ancient town on the Ajay in Radha-desha, a few hours from Katwa, where the Lord took sannyasa, and from the sripats of His companions. The mosque shows that the sultan's officers sat deep in western Bengal too."
+  kind: building
+  region: bengal
+  persons: [hp-nusrat-shah]
+  places: ["#mangalkot", "#katwa", "#radha-desha"]
+  sources: ["Blochmann 1873, p. 88 (надпись № 32 из Мангалкота, 930 г. х.)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P14
+  evidence: epoch-source
+
+- id: hv-1527-sikandarpur-kharid
+  date: {year: 1527, month: 4, day: 29, precision: exact}
+  title: {ru: "Мечеть в Сикандарпуре: Нусрат-шах на Гхагре", en: "A mosque at Sikandarpur: Nusrat Shah on the Ghaghra"}
+  text:
+    ru: "29 апреля 1527 г., через год после Панипата, «великий хан», начальник округа Харид, строит мечеть у Сикандарпура на правом берегу Гхагры (ныне Азамгарх) — «в царствование справедливого царя Нусрат-шаха, сына Хусейн-шаха». Надпись подтверждает слова хроник: Нусрат-шах держал весь Северный Бихар и даже зашёл за Гандак. Харид станет полем битвы через два года — у слияния Гхагры с Гангой Бабур разобьёт бенгальское войско и заключит мир с Нусратом."
+    en: "On 29 April 1527, a year after Panipat, 'the great Khan', commander of the district of Kharid, builds a mosque near Sikandarpur on the right bank of the Ghaghra (now Azamgarh) — 'in the reign of the just king Nusrat Shah, son of Husain Shah'. The inscription confirms the chronicles: Nusrat Shah held all of North Bihar and even crossed the Gandak. Kharid would become a battlefield two years later — near the confluence of the Ghaghra and the Ganga Babur would defeat the Bengal army and make peace with Nusrat."
+  kind: political
+  region: [bengal, north-india]
+  persons: [hp-nusrat-shah]
+  places: []
+  sources: ["Blochmann 1873, p. 88–89 (надпись № 33 из Сикандарпура, 27 раджаба 933 г. х. = 29.4.1527)", "Blochmann 1873, p. 11 (Нусрат за Гандаком)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P14
+  evidence: epoch-source
+
+- id: hv-1533-kalna-inscription
+  date: {year: 1533, precision: circa}
+  title: {ru: "Надпись Фируз-шаха III в Калне", en: "Firuz Shah III's inscription at Kalna"}
+  text:
+    ru: "В 939 г. х. (1532–33) в Калне на Ганге (Амбика-Кална) ставят постройку с надписью от имени Ала-ад-дина Фируз-шаха — сына Нусрат-шаха, правившего всего около трёх месяцев. Его имя знал лишь поздний «Рияз», и только эта плита да монета того же года подтвердили, что он действительно царствовал. Амбика-Кална — шрипат Гауридаса Пандита, где хранились Божества Гаура-Нитай; надпись показывает, что и в последний год земной лилы Господа на берегу Его Ганги правили наместники Гауды."
+    en: "In AH 939 (1532–33) a building is erected at Kalna on the Ganga (Ambika-Kalna) with an inscription in the name of Ala-ud-din Firuz Shah — Nusrat Shah's son, who reigned only about three months. His name was known only from the late Riyaz, and only this slab and a coin of the same year confirmed that he truly reigned. Ambika-Kalna is the sripat of Gauridasa Pandita, where the Deities of Gaura-Nitai were served; the inscription shows that in the last year of the Lord's earthly lila the governors of Gauda still ruled the banks of His Ganga."
+  kind: building
+  region: bengal
+  persons: [hp-firuz-shah-iii, "@gauridasa-pandita"]
+  places: ["#ambika-kalna"]
+  sources: ["Blochmann 1873, p. 89–90 (Калнская надпись Фируз-шаха III; монета 939 г. х.)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P15
+  evidence: epoch-source
+  disputed: {ru: "В OCR дата читается «959» — это опечатка: Блохман сам говорит, что монета 939 г. х. того же года, что и надпись. «Рияз» в рукописи Азиатского общества даёт Фирузу три года правления, Стюарт — три месяца.", en: "The OCR reads '959' — a misprint: Blochmann himself says a coin of AH 939 is of the same year as the inscription. The Asiatic Society MS of the Riyaz gives Firuz three years, Stewart three months."}
