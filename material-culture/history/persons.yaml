@@ -1,0 +1,92 @@
+# GoRuLila — исторические лица (только те, кого нет в lila-db/PERSONS.md). Формат — README.md.
+# Связь с lila-db: same_as — тег PERSONS.md, если это то же лицо под другим именем.
+
+# ───────────── Султаны Гауды ─────────────
+- id: hp-barbak-shah
+  ru: "Рукн-ад-дин Барбак-шах"
+  en: "Rukn-ud-din Barbak Shah"
+  life: "правил ок. 1459–1474"
+  role: {ru: "султан Бенгалии из дома Илйас-шахов", en: "Sultan of Bengal of the Ilyas Shahi house"}
+  summary:
+    ru: "Сын Насир-ад-дина Махмуд-шаха I. Первым стал в большом числе покупать абиссинских рабов и ставить их на высокие должности — так при дворе Гауды выросла сила хабши. Его именем назван саркар Барбакабад. Покровительствовал учёным и поэтам; при нём начинал Малладхар Басу."
+    en: "Son of Nasir-ud-din Mahmud Shah I. He was the first to buy Abyssinian slaves in large numbers and give them high office — so the Habshi power grew at the court of Gauda. The sarkar of Barbakabad bears his name. He patronised scholars and poets; Maladhar Basu began his work under him."
+  sources: ["Stewart, History of Bengal (1813), p. 100–101", "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 43–44 n."]
+  events: [hv-1459-barbak-shah]
+
+- id: hp-yusuf-shah
+  ru: "Шамс-ад-дин Юсуф-шах"
+  en: "Shams-ud-din Yusuf Shah"
+  life: "правил ок. 1474–1481"
+  role: {ru: "султан Бенгалии, сын Барбак-шаха", en: "Sultan of Bengal, son of Barbak Shah"}
+  summary:
+    ru: "Учёный правовед на троне: требовал еженедельных отчётов от кази и муфтиев, сам решал трудные тяжбы, запрещал вино. Умер бездетным, и знать посадила на трон юного родича Сикандара, а затем его дядю Фатх-шаха."
+    en: "A learned jurist on the throne: he demanded weekly reports from the qazis and muftis, decided hard cases himself and forbade wine. He died childless, and the nobles enthroned a young kinsman, Sikandar, and then his uncle Fath Shah."
+  sources: ["Stewart, History of Bengal (1813), p. 101–102"]
+  events: [hv-1474-yusuf-shah]
+
+- id: hp-fath-shah
+  ru: "Джалал-ад-дин Фатх-шах"
+  en: "Jalal-ud-din Fath Shah"
+  life: "правил ок. 1481–1487; убит в 1487"
+  role: {ru: "султан Бенгалии; правил в годы перед явлением Господа", en: "Sultan of Bengal; reigned in the years before the Lord's Advent"}
+  summary:
+    ru: "Сын Махмуд-шаха I, дядя Сикандара. Образованный правитель, пытался урезать власть евнухов и абиссинцев — и был убит ими руками подкупленной стражи-пайков. Историки (Бхадури) предполагают, что именно при нём, по Джаянанде, владыка Гауды по навету из Пиральи притеснял брахманов Навадвипы; в житиях имя султана не названо."
+    en: "Son of Mahmud Shah I, uncle of Sikandar. An educated ruler, he tried to curb the eunuchs and Abyssinians — and was killed by them through the bribed paik guard. Historians (Bhaduri) suggest that it was under him that, in Jayananda's account, the lord of Gauda persecuted the brahmanas of Navadvipa on a slander from Piralya; the hagiographies do not name the sultan."
+  sources: ["Stewart, History of Bengal (1813), p. 102–103", "Bhaduri, Social Formation in Medieval Bengal (2001), p. 236–237"]
+  events: [hv-1481-fath-shah, hv-1487-shahzada-coup]
+
+- id: hp-sultan-shahzada
+  ru: "Султан Шахзада (евнух Барбак)"
+  en: "Sultan Shahzada (the eunuch Barbak)"
+  life: "правил 1487, около 8 месяцев"
+  role: {ru: "старший евнух, захвативший трон Гауды", en: "chief eunuch who seized the throne of Gauda"}
+  summary:
+    ru: "Старший евнух дворца, по одним сведениям — абиссинец, по другим — бенгалец. Убив Фатх-шаха, сел на трон и раздал высшие должности своим товарищам-евнухам. Через восемь месяцев убит Маликом Андилем. Не путать с султаном Барбак-шахом."
+    en: "Chief eunuch of the palace — an Abyssinian by some accounts, a Bengali by others. Having killed Fath Shah he took the throne and gave the highest posts to his fellow eunuchs. Eight months later Malik Andil killed him. Not to be confused with Sultan Barbak Shah."
+  sources: ["Stewart, History of Bengal (1813), p. 103–106"]
+  events: [hv-1487-shahzada-coup, hv-1487-saifuddin-firuz]
+
+- id: hp-saifuddin-firuz
+  ru: "Сайф-ад-дин Фируз-шах (Малик Андиль)"
+  en: "Saif-ud-din Firuz Shah (Malik Andil)"
+  life: "правил 1487–ок. 1490"
+  role: {ru: "абиссинский полководец, султан Бенгалии", en: "Abyssinian general, Sultan of Bengal"}
+  summary:
+    ru: "Бывший раб-абиссинец, главнокомандующий при Фатх-шахе. Отомстив за господина, был избран султаном и правил около трёх лет, прославившись щедростью к бедным. С его именем связывают Фируз-минар в Гауде, мечеть и большой водоём."
+    en: "A former Abyssinian slave, commander-in-chief under Fath Shah. Having avenged his master, he was elected sultan and ruled about three years, famed for his generosity to the poor. The Firuz Minar at Gauda, a mosque and a great tank are associated with his name."
+  sources: ["Stewart, History of Bengal (1813), p. 103–107", "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 53"]
+  events: [hv-1487-saifuddin-firuz, hv-1489-firuz-minar]
+
+- id: hp-mahmud-shah-ii
+  ru: "Насир-ад-дин Махмуд-шах II"
+  en: "Nasir-ud-din Mahmud Shah II"
+  life: "правил ок. 1490–1491"
+  role: {ru: "номинальный султан Бенгалии", en: "nominal Sultan of Bengal"}
+  summary:
+    ru: "Юный султан, за которого правил визирь-абиссинец Хабш-хан. Убит Сиди Бадром (Музаффар-шахом). Чей он сын — Фируз-шаха или Фатх-шаха — хроники расходятся."
+    en: "A young sultan for whom the Abyssinian vizier Habsh Khan ruled. Killed by Sidi Badr (Muzaffar Shah). Whose son he was — Firuz Shah's or Fath Shah's — the chronicles disagree."
+  sources: ["Stewart, History of Bengal (1813), p. 107–108", "Babur-nama, tr. Beveridge, II (1922), p. 483"]
+  events: [hv-1490-mahmud-shah-ii]
+
+- id: hp-muzaffar-shah
+  ru: "Шамс-ад-дин Музаффар-шах (Сиди Бадр «Дивана»)"
+  en: "Shams-ud-din Muzaffar Shah (Sidi Badr 'Diwana')"
+  life: "правил ок. 1491–1493"
+  role: {ru: "последний абиссинский султан Бенгалии", en: "last Abyssinian Sultan of Bengal"}
+  summary:
+    ru: "Абиссинец, пробившийся к трону через два убийства. Правил жестоко, казнил знать и грабил подвластных раджей. Осаждённый восставшими вельможами, четыре месяца держал Гауду и погиб; на трон взошёл его визирь — Хусейн. Бабур приводит его в пример бенгальского обычая «кто убил царя — тот царь»."
+    en: "An Abyssinian who reached the throne through two murders. He ruled harshly, executing nobles and plundering subject rajas. Besieged by the rebel nobles, he held Gauda for four months and fell; his vizier Husain took the throne. Babur cites him as an example of the Bengali custom 'whoever kills the king is king'."
+  sources: ["Stewart, History of Bengal (1813), p. 108–109", "Babur-nama, tr. Beveridge, II (1922), p. 483"]
+  events: [hv-1490-mahmud-shah-ii, hv-1491-muzaffar-shah, hv-1493-husain-shah-accession]
+
+- id: hp-husain-shah
+  ru: "Ала-ад-дин Хусейн-шах (Сейид Хусейн; в житиях — Хусейн Хан, «Набоб Хусейн Шах», «владыка Гауды»)"
+  en: "Ala-ud-din Husain Shah (Sayyid Husain; in the hagiographies Husain Khan, 'Nawab Husain Shah', 'the lord of Gauda')"
+  life: "правил 1493/94–1519"
+  role: {ru: "султан Бенгалии при Махапрабху, основатель династии Хусейн-шахи", en: "Sultan of Bengal in Mahaprabhu's time, founder of the Husain Shahi dynasty"}
+  summary:
+    ru: "Сейид арабского рода, визирь Музаффар-шаха, избранный знатью на трон. Навёл порядок после абиссинской смуты, завоевал Камату, воевал с Ориссой, Трипурой и Араканом; при нём на службе — индусы Рупа и Санатана, Кешава Чхатри, лекарь Мукунда, визирь Гопинатх Басу. Хвалим бенгальскими поэтами как «Хусейн-раджа», а в ЧБ помянут как разрушитель храмов Ориссы. Услышав о Шри Чайтанье в Рамакели, велел не чинить Ему препятствий; по ЧЧ, в юности служил у Субуддхи Рая. Это тот, кого lila-db называет @gauda-sultan."
+    en: "A Sayyid of Arab descent, vizier of Muzaffar Shah, elected to the throne by the nobles. He restored order after the Abyssinian turmoil, conquered Kamata and fought Orissa, Tripura and Arakan; in his service were the Hindus Rupa and Sanatana, Keshava Chhatri, the physician Mukunda and the vizier Gopinath Basu. Bengali poets praise him as 'Husain-raja', while the CB remembers him as the destroyer of Orissa's temples. Hearing of Sri Chaitanya at Ramakeli he ordered that no one hinder Him; by the CC, in youth he had served Subuddhi Raya. He is the person lila-db tags as @gauda-sultan."
+  sources: ["Sarkar (ed.), History of Bengal II (1948), p. 143–152", "Stewart, History of Bengal (1813), p. 109–114", "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 33–35", "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 3"]
+  same_as: "@gauda-sultan"
+  events: [hv-1491-muzaffar-shah, hv-1493-husain-shah-accession, hv-1494-plunder-paiks-habshis, hv-1494-ekdala-residence]

@@ -1,0 +1,237 @@
+# GoRuLila — исторические события 1450–1560 (фон Гаура-лилы). Формат — README.md.
+# Проверка: python3 material-culture/history/check_history.py
+
+# ───────────── Бенгалия до явления: последние Илйас-шахи (1459–1487) ─────────────
+- id: hv-1459-barbak-shah
+  date: {year: 1459, precision: year}
+  title: {ru: "Барбак-шах на престоле Гауды; абиссинцы при дворе", en: "Barbak Shah on the throne of Gauda; Abyssinians at court"}
+  text:
+    ru: "В Гауде воцаряется Рукн-ад-дин Барбак-шах из дома Илйас-шахов. Первым из государей Индостана он стал во множестве покупать рабов из Абиссинии и даже возводить их в высокие чины. Абиссинцы-хабши служат стражей дворца и полководцами; через тридцать лет именно они перевернут трон. Именем Барбака ещё при Акбаре называли целый округ — Барбакабад."
+    en: "Rukn-ud-din Barbak Shah of the Ilyas Shahi house ascends the throne of Gauda. He is remembered as the first ruler in Hindustan to buy Abyssinian slaves in large numbers and even raise them to high rank. The Habshis serve as palace guards and generals; thirty years later they will overturn the throne itself. Even under Akbar a whole district still bore his name — Barbakabad."
+  kind: political
+  region: bengal
+  persons: [hp-barbak-shah]
+  places: ["#gauda"]
+  sources: ["Stewart, History of Bengal (1813), p. 100–101", "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 43–44 n. (саркар Барбакабад)"]
+  hagiography: []
+  lila_events: []
+  items: [mc-habshi-court]
+  period: P01
+  evidence: later-chronicle
+  disputed: {ru: "Годы Барбака по надписям и монетам — ок. 1459–1474; у Стюарта смерть в 879 г. х. (1474).", en: "Barbak's dates from inscriptions and coins are c. 1459–1474; Stewart gives his death in AH 879 (1474)."}
+
+- id: hv-1474-yusuf-shah
+  date: {year: 1474, precision: circa}
+  title: {ru: "Юсуф-шах — султан-законовед", en: "Yusuf Shah, the scholar-sultan"}
+  text:
+    ru: "После Барбака правит его сын Шамс-ад-дин Юсуф-шах. Хроники помнят его учёным правоведом: он требовал от кази и муфтиев еженедельных отчётов, сам разбирал запутанные тяжбы и запрещал вино при дворе. В эти годы в Кулинаграме Малладхар Басу, получивший от султана титул Гунараджа-хан, слагает бенгальскую «Шри Кришна-виджаю» — книгу, которую потом будет хвалить Махапрабху."
+    en: "After Barbak his son Shams-ud-din Yusuf Shah reigns. The chronicles remember him as a learned jurist: he demanded weekly reports from the qazis and muftis, decided tangled cases himself and banned wine at court. In these years at Kulinagrama Maladhar Basu, titled Gunaraja Khan by the sultan, composes the Bengali Sri Krishna-vijaya — a book Mahaprabhu would later praise."
+  kind: political
+  region: bengal
+  persons: [hp-yusuf-shah, "@gunaraja-khan"]
+  places: ["#gauda", "#kulinagrama"]
+  sources: ["Stewart, History of Bengal (1813), p. 101–102", "Sarkar (ed.), History of Bengal II (1948), p. 152 (покровительство литературе; через scholarship-facts № 97)"]
+  hagiography: ["ЧЧ Мадхья 15.98–100 (Господь хвалит Гунараджу Хана)"]
+  lila_events: []
+  items: []
+  period: P01
+  evidence: later-chronicle
+  disputed: {ru: "Правление — ок. 1474–1481; Стюарт даёт ему 7,5 лет и смерть в 887 г. х. (1482). «Шри Кришна-виджая» начата, по колофону, в 1473 г. (Шака 1395).", en: "Reign c. 1474–1481; Stewart gives 7½ years and death in AH 887 (1482). The Sri Krishna-vijaya was begun, by its colophon, in 1473 (Shaka 1395)."}
+
+- id: hv-1481-fath-shah
+  date: {year: 1481, precision: circa}
+  title: {ru: "Фатх-шах: тревога в Навадвипе перед явлением", en: "Fath Shah: alarm in Navadvipa before the Advent"}
+  text:
+    ru: "Дядя юного Сикандара, Джалал-ад-дин Фатх-шах, через два месяца смещает племянника и правит около семи лет. Он пытается обуздать зазнавшихся евнухов и абиссинцев, урезая их власть. По рассказу Джаянанды, при нём яваны из соседней деревни Пиралья донесли владыке Гауды, что из Навадвипы выйдет брахман-царь; на брахманов обрушились гонения, и Сарвабхаума с роднёй ушёл в Ориссу, пока сон не устрашил царя и он не велел снова заселить город. Вриндаван Дас тоже помнит страх: громкий киртан мог навлечь гнев мусульманского правителя."
+    en: "Jalal-ud-din Fath Shah, uncle of the boy-king Sikandar, sets his nephew aside after two months and rules for about seven years. He tries to curb the overbearing eunuchs and Abyssinians by cutting down their power. In Jayananda's account, under him the yavanas of nearby Piralya told the lord of Gauda that a brahmana-king would rise from Navadvipa; the brahmanas were persecuted and Sarvabhauma left with his family for Orissa, until a dream frightened the king and he ordered the town resettled. Vrindavana Dasa too remembers the fear: loud kirtan might bring down the Muslim ruler's anger."
+  kind: political
+  region: bengal
+  persons: [hp-fath-shah, "@gauda-sultan", "@sarvabhauma"]
+  places: ["#gauda", "#navadvipa"]
+  sources: ["Stewart, History of Bengal (1813), p. 102–103", "Bhaduri, Social Formation in Medieval Bengal (2001), p. 236–238 (через socform-facts)"]
+  hagiography: ["Джаянанда, «Чайтанья-мангала», Надия-кханда, разд. 4, 17–51 (фрагм. 4)", "ЧБ Ади 2.113–115"]
+  lila_events: [ev-gauda-king-persecutes-navadvipa]
+  items: []
+  period: P01
+  evidence: later-chronicle
+  disputed: {ru: "Джаянанда не называет имени султана; отождествление с Фатх-шахом — догадка историков (Бхадури). Годы Фатх-шаха — 1481–1487 (по Стюарту — 7,5 лет, гибель в 892 г. х.).", en: "Jayananda does not name the sultan; identifying him with Fath Shah is the historians' surmise (Bhaduri). Fath Shah reigned 1481–1487 (Stewart: 7½ years, killed AH 892)."}
+
+- id: hv-1480-srihatta-plague
+  date: {year: 1480, precision: circa}
+  title: {ru: "Мор в Шрихатте: переселенцы идут в Навадвипу", en: "Pestilence in Srihatta: settlers move to Navadvipa"}
+  text:
+    ru: "Джаянанда сохранил память о великом море в Шрихатте (Силхете): жители бросали дома и разбегались кто куда. Многие брахманские семьи с востока осели на берегах Ганги — у Навадвипы, где учились и жили их земляки. Так в Навадвипе оказались выходцы из Шрихатты — среди них предки самого Господа и многие Его будущие спутники. Шрихаттские говор и обычаи потом не раз дают повод для шуток Нимая."
+    en: "Jayananda preserves the memory of a great pestilence in Srihatta (Sylhet): people abandoned their homes and fled wherever they could. Many brahmana families from the east settled on the Ganga near Navadvipa, where their countrymen already studied and lived. So Navadvipa came to hold settlers from Srihatta — among them the Lord's own forefathers and many of His future companions. Their Srihatta speech and ways would later give Nimai many a chance to tease."
+  kind: natural
+  region: bengal
+  persons: ["@jagannatha-mishra"]
+  places: ["#navadvipa"]
+  sources: ["N. Vasu, статья 1897 г. о «Чайтанья-мангале» Джаянанды (наш перевод: jayananda/ru/02-vasu-1897.md)"]
+  hagiography: ["Джаянанда, «Чайтанья-мангала» (по пересказу Н. Васу 1897 г.)", "ЧБ Ади 12 (насмешки Нимая над говором бангалов)"]
+  lila_events: []
+  items: []
+  period: P01
+  evidence: hagiography
+  disputed: {ru: "Дата мора не указана; Васу относит его ко времени перед рождением Чайтаньи. Переселение Упендры Мишры и Джаганнатхи в Навадвипу жития объясняют учёбой, а не мором.", en: "The date is not given; Vasu places it before Chaitanya's birth. The hagiographies explain the move of Jagannatha Mishra's family by study, not by the plague."}
+
+# ───────────── Абиссинский переворот (1486/87–1493) ─────────────
+- id: hv-1486-drought-advent
+  date: {year: 1486, month: 2, precision: exact}
+  title: {ru: "Засуха и дождь в год явления Господа", en: "Drought and rain in the year of the Lord's Advent"}
+  text:
+    ru: "В фалгуна-пурниму 1486 г. (Шака 1407), в ночь лунного затмения, в Навадвипе в доме Джаганнатхи Мишры является Шри Гауранга. В округе тогда стояла засуха и люди голодали; соседи вспоминали, что с рождением мальчика пошли долгожданные дожди. Оттого, говорили они, Его и нарекли Вишвамбхарой — «питающим мир». Для Бенгалии, жившей от муссона до муссона, запоздавший дождь означал голод, а вовремя пришедший — жизнь."
+    en: "On the Phalguna full moon of 1486 (Shaka 1407), on a night of lunar eclipse, Sri Gauranga appears in Navadvipa in the house of Jagannatha Mishra. The countryside was then in drought and people were hungry; neighbours recalled that with the boy's birth the long-awaited rains came. That, they said, is why He was named Vishvambhara — 'the sustainer of the world'. For Bengal, living from monsoon to monsoon, late rain meant famine and timely rain meant life."
+  kind: natural
+  region: bengal
+  persons: ["@mahaprabhu", "@jagannatha-mishra", "@shachi"]
+  places: ["#navadvipa", "#house-jagannatha-mishra"]
+  sources: ["Bhaduri, Social Formation in Medieval Bengal (2001), p. 153 (засухи и голод в бенгальских текстах султанского времени; через socform-facts)"]
+  hagiography: ["ЧБ Ади 4.47", "ЧЧ Ади 3.33", "ЧЧ Ади 13.89–98"]
+  lila_events: [ev-gaura-appearance]
+  items: [mc-rain-at-birth]
+  period: P01
+  evidence: hagiography
+
+- id: hv-1487-shahzada-coup
+  date: {year: 1487, precision: year}
+  title: {ru: "Евнух Барбак убивает Фатх-шаха и садится на трон", en: "The eunuch Barbak kills Fath Shah and seizes the throne"}
+  text:
+    ru: "Обиженные Фатх-шахом евнухи подкупили пайков — пеших стражников с мечами и копьями, пять тысяч которых каждый день несли караул у дворца. Ночью султана убили в женских покоях. Утром стража, по обычаю ожидавшая выхода государя, увидела на троне в царских одеждах старшего евнуха Барбака — и признала его султаном Шахзадой. Визирь и абиссинский главнокомандующий были в это время в походе против непокорных раджей."
+    en: "Eunuchs offended by Fath Shah bribed the paiks — the foot-guards with swords and spears, five thousand of whom mounted guard at the palace every day. At night the sultan was murdered in the women's quarters. In the morning the guard, waiting by custom for the ruler to appear, found the chief eunuch Barbak on the throne in royal robes — and hailed him as Sultan Shahzada. The vizier and the Abyssinian commander-in-chief were away campaigning against rebellious rajas."
+  kind: political
+  region: bengal
+  persons: [hp-fath-shah, hp-sultan-shahzada]
+  places: ["#gauda"]
+  sources: ["Stewart, History of Bengal (1813), p. 102–103", "Pires, Suma Oriental I (1944), p. 88 (через pires-facts № 5)"]
+  hagiography: []
+  lila_events: []
+  items: [mc-habshi-court, mc-hl-who-kills-the-king]
+  period: P03
+  evidence: later-chronicle
+  disputed: {ru: "Стюарт ставит переворот в 896 г. х. (1490/91); по монетам и надписям Фатх-шах погиб в 1487 г.", en: "Stewart dates the coup AH 896 (1490/91); coins and inscriptions put Fath Shah's death in 1487."}
+
+- id: hv-1487-saifuddin-firuz
+  date: {year: 1487, precision: year}
+  title: {ru: "Малик Андиль становится Сайф-ад-дином Фируз-шахом", en: "Malik Andil becomes Saif-ud-din Firuz Shah"}
+  text:
+    ru: "Через восемь месяцев абиссинец Малик Андиль, присягнувший Шахзаде, ночью проник во дворец и после долгой схватки в темноте убил узурпатора. Вдова Фатх-шаха, отказавшись сажать на трон двухлетнего сына, объявила, что её голос — за того, кто отомстил за мужа; знать единодушно избрала Андиля. Он правил как Сайф-ад-дин Фируз-шах — щедро и твёрдо: когда министры выложили перед ним гору серебра, чтобы показать, как велик его дар нищим, он велел дать вдвое. Так начались шесть лет абиссинских султанов — первые годы жизни Нимая."
+    en: "Eight months later the Abyssinian Malik Andil, who had sworn loyalty to Shahzada, entered the palace by night and after a long struggle in the dark killed the usurper. Fath Shah's widow, declining to enthrone her two-year-old son, declared her voice for whoever had avenged her husband; the nobles chose Andil unanimously. He ruled as Saif-ud-din Firuz Shah, generous and firm: when his ministers heaped up the silver to show him how large his gift to the poor was, he ordered it doubled. So began six years of Abyssinian sultans — the first years of Nimai's life."
+  kind: political
+  region: bengal
+  persons: [hp-saifuddin-firuz, hp-sultan-shahzada]
+  places: ["#gauda"]
+  sources: ["Stewart, History of Bengal (1813), p. 103–107"]
+  hagiography: []
+  lila_events: []
+  items: [mc-habshi-court, mc-hl-who-kills-the-king]
+  period: P03
+  evidence: later-chronicle
+  disputed: {ru: "Стюарт: 896 г. х. (1491); современные — 1487–1489/90 (монеты Фируз-шаха с 892 г. х.). Banerji (т. I, с. 320) называет его современником Пурушоттамы — «1486–89».", en: "Stewart: AH 896 (1491); modern dating 1487–1489/90 (Firuz Shah's coins from AH 892). Banerji (vol. I, p. 320) lists him as Purushottama's contemporary, '1486–89'."}
+
+- id: hv-1489-firuz-minar
+  date: {year: 1489, precision: circa}
+  title: {ru: "Фируз-минар над Гаудой", en: "The Firuz Minar rises over Gauda"}
+  text:
+    ru: "Сайф-ад-дин Фируз-шах возводит в Гауде пятиярусную башню — Фируз-минар, около 26 м высотой, с винтовой лестницей в 73 ступени. По местному преданию, султан казнил главного каменщика за похвальбу, что тот построил бы и выше, и башню достраивали мастера из соседнего Морагаона. При нём же поставлены мечеть и большой водоём. Башня была видна издалека путникам, плывшим по Ганге к столице, — её видели и Рупа с Санатаной, и все, кто ходил в Рамакели."
+    en: "Saif-ud-din Firuz Shah raises in Gauda a five-storeyed tower, the Firuz Minar, about 26 m high with a spiral stair of 73 steps. Local tradition says the sultan executed his master mason for boasting he could build it higher, and masons from nearby Moragaon finished it. He also built a mosque and a great tank. The tower could be seen from afar by travellers sailing up the Ganga to the capital — Rupa and Sanatana saw it, and so did all who went to Ramakeli."
+  kind: building
+  region: bengal
+  persons: [hp-saifuddin-firuz]
+  places: ["#gauda", "#ramakeli"]
+  sources: ["Abid Ali, Memoirs of Gaur and Pandua (1931), p. 53", "Stewart, History of Bengal (1813), p. 107", "Bhaduri, Social Formation in Medieval Bengal (2001), p. 172"]
+  hagiography: []
+  lila_events: []
+  items: [mc-gauda-citadel, mc-masons-terracotta]
+  period: P03
+  evidence: epoch-source
+  disputed: {ru: "Строителем некоторые считают Хусейн-шаха; надписи нет, приписывание Фируз-шаху — по преданию и Абид Али.", en: "Some credit Husain Shah; there is no inscription, and the attribution to Firuz Shah rests on tradition and Abid Ali."}
+
+- id: hv-1490-mahmud-shah-ii
+  date: {year: 1490, precision: circa}
+  title: {ru: "Махмуд-шах II: султан без власти", en: "Mahmud Shah II: a sultan without power"}
+  text:
+    ru: "После смерти Фируз-шаха знать возводит на трон юного Насир-ад-дина Махмуд-шаха II. Настоящая власть — у визиря Хабш-хана, тоже бывшего абиссинского раба. Другой абиссинец, Сиди Бадр по прозвищу «Дивана» («одержимый»), под предлогом освобождения государя убивает визиря, а вскоре и самого султана. Царствование Махмуда длилось около года."
+    en: "After Firuz Shah's death the nobles enthrone the young Nasir-ud-din Mahmud Shah II. Real power lies with the vizier Habsh Khan, also a former Abyssinian slave. Another Abyssinian, Sidi Badr nicknamed Diwana ('the possessed'), kills the vizier under the pretext of freeing the king — and soon kills the king as well. Mahmud's reign lasted about a year."
+  kind: political
+  region: bengal
+  persons: [hp-mahmud-shah-ii, hp-muzaffar-shah]
+  places: ["#gauda"]
+  sources: ["Stewart, History of Bengal (1813), p. 107–108", "Babur-nama, tr. Beveridge, II (1922), p. 483"]
+  hagiography: []
+  lila_events: []
+  items: [mc-hl-who-kills-the-king]
+  period: P03
+  evidence: later-chronicle
+  disputed: {ru: "По Стюарту — сын Фируз-шаха; по хронике Хаджи Мухаммада Кандахари — малолетний сын Фатх-шаха. Banerji даёт «1489».", en: "Stewart makes him Firuz Shah's son; the chronicle of Haji Muhammad Qandahari makes him Fath Shah's infant son. Banerji gives '1489'."}
+
+- id: hv-1491-muzaffar-shah
+  date: {year: 1491, precision: circa}
+  title: {ru: "Музаффар-шах — абиссинец-тиран", en: "Muzaffar Shah, the Abyssinian tyrant"}
+  text:
+    ru: "Сиди Бадр садится на трон под именем Шамс-ад-дина Музаффар-шаха. Он казнит многих тюркских вельмож, грабит подвластных индусских раджей и, по хроникам, сам обезглавливает пленных. Бабур тридцать лет спустя приводит его как пример бенгальского обычая: убивший государя становится государем, и знать, войско и крестьяне тотчас ему повинуются — «мы верны трону». Против тирана поднимаются вельможи во главе с визирем — сейидом Хусейном."
+    en: "Sidi Badr takes the throne as Shams-ud-din Muzaffar Shah. He executes many Turkish nobles, plunders the subject Hindu rajas and, the chronicles say, beheads prisoners with his own hand. Thirty years later Babur cites him as the example of a Bengali custom: whoever kills the king becomes king, and nobles, soldiers and peasants obey him at once — 'we are faithful to the throne'. The nobles rise against the tyrant, led by the vizier, Sayyid Husain."
+  kind: political
+  region: bengal
+  persons: [hp-muzaffar-shah, hp-husain-shah]
+  places: ["#gauda"]
+  sources: ["Stewart, History of Bengal (1813), p. 108–109", "Babur-nama, tr. Beveridge, II (1922), p. 482–483"]
+  hagiography: []
+  lila_events: []
+  items: [mc-hl-who-kills-the-king, mc-habshi-court]
+  period: P04
+  evidence: later-chronicle
+  disputed: {ru: "Стюарт: воцарение в 900 г. х. (1494/95), правление 3 г. 5 мес.; современная датировка — ок. 1490/91–1493.", en: "Stewart: accession AH 900 (1494/95), reign 3 years 5 months; modern dating c. 1490/91–1493."}
+
+- id: hv-1493-husain-shah-accession
+  date: {year: 1493, precision: year}
+  title: {ru: "Воцарение Ала-ад-дина Хусейн-шаха", en: "Accession of Ala-ud-din Husain Shah"}
+  text:
+    ru: "Музаффар-шах четыре месяца обороняет Гауду с пятью тысячами абиссинских всадников, а потом гибнет — по одной версии, в кровавой битве под стенами, по другой — от рук заговорщиков-пайков в своих покоях. Вельможи избирают султаном визиря, сейида Хусейна, араба знатного рода, который прежде, по преданию, служил в бедности, пока кази Чандпура не выдал за него дочь. Новый государь бьёт золотую монету с подчёркнутым сейидским титулом. Жития помнят его прошлое иначе: юношей Хусейн Хан служил у гаудского землевладельца Субуддхи Рая, и тот однажды ударил его плетью за оплошность на рытье пруда."
+    en: "Muzaffar Shah defends Gauda for four months with five thousand Abyssinian horse and then falls — in one version in a bloody battle below the walls, in another at the hands of conspiring paiks in his own chambers. The nobles elect the vizier Sayyid Husain, an Arab of noble descent who, tradition says, had served in poverty until the qazi of Chandpur gave him his daughter. The new ruler strikes a gold coin stressing his Sayyid title. The hagiographies remember his past differently: as a young man Husain Khan served the Gauda landholder Subuddhi Raya, who once whipped him for a fault in digging a tank."
+  kind: political
+  region: bengal
+  persons: [hp-husain-shah, "@gauda-sultan", hp-muzaffar-shah, "@subuddhi-raya"]
+  places: ["#gauda"]
+  sources: ["Sarkar (ed.), History of Bengal II (1948), p. 143–144 (через scholarship-facts № 88–89)", "Stewart, History of Bengal (1813), p. 108–111", "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 33–34"]
+  hagiography: ["ЧЧ Мадхья 25.180–186"]
+  lila_events: [ev-subuddhi-raya-holy-name]
+  items: [mc-sultan-gauda, mc-hl-who-kills-the-king]
+  period: P04
+  evidence: epoch-source
+  disputed: {ru: "Монета 899 г. х. и надписи дают 1493 (или начало 1494) г.; Стюарт по хиджре 903–904 — 1498/99. Сейидское происхождение подчёркивают монеты; Бабур ошибочно назвал отца Насрата абиссинцем в одном месте и сейидом в другом.", en: "The AH 899 coin and inscriptions give 1493 (or early 1494); Stewart, counting AH 903–904, gives 1498/99. The coins stress Sayyid descent; Babur once calls Nasrat's father a Sayyid and elsewhere confuses him with the Abyssinians."}
+
+- id: hv-1494-plunder-paiks-habshis
+  date: {year: 1494, precision: circa}
+  title: {ru: "Хусейн-шах наводит порядок: казнь грабителей, роспуск пайков, изгнание абиссинцев", en: "Husain Shah restores order: looters executed, paiks disbanded, Abyssinians expelled"}
+  text:
+    ru: "Победители получили право грабить столицу — но когда грабёж не прекратился по приказу, султан, по преданию, казнил двенадцать тысяч ослушников и забрал добычу. Говорили, что у богачей Гауды нашлось тогда 1300 золотых блюд: на праздниках почёт считали по числу золотой посуды на столе. Хусейн-шах распустил пайков, не раз убивавших государей, набрал новую личную стражу и выслал всех абиссинцев — они ушли в Гуджарат и Декан. На должности вернулись прежние знатные люди, и мусульмане, и индусы."
+    en: "The victors were granted the right to plunder the capital — but when the looting went on against orders the sultan, tradition says, executed twelve thousand of the disobedient and took the spoil. The rich of Gauda were said to have owned 1,300 golden dishes: at feasts a man's honour was reckoned by the gold plate on his table. Husain Shah disbanded the paiks who had so often murdered kings, raised a new personal guard and banished all the Abyssinians — they went off to Gujarat and the Deccan. The old nobility, Muslim and Hindu alike, returned to office."
+  kind: political
+  region: bengal
+  persons: [hp-husain-shah]
+  places: ["#gauda"]
+  sources: ["Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 130–132 (через primary-facts № 120–121)", "Stewart, History of Bengal (1813), p. 110–111", "Sarkar (ed.), History of Bengal II (1948), p. 144"]
+  hagiography: []
+  lila_events: []
+  items: [mc-habshi-court, mc-sultan-gauda]
+  period: P04
+  evidence: later-chronicle
+  disputed: {ru: "Число 12 000 и 1300 блюд — из поздней хроники (Riyaz, 1788); у Стюарта примечание о том, что грабили главным образом индусов, — оценка самого Стюарта.", en: "The figures 12,000 and 1,300 dishes come from a late chronicle (Riyaz, 1788); Stewart's note that the victims were mainly Hindus is his own comment."}
+
+- id: hv-1494-ekdala-residence
+  date: {year: 1494, precision: circa}
+  title: {ru: "Ставка в Экдале: крепость на острове", en: "Residence at Ekdala: the island fortress"}
+  text:
+    ru: "Ради безопасности Хусейн-шах держит ставку в Экдале — земляной крепости на острове, окружённой с одной стороны реками Чирамати и Балия, с другой — джунглями, примерно в 37 км к северу от Пандуа. Гауда тем временем страдала от разливов: город стоял на низком речном наносе, к востоку тянулись болота, и от воды его защищали двойные дамбы. Каждый год султан пешком ходил из Экдалы в Пандуа на поклон к гробнице святого Кутб-аль-Алама и дал её обители поместья. Столица при этом оставалась в Гауде, и именно туда, в Рамакели, ездили его министры."
+    en: "For safety Husain Shah keeps his residence at Ekdala — an earthen fortress on an island, bounded by the Chiramati and Baliya rivers on one side and jungle on the other, some 37 km north of Pandua. Gauda meanwhile suffered from floods: the town stood on low river silt with marshes to the east, guarded from the water by double embankments. Every year the sultan walked on foot from Ekdala to Pandua to the tomb of the saint Qutb-al-Alam and endowed its hospice with estates. The capital still remained Gauda, and it was there, to Ramakeli, that his ministers went home."
+  kind: building
+  region: bengal
+  persons: [hp-husain-shah]
+  places: ["#gauda", "#ramakeli"]
+  sources: ["Stewart, History of Bengal (1813), p. 111–113", "Sarkar (ed.), History of Bengal II (1948), p. 144 n. (через scholarship-facts № 90)", "Banglapedia, ст. «Ekdala» (через scholarship-facts № 179)", "Bhaduri (2001), p. 214–216"]
+  hagiography: []
+  lila_events: []
+  items: [mc-gauda-citadel]
+  period: P04
+  evidence: scholarship
+  disputed: {ru: "Где именно была Экдала (Динаджпур? Дакка?) — спорно; перенос ставки — по Стюарту и надписям, датированным «из Экдалы».", en: "Where exactly Ekdala lay (Dinajpur? Dhaka?) is disputed; the move rests on Stewart and on documents dated 'from Ekdala'."}
