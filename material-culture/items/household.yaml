@@ -84,8 +84,10 @@
       Nityananda once sat on such a platform in the house of the proud Ramachandra Khan — and the master would not
       come out to Him.
   hagiography: ["ЧБ Ади 10.40", "ЧБ Ади 12.91", "ЧБ Ади 15.7", "ЧБ Мадхья 1.126", "ЧЧ Антья 3.149–152"]
-  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 7 (резные деревянные чанди-мандапы под соломой, дожившие до XVIII в.: Атпур, Сукхира, Бирнагар), p. 68 (ната-мандапа из бамбука и соломы)"]
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 7 (резные деревянные чанди-мандапы под соломой, дожившие до XVIII в.: Атпур, Сукхира, Бирнагар), p. 68 (ната-мандапа из бамбука и соломы)",
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 179; fig. 781, 784"]
   images: []
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 781, 784 (PDF 362)", "shows": "деревянные мандапы Бирнагара (Надия) и Атпура, XVIII–XIX вв.: тяжёлые балки на столбах, резной кронштейн-фигура, наклонный подкос на круглом столбе с кольцевыми поясами", "use": "деревянный каркас открытого зала; ⚠ поздний и богатый образец"}]
   game: {model: "павильон 6×4 м: глиняный помост 60 см, резные деревянные столбы (у богатых) или бамбуковые, соломенная кровля чар-чала или бангла, без стен; циновки",
          where: ["navadvipa/tol"], notes: "дополняет карточку mc-tol-school (там — сама школа)"}
 
@@ -293,8 +295,9 @@
       went on behind firmly shut doors so that scoffers could not interfere, and in Puri the Lord in ecstasy would be
       found outside although all three doors of the Gambhira stayed closed.
   hagiography: ["ЧБ Ади 5.114–116", "ЧБ Мадхья 5.21", "ЧБ Мадхья 8.229", "ЧЧ Ади 17.60", "ЧЧ Мадхья 2.8", "ЧЧ Антья 17.11"]
-  sources: []
+  sources: ["Michell (ed.), Brick Temples of Bengal (1983), p. 179–180; fig. 782"]
   images: []
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 782 (PDF 362)", "shows": "резная деревянная дверь храма (Беламла): квадратные филёнки в рамках с лозой, в филёнках Кришна с флейтой и женщина", "use": "богатая храмовая дверь; ⚠ XVIII–XIX вв."}]
   game: {model: "низкая (1,5 м) дверь из досок на деревянных шипах-петлях, засов-брус изнутри, верёвочная петля снаружи",
          where: ["mishra-house/main-hut", "navadvipa/shrivasa-house", "puri/gambhira"]}
   todo: "были ли у бенгальцев эпохи металлические висячие замки (тала) — проверить по мангала-кавьям"

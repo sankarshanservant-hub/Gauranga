@@ -265,9 +265,11 @@
   sources: ["Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 440",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 53–54",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 126",
-            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 64"]
+            "Das Gupta, Bengal in the Sixteenth Century (1914), p. 64",
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 180; fig. 791–794"]
   images: [{file: "material-culture/img/vikramashila-1119-palm-leaf-manuscript-folio-cma.jpg", license: "CC0 1.0", author: "писец монастыря Викрамашила (Бихар); живопись — Катманду", url: "https://clevelandart.org/art/1938.301.4.a", note: "воскресенье, 14 сентября 1119 г. (239 г. эры Невар).; The Cleveland Museum of Art — 1938.301.4.a (J. H. Wade Fund). Гуммитемпера и тушь на пальмовом листе, 5,4 × 56,2 см."},
            {file: "material-culture/img/odisha-1700s-palm-leaf-chandrabhanu-incised-cma.jpg", license: "CC0 1.0", author: "ориcсский мастер-писец", url: "https://clevelandart.org/art/1979.21", note: "конец XVIII в.; The Cleveland Museum of Art — 1979.21 (Edward L. Whittemore Fund). Уголь на пальмовом листе, 4,8 × 40,2 см."}]
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 791–794 (PDF 364)", "shows": "расписные деревянные крышки рукописей XVII–XVIII вв.: длинные узкие доски, роспись охрой/бурым/зелёным по красному", "use": "крышки для связки листов (см. mc-manuscript-covers)"}]
   game: {model: "связка листов 40×8 см между дощечками, шнур; глиняная чернильница, тростниковое перо",
          where: ["navadvipa/tol", "mishra-house/main-hut"]}
   todo: "найти свободное фото бенгальской пунтхи XVI в.; что писали на бумаге, а что на пальмовом листе в Надии"

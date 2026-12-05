@@ -72,14 +72,17 @@
       onwards, wore a kanchuli bodice under the sari and a light veil (odna); today's stitched blouse came into use much
       later. Saris were of cotton, and for the wealthy of silk and embroidered: such were the ones Sita Thakurani brought.
   hagiography: ["ЧЧ Ади 13.113", "Лочан, Ади-кханда, ч. 3, ст. 271", "Лочан, Ади-кханда, ч. 4, ст. 359"]
-  visual_refs: [{"source": "Bhushan, The Costumes and Textiles of India (1958)", "where": "полутоновые таблицы «Bengali Lady», «Bengali Costume», «Orissan Peasant Costume», «A Brahmin lady going to the temple» (List of Illustrations, p. xi–xiv)", "shows": "бенгальская и орисская манера драпировки сари (фото и рисунки XX в.)", "use": "драпировка: складки сзади, анчал вперёд/на голову; у орисских крестьянок — сари без лифа"}]
+  visual_refs: [{"source": "Bhushan, The Costumes and Textiles of India (1958)", "where": "полутоновые таблицы «Bengali Lady», «Bengali Costume», «Orissan Peasant Costume», «A Brahmin lady going to the temple» (List of Illustrations, p. xi–xiv)", "shows": "бенгальская и орисская манера драпировки сари (фото и рисунки XX в.)", "use": "драпировка: складки сзади, анчал вперёд/на голову; у орисских крестьянок — сари без лифа"},
+                {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 293 (PDF 249)", "shows": "Атпур, Радха-Говинда, XVIII в.: три женщины с младенцами на руках и на бедре, одежда до щиколоток с частыми вертикальными складками, узел волос на затылке, браслеты", "use": "длина и складки сари, как носят ребёнка"},
+                {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 593 (PDF 319)", "shows": "Кална, Пратапешвара, 1849: женщина с краем сари через плечо и кувшином у бедра; другая — с краем сари на голове", "use": "край сари на голове / через плечо, кувшин на бедре; ⚠ XIX в."}]
   images: [{file: "material-culture/img/kalighat-1890-yashoda-and-krishna-cma.jpg", license: "CC0 1.0", author: "художник Калигхата", url: "https://clevelandart.org/art/2003.159", note: "ок. 1890.; The Cleveland Museum of Art — 2003.159; 42 × 26 см."}]
   sources: ["Sen 1911, с. 388–389 (канчули, одна, нивибандха — XV–XVIII вв.)",
             "Bose 1881, с. 293 (сари 5 ярдов с цветной каймой — XIX в.)",
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443",
             "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 221",
             "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 41–48",
-            "Bhushan, The Costumes and Textiles of India (1958), p. 38, 43–44, 83"]
+            "Bhushan, The Costumes and Textiles of India (1958), p. 38, 43–44, 83",
+            "Michell (ed.), Brick Temples of Bengal (1983), fig. 293, 593 (терракоты XVIII–XIX вв.)"]
   game: {model: "простое хлопковое сари (белое/небелёное, цветная кайма); у знатных — лиф-канчули; край на голове у замужних; полотно ≈ 4,5 × 1,1 м (5 ярдов × 42 дюйма — мерка XIX–XX вв.); бенгальская драпировка XX в. — складки сзади, анчал вперёд (Bhushan 1958, с. 44, 86)",
          where: ["mishra-house/courtyard"], codex: hs_sari}
   todo: "покрой канчули XV–XVI вв. (терракоты XVII в.?); носили ли его простые брахманки"
@@ -150,9 +153,12 @@
             "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 111, 118–120",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122",
             "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 220–221",
-            "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 44–46"]
+            "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 44–46",
+            "Michell (ed.), Brick Temples of Bengal (1983), fig. 391, 593 (терракоты XIX в.)"]
   images: [{file: "material-culture/img/kalighat-1890-nitai-and-gaur-cma.jpg", license: "CC0 1.0", author: "художник-патуа Калигхата", url: "https://clevelandart.org/art/2003.154", note: "ок. 1890.; The Cleveland Museum of Art — 2003.154 (Gift of William E. Ward in memory of his wife, Evelyn Svec Ward). Гуммитемпера, графит, тушь, олово на бумаге; 45,4 × 27,8 см."},
            {file: "material-culture/img/calcutta-art-studio-chaitanya-devotees-kirtan-chromolitho.jpg", license: "PD (Public Domain Mark 1.0)", author: "Calcutta Art Studio (185 Bowbazar Street, Calcutta)", url: "https://wellcomecollection.org/works/cqkxvkhr", note: "ок. 1880-х (в каталоге без даты; студия работала с 1878).; Wellcome Collection — 26213i (b11840602; image V0045019)."}]
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 593 (PDF 319)", "shows": "Кална, 1849: Кришна с флейтой, ноги скрещены, дхоти с веером складок спереди, пояс", "use": "складки дхоти спереди; ⚠ XIX в."},
+                {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 391 (PDF 272)", "shows": "Бхаттамати, нач. XIX в.: поясная одежда до икр с поясом-лентой и ожерельями у танцующего", "use": "длина и драпировка у танцующих"}]
   game: {model: "белое/небелёное хлопковое дхоти до щиколоток, уттарья через левое плечо; у Нимая — жёлтое",
          where: ["mishra-house/courtyard", "navadvipa/market"]}
   todo: "форма тюрбана; цирюльник, остригший Господа перед санньясой (ЧЧ/ЧБ) — сверить"

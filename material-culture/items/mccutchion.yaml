@@ -12,17 +12,23 @@
       чар-чала, ат-чала (с. 4–6). Самый ранний датированный храм-хижина — Симхавахини в Гхатале (Мединипур), 1490 г.,
       малая чар-чала с крыльцом-чар-чалой, основание ок. 13 футов (с. 5, 71); чар-чала 1580–1635 (с. 5); ат-чала
       Расика-рая в Харипургархе ок. 1575 (с. 5, 33); джор-бангла — с конца XVI — нач. XVII в. (Гуптипара), полное
-      развитие — Кешта-рай в Бишнупуре, 1655 (с. 7, 28). Изнутри — купол на парусах или свод, снаружи — хижинная кровля;
-      этот приём раньше применён в мечетях эпохи (Чхота-Сона-масджид при Хусейн-шахе) (с. 6). Храмы, которые видел
-      Нимай, не сохранились; облик — по храмам 1490–1650-х гг.
+      развитие — Кешта-рай в Бишнупуре, 1655 (с. 7, 28). Изнутри — купол на парусах или свод, снаружи — хижинная
+      кровля; этот приём раньше применён в мечетях эпохи (Чхота-Сона-масджид при Хусейн-шахе) (с. 6). Храмы, которые
+      видел Нимай, не сохранились; облик — по храмам 1490–1650-х гг. Michell (1983): хижину в кирпич первыми перевели
+      султаны — Тантипара в Гауде (1480), мечеть в Багхе (1523): изогнутые карнизы, своды-бангла, крыльца как веранды
+      (p. 6); свод-бангла изнутри повторяет кровлю хижины, иногда даже её стропила (p. 66). Самый ранний фигурный
+      декор — Байдьяпур, 1598, и тот скуп (fig. 323).
     en: >-
-      McCutchion (1972): Bengal temples copy the village hut — do-chala (ek-bangla), jor-bangla (two huts), char-chala,
-      at-chala (p. 4–6). The earliest dated hut temple is that of Simhavahini at Ghatal (Midnapore), 1490: a small
-      char-chala with a char-chala porch, base about 13 ft (p. 5, 71); char-chalas of 1580–1635 (p. 5); the at-chala of
-      Rasika Raya at Haripurgarh c. 1575 (p. 5, 33); jor-bangla from the late 16th/early 17th c. (Guptipara), fully
-      developed in Keshta Raya at Bishnupur, 1655 (p. 7, 28). Inside, a dome on pendentives or a vault; outside, a hut
-      roof — a device first used in mosques of the period (Chhota Sona Masjid under Husain Shah) (p. 6). The temples
-      Nimai saw have not survived; the look is taken from temples of 1490–1650s.
+      McCutchion (1972): Bengal temples copy the village hut — do-chala (ek-bangla), jor-bangla (two huts),
+      char-chala, at-chala (p. 4–6). The earliest dated hut temple is that of Simhavahini at Ghatal (Midnapore), 1490:
+      a small char-chala with a char-chala porch, base about 13 ft (p. 5, 71); char-chalas of 1580–1635 (p. 5); the
+      at-chala of Rasika Raya at Haripurgarh c. 1575 (p. 5, 33); jor-bangla from the late 16th/early 17th c.
+      (Guptipara), fully developed in Keshta Raya at Bishnupur, 1655 (p. 7, 28). Inside, a dome on pendentives or a
+      vault; outside, a hut roof — a device first used in mosques of the period (Chhota Sona Masjid under Husain Shah)
+      (p. 6). The temples Nimai saw have not survived; the look is taken from temples of 1490–1650s. Michell (1983):
+      the sultans first translated the hut into brick — Tantipara at Gauda (1480), the Bagha mosque (1523): curved
+      cornices, bangla vaults, porches like verandas (p. 6); the bangla vault reproduces the hut roof inside,
+      sometimes even its rafters (p. 66). The earliest figured decoration, Baidyapur 1598, is still sparse (fig. 323).
   text:
     ru: >-
       Бенгальский храм часто выглядит как деревенская хижина, только из кирпича. Двускатная до-чала — как простой
@@ -39,8 +45,12 @@
       gable struts. In 1490, when Nimai was four, a small char-chala temple of the Goddess was raised at Ghatal — and it
       still stands. Where there was no money for brick, the Deity lived in a real mud hut under thatch.
   hagiography: []
-  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 4–7, 28, 33, 71"]
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 4–7, 28, 33, 71",
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 6, 64–66; fig. 29, 32, 323"]
   images: []
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 29 (PDF 71)", "shows": "Пабна, Гопинатха, 1607: джор-бангла — две сросшиеся «хижины» с выгнутыми кровлями и острыми коньками, фасад с 3 арками на толстых круглых столбах, сплошная терракота", "use": "силуэт джор-бангла начала XVII в."},
+                {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 32 (PDF 71)", "shows": "Бишнупур, Кешта-рай, 1655: две кровли-бангла и башенка чар-чала, низкая платформа", "use": "пропорции кровель"},
+                {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 323 (PDF 256)", "shows": "Байдьяпур, дэул, 1598: почти голый тонкий кирпич, тонкие тяги, розетки-лотосы, редкие узкие фризы", "use": "отделка стены храма, ближайшая к эпохе"}]
   game: {model: "храм чар-чала 4×4 м (Гхатал 1490: 13 футов) с крыльцом-чар-чалой; кирпич, изогнутый карниз, купол внутри; джор-бангла 7×6,7 м (Гуптипара: 23×22 фута), 3 арки крыльца, по 3 навершия на каждой кровле",
          where: ["navadvipa/lane"], notes: "храмы-хижины — фон деревни; простое святилище — глиняная хижина под соломой"}
   todo: "есть ли в житиях описание кирпичного храма в Навадвипе (или только «мандира» в доме)"
@@ -135,17 +145,22 @@
       пора — XVII в. (с. 14). Почти все богато украшенные храмы XVI–XVII вв. — храмы Радхи-Кришны, и их терракота
       вайшнавская «по духу» (с. 1). Конкретных сюжетов (лодки, паланкины, музыканты, одежда, Чайтанья) книга не
       разбирает. Для эпохи Махапрабху засвидетельствована только орнаментальная терракота мечетей; сюжетные фасады —
-      XVII в. и позже.
+      XVII в. и позже. Сюжеты разобраны по Michell (1983): светские фризы (шествия, охота, лодки) — нижний ряд цоколя
+      (p. 151–154); музыканты, акробаты, аскеты, женщины за бытом (p. 155–158); шестирукий Махапрабху — с 1643 г. (p.
+      138). См. mc-terracotta-secular-friezes, mc-shadbhuja-terracotta.
     en: >-
-      McCutchion (1972): terracotta is brick cut or moulded before firing; the Paharpur school had died out by the 11th
-      c., but terracotta revived on the 15th-c. sultanate mosques and tombs (crisp shallow relief; panels with hanging
-      lamps, frames over arches) and passed on to temples (p. 13). The 17th–18th-c. façade: battle panoramas (or
-      scrolls, foliage) above the arches, a frieze of Krishna's life, below it along the base soldiers, hunters, rajas;
-      rows of gods and lay figures at the sides; strips of foliage and rows of dancers (p. 14; the 'Hooghly-Burdwan' type
-      — p. 35). The best period is the 17th c. (p. 14). Nearly all richly decorated 16th–17th-c. temples are Radha-Krishna
-      temples, and their terracotta is Vaishnava 'in spirit' (p. 1). The book does not discuss specific subjects (boats,
-      palanquins, musicians, dress, Chaitanya). For Mahaprabhu's time only the ornamental terracotta of mosques is
-      attested; figured façades are 17th c. and later.
+      McCutchion (1972): terracotta is brick cut or moulded before firing; the Paharpur school had died out by the
+      11th c., but terracotta revived on the 15th-c. sultanate mosques and tombs (crisp shallow relief; panels with
+      hanging lamps, frames over arches) and passed on to temples (p. 13). The 17th–18th-c. façade: battle panoramas
+      (or scrolls, foliage) above the arches, a frieze of Krishna's life, below it along the base soldiers, hunters,
+      rajas; rows of gods and lay figures at the sides; strips of foliage and rows of dancers (p. 14; the
+      'Hooghly-Burdwan' type — p. 35). The best period is the 17th c. (p. 14). Nearly all richly decorated
+      16th–17th-c. temples are Radha-Krishna temples, and their terracotta is Vaishnava 'in spirit' (p. 1). The book
+      does not discuss specific subjects (boats, palanquins, musicians, dress, Chaitanya). For Mahaprabhu's time only
+      the ornamental terracotta of mosques is attested; figured façades are 17th c. and later. Subjects per Michell
+      (1983): secular friezes (processions, hunts, boats) on the lower base row (p. 151–154); musicians, acrobats,
+      ascetics, women at daily tasks (p. 155–158); six-armed Mahaprabhu from 1643 (p. 138). See
+      mc-terracotta-secular-friezes, mc-shadbhuja-terracotta.
   text:
     ru: >-
       Камня в Бенгалии нет, и мастера украшали кирпич: ещё сырые плитки резали или оттискивали в формах, а потом
@@ -162,11 +177,14 @@
       the base, and dancers circle at the edges. All this was moulded so that a person approaching the temple was
       already hearing Krishna-katha with his eyes.
   hagiography: []
-  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 1, 13–14, 22, 35"]
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 1, 13–14, 22, 35",
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 89–91, 129, 138–158; fig. 323, 360, 404, 505"]
   images: []
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 323 (PDF 256)", "shows": "Байдьяпур, 1598: кирпичная стена с тонкими тягами, рядом розеток и редкими узкими фризами (борцы, лучники)", "use": "терракота «эпохи»: орнамент, а не сюжеты"},
+                {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 404, 360, 505 (PDF 275, 265, 298)", "shows": "цокольные фризы XVII в.: лодки, шествия, паланкин, охота", "use": "образец сюжетной терракоты XVII в. (см. mc-terracotta-secular-friezes)"}]
   game: {model: "терракотовая плитка ок. 20×20 см, рельеф 1–3 см; панель-фриз из 5–10 плиток; цвет — кирпично-красный, без краски",
          where: ["gauda/city"], notes: "для 1500 г. — только орнамент (лотос, лоза, светильник) на мечетях; сюжетные панели — XVII в., с пометкой"}
-  todo: "сюжеты терракот (лодки, паланкины, музыка, одежда, Чайтанья-лила) — по Sanyal, Michell (1983) и др.; когда появляется Чайтанья на терракоте"
+  todo: "фото Шадбхуджи на Шьяма-рае (1643); подписи к таблицам Michell — без описаний, часть дат по стилистической группе"
 
 - id: mc-building-materials
   title: {ru: "Кирпич, латерит, песчаник: из чего строили", en: "Brick, laterite, sandstone: what they built with"}
@@ -176,15 +194,19 @@
     ru: >-
       McCutchion (1972, с. 12–13): строительный материал Бенгалии — глина, дерево и кирпич; в доисламское время для
       дверных рам, столбов и решёток везли чёрный базальт из Раджмахальских холмов. Позднее Средневековье: на западе —
-      грубый латерит (Мединипур, Банкура, Пурулия), жёлтый песчаник «Баракар» (север Бурдвана), мелкий малиновый латерит
-      *пхулпатхар* (Болпур — Сури — Рампурхат, только облицовка); на всей остальной Бенгалии — почти всегда кирпич. Латерит
-      покрывали штуком (с. 14). Дэулы Баракара 1461 г. — песчаник (с. 22).
+      грубый латерит (Мединипур, Банкура, Пурулия), жёлтый песчаник «Баракар» (север Бурдвана), мелкий малиновый
+      латерит *пхулпатхар* (Болпур — Сури — Рампурхат, только облицовка); на всей остальной Бенгалии — почти всегда
+      кирпич. Латерит покрывали штуком (с. 14). Дэулы Баракара 1461 г. — песчаник (с. 22). Michell (1983, p. 64–65):
+      раствор — толчёный кирпич с известью из раковин улиток; штукатурка панкха — та же известь с речным песком;
+      кирпич от 24×20×4 до 17×13×4 см (Кодла); стены 75–125 см. См. mc-shell-lime.
     en: >-
-      McCutchion (1972, p. 12–13): Bengal's building materials are mud, wood and brick; in pre-Islamic times black basalt
-      was brought from the Rajmahal hills for door-frames, pillars and grilles. In the late medieval period: in the west,
-      coarse laterite (Midnapore, Bankura, Purulia), yellow 'Barakar' sandstone (north Burdwan), fine crimson laterite,
-      *phulpathar* (Bolpur–Suri–Rampurhat, for facing only); over the rest of Bengal almost always brick. Laterite was
-      coated with stucco (p. 14). The Barakar deuls of 1461 are sandstone (p. 22).
+      McCutchion (1972, p. 12–13): Bengal's building materials are mud, wood and brick; in pre-Islamic times black
+      basalt was brought from the Rajmahal hills for door-frames, pillars and grilles. In the late medieval period: in
+      the west, coarse laterite (Midnapore, Bankura, Purulia), yellow 'Barakar' sandstone (north Burdwan), fine
+      crimson laterite, *phulpathar* (Bolpur–Suri–Rampurhat, for facing only); over the rest of Bengal almost always
+      brick. Laterite was coated with stucco (p. 14). The Barakar deuls of 1461 are sandstone (p. 22). Michell (1983,
+      p. 64–65): mortar is crushed brick with lime from snail shells; pankha plaster is the same lime with river sand;
+      bricks from 24×20×4 to 17×13×4 cm (Kodla); walls 75–125 cm. See mc-shell-lime.
   text:
     ru: >-
       В дельте Ганги камня нет — только глина, бамбук, дерево и кирпич. Кирпич лепили из той же речной глины и обжигали;
@@ -199,7 +221,8 @@
       yellow sandstone. Precious black basalt for door-frames and pillars had long been brought down the river from the
       Rajmahal hills. So in Navadvipa a stone pillar was a rarity — a sign of wealth or holiness.
   hagiography: []
-  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 12–14, 22"]
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 12–14, 22",
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 64–66"]
   images: []
   game: {model: "кирпич тонкий (ок. 20×15×5 см, см. mc-masons-terracotta), блок латерита красно-бурый пористый, столб чёрного базальта гранёный",
          where: ["gauda/city", "navadvipa/lane"], notes: "в Навадвипе — кирпич у богатых и в святилищах, глина у прочих"}
@@ -286,25 +309,30 @@
   evidence_note:
     ru: >-
       McCutchion (1972): главный толчок индусскому возрождению XVI в. дал Шри Чайтанья; почти все сохранившиеся богато
-      украшенные храмы XVI–XVII вв. — храмы Радхи-Кришны (с. 1). Самый ранний стоящий храм-бангла — вероятно, джор-бангла
-      Чайтаньядевы в Гуптипаре (Хугли): предание — время Акбара, терракота в стиле конца XVI в., в таблице — нач. XVII в.,
-      23′×22′ (с. 7, 28). В Бишнупуре — храм «Махапрабху», джор-бангла с башней ат-чала, ныне рухнувший (таблица, с. 29;
-      дата — 1734, у автора, по-видимому, со знаком сомнения; перераспознано при 400 dpi). Храмы Кришны в Бишнупуре — после обращения раджи Бир Хамбира (с. 2, прим.); его
-      обращение Шринивасой Ачарьей — БР 7. Поздние храмы в местах спутников (по таблицам): Шантипур — Шьяма-чанд 1726;
-      Кхардаха — Шьяма-сундара, XVIII в.?; Махеш — Радха-Баллабха 1764; Кална — Ананта-Васудева 1754; Гарбета — самадхи-
-      мандир Кану Тхакура (с. 26, 33). Предание относит первый храм Радха-Баллабхи в Шрирампуре ко времени Хусейн-шаха
-      (с. 5). Все стоящие храмы — после ухода Махапрабху.
+      украшенные храмы XVI–XVII вв. — храмы Радхи-Кришны (с. 1). Самый ранний стоящий храм-бангла — вероятно,
+      джор-бангла Чайтаньядевы в Гуптипаре (Хугли): предание — время Акбара, терракота в стиле конца XVI в., в таблице
+      — нач. XVII в., 23′×22′ (с. 7, 28). В Бишнупуре — храм «Махапрабху», джор-бангла с башней ат-чала, ныне
+      рухнувший (таблица, с. 29; дата — 1734, у автора, по-видимому, со знаком сомнения; перераспознано при 400 dpi).
+      Храмы Кришны в Бишнупуре — после обращения раджи Бир Хамбира (с. 2, прим.); его обращение Шринивасой Ачарьей —
+      БР 7. Поздние храмы в местах спутников (по таблицам): Шантипур — Шьяма-чанд 1726; Кхардаха — Шьяма-сундара,
+      XVIII в.?; Махеш — Радха-Баллабха 1764; Кална — Ананта-Васудева 1754; Гарбета — самадхи- мандир Кану Тхакура (с.
+      26, 33). Предание относит первый храм Радха-Баллабхи в Шрирампуре ко времени Хусейн-шаха (с. 5). Все стоящие
+      храмы — после ухода Махапрабху. Michell (1983, список храмов) даёт для храма «Махапрабху» в Бишнупуре 1734–1735
+      гг., тип джор-бангла (fig. 31). В том же списке храм Чайтаньядевы в Гуптипаре датирован 1606–1612 гг.
+      (джор-бангла C/2/a(i)).
     en: >-
       McCutchion (1972): the chief impetus of the 16th-c. Hindu revival came from Sri Chaitanya; nearly all surviving
       richly decorated 16th–17th-c. temples are Radha-Krishna temples (p. 1). The earliest standing bangla temple is
       probably the jor-bangla of Chaitanyadeva at Guptipara (Hooghly): tradition says Akbar's time, terracotta of
       late-16th-c. style, the table gives early 17th c., 23 × 22 ft (p. 7, 28). At Bishnupur there is a 'Mahaprabhu'
-      temple, a jor-bangla with an at-chala tower, now fallen (table, p. 29; the date is 1734, apparently marked as uncertain by the author; re-OCRed at 400 dpi). The
-      Krishna temples of Bishnupur follow the conversion of Raja Bir Hambir (p. 2, note); his conversion by Srinivasa
-      Acharya — BR 7. Later temples at associates' places (tables): Shantipur — Shyama Chand 1726; Khardaha — Shyama
-      Sundara, 18th c.?; Mahesh — Radha-Ballabha 1764; Kalna — Ananta-Vasudeva 1754; Garhbeta — samadhi-mandir of Kanu
-      Thakur (p. 26, 33). Tradition places the first Radha-Ballabha temple at Shrirampur in Husain Shah's time (p. 5).
-      All standing temples postdate Mahaprabhu.
+      temple, a jor-bangla with an at-chala tower, now fallen (table, p. 29; the date is 1734, apparently marked as
+      uncertain by the author; re-OCRed at 400 dpi). The Krishna temples of Bishnupur follow the conversion of Raja
+      Bir Hambir (p. 2, note); his conversion by Srinivasa Acharya — BR 7. Later temples at associates' places
+      (tables): Shantipur — Shyama Chand 1726; Khardaha — Shyama Sundara, 18th c.?; Mahesh — Radha-Ballabha 1764;
+      Kalna — Ananta-Vasudeva 1754; Garhbeta — samadhi-mandir of Kanu Thakur (p. 26, 33). Tradition places the first
+      Radha-Ballabha temple at Shrirampur in Husain Shah's time (p. 5). All standing temples postdate Mahaprabhu.
+      Michell (1983, list of temples) dates the 'Mahaprabhu' temple at Bishnupur to 1734–1735, jor-bangla type (fig.
+      31). The same list dates the Chaitanyadeva temple at Guptipara to 1606–1612 (jor-bangla C/2/a(i)).
   text:
     ru: >-
       В житиях Навадвипы Божествам служат прежде всего в домах преданных — в святилище-тхакур-гхаре, а не в больших храмах. Но
@@ -322,8 +350,12 @@
       with brick and laterite temples of Krishna. Later great temples appeared at the places of the Lord's associates —
       Shantipur, Khardaha, Kalna.
   hagiography: ["БР 7.153–155 (Вира Хамбир у стоп Шринивасы)"]
-  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 1–2, 5, 7, 26, 28–29, 33"]
+  sources: ["McCutchion, Late Mediaeval Temples of Bengal (1972), p. 1–2, 5, 7, 26, 28–29, 33",
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 138; список храмов (Бишнупур, Mahaprabhu, 1734–1735, C/2/b(ii)); fig. 31"]
   images: []
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 31 (PDF 70)", "shows": "Бишнупур, храм «Махапрабху», 1734–1735: кирпичная джор-бангла на низком цоколе (видна в миниатюре)", "use": "облик позднего храма Махапрабху"},
+                {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 391, 517 (PDF 272, 301)", "shows": "панели с шестируким Господом (XIX в.)", "use": "см. mc-shadbhuja-terracotta"}]
   game: {model: "джор-бангла Гуптипары 7×6,7 м (23×22 фута), кирпич, три арки крыльца, по 3 навершия на кровлях",
          where: ["mishra-house/thakur-ghar"], notes: "контекст: в 1486–1534 больших вайшнавских храмов в Навадвипе нет — служение в домашних святилищах"}
-  todo: "проверить дату храма «Махапрабху» в Бишнупуре по печатному изданию (с. 29); год постройки храма в Гуптипаре по местной надписи"
+  todo: "год постройки храма Чайтаньядевы в Гуптипаре по местной надписи (в списке храмов Michell 1983 — 1606–1612)"
+

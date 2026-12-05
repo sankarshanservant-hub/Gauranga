@@ -69,7 +69,8 @@
       women's bangles were also cut from conch shell.
   hagiography: ["ЧЧ Мадхья 4.62 (омовение Божества ароматной водой из раковины)", "ЧБ Ади 2.211", "ЧБ Ади 4.52", "Лочан, Ади-кханда, ч. 2, ст. 130", "ЧБ Ади 12.146–149"]
   sources: ["Bose 1881, с. 24–25 (раковиной возвещают рождение мальчика; молчание раковины — знак горя)",
-            "Sen 1911, с. 171 (женщины трубят в раковины при рождении)"]
+            "Sen 1911, с. 171 (женщины трубят в раковины при рождении)",
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 157 (аскеты с колокольчиками и раковинами — терракота Баранагара, XVIII в.)"]
   images: [{file: "material-culture/img/solvyns-1799-brahmin-conch-and-bell.jpg", license: "PD (Public Domain Mark 1.0)", author: "François Balthazar Solvyns", url: "https://wellcomecollection.org/works/c7q2nna4", note: "1799.; Wellcome Collection — 31179i (b11890186; image V0050393ER)."}]
   game: {model: "белая раковина Turbinella pyrum со срезанной верхушкой; медный колокольчик с рукоятью",
          where: ["mishra-house/thakur-ghar", "mishra-house/courtyard"]}

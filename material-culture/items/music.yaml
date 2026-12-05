@@ -33,7 +33,8 @@
   hagiography: ["ЧБ Ади 8.10", "ЧБ Ади 15.79–80", "ЧБ Ади 15.148–149", "ЧБ Ади 15.162", "ЧБ Ади 3.33"]
   sources: ["Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 438",
             "Barbosa (ок. 1516), пер. Stanley 1866, с. 180–181",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 149–150"]
+            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 149–150",
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 151, 155–156 (длинные барабаны, кимвалы, вина, дудки; длинные трубы — Маланча, XVIII в.)"]
   images: [{file: "material-culture/img/solvyns-1799-dhak-drummer.jpg", license: "PD (Public Domain Mark 1.0)", author: "F. B. Solvyns", url: "https://wellcomecollection.org/works/nxyv2vxz", note: "1799.; Wellcome Collection — 31269i (b11891087; image V0050396ER)."},
            {file: "material-culture/img/solvyns-1810-pakhavaj-drummer.jpg", license: "PD (по сроку охраны)", author: "F. B. Solvyns", url: "https://archive.org/details/16.-pakhavaj", note: "1810.; Internet Archive, item `16.-pakhavaj`."}]
   game: {model: "звуковая дорожка праздника; 4–6 музыкантов: мриданга, санаи, дхак, караталы, раковина, рог",
@@ -48,11 +49,16 @@
     ru: >-
       Мриданга и караталы в житиях — постоянно (ЧБ Ади 8.10, 15.80; киртан — ЧБ Мадхья). Глиняный корпус бенгальского
       кхола — по позднейшим данным и изображениям; для XVI в. проверить. У Мукундарама (ок. 1590, по Das Gupta 1914,
-      с. 158) гончары делают глиняные корпуса мриданги — барабан был глиняным.
+      с. 158) гончары делают глиняные корпуса мриданги — барабан был глиняным. Michell (1983): на храмах XVII в.
+      музыканты играют на длинных барабанах, кимвалах, вине и дудках (p. 155–156); певцы панчали — кимвалы и длинный
+      барабан (p. 172); облик кхола в пляске — терракота XIX в. и крышка рукописи XVII в. (fig. 517, 793).
     en: >-
       Mridanga and karatalas appear constantly in the hagiographies (CB Adi 8.10, 15.80; kirtan — CB Madhya). The clay
       body of the Bengali khol follows later data and images; to be checked for the 16th c. In Mukundaram (c. 1590,
-      after Das Gupta 1914, p. 158) potters make the clay shells of the mridanga — the drum was of clay.
+      after Das Gupta 1914, p. 158) potters make the clay shells of the mridanga — the drum was of clay. Michell
+      (1983): 17th-c. temple musicians play long drums, cymbals, vina and pipes (p. 155–156); panchali singers use
+      cymbals and a long drum (p. 172); the khol in dance is seen on a 19th-c. terracotta and a 17th-c. manuscript
+      cover (fig. 517, 793).
   text:
     ru: >-
       Мриданга бенгальского киртана (кхол) — длинный барабан с двумя кожаными мембранами разного размера: широкая даёт
@@ -65,10 +71,13 @@
       bronze hand-cymbals on a cord that keep the rhythm. Together with the chanting of the holy names they are the
       sound of the sankirtana Mahaprabhu began in Navadvipa.
   hagiography: ["ЧБ Ади 8.10", "ЧБ Ади 15.80", "ЧБ Ади 15.148–149"]
-  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 158"]
+  sources: ["Das Gupta, Bengal in the Sixteenth Century (1914), p. 158",
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 155–156, 172, 180; fig. 517, 793"]
   images: [{file: "material-culture/img/khol-shrikhol-player-patua-photo.jpg", license: "CC-BY-SA 3.0", author: "Rajendersinghkain / Wikimedia Commons, CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:Arun_Patua_is_playing_Shrikhol_or_Mrudung.jpg", note: "; Wikimedia Commons."},
            {file: "material-culture/img/khol-clay-drum-photo.jpg", license: "CC-BY-SA 4.0", author: "পাপৰি বৰা / Wikimedia Commons, CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Khol(%E0%A6%96%E0%A7%8B%E0%A6%B2).jpg", note: "; Wikimedia Commons."},
            {file: "material-culture/img/solvyns-1810-kartal-player.jpg", license: "PD (по сроку охраны)", author: "F. Balthazar Solvyns", url: "https://archive.org/details/24.-kartal", note: "1810 (по калькуттским рисункам 1790-х).; Internet Archive, item `24.-kartal` (коллекция opensource_image, пользовательская загрузка скана 2023 г.; оригинал-держатель не указан)."},
            {file: "material-culture/img/kartal-cymbals-photo.jpg", license: "CC-BY 4.0", author: "নৰুনা বৰুৱা / Wikimedia Commons, CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Kartal_,a_kind_of_cymbal.jpg", note: "; Wikimedia Commons (музейная витрина в Ассаме, подпись «Kartal, a kind of cymbal»)."}]
-  game: {model: "кхол 60 см, асимметричный, ремни-растяжки; караталы Ø 6–8 см", where: ["navadvipa/srivasa-angan"]}
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 517 (PDF 301)", "shows": "Хадал-Нараянпур, XIX в.: в шествии за Шадбхуджей барабанщик несёт длинный кхол горизонтально перед животом, ладони на обоих концах; другой пляшущий — с караталами", "use": "как висит и как держат кхол в пляске; поза киртана"},
+                {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 793 (PDF 364)", "shows": "крышка рукописи, Банкура, ок. XVII в.: музыкант с длинным бочкообразным барабаном у пояса во главе пляшущих", "use": "пропорции барабана (длина ≈ 2,5–3 диаметра), положение у пояса"}]
+  game: {model: "кхол 60 см, асимметричный, ремни-растяжки; караталы Ø 6–8 см; кхол висит на ремне горизонтально перед животом, играют обеими ладонями по двум концам — можно плясать (Michell 1983, fig. 517, 793)", where: ["navadvipa/srivasa-angan"]}
   todo: "PD: Solvyns (лист «Khole»?), Tagore 1877/1896 — облик кхола; сверить с терракотами XVII в."

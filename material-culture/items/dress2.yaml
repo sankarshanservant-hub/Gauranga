@@ -86,7 +86,8 @@
   hagiography: []
   sources: ["Taylor 1840, с. 167–168",
             "Barbosa, пер. Stanley 1866, с. 179",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 171, 177"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 171, 177",
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 157 (женщины прядут хлопок — терракота храма Шивы в Учкароне, XVIII в.)"]
   images: [{file: "material-culture/img/devis-1797-bengal-spinning-and-weaving.jpg", license: "PD (Public Domain Mark 1.0)", author: "A. W. Devis, грав. P. W. Tomkins (1797); Wellcome Collection 46141i", url: "https://wellcomecollection.org/works/p42s3muw"}]
   game: {model: "чаркха — деревянное колесо Ø 50–60 см на раме, сидя на полу; веретено-такли ≈25 см с глиняным грузиком в половинке каури",
          where: ["mishra-house/courtyard", "navadvipa/weavers"]}
@@ -464,8 +465,9 @@
       in woven cane.
   hagiography: ["ЧБ Мадхья 28.163", "ЧБ Антья 2.203–232", "ЧЧ Мадхья 5.141–158", "ЧЧ Мадхья 7.20", "ЧБ Мадхья 5.62–73",
                 "ЧБ Мадхья 3.144", "ЧБ Антья 6.20"]
-  sources: []
+  sources: ["Michell (ed.), Brick Temples of Bengal (1983), p. 138; fig. 391"]
   images: []
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 391 (PDF 272)", "shows": "Бхаттамати, нач. XIX в.: шестирукий танцующий держит в нижних руках камандалу (круглый сосуд с ручкой-дужкой) и данду в рост; рядом спутник с посохом", "use": "как держат данду и камандалу; ⚠ терракота XIX в."}]
   game: {model: "бамбуковый посох в рост человека (≈1,8 м) с узлами; камандалу — сосуд из сушёной тыквы/глины/латуни с ручкой, в оплётке",
          where: ["katwa", "road-to-puri"]}
   todo: "Материал камандалу Господа в житиях не назван (тыква-лаука? глина?) — вопрос к специалисту."
@@ -770,8 +772,10 @@
             "Wang Dayuan, «Дао-и чжи-люэ» (1349), пер. Rockhill, T'oung Pao 16 (1915), с. 435",
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 437",
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 442",
-            "Bhushan, The Costumes and Textiles of India (1958), p. 28, 36, 40–41"]
+            "Bhushan, The Costumes and Textiles of India (1958), p. 28, 36, 40–41",
+            "Michell (ed.), Brick Temples of Bengal (1983), fig. 404, 505 (терракоты XVII в.)"]
   images: []
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 505, 404 (PDF 298, 275)", "shows": "носильщики, слуги и стрелки XVII в. в невысоких тюрбанах и кафтанах до колен", "use": "силуэт тюрбана слуги/воина; ⚠ могольская мода XVII в."}]
   game: {model: "тюрбан из полосы ткани 4–6 м (короткие тюрбаны воинов султаната XIV в. — не длиннее 5–6 локтей, ≈ 2,5 м; в XIX в. — до 14–23 м при ширине 23–30 см, Bhushan 1958, с. 28, 40), обмотанной вокруг головы; у Нитьянанды — синий; у пастухов — небрежно повязанный жёлтый",
          where: ["navadvipa/lane"]}
   todo: "«Непокрытая голова брахманов» — утверждение по позднейшим данным; проверить по житиям (носил ли Нимай тюрбан? Лочан Мадхья ч. 5.48 — тюрбан цвета чампаки в описании Господа)."

@@ -110,8 +110,10 @@
   sources: ["Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 128",
             "Hunter, Orissa (1872), т. I, с. 132–133 (XIX в.)",
             "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Tripathi, p. 55, 261",
-            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Kulke, p. 330–331"]
+            "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Kulke, p. 330–331",
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 179; fig. 783 (бенгальская колесница, XIX в.)"]
   images: [{file: "material-culture/img/puri-painting-jagannath-temple-pilgrims.jpg", license: "PD (Public Domain Mark 1.0)", author: "живописец-читракар из Пури (патачитра, «карта храма»)", url: "https://wellcomecollection.org/works/ma8nvaca", note: "ок. 1880–1910.; Wellcome Collection — 45186i (b12029981), холст, темпера, 122 × 194,5 см."}]
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 783 (PDF 362)", "shows": "пилястра процессионной колесницы Джаганнатхи (Бенгалия), сер. XIX в., V&A: ярусы всадников на конях с завитыми гривами", "use": "резное убранство колесницы; ⚠ бенгальская колесница XIX в., не Пури 1500 г."}]
   game: {model: "три колесницы (размеры — по PD XIX в., ждут проверки), канаты, песок на Бада-данде",
          where: ["puri/bada-danda"], notes: "Божество — Сам Господь: никаких «статуй»; анимация — с благоговением"}
   todo: "найти размеры колесниц до XIX в. (Мадала-панджи? свод «Нити» ок. 1640?); в The Cult of Jagannath (1978) их нет"
@@ -188,9 +190,11 @@
       the chariot, two at its sides and one behind; fourteen mridangas thundered at once. Before the kirtan the Lord
       Himself adorned everyone with garlands and sandal paste.
   hagiography: ["ЧЧ Мадхья 13.29–49"]
-  sources: ["Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Mukherjee, p. 314–315"]
+  sources: ["Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Mukherjee, p. 314–315",
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 138; fig. 517"]
   images: [{file: "material-culture/img/wellcome-chaitanya-followers-kirtan-procession-lithograph.jpg", license: "PD (Public Domain Mark 1.0)", author: "неизвестный бенгальский мастер (Калькутта, батталская литография).", url: "https://wellcomecollection.org/works/gjy4r854", note: "XIX в. (в каталоге без даты; стиль — 1870–1890-е).; Wellcome Collection, London — 26179i (Sierra b11840262; image L0079921)."},
            {file: "material-culture/img/calcutta-art-studio-chaitanya-devotees-kirtan-chromolitho.jpg", license: "PD (Public Domain Mark 1.0)", author: "Calcutta Art Studio (185 Bowbazar Street, Calcutta)", url: "https://wellcomecollection.org/works/cqkxvkhr", note: "ок. 1880-х (в каталоге без даты; студия работала с 1878).; Wellcome Collection — 26213i (b11840602; image V0045019)."}]
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 517 (PDF 301)", "shows": "вереница пляшущих за шестируким Господом: караталы, кхол поперёк живота, согнутые колени, поднятые руки", "use": "анимация группы киртана; ⚠ терракота XIX в."}]
   game: {model: "7 групп по 6–8 человек; 14 кхолов, караталы", where: ["puri/bada-danda"]}
 
 - id: mc-gundicha-cleaning

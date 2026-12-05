@@ -115,8 +115,11 @@
   sources: ["Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 441–442",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122, 129",
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 89",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 135, 166–167"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 135, 166–167",
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 151–153; fig. 422, 617"]
   images: []
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 617 (PDF 325)", "shows": "Кантанагар, 1704–1722: всадник на вздыбленном коне колет зверя, большой слон с наездником; сбруя с кистями и стременами (p. 153)", "use": "упряжь коня, посадка на слоне"},
+                {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 422 нижний ряд (PDF 279)", "shows": "Бишнупур, Шьяма-рай, 1643: слон с попоной в сцене охоты, воины в расклешённых кафтанах", "use": "попона слона"}]
   game: {model: "боевой слон с попоной и паланкином-хаудой; конь с седлом и кистями", where: ["puri/palace", "gauda/court"]}
   todo: "найти в ЧБ/ЧЧ слонов и коней Хуссейн-шаха (ЧЧ Мадхья 1, сцена в Рамакели)"
 

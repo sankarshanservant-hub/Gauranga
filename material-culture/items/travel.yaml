@@ -36,9 +36,11 @@
   sources: ["Hobson-Jobson (1903), s.v. Palankeen (в Бенгалии — 4 носильщика, жердь выгнута дугой)",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122, 126",
             "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 219",
-            "Banglapedia, ст. «Palanquin»"]
+            "Banglapedia, ст. «Palanquin»",
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 152; fig. 505"]
   images: [{file: "material-culture/img/gujarat-16c-wood-frieze-palanquin-bullock-cart-cma.jpg", license: "CC0 1.0", author: "резчик из Гуджарата", url: "https://clevelandart.org/art/1963.676", note: "XVI–XVII вв.; The Cleveland Museum of Art — 1963.676 (Gift of George P. Bickford). Дерево со следами краски, 20,4 × 257,7 × 12,8 см."},
            {file: "material-culture/img/palki-old-palanquin-bankura-photo.jpg", license: "CC-BY-SA 3.0", author: "Jonoikobangali / Wikimedia Commons, CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:PalkiBankura.JPG", note: "; Wikimedia Commons; предмет — семья Датта, Рамсагар, округ Банкура."}]
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 505 (PDF 298)", "shows": "Гуптипара, XVII в.: открытый паланкин-ложе на выгнутой горбом жерди, носильщики спереди и сзади", "use": "выгиб жерди (тот же у закрытой долы), хват носильщиков"}]
   game: {model: "дола: короб с изогнутой крышей и занавесями на бамбуковой жерди, 4 носильщика",
          where: ["mishra-house/gate"], notes: "эпизод 4 тестового уровня"}
   todo: "PD-изображение бенгальского паланкина (Solvyns)"

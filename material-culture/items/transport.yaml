@@ -88,7 +88,11 @@
       навеса; «Айн-и Акбари» — лодки военные, грузовые, быстроходные, 4400 лодок в войске субы, осадные выше
       крепостной стены. Bhaduri (2001, с. 175–176): в мангал-кавьях купец ходит караваном из семи лодок
       (*саптадинга*), есть прогулочная *маюрпанкхи* («павлинье перо»); Вартема — грузовые суда «джунчи»; арабский
-      источник XIV в. — бенгальские суда так велики, что на борту рынок и мастерская.
+      источник XIV в. — бенгальские суда так велики, что на борту рынок и мастерская. Michell (1983): на цоколях
+      храмов XVII в. (Бишнупур 1655, Бансберия 1679, Гуптипара, Хат-Гобиндапур) — длинные речные лодки с
+      носом-макарой, гребцы на вёслах, знатные в крытых каютах; в XVIII в. — изогнутые лодки с павильонами; в XIX в. —
+      навесы из бамбуковых планок (p. 154). На даккском сари с сюжетной каймой — парадная барка с павильонами и носом
+      в виде головы попугая (p. 178). Образцы на 100–250 лет позже эпохи.
     en: >-
       In the hagiographies: boats at the crossings, the king's 'new boat' at every river — CC Madhya 16.114, 16.122;
       'a vessel with a cabin amidships' and 'decorated vessels' — 16.194–202; Advaita comes for the Lord by boat —
@@ -100,6 +104,10 @@
       boats taller than a fort wall. Bhaduri (2001, p. 175–176): in the mangal-kavyas a merchant sails in a convoy of
       seven boats (*saptadinga*), and there is the pleasure boat *mayurpankhi* ('peacock feather'); Varthema — cargo
       ships 'giunchi'; a 14th-c. Arabic source — Bengal ships so large they carried a market and a workshop on board.
+      Michell (1983): 17th-c. temple bases (Bishnupur 1655, Bansberia 1679, Guptipara, Hat-Gobindapur) show long river
+      boats with makara prows, oarsmen and nobles in covered cabins; 18th-c. ones, curved boats with pavilions;
+      19th-c. ones, slatted bamboo awnings (p. 154). A Dacca sari border shows a state barge with pavilions and a
+      parrot-head prow (p. 178). Models are 100–250 years later than the period.
   text:
     ru: >-
       На реках Бенгалии ходили лодки всех размеров. Самая простая — дингхи: маленькая лодка или долблёнка, на которой
@@ -125,12 +133,17 @@
             "Ибн Баттута (1346), в: Yule–Cordier, Cathay and the Way Thither IV (1916), с. 90–91",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122, 129",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 103–104, 141",
-            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 175–176"]
+            "Bhaduri, Social Formation in Medieval Bengal (2001), p. 175–176",
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 144, 154, 178; fig. 360, 404, 603, 619–620"]
   images: [{file: "material-culture/img/solvyns-1811-dingi-boat.jpg", license: "PD (по сроку)", author: "F. B. Solvyns, 1811",
             url: "https://archive.org/details/plate-7.-dingee"},
            {file: "material-culture/img/solvyns-1811-pansi-passenger-boat.jpg", license: "PD (по сроку)", author: "F. B. Solvyns, 1811",
             url: "https://archive.org/details/plate-5.-pansway"}]
-  game: {model: "пансой: 10–14 м, узкий, высокий нос и корма, полукруглый навес из бамбука и соломы посередине, 6–10 гребцов, кормовое весло; дингхи: 4–6 м",
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 603 (таблицы после p. 184; PDF 321)", "shows": "Канкракули, Лакшми-Джанардана, 1733: крупный план — лодки-полумесяцы с высоко загнутыми концами (корма — хвост рыбы/макары), борт в розетках и вертикальных поясках; гребец на носу и корме держит наискось весло с широкой листовидной лопастью; сидят женщины (переправа Кришны с гопи)", "use": "форма корпуса, высота концов, весло, посадка; ⚠ XVIII в."},
+                {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 404 (PDF 275), средний ряд", "shows": "Бишнупур, Кешта-рай, 1655: длинные низкие лодки с носом-головой макары, гребцы сидят у борта, вёсла под углом ≈45°; стоят люди в кафтанах с ружьями ⚠", "use": "силуэт длинной лодки, ритм вёсел"},
+                {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 360 (PDF 265), нижний ряд", "shows": "Бансберия, Васудева, 1679: лодка с огромной головой-макарой на носу, ошейник с узором, 6–8 гребцов с листовидными вёслами, знатные сидят выше; рядом ⚠ европейская галера с дощатой обшивкой", "use": "нос-макара, отличие местной лодки от европейской"},
+                {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 619–620 (PDF 325)", "shows": "Кантанагар, 1704–1722: длинная изогнутая лодка, корма задрана «хвостом», посередине павильон с арочным навесом на тонких стойках, под ним знатный (кальян ⚠), впереди ряд гребцов; 620 — высокий павильон и ≈10 вёсел по борту", "use": "каюта-павильон баджры/бхаулии для знати"}]
+  game: {model: "пансой: 10–14 м, узкий, высокий нос и корма, полукруглый навес из бамбука и соломы посередине, 6–10 гребцов, кормовое весло; дингхи: 4–6 м; образцы терракот XVII–XVIII вв. (Michell 1983, fig. 360, 404, 603, 619): корпус-полумесяц с высоко загнутыми концами, нос — голова макары, корма — «хвост»; весло с широкой листовидной лопастью, держат наискось; у знатных — павильон с арочным навесом на тонких стойках; в XIX в. — навес из бамбуковых планок",
          where: ["ganga-ghat", "road-to-puri/ferry"], notes: "грузовые суда купцов — mc-river-trade (society.yaml)"}
   todo: "описания к листам Solvyns «Boats of Bengal» (текст Les Hindous, т. 3) — найти полный текст"
 
@@ -261,7 +274,9 @@
       Чандрашекхара привозит Шачи на паланкине — Мадхья 3.137; тело Харидаса несут на паланкине в форме «воздушного
       корабля» — Антья 11.62. Устройство: «короб-носилки с жердью спереди и сзади, в Бенгалии всегда 4 носильщика», у
       Линсхотена (1597) жердь выгнута дугой — HJ 1903, s.v. PALANKEEN, с. 659–661. Эпоха: «Айн-и Акбари» — сукхасан
-      обтянут алым сукном; некоторые ездят на слонах, верхом — редко.
+      обтянут алым сукном; некоторые ездят на слонах, верхом — редко. Michell (1983, p. 151–152): на терракотах XVII
+      в. (Бишнупур 1643, Бансберия 1679, Дигнагар 1669, Гуптипара) знатные полулежат на подушках в паланкинах на жерди
+      с характерным горбом посередине; женщин несут в паланкинах; в XVIII в. в паланкинах курят кальян ⚠.
     en: >-
       Rich and powerful men step down from their palanquins to bow to Nimai — CB Adi 14.8; Buddhimanta Khan brings a
       splendid palanquin for the Lord's wedding — CB Adi 15.137–143; Ramachandra Khan alights from his palanquin
@@ -270,7 +285,9 @@
       palanquin shaped like an 'aerial chariot' — Antya 11.62. Construction: 'a box-litter with a pole before and
       behind, borne by 4 men always in Bengal'; in Linschoten (1597) the pole is bent in an arch — HJ 1903, s.v.
       PALANKEEN, pp. 659–661. Period: Ain-i Akbari — the sukhasan is covered in scarlet cloth; some ride elephants,
-      horseback is rare.
+      horseback is rare. Michell (1983, p. 151–152): on 17th-c. terracottas (Bishnupur 1643, Bansberia 1679, Dignagar
+      1669, Guptipara) nobles recline on cushions in palanquins slung from a pole with a characteristic central hump;
+      women are carried in palanquins; in the 18th c. people smoke hookahs in them ⚠.
   text:
     ru: >-
       Паланкин был не только средством передвижения, но и знаком положения. На нём ездили правители, сановники и
@@ -288,7 +305,10 @@
   hagiography: ["ЧБ Ади 14.8", "ЧБ Ади 15.137–143", "ЧБ Антья 2.84", "ЧЧ Мадхья 8.14", "ЧЧ Мадхья 16.98", "ЧЧ Мадхья 3.137",
                 "ЧЧ Антья 11.62"]
   sources: ["Hobson-Jobson (1903), s.v. PALANKEEN, с. 659–661",
-            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122"]
+            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122",
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 151–152, 182; fig. 505, 615"]
   images: []
-  game: {model: "открытый паланкин-сиденье с балдахином на выгнутой бамбуковой жерди, 4 носильщика в коротких дхоти; слуга с зонтом",
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 505 (PDF 298), нижний фриз", "shows": "Гуптипара, Рама-чандра, XVII в.: жердь выгнута горбом-аркой над седоком, он полулежит на подушке на плоском ложе; по 3–4 носильщика спереди и сзади, жердь на плече; на них короткие кафтаны до колен и тюрбаны", "use": "форма жерди, число и посадка носильщиков; ⚠ одежда — XVII в."},
+                {"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 615 (PDF 325)", "shows": "Кантанагар, 1704–1722: знатный на ложе под балдахином на длинной жерди, свита с палками, верблюд/конь, собаки", "use": "состав шествия знати"}]
+  game: {model: "открытый паланкин-сиденье с балдахином на выгнутой бамбуковой жерди, 4 носильщика в коротких дхоти; слуга с зонтом; по терракотам XVII в. (Michell 1983, p. 152, fig. 505): жердь с горбом посередине аркой над седоком, ложе с подушкой, 3–4 носильщика спереди и сзади",
          where: ["navadvipa/lane", "puri/chitrotpala-river"], notes: "закрытый женский паланкин — mc-palanquin; свадебный выезд — mc-wedding-procession"}

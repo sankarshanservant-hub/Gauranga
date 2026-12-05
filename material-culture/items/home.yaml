@@ -78,11 +78,13 @@
             "Karim, Social History of the Muslims in Bengal (1959), с. 190",
             "Pires, Suma Oriental (ed. Cortesão 1944), p. 91",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 145, 165–166",
-            "McCutchion, Late Mediaeval Temples of Bengal (1972), p. 4–6 (до-чала, чар-чала, ат-чала; хижина Вост. Бенгалии), p. 5 (храм-чар-чала в Гхатале, 1490), p. 9, 28, 45 (Шьяма-рай 1643, Кешта-рай 1655 — даты подтверждены)"]
+            "McCutchion, Late Mediaeval Temples of Bengal (1972), p. 4–6 (до-чала, чар-чала, ат-чала; хижина Вост. Бенгалии), p. 5 (храм-чар-чала в Гхатале, 1490), p. 9, 28, 45 (Шьяма-рай 1643, Кешта-рай 1655 — даты подтверждены)",
+            "Michell (ed.), Brick Temples of Bengal (1983), p. 6, 66; fig. 29"]
   images: [{file: "material-culture/img/hodges-1786-farmyard-bengal-huts.jpg", license: "PD (Public Domain Mark 1.0)", author: "William Hodges (1744–1797).", url: "https://wellcomecollection.org/works/xrs5r8g9", note: "1 августа 1786 (London: J. Wells), мягкий лак с акватинтой, сепия.; Wellcome Collection — 26670i (Sierra b11845168; image V0050414)."},
            {file: "material-culture/img/bengal-thatched-huts-dog-etching.jpg", license: "PD (Public Domain Mark 1.0)", author: "неизвестен (подписи по-французски; вероятно, из французского издания Сольвинса «Les Hindoûs», 1808–1812, или естественно-исторической серии).", url: "https://wellcomecollection.org/works/kmqst6k6", note: "нач. XIX в. (в каталоге без даты).; Wellcome Collection — 42184i (Sierra b12000036; image V0022885)."},
            {file: "material-culture/img/solvyns-1799-man-outside-hut.jpg", license: "PD (Public Domain Mark 1.0)", author: "François Balthazar Solvyns (1760–1824).", url: "https://wellcomecollection.org/works/kh93xg86", note: "1799 (Калькутта, серия «A Collection of Two Hundred and Fifty Coloured Etchings…»).; Wellcome Collection — 30574i (Sierra b11884149; image V0050381EL)."},
            {file: "material-culture/img/bishnupur-1655-jor-bangla-temple-chala-roof.jpg", license: "CC-BY-SA 4.0", author: "SuvadipSanyal / Wikimedia Commons, CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Jor_Bangla_or_Keshta_Raya_temple_of_Bishnupur._Built_by_Raghunath_Singha_in_1655_AD._21.jpg", note: "; Wikimedia Commons (памятник: храм Кешта-рай / Джор-бангла, Бишнупур, Банкура, Зап. Бенгалия; охраняется ASI)."}]
+  visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 29 (PDF 71)", "shows": "кирпичная джор-бангла 1607 г., повторяющая две соломенные хижины: выгнутые скаты и острый конёк", "use": "кривизна кровли и конька хижины"}]
   game: {model: "хижина 5×4 м на цоколе 50–70 см, кровля чар-чала с выгнутым коньком, свес 0,8–1 м над верандой",
          where: ["mishra-house/courtyard"], codex: hs_chala,
          notes: "без окон со стёклами, без черепицы и кирпичных стен у жилых хижин"}
