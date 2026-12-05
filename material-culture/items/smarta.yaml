@@ -125,12 +125,17 @@
     ru: >-
       ЧЧ Антья 3.215–220 (Адвайта кормит Харидаса ежедневно и отдаёт ему шраддха-патру); позднее предание о расколе
       брахманов Шантипура — «Према-виласа» 24.232–249 (⚠ поздняя виласа, подлинность оспаривается). Вайшнавская
-      шраддха — остатками пищи Вишну: «Чаритавали», с. 620 (о ХБВ, 9-я виласа, и «Сат-крия-сара-дипике»).
+      шраддха — остатками пищи Вишну: «Чаритавали», с. 620 (о ХБВ, 9-я виласа, и «Сат-крия-сара-дипике»). Для
+      сравнения — смартская норма Навадвипы XVI в.: шраддха допускает мясо («так поступают в Гауде и на юге» —
+      Рагхунандана, СТ I, ок. с. 225–226), подают обеими руками, еду горячей, брахманы едят молча
+      (mc-st-shraddha-meat, mc-st-shraddha-serving).
     en: >-
       CC Antya 3.215–220 (Advaita feeds Haridasa daily and gives him the shraddha-patra); a later tradition of a split
-      among the brahmanas of Shantipura — Prema-vilasa 24.232–249 (⚠ a late vilasa of disputed authenticity). Vaishnava
-      shraddha with the remnants of Vishnu's food — Charitavali, p. 620 (on HBV, vilasa 9, and the
-      Sat-kriya-sara-dipika).
+      among the brahmanas of Shantipura — Prema-vilasa 24.232–249 (⚠ a late vilasa of disputed authenticity).
+      Vaishnava shraddha with the remnants of Vishnu's food — Charitavali, p. 620 (on HBV, vilasa 9, and the
+      Sat-kriya-sara-dipika). For comparison, the smarta norm of 16th-c. Navadvipa: meat is allowed at a shraddha ('so
+      it is done in Gauda and the south' — Raghunandana), food is served with both hands and hot, the brahmins eat in
+      silence (mc-st-shraddha-meat, -serving).
   text:
     ru: >-
       В день поминовения предков первое и лучшее угощение — шраддха-патру — подавали самому почтенному брахману:
@@ -147,7 +152,8 @@
       that He was acting by the shastras. A later tradition tells that the brahmanas of Shantipura split, and
       Advaita's opponents afterwards sat down to eat beside Haridasa themselves.
   hagiography: ["ЧЧ Антья 3.215–220", "«Према-виласа» 24.232–249 (поздн.)"]
-  sources: ["«Шри Гаура-паршада о Гаудия-ачарьяганера чаритавали» (Майяпур, 2019), с. 619–620 (через parshadas/facts/gopala-bhatta.md, F81–F83)"]
+  sources: ["«Шри Гаура-паршада о Гаудия-ачарьяганера чаритавали» (Майяпур, 2019), с. 619–620 (через parshadas/facts/gopala-bhatta.md, F81–F83)",
+            "Raghunandana, Śrāddha-tattva, in Smṛititattva, Calcutta 1895, vol. I, c. pp. 224–230 (что подают, мясо — «так в Гауде», подача) — ОД; см. mc-st-shraddha-meat"]
   see: [mc-shraddha-gaya, mc-banana-leaf-plate, mc-haridasa-samadhi]
   images: []
   game: {model: "банановый лист с рисом, далом, сладостями, кунжут и куша рядом; сидение-асана для почётного гостя",

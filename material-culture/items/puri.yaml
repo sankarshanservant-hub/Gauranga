@@ -116,7 +116,8 @@
             "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Tripathi, p. 55, 261",
             "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Kulke, p. 330–331",
             "Michell (ed.), Brick Temples of Bengal (1983), p. 179; fig. 783 (бенгальская колесница, XIX в.)",
-            "Хари-бхакти-виласа 14.104, 16.175–183 (изд. 1891, ОД)"]
+            "Хари-бхакти-виласа 14.104, 16.175–183 (изд. 1891, ОД)",
+            "Raghunandana, Puruṣottama-tattva, in Smṛititattva, Calcutta 1895, vol. II, c. pp. 563–573 (Ратха-ятра 2-й светлой ашадхи при Пушье; путь на юг к мандапе Гундичи, «семь дней в мандапе»; Снана-пурнима, Акшая-тритийя, Дола) — ОД; см. mc-st-puri-guide"]
   images: [{file: "material-culture/img/puri-painting-jagannath-temple-pilgrims.jpg", license: "PD (Public Domain Mark 1.0)", author: "живописец-читракар из Пури (патачитра, «карта храма»)", url: "https://wellcomecollection.org/works/ma8nvaca", note: "ок. 1880–1910.; Wellcome Collection — 45186i (b12029981), холст, темпера, 122 × 194,5 см."}]
   visual_refs: [{"source": "Michell (ed.), Brick Temples of Bengal (1983)", "where": "fig. 783 (PDF 362)", "shows": "пилястра процессионной колесницы Джаганнатхи (Бенгалия), сер. XIX в., V&A: ярусы всадников на конях с завитыми гривами", "use": "резное убранство колесницы; ⚠ бенгальская колесница XIX в., не Пури 1500 г."}]
   game: {model: "три колесницы (размеры — по PD XIX в., ждут проверки), канаты, песок на Бада-данде",

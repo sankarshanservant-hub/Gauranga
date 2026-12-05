@@ -445,8 +445,14 @@
   rubric: rites
   era_evidence: hagiography
   evidence_note:
-    ru: "ЧЧ Мадхья 5.10–125 и далее (рассказ Нитьянанды по пути в Пури); посещение Махапрабху — ЧЧ Мадхья 5."
-    en: "CC Madhya 5.10–125 ff. (Nityananda's account on the way to Puri); Mahaprabhu's visit — CC Madhya 5."
+    ru: >-
+      ЧЧ Мадхья 5.10–125 и далее (рассказ Нитьянанды по пути в Пури); посещение Махапрабху — ЧЧ Мадхья 5. Правовой фон
+      эпохи (Рагхунандана, Вьявахара-таттва): одного свидетеля довольно, если его признают обе стороны (ср. ЧЧ Мадхья
+      5.77–80); «кто знает и молчит — равен лжесвидетелю» (ср. 5.90) — mc-st-witnesses.
+    en: >-
+      CC Madhya 5.10–125 ff. (Nityananda's account on the way to Puri); Mahaprabhu's visit — CC Madhya 5. Legal
+      background of the period (Raghunandana, Vyavahara-tattva): one witness suffices if both parties accept him (cf.
+      CC Madhya 5.77–80); 'who knows and keeps silent equals a false witness' (cf. 5.90) — mc-st-witnesses.
   text:
     ru: >-
       Старый богатый брахман во Вриндаване пообещал отдать дочь юному бедному спутнику, а дома родня заставила его
@@ -462,7 +468,7 @@
       looked back — and Gopala, smiling, remained there for ever; before everyone He confirmed the promise. Later
       King Purushottama of Orissa brought Sakshi-Gopala to Cuttack.
   hagiography: ["ЧЧ Мадхья 5.10–125"]
-  sources: []
+  sources: ["Raghunandana, Vyavahāra-tattva, in Smṛititattva, Calcutta 1895, vol. II, c. pp. 211–216 (один свидетель, признанный обеими сторонами, достаточен; «кто знает и не свидетельствует — равен лжесвидетелю») — ОД; см. mc-st-witnesses"]
   images: []
   game: {model: "звон ножных колокольчиков (нупура) — звуковой эффект; Божество Гопала в храме", where: ["puri/road"]}
   todo: "где Сакши-Гопал при жизни Махапрабху — Каттак (по ЧЧ); нынешний Сатьявади — позднее перенесение? проверить"
@@ -1160,7 +1166,11 @@
       (поздн.). Еда в трауре (Achaya 1994, p. 67–68, общая норма): семья не ест до кремации; в дни траура дома не
       жарят пряностей, еду присылает родня, отказываются от «благоприятного» (молочное, урад, куркума); старый очаг
       нередко ломают и после траура ставят новый; на шраддху — сладкие лепёшки *апупа*, каша из мунга, чёрный кунжут,
-      зелёные бананы.
+      зелёные бананы. Смартский порядок XVI в. (Рагхунандана): время — после полудня, с 8-й мухурты (кутапа); первый
+      год — ежемесячные шраддхи, затем сапиндикарана; пинда — по «Брахма-пуране» у Рагхунанданы (СТ I, ок. с. 312): рис шали с простоквашей и мёдом, ягоды бадари (зизифус) и ячмень, смешанные вместе, шарики «величиной с плод бильвы»; в Гае шраддху матери
+      совершают вместе с отцовской, начиная с отца — карточки mc-st-shraddha-eve, -vessels, -menu, -meat, -serving.
+      Мурари 1.8.23 (шраддха по отцу, дары брахманам землёй), 1.16.4 (у Шестнадцати алтарей Джаганнатха Мишра «явился
+      воочию и принял пинду»).
     en: >-
       Shraddha for the father before the journey — CB Adi 17.11; pindas at the holy places of Gaya — CB Adi 17.66–79;
       Lochana, Adi-khanda pt. 15 vv. 8, 16, 78–92; Madhya-khanda pt. 21 v. 32 (Nabhi-gaya); the shraddha meal — CC
@@ -1168,7 +1178,10 @@
       Ward 1863, p. 261–262 (later). Food in mourning (Achaya 1994, pp. 67–68, general norm): the family does not eat
       until the cremation; during mourning no spices are fried at home, relatives send food, 'auspicious' foods (milk
       products, urad, turmeric) are given up; the old hearth is often broken and a new one built after mourning; for
-      shraddha — sweet *apupa* cakes, mung gruel, black sesame, green bananas.
+      shraddha — sweet *apupa* cakes, mung gruel, black sesame, green bananas. The smarta order of the 16th c.
+      (Raghunandana): afternoon, from the 8th muhurta (kutapa); monthly shraddhas in the first year, then
+      sapindikarana; the pinda — after the Brahma Purana quoted by Raghunandana: shali rice with curd and honey, jujubes and barley mixed, balls "the size of a bilva fruit"; at Gaya the mother's shraddha is joined to the father's —
+      cards mc-st-shraddha-*. Murari 1.8.23, 1.16.4.
   text:
     ru: >-
       После смерти близкого семья десять дней соблюдает траур, а затем совершает шраддху: сыновья в новой одежде
@@ -1189,11 +1202,11 @@
   hagiography: ["ЧБ Ади 17.11", "ЧБ Ади 17.66–79", "Лочан, Ади-кханда, ч. 15, ст. 8, 16, 78–92",
                 "Лочан, Мадхья-кханда, ч. 21, ст. 32", "ЧЧ Антья 3.220"]
   sources: ["Ward 1863, p. 261–262 (три вида шраддхи; 10 дней траура; 10 шариков у реки и бритьё; навес, 16 даров, кунжут, золото)",
-            "Achaya, Indian Food: A Historical Companion (1994), p. 67–68"]
+            "Achaya, Indian Food: A Historical Companion (1994), p. 67–68",
+            "Raghunandana, Śrāddha-tattva, in Smṛititattva, Calcutta 1895, vol. I, c. pp. 190–325 (накануне, посуда, угощение, подача, кутапа, год поминок; в Гае — шраддха матери вместе с отцовской, c. p. 312; пинда: рис шали с простоквашей и мёдом, зизифус, ячмень — «величиной с плод бильвы», c. p. 312) — ОД; см. mc-st-shraddha-*"]
   images: []
   game: {model: "листья с шариками-пиндами, кунжут, кувшинчик воды; камень со следом стопы Вишну (Вишнупада)",
          where: ["gaya/vishnupada"]}
-  todo: "состав пинды (рис, кунжут, мёд, молоко) — по смрити; в житиях не детализирован."
 
 - id: mc-haridasa-samadhi
   title: {ru: "Уход Харидаса Тхакура и праздник прасада", en: "Haridasa Thakura's departure and the prasada feast"}

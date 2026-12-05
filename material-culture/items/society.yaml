@@ -489,7 +489,9 @@
       рупию давал на 2½ анны меньше), и деревенский ростовщик (1 паи в день с рупии); слово — от «фотадар», казначей
       (Das Gupta 1914, с. 62, 73). Bhaduri (2001): ростовщики-*махаджаны* пользовались переводными векселями (*хунди*)
       и брали плату за обмен (*батта*) (с. 167); в поэмах золотых дел мастера богатели, держа в закладе чужие
-      украшения (с. 230).
+      украшения (с. 230). Законная ставка по своду Навадвипы XVI в. — 1/80 в месяц (со 100 каршапан 20 пан, ≈1¼ %) или
+      2 %; брахман даёт в рост лишь чужими руками (Рагхунандана, mc-st-interest); залог и вклад «на хранении» не
+      теряются за давностью (mc-st-plaint-board).
     en: >-
       Rupa leaves 10,000 mudras with a Bengali merchant (baniya) — CC Madhya 19.9, 19.34; part of the wealth with 'a
       respectable brahmin' — 19.8; Subuddhi Raya keeps his paisa with a merchant — Madhya 25.198. Mukundaram (c.
@@ -498,7 +500,9 @@
       poddar (c. 1590) is both receiver of dues (2½ annas short on the rupee) and village lender (1 pie a day per
       rupee); the word comes from fotadar, treasurer (Das Gupta 1914, p. 62, 73). Bhaduri (2001): *mahajan*
       moneylenders used bills of exchange (*hundi*) and charged for exchange (*batta*) (p. 167); in the poems
-      goldsmiths grew rich holding other people's ornaments in pledge (p. 230).
+      goldsmiths grew rich holding other people's ornaments in pledge (p. 230). The lawful rate in the 16th-c.
+      Navadvipa digest — 1/80 a month (20 pan on 100 karshapanas, ≈1¼ %) or 2 %; a brahmin lends only through others
+      (Raghunandana, mc-st-interest); pledges and deposits are not lost by prescription (mc-st-plaint-board).
   text:
     ru: >-
       Банков не было, но были купцы-бания и менялы, которые меняли серебро на каури, давали в долг под процент и брали
@@ -517,7 +521,8 @@
   sources: ["Sen 1911, с. 337, 353–357 (Мукундарам, «Чанди-мангал»: меняла Мурари, ростовщики)",
             "Das Gupta, Bengal in the Sixteenth Century (1914), p. 61–62, 73",
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 167, 230",
-            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 45–46, 3; перевод — primary/chandimangal/02-market.md"]
+            "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 45–46, 3; перевод — primary/chandimangal/02-market.md",
+            "Raghunandana, Āhnika-tattva, in Smṛititattva, Calcutta 1895, vol. I, c. pp. 349–350 (законный процент 1/80 в месяц или 2 %) — ОД; см. mc-st-interest"]
   images: []
   game: {model: "лавка менялы: низкий помост, коромысловые весы, гирьки-рати (семена абруса), мешочки каури, счётная книга",
          where: ["navadvipa/market"]}
@@ -847,7 +852,8 @@
             "Tarafdar, Husain Shahi Bengal (1965), с. 136–138",
             "Bhaduri, Social Formation in Medieval Bengal (2001), p. 150–156",
             "Smṛititattva, Calcutta 1895, vol. I, Jyotiṣa-tattva, c. pp. 685–687; Prāyaścitta-tattva, c. pp. 527–529 — ОД",
-            "«Шунья-пурана», изд. Н. Васу 1907, с. 109.14–18 — снасть: лемех, клинья, штыри в ярме, борона-маи, погонная палка; перевод — primary/shunya-purana/01-rice.md; см. mc-sp-plough-tackle"]
+            "«Шунья-пурана», изд. Н. Васу 1907, с. 109.14–18 — снасть: лемех, клинья, штыри в ярме, борона-маи, погонная палка; перевод — primary/shunya-purana/01-rice.md; см. mc-sp-plough-tackle",
+            "Raghunandana, Āhnika-tattva, in Smṛititattva, Calcutta 1895, vol. I, c. p. 349 (Харита: плуг в 8 быков — по дхарме, в 6 — ради жизни, в 4 — жестоко, в 2 — «как убийца брахмана»; доли урожая царю 1/6, богам 1/20, брахманам 1/30) — ОД"]
   images: []
   game: {model: "плуг: изогнутая рукоять-грядиль из цельного дерева 1,5–2 м, железный лемех-наконечник, ярмо на двух горбатых быков; серп с зубчатым лезвием; мотыга-кодал",
          where: ["navadvipa/fields"], notes: "о молотьбе и веянии — mc-kula, о толчее — mc-dhenki"}
