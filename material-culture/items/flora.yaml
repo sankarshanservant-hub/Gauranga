@@ -39,7 +39,8 @@
   sources: ["Dutt 1877, с. 141–142 (Mangifera indica)",
             "Day, Bengal Peasant Life (1874), с. 28 (дверь из мангового дерева)",
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443",
-            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 116–117"]
+            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 116–117",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 139, s.v. mango"]
   images: []
   game: {model: "раскидистое манговое дерево 10–15 м, тёмная глянцевая листва, весной — желтоватые метёлки соцветий, летом — гроздья плодов",
          where: ["mishra-house/backyard", "navadvipa/lane"]}
@@ -76,7 +77,8 @@
   hagiography: ["ЧБ Мадхья 2.164", "ЧБ Антья 4.37", "ЧБ Мадхья 19.85", "ЧБ Мадхья 23.394", "ЧЧ Мадхья 14.26",
                 "ЧЧ Мадхья 15.86", "ЧЧ Антья 18.104"]
   sources: ["Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 439",
-            "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443"]
+            "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 108–109, s.v. jackfruit"]
   images: []
   game: {model: "дерево 10–15 м с плодами прямо на стволе (40–60 см, шипастая зелёная кожура)",
          where: ["mishra-house/backyard"]}
@@ -125,12 +127,17 @@
       постоянно (ЧЧ Антья 6.97–98 и др.). Хозяйственное использование (сок, гур, балки, листья) — по Dutt 1877, с.
       249–250, и Day 1874, с. 28 (коньковая балка и столбы из пальмиры); для эпохи прямо не засвидетельствовано.
       Эпоха: Ма Хуань (1433) и Барбоза (ок. 1516) — из сока пальм в Бенгалии делают хмельное; сахар из пальм —
-      Барбоза.
+      Барбоза. Ачая (1998): пальмовый гур Бенгалии — сок пальмиры из надрезов ствола собирали в глиняные горшки,
+      обмазанные известью (чтобы не забродил), уваривали в котлах, мешая деревянными мешалками, и разливали в малые
+      сосуды застывать; такой гур даёт особый вкус сандешу и сладкой простокваше (без даты — реконструкция).
     en: >-
       "Palm seeds" (tal pulp) among the dishes — CC Madhya 14.26; dates — CC Antya 18.104; betel nut constantly (CC
       Antya 6.97–98 etc.). Household uses (sap, gur, beams, leaves) — after Dutt 1877, pp. 249–250, and Day 1874, p.
       28 (ridge-beam and posts of palmyra); not directly attested for the period. Period: Ma Huan (1433) and Barbosa
-      (c. 1516) — an intoxicant is made in Bengal from palm sap; palm sugar — Barbosa.
+      (c. 1516) — an intoxicant is made in Bengal from palm sap; palm sugar — Barbosa. Achaya (1998): Bengal palm
+      jaggery — palmyra sap from trunk incisions was caught in clay pots smeared with lime (against fermentation),
+      boiled down in cauldrons stirred with wooden ladles and poured into small vessels to set; it flavours sandesh
+      and sweet curd (undated — reconstruction).
   text:
     ru: >-
       Над бенгальской деревней стоят три пальмы, и у каждой своё дело. Тал, или пальмира (Borassus), — высокая, с
@@ -148,7 +155,8 @@
   sources: ["Dutt 1877, с. 249–250 (Borassus flabelliformis, Areca catechu)",
             "Day 1874, с. 28",
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 439",
-            "Barbosa (ок. 1516), пер. Stanley 1866, с. 180–181"]
+            "Barbosa (ок. 1516), пер. Stanley 1866, с. 180–181",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 19, s.v. Bengali food"]
   images: []
   game: {model: "тал 15–20 м с круглой кроной веерных листьев; кхеджур 8–10 м с надрезом и глиняным горшком под кроной; арека 10–15 м, тонкий кольчатый ствол",
          where: ["mishra-house/fence", "navadvipa/lane"]}
@@ -373,11 +381,13 @@
     ru: >-
       Имли-тала (Тентул-тала) во Вриндаване — древний тамаринд, под которым Господь воспевал имя, — ЧЧ Мадхья
       18.75–83; Гададхара готовит для Господа зелень из молодых листочков тамаринда с солью — ЧБ Антья 7.139–155.
-      Свойства — Dutt 1877, с. 157.
+      Свойства — Dutt 1877, с. 157. Ачая (1998): тамаринд — родом из Африки, но в Индии с доисторических времён;
+      санскр. *чинча* и *амлика* (отсюда хинди *имли*).
     en: >-
       Imli-tala (Tentul-tala) in Vrindavana — an ancient tamarind under which the Lord chanted the Name — CC Madhya
       18.75–83; Gadadhara cooks young tamarind leaves with salt for the Lord — CB Antya 7.139–155. Properties — Dutt
-      1877, p. 157.
+      1877, p. 157. Achaya (1998): the tamarind is African in origin but in India since prehistoric times; Skt
+      *chincha* and *amlika* (hence Hindi *imli*).
   text:
     ru: >-
       Тамаринд (бенг. тентул, хинди имли) — могучее долгоживущее дерево с мелкими перистыми листьями. В его бурых
@@ -392,7 +402,8 @@
       Vrindavana the Lord sat every morning beneath an ancient tamarind that remembered Krishna's pastimes and chanted the
       holy name; the place is still called Imli-tala.
   hagiography: ["ЧЧ Мадхья 18.75–83", "ЧБ Антья 7.139", "ЧБ Антья 7.155"]
-  sources: ["Dutt 1877, с. 157 (Tamarindus indica)"]
+  sources: ["Dutt 1877, с. 157 (Tamarindus indica)",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 246, s.v. tamarind"]
   images: []
   game: {model: "дерево 15–20 м, кружевная мелкая листва, бурые изогнутые стручки 10–15 см", where: ["vrindavan/imli-tala", "puri"]}
 
@@ -569,12 +580,14 @@
       Ступени сахара — семя, тростник, сок, гур, кханда, сара, шаркара, сита, мичхри, лучший мичхри — ЧЧ Мадхья 19.179
       (= Мадхья 23.39) как образ ступеней бхакти; «жевать сахарный тростник» — ЧЧ Антья 4.238. Описание выварки — Dutt
       1877, с. 265–266. Эпоха: Ма Хуань (1433) — сахарный тростник, сахар и мёд среди плодов Бенгалии; Барбоза (ок.
-      1516) — плантации сахарного тростника.
+      1516) — плантации сахарного тростника. Ачая (1998): из Бенгалии шёл лучший тростник *паундра* (у Чараки — против
+      худшего *вамшака*); старые индийские сорта — тонкие стебли (S. barberi).
     en: >-
       The stages of sugar — seed, cane, juice, gur, khanda, sara, sharkara, sita, michhri, best michhri — CC Madhya
       19.179 (= Madhya 23.39) as an image of the stages of bhakti; "chewing sugarcane" — CC Antya 4.238. Boiling
       described in Dutt 1877, pp. 265–266. Period: Ma Huan (1433) — sugarcane, sugar and honey among Bengal's produce;
-      Barbosa (c. 1516) — sugarcane plantations.
+      Barbosa (c. 1516) — sugarcane plantations. Achaya (1998): Bengal gave the superior *paundra* cane (contrasted by
+      Charaka with the inferior *vamshaka*); the old Indian canes were thin-stemmed (S. barberi).
   text:
     ru: >-
       Сахарный тростник (санскр. икшу, бенг. акх) растёт высокими, в два человеческих роста, зарослями с узкими
@@ -591,7 +604,9 @@
   hagiography: ["ЧЧ Мадхья 19.179", "ЧЧ Мадхья 23.39", "ЧЧ Антья 4.238"]
   sources: ["Dutt 1877, с. 265–266 (Saccharum officinarum)",
             "Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 439",
-            "Barbosa (ок. 1516), пер. Stanley 1866, с. 179"]
+            "Barbosa (ок. 1516), пер. Stanley 1866, с. 179",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 19, s.v. Bengali food",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 240, s.v. sugarcane"]
   images: []
   game: {model: "заросль тростника 3–4 м; деревянный пресс на быке; широкий железный котёл над ямным очагом",
          where: ["navadvipa/fields"]}
@@ -606,13 +621,15 @@
       бенгальским вайшнавам — ЧЧ Мадхья 25.199; кунжутные сладости — ЧЧ Мадхья 14.31; нос «как цветок кунжута» — ЧЧ
       Ади 3.44. Сведения о маслобойне (гхани) — по описаниям XIX в. Эпоха: Ма Хуань (1433) — кунжут и горчица среди
       культур Бенгалии; Федеричи (1569) — кунжутное масло (*zerzeline*) из Ориссы и Сатгаона, «очень хорошее в пищу и
-      рыбу на нём жарить».
+      рыбу на нём жарить». Ачая (1998): семена горчицы найдены в Чанхударо; «горчичное» масло давят из смеси семян
+      нескольких видов; кунжут — индийского происхождения (обугленный кунжут в Хараппе).
     en: >-
       Mustard oil among gifts to the women after the Lord's birth — CB Adi 4.21; mustard oil for massage for the
       Bengali Vaishnavas — CC Madhya 25.199; sesame sweets — CC Madhya 14.31; a nose "like a sesame flower" — CC Adi
       3.44. The oil-press (ghani) after 19th-c. accounts. Period: Ma Huan (1433) — sesame and mustard among Bengal's
       crops; Federici (1569) — sesame oil (*zerzeline*) from Orissa and Satgaon, 'very good to eat and to fry fish
-      with'.
+      with'. Achaya (1998): mustard seed is found at Chanhudaro; 'mustard' oil is pressed from a blend of several seed
+      kinds; sesame is of Indian origin (charred sesame at Harappa).
   text:
     ru: >-
       Зимой поля Бенгалии становятся ярко-жёлтыми: цветёт горчица (бенг. сориша). Из её семян давят острое горчичное
@@ -628,7 +645,9 @@
       sweets. Oil was pressed in a wooden mill turned by an ox walking in a circle.
   hagiography: ["ЧБ Ади 4.21", "ЧЧ Мадхья 25.199", "ЧЧ Мадхья 14.31", "ЧЧ Ади 3.44"]
   sources: ["Ma Huan, «Ин-я шэн-лань» (1433), пер. Rockhill, T'oung Pao 16 (1915), с. 439",
-            "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409–411"]
+            "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409–411",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 167–168, s.v. mustard oil; mustard seeds",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 230, s.v. sesame"]
   images: []
   game: {model: "поле жёлтой горчицы; деревянная маслобойня-гхани с волом и шестом", where: ["navadvipa/fields", "navadvipa/oil-press"]}
   todo: "проверить в житиях маслобойщиков (тели); источник XIX в. о гхани (Risley? Martin?)"
@@ -673,12 +692,24 @@
     ru: >-
       Чили, табак, картофель, томат, кукуруза, ананас, папайя, гуава, кешью, бархатцы происходят из Америки и попали в
       Индию через португальцев не раньше XVI в. (большинство — во второй половине XVI–XVII в.). В житиях эпохи их нет:
-      острота блюд — от имбиря и чёрного перца (ЧЧ Мадхья 3, Антья 10 — см. mc-vegetable-dishes).
+      острота блюд — от имбиря и чёрного перца (ЧЧ Мадхья 3, Антья 10 — см. mc-vegetable-dishes). Даты по Ачае (1998):
+      чили в индийских текстах до XVI в. нет; Гарсия да Орта (1563) о нём молчит, рецепты «Айн-и Акбари» (1590) остры
+      только перцем; на юге его воспел Пурандарадаса (1480–1564) — т. е. к середине XVI в. чили уже знали в Карнатаке,
+      но не в Бенгалии времён Махапрабху. Табак — с конца XVI в. (Гуджарат, Андхра; вывоз 1619–1622); ананас — «Айн-и
+      Акбари» 1590, в Бенгалии — Бернье ок. 1665; папайя — 1598; кешью — Кочин 1578; гуава — 1673; анона — 1672;
+      картофель — Калькутта ок. 1780; томат — для индийцев лишь к 1880; арахис — XIX в.; кукуруза — доколумбовы следы
+      спорны, в Бенгалии не засвидетельствована (сад Сибпура, 1787).
     en: >-
-      Chilli, tobacco, potato, tomato, maize, pineapple, papaya, guava, cashew and marigolds come from the Americas and
-      reached India through the Portuguese no earlier than the 16th century (most in the later 16th–17th c.). The
+      Chilli, tobacco, potato, tomato, maize, pineapple, papaya, guava, cashew and marigolds come from the Americas
+      and reached India through the Portuguese no earlier than the 16th century (most in the later 16th–17th c.). The
       period's hagiographies lack them: pungency comes from ginger and black pepper (CC Madhya 3, Antya 10 — see
-      mc-vegetable-dishes).
+      mc-vegetable-dishes). Dates after Achaya (1998): chilli is absent from Indian texts before the 16th c.; Garcia
+      da Orta (1563) is silent on it and the Ain-i Akbari recipes (1590) get their heat only from pepper; in the south
+      Purandaradasa (1480–1564) sang of it, so by the mid-16th c. chilli was known in Karnataka, though not in
+      Mahaprabhu's Bengal. Tobacco — from the late 16th c. (Gujarat, Andhra; exports 1619–1622); pineapple — Ain-i
+      Akbari 1590, in Bengal Bernier c. 1665; papaya — 1598; cashew — Cochin 1578; guava — 1673; custard apple — 1672;
+      potato — Calcutta c. 1780; tomato — taken up by Indians only by 1880; groundnut — 19th c.; maize — pre-Columbian
+      traces disputed, unattested in Bengal (Sibpur garden, 1787).
   text:
     ru: >-
       Многое, без чего сегодня трудно представить Индию, во времена Махапрабху ещё не росло в Бенгалии. Не было
@@ -691,10 +722,20 @@
       maize, pineapples, papaya, guava or cashew. No one smoked tobacco. And garlands were made not of the orange
       marigolds now familiar from temples but of jasmine, champaka, bakula, kadamba, lotuses and tulasi.
   hagiography: ["ЧЧ Мадхья 3.43–50", "ЧЧ Антья 10.136"]
-  sources: ["Watt, Dictionary of the Economic Products of India (1889–96): Capsicum, Nicotiana (о позднем появлении)"]
+  sources: ["Watt, Dictionary of the Economic Products of India (1889–96): Capsicum, Nicotiana (о позднем появлении)",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 42–43, s.v. chilli",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 194, s.v. potato",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 252–253, s.v. tobacco; tomato",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 188, s.v. pineapple",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 177, s.v. papaya",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 95–96, s.v. guava; groundnut",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 37–38, s.v. cashew",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 138, s.v. maize",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 235, s.v. sitaphal",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 19–20, s.v. Bengali food"]
   images: []
   game: {model: "—", where: [], notes: "правило для художников: не ставить эти растения в сцены эпохи"}
-  todo: "уточнить страницы Watt о Capsicum и Nicotiana"
+  todo: "уточнить страницы Watt о Capsicum и Nicotiana (PD-подтверждение к датам Ачаи)"
 
 - id: mc-gunja
   title: {ru: "Гунджа — красные семена", en: "Gunja — the red seeds"}

@@ -17,14 +17,18 @@
       нет и в панчамрите»); Антья 10.136 (*ш́укта̄ра джхола*). Порядок «шукта первой» — Сен 1911 по Рамешваре (XVIII
       в.) и Амиш 1902. Рецепт — реконструкция XIX в. Эпоха: Мукундарам (ок. 1590) — у Шивы *сукута* «зимой очень
       сладка» (с тыквой и баклажаном); у Кхулланы шукто обжаривают в гхи с асафетидой и тмином, и подают его первым
-      (*суктар джхол*).
+      (*суктар джхол*). Ачая (1998): шукто — горькое первое блюдо обеда (только днём), из горькой тыквы, листьев нима,
+      баклажана, редьки, зелёного банана на пасте из куркумы, имбиря и горчицы; картофель в современном шукто ⚠ для
+      эпохи — анахронизм.
     en: >-
       CC Madhya 3.46 (chai-maricha-sukhta added to all fruits and roots, five kinds of bitter-pungent dishes; there is
       no "bitter melon" in the original); Madhya 15.210 (nimba-tikta-sukuta-jhola); Antya 10.15–20 (purana shukta —
       dried bitter leaves; "there is no joy in panchamrita like that of shukta"); Antya 10.136. "Shukta first" — Sen
       1911 after Rameshvara (18th c.) and Amish 1902. The recipe is a 19th-c. reconstruction. Period: Mukundaram (c.
       1590) — Shiva's *sukuta* 'is very sweet in winter' (with gourd and aubergine); at Khullana's the shukto is fried
-      in ghee with asafoetida and cumin, and served first (*suktar jhol*).
+      in ghee with asafoetida and cumin, and served first (*suktar jhol*). Achaya (1998): shukto is the bitter opening
+      dish of the midday meal, of bitter gourd, neem leaves, brinjal, radish and green banana in a paste of turmeric,
+      ginger and mustard; the potato in today's shukto is ⚠ an anachronism for the period.
   text:
     ru: >-
       Бенгальский обед начинается с горького: шукта — тушёные овощи и коренья с горькой зеленью или листьями нима,
@@ -59,7 +63,8 @@
   sources: ["Пак-пранали, с. 59–63 (сукта, сукта из уччхе, ним-джхол)",
             "Амиш 1902, с. 21 (шуктани подают первой справа: «сначала горькое»)",
             "Sen 1911, с. 247–248 (Рамешвара: «Sukta (the first curry)»)",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 140–141"]
+            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 140–141",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 235, s.v. shukto; p. 21, s.v. Bengali food"]
   images: []
   game: {model: "чашечка из банановой коры с желтоватым овощным рагу, листья нима сверху", where: ["mishra-house/kitchen"],
          notes: "первая чашка справа от горки риса"}
@@ -70,13 +75,16 @@
   era_evidence: hagiography
   evidence_note:
     ru: >-
-      ЧЧ Мадхья 3.47 (*комала нимба-патра саха бха̄джа̄ ва̄рта̄кӣ* — баклажаны, жаренные с нежными листьями нима), Мадхья
-      15.213 (*нава-нимба-патра-саха бхр̣ш̣т̣а-ва̄рта̄кӣ*), Антья 10.136 (*нимба-ва̄рта̄кӣ* — среди любимых Господом блюд).
-      Рецепт — Амиш 1902, с. 283; сезонность нима — «Дак-вачана» (Sen 1911, с. 24: чайтра — горькое, листья нима).
+      ЧЧ Мадхья 3.47 (*комала нимба-патра саха бха̄джа̄ ва̄рта̄кӣ* — баклажаны, жаренные с нежными листьями нима),
+      Мадхья 15.213 (*нава-нимба-патра-саха бхр̣ш̣т̣а-ва̄рта̄кӣ*), Антья 10.136 (*нимба-ва̄рта̄кӣ* — среди любимых
+      Господом блюд). Рецепт — Амиш 1902, с. 283; сезонность нима — «Дак-вачана» (Sen 1911, с. 24: чайтра — горькое,
+      листья нима). Ачая (1998): в «Чанди-мангале» (XVI в.) баклажаны с листьями нима подносят Шиве; листья нима —
+      горькая часть бенгальского шукто.
     en: >-
       CC Madhya 3.47 (aubergine fried with tender neem leaves), Madhya 15.213, Antya 10.136 (nimba-vartaki among the
       Lord's favourite dishes). Recipe — Amish 1902 p. 283; neem season — Dak-vachana (Sen 1911 p. 24: Chaitra —
-      bitter, neem leaves).
+      bitter, neem leaves). Achaya (1998): in the 16th-c. Chandimangal brinjals with neem leaves are offered to Shiva;
+      neem leaves are the bitter element of Bengali shukto.
   text:
     ru: >-
       Весной ним выпускает нежные красноватые листочки — их обжаривают в масле вместе с ломтиками баклажана, и выходит
@@ -101,8 +109,10 @@
       aubergine and fry 3–4 minutes until deep red. No anachronisms. In Phalguna flat beans are fried with neem the
       same way. A liquid variant with bari (nim-jhol) — Pak-pranali pp. 60–61.
   hagiography: ["ЧЧ Мадхья 3.47", "ЧЧ Мадхья 15.213", "ЧЧ Антья 10.136"]
-  sources: ["Амиш 1902, с. 283 (ним-бегун чхечки, нимэ-шимэ чхечки)", "Пак-пранали, с. 60–61 (ним-джхол)",
-            "Sen 1911, с. 24 («Дак-вачана»: в чайтру — горькое, ним)"]
+  sources: ["Амиш 1902, с. 283 (ним-бегун чхечки, нимэ-шимэ чхечки)",
+            "Пак-пранали, с. 60–61 (ним-джхол)",
+            "Sen 1911, с. 24 («Дак-вачана»: в чайтру — горькое, ним)",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 170, s.v. neem; p. 31, s.v. brinjal"]
   images: []
   game: {model: "тёмно-красные ломтики баклажана с чёрно-зелёными листиками нима на банановом листе",
          where: ["mishra-house/kitchen"]}
@@ -117,12 +127,15 @@
       нимом — «Нимай любит эти блюда»); Мадхья 15.211 (*моча̄-гхан̣т̣а, моча̄-бха̄джа̄*). Рецепт — Амиш 1902, с.
       329–330. «Кадча» Говинды Даса (⚠ подложна) называет мочар-гханту любимым блюдом Господа (Sen 1922, с. 120).
       Эпоха: Мукундарам (ок. 1590) — у Кхулланы таро (*кач*) с банановым соцветием (*моча*), загущённое пастой из
-      бесана.
+      бесана. Ачая (1998): оба санскритских имени банана — *моча* и *кадали* — считаются мундскими; бенгальцы едят
+      цветки банана и сердцевину ствола (*тхор*), зелёные бананы готовят с имбирём.
     en: >-
       mocha-ghanta — CC Madhya 3.48; Madhya 15.54–55 (Shachi offers the Shalagrama shak, mocha-ghanta, patol with neem
       — "Nimai loves these dishes"); Madhya 15.211 (mocha-ghanta, mocha-bhaja). Recipe — Amish 1902 pp. 329–330. The
       Kadcha of Govinda Das (⚠ spurious) calls it the Lord's favourite (Sen 1922 p. 120). Period: Mukundaram (c. 1590)
-      — at Khullana's, taro (*kach*) with banana flower (*mocha*), thickened with gram-flour paste.
+      — at Khullana's, taro (*kach*) with banana flower (*mocha*), thickened with gram-flour paste. Achaya (1998):
+      both Sanskrit names of the banana, *mocha* and *kadali*, are thought to be Munda words; Bengalis eat banana
+      flowers and the stem core (*thor*), and cook green bananas with ginger.
   text:
     ru: >-
       Моча — тёмно-лиловое соцветие банана. Его разбирают на «зубчики», из каждого цветка вынимают жёсткий пестик —
@@ -156,7 +169,9 @@
   sources: ["Амиш 1902, с. 329–330 (мочар гханта, мочар бара гханта)",
             "Пак-пранали, с. 78 (мочар гханта: из мочи вынимают мелкие цветки)",
             "Sen 1922, с. 120 (⚠ по «Кадче» Говинды Даса: мочар-гханта и шукта — любимые блюда)",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141"]
+            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 13–15, s.v. banana",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 21, s.v. Bengali food"]
   images: []
   game: {model: "лиловое банановое соцветие на полу кухни, разобранные цветки в миске с водой; горшок с густым рагу",
          where: ["mishra-house/kitchen", "mishra-house/backyard"]}
@@ -167,13 +182,15 @@
   era_evidence: hagiography
   evidence_note:
     ru: >-
-      *пат̣ола* — ЧЧ Мадхья 3.45, 3.47 (*пат̣ола-пхула-бад̣и-бха̄джа̄*); Мадхья 15.54 (*бхр̣ш̣т̣а пат̣ола-нимба-па̄та* — у Шачи);
-      Мадхья 15.213; Антья 10.136 (*бхр̣ш̣т̣а-пат̣ола*); ЧБ Антья 4.466 (комнаты с патолом у Адвайты); патол в поговорках
-      Кханы (Sen 1911, с. 21). Рецепт — Амиш 1902, с. ~196.
+      *пат̣ола* — ЧЧ Мадхья 3.45, 3.47 (*пат̣ола-пхула-бад̣и-бха̄джа̄*); Мадхья 15.54 (*бхр̣ш̣т̣а пат̣ола-нимба-па̄та*
+      — у Шачи); Мадхья 15.213; Антья 10.136 (*бхр̣ш̣т̣а-пат̣ола*); ЧБ Антья 4.466 (комнаты с патолом у Адвайты);
+      патол в поговорках Кханы (Sen 1911, с. 21). Рецепт — Амиш 1902, с. ~196. Ачая (1998): санскр. *патола*, слово,
+      возможно, мундское — овощ древний; в «Чанди-мангале» Вишну подают нежный патол, обжаренный в гхи.
     en: >-
       patola — CC Madhya 3.45, 3.47 (patola-phula-badi-bhaja); Madhya 15.54 (fried patol with neem at Shachi's);
-      Madhya 15.213; Antya 10.136; CB Antya 4.466 (rooms full of patol at Advaita's); patol in Khana's sayings (Sen 1911
-      p. 21). Recipe — Amish 1902 p. ~196.
+      Madhya 15.213; Antya 10.136; CB Antya 4.466 (rooms full of patol at Advaita's); patol in Khana's sayings (Sen
+      1911 p. 21). Recipe — Amish 1902 p. ~196. Achaya (1998): Skt *patola*, a word possibly of Munda origin — an
+      ancient vegetable; in the Chandimangal Vishnu is served tender patol browned in ghee.
   text:
     ru: >-
       Патол — маленький полосатый зелёный «огурчик» с плетистой лианы, любимый овощ Бенгалии. Его жарят целиком или
@@ -196,8 +213,10 @@
       with a pinch of salt and turmeric paste. Heat ≈ 58 g oil until smoking and fry 3–4 minutes until "green with a
       blush". Serve with phula-bari fried separately. The saying about the seeds — Pak-pranali p. 63.
   hagiography: ["ЧЧ Мадхья 3.45–47", "ЧЧ Мадхья 15.54", "ЧЧ Мадхья 15.213", "ЧЧ Антья 10.136", "ЧБ Антья 4.466"]
-  sources: ["Амиш 1902, с. ~196 (патол бхаджа)", "Пак-пранали, с. 63 («уччхер кочи о потолер бичи»)",
-            "Sen 1911, с. 21 (патол в поговорках Кханы)"]
+  sources: ["Амиш 1902, с. ~196 (патол бхаджа)",
+            "Пак-пранали, с. 63 («уччхер кочи о потолер бичи»)",
+            "Sen 1911, с. 21 (патол в поговорках Кханы)",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 179–180, s.v. parwal"]
   images: []
   game: {model: "горка жареных патолов (5–8 см, зелёные в светлую полоску) на листе", where: ["mishra-house/kitchen"]}
 
@@ -211,13 +230,15 @@
       *куш̣ма̄н̣д̣а-бад̣и*, *куш̣ма̄н̣д̣а-ма̄нача̄ки* — Мадхья 3.45, 3.47, 15.212–213. Лау — бутылочная тыква
       (*тумбӣ*), кушманда — тыква (белая восковая или жёлтая). Рецепт — Пак-пранали, с. 78; Амиш 1902, с. 322–323.
       Запрет на лау в навами и в бхадру — Пак-пранали, с. 34 (поздн.). Эпоха: Мукундарам (ок. 1590) — у Кхулланы
-      молоко с тыквой-*лау* и сахаром-кханда «на огне два данда», с запахом аниса.
+      молоко с тыквой-*лау* и сахаром-кханда «на огне два данда», с запахом аниса. Ачая (1998): лау (*алабу*) —
+      африканского происхождения, но в Индии с ведийских времён (упомянута в «Ригведе»).
     en: >-
       dugdha-kushmanda — CC Madhya 3.48; dugdha-tumbi, dugdha-kushmanda — Madhya 15.211; kushmanda-badi,
       kushmanda-manachaki — Madhya 3.45, 3.47, 15.212–213. Lau is the bottle gourd (tumbi), kushmanda — pumpkin or ash
       gourd. Recipe — Pak-pranali p. 78; Amish 1902 pp. 322–323. No lau on navami or in Bhadra — Pak-pranali p. 34.
       Period: Mukundaram (c. 1590) — at Khullana's, milk with *lau* gourd and *khanda* sugar 'on the fire two dandas',
-      scented with anise.
+      scented with anise. Achaya (1998): the lau (*alabu*) is African in origin but in India since Vedic times (named
+      in the Rigveda).
   text:
     ru: >-
       Лау — светло-зелёная бутылочная тыква, которая вьётся по крыше хижины, а кушманда — большая тыква, белая
@@ -249,7 +270,8 @@
   sources: ["Пак-пранали, с. 78 (лауэр гханта)",
             "Пак-пранали, с. 34 (лау: не едят в навами и в бхадру)",
             "Амиш 1902, с. 322–323 (лау гханта)",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141"]
+            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 29, s.v. bottlegourd"]
   images: []
   game: {model: "бутылочная тыква на соломенной крыше; глиняный горшок с белым молочным рагу", where: ["mishra-house/backyard", "mishra-house/kitchen"]}
 
@@ -312,11 +334,16 @@
       *ма̄накачу* — ЧЧ Мадхья 3.45; *куш̣ма̄н̣д̣а-ма̄нача̄ки* (тыква и манкачу кружочками, жареные) — Мадхья 3.47,
       15.213 (прим. 213 по «Анубхашье»); *ма̄на* (ростки/черенки ман-качу) — ЧБ Антья 4.466. Рецепт и свойства — Амиш
       1902, с. 176–177 (по «Бхава-пракаше»). Эпоха: Мукундарам (ок. 1590) — *ман-качу* с перцем у Кхулланы; печёные
-      клубни *ол* у охотника Калакету.
+      клубни *ол* у охотника Калакету. Ачая (1998): гигантское таро Alocasia indica — санскр. *манака*, бенг.
+      *манкачу*, растение индийского происхождения; родственный *боро-манкачу* перед варкой вымачивают от едкого
+      оксалата; *баро-манкачу* и баклажан с манкачу — в «Кришна-мангале» (по Ачае, ок. 1525).
     en: >-
       manakachu — CC Madhya 3.45; kushmanda-manachaki (pumpkin and mankachu rounds, fried) — Madhya 3.47, 15.213; mana
       — CB Antya 4.466. Recipe and properties — Amish 1902 pp. 176–177 (after Bhava-prakasha). Period: Mukundaram (c.
-      1590) — *man-kachu* with pepper at Khullana's; roasted *ol* tubers for the hunter Kalaketu.
+      1590) — *man-kachu* with pepper at Khullana's; roasted *ol* tubers for the hunter Kalaketu. Achaya (1998): the
+      giant taro Alocasia indica — Skt *manaka*, Beng. *mankachu*, of Indian origin; the related *boro-mankachu* is
+      leached of acrid oxalate before cooking; *baro-mankachu* and brinjal with mankachu appear in a Krishnamangal (c.
+      1525 per Achaya).
   text:
     ru: >-
       Ман-качу — исполинское таро с листьями-«зонтами» в рост человека; в землю уходит огромный клубень весом в
@@ -342,7 +369,9 @@
   hagiography: ["ЧЧ Мадхья 3.45", "ЧЧ Мадхья 3.47", "ЧЧ Мадхья 15.213", "ЧБ Антья 4.466"]
   sources: ["Амиш 1902, с. 176–177 (манкачу бхате; свойства по «Бхава-пракаше»)",
             "Пак-пранали, с. 116 (зимой ман-качу кубиками кладут в дал)",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36, 140–141"]
+            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36, 140–141",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 9–10, s.v. aroids",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 20, s.v. Bengali food"]
   images: []
   game: {model: "заросль гигантского таро у пруда (листья до 1,5 м); клубень на кухне", where: ["mishra-house/backyard", "mishra-house/pond"]}
 
@@ -398,10 +427,11 @@
                 "Джаянанда, фр. 15, дв. 34–38"]
   sources: ["Амиш 1902, с. 194 и сл. (шак бхаджа; бетхо-шак, хинче, гиме, пат-шак)",
             "Sen 1922, с. 120 (⚠ по «Кадче»: бетхо-шак, «пробуждающий аппетит запахом»)",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 140–141"]
+            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 140–141",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 20, s.v. Bengali food"]
   images: []
   game: {model: "грядка зелени у пруда; на листе — 6–10 горок тёмно-зелёного шака разных оттенков", where: ["mishra-house/backyard", "mishra-house/kitchen"]}
-  todo: "отождествить ачьюта, кала, салинча, хеленча (бенгальские словари XIX в., Hunter, Watt «Dictionary of Economic Products»)"
+  todo: "отождествить ачьюта, кала, салинча, хеленча (бенгальские словари XIX в., Hunter, Watt); Ачая (1998, с. 20) перечисляет ачьюта, салинча, хиланча среди овощей XVI в., но не отождествляет"
 
 - id: mc-mudga-supa
   title: {ru: "Мудга-супа — дал из мунга", en: "Mudga-supa — mung dal"}
@@ -445,7 +475,8 @@
   hagiography: ["ЧЧ Мадхья 3.44", "ЧЧ Мадхья 15.214", "ЧЧ Антья 10.137", "ЧБ Ади 4.34", "ЧБ Антья 4.462",
                 "Джаянанда, фр. 10, дв. 20"]
   sources: ["Пак-пранали, с. 116 (сонамуг, правила дала)",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 140–141"]
+            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 18–19, 140–141",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 166–167, s.v. mung"]
   images: []
   game: {model: "глиняные чашечки с жёлтым жидким далом вокруг горки риса", where: ["mishra-house/kitchen"]}
 
@@ -491,7 +522,9 @@
       ⚠ Replace the book's chilli with black pepper.
   hagiography: ["ЧЧ Мадхья 3.49–50", "ЧЧ Мадхья 4.70", "ЧЧ Мадхья 15.210", "ЧЧ Мадхья 15.214–216",
                 "ЧЧ Антья 10.148–151", "Джаянанда, Васу 1897 (перечень кушаний)"]
-  sources: ["Пак-пранали, с. 415–416 (дахи-бада, гхол-бада, дахи-пакаури)", "Амиш 1902, с. 330 (тесто для бады не солить заранее)"]
+  sources: ["Пак-пранали, с. 415–416 (дахи-бада, гхол-бада, дахи-пакаури)",
+            "Амиш 1902, с. 330 (тесто для бады не солить заранее)",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 20, s.v. Bengali food"]
   images: []
   game: {model: "золотистые оладьи 5–6 см на листе; чашка с белой простоквашей, в которой плавают бады", where: ["mishra-house/kitchen"]}
 
@@ -551,13 +584,17 @@
   era_evidence: hagiography
   evidence_note:
     ru: >-
-      *сагхр̣та-па̄йаса* в новых глиняных горшках — ЧЧ Мадхья 3.53; *гхр̣та-сикта парама̄нна… ча̄̐па̄кала̄-гханадугдха-а̄мра* —
-      Мадхья 15.217; *па̄йаса* — Мадхья 4.74, Антья 6.110; *кш̣ӣра-одана* — Мадхья 15.89; у Джаянанды *паеш, параманна*
-      (фр. 10, дв. 18, 23). Рецепт — Пак-пранали, с. 455–456: «раньше вместо розовой воды клали камфору и кардамон».
+      *сагхр̣та-па̄йаса* в новых глиняных горшках — ЧЧ Мадхья 3.53; *гхр̣та-сикта парама̄нна…
+      ча̄̐па̄кала̄-гханадугдха-а̄мра* — Мадхья 15.217; *па̄йаса* — Мадхья 4.74, Антья 6.110; *кш̣ӣра-одана* — Мадхья
+      15.89; у Джаянанды *паеш, параманна* (фр. 10, дв. 18, 23). Рецепт — Пак-пранали, с. 455–456: «раньше вместо
+      розовой воды клали камфору и кардамон». Ачая (1998): *параманна* — рис с молоком, мёдом и сахаром, первая
+      твёрдая пища ребёнка на аннапрашане; почитается лучшим из пайасов.
     en: >-
-      payasa with ghee in new clay pots — CC Madhya 3.53; paramanna with ghee, champa bananas, thickened milk and mango
-      — Madhya 15.217; payasa — Madhya 4.74, Antya 6.110; kshira-odana — Madhya 15.89; payesh, paramanna in Jayananda
-      (fr. 10 vv. 18, 23). Recipe — Pak-pranali pp. 455–456: "formerly camphor and cardamom were used instead of rose".
+      payasa with ghee in new clay pots — CC Madhya 3.53; paramanna with ghee, champa bananas, thickened milk and
+      mango — Madhya 15.217; payasa — Madhya 4.74, Antya 6.110; kshira-odana — Madhya 15.89; payesh, paramanna in
+      Jayananda (fr. 10 vv. 18, 23). Recipe — Pak-pranali pp. 455–456: "formerly camphor and cardamom were used
+      instead of rose". Achaya (1998): *paramanna* — rice with milk, honey and sugar, a child's first solid food at
+      the annaprashana; extolled as the finest payasa.
   text:
     ru: >-
       Пайас, или параманна — «высшая пища»: ароматный рис, долго томлённый в цельном молоке до густоты, со сладким.
@@ -585,8 +622,10 @@
       CC Madhya 15.217 top with ghee, champa bananas, khira and mango. Omit the book's raisins, pistachios and rose water.
   hagiography: ["ЧЧ Мадхья 3.53", "ЧЧ Мадхья 4.74", "ЧЧ Мадхья 15.89", "ЧЧ Мадхья 15.217", "ЧЧ Антья 6.110",
                 "Джаянанда, фр. 10, дв. 18, 23"]
-  sources: ["Пак-пранали, с. 455–456 (паес; камфора и кардамон «прежде»)", "Миштанна-пак 1898, гл. 10 (45 видов пайаса и питхи)",
-            "Sen 1911, с. 247–248 (пайас — после жареного, перед кислым)"]
+  sources: ["Пак-пранали, с. 455–456 (паес; камфора и кардамон «прежде»)",
+            "Миштанна-пак 1898, гл. 10 (45 видов пайаса и питхи)",
+            "Sen 1911, с. 247–248 (пайас — после жареного, перед кислым)",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 177, s.v. paramanna; p. 180, s.v. payasa"]
   images: []
   game: {model: "новый глиняный горшок с густым белым пайасом, гхи сверху, бананы и дольки манго", where: ["mishra-house/kitchen"]}
 
@@ -679,13 +718,15 @@
       муки — ЧЧ Мадхья 14.31. Наблюдение Пак-пранали (с. 112): на северо-западе едят дал с рути — для Бенгалии это
       чужое. Эпоха: «Айн-и Акбари» (1590-е) — бенгальцы пшеницу, ячмень и т. п. «не считают здоровыми»; «Рияз
       ас-салатин» (1788) — пшеничного хлеба не едят вовсе. Пиреш (1512–15, по слухам) называет пшеницу среди дешёвых
-      продуктов Бенгалии (с. 88).
+      продуктов Бенгалии (с. 88). Ачая (1998): слово *рути/роти*, по-видимому, позднее разговорное;
+      санскритизированное *ротика* — в «Бхава-пракаше» (XVI в.).
     en: >-
       CC Madhya 4.67 (godhuma-churna — wheat flour brought by villagers), 4.71–73 (heaps of ruti — Gopala's Annakuta
       at Govardhana, Vraja). The Bengali lists (Madhya 3, 15; Antya 10) do not name ruti. Pak-pranali notes that
       people of the north-west live on dal and ruti — foreign to Bengal. Period: Ain-i Akbari (1590s) — Bengalis 'do
       not consider wheat, barley and the like wholesome'; Riyaz-us-Salatin (1788) — they eat no wheaten bread at all.
-      Pires (1512–15, hearsay) lists wheat among Bengal's cheap foodstuffs (p. 88).
+      Pires (1512–15, hearsay) lists wheat among Bengal's cheap foodstuffs (p. 88). Achaya (1998): the word
+      *ruti/roti* is apparently a late colloquialism; the Sanskritised *rotika* occurs in the Bhavaprakasha (16th c.).
   text:
     ru: >-
       Бенгалия ест рис; пшеница здесь — привозная и праздничная. Зато во Врадже, когда Мадхавендра Пури открыл Божество
@@ -701,7 +742,8 @@
   hagiography: ["ЧЧ Мадхья 4.67–75", "ЧЧ Мадхья 14.31"]
   sources: ["Пак-пранали, с. 112 (хиндустанцы живут далом и рути; в Бенгалии гхи в дал кладут редко — от бедности)",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122",
-            "Pires, Suma Oriental (ed. Cortesão 1944), p. 88"]
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 88",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 218, s.v. roti"]
   images: []
   game: {model: "стопки круглых пресных лепёшек (15–18 см) на листьях палаша", where: ["vraja/govardhana"]}
 
@@ -729,7 +771,7 @@
       prasada at the feast after the cleaning of Gundicha, and at Advaita's in Shantipur mung sprouts were kept next to
       jars of milk and bundles of sugarcane. Ginger pieces with salt are a relish of their own that "wakes the appetite".
   hagiography: ["ЧЧ Мадхья 14.33", "ЧБ Антья 4.467"]
-  sources: []
+  sources: ["Achaya, A Historical Dictionary of Indian Food (1998), p. 166–167, s.v. mung"]
   images: []
   game: {model: "глиняная миска с пророщенным мунгом и ломтиками имбиря", where: ["puri/jagannatha-vallabha-garden", "shantipur/advaita-house"]}
 
@@ -745,14 +787,20 @@
       *ш́аркара̄* — Мадхья 3.48; *икш̣у-дан̣д̣а* — ЧБ Антья 4.467; *падмачини* — Мадхья 14.31, Антья 10.119; сахарные
       деревца — Мадхья 14.32; *набат* — Мадхья 14.30, Джаянанда. Очистка — Миштанна-пак 1898, с. 52–57. Эпоха: Вартема
       (ок. 1505) — «великое количество сахара»; Барбоза (ок. 1516) — хороший белый сахар, но в головы его не льют, а
-      везут порошком (см. mc-sugar-trade); Федеричи (1569) — «великое изобилие сахара» в Сатгаоне.
+      везут порошком (см. mc-sugar-trade); Федеричи (1569) — «великое изобилие сахара» в Сатгаоне. Ачая (1998):
+      Бенгалия-Гауда — главный край тростника (слово *гуда* Чарака будто бы выводит из «Гауда»); кханд получали,
+      накрывая патоку в корзине влажными водорослями и снимая слой кристаллов; при перекристаллизации — белый
+      *мисри/чини*; слово *чини*, возможно, от ввоза китайского белого сахара.
     en: >-
       The stages of sugar — CC Madhya 19.179 (seed, cane, juice, gur, khanda, sara, sharkara, sita, misri, best misri;
       a simile for the stages of bhakti). chini — Antya 6.53, 6.57–58; khanda-sara — Madhya 14.31, 15.55, Antya
       10.135; sharkara — Madhya 3.48; sugarcane — CB Antya 4.467; padmachini — Madhya 14.31, Antya 10.119; sugar trees
       — Madhya 14.32; nabat — Madhya 14.30, Jayananda. Refining — Mishtanna-pak 1898 pp. 52–57. Period: Varthema (c.
       1505) — 'a great quantity of sugar'; Barbosa (c. 1516) — good white sugar, not cast in loaves but shipped as
-      powder (see mc-sugar-trade); Federici (1569) — 'great store of sugar' at Satgaon.
+      powder (see mc-sugar-trade); Federici (1569) — 'great store of sugar' at Satgaon. Achaya (1998): Bengal-Gauda
+      was the chief cane country (Charaka reportedly derives *guda* from 'Gauda'); khand was made by covering the
+      molasses in a basket with moist water weeds and skimming the crystal layer; recrystallised it gave white
+      *misri/chini*; the word *chini* may recall imported Chinese white sugar.
   text:
     ru: >-
       Сладкое Бенгалии — из сахарного тростника (и пальмового сока). Кришнадас Кавирадж перечисляет ступени, как
@@ -788,7 +836,9 @@
             "Varthema (ок. 1505), пер. Jones–Badger 1863, с. 212",
             "Barbosa (ок. 1516), пер. Stanley 1866, с. 179",
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 411",
-            "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 110"]
+            "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 110",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 110, s.v. jaggery",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 129, s.v. khand; p. 241–242, s.v. sugarcane products"]
   images: []
   game: {model: "связки сахарного тростника; тёмный гур в горшке; белые батасы и прозрачные кристаллы мисри на подносе",
          where: ["mishra-house/kitchen", "navadvipa/market"]}
@@ -834,7 +884,9 @@
       in syrup or gur. By the text (CC Antya 10.29–30): grind roasted shali rice, mix with ghee, cook in sugar syrup, add
       camphor, black pepper, clove and cardamom, and roll.
   hagiography: ["ЧЧ Мадхья 14.28–30", "ЧЧ Антья 10.22–32", "ЧЧ Антья 10.109", "Джаянанда, фр. 10, дв. 21"]
-  sources: ["Миштанна-пак 1898, с. 70–71 (ананда-ладу)", "«Амрита-праваха-бхашья» к ЧЧ Антья 10.24 (кола-шунтхи — сушёные ягоды кул)"]
+  sources: ["Миштанна-пак 1898, с. 70–71 (ананда-ладу)",
+            "«Амрита-праваха-бхашья» к ЧЧ Антья 10.24 (кола-шунтхи — сушёные ягоды кул)",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 132, s.v. laddu"]
   images: []
   game: {model: "плетёная корзинка с шариками 3–4 см: белыми (кокос), бурыми (гур), пёстрыми (кунжут)",
          where: ["mishra-house/kitchen", "puri/gambhira"]}
@@ -1009,17 +1061,25 @@
   era_evidence: hagiography
   evidence_note:
     ru: >-
-      *на̄рикела-ш́асйа, чха̄на̄, ш́аркара̄ мадхура* — ЧЧ Мадхья 3.48 (кокос, чхана, сладкое с сахаром; в переводе — «простокваша»);
-      *чха̄на̄, па̄на̄, паид̣а…* — Мадхья 14.26 (в переводе — «йогурт»); *чха̄на̄-бад̣а̄* — 15.210 («жареные творожники»);
-      разночтение к Антья 10.109 — «падмачини, чхана» («Анубхашья»); «Анубхашья» к Антья 18.106: гангаджала и др. — «лепёшки
-      из творога (чханы) с сахаром». Джаянанда (ок. 1560): «творог-чхена», *чхана-бара*, *маччха-чхена*, *чхана* (фр. 10,
-      дв. 20, 25; Васу 1897). Значит, чхана как кушанье известна текстам XVI — нач. XVII в.; когда появился прессованный
-      сандеш из чханы — вопрос открыт (см. mc-sandesh).
+      *на̄рикела-ш́асйа, чха̄на̄, ш́аркара̄ мадхура* — ЧЧ Мадхья 3.48 (кокос, чхана, сладкое с сахаром; в переводе —
+      «простокваша»); *чха̄на̄, па̄на̄, паид̣а…* — Мадхья 14.26 (в переводе — «йогурт»); *чха̄на̄-бад̣а̄* — 15.210
+      («жареные творожники»); разночтение к Антья 10.109 — «падмачини, чхана» («Анубхашья»); «Анубхашья» к Антья
+      18.106: гангаджала и др. — «лепёшки из творога (чханы) с сахаром». Джаянанда (ок. 1560): «творог-чхена»,
+      *чхана-бара*, *маччха-чхена*, *чхана* (фр. 10, дв. 20, 25; Васу 1897). Значит, чхана как кушанье известна
+      текстам XVI — нач. XVII в.; когда появился прессованный сандеш из чханы — вопрос открыт (см. mc-sandesh). Ачая
+      (1998): чхана не была почитаемой едой из‑за древнего запрета намеренно «разбивать» молоко; при этом он отмечает
+      *чханабору* в бенгальских текстах XVI в.; расцвет сладостей из чханы связывает со спросом португальцев на творог
+      (у него то ок. 1650 у Хугли, то XIX в. — противоречие внутри словаря). Мягкая чхана — на старой сыворотке,
+      твёрдая — на соке лайма.
     en: >-
       chhana with coconut and sugar — CC Madhya 3.48 (translated "curd"); chhana among Jagannatha's prasada — Madhya
-      14.26; chhana-bada — 15.210; a variant reading at Antya 10.109; Anubhashya on Antya 18.106: "cakes of chhana with
-      sugar". Jayananda (c. 1560): chhena, chhana-bara, maccha-chhena. So chhana as a dish is known to 16th — early
-      17th-c. texts; when pressed chhana sandesh appeared remains open (see mc-sandesh).
+      14.26; chhana-bada — 15.210; a variant reading at Antya 10.109; Anubhashya on Antya 18.106: "cakes of chhana
+      with sugar". Jayananda (c. 1560): chhena, chhana-bara, maccha-chhena. So chhana as a dish is known to 16th —
+      early 17th-c. texts; when pressed chhana sandesh appeared remains open (see mc-sandesh). Achaya (1998): chhana
+      was not a favoured food because of the old taboo on deliberately 'breaking' milk; yet he notes *chhanabora* in
+      16th-c. Bengali texts, and ties the flowering of chhana sweets to Portuguese demand for cottage cheese (dated by
+      him inconsistently, c. 1650 at Hughli or the 19th c.). Soft chhana — with old whey; hard grainy chhana — with
+      lime juice.
   text:
     ru: >-
       Чхана — свежий творог, который получают, «разбивая» кипящее молоко кислой сывороткой и откидывая хлопья на ткань.
@@ -1045,7 +1105,9 @@
   hagiography: ["ЧЧ Мадхья 3.48", "ЧЧ Мадхья 14.26", "ЧЧ Мадхья 15.210", "ЧЧ Антья 10.109 (разночтение)",
                 "ЧЧ Антья 18.106", "Джаянанда, фр. 10, дв. 20, 25"]
   sources: ["Миштанна-пак 1898, с. 48–50 (чхана на старой сыворотке; чхана-бхаджа)",
-            "«Анубхашья» к ЧЧ Антья 10.109 (разночтение «падма-чини, чхана»), к Антья 18.106"]
+            "«Анубхашья» к ЧЧ Антья 10.109 (разночтение «падма-чини, чхана»), к Антья 18.106",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 40–41, s.v. chhana",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 22–23, s.v. Bengali sweets"]
   images: []
   game: {model: "белые творожные комочки на листе; золотистые творожные оладьи", where: ["mishra-house/kitchen"],
          notes: "не рисовать узорный прессованный сандеш — его форма поздняя"}
@@ -1221,7 +1283,8 @@
       offered them to Krishna — and sometimes Krishna drank every drop. Once a servant holding the coconuts brushed the
       lintel, where dust from passers-by's feet settles — and Raghava threw them over the fence: an offering must be pure.
   hagiography: ["ЧЧ Мадхья 15.69–84", "ЧБ Мадхья 8.293"]
-  sources: ["Миштанна-пак 1898, с. 278 («дабер джал»: кокос держат в холодной воде 3–4 часа, срезают верх, кладут кусочек мисри)"]
+  sources: ["Миштанна-пак 1898, с. 278 («дабер джал»: кокос держат в холодной воде 3–4 часа, срезают верх, кладут кусочек мисри)",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 48–50, s.v. coconut; coconut products"]
   images: []
   game: {model: "очищенные зелёные кокосы со срезанной верхушкой в глиняном тазу с водой", where: ["panihati/raghava-house"],
          notes: "цена: 1 кокос = 20 каури на рынке; у Рагхавы — 320 каури"}
@@ -1375,14 +1438,17 @@
       с примесью сечки — ЧБ Мадхья 16.126 (рис Шукламбары). Варка с отливом отвара и правило Чараки — Амиш 1902, с.
       39–40; камини — Пак-пранали, с. 456. Эпоха: «Айн-и Акбари» — риса «столько видов, что если собрать по зёрнышку
       каждого, наполнится большой сосуд»; Мукундарам (ок. 1590) — «пятьдесят видов» риса и блюд у Кхулланы, каша из
-      рисовой сечки (*кхудер джау*) у бедняка.
+      рисовой сечки (*кхудер джау*) у бедняка. Ачая (1998): «Шунья-пурана» насчитывает в Бенгалии полсотни сортов
+      риса; выше всех ставились зимние пересаженные *шали* (*маха-шали* — для царей и почётных гостей).
     en: >-
       shali rice in a mound with yellow ghee — CC Madhya 3.44, 15.207–208 (three manas of rice), Antya 6.110, 12.125;
       shalikachati paddy for chida — Antya 10.27; atapa (unparboiled) — ibid.; new rice in Hemanta — Jayananda's
       baramasya (Vasu 1897 st. 10); rice with broken grains — CB Madhya 16.126 (Shuklambara's rice). Draining the
       starch and Charaka's rule — Amish 1902 pp. 39–40; kamini — Pak-pranali p. 456. Period: Ain-i Akbari — rice 'of
       so many kinds that a grain of each would fill a large vessel'; Mukundaram (c. 1590) — 'fifty kinds' of rice and
-      dishes at Khullana's, gruel of broken rice (*khuder jau*) for a poor man.
+      dishes at Khullana's, gruel of broken rice (*khuder jau*) for a poor man. Achaya (1998): the Shunya Purana
+      counts some fifty rice kinds in Bengal; highest rated were the transplanted winter *shali* rices (*mahashali*
+      for kings and honoured guests).
   text:
     ru: >-
       Рис бывает разный: зимний «аман», собираемый в хеманту (ноябрь — декабрь), когда «по всему миру появляется новый
@@ -1413,7 +1479,8 @@
   sources: ["Амиш 1902, с. 39–40 (варка с отливом отвара; Чарака, «Бхава-пракаша»)",
             "Пак-пранали, с. 456 (камини — лучший рис для пайаса)",
             "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 121",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36, 140–141"]
+            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36, 140–141",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 19, s.v. Bengali food; p. 209, s.v. rice"]
   images: []
   game: {model: "большой глиняный горшок с рисом; горка белого риса на банановом листе с лужицами жёлтого гхи",
          where: ["mishra-house/kitchen"]}
@@ -1456,7 +1523,8 @@
   sources: ["Амиш 1902, с. 21–22 (рис в центре; слева жареное и бады, справа — чашки от шуктани до сладкого; на пиру — банановый лист и глиняные «кхури»; соль и лимон на краю)",
             "Sen 1911, с. 247–248 (порядок трапезы по Рамешваре)",
             "Day 1874, с. 40–42 (слева — кувшин воды, справа — соль)",
-            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 141"]
+            "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 141",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 21–22, s.v. Bengali food"]
   images: []
   game: {model: "раскладка на листе: горка риса в центре; 8–12 чашечек вокруг; кувшин слева; соль и лимон на краю",
          where: ["mishra-house/kitchen", "mishra-house/courtyard"], notes: "интерактивно: игрок «ест по порядку»"}
@@ -1753,7 +1821,11 @@
       и длинного перца; Федеричи (1569) — длинный перец и имбирь в грузе кораблей Ориссы; Мукундарам (ок. 1590) в
       кухне Кхулланы — асафетида (*хинг*), тмин (*джира*), молотый чёрный перец (*марич*), сок имбиря. Пиреш
       (1512–15): из Малакки в Бенгалию везут камфору с Борнео и перец «в изобилии», гвоздику, мускатный орех и цвет,
-      сандал (с. 93; см. mc-imports-bengal).
+      сандал (с. 93; см. mc-imports-bengal). Ачая (1998): длинный перец (*пиппали*) — уже в «Атхарваведе»; его стручки
+      похожи на чили, что позднее и запутало названия; тмин и фенхель — средиземноморские, но давно в Индии (*аджаджи*
+      у Чараки; *джирака* — от перс. *зира*); большой «бенгальский» кардамон растёт в Бенгалии и Ассаме; асафетида
+      привозная; камфору, по Фитчу (1585), везли из Китая и с Борнео; до XVI в. остроту давали только перцы — чили в
+      индийских текстах раньше нет.
     en: >-
       chai-maricha — CC Madhya 3.46; pepper-hot dishes — Madhya 15.210, Antya 10.135; fresh and dried ginger — Madhya
       14.33, 15.55, Antya 10.23, 10.135; coriander and fennel — Antya 10.22; camphor, pepper, clove, cardamom — Antya
@@ -1762,7 +1834,11 @@
       Federici (1569) — long pepper and ginger in Orissa's cargoes; Mukundaram (c. 1590) in Khullana's kitchen —
       asafoetida (*hing*), cumin (*jira*), ground black pepper (*marich*), ginger juice. Pires (1512–15): Borneo
       camphor and pepper 'in abundance', cloves, nutmeg and mace, sandalwood are shipped from Malacca to Bengal (p.
-      93; see mc-imports-bengal).
+      93; see mc-imports-bengal). Achaya (1998): long pepper (*pippali*) is already in the Atharvaveda, its pods
+      resembling chillies, which later blurred the names; cumin and fennel are Mediterranean but long grown in India
+      (*ajaji* in Charaka; *jiraka* from Persian *zira*); the large 'Bengal' cardamom grows in Bengal and Assam;
+      asafoetida was imported; camphor, per Fitch (1585), came from China and Borneo; before the 16th c. heat came
+      only from peppers — chilli is absent from earlier Indian texts.
   text:
     ru: >-
       Острота кухни эпохи — от чёрного перца (марича) и «чаи», лесного длинного перца, а ещё от свежего и сушёного имбиря и
@@ -1785,7 +1861,10 @@
             "Barbosa (ок. 1516), пер. Stanley 1866, с. 179",
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409–411",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141",
-            "Pires, Suma Oriental (ed. Cortesão 1944), p. 93"]
+            "Pires, Suma Oriental (ed. Cortesão 1944), p. 93",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 42–43, s.v. chilli",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 182, s.v. pepper, long; pepper, round",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 80, s.v. ginger; p. 56, s.v. cumin; p. 230, s.v. saunf; p. 37, s.v. cardamom; p. 10, s.v. asafoetida; p. 36, s.v. camphor"]
   images: []
   game: {model: "мешочки и плошки: чёрный перец, сухие стручки чаи, имбирь, куркума, тмин, кориандр; камфора — белые кристаллы",
          where: ["mishra-house/kitchen", "navadvipa/market"], notes: "никаких красных стручков чили"}
@@ -1803,7 +1882,9 @@
       в дал кладут редко «от бедности» — Пак-пранали, с. 112; масло и соль из лавки — Day 1874, с. 34. Эпоха: гхи —
       среди вывоза Бенгалии у Фэй Синя (1436), «много коровьего масла» из Ориссы у Федеричи (1569), «великое множество
       масла» в гавани Ориссы у Фитча (1586); соль, по «Айн-и Акбари», в Бенгалии в большом спросе и привозная; соль —
-      груз лодок из Агры (Фитч).
+      груз лодок из Агры (Фитч). Ачая (1998): горчичное масло — первое в бенгальской кухне и солениях; Чакрапани Датта
+      (Бенгалия) хвалит его, «Кханар бачан» советует его в месяц магх; в «Чанди-мангале» Шиве готовят на горчичном
+      масле, Вишну — на гхи.
     en: >-
       Rice "drenched in yellow fragrant ghee" — CC Madhya 3.44, 15.208, Antya 12.125; at the Annakuta everything
       "floats in ghee" — Madhya 4.71; ghee-fried food — Antya 6.72; jars of oil, salt and ghee at Advaita's — CB Antya
@@ -1811,7 +1892,9 @@
       is rare in Bengal "from poverty" — Pak-pranali p. 112; oil and salt from the shop — Day 1874 p. 34. Period: ghee
       among Bengal's exports in Fei Xin (1436), 'much butter' from Orissa in Federici (1569), 'great store of butter'
       at an Orissa port in Fitch (1586); salt, says the Ain-i Akbari, was in great demand in Bengal and brought from
-      afar; salt was a cargo of the boats from Agra (Fitch).
+      afar; salt was a cargo of the boats from Agra (Fitch). Achaya (1998): mustard oil holds first place in Bengali
+      cooking and pickling; Chakrapani Datta (Bengal) praises it, the Khanar Vachan recommends it in Magh; in the
+      Chandimangal Shiva's food is cooked in mustard oil, Vishnu's in ghee.
   text:
     ru: >-
       Будничная бенгальская кухня жарит на горчичном масле — острым, золотистым — и на кунжутном; гхи, топлёное масло из
@@ -1833,7 +1916,8 @@
             "Fei Xin, «Син-ча шэн-лань» (1436), пер. Rockhill, T'oung Pao 16 (1915), с. 443–444",
             "Federici (1569), в: Hakluyt, Principal Navigations V (1904), с. 409–410",
             "Fitch (1586), в: Ryley, Ralph Fitch (1899), с. 113–114",
-            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122"]
+            "Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 122",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 79, s.v. ghee; p. 167, s.v. mustard oil"]
   images: []
   game: {model: "глиняные кувшины с маслом, гхи и солью в кладовой; плошка соли у листа", where: ["mishra-house/storeroom", "mishra-house/kitchen"]}
   todo: "PD о солеварнях Ориссы и Хиджли (Hunter, Orissa 1872) — соль эпохи; сайндхава для Бенгалии — привозная?"
@@ -1874,8 +1958,10 @@
       in the sun; in winter — mustard oil, mankachu, palm sap, and in cold Pausha sour kanji.
   hagiography: ["ЧЧ Ади 17.80–88", "ЧЧ Мадхья 3.47", "ЧЧ Антья 10.106", "ЧЧ Антья 10.152",
                 "Джаянанда, барамасья (Васу 1897), строфы 1, 10, 12"]
-  sources: ["Sen 1911, с. 24 («Дак-вачана»: еда по месяцам)", "Амиш 1902, с. 45, 283 (пханта в магх; шим в пхалгун)",
-            "Пак-пранали, с. 34, 116, 453 (лау в бхадру нельзя; ман-качу зимой; финиковый сок зимой)"]
+  sources: ["Sen 1911, с. 24 («Дак-вачана»: еда по месяцам)",
+            "Амиш 1902, с. 45, 283 (пханта в магх; шим в пхалгун)",
+            "Пак-пранали, с. 34, 116, 453 (лау в бхадру нельзя; ман-качу зимой; финиковый сок зимой)",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 167, s.v. mustard oil (Khanar Vachan: seasonal foods)"]
   images: []
   game: {model: "смена набора блюд и плодов на кухне по игровому месяцу", where: ["mishra-house/kitchen"],
          notes: "таблица месяц → продукты — в research/food-notes.md"}

@@ -488,7 +488,8 @@
       are strikingly alike.
   hagiography: ["ЧЧ Мадхья 3.43–50", "ЧЧ Мадхья 15.54–55"]
   sources: ["Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 140–141",
-            "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 57"]
+            "Das Gupta, Aspects of Bengali Society from Old Bengali Literature (1935), с. 57",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 20–21, s.v. Bengali food"]
   images: []
   game: {model: "золотое (латунное) блюдо с горкой риса и кругом чашечек: шукто, гханта, шак, дал, бари, сладкое",
          where: ["mishra-house/kitchen"], notes: "для дома Мишры — без рыбы"}
@@ -526,7 +527,8 @@
       the strongman empties. After eating he rinses his mouth, as every Bengali does.
   hagiography: []
   sources: ["Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 36",
-            "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 223–224"]
+            "Raychaudhuri, Bengal under Akbar and Jahangir (1953), с. 223–224",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 20–21, s.v. Bengali food"]
   images: []
   game: {model: "оленья шкура на земляном полу; половинка кокосовой скорлупы с водой; земляная миска и новый глиняный горшочек; печёные ямсы",
          where: ["travel/village-hut"]}

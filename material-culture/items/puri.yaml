@@ -34,7 +34,8 @@
   sources: ["Ain-i Akbari (1590-е), пер. Jarrett, т. II (1891), с. 128",
             "Мукундарам, «Чанди-мангал» (ок. 1590), изд. 1868, с. 149–150",
             "Hunter, Orissa I (1872), с. ≈ 145–146 (XIX в.)",
-            "Hunter, Orissa (1872), т. I, с. 126–128, 147–148 (XIX в.)"]
+            "Hunter, Orissa (1872), т. I, с. 126–128, 147–148 (XIX в.)",
+            "Achaya, A Historical Dictionary of Indian Food (1998), p. 68–69, s.v. festival and temple foods; p. 250–251, s.v. temple foods"]
   images: [{file: "material-culture/img/puri-painting-jagannath-temple-pilgrims.jpg", license: "PD (Public Domain Mark 1.0)", author: "живописец-читракар из Пури (патачитра, «карта храма»)", url: "https://wellcomecollection.org/works/ma8nvaca", note: "ок. 1880–1910.; Wellcome Collection — 45186i (b12029981), холст, темпера, 122 × 194,5 см."}]
   game: {model: "стопка новых глиняных горшков с рисом и овощами, перевязанных; корзины", where: ["puri/temple-kitchen"]}
 
