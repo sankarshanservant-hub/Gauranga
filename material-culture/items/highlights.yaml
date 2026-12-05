@@ -2143,3 +2143,39 @@
   images: []
   game: {model: "—", where: ["navadvipa/lanes"], notes: "сводная карточка «знаете ли вы»"}
   todo: "Сверить ссылки на Ману и «Апастамба-смрити» по PD-переводам (Бюлер, SBE)."
+
+- id: mc-hl-shadbhuja-on-temple
+  kind: highlight
+  title: {ru: "Махапрабху на стене храма — шестирукий, с киртаном", en: "Mahaprabhu on the temple wall — six-armed, with kirtan"}
+  rubric: rites
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Michell (1983, p. 138): шестирукий образ (лук и стрелы, чаша и посох, флейта) — на задней стене святилища
+      Шьяма-рая в Бишнупуре (1643) и над арками храмов в Баданганже, Бхаттамати и Хадал-Нараянпуре (XIX в.), иногда с
+      танцорами и музыкантами (фото — fig. 391, 517). Крышки рукописей, в т. ч. «Чайтанья-чаритамриты», изображали
+      «Кришну или Чайтанью с танцорами и музыкантами» (p. 180). Шестирукий облик — ЧБ Антья 3.100–108 (Сарвабхауме),
+      ЧЧ Ади 17.12–13 (Нитьянанде). Самое раннее упоминание на храме — 1643 г., через 110 лет после ухода Махапрабху.
+    en: >-
+      Michell (1983, p. 138): a six-armed figure (bow and arrows, bowl and staff, flute) appears on the rear sanctum wall
+      of the Shyama Raya at Bishnupur (1643) and above the arches of temples at Badanganj, Bhattamati and
+      Hadal-Narayanpur (19th c.), sometimes with dancers and musicians (photos — fig. 391, 517). Manuscript covers,
+      including of the Chaitanya-charitamrita, showed 'Krishna or Chaitanya with dancers and musicians' (p. 180). The
+      six-armed form: CB Antya 3.100–108 (to Sarvabhauma), CC Adi 17.12–13 (to Nityananda). The earliest mention on a
+      temple is 1643, 110 years after Mahaprabhu's departure.
+  text:
+    ru: >-
+      В 1643 г. царь Бишнупура построил храм Шьяма-рая — и на стене святилища мастера вылепили из глины Шадбхуджу:
+      шестирукого Господа с луком Рамы, флейтой Кришны, посохом и сосудом санньяси. Позже на сельских храмах за Ним
+      пускаются в пляс спутники: один звенит караталами, другой бьёт в длинный кхол, подвешенный поперёк живота. Терракот
+      Его времени не сохранилось, но память о Его киртане Бенгалия обожгла в кирпиче.
+    en: >-
+      In 1643 the king of Bishnupur built the Shyama Raya temple — and on the sanctum wall the craftsmen moulded
+      Shadbhuja in clay: the six-armed Lord with Rama's bow, Krishna's flute, and the sannyasi's staff and water-pot.
+      Later, on village temples, His companions dance behind Him: one rings kartals, another beats a long khol slung
+      across his waist. No terracottas of His own time survive, but Bengal fired the memory of His kirtan into brick.
+  hagiography: ["ЧБ Антья 3.100–108", "ЧЧ Ади 17.12–13"]
+  sources: ["Michell (ed.), Brick Temples of Bengal (1983), p. 138, 180; fig. 391, 517"]
+  see: [mc-shadbhuja-terracotta, mc-mridanga-kartal, mc-manuscript-covers, mc-temple-terracotta, mc-chaitanya-temples]
+  images: []
+  game: {model: "—", where: ["navadvipa/lanes"], notes: "сводная карточка «знаете ли вы»"}
