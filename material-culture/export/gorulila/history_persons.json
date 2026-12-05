@@ -1,0 +1,905 @@
+[
+ {
+  "id": "hp-barbak-shah",
+  "ru": "Рукн-ад-дин Барбак-шах",
+  "en": "Rukn-ud-din Barbak Shah",
+  "life": "правил ок. 1459–1474",
+  "role": {
+   "ru": "султан Бенгалии из дома Илйас-шахов",
+   "en": "Sultan of Bengal of the Ilyas Shahi house"
+  },
+  "summary": {
+   "ru": "Сын Насир-ад-дина Махмуд-шаха I. Первым стал в большом числе покупать абиссинских рабов и ставить их на высокие должности — так при дворе Гауды выросла сила хабши. Его именем назван саркар Барбакабад. Покровительствовал учёным и поэтам; при нём начинал Малладхар Басу.",
+   "en": "Son of Nasir-ud-din Mahmud Shah I. He was the first to buy Abyssinian slaves in large numbers and give them high office — so the Habshi power grew at the court of Gauda. The sarkar of Barbakabad bears his name. He patronised scholars and poets; Maladhar Basu began his work under him."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 100–101",
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 43–44 n."
+  ],
+  "events": [
+   "hv-1459-barbak-shah"
+  ]
+ },
+ {
+  "id": "hp-yusuf-shah",
+  "ru": "Шамс-ад-дин Юсуф-шах",
+  "en": "Shams-ud-din Yusuf Shah",
+  "life": "правил ок. 1474–1481",
+  "role": {
+   "ru": "султан Бенгалии, сын Барбак-шаха",
+   "en": "Sultan of Bengal, son of Barbak Shah"
+  },
+  "summary": {
+   "ru": "Учёный правовед на троне: требовал еженедельных отчётов от кази и муфтиев, сам решал трудные тяжбы, запрещал вино. Умер бездетным, и знать посадила на трон юного родича Сикандара, а затем его дядю Фатх-шаха.",
+   "en": "A learned jurist on the throne: he demanded weekly reports from the qazis and muftis, decided hard cases himself and forbade wine. He died childless, and the nobles enthroned a young kinsman, Sikandar, and then his uncle Fath Shah."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 101–102"
+  ],
+  "events": [
+   "hv-1474-yusuf-shah"
+  ]
+ },
+ {
+  "id": "hp-fath-shah",
+  "ru": "Джалал-ад-дин Фатх-шах",
+  "en": "Jalal-ud-din Fath Shah",
+  "life": "правил ок. 1481–1487; убит в 1487",
+  "role": {
+   "ru": "султан Бенгалии; правил в годы перед явлением Господа",
+   "en": "Sultan of Bengal; reigned in the years before the Lord's Advent"
+  },
+  "summary": {
+   "ru": "Сын Махмуд-шаха I, дядя Сикандара. Образованный правитель, пытался урезать власть евнухов и абиссинцев — и был убит ими руками подкупленной стражи-пайков. Историки (Бхадури) предполагают, что именно при нём, по Джаянанде, владыка Гауды по навету из Пиральи притеснял брахманов Навадвипы; в житиях имя султана не названо.",
+   "en": "Son of Mahmud Shah I, uncle of Sikandar. An educated ruler, he tried to curb the eunuchs and Abyssinians — and was killed by them through the bribed paik guard. Historians (Bhaduri) suggest that it was under him that, in Jayananda's account, the lord of Gauda persecuted the brahmanas of Navadvipa on a slander from Piralya; the hagiographies do not name the sultan."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 102–103",
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 236–237"
+  ],
+  "events": [
+   "hv-1481-fath-shah",
+   "hv-1487-shahzada-coup"
+  ]
+ },
+ {
+  "id": "hp-sultan-shahzada",
+  "ru": "Султан Шахзада (евнух Барбак)",
+  "en": "Sultan Shahzada (the eunuch Barbak)",
+  "life": "правил 1487, около 8 месяцев",
+  "role": {
+   "ru": "старший евнух, захвативший трон Гауды",
+   "en": "chief eunuch who seized the throne of Gauda"
+  },
+  "summary": {
+   "ru": "Старший евнух дворца, по одним сведениям — абиссинец, по другим — бенгалец. Убив Фатх-шаха, сел на трон и раздал высшие должности своим товарищам-евнухам. Через восемь месяцев убит Маликом Андилем. Не путать с султаном Барбак-шахом.",
+   "en": "Chief eunuch of the palace — an Abyssinian by some accounts, a Bengali by others. Having killed Fath Shah he took the throne and gave the highest posts to his fellow eunuchs. Eight months later Malik Andil killed him. Not to be confused with Sultan Barbak Shah."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 103–106"
+  ],
+  "events": [
+   "hv-1487-shahzada-coup",
+   "hv-1487-saifuddin-firuz"
+  ]
+ },
+ {
+  "id": "hp-saifuddin-firuz",
+  "ru": "Сайф-ад-дин Фируз-шах (Малик Андиль)",
+  "en": "Saif-ud-din Firuz Shah (Malik Andil)",
+  "life": "правил 1487–ок. 1490",
+  "role": {
+   "ru": "абиссинский полководец, султан Бенгалии",
+   "en": "Abyssinian general, Sultan of Bengal"
+  },
+  "summary": {
+   "ru": "Бывший раб-абиссинец, главнокомандующий при Фатх-шахе. Отомстив за господина, был избран султаном и правил около трёх лет, прославившись щедростью к бедным. С его именем связывают Фируз-минар в Гауде, мечеть и большой водоём.",
+   "en": "A former Abyssinian slave, commander-in-chief under Fath Shah. Having avenged his master, he was elected sultan and ruled about three years, famed for his generosity to the poor. The Firuz Minar at Gauda, a mosque and a great tank are associated with his name."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 103–107",
+   "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 53"
+  ],
+  "events": [
+   "hv-1487-saifuddin-firuz",
+   "hv-1489-firuz-minar"
+  ]
+ },
+ {
+  "id": "hp-mahmud-shah-ii",
+  "ru": "Насир-ад-дин Махмуд-шах II",
+  "en": "Nasir-ud-din Mahmud Shah II",
+  "life": "правил ок. 1490–1491",
+  "role": {
+   "ru": "номинальный султан Бенгалии",
+   "en": "nominal Sultan of Bengal"
+  },
+  "summary": {
+   "ru": "Юный султан, за которого правил визирь-абиссинец Хабш-хан. Убит Сиди Бадром (Музаффар-шахом). Чей он сын — Фируз-шаха или Фатх-шаха — хроники расходятся.",
+   "en": "A young sultan for whom the Abyssinian vizier Habsh Khan ruled. Killed by Sidi Badr (Muzaffar Shah). Whose son he was — Firuz Shah's or Fath Shah's — the chronicles disagree."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 107–108",
+   "Babur-nama, tr. Beveridge, II (1922), p. 483"
+  ],
+  "events": [
+   "hv-1490-mahmud-shah-ii"
+  ]
+ },
+ {
+  "id": "hp-muzaffar-shah",
+  "ru": "Шамс-ад-дин Музаффар-шах (Сиди Бадр «Дивана»)",
+  "en": "Shams-ud-din Muzaffar Shah (Sidi Badr 'Diwana')",
+  "life": "правил ок. 1491–1493",
+  "role": {
+   "ru": "последний абиссинский султан Бенгалии",
+   "en": "last Abyssinian Sultan of Bengal"
+  },
+  "summary": {
+   "ru": "Абиссинец, пробившийся к трону через два убийства. Правил жестоко, казнил знать и грабил подвластных раджей. Осаждённый восставшими вельможами, четыре месяца держал Гауду и погиб; на трон взошёл его визирь — Хусейн. Бабур приводит его в пример бенгальского обычая «кто убил царя — тот царь».",
+   "en": "An Abyssinian who reached the throne through two murders. He ruled harshly, executing nobles and plundering subject rajas. Besieged by the rebel nobles, he held Gauda for four months and fell; his vizier Husain took the throne. Babur cites him as an example of the Bengali custom 'whoever kills the king is king'."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 108–109",
+   "Babur-nama, tr. Beveridge, II (1922), p. 483"
+  ],
+  "events": [
+   "hv-1490-mahmud-shah-ii",
+   "hv-1491-muzaffar-shah",
+   "hv-1493-husain-shah-accession"
+  ]
+ },
+ {
+  "id": "hp-husain-shah",
+  "ru": "Ала-ад-дин Хусейн-шах (Сейид Хусейн; в житиях — Хусейн Хан, «Набоб Хусейн Шах», «владыка Гауды»)",
+  "en": "Ala-ud-din Husain Shah (Sayyid Husain; in the hagiographies Husain Khan, 'Nawab Husain Shah', 'the lord of Gauda')",
+  "life": "правил 1493/94–1519",
+  "role": {
+   "ru": "султан Бенгалии при Махапрабху, основатель династии Хусейн-шахи",
+   "en": "Sultan of Bengal in Mahaprabhu's time, founder of the Husain Shahi dynasty"
+  },
+  "summary": {
+   "ru": "Сейид арабского рода, визирь Музаффар-шаха, избранный знатью на трон. Навёл порядок после абиссинской смуты, завоевал Камату, воевал с Ориссой, Трипурой и Араканом; при нём на службе — индусы Рупа и Санатана, Кешава Чхатри, лекарь Мукунда, визирь Гопинатх Басу. Хвалим бенгальскими поэтами как «Хусейн-раджа», а в ЧБ помянут как разрушитель храмов Ориссы. Услышав о Шри Чайтанье в Рамакели, велел не чинить Ему препятствий; по ЧЧ, в юности служил у Субуддхи Рая. Это тот, кого lila-db называет @gauda-sultan.",
+   "en": "A Sayyid of Arab descent, vizier of Muzaffar Shah, elected to the throne by the nobles. He restored order after the Abyssinian turmoil, conquered Kamata and fought Orissa, Tripura and Arakan; in his service were the Hindus Rupa and Sanatana, Keshava Chhatri, the physician Mukunda and the vizier Gopinath Basu. Bengali poets praise him as 'Husain-raja', while the CB remembers him as the destroyer of Orissa's temples. Hearing of Sri Chaitanya at Ramakeli he ordered that no one hinder Him; by the CC, in youth he had served Subuddhi Raya. He is the person lila-db tags as @gauda-sultan."
+  },
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 143–152",
+   "Stewart, History of Bengal (1813), p. 109–114",
+   "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 33–35",
+   "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 3"
+  ],
+  "same_as": "@gauda-sultan",
+  "events": [
+   "hv-1491-muzaffar-shah",
+   "hv-1493-husain-shah-accession",
+   "hv-1494-plunder-paiks-habshis",
+   "hv-1494-ekdala-residence",
+   "hv-1495-sharqi-refuge-barh-treaty",
+   "hv-1494-vijay-gupta-manasa",
+   "hv-1495-bipradas-manasa-vijaya",
+   "hv-1498-kamata-conquest",
+   "hv-1500-hindu-officials-court",
+   "hv-1500-chhota-sona-masjid",
+   "hv-1504-gauda-orissa-war-begins",
+   "hv-1508-yusuf-zulaikha-miniatures",
+   "hv-1509-ismail-gazi-raid",
+   "hv-1512-golconda-rises",
+   "hv-1513-tripura-chittagong",
+   "hv-1513-ramakeli-sultan-order",
+   "hv-1514-sanatana-imprisoned",
+   "hv-1515-nusrat-heir",
+   "hv-1519-husain-shah-death",
+   "hv-1514-hajipur-horse-trade"
+  ]
+ },
+ {
+  "id": "hp-prince-daniyal",
+  "ru": "Царевич Даниял",
+  "en": "Prince Daniyal",
+  "life": "кон. XV — нач. XVI в.",
+  "role": {
+   "ru": "сын Хусейн-шаха, полководец и посол",
+   "en": "son of Husain Shah, general and envoy"
+  },
+  "summary": {
+   "ru": "Сын Хусейн-шаха. Возглавлял бенгальское войско у Барха и заключил от имени отца договор с Сикандаром Лоди о границе в Бихаре. По некоторым сведениям, затем был наместником завоёванной Камрупы.",
+   "en": "Son of Husain Shah. He led the Bengal army at Barh and concluded, on his father's behalf, the treaty with Sikandar Lodi fixing the frontier in Bihar. By some accounts he was afterwards governor of conquered Kamarupa."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 112–114",
+   "Sarkar (ed.), History of Bengal II (1948), p. 145–147"
+  ],
+  "events": [
+   "hv-1495-sharqi-refuge-barh-treaty"
+  ]
+ },
+ {
+  "id": "hp-nilambar-kamata",
+  "ru": "Ниламбар, раджа Камата",
+  "en": "Nilambar, Raja of Kamata",
+  "life": "правил в последней четверти XV в.; низложен ок. 1498–1502",
+  "role": {
+   "ru": "последний царь Камата из рода кхенов",
+   "en": "last Khen king of Kamata"
+  },
+  "summary": {
+   "ru": "Правитель царства Камата (Камата-Камрупа) на западе Ассама и в нынешнем Куч-Бихаре. Его столицу взяли войска Хусейн-шаха, царство было присоединено к Бенгалии до Хаджо. Ассамские предания рассказывают о взятии города хитростью.",
+   "en": "Ruler of the kingdom of Kamata (Kamata-Kamarupa) in western Assam and present-day Cooch Behar. Husain Shah's armies took his capital, and the kingdom was annexed to Bengal up to Hajo. Assamese traditions tell of the city's capture by stratagem."
+  },
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 146–147"
+  ],
+  "events": [
+   "hv-1498-kamata-conquest"
+  ]
+ },
+ {
+  "id": "hp-vijay-gupta",
+  "ru": "Виджай Гупта",
+  "en": "Vijay Gupta",
+  "life": "кон. XV в.; поэма — ок. 1494",
+  "role": {
+   "ru": "бенгальский поэт из Барисала, автор «Манаса-мангала» («Падма-пураны»)",
+   "en": "Bengali poet of Barisal, author of the Manasa-mangal (Padma-purana)"
+  },
+  "summary": {
+   "ru": "Поэт из Пхуллашри (Барисал). Его поэма о Манасе и купце Чанде — одно из первых датированных бенгальских произведений эпохи Хусейн-шаха; во вступлении он славит султана. Поэма полна бытовых подробностей: лодки, рынки, сборщики податей.",
+   "en": "A poet of Phullashri (Barisal). His poem on Manasa and the merchant Chand is one of the first dated Bengali works of Husain Shah's age; in the prologue he praises the sultan. The poem is full of everyday detail: boats, markets, tax collectors."
+  },
+  "sources": [
+   "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 3",
+   "Sarkar (ed.), History of Bengal II (1948), p. 152"
+  ],
+  "events": [
+   "hv-1494-vijay-gupta-manasa"
+  ]
+ },
+ {
+  "id": "hp-bipradas-piplai",
+  "ru": "Бипрадас Пиплай",
+  "en": "Bipradas Piplai",
+  "life": "кон. XV в.; поэма — 1495",
+  "role": {
+   "ru": "бенгальский поэт, автор «Манаса-виджаи»",
+   "en": "Bengali poet, author of the Manasa-vijaya"
+  },
+  "summary": {
+   "ru": "Поэт из округа 24 Парганы. В «Манаса-виджае» (1495) поминает Хусейн-шаха и описывает путь купца Чанда вниз по Бхагиратхи мимо Навадвипы, Тривени и порта Саптаграм — ценный «лоцманский» перечень селений эпохи.",
+   "en": "A poet of the 24 Parganas. In the Manasa-vijaya (1495) he names Husain Shah and describes the merchant Chand's voyage down the Bhagirathi past Navadvipa, Triveni and the port of Saptagram — a valuable 'pilot's list' of the period's riverside places."
+  },
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 152",
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 221"
+  ],
+  "events": [
+   "hv-1495-bipradas-manasa-vijaya"
+  ]
+ },
+ {
+  "id": "hp-sikandar-lodi",
+  "ru": "Сикандар Лоди",
+  "en": "Sikandar Lodi",
+  "life": "правил 1489–1517",
+  "role": {
+   "ru": "афганский султан Дели",
+   "en": "Afghan Sultan of Delhi"
+  },
+  "summary": {
+   "ru": "Сын Бахлула Лоди. Покорил Джаунпур и Бихар, вышел к границам Бенгалии и заключил с Хусейн-шахом договор о ненападении. Перенёс столицу в Агру.",
+   "en": "Son of Bahlul Lodi. He subdued Jaunpur and Bihar, reached the borders of Bengal and made a non-aggression treaty with Husain Shah. He moved the capital to Agra."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 113–114",
+   "Sarkar (ed.), History of Bengal II (1948), p. 145–146"
+  ],
+  "events": [
+   "hv-1489-sikandar-lodi",
+   "hv-1495-sharqi-refuge-barh-treaty"
+  ]
+ },
+ {
+  "id": "hp-husain-sharqi",
+  "ru": "Хусейн-шах Шарки",
+  "en": "Husain Shah Sharqi",
+  "life": "правил в Джаунпуре 1458–1479; ум. ок. 1505 в Бенгалии",
+  "role": {
+   "ru": "последний султан Джаунпура, беглец при дворе Гауды",
+   "en": "last Sultan of Jaunpur, a refugee at the court of Gauda"
+  },
+  "summary": {
+   "ru": "Многолетний соперник Лоди за власть над Индостаном. Разбитый Сикандаром, нашёл приют у Хусейн-шаха Бенгальского, получил содержание и жил в Кахалгаоне; его гробница стояла близ Гауды.",
+   "en": "For years the Lodis' rival for Hindustan. Defeated by Sikandar, he found refuge with Husain Shah of Bengal, received a pension and lived at Kahalgaon; his tomb stood near Gauda."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 113",
+   "Sarkar (ed.), History of Bengal II (1948), p. 145"
+  ],
+  "events": [
+   "hv-1495-sharqi-refuge-barh-treaty"
+  ]
+ },
+ {
+  "id": "hp-vasco-da-gama",
+  "ru": "Васко да Гама",
+  "en": "Vasco da Gama",
+  "life": "ок. 1469–1524",
+  "role": {
+   "ru": "португальский мореплаватель, открывший морской путь в Индию",
+   "en": "Portuguese navigator who opened the sea route to India"
+  },
+  "summary": {
+   "ru": "В 1498 г. привёл корабли вокруг Африки к Каликуту. Позже вернулся в Индию с военным флотом и в 1524 г. — вице-королём, умер в Кочине. С его плавания начинается португальское присутствие в индийских морях, дошедшее при жизни Махапрабху до Бенгалии.",
+   "en": "In 1498 he brought his ships round Africa to Calicut. Later he returned to India with a war fleet and in 1524 as viceroy, dying at Cochin. His voyage began the Portuguese presence in Indian seas, which reached Bengal in Mahaprabhu's lifetime."
+  },
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 12–13"
+  ],
+  "events": [
+   "hv-1498-vasco-da-gama"
+  ]
+ },
+ {
+  "id": "hp-albuquerque",
+  "ru": "Афонсу де Албукерки",
+  "en": "Afonso de Albuquerque",
+  "life": "ок. 1453–1515; губернатор португальской Индии 1509–1515",
+  "role": {
+   "ru": "строитель португальской морской державы на Востоке",
+   "en": "builder of the Portuguese maritime empire in the East"
+  },
+  "summary": {
+   "ru": "Взял Гоа (1510), Малакку (1511) и Ормуз (1515), поставив под контроль главные морские пути Индийского океана. В письме королю (1513) писал, что Бенгалия нуждается во всех португальских товарах, но сам до неё не дошёл. С его завоеваний начался путь португальцев в Бенгальский залив.",
+   "en": "He took Goa (1510), Malacca (1511) and Ormuz (1515), gaining control of the main sea lanes of the Indian Ocean. In a letter to the king (1513) he wrote that Bengal needed all Portuguese goods, but never reached it himself. His conquests opened the Portuguese way into the Bay of Bengal."
+  },
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 13–14, 26"
+  ],
+  "events": [
+   "hv-1510-goa-taken",
+   "hv-1511-malacca-taken"
+  ]
+ },
+ {
+  "id": "hp-tome-pires",
+  "ru": "Томе Пиреш",
+  "en": "Tomé Pires",
+  "life": "ок. 1465 – ок. 1540; в Малакке 1512–1515",
+  "role": {
+   "ru": "португальский аптекарь и счетовод, автор «Сума ориенталь»",
+   "en": "Portuguese apothecary and factor, author of the Suma Oriental"
+  },
+  "summary": {
+   "ru": "Секретарь и счетовод фактории в Малакке. В «Сума ориенталь» (1512–1515) по рассказам купцов описал Бенгалию, Ориссу, их товары, деньги и двор — одно из главных современных Махапрабху описаний этих стран. Затем был послом в Китай и умер там.",
+   "en": "Secretary and accountant of the Malacca factory. In the Suma Oriental (1512–1515) he described Bengal and Orissa, their goods, money and court from merchants' accounts — one of the main descriptions of these lands contemporary with Mahaprabhu. He later went as envoy to China and died there."
+  },
+  "sources": [
+   "Pires, Suma Oriental, ed. Cortesão (Hakluyt, 1944), I–II (через pires-facts, pires2-facts)"
+  ],
+  "events": [
+   "hv-1511-malacca-taken"
+  ]
+ },
+ {
+  "id": "hp-varthema",
+  "ru": "Лодовико ди Вартема",
+  "en": "Ludovico di Varthema",
+  "life": "ок. 1470 – 1517; на Востоке 1503–1508",
+  "role": {
+   "ru": "итальянский путешественник",
+   "en": "Italian traveller"
+  },
+  "summary": {
+   "ru": "Путешествовал по Аравии, Персии и Индии; в книге 1510 г. описал «Бангеллу» как богатейший город с купцами и кораблями. Был ли он в Бенгалии сам — спорят.",
+   "en": "Travelled through Arabia, Persia and India; in his book of 1510 he described 'Banghella' as a very rich city of merchants and ships. Whether he was in Bengal himself is debated."
+  },
+  "sources": [
+   "Varthema, Travels, tr. Jones, ed. Badger (Hakluyt, 1863), p. 211–214"
+  ],
+  "events": [
+   "hv-1505-varthema-bengal"
+  ]
+ },
+ {
+  "id": "hp-quli-qutb-shah",
+  "ru": "Султан Кули Кутб-шах",
+  "en": "Sultan Quli Qutb Shah",
+  "life": "правил в Голконде ок. 1512–1543",
+  "role": {
+   "ru": "основатель династии Кутб-шахов Голконды",
+   "en": "founder of the Qutb Shahi dynasty of Golconda"
+  },
+  "summary": {
+   "ru": "Наместник бахманидов в Телингане, ставший независимым правителем. Около 1522 г. совершил набег на южные владения Ориссы. Вместе с Бенгалией и Виджаянагарой он сжимал Ориссу Пратапарудры с трёх сторон.",
+   "en": "A Bahmani governor in Telingana who became an independent ruler. Around 1522 he raided Orissa's southern territories. Together with Bengal and Vijayanagara he pressed Prataparudra's Orissa from three sides."
+  },
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 329–330",
+   "Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 321"
+  ],
+  "events": [
+   "hv-1512-golconda-rises",
+   "hv-1522-golconda-raid"
+  ]
+ },
+ {
+  "id": "hp-govinda-vidyadhara",
+  "ru": "Говинда Видьядхара",
+  "en": "Govinda Vidyadhara",
+  "life": "ум. ок. 1549; правил Ориссой ок. 1541–1549",
+  "role": {
+   "ru": "министр и полководец Пратапарудры, основатель династии Бхои",
+   "en": "minister and general of Prataparudra, founder of the Bhoi dynasty"
+  },
+  "summary": {
+   "ru": "По «Мадала-панджи», изменил царю при осаде Мандарана. Пережив Пратапарудру, истребил его сыновей и сам занял трон, основав династию Бхои. Его правление открыло смутные десятилетия, закончившиеся падением Ориссы в 1568 г.",
+   "en": "According to the Madala Panji he betrayed the king at the siege of Mandaran. Outliving Prataparudra, he killed his sons and took the throne himself, founding the Bhoi dynasty. His reign opened the troubled decades that ended with Orissa's fall in 1568."
+  },
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 327–328, 334",
+   "Stirling, As. Res. XV (1825), p. 122–123"
+  ],
+  "events": [
+   "hv-1510-mandaran-siege",
+   "hv-1541-govinda-vidyadhara-usurps"
+  ]
+ },
+ {
+  "id": "hp-gopinath-basu",
+  "ru": "Гопинатх Басу (Пурандар-хан)",
+  "en": "Gopinath Basu (Purandar Khan)",
+  "life": "кон. XV — нач. XVI в.",
+  "role": {
+   "ru": "визирь Хусейн-шаха, каястх",
+   "en": "vizier of Husain Shah, a Kayastha"
+  },
+  "summary": {
+   "ru": "Индус-каястх, первый министр султана под титулом Пурандар-хан. Пример того, как Хусейн-шах опирался на местных людей; по преданию, покровительствовал бенгальской словесности.",
+   "en": "A Hindu Kayastha, the sultan's first minister under the title Purandar Khan. An example of Husain Shah's reliance on local men; by tradition a patron of Bengali letters."
+  },
+  "sources": [
+   "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 34",
+   "Sarkar (ed.), History of Bengal II (1948), p. 151–152"
+  ],
+  "events": [
+   "hv-1500-hindu-officials-court"
+  ]
+ },
+ {
+  "id": "hp-nusrat-shah",
+  "ru": "Насир-ад-дин Нусрат-шах (Насрат-шах)",
+  "en": "Nasir-ud-din Nusrat (Nasrat) Shah",
+  "life": "правил 1519–1532 (монеты наследника с 1515)",
+  "role": {
+   "ru": "султан Бенгалии, сын Хусейн-шаха",
+   "en": "Sultan of Bengal, son of Husain Shah"
+  },
+  "summary": {
+   "ru": "Старший из восемнадцати сыновей Хусейн-шаха; ещё при отце отвоевал Читтагонг у Аракана. Взял Тирхут и Хаджипур, принимал афганских беглецов после Панипата, женился на дочери Ибрахима Лоди, воевал с Бабуром на Гогре и заключил с ним мир. Строил в Гауде Большую Золотую мечеть и Кадам-расул, в Саптаграме — соборную мечеть. Убит дворцовыми евнухами у гробницы отца. Правил в годы, когда Махапрабху жил в Пури.",
+   "en": "Eldest of Husain Shah's eighteen sons; while his father lived he recovered Chittagong from Arakan. He took Tirhut and Hajipur, sheltered Afghan fugitives after Panipat, married Ibrahim Lodi's daughter, fought Babur on the Gogra and made peace with him. He built the Great Golden Mosque and the Qadam Rasul at Gauda and a congregational mosque at Saptagram. He was killed by palace eunuchs at his father's tomb. He reigned in the years Mahaprabhu lived in Puri."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 114–118",
+   "Sarkar (ed.), History of Bengal II (1948), p. 152–160",
+   "Babur-nama, tr. Beveridge, II (1922), p. 482–483, 671–676"
+  ],
+  "events": [
+   "hv-1508-yusuf-zulaikha-miniatures",
+   "hv-1515-nusrat-heir",
+   "hv-1517-chittagong-recovered-paragal",
+   "hv-1519-husain-shah-death",
+   "hv-1524-nusrat-tirhut-hajipur",
+   "hv-1526-panipat",
+   "hv-1526-bara-sona-masjid",
+   "hv-1529-ghaghra",
+   "hv-1530-kadam-rasul",
+   "hv-1530-saptagram-mosque",
+   "hv-1530-babur-death",
+   "hv-1532-nusrat-death"
+  ]
+ },
+ {
+  "id": "hp-dhanya-manikya",
+  "ru": "Дханья Маникья",
+  "en": "Dhanya Manikya",
+  "life": "правил в Трипуре ок. 1490–1515",
+  "role": {
+   "ru": "царь Трипуры (Типперы)",
+   "en": "King of Tripura (Tippera)"
+  },
+  "summary": {
+   "ru": "Самый сильный из трипурских царей своего времени. По придворной хронике «Раджмала», его полководцы отбили несколько походов Хусейн-шаха, топя бенгальские армии в руслах рек, и около 1512–13 гг. захватили Читтагонг.",
+   "en": "The strongest Tripura king of his time. By the court chronicle Rajmala his generals repulsed several of Husain Shah's campaigns, drowning Bengal's armies in river beds, and around 1512–13 seized Chittagong."
+  },
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 148–150",
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 218",
+   "Campos, History of the Portuguese in Bengal (1919), p. 28 n."
+  ],
+  "events": [
+   "hv-1513-tripura-chittagong"
+  ]
+ },
+ {
+  "id": "hp-paragal-khan",
+  "ru": "Парагал-хан",
+  "en": "Paragal Khan",
+  "life": "нач. XVI в.",
+  "role": {
+   "ru": "полководец Хусейн-шаха, наместник Читтагонга, покровитель бенгальской «Махабхараты»",
+   "en": "Husain Shah's general, governor of Chittagong, patron of the Bengali Mahabharata"
+  },
+  "summary": {
+   "ru": "Вместе с царевичем Нусратом отвоевал Читтагонг у Аракана и остался там наместником. По его заказу поэт Кавиндра Парамешвар переложил «Махабхарату» на бенгальский; его сын Чхути-хан покровительствовал Шрикаре Нанди.",
+   "en": "With Prince Nusrat he won Chittagong back from Arakan and remained its governor. At his request the poet Kavindra Parameshvar rendered the Mahabharata into Bengali; his son Chhuti Khan patronised Shrikara Nandi."
+  },
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 148–150, 152"
+  ],
+  "events": [
+   "hv-1517-chittagong-recovered-paragal"
+  ]
+ },
+ {
+  "id": "hp-joao-de-silveira",
+  "ru": "Жуан да Силвейра",
+  "en": "João da Silveira",
+  "life": "нач. XVI в.; в Бенгалии 1517–1518",
+  "role": {
+   "ru": "португальский капитан, первая посланная в Бенгалию экспедиция",
+   "en": "Portuguese captain, leader of the first official expedition to Bengal"
+  },
+  "summary": {
+   "ru": "Послан губернатором Лопу Суаришем с Мальдив в Бенгалию. В Читтагонге был принят за пирата, блокировал порт, но ничего не добился и ушёл в Цейлон. После него португальцы ежегодно слали в Бенгалию торговый корабль.",
+   "en": "Sent by Governor Lopo Soares from the Maldives to Bengal. At Chittagong he was taken for a pirate, blockaded the port but achieved nothing and left for Ceylon. After him the Portuguese sent a trading ship to Bengal every year."
+  },
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 27–30"
+  ],
+  "events": [
+   "hv-1517-silveira-chittagong"
+  ]
+ },
+ {
+  "id": "hp-duarte-barbosa",
+  "ru": "Дуарте Барбоза",
+  "en": "Duarte Barbosa",
+  "life": "ок. 1480 – 1521",
+  "role": {
+   "ru": "португальский писец и переводчик в Кананоре, автор «Книги» об индийских берегах",
+   "en": "Portuguese scribe and interpreter at Cannanore, author of the Book of the Indian coasts"
+  },
+  "summary": {
+   "ru": "Долго жил на Малабаре, знал местный язык. Около 1516 г. закончил описание побережий от Африки до Китая, где кратко описал Ориссу и Бенгалию — их войско, торговлю, суда и паломничества к Ганге. Погиб на Филиппинах в экспедиции Магеллана.",
+   "en": "He lived long on the Malabar coast and knew the local language. Around 1516 he completed a description of the coasts from Africa to China, briefly describing Orissa and Bengal — their armies, trade, ships and pilgrimages to the Ganga. He died in the Philippines on Magellan's expedition."
+  },
+  "sources": [
+   "Barbosa, tr. Stanley (Hakluyt, 1866), p. 177–179",
+   "Barbosa, ed. Dames, II (1921), p. 132–134"
+  ],
+  "events": [
+   "hv-1516-barbosa-bengal-orissa"
+  ]
+ },
+ {
+  "id": "hp-makhdum-i-alam",
+  "ru": "Махдум-и-Алам",
+  "en": "Makhdum-i-Alam",
+  "life": "ум. ок. 1533",
+  "role": {
+   "ru": "зять Нусрат-шаха, наместник Хаджипура",
+   "en": "son-in-law of Nusrat Shah, governor of Hajipur"
+  },
+  "summary": {
+   "ru": "Правил Хаджипуром — западным оплотом Бенгалии. Когда Махмуд-шах убил юного Фируз-шаха, Махдум-и-Алам восстал и заключил союз с Шер-ханом, правителем Бихара; эта распря открыла Шер-хану путь в Бенгалию.",
+   "en": "He governed Hajipur, Bengal's western bulwark. When Mahmud Shah killed the young Firuz Shah, Makhdum-i-Alam rebelled and allied himself with Sher Khan, ruler of Bihar; this quarrel opened Sher Khan's road into Bengal."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 115, 118–119",
+   "Babur-nama, tr. Beveridge, II (1922), p. 671 n."
+  ],
+  "events": [
+   "hv-1524-nusrat-tirhut-hajipur",
+   "hv-1534-surajgarh"
+  ]
+ },
+ {
+  "id": "hp-firuz-shah-iii",
+  "ru": "Ала-ад-дин Фируз-шах (III)",
+  "en": "Ala-ud-din Firuz Shah (III)",
+  "life": "правил 1532–1533, около трёх месяцев",
+  "role": {
+   "ru": "султан Бенгалии, сын Нусрат-шаха",
+   "en": "Sultan of Bengal, son of Nusrat Shah"
+  },
+  "summary": {
+   "ru": "Возведён на трон знатью после убийства отца и через несколько месяцев убит дядей Махмудом. При нём, по преданию, был заказан бенгальский перевод части «Махабхараты» — Шриварой.",
+   "en": "Raised to the throne by the nobles after his father's murder and killed a few months later by his uncle Mahmud. Tradition connects his name with a Bengali rendering of part of the Mahabharata."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 118",
+   "Campos, History of the Portuguese in Bengal (1919), p. 34"
+  ],
+  "events": [
+   "hv-1532-nusrat-death"
+  ]
+ },
+ {
+  "id": "hp-mahmud-shah-iii",
+  "ru": "Гияс-ад-дин Махмуд-шах (III)",
+  "en": "Ghiyas-ud-din Mahmud Shah (III)",
+  "life": "правил 1533–1538; ум. 1538",
+  "role": {
+   "ru": "последний независимый султан Бенгалии из Хусейн-шахи",
+   "en": "last independent Husain Shahi Sultan of Bengal"
+  },
+  "summary": {
+   "ru": "Сын Хусейн-шаха, захвативший трон, убив племянника Фируз-шаха. Сначала враждовал с португальцами — велел схватить посольство Мелу, — затем, теснимый Шер-ханом, просил их помощи и дал им таможни в Читтагонге и Саптаграме. Откупился от Шер-хана, но в 1538 г. потерял Гауду и умер от ран в стане Хумаюна. По португальским слухам, при его дворе было десять тысяч женщин.",
+   "en": "A son of Husain Shah who seized the throne by killing his nephew Firuz Shah. At first hostile to the Portuguese — he had Melo's embassy seized — then, pressed by Sher Khan, he begged their help and gave them the custom-houses of Chittagong and Saptagram. He bought off Sher Khan but in 1538 lost Gauda and died of his wounds in Humayun's camp. Portuguese gossip credited his court with ten thousand women."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 118–121",
+   "Campos, History of the Portuguese in Bengal (1919), p. 31–41",
+   "Sarkar (ed.), History of Bengal II (1948), p. 152–160"
+  ],
+  "events": [
+   "hv-1532-nusrat-death",
+   "hv-1533-mahaprabhu-disappearance",
+   "hv-1533-melo-embassy-seized",
+   "hv-1534-chittagong-burned",
+   "hv-1534-surajgarh",
+   "hv-1535-teliagarhi-portuguese",
+   "hv-1536-portuguese-customs-houses",
+   "hv-1538-gauda-falls"
+  ]
+ },
+ {
+  "id": "hp-babur",
+  "ru": "Захир-ад-дин Мухаммад Бабур",
+  "en": "Zahir-ud-din Muhammad Babur",
+  "life": "1483–1530; падишах Индостана 1526–1530",
+  "role": {
+   "ru": "основатель империи Великих Моголов, автор записок «Бабур-наме»",
+   "en": "founder of the Mughal empire, author of the Babur-nama memoirs"
+  },
+  "summary": {
+   "ru": "Правитель Кабула, разбивший Ибрахима Лоди при Панипате (1526). В записках оставил наблюдения о Бенгалии: о «чтимой должности» вместо наследственной власти, о государе, обязанном собрать собственную казну, о бенгальских пушкарях. В 1529 г. на Гогре разбил афганцев и бенгальцев и заключил мир с Нусрат-шахом.",
+   "en": "Ruler of Kabul who defeated Ibrahim Lodi at Panipat (1526). His memoirs record observations on Bengal: the honour paid to the office rather than to hereditary right, the king bound to gather his own treasure, the Bengali gunners. In 1529 on the Gogra he defeated the Afghans and Bengalis and made peace with Nusrat Shah."
+  },
+  "sources": [
+   "Babur-nama, tr. Beveridge, II (1922), p. 472–475, 482–483, 667–676"
+  ],
+  "events": [
+   "hv-1526-panipat",
+   "hv-1529-ghaghra",
+   "hv-1530-babur-death"
+  ]
+ },
+ {
+  "id": "hp-humayun",
+  "ru": "Насир-ад-дин Хумаюн",
+  "en": "Nasir-ud-din Humayun",
+  "life": "1508–1556; падишах 1530–1540 и 1555–1556",
+  "role": {
+   "ru": "второй Великий Могол",
+   "en": "second Mughal emperor"
+  },
+  "summary": {
+   "ru": "Сын Бабура. В 1538 г. занял опустошённую Гауду, переименовал её в Джаннатабад («город рая») и три месяца провёл там в праздности, пока Шер-хан отрезал ему путь. Разбит при Чаусе (1539) и Каннаудже (1540), бежал в Персию; вернул Дели в 1555 г. и вскоре умер.",
+   "en": "Babur's son. In 1538 he occupied ravaged Gauda, renamed it Jannatabad ('city of paradise') and spent three idle months there while Sher Khan cut off his road. Defeated at Chausa (1539) and Kannauj (1540), he fled to Persia; he regained Delhi in 1555 and died soon after."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 121–125",
+   "Campos, History of the Portuguese in Bengal (1919), p. 40–41"
+  ],
+  "events": [
+   "hv-1530-babur-death",
+   "hv-1538-gauda-falls",
+   "hv-1538-humayun-jannatabad",
+   "hv-1539-chausa",
+   "hv-1556-akbar-accession"
+  ]
+ },
+ {
+  "id": "hp-ibrahim-lodi",
+  "ru": "Ибрахим Лоди",
+  "en": "Ibrahim Lodi",
+  "life": "правил 1517–1526; погиб при Панипате",
+  "role": {
+   "ru": "последний султан Дели из династии Лоди",
+   "en": "last Lodi Sultan of Delhi"
+  },
+  "summary": {
+   "ru": "Сын Сикандара Лоди. Его суровость оттолкнула афганскую знать, часть которой призвала Бабура. Погиб в битве при Панипате 21 апреля 1526 г.; его дочь потом стала женой бенгальского султана Нусрат-шаха.",
+   "en": "Son of Sikandar Lodi. His harshness alienated the Afghan nobles, some of whom called in Babur. He fell at Panipat on 21 April 1526; his daughter later became the wife of Sultan Nusrat Shah of Bengal."
+  },
+  "sources": [
+   "Babur-nama, tr. Beveridge, II (1922), p. 472–475",
+   "Stewart, History of Bengal (1813), p. 115"
+  ],
+  "events": [
+   "hv-1526-panipat"
+  ]
+ },
+ {
+  "id": "hp-mahmud-lodi",
+  "ru": "Махмуд Лоди",
+  "en": "Mahmud Lodi",
+  "life": "ум. ок. 1542",
+  "role": {
+   "ru": "брат Ибрахима Лоди, вождь афганцев после Панипата",
+   "en": "brother of Ibrahim Lodi, leader of the Afghans after Panipat"
+  },
+  "summary": {
+   "ru": "Бежал в Бенгалию, был принят Нусрат-шахом. Возглавлял попытки афганцев вернуть Индостан: разбит Бабуром на Гогре (1529), после смерти Бабура занял Джаунпур, затем уступил первенство Шер-хану.",
+   "en": "He fled to Bengal and was received by Nusrat Shah. He led the Afghans' attempts to regain Hindustan: defeated by Babur on the Gogra (1529), he took Jaunpur after Babur's death and later yielded leadership to Sher Khan."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 115–117",
+   "Babur-nama, tr. Beveridge, II (1922), p. 667–676"
+  ],
+  "events": [
+   "hv-1526-panipat",
+   "hv-1529-ghaghra",
+   "hv-1530-babur-death"
+  ]
+ },
+ {
+  "id": "hp-sher-shah",
+  "ru": "Шер-шах Сур (Шер-хан)",
+  "en": "Sher Shah Sur (Sher Khan)",
+  "life": "ок. 1486–1545; падишах 1540–1545",
+  "role": {
+   "ru": "афганский правитель Бихара, завоеватель Бенгалии и Индостана",
+   "en": "Afghan ruler of Bihar, conqueror of Bengal and Hindustan"
+  },
+  "summary": {
+   "ru": "Сверстник Махапрабху, начинавший мелким джагирдаром в Бихаре. Разбил бенгальские войска у Сураджгарха (ок. 1534), взял Гауду (1538), изгнал Хумаюна после Чаусы (1539) и Каннауджа (1540) и стал падишахом. Устроил дороги с караван-сараями, почту и новую серебряную рупию. Погиб при осаде Калинджара в 1545 г. Не путать с @sher-khan — патханом, наместником в Уткале, обращённым Шьямананандой.",
+   "en": "A contemporary of Mahaprabhu who began as a minor jagirdar in Bihar. He defeated Bengal's armies near Surajgarh (c. 1534), took Gauda (1538), drove out Humayun after Chausa (1539) and Kannauj (1540) and became emperor. He built roads with caravanserais, a post and a new silver rupee. He was killed besieging Kalinjar in 1545. Not to be confused with @sher-khan, the Pathan governor in Utkala converted by Shyamananda."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 118–125, 144",
+   "Campos, History of the Portuguese in Bengal (1919), p. 36–41"
+  ],
+  "events": [
+   "hv-1530-babur-death",
+   "hv-1534-surajgarh",
+   "hv-1535-teliagarhi-portuguese",
+   "hv-1538-gauda-falls",
+   "hv-1538-humayun-jannatabad",
+   "hv-1539-chausa",
+   "hv-1545-sher-shah-death"
+  ]
+ },
+ {
+  "id": "hp-martim-afonso-de-melo",
+  "ru": "Мартин Афонсу де Мелу (Жузарте)",
+  "en": "Martim Afonso de Melo (Jusarte)",
+  "life": "в Бенгалии 1528–1529 и 1533–1536",
+  "role": {
+   "ru": "португальский капитан, пленник и затем советник бенгальского султана",
+   "en": "Portuguese captain, prisoner and later adviser to the Sultan of Bengal"
+  },
+  "summary": {
+   "ru": "Дважды попадал в плен в Бенгалии: в 1528 г. у наместника Чакарии (выкуплен в 1529 г.) и в 1533–34 г., когда его посольство было вероломно схвачено в Читтагонге по приказу Махмуд-шаха. Позже стал советником того же султана против Шер-хана и добился для португальцев таможен в Читтагонге и Саптаграме.",
+   "en": "Twice a captive in Bengal: in 1528 of the governor of Chakaria (ransomed in 1529) and in 1533–34, when his embassy was treacherously seized at Chittagong on Mahmud Shah's orders. Later he became that same sultan's adviser against Sher Khan and won for the Portuguese the custom-houses of Chittagong and Saptagram."
+  },
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 30–40"
+  ],
+  "events": [
+   "hv-1528-melo-captivity",
+   "hv-1533-melo-embassy-seized",
+   "hv-1534-chittagong-burned",
+   "hv-1535-teliagarhi-portuguese",
+   "hv-1536-portuguese-customs-houses"
+  ]
+ },
+ {
+  "id": "hp-islam-shah-sur",
+  "ru": "Ислам-шах Сур (Салим-шах)",
+  "en": "Islam Shah Sur (Salim Shah)",
+  "life": "правил 1545–1553",
+  "role": {
+   "ru": "падишах из династии Суров, сын Шер-шаха",
+   "en": "Sur emperor, son of Sher Shah"
+  },
+  "summary": {
+   "ru": "Продолжатель дела отца: держал Бенгалию через наместников; при нём Саптаграм окончательно вошёл в державу Суров. После его смерти держава распалась, и Бенгалией стали править самостоятельные афганские султаны.",
+   "en": "He continued his father's work, holding Bengal through governors; under him Saptagram passed finally into the Sur state. After his death the empire broke up, and independent Afghan sultans came to rule Bengal."
+  },
+  "sources": [
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 222",
+   "Stewart, History of Bengal (1813), p. 145–148"
+  ],
+  "events": [
+   "hv-1542-satgaon-sur"
+  ]
+ },
+ {
+  "id": "hp-akbar",
+  "ru": "Джалал-ад-дин Акбар",
+  "en": "Jalal-ud-din Akbar",
+  "life": "1542–1605; падишах с 1556",
+  "role": {
+   "ru": "третий Великий Могол",
+   "en": "third Mughal emperor"
+  },
+  "summary": {
+   "ru": "Сын Хумаюна. В 1565 г. заключил союз с Мукунда-девой Ориссы против Сулеймана Каррани; при нём Бенгалия (1576) и Орисса (1590–92) вошли в империю, а по договору Ман Сингха Пури стал коронной землёй, и культ Джаганнатхи вновь обрёл покой. При его дворе составлена «Айн-и Акбари» — главный свод сведений о Бенгалии и Ориссе XVI в.",
+   "en": "Son of Humayun. In 1565 he allied with Mukunda Deva of Orissa against Sulaiman Karrani; under him Bengal (1576) and Orissa (1590–92) joined the empire, Puri became crown land by Man Singh's treaty, and the worship of Jagannatha found peace again. At his court the Ain-i Akbari was compiled — the chief record of sixteenth-century Bengal and Orissa."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 149–150",
+   "Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 322–326"
+  ],
+  "events": [
+   "hv-1556-akbar-accession",
+   "hv-1559-mukunda-deva"
+  ]
+ },
+ {
+  "id": "hp-sulaiman-karrani",
+  "ru": "Сулейман Каррани",
+  "en": "Sulaiman Karrani",
+  "life": "правил Бенгалией 1563/65–1572",
+  "role": {
+   "ru": "афганский султан Бенгалии, завоеватель Ориссы",
+   "en": "Afghan Sultan of Bengal, conqueror of Orissa"
+  },
+  "summary": {
+   "ru": "Перенёс столицу из Гауды в Танду. Пока Акбар был занят на западе, в 1568 г. вторгся в Ориссу и покорил её; его полководцем был Калапахар. После восстания ориев снова послал войско и удержал страну.",
+   "en": "He moved the capital from Gauda to Tanda. While Akbar was busy in the west, in 1568 he invaded and subdued Orissa; his general was Kalapahar. After the Oriyas rose, he sent troops again and kept the country."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 149–150",
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 16–17 n."
+  ],
+  "events": [
+   "hv-1559-mukunda-deva",
+   "hv-1568-kalapahar-orissa-falls"
+  ]
+ },
+ {
+  "id": "hp-kalapahar",
+  "ru": "Калапахар",
+  "en": "Kalapahar",
+  "life": "ум. ок. 1583",
+  "role": {
+   "ru": "афганский военачальник Сулеймана Каррани",
+   "en": "Afghan general of Sulaiman Karrani"
+  },
+  "summary": {
+   "ru": "Разгромил войска Ориссы в 1568 г., вошёл в беззащитный Пури, разграбил храмовую казну и, по хроникам, предал огню Божество Джаганнатхи. В памяти Ориссы и Бенгалии — образ осквернителя святынь; позднее бенгальское предание делает его отступником-брахманом, но это легенда.",
+   "en": "He routed Orissa's armies in 1568, entered defenceless Puri, plundered the temple treasury and, by the chronicles, committed the Deity of Jagannatha to the fire. In the memory of Orissa and Bengal he is the desecrator of shrines; later Bengali tradition makes him an apostate brahmana, but that is legend."
+  },
+  "sources": [
+   "Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 322",
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 16–17 n."
+  ],
+  "events": [
+   "hv-1568-kalapahar-orissa-falls"
+  ]
+ },
+ {
+  "id": "hp-mukunda-deva-harichandana",
+  "ru": "Мукунда-дева Харичандана",
+  "en": "Mukunda Deva Harichandana",
+  "life": "правил ок. 1557/59–1568",
+  "role": {
+   "ru": "последний независимый царь Ориссы",
+   "en": "last independent king of Orissa"
+  },
+  "summary": {
+   "ru": "Военачальник из Телинганы, захвативший трон после смут династии Бхои. Строитель девятиярусного дворца в Катаке; союзник Акбара против Сулеймана Каррани. Погиб в смуте 1568 г., после чего Орисса пала. Вероятно, не тот Мукунда-дева, что в lila-db (@mukundadeva-gangamata) — царь Пури, ученик Гангаматы (XVII в.).",
+   "en": "A general from Telingana who seized the throne after the turmoil of the Bhoi dynasty. Builder of a nine-storeyed palace at Cuttack; Akbar's ally against Sulaiman Karrani. He died in the turmoil of 1568, after which Orissa fell. Probably not the Mukunda Deva of lila-db (@mukundadeva-gangamata), the king of Puri who was Gangamata's disciple (17th c.)."
+  },
+  "sources": [
+   "Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 322",
+   "J. N. Das Gupta, Bengal in the Sixteenth Century (1914), p. 103"
+  ],
+  "events": [
+   "hv-1559-mukunda-deva",
+   "hv-1568-kalapahar-orissa-falls"
+  ]
+ }
+]

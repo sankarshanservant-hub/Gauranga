@@ -187,6 +187,14 @@ def main():
         c = (it.get('game') or {}).get('codex')
         if c: codex.setdefault(c, []).append(it['id'])
     dump('codex_map.json', codex)
+    hist = os.path.join(BASE, 'history')
+    if os.path.isdir(hist):
+        ev = yaml.safe_load(open(os.path.join(hist, 'events.yaml'), encoding='utf-8')) or []
+        pe = yaml.safe_load(open(os.path.join(hist, 'persons.yaml'), encoding='utf-8')) or []
+        ev.sort(key=lambda e: (e.get('date') or {}).get('year') or 0)
+        dump('history_events.json', ev)
+        dump('history_persons.json', pe)
+        meta['history_events'], meta['history_persons'] = len(ev), len(pe)
     meta['quantities'] = sum(len(i['quantities']) for i in out_items)
     meta['codex_keys'] = len(codex)
     dump('meta.json', meta)

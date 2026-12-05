@@ -55,6 +55,8 @@
   }
  },
  "attribution": "Изображения и звуки CC BY / CC BY-SA — показывать автора и лицензию (media.json); курсы валют — ExchangeRate-API (open.er-api.com).",
+ "history_events": 82,
+ "history_persons": 40,
  "quantities": 65,
  "codex_keys": 16
 }

@@ -1,0 +1,3363 @@
+[
+ {
+  "id": "hv-1459-barbak-shah",
+  "date": {
+   "year": 1459,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Барбак-шах на престоле Гауды; абиссинцы при дворе",
+   "en": "Barbak Shah on the throne of Gauda; Abyssinians at court"
+  },
+  "text": {
+   "ru": "В Гауде воцаряется Рукн-ад-дин Барбак-шах из дома Илйас-шахов. Первым из государей Индостана он стал во множестве покупать рабов из Абиссинии и даже возводить их в высокие чины. Абиссинцы-хабши служат стражей дворца и полководцами; через тридцать лет именно они перевернут трон. Именем Барбака ещё при Акбаре называли целый округ — Барбакабад.",
+   "en": "Rukn-ud-din Barbak Shah of the Ilyas Shahi house ascends the throne of Gauda. He is remembered as the first ruler in Hindustan to buy Abyssinian slaves in large numbers and even raise them to high rank. The Habshis serve as palace guards and generals; thirty years later they will overturn the throne itself. Even under Akbar a whole district still bore his name — Barbakabad."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "hp-barbak-shah"
+  ],
+  "places": [
+   "#gauda"
+  ],
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 100–101",
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 43–44 n. (саркар Барбакабад)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-habshi-court"
+  ],
+  "period": "P01",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Годы Барбака по надписям и монетам — ок. 1459–1474; у Стюарта смерть в 879 г. х. (1474).",
+   "en": "Barbak's dates from inscriptions and coins are c. 1459–1474; Stewart gives his death in AH 879 (1474)."
+  }
+ },
+ {
+  "id": "hv-1467-purushottama-accession",
+  "date": {
+   "year": 1467,
+   "precision": "range",
+   "to": 1470
+  },
+  "title": {
+   "ru": "Смерть Капилендры; на трон Ориссы восходит Пурушоттама",
+   "en": "Death of Kapilendra; Purushottama ascends the throne of Orissa"
+  },
+  "text": {
+   "ru": "Умирает Капилендра (Капилешвара), основатель солнечной династии гаджапати, при котором держава Ориссы тянулась от Хугли в Бенгалии до Тричинополи на юге. Престол он передаёт не старшим сыновьям, а Пурушоттаме — по преданию, по указанию самого Джаганнатхи. Обделённые братья ищут помощи у бахманийского султана, и южные земли на время уходят из рук Ориссы. Первый указ Пурушоттамы — дар Джаганнатхе деревни, риса и двух тысяч каханов каури — высечен на вратах Джая-Виджая.",
+   "en": "Kapilendra (Kapileshvara) dies, founder of the solar Gajapati dynasty under whom Orissa's empire stretched from the Hugli in Bengal to Trichinopoly in the south. He leaves the throne not to his elder sons but to Purushottama — by tradition, at Jagannatha's own bidding. The disappointed brothers seek help from the Bahmani sultan, and for a time the southern lands slip from Orissa's hands. Purushottama's first edict — a gift to Jagannatha of a village, paddy and two thousand kahans of cowries — is cut on the Jaya-Vijaya gate."
+  },
+  "kind": "political",
+  "region": "orissa",
+  "persons": [
+   "@kapilendra",
+   "@purushottama-deva",
+   "@jagannatha-deity"
+  ],
+  "places": [
+   "#puri",
+   "#cuttack"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 290–306, 318–319"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-jaya-vijaya-gate"
+  ],
+  "period": "P01",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Местная традиция ставит смерть Капилендры в 1467 г.; персидские хроники — в 875 г. х. (1470). Второй анка Пурушоттамы приходится на апрель 1470 г.",
+   "en": "Local tradition dates Kapilendra's death to 1467; Persian chronicles to AH 875 (1470). Purushottama's second anka falls in April 1470."
+  }
+ },
+ {
+  "id": "hv-1474-yusuf-shah",
+  "date": {
+   "year": 1474,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Юсуф-шах — султан-законовед",
+   "en": "Yusuf Shah, the scholar-sultan"
+  },
+  "text": {
+   "ru": "После Барбака правит его сын Шамс-ад-дин Юсуф-шах. Хроники помнят его учёным правоведом: он требовал от кази и муфтиев еженедельных отчётов, сам разбирал запутанные тяжбы и запрещал вино при дворе. В эти годы в Кулинаграме Малладхар Басу, получивший от султана титул Гунараджа-хан, слагает бенгальскую «Шри Кришна-виджаю» — книгу, которую потом будет хвалить Махапрабху.",
+   "en": "After Barbak his son Shams-ud-din Yusuf Shah reigns. The chronicles remember him as a learned jurist: he demanded weekly reports from the qazis and muftis, decided tangled cases himself and banned wine at court. In these years at Kulinagrama Maladhar Basu, titled Gunaraja Khan by the sultan, composes the Bengali Sri Krishna-vijaya — a book Mahaprabhu would later praise."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "hp-yusuf-shah",
+   "@gunaraja-khan"
+  ],
+  "places": [
+   "#gauda",
+   "#kulinagrama"
+  ],
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 101–102",
+   "Sarkar (ed.), History of Bengal II (1948), p. 152 (покровительство литературе; через scholarship-facts № 97)"
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 15.98–100 (Господь хвалит Гунараджу Хана)"
+  ],
+  "lila_events": [],
+  "items": [],
+  "period": "P01",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Правление — ок. 1474–1481; Стюарт даёт ему 7,5 лет и смерть в 887 г. х. (1482). «Шри Кришна-виджая» начата, по колофону, в 1473 г. (Шака 1395).",
+   "en": "Reign c. 1474–1481; Stewart gives 7½ years and death in AH 887 (1482). The Sri Krishna-vijaya was begun, by its colophon, in 1473 (Shaka 1395)."
+  }
+ },
+ {
+  "id": "hv-1480-srihatta-plague",
+  "date": {
+   "year": 1480,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Мор в Шрихатте: переселенцы идут в Навадвипу",
+   "en": "Pestilence in Srihatta: settlers move to Navadvipa"
+  },
+  "text": {
+   "ru": "Джаянанда сохранил память о великом море в Шрихатте (Силхете): жители бросали дома и разбегались кто куда. Многие брахманские семьи с востока осели на берегах Ганги — у Навадвипы, где учились и жили их земляки. Так в Навадвипе оказались выходцы из Шрихатты — среди них предки самого Господа и многие Его будущие спутники. Шрихаттские говор и обычаи потом не раз дают повод для шуток Нимая.",
+   "en": "Jayananda preserves the memory of a great pestilence in Srihatta (Sylhet): people abandoned their homes and fled wherever they could. Many brahmana families from the east settled on the Ganga near Navadvipa, where their countrymen already studied and lived. So Navadvipa came to hold settlers from Srihatta — among them the Lord's own forefathers and many of His future companions. Their Srihatta speech and ways would later give Nimai many a chance to tease."
+  },
+  "kind": "natural",
+  "region": "bengal",
+  "persons": [
+   "@jagannatha-mishra"
+  ],
+  "places": [
+   "#shrihatta",
+   "#navadvipa"
+  ],
+  "sources": [
+   "N. Vasu, статья 1897 г. о «Чайтанья-мангале» Джаянанды (наш перевод: jayananda/ru/02-vasu-1897.md)"
+  ],
+  "hagiography": [
+   "Джаянанда, «Чайтанья-мангала» (по пересказу Н. Васу 1897 г.)",
+   "ЧБ Ади 12 (насмешки Нимая над говором бангалов)"
+  ],
+  "lila_events": [],
+  "items": [],
+  "period": "P01",
+  "evidence": "hagiography",
+  "disputed": {
+   "ru": "Дата мора не указана; Васу относит его ко времени перед рождением Чайтаньи. Переселение Упендры Мишры и Джаганнатхи в Навадвипу жития объясняют учёбой, а не мором.",
+   "en": "The date is not given; Vasu places it before Chaitanya's birth. The hagiographies explain the move of Jagannatha Mishra's family by study, not by the plague."
+  }
+ },
+ {
+  "id": "hv-1480-purushottama-kanchi",
+  "date": {
+   "year": 1480,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Поход Пурушоттамы на Канчи; Сакши-гопала и самоцветный трон в Ориссе",
+   "en": "Purushottama's march on Kanchi; Sakshi-gopala and the jewelled throne come to Orissa"
+  },
+  "text": {
+   "ru": "Царь Канчи отказал Пурушоттаме в руке дочери, назвав его «подметальщиком» — ведь гаджапати метёт путь перед колесницей Джаганнатхи. Орийский царь пошёл войной, и, по преданию, Джаганнатха и Баларама сами ехали впереди войска на конях, тёмном и белом. Пурушоттама победил, привёз царевну Падмавати, а заодно — Божество Сакши-гопалы и самоцветный трон, поднесённый Джаганнатхе. Кришнадас Кавирадж передаёт рассказ о Сакши-гопале, а историк Банерджи считал, что резной каменный постамент под Божествами Пури и поныне хранит узор, похожий на работу мастеров Виджаянагары.",
+   "en": "The king of Kanchi refused Purushottama his daughter's hand, calling him a 'sweeper' — for the Gajapati sweeps the road before Jagannatha's chariot. The Oriya king went to war, and tradition says Jagannatha and Balarama themselves rode before the army on a dark and a white horse. Purushottama won and brought back the princess Padmavati — and with her the Deity Sakshi-gopala and a jewelled throne offered to Jagannatha. Krishnadasa Kaviraja tells the story of Sakshi-gopala, and the historian Banerji held that the carved stone platform beneath the Deities of Puri still bears ornament like that of Vijayanagara's craftsmen."
+  },
+  "kind": "war",
+  "region": [
+   "orissa",
+   "south-india"
+  ],
+  "persons": [
+   "@purushottama-deva",
+   "@saluva-narasimha",
+   "@sakshi-gopala",
+   "@jagannatha-deity"
+  ],
+  "places": [
+   "#kanchi",
+   "#cuttack",
+   "#puri"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 316–317",
+   "Banerji, History of Orissa I (1930), p. 308–315 (войны с Салувой Нарасимхой и бахманидами 1470–1489)"
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 5.120–124"
+  ],
+  "lila_events": [
+   "ev-sakshi-gopala",
+   "ev-purushottama-chhera-panhara-kanchi"
+  ],
+  "items": [
+   "mc-king-sweeper"
+  ],
+  "period": "P01",
+  "evidence": "hagiography",
+  "disputed": {
+   "ru": "Поэма «Канчи-Кавери» — поздний романтический рассказ; виджаянагарские панегирики («Салувабхьюдая») говорят о победах Салувы Нарасимхи над орийцами. Достоверно по надписям лишь то, что к концу правления Пурушоттама вернул земли до Гунтура (надпись 1489 г.).",
+   "en": "The Kanchi-Kaveri poem is a late romance; Vijayanagara panegyrics (Saluvabhyudaya) claim Saluva Narasimha's victories over the Oriyas. Inscriptions only confirm that by the end of his reign Purushottama regained lands as far as Guntur (inscription of 1489)."
+  }
+ },
+ {
+  "id": "hv-1481-fath-shah",
+  "date": {
+   "year": 1481,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Фатх-шах: тревога в Навадвипе перед явлением",
+   "en": "Fath Shah: alarm in Navadvipa before the Advent"
+  },
+  "text": {
+   "ru": "Дядя юного Сикандара, Джалал-ад-дин Фатх-шах, через два месяца смещает племянника и правит около семи лет. Он пытается обуздать зазнавшихся евнухов и абиссинцев, урезая их власть. По рассказу Джаянанды, при нём яваны из соседней деревни Пиралья донесли владыке Гауды, что из Навадвипы выйдет брахман-царь; на брахманов обрушились гонения, и Сарвабхаума с роднёй ушёл в Ориссу, пока сон не устрашил царя и он не велел снова заселить город. Вриндаван Дас тоже помнит страх: громкий киртан мог навлечь гнев мусульманского правителя.",
+   "en": "Jalal-ud-din Fath Shah, uncle of the boy-king Sikandar, sets his nephew aside after two months and rules for about seven years. He tries to curb the overbearing eunuchs and Abyssinians by cutting down their power. In Jayananda's account, under him the yavanas of nearby Piralya told the lord of Gauda that a brahmana-king would rise from Navadvipa; the brahmanas were persecuted and Sarvabhauma left with his family for Orissa, until a dream frightened the king and he ordered the town resettled. Vrindavana Dasa too remembers the fear: loud kirtan might bring down the Muslim ruler's anger."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "hp-fath-shah",
+   "@gauda-sultan",
+   "@sarvabhauma"
+  ],
+  "places": [
+   "#gauda",
+   "#navadvipa"
+  ],
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 102–103",
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 236–238 (через socform-facts)"
+  ],
+  "hagiography": [
+   "Джаянанда, «Чайтанья-мангала», Надия-кханда, разд. 4, 17–51 (фрагм. 4)",
+   "ЧБ Ади 2.113–115"
+  ],
+  "lila_events": [
+   "ev-gauda-king-persecutes-navadvipa"
+  ],
+  "items": [],
+  "period": "P01",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Джаянанда не называет имени султана; отождествление с Фатх-шахом — догадка историков (Бхадури). Годы Фатх-шаха — 1481–1487 (по Стюарту — 7,5 лет, гибель в 892 г. х.).",
+   "en": "Jayananda does not name the sultan; identifying him with Fath Shah is the historians' surmise (Bhaduri). Fath Shah reigned 1481–1487 (Stewart: 7½ years, killed AH 892)."
+  }
+ },
+ {
+  "id": "hv-1486-drought-advent",
+  "date": {
+   "year": 1486,
+   "month": 2,
+   "precision": "exact"
+  },
+  "title": {
+   "ru": "Засуха и дождь в год явления Господа",
+   "en": "Drought and rain in the year of the Lord's Advent"
+  },
+  "text": {
+   "ru": "В фалгуна-пурниму 1486 г. (Шака 1407), в ночь лунного затмения, в Навадвипе в доме Джаганнатхи Мишры является Шри Гауранга. В округе тогда стояла засуха и люди голодали; соседи вспоминали, что с рождением мальчика пошли долгожданные дожди. Оттого, говорили они, Его и нарекли Вишвамбхарой — «питающим мир». Для Бенгалии, жившей от муссона до муссона, запоздавший дождь означал голод, а вовремя пришедший — жизнь.",
+   "en": "On the Phalguna full moon of 1486 (Shaka 1407), on a night of lunar eclipse, Sri Gauranga appears in Navadvipa in the house of Jagannatha Mishra. The countryside was then in drought and people were hungry; neighbours recalled that with the boy's birth the long-awaited rains came. That, they said, is why He was named Vishvambhara — 'the sustainer of the world'. For Bengal, living from monsoon to monsoon, late rain meant famine and timely rain meant life."
+  },
+  "kind": "natural",
+  "region": "bengal",
+  "persons": [
+   "@mahaprabhu",
+   "@jagannatha-mishra",
+   "@shachi"
+  ],
+  "places": [
+   "#navadvipa",
+   "#house-jagannatha-mishra"
+  ],
+  "sources": [
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 153 (засухи и голод в бенгальских текстах султанского времени; через socform-facts)"
+  ],
+  "hagiography": [
+   "ЧБ Ади 4.47",
+   "ЧЧ Ади 3.33",
+   "ЧЧ Ади 13.89–98"
+  ],
+  "lila_events": [
+   "ev-gaura-appearance"
+  ],
+  "items": [
+   "mc-rain-at-birth"
+  ],
+  "period": "P01",
+  "evidence": "hagiography"
+ },
+ {
+  "id": "hv-1487-shahzada-coup",
+  "date": {
+   "year": 1487,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Евнух Барбак убивает Фатх-шаха и садится на трон",
+   "en": "The eunuch Barbak kills Fath Shah and seizes the throne"
+  },
+  "text": {
+   "ru": "Обиженные Фатх-шахом евнухи подкупили пайков — пеших стражников с мечами и копьями, пять тысяч которых каждый день несли караул у дворца. Ночью султана убили в женских покоях. Утром стража, по обычаю ожидавшая выхода государя, увидела на троне в царских одеждах старшего евнуха Барбака — и признала его султаном Шахзадой. Визирь и абиссинский главнокомандующий были в это время в походе против непокорных раджей.",
+   "en": "Eunuchs offended by Fath Shah bribed the paiks — the foot-guards with swords and spears, five thousand of whom mounted guard at the palace every day. At night the sultan was murdered in the women's quarters. In the morning the guard, waiting by custom for the ruler to appear, found the chief eunuch Barbak on the throne in royal robes — and hailed him as Sultan Shahzada. The vizier and the Abyssinian commander-in-chief were away campaigning against rebellious rajas."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "hp-fath-shah",
+   "hp-sultan-shahzada"
+  ],
+  "places": [
+   "#gauda"
+  ],
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 102–103",
+   "Pires, Suma Oriental I (1944), p. 88 (через pires-facts № 5)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-habshi-court",
+   "mc-hl-who-kills-the-king"
+  ],
+  "period": "P03",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Стюарт ставит переворот в 896 г. х. (1490/91); по монетам и надписям Фатх-шах погиб в 1487 г.",
+   "en": "Stewart dates the coup AH 896 (1490/91); coins and inscriptions put Fath Shah's death in 1487."
+  }
+ },
+ {
+  "id": "hv-1487-saifuddin-firuz",
+  "date": {
+   "year": 1487,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Малик Андиль становится Сайф-ад-дином Фируз-шахом",
+   "en": "Malik Andil becomes Saif-ud-din Firuz Shah"
+  },
+  "text": {
+   "ru": "Через восемь месяцев абиссинец Малик Андиль, присягнувший Шахзаде, ночью проник во дворец и после долгой схватки в темноте убил узурпатора. Вдова Фатх-шаха, отказавшись сажать на трон двухлетнего сына, объявила, что её голос — за того, кто отомстил за мужа; знать единодушно избрала Андиля. Он правил как Сайф-ад-дин Фируз-шах — щедро и твёрдо: когда министры выложили перед ним гору серебра, чтобы показать, как велик его дар нищим, он велел дать вдвое. Так начались шесть лет абиссинских султанов — первые годы жизни Нимая.",
+   "en": "Eight months later the Abyssinian Malik Andil, who had sworn loyalty to Shahzada, entered the palace by night and after a long struggle in the dark killed the usurper. Fath Shah's widow, declining to enthrone her two-year-old son, declared her voice for whoever had avenged her husband; the nobles chose Andil unanimously. He ruled as Saif-ud-din Firuz Shah, generous and firm: when his ministers heaped up the silver to show him how large his gift to the poor was, he ordered it doubled. So began six years of Abyssinian sultans — the first years of Nimai's life."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "hp-saifuddin-firuz",
+   "hp-sultan-shahzada"
+  ],
+  "places": [
+   "#gauda"
+  ],
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 103–107"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-habshi-court",
+   "mc-hl-who-kills-the-king"
+  ],
+  "period": "P03",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Стюарт: 896 г. х. (1491); современные — 1487–1489/90 (монеты Фируз-шаха с 892 г. х.). Banerji (т. I, с. 320) называет его современником Пурушоттамы — «1486–89».",
+   "en": "Stewart: AH 896 (1491); modern dating 1487–1489/90 (Firuz Shah's coins from AH 892). Banerji (vol. I, p. 320) lists him as Purushottama's contemporary, '1486–89'."
+  }
+ },
+ {
+  "id": "hv-1489-firuz-minar",
+  "date": {
+   "year": 1489,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Фируз-минар над Гаудой",
+   "en": "The Firuz Minar rises over Gauda"
+  },
+  "text": {
+   "ru": "Сайф-ад-дин Фируз-шах возводит в Гауде пятиярусную башню — Фируз-минар, около 26 м высотой, с винтовой лестницей в 73 ступени. По местному преданию, султан казнил главного каменщика за похвальбу, что тот построил бы и выше, и башню достраивали мастера из соседнего Морагаона. При нём же поставлены мечеть и большой водоём. Башня была видна издалека путникам, плывшим по Ганге к столице, — её видели и Рупа с Санатаной, и все, кто ходил в Рамакели.",
+   "en": "Saif-ud-din Firuz Shah raises in Gauda a five-storeyed tower, the Firuz Minar, about 26 m high with a spiral stair of 73 steps. Local tradition says the sultan executed his master mason for boasting he could build it higher, and masons from nearby Moragaon finished it. He also built a mosque and a great tank. The tower could be seen from afar by travellers sailing up the Ganga to the capital — Rupa and Sanatana saw it, and so did all who went to Ramakeli."
+  },
+  "kind": "building",
+  "region": "bengal",
+  "persons": [
+   "hp-saifuddin-firuz"
+  ],
+  "places": [
+   "#gauda",
+   "#ramakeli"
+  ],
+  "sources": [
+   "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 53",
+   "Stewart, History of Bengal (1813), p. 107",
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 172"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-gauda-citadel",
+   "mc-masons-terracotta"
+  ],
+  "period": "P03",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Строителем некоторые считают Хусейн-шаха; надписи нет, приписывание Фируз-шаху — по преданию и Абид Али.",
+   "en": "Some credit Husain Shah; there is no inscription, and the attribution to Firuz Shah rests on tradition and Abid Ali."
+  }
+ },
+ {
+  "id": "hv-1489-sikandar-lodi",
+  "date": {
+   "year": 1489,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Сикандар Лоди — султан Дели",
+   "en": "Sikandar Lodi becomes Sultan of Delhi"
+  },
+  "text": {
+   "ru": "В Дели после Бахлула Лоди воцаряется его сын Сикандар, афганец. Он долго воюет с джаунпурскими Шарки за «восточные земли» — Джаунпур, Бихар, Тирхут. Его войска выходят к самому порогу Бенгалии, и Гауде приходится считаться с сильным соседом на западе. При нём Агра становится новой столицей.",
+   "en": "In Delhi Bahlul Lodi's son Sikandar, an Afghan, comes to the throne. He wages long war on the Sharqis of Jaunpur for the 'eastern lands' — Jaunpur, Bihar, Tirhut. His armies reach the very threshold of Bengal, and Gauda has to reckon with a strong neighbour in the west. Under him Agra becomes a new capital."
+  },
+  "kind": "political",
+  "region": "north-india",
+  "persons": [
+   "hp-sikandar-lodi"
+  ],
+  "places": [
+   "#agra",
+   "#tirhut"
+  ],
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 113–114",
+   "Sarkar (ed.), History of Bengal II (1948), p. 145–146 (через scholarship-facts № 91)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P03",
+  "evidence": "scholarship"
+ },
+ {
+  "id": "hv-1490-mahmud-shah-ii",
+  "date": {
+   "year": 1490,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Махмуд-шах II: султан без власти",
+   "en": "Mahmud Shah II: a sultan without power"
+  },
+  "text": {
+   "ru": "После смерти Фируз-шаха знать возводит на трон юного Насир-ад-дина Махмуд-шаха II. Настоящая власть — у визиря Хабш-хана, тоже бывшего абиссинского раба. Другой абиссинец, Сиди Бадр по прозвищу «Дивана» («одержимый»), под предлогом освобождения государя убивает визиря, а вскоре и самого султана. Царствование Махмуда длилось около года.",
+   "en": "After Firuz Shah's death the nobles enthrone the young Nasir-ud-din Mahmud Shah II. Real power lies with the vizier Habsh Khan, also a former Abyssinian slave. Another Abyssinian, Sidi Badr nicknamed Diwana ('the possessed'), kills the vizier under the pretext of freeing the king — and soon kills the king as well. Mahmud's reign lasted about a year."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "hp-mahmud-shah-ii",
+   "hp-muzaffar-shah"
+  ],
+  "places": [
+   "#gauda"
+  ],
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 107–108",
+   "Babur-nama, tr. Beveridge, II (1922), p. 483"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-hl-who-kills-the-king"
+  ],
+  "period": "P03",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "По Стюарту — сын Фируз-шаха; по хронике Хаджи Мухаммада Кандахари — малолетний сын Фатх-шаха. Banerji даёт «1489».",
+   "en": "Stewart makes him Firuz Shah's son; the chronicle of Haji Muhammad Qandahari makes him Fath Shah's infant son. Banerji gives '1489'."
+  }
+ },
+ {
+  "id": "hv-1491-muzaffar-shah",
+  "date": {
+   "year": 1491,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Музаффар-шах — абиссинец-тиран",
+   "en": "Muzaffar Shah, the Abyssinian tyrant"
+  },
+  "text": {
+   "ru": "Сиди Бадр садится на трон под именем Шамс-ад-дина Музаффар-шаха. Он казнит многих тюркских вельмож, грабит подвластных индусских раджей и, по хроникам, сам обезглавливает пленных. Бабур тридцать лет спустя приводит его как пример бенгальского обычая: убивший государя становится государем, и знать, войско и крестьяне тотчас ему повинуются — «мы верны трону». Против тирана поднимаются вельможи во главе с визирем — сейидом Хусейном.",
+   "en": "Sidi Badr takes the throne as Shams-ud-din Muzaffar Shah. He executes many Turkish nobles, plunders the subject Hindu rajas and, the chronicles say, beheads prisoners with his own hand. Thirty years later Babur cites him as the example of a Bengali custom: whoever kills the king becomes king, and nobles, soldiers and peasants obey him at once — 'we are faithful to the throne'. The nobles rise against the tyrant, led by the vizier, Sayyid Husain."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "hp-muzaffar-shah",
+   "hp-husain-shah"
+  ],
+  "places": [
+   "#gauda"
+  ],
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 108–109",
+   "Babur-nama, tr. Beveridge, II (1922), p. 482–483"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-hl-who-kills-the-king",
+   "mc-habshi-court"
+  ],
+  "period": "P04",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Стюарт: воцарение в 900 г. х. (1494/95), правление 3 г. 5 мес.; современная датировка — ок. 1490/91–1493.",
+   "en": "Stewart: accession AH 900 (1494/95), reign 3 years 5 months; modern dating c. 1490/91–1493."
+  }
+ },
+ {
+  "id": "hv-1493-husain-shah-accession",
+  "date": {
+   "year": 1493,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Воцарение Ала-ад-дина Хусейн-шаха",
+   "en": "Accession of Ala-ud-din Husain Shah"
+  },
+  "text": {
+   "ru": "Музаффар-шах четыре месяца обороняет Гауду с пятью тысячами абиссинских всадников, а потом гибнет — по одной версии, в кровавой битве под стенами, по другой — от рук заговорщиков-пайков в своих покоях. Вельможи избирают султаном визиря, сейида Хусейна, араба знатного рода, который прежде, по преданию, служил в бедности, пока кази Чандпура не выдал за него дочь. Новый государь бьёт золотую монету с подчёркнутым сейидским титулом. Жития помнят его прошлое иначе: юношей Хусейн Хан служил у гаудского землевладельца Субуддхи Рая, и тот однажды ударил его плетью за оплошность на рытье пруда.",
+   "en": "Muzaffar Shah defends Gauda for four months with five thousand Abyssinian horse and then falls — in one version in a bloody battle below the walls, in another at the hands of conspiring paiks in his own chambers. The nobles elect the vizier Sayyid Husain, an Arab of noble descent who, tradition says, had served in poverty until the qazi of Chandpur gave him his daughter. The new ruler strikes a gold coin stressing his Sayyid title. The hagiographies remember his past differently: as a young man Husain Khan served the Gauda landholder Subuddhi Raya, who once whipped him for a fault in digging a tank."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "hp-husain-shah",
+   "@gauda-sultan",
+   "hp-muzaffar-shah",
+   "@subuddhi-raya"
+  ],
+  "places": [
+   "#gauda"
+  ],
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 143–144 (через scholarship-facts № 88–89)",
+   "Stewart, History of Bengal (1813), p. 108–111",
+   "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 33–34"
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 25.180–186"
+  ],
+  "lila_events": [
+   "ev-subuddhi-raya-holy-name"
+  ],
+  "items": [
+   "mc-sultan-gauda",
+   "mc-hl-who-kills-the-king"
+  ],
+  "period": "P04",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Монета 899 г. х. и надписи дают 1493 (или начало 1494) г.; Стюарт по хиджре 903–904 — 1498/99. Сейидское происхождение подчёркивают монеты; Бабур ошибочно назвал отца Насрата абиссинцем в одном месте и сейидом в другом.",
+   "en": "The AH 899 coin and inscriptions give 1493 (or early 1494); Stewart, counting AH 903–904, gives 1498/99. The coins stress Sayyid descent; Babur once calls Nasrat's father a Sayyid and elsewhere confuses him with the Abyssinians."
+  }
+ },
+ {
+  "id": "hv-1494-plunder-paiks-habshis",
+  "date": {
+   "year": 1494,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Хусейн-шах наводит порядок: казнь грабителей, роспуск пайков, изгнание абиссинцев",
+   "en": "Husain Shah restores order: looters executed, paiks disbanded, Abyssinians expelled"
+  },
+  "text": {
+   "ru": "Победители получили право грабить столицу — но когда грабёж не прекратился по приказу, султан, по преданию, казнил двенадцать тысяч ослушников и забрал добычу. Говорили, что у богачей Гауды нашлось тогда 1300 золотых блюд: на праздниках почёт считали по числу золотой посуды на столе. Хусейн-шах распустил пайков, не раз убивавших государей, набрал новую личную стражу и выслал всех абиссинцев — они ушли в Гуджарат и Декан. На должности вернулись прежние знатные люди, и мусульмане, и индусы.",
+   "en": "The victors were granted the right to plunder the capital — but when the looting went on against orders the sultan, tradition says, executed twelve thousand of the disobedient and took the spoil. The rich of Gauda were said to have owned 1,300 golden dishes: at feasts a man's honour was reckoned by the gold plate on his table. Husain Shah disbanded the paiks who had so often murdered kings, raised a new personal guard and banished all the Abyssinians — they went off to Gujarat and the Deccan. The old nobility, Muslim and Hindu alike, returned to office."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "hp-husain-shah"
+  ],
+  "places": [
+   "#gauda"
+  ],
+  "sources": [
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 130–132 (через primary-facts № 120–121)",
+   "Stewart, History of Bengal (1813), p. 110–111",
+   "Sarkar (ed.), History of Bengal II (1948), p. 144"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-habshi-court",
+   "mc-sultan-gauda"
+  ],
+  "period": "P04",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Число 12 000 и 1300 блюд — из поздней хроники (Riyaz, 1788); у Стюарта примечание о том, что грабили главным образом индусов, — оценка самого Стюарта.",
+   "en": "The figures 12,000 and 1,300 dishes come from a late chronicle (Riyaz, 1788); Stewart's note that the victims were mainly Hindus is his own comment."
+  }
+ },
+ {
+  "id": "hv-1494-ekdala-residence",
+  "date": {
+   "year": 1494,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Ставка в Экдале: крепость на острове",
+   "en": "Residence at Ekdala: the island fortress"
+  },
+  "text": {
+   "ru": "Ради безопасности Хусейн-шах держит ставку в Экдале — земляной крепости на острове, окружённой с одной стороны реками Чирамати и Балия, с другой — джунглями, примерно в 37 км к северу от Пандуа. Гауда тем временем страдала от разливов: город стоял на низком речном наносе, к востоку тянулись болота, и от воды его защищали двойные дамбы. Каждый год султан пешком ходил из Экдалы в Пандуа на поклон к гробнице святого Кутб-аль-Алама и дал её обители поместья. Столица при этом оставалась в Гауде, и именно туда, в Рамакели, ездили его министры.",
+   "en": "For safety Husain Shah keeps his residence at Ekdala — an earthen fortress on an island, bounded by the Chiramati and Baliya rivers on one side and jungle on the other, some 37 km north of Pandua. Gauda meanwhile suffered from floods: the town stood on low river silt with marshes to the east, guarded from the water by double embankments. Every year the sultan walked on foot from Ekdala to Pandua to the tomb of the saint Qutb-al-Alam and endowed its hospice with estates. The capital still remained Gauda, and it was there, to Ramakeli, that his ministers went home."
+  },
+  "kind": "building",
+  "region": "bengal",
+  "persons": [
+   "hp-husain-shah"
+  ],
+  "places": [
+   "#gauda",
+   "#ramakeli"
+  ],
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 111–113",
+   "Sarkar (ed.), History of Bengal II (1948), p. 144 n. (через scholarship-facts № 90)",
+   "Banglapedia, ст. «Ekdala» (через scholarship-facts № 179)",
+   "Bhaduri (2001), p. 214–216"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-gauda-citadel"
+  ],
+  "period": "P04",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Где именно была Экдала (Динаджпур? Дакка?) — спорно; перенос ставки — по Стюарту и надписям, датированным «из Экдалы».",
+   "en": "Where exactly Ekdala lay (Dinajpur? Dhaka?) is disputed; the move rests on Stewart and on documents dated 'from Ekdala'."
+  }
+ },
+ {
+  "id": "hv-1494-vijay-gupta-manasa",
+  "date": {
+   "year": 1494,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Виджай Гупта слагает «Манаса-мангал»",
+   "en": "Vijay Gupta composes the Manasa-mangal"
+  },
+  "text": {
+   "ru": "В Барисале поэт Виджай Гупта заканчивает «Падма-пурану» — бенгальскую поэму о богине змей Манасе и купце Чанде. Во вступлении он славит «султана Хусейна-раджу» как непобедимого, щедрого, как дерево желаний, и прекрасного, как Камадева. В поэме — живая Бенгалия тех лет: торговые лодки, базары, деревенские сборщики податей, которых крестьяне боятся пуще змей. Это одно из немногих датированных бенгальских сочинений времени детства Нимая.",
+   "en": "In Barisal the poet Vijay Gupta completes his Padma-purana — a Bengali poem about the serpent goddess Manasa and the merchant Chand. In the prologue he praises 'Sultan Husain-raja' as invincible, generous as the wish-fulfilling tree and handsome as Kamadeva. The poem is full of the living Bengal of those years: trading boats, bazaars, village tax collectors the peasants fear more than snakes. It is one of the few dated Bengali works from the years of Nimai's childhood."
+  },
+  "kind": "cultural",
+  "region": "bengal",
+  "persons": [
+   "hp-vijay-gupta",
+   "hp-husain-shah"
+  ],
+  "places": [],
+  "sources": [
+   "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 3 (через scholarship-facts № 116)",
+   "Sarkar (ed.), History of Bengal II (1948), p. 152",
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 136–137 (халдар Дула у Виджая Гупты; через socform-facts)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P04",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Хронограмма поэмы читается как Шака 1406 (1484) или 1416 (1494); большинство принимает 1494 г.",
+   "en": "The poem's chronogram reads as Shaka 1406 (1484) or 1416 (1494); most accept 1494."
+  }
+ },
+ {
+  "id": "hv-1495-sharqi-refuge-barh-treaty",
+  "date": {
+   "year": 1495,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Беглый султан Джаунпура в Бенгалии; договор у Барха",
+   "en": "The fugitive Sultan of Jaunpur in Bengal; the treaty at Barh"
+  },
+  "text": {
+   "ru": "Разбитый Сикандаром Лоди джаунпурский султан Хусейн Шарки бежит в Бенгалию; Хусейн-шах принимает его с почётом, даёт содержание, и тот доживает век в Кахалгаоне, где позже стоит его гробница. Сикандар подступает к границе, но навстречу ему выходит царевич Даниял с предложением мира. У Барха послы договариваются: Дели оставляет за собой Бихар, Тирхут и Саран, Бенгалия — свои земли, и никто не помогает врагам другого. После этого Хусейн-шах берёт часть Северного Бихара — его надпись найдена в Саране.",
+   "en": "Defeated by Sikandar Lodi, Sultan Husain Sharqi of Jaunpur flees to Bengal; Husain Shah receives him with honour and a pension, and he lives out his days at Kahalgaon, where his tomb later stood. Sikandar approaches the border, but Prince Daniyal comes to meet him with an offer of peace. At Barh the envoys agree: Delhi keeps Bihar, Tirhut and Saran, Bengal keeps its own lands, and neither will aid the other's enemies. Afterwards Husain Shah takes part of North Bihar — his inscription was found in Saran."
+  },
+  "kind": "political",
+  "region": [
+   "bengal",
+   "north-india"
+  ],
+  "persons": [
+   "hp-husain-shah",
+   "hp-husain-sharqi",
+   "hp-sikandar-lodi",
+   "hp-prince-daniyal"
+  ],
+  "places": [
+   "#tirhut"
+  ],
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 145–146 (через scholarship-facts № 91)",
+   "Stewart, History of Bengal (1813), p. 113–114"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P04",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Стюарт датирует поход Сикандара на Бихар и договор 905 г. х. (1499); Саркар (Хабибулла) — 1494–95.",
+   "en": "Stewart dates Sikandar's Bihar campaign and the treaty AH 905 (1499); Sarkar (Habibullah) gives 1494–95."
+  }
+ },
+ {
+  "id": "hv-1495-bipradas-manasa-vijaya",
+  "date": {
+   "year": 1495,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Бипрадас Пиплай: «Манаса-виджая» и путь купца по Ганге",
+   "en": "Bipradas Piplai: the Manasa-vijaya and a merchant's voyage down the Ganga"
+  },
+  "text": {
+   "ru": "Годом позже Бипрадас Пиплай из округа 24 Парганы слагает свою «Манаса-виджаю» и тоже поминает правящего Хусейн-шаха. Его купец Чанд плывёт вниз по Ганге мимо Навадвипы, Тривени и Саптаграма — открытого порта, где торгуют купцы со всего света, — к Калигхату и морю. Эти строки — редкий перечень прибрежных селений Бхагиратхи в год, когда Нимаю было девять лет.",
+   "en": "A year later Bipradas Piplai of the 24 Parganas composes his Manasa-vijaya and likewise names the reigning Husain Shah. His merchant Chand sails down the Ganga past Navadvipa, Triveni and Saptagram — an open port where merchants of every land trade — to Kalighat and the sea. These lines are a rare list of the riverside places of the Bhagirathi in the year Nimai was nine."
+  },
+  "kind": "cultural",
+  "region": "bengal",
+  "persons": [
+   "hp-bipradas-piplai",
+   "hp-husain-shah"
+  ],
+  "places": [
+   "#navadvipa",
+   "#saptagrama"
+  ],
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 152",
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 221 (Тривени и Саптаграм у Бипрадаса; через socform-facts)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-ports-chittagong-satgaon"
+  ],
+  "period": "P04",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Дата по хронограмме — Шака 1417 (1495); подлинность некоторых мест текста (напр. упоминаний Калькутты) оспаривается как поздние вставки.",
+   "en": "The date by chronogram is Shaka 1417 (1495); some passages (e.g. mentions of Calcutta) are disputed as later interpolations."
+  }
+ },
+ {
+  "id": "hv-1497-prataparudra-accession",
+  "date": {
+   "year": 1497,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Воцарение Пратапарудры",
+   "en": "Accession of Prataparudra"
+  },
+  "text": {
+   "ru": "После Пурушоттамы трон Ориссы мирно переходит к его сыну Пратапарудре. Держава юного гаджапати тянется от Хугли и Мединипура до Гунтура, захватывая часть Телинганы. Пратапарудра считает себя слугой Джаганнатхи: царские указы высекаются на храмовых вратах, а в беде царь приносит свою просьбу к стопам Господа. Через тринадцать лет этот царь будет мечтать хотя бы увидеть Шри Чайтанью — и подметать перед колесницей, как велит обычай гаджапати.",
+   "en": "After Purushottama the throne of Orissa passes peacefully to his son Prataparudra. The young Gajapati's realm runs from the Hugli and Medinipur to Guntur, taking in part of Telingana. Prataparudra regards himself as Jagannatha's servant: royal edicts are cut on the temple gates, and in trouble the king lays his petition at the Lord's feet. Thirteen years later this king will long merely to see Sri Chaitanya — and will sweep before the chariot, as Gajapati custom requires."
+  },
+  "kind": "political",
+  "region": "orissa",
+  "persons": [
+   "@prataparudra",
+   "@purushottama-deva",
+   "@jagannatha-deity"
+  ],
+  "places": [
+   "#cuttack",
+   "#puri"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 319, 322, 336",
+   "Stirling, An Account… of Orissa Proper, As. Res. XV (1825), p. 121–122 (через primary-facts № 138)"
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 13.15 (царь метёт путь колесницы)",
+   "ЧЧ Мадхья 11.5–9"
+  ],
+  "lila_events": [
+   "ev-prataparudra-mercy"
+  ],
+  "items": [
+   "mc-gajapati-court",
+   "mc-king-sweeper",
+   "mc-jaya-vijaya-gate"
+  ],
+  "period": "P05",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Последняя надпись Пурушоттамы — октябрь 1495 г.; воцарение Пратапарудры — 1496/97. Стерлинг по «Мадала-панджи» дал 1503–1524 (ошибка хроники).",
+   "en": "Purushottama's last inscription is of October 1495; Prataparudra's accession 1496/97. Stirling, following the Madala Panji, gave 1503–1524 (an error of the chronicle)."
+  }
+ },
+ {
+  "id": "hv-1498-vasco-da-gama",
+  "date": {
+   "year": 1498,
+   "month": 5,
+   "precision": "exact"
+  },
+  "title": {
+   "ru": "Васко да Гама в Каликуте",
+   "en": "Vasco da Gama at Calicut"
+  },
+  "text": {
+   "ru": "В мае 1498 г. три португальских корабля Васко да Гамы, обогнув Африку, бросают якорь у Каликута на Малабаре. Мавританский купец из Туниса, увидев их, по преданию, воскликнул по-кастильски: «Чёрт бы вас побрал, как вы сюда попали?» Морской путь из Европы в Индию открыт, и через двадцать лет португальские суда придут и в Бенгальский залив. Нимаю в это время двенадцать лет — он учится в Навадвипе.",
+   "en": "In May 1498 Vasco da Gama's three Portuguese ships, having rounded Africa, anchor off Calicut on the Malabar coast. A Moorish merchant from Tunis, seeing them, is said to have cried in Castilian: 'The devil take you, what brought you here?' The sea road from Europe to India is open, and within twenty years Portuguese ships will reach the Bay of Bengal too. Nimai is twelve at the time, studying in Navadvipa."
+  },
+  "kind": "foreign",
+  "region": [
+   "sea",
+   "south-india"
+  ],
+  "persons": [
+   "hp-vasco-da-gama"
+  ],
+  "places": [],
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 12–13"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P05",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Кампос пишет «август 1498» — это время пребывания; прибытие — 20 мая 1498 г. по португальским хроникам.",
+   "en": "Campos writes 'August 1498' for the stay; arrival was 20 May 1498 by the Portuguese chronicles."
+  }
+ },
+ {
+  "id": "hv-1498-kamata-conquest",
+  "date": {
+   "year": 1498,
+   "precision": "range",
+   "to": 1502
+  },
+  "title": {
+   "ru": "Хусейн-шах берёт Камату; неудача в Ассаме",
+   "en": "Husain Shah takes Kamata; failure in Assam"
+  },
+  "text": {
+   "ru": "Бенгальское войско идёт на северо-восток, на царство Камата раджи Ниламбара из рода кхенов. По преданию, город взяли хитростью, после долгой осады; земли до Хаджо на Брахмапутре отошли к Гауде, а наместником поставили царевича. Дальше, в Ассаме, ахомы отступили в горы и дождались ливней: дороги ушли под воду, подвоз прекратился, и бенгальцы вернулись, потеряв половину армии. Захваченные сокровища Камрупы тут же пошли на монетный двор — всплеск чеканки тангок отмечают по годам завоеваний.",
+   "en": "The Bengal army marches north-east against the kingdom of Kamata of Raja Nilambar of the Khen line. By tradition the town fell by stratagem after a long siege; the lands up to Hajo on the Brahmaputra passed to Gauda, and a prince was made governor. Further on, in Assam, the Ahoms withdrew to the hills and waited for the rains: roads went under water, supplies stopped, and the Bengalis came back having lost half their army. The captured treasure of Kamarupa went straight to the mint — bursts of tanka coinage follow the years of conquest."
+  },
+  "kind": "war",
+  "region": "other",
+  "persons": [
+   "hp-husain-shah",
+   "hp-nilambar-kamata"
+  ],
+  "places": [
+   "#goalpara"
+  ],
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 146–147 (через scholarship-facts № 92)",
+   "Stewart, History of Bengal (1813), p. 112",
+   "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 4 (через scholarship-facts № 118)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-mint-treasury",
+   "mc-silver-taka"
+  ],
+  "period": "P05",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Монеты с титулом «завоеватель Камру и Камата» — с 1498/99 г.; Эйтон упоминает добычу Камрупы под 1494 г.; рассказ о хитрости при взятии — поздний ассамский.",
+   "en": "Coins with the title 'conqueror of Kamru and Kamata' appear from 1498/99; Eaton mentions Kamarupa spoils under 1494; the story of the stratagem is a later Assamese tradition."
+  }
+ },
+ {
+  "id": "hv-1499-gita-govinda-decree",
+  "date": {
+   "year": 1499,
+   "month": 7,
+   "day": 17,
+   "precision": "exact"
+  },
+  "title": {
+   "ru": "Указ Пратапарудры: в храме петь только «Гита-говинду»",
+   "en": "Prataparudra's edict: only the Gita-govinda in the temple"
+  },
+  "text": {
+   "ru": "В четвёртый анка своего правления, в среду 17 июля 1499 г., Пратапарудра велит высечь на вратах Джая-Виджая указ: во время вечерних подношений Джаганнатхе и Балараме, до самого укладывания на покой, храмовые танцовщицы — и «старая» труппа, и телугу — должны разучивать и петь только «Гита-говинду» Джаядевы. К ним добавлены четыре певца-вайшнава. Смотритель, допустивший иную песню, идёт против воли самого Джаганнатхи. Так песни Джаядевы звучали в Пури каждый вечер, когда туда пришёл Махапрабху.",
+   "en": "In the fourth anka of his reign, Wednesday 17 July 1499, Prataparudra has an edict cut on the Jaya-Vijaya gate: during the evening offerings to Jagannatha and Balarama, until the Lord is laid to rest, the temple dancers — both the 'old' company and the Telugu one — are to learn and sing only Jayadeva's Gita-govinda. Four Vaishnava singers are added to them. A superintendent who allows any other song goes against Jagannatha's own will. So Jayadeva's songs sounded in Puri every evening when Mahaprabhu came there."
+  },
+  "kind": "religious",
+  "region": "orissa",
+  "persons": [
+   "@prataparudra",
+   "@jagannatha-deity"
+  ],
+  "places": [
+   "#puri"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 334 (через scholarship-facts № 138)"
+  ],
+  "hagiography": [
+   "ЧЧ Антья 13.78–87"
+  ],
+  "lila_events": [],
+  "items": [
+   "mc-gita-govinda-decree",
+   "mc-jaya-vijaya-gate"
+  ],
+  "period": "P05",
+  "evidence": "epoch-source"
+ },
+ {
+  "id": "hv-1500-hindu-officials-court",
+  "date": {
+   "year": 1500,
+   "precision": "range",
+   "to": 1514
+  },
+  "title": {
+   "ru": "Индусы при дворе Хусейн-шаха: Рупа, Санатана и другие",
+   "en": "Hindus at Husain Shah's court: Rupa, Sanatana and others"
+  },
+  "text": {
+   "ru": "Султан опирается на местных людей. Визирь — каястх Гопинатх Басу по прозвищу Пурандар-хан; начальник телохранителей — Кешава Чхатри; глава монетного двора — Ануп; личный лекарь — Мукунда Дас из Шрикханды. Братья-брахманы, будущие Рупа и Санатана, служат под персидскими титулами — Дабир-и-хас (личный секретарь) и Сакар-маллик — и живут в Рамакели у столицы, где ещё видны их пруды «Рупа-сагар» и «Санатана-сагар». Однажды лекарь Мукунда, беседуя с султаном на высоком помосте, увидел над царём опахало из павлиньих перьев и, вспомнив Кришну, упал без чувств; султан сам привёл его в себя и понял, что перед ним святая душа.",
+   "en": "The sultan leans on local men. The vizier is the Kayastha Gopinath Basu, called Purandar Khan; the captain of the bodyguard is Keshava Chhatri; the master of the mint is Anup; the personal physician is Mukunda Dasa of Shrikhanda. Two brahmana brothers, the future Rupa and Sanatana, serve under Persian titles — Dabir-i-khas (private secretary) and Sakar Mallik — and live at Ramakeli near the capital, where their ponds Rupa-sagar and Sanatana-sagar can still be seen. Once the physician Mukunda, talking with the sultan on a high dais, saw a peacock-feather fan held over the king, remembered Krishna and fell senseless; the sultan himself brought him round and understood that this was a saintly soul."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "hp-husain-shah",
+   "@gauda-sultan",
+   "@rupa-gosvami",
+   "@sanatana-gosvami",
+   "@keshava-vasu",
+   "@mukunda-dasa",
+   "hp-gopinath-basu"
+  ],
+  "places": [
+   "#gauda",
+   "#ramakeli"
+  ],
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 151–152 (через scholarship-facts № 96)",
+   "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 34",
+   "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 3–4 (через scholarship-facts № 115, 121)"
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 1.175–181",
+   "ЧЧ Мадхья 15.121–127",
+   "ЧЧ Мадхья 19.18–30"
+  ],
+  "lila_events": [
+   "ev-ramakeli-rupa-sanatana"
+  ],
+  "items": [
+   "mc-ramakeli",
+   "mc-sultan-gauda",
+   "mc-mint-treasury"
+  ],
+  "period": "P05",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Кто из братьев был Дабир-и-хасом, а кто Сакар-малликом, источники называют по-разному: ЧЧ — Рупа Дабир Кхас, Санатана Сакар Маллик; Абид Али — наоборот.",
+   "en": "Sources differ on which brother was Dabir-i-khas and which Sakar Mallik: the CC makes Rupa Dabir Khas and Sanatana Sakar Mallik; Abid Ali the reverse."
+  }
+ },
+ {
+  "id": "hv-1500-chhota-sona-masjid",
+  "date": {
+   "year": 1500,
+   "precision": "range",
+   "to": 1519
+  },
+  "title": {
+   "ru": "Малая Золотая мечеть (Чхота-Сона-масджид)",
+   "en": "The Small Golden Mosque (Chhota Sona Masjid)"
+  },
+  "text": {
+   "ru": "При Хусейн-шахе в Гауде возводят Малую Золотую мечеть — кирпичную, облицованную камнем, около 25 × 16 м снаружи, с тремя нефами и пятью арочными дверями по фасаду; её купола некогда сияли позолотой, отсюда и имя. Строят в местном вкусе: изогнутые карнизы повторяют кровли бенгальских хижин, а камень покрыт тонкой резьбой из лиан и розеток. Каменщиками чаще были индусы, ткачами — мусульмане, говорили тогда. Мимо таких построек ходили министры султана, жившие в Рамакели.",
+   "en": "Under Husain Shah the Small Golden Mosque is raised at Gauda — brick faced with stone, about 25 × 16 m outside, with three aisles and five arched doors on the front; its domes once shone with gilding, hence the name. It is built in the local manner: curved cornices echo the roofs of Bengali huts, and the stone is covered with fine carving of creepers and rosettes. Masons, people said then, were mostly Hindus, weavers mostly Muslims. The sultan's ministers who lived at Ramakeli passed such buildings every day."
+  },
+  "kind": "building",
+  "region": "bengal",
+  "persons": [
+   "hp-husain-shah"
+  ],
+  "places": [
+   "#gauda"
+  ],
+  "sources": [
+   "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 79–80",
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 171–172",
+   "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 3"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-gauda-citadel",
+   "mc-masons-terracotta"
+  ],
+  "period": "P05",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Надпись называет султана Хусейн-шаха и строителя Вали Мухаммада; год в надписи повреждён — обычно ставят 1493–1519.",
+   "en": "The inscription names Sultan Husain Shah and the builder Wali Muhammad; the year is damaged — usually given as 1493–1519."
+  }
+ },
+ {
+  "id": "hv-1500-haridasa-mulukpati",
+  "date": {
+   "year": 1500,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Харидаса бьют на двадцати двух базарах",
+   "en": "Haridasa beaten in twenty-two marketplaces"
+  },
+  "text": {
+   "ru": "Местной властью над деревнями Бенгалии были не султан, а кази и наместники-мулукпати. Когда Харидас, рождённый мусульманином, стал петь имена Кришны, кази донёс наместнику, и того привели к правителю в Пхулии. Харидас спокойно ответил, что Бог един, а люди зовут Его по-разному, — и отказался оставить Имя. Тогда его приказали гнать и бить на двадцати двух базарах, пока не умрёт; но Харидас лишь молился о милости к своим мучителям, и правитель в конце концов отпустил его, признав святым.",
+   "en": "Local power over Bengal's villages lay not with the sultan but with the qazis and the governors (mulukpati). When Haridasa, born a Muslim, took to chanting Krishna's names, the qazi reported it, and he was brought before the governor at Phulia. Haridasa calmly answered that God is one though people call Him by different names — and refused to give up the Name. He was ordered to be driven and beaten through twenty-two marketplaces until he died; but Haridasa only prayed for mercy on his tormentors, and the governor finally let him go, acknowledging him a saint."
+  },
+  "kind": "religious",
+  "region": "bengal",
+  "persons": [
+   "@haridasa-thakura"
+  ],
+  "places": [
+   "#phulia"
+  ],
+  "sources": [
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 237–238 (кази и мулукпати решают споры на местах; через socform-facts)",
+   "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 4 (кази и порядок; через scholarship-facts № 119)"
+  ],
+  "hagiography": [
+   "ЧБ Ади 16.36–171",
+   "ЧЧ Ади 10"
+  ],
+  "lila_events": [
+   "ev-haridasa-muslim-governor"
+  ],
+  "items": [
+   "mc-kazi"
+  ],
+  "period": "P05",
+  "evidence": "hagiography",
+  "disputed": {
+   "ru": "Жития не дают даты; эпизод случился до встречи Харидаса с Господом в Навадвипе, вероятно в 1490-х — нач. 1500-х.",
+   "en": "The hagiographies give no date; the episode precedes Haridasa's meeting with the Lord in Navadvipa, probably in the 1490s or early 1500s."
+  }
+ },
+ {
+  "id": "hv-1504-gauda-orissa-war-begins",
+  "date": {
+   "year": 1504,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Начало войны Гауды с Ориссой: монеты «покорителя Джаджнагара»",
+   "en": "The Gauda–Orissa war begins: coins of the 'conqueror of Jajnagar'"
+  },
+  "text": {
+   "ru": "С 1504–05 г. Хусейн-шах бьёт монеты с титулом покорителя «Джаджнагара и Ориссы» — так мусульманские хроники называли царство гаджапати. Граница двух держав шла по рекам юго-западной Бенгалии, у Мединипура и Мандарана, и на четверть века стала линией тревоги: на дорогах ставили заставы, вкопанные пики, путников хватали как лазутчиков. Вриндаван Дас скажет об этом просто: два царства живут на грани войны, и повсюду бесчинствуют лихие люди.",
+   "en": "From 1504–05 Husain Shah strikes coins with the title of conqueror of 'Jajnagar and Orissa' — as Muslim chronicles called the Gajapati kingdom. The frontier of the two states ran along the rivers of south-west Bengal, near Medinipur and Mandaran, and for a quarter-century it became a line of alarm: posts stood on the roads, stakes were planted, travellers were seized as spies. Vrindavana Dasa puts it simply: the two kingdoms live on the brink of war, and lawless men run riot everywhere."
+  },
+  "kind": "war",
+  "region": [
+   "bengal",
+   "orissa"
+  ],
+  "persons": [
+   "hp-husain-shah",
+   "@prataparudra"
+  ],
+  "places": [],
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 147–148 (через scholarship-facts № 93)"
+  ],
+  "hagiography": [
+   "ЧБ Антья 2.11–13",
+   "ЧЧ Мадхья 16.156–161"
+  ],
+  "lila_events": [],
+  "items": [
+   "mc-gauda-orissa-war"
+  ],
+  "period": "P05",
+  "evidence": "epoch-source"
+ },
+ {
+  "id": "hv-1505-varthema-bengal",
+  "date": {
+   "year": 1505,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Вартема описывает «Бангеллу»",
+   "en": "Varthema describes 'Banghella'"
+  },
+  "text": {
+   "ru": "Итальянский путешественник Лодовико ди Вартема, плававший по индийским морям в 1503–1508 гг., рассказывает о городе «Бангелла» как об одном из лучших, что он видел. Султан там мусульманин, войско его — двести тысяч, все мусульмане; страна изобилует зерном, сахаром, имбирём и хлопком, а полсотни кораблей каждый год грузят хлопковые и шёлковые ткани для Персии, Аравии, Эфиопии и всей Индии. В городе живут богатейшие купцы, каких он встречал, а оттуда ходит корабль в Пегу. Таким Бенгалия выглядела глазами чужеземца в годы, когда Нимай был молодым учителем в Навадвипе.",
+   "en": "The Italian traveller Ludovico di Varthema, who sailed Indian waters in 1503–1508, describes the city of 'Banghella' as one of the best he had seen. Its sultan is a Muslim with an army of two hundred thousand, all Muslims; the land abounds in grain, sugar, ginger and cotton, and fifty ships a year load cotton and silk cloth for Persia, Arabia, Ethiopia and all India. The richest merchants he ever met live there, and a ship sails from there to Pegu. So Bengal looked to a foreigner in the years when Nimai was a young teacher in Navadvipa."
+  },
+  "kind": "foreign",
+  "region": [
+   "bengal",
+   "sea"
+  ],
+  "persons": [
+   "hp-varthema"
+  ],
+  "places": [],
+  "sources": [
+   "Varthema, Travels, tr. Jones, ed. Badger (Hakluyt, 1863), p. 211–214 (через primary-facts P04)",
+   "J. N. Das Gupta, Bengal in the Sixteenth Century (1914), p. 117–118",
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 162"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-ports-chittagong-satgaon"
+  ],
+  "period": "P05",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Был ли Вартема в Бенгалии сам или описывал по рассказам — спорно; где стоял его город «Бангелла» (Гауда? Читтагонг? Сонаргаон?) — неясно.",
+   "en": "Whether Varthema visited Bengal himself or wrote from hearsay is disputed; where his city 'Banghella' stood (Gauda? Chittagong? Sonargaon?) is unclear."
+  }
+ },
+ {
+  "id": "hv-1505-ramananda-governor",
+  "date": {
+   "year": 1505,
+   "precision": "range",
+   "to": 1512
+  },
+  "title": {
+   "ru": "Рамананда Рай — наместник Пратапарудры на Годавари",
+   "en": "Ramananda Raya, Prataparudra's governor on the Godavari"
+  },
+  "text": {
+   "ru": "Южную окраину державы гаджапати, по Годавари, держат наместники из семьи сановника Бхавананды Рая. Его сын Рамананда правит в Видьянагаре (Раджамахендри) — с войском, свитой, слонами и придворными поэтами. Здесь, на берегу Годавари, в 1510 г. Махапрабху встретит его и проведёт с ним знаменитые беседы о высшей цели жизни. Через несколько лет война с Виджаянагарой отодвинет границу Ориссы к самой Годавари, и Рамананда, по воле Господа, оставит службу и переселится в Пури.",
+   "en": "The southern march of the Gajapati realm along the Godavari is held by governors from the family of the official Bhavananda Raya. His son Ramananda rules at Vidyanagara (Rajahmundry) — with troops, retinue, elephants and court poets. Here on the bank of the Godavari in 1510 Mahaprabhu will meet him and hold with him the famous talks on life's highest goal. A few years later the war with Vijayanagara will push Orissa's frontier back to the Godavari itself, and Ramananda, by the Lord's wish, will leave office and settle in Puri."
+  },
+  "kind": "political",
+  "region": [
+   "orissa",
+   "south-india"
+  ],
+  "persons": [
+   "@ramananda-raya",
+   "@bhavananda-raya",
+   "@prataparudra",
+   "@mahaprabhu"
+  ],
+  "places": [
+   "#vidyanagara",
+   "#rajamahendri",
+   "#godavari"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 322 (пределы державы до Гунтура)"
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 8.14–30",
+   "«Вайшнава-лиламрита» 3.132–151"
+  ],
+  "lila_events": [
+   "ev-ramananda-governor-rajamahendri"
+  ],
+  "items": [
+   "mc-gajapati-court"
+  ],
+  "period": "P05",
+  "evidence": "hagiography",
+  "disputed": {
+   "ru": "Где именно была Видьянагара Рамананды — Раджамахендри или Коввур на Годавари — спорно; по «Вайшнава-лиламрите», он был наместником с 9-го анка Пратапарудры.",
+   "en": "Where Ramananda's Vidyanagara lay — Rajahmundry or Kovvur on the Godavari — is disputed; by the Vaishnava-lilamrita he was governor from Prataparudra's 9th anka."
+  }
+ },
+ {
+  "id": "hv-1508-yusuf-zulaikha-miniatures",
+  "date": {
+   "year": 1507,
+   "precision": "range",
+   "to": 1508
+  },
+  "title": {
+   "ru": "Персидская миниатюра в Гауде: «Юсуф и Зулейха»",
+   "en": "Persian miniature at Gauda: 'Yusuf and Zulaikha'"
+  },
+  "text": {
+   "ru": "При дворе Хусейн-шаха переписывают и украшают двадцатью шестью миниатюрами поэму Джами «Юсуф и Зулейха». Двор Гауды говорит и читает по-персидски, держит каллиграфов, художников и золотошвеев. Через четверть века для его сына Нусрат-шаха так же иллюстрируют «Искандар-наме» Низами. Рядом, в бенгальских деревнях, в те же годы поют «мангалы» о богинях и пады о Кришне — двор и деревня живут разными, но соприкасающимися мирами.",
+   "en": "At Husain Shah's court Jami's poem 'Yusuf and Zulaikha' is copied and adorned with twenty-six miniatures. The court of Gauda speaks and reads Persian and keeps calligraphers, painters and gold-embroiderers. A quarter-century later Nizami's Iskandar-nama is illustrated in the same way for his son Nusrat Shah. Nearby, in the Bengali villages of those same years, people sing mangal poems to the goddesses and padas of Krishna — court and village live in different but touching worlds."
+  },
+  "kind": "cultural",
+  "region": "bengal",
+  "persons": [
+   "hp-husain-shah",
+   "hp-nusrat-shah"
+  ],
+  "places": [
+   "#gauda"
+  ],
+  "sources": [
+   "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 3, n. 97 (через scholarship-facts № 117)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P05",
+  "evidence": "scholarship"
+ },
+ {
+  "id": "hv-1509-krishnadeva-accession",
+  "date": {
+   "year": 1509,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Кришнадева Рая — царь Виджаянагары",
+   "en": "Krishnadeva Raya, King of Vijayanagara"
+  },
+  "text": {
+   "ru": "На престол Виджаянагары, великой индусской державы юга, восходит Кришнадева Рая из династии Тулува. Воин и поэт, покровитель вайшнавов и учёных, он сразу берётся за возвращение земель, отнятых бахманидами и Ориссой. Его столица Хампи на Тунгабхадре поражает чужеземцев размерами и богатством. Скоро он поведёт войска на север — против гаджапати Пратапарудры.",
+   "en": "Krishnadeva Raya of the Tuluva dynasty ascends the throne of Vijayanagara, the great Hindu empire of the south. A warrior and poet, patron of Vaishnavas and scholars, he sets out at once to regain the lands lost to the Bahmanis and to Orissa. His capital Hampi on the Tungabhadra astonishes foreigners with its size and wealth. Soon he will lead his armies north — against the Gajapati Prataparudra."
+  },
+  "kind": "political",
+  "region": "south-india",
+  "persons": [
+   "@krishnadeva-raya"
+  ],
+  "places": [
+   "#vijayanagara"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 323 (через scholarship-facts № 139)",
+   "Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 321 (через cult-facts)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P07",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Банерджи: на престоле «с декабря 1509 / января 1510»; в справочниках чаще — коронация 8 августа 1509 г.",
+   "en": "Banerji: on the throne 'from December 1509 / January 1510'; reference works more often give the coronation as 8 August 1509."
+  }
+ },
+ {
+  "id": "hv-1509-ismail-gazi-raid",
+  "date": {
+   "year": 1509,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Набег Исмаила Гази на Пури; Божества укрыты у Чилики",
+   "en": "Ismail Gazi's raid on Puri; the Deities hidden by Chilika"
+  },
+  "text": {
+   "ru": "Пока Пратапарудра воюет на юге, полководец Хусейн-шаха Исмаил Гази («Сурастхана» орийской хроники) врывается в Ориссу, доходит до Катака и Пури, грабит город и разрушает храмы. Служители Джаганнатхи заранее, тайной южной дверью, уносят Божества и на лодках через озеро Чилика укрывают их в горной крепости. Царь спешит назад «за несколько дней путём многих месяцев» и гонит врага до самой Ганги. Вриндаван Дас запомнит Хусейн-шаха как того, кто «разрушил божества и храмы по всей Ориссе», — а через год в этот же Пури придёт Махапрабху.",
+   "en": "While Prataparudra fights in the south, Husain Shah's general Ismail Gazi (the 'Surasthana' of the Oriya chronicle) bursts into Orissa, reaches Cuttack and Puri, plunders the town and destroys temples. Jagannatha's servants have already carried the Deities out by a secret southern door and, crossing Lake Chilika by boat, hidden Them in a hill fort. The king hurries back, 'in a few days, a journey of many months', and drives the enemy as far as the Ganga. Vrindavana Dasa remembers Husain Shah as the one who 'destroyed deities and temples all over Orissa' — and a year later Mahaprabhu will come to this same Puri."
+  },
+  "kind": "war",
+  "region": "orissa",
+  "persons": [
+   "@ismail-gazi",
+   "hp-husain-shah",
+   "@gauda-sultan",
+   "@prataparudra",
+   "@jagannatha-deity"
+  ],
+  "places": [
+   "#puri",
+   "#cuttack",
+   "#chilika"
+  ],
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 147–148",
+   "Banerji, History of Orissa I (1930), p. 327–328",
+   "Stirling, As. Res. XV (1825), p. 122–123 (через primary-facts № 139)",
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 16–17 n."
+  ],
+  "hagiography": [
+   "ЧБ Антья 4.67",
+   "«Махабхава-пракаша» 3.11–40",
+   "«Вайшнава-лиламрита» 4.1–27"
+  ],
+  "lila_events": [
+   "ev-ismail-gazi-raid-deities-hidden"
+  ],
+  "items": [
+   "mc-gauda-orissa-war",
+   "mc-sultan-gauda"
+  ],
+  "period": "P07",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Год 1509 — по «Мадала-панджи» (поздняя храмовая хроника) и расчёту историков; примечание к Riyaz говорит о разграблении Катака. Орийские жития называют врага по-разному («Гази Исмаил», «Сурастхана» — искажённое «султан»).",
+   "en": "The year 1509 rests on the Madala Panji (a late temple chronicle) and historians' reckoning; the Riyaz translator's note speaks of the sack of Cuttack. Oriya hagiographies name the enemy variously ('Gazi Ismail', 'Surasthana' — a corruption of 'sultan')."
+  }
+ },
+ {
+  "id": "hv-1509-chand-kazi-kirtan",
+  "date": {
+   "year": 1509,
+   "precision": "range",
+   "to": 1510
+  },
+  "title": {
+   "ru": "Кази Навадвипы запрещает киртан; шествие к его дому",
+   "en": "The qazi of Navadvipa bans kirtan; the procession to his house"
+  },
+  "text": {
+   "ru": "Навадвипа входила в саркар Сатгаон, и правил ею кази — судья и наместник султана. Когда по городу зазвучали мриданги, мусульмане пожаловались, и Чханд Кази разбил мридангу в доме, где пели, пригрозив отнять касту и имущество. Махапрабху ответил открыто: к вечеру весь город зажёг светильники и факелы, и киртан тремя толпами двинулся к дому кази. Испуганный кази вышел, назвал Нимая «племянником» — по деревенскому обычаю он звал Ниламбару Чакраварти «дядей», — после долгой беседы о писаниях признал Господа и обещал, что никто в его роду не помешает киртану.",
+   "en": "Navadvipa lay in the sarkar of Satgaon and was governed by a qazi — the sultan's judge and deputy. When mridangas sounded through the town, Muslims complained, and Chand Kazi broke a mridanga in a house where people were singing, threatening loss of caste and property. Mahaprabhu answered openly: by evening the whole town lit lamps and torches, and the kirtan moved in three great groups to the qazi's house. The frightened qazi came out, called Nimai 'nephew' — by village custom he had called Nilambara Chakravarti 'uncle' — and after a long talk about scripture acknowledged the Lord and promised that no one of his line would hinder kirtan."
+  },
+  "kind": "religious",
+  "region": "bengal",
+  "persons": [
+   "@mahaprabhu",
+   "@chand-kazi"
+  ],
+  "places": [
+   "#navadvipa"
+  ],
+  "sources": [
+   "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 4 (через scholarship-facts № 119)",
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 229, 237–238"
+  ],
+  "hagiography": [
+   "ЧЧ Ади 17.121–226",
+   "ЧБ Мадхья 23.101–420"
+  ],
+  "lila_events": [
+   "ev-nagara-kirtana-kazi"
+  ],
+  "items": [
+   "mc-kazi",
+   "mc-kazi-nagar-kirtan"
+  ],
+  "period": "P07",
+  "evidence": "hagiography"
+ },
+ {
+  "id": "hv-1510-mandaran-siege",
+  "date": {
+   "year": 1510,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Осада Мандарана и измена Говинды Видьядхары",
+   "en": "The siege of Mandaran and Govinda Vidyadhara's treachery"
+  },
+  "text": {
+   "ru": "Догнав бенгальцев у пограничной крепости Мандаран на реке у Хугли, Пратапарудра осаждает её. Но военачальник Говинда Видьядхара, по хронике, тайно держит сторону врага, и царь вынужден снять осаду, не добившись победы. Тем не менее в медных грамотах 1510–11 г. гаджапати называет себя «победителем царя Гауды». Орийское житие связывает эту осаду с переменой в сердце царя: во сне Кришна говорит ему, и с того дня Пратапарудра принимает вайшнавское посвящение и опирается на святое имя.",
+   "en": "Catching up with the Bengalis at the frontier fort of Mandaran on a river near the Hugli, Prataparudra besieges it. But his commander Govinda Vidyadhara, the chronicle says, secretly favours the enemy, and the king has to raise the siege without victory. Even so, in copper grants of 1510–11 the Gajapati calls himself 'conqueror of the king of Gauda'. An Oriya hagiography links this siege with a change in the king's heart: Krishna speaks to him in a dream, and from that day Prataparudra takes Vaishnava initiation and relies on the holy name."
+  },
+  "kind": "war",
+  "region": [
+   "bengal",
+   "orissa"
+  ],
+  "persons": [
+   "@prataparudra",
+   "hp-govinda-vidyadhara",
+   "@ismail-gazi"
+  ],
+  "places": [],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 327–328",
+   "Sarkar (ed.), History of Bengal II (1948), p. 147–148"
+  ],
+  "hagiography": [
+   "«Махабхава-пракаша» 3.41–48"
+  ],
+  "lila_events": [
+   "ev-prataparudra-dream-vaishnava-initiation"
+  ],
+  "items": [
+   "mc-gauda-orissa-war"
+  ],
+  "period": "P10",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Мандаран (Гарх-Мандаран, ныне округ Хугли) в житии назван «Мадара». Измена Видьядхары известна лишь из поздней «Мадала-панджи».",
+   "en": "Mandaran (Garh Mandaran, now Hugli district) appears in the hagiography as 'Madara'. Vidyadhara's treachery is known only from the late Madala Panji."
+  }
+ },
+ {
+  "id": "hv-1510-chhatrabhoga-border",
+  "date": {
+   "year": 1510,
+   "month": 2,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Закрытая граница у Чхатрабхоги: Рамачандра Кхан переправляет Господа",
+   "en": "The closed frontier at Chhatrabhoga: Ramachandra Khan ferries the Lord"
+  },
+  "text": {
+   "ru": "Южная граница Бенгалии с Ориссой проходила у Чхатрабхоги на Ганге, близ нынешнего Даймонд-Харбора; её держал от султана правитель Рамачандра Кхан. Из-за войны путников не пропускали, на реке хозяйничали лихие люди. Когда после санньясы Махапрабху шёл в Пури и остановился у Амбулинга-гхата, Рамачандра Кхан, увидев Его в слезах любви, сказал, что рискует головой, но ночью тайно переправил Его с преданными на лодке в Ориссу.",
+   "en": "Bengal's southern frontier with Orissa lay at Chhatrabhoga on the Ganga, near present Diamond Harbour; it was held for the sultan by the governor Ramachandra Khan. Because of the war no travellers were let through, and lawless men ruled the river. When after sannyasa Mahaprabhu went toward Puri and stopped at Ambulinga-ghat, Ramachandra Khan, seeing Him weeping with love, said he was risking his head — and by night secretly ferried Him and His devotees across by boat into Orissa."
+  },
+  "kind": "war",
+  "region": [
+   "bengal",
+   "orissa"
+  ],
+  "persons": [
+   "@mahaprabhu",
+   "@ramachandra-khan-chhatrabhoga"
+  ],
+  "places": [
+   "#chhatrabhoga"
+  ],
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 148 n., 151 n. (через scholarship-facts № 94)"
+  ],
+  "hagiography": [
+   "ЧБ Антья 2.82–149",
+   "ЧБ Антья 2.11–13"
+  ],
+  "lila_events": [
+   "ev-chhatrabhoga-ramachandra-khan"
+  ],
+  "items": [
+   "mc-gauda-orissa-war",
+   "mc-road-to-puri"
+  ],
+  "period": "P09",
+  "evidence": "hagiography"
+ },
+ {
+  "id": "hv-1510-goa-taken",
+  "date": {
+   "year": 1510,
+   "month": 11,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Португальцы берут Гоа",
+   "en": "The Portuguese take Goa"
+  },
+  "text": {
+   "ru": "Афонсу де Албукерки окончательно захватывает Гоа у биджапурского султана, и город становится столицей португальской «Индии». Отсюда португальцы будут слать флоты в Ормуз, Малакку и, позже, в Бенгалию. В эти месяцы Махапрабху странствует по югу Индии; Гоа лежит в стороне от Его пути, но слухи о фиринги — чужеземцах в шляпах, с пушками на кораблях — уже идут по побережью.",
+   "en": "Afonso de Albuquerque finally seizes Goa from the Sultan of Bijapur, and the city becomes the capital of Portuguese 'India'. From here the Portuguese will send fleets to Ormuz, Malacca and, later, Bengal. In these months Mahaprabhu is travelling in South India; Goa lies off His road, but rumours of the firingi — hatted foreigners with cannon on their ships — are already running along the coast."
+  },
+  "kind": "foreign",
+  "region": [
+   "sea",
+   "south-india"
+  ],
+  "persons": [
+   "hp-albuquerque"
+  ],
+  "places": [],
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 13–14"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-hl-harmad-armada"
+  ],
+  "period": "P11",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Первый захват — март 1510 г., потеря, окончательное взятие — 25 ноября 1510 г.",
+   "en": "First taken in March 1510, lost, and finally captured on 25 November 1510."
+  }
+ },
+ {
+  "id": "hv-1511-malacca-taken",
+  "date": {
+   "year": 1511,
+   "month": 8,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Падение Малакки; бенгальские купцы теряют рынок",
+   "en": "The fall of Malacca; Bengali merchants lose a market"
+  },
+  "text": {
+   "ru": "Албукерки берёт Малакку — главный рынок пролива, куда бенгальские суда ежегодно везли ткани, рис и сахар и где жили целые общины бенгальских купцов. Гуджаратцы, персы, арабы и бенгальцы ещё прежде уговаривали малаккского султана перебить португальцев. Секретарь португальской фактории Томе Пиреш в 1512–1515 гг. запишет здесь со слов купцов всё, что слышал о Бенгалии и Ориссе: о султане, у которого «24 сына», о стране евнухов и о дорогих тканях.",
+   "en": "Albuquerque takes Malacca — the chief market of the Straits, to which Bengali ships brought cloth, rice and sugar every year and where whole communities of Bengali merchants lived. Gujaratis, Persians, Arabs and Bengalis had earlier urged the Sultan of Malacca to kill the Portuguese. The Portuguese factory's secretary Tomé Pires will record here in 1512–1515 all he heard from merchants about Bengal and Orissa: a sultan with '24 sons', a land of eunuchs, costly cloth."
+  },
+  "kind": "foreign",
+  "region": "sea",
+  "persons": [
+   "hp-albuquerque",
+   "hp-tome-pires"
+  ],
+  "places": [],
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 13–14",
+   "Pires, Suma Oriental II (1944), p. 24–35 (через pires2-facts)",
+   "Pires, Suma Oriental I (1944), p. 95 (через pires-facts № 37)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-habshi-court"
+  ],
+  "period": "P11",
+  "evidence": "epoch-source"
+ },
+ {
+  "id": "hv-1512-golconda-rises",
+  "date": {
+   "year": 1512,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Голконда — третий сильный сосед Ориссы",
+   "en": "Golconda — Orissa's third strong neighbour"
+  },
+  "text": {
+   "ru": "Наместник бахманидов в Телингане Кули Кутб-шах становится фактически независимым правителем Голконды. Теперь Ориссу окружают три сильные державы: Бенгалия Хусейн-шаха на севере, Виджаянагара Кришнадевы Раи на юге и Голконда на юго-западе. Пратапарудре приходится держать войска на всех границах сразу — и именно в эти годы он ищет встречи с Шри Чайтаньей.",
+   "en": "The Bahmani governor of Telingana, Quli Qutb Shah, becomes in effect the independent ruler of Golconda. Orissa is now surrounded by three strong powers: Husain Shah's Bengal to the north, Krishnadeva Raya's Vijayanagara to the south and Golconda to the south-west. Prataparudra has to keep troops on every frontier at once — and these are the very years he seeks to meet Sri Chaitanya."
+  },
+  "kind": "political",
+  "region": "south-india",
+  "persons": [
+   "hp-quli-qutb-shah",
+   "@prataparudra",
+   "@krishnadeva-raya",
+   "hp-husain-shah"
+  ],
+  "places": [],
+  "sources": [
+   "Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 321 (через cult-facts)",
+   "Banerji, History of Orissa I (1930), p. 329–330"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P12",
+  "evidence": "scholarship"
+ },
+ {
+  "id": "hv-1513-udayagiri-fall",
+  "date": {
+   "year": 1513,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Кришнадева Рая берёт Удаягири",
+   "en": "Krishnadeva Raya takes Udayagiri"
+  },
+  "text": {
+   "ru": "Виджаянагарское войско осаждает Удаягири — сильнейшую горную крепость южных владений Ориссы в нынешнем Неллуре. Крепость пала, и в плен попала тётка Пратапарудры. Так началась долгая война юга с Ориссой, которая в последующие годы отнимет у гаджапати все земли за Годавари. Орийские жития запомнят, что именно в годы смуты между Гаудой и Уткалой Пратапарудра просил у Господа благословения на войну — и получил совет не трогать Гауду.",
+   "en": "The Vijayanagara army besieges Udayagiri — the strongest hill fortress of Orissa's southern dominions, in present Nellore. The fort falls, and Prataparudra's aunt is taken captive. So begins the long war of the south against Orissa that in the following years will strip the Gajapati of all his lands beyond the Godavari. Jayananda's tradition remembers that in these years of turmoil between Gauda and Utkala Prataparudra asked the Lord's blessing for war — and was advised to leave Gauda alone."
+  },
+  "kind": "war",
+  "region": [
+   "south-india",
+   "orissa"
+  ],
+  "persons": [
+   "@krishnadeva-raya",
+   "@prataparudra"
+  ],
+  "places": [],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 323–327 (через scholarship-facts № 139)"
+  ],
+  "hagiography": [
+   "Джаянанда, «Чайтанья-мангала», Виджая-кханда (по Н. Васу 1897, «Особые сведения» 4)"
+  ],
+  "lila_events": [
+   "ev-lord-warns-prataparudra-war"
+  ],
+  "items": [],
+  "period": "P12",
+  "evidence": "epoch-source"
+ },
+ {
+  "id": "hv-1513-tripura-chittagong",
+  "date": {
+   "year": 1513,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Войны с Типперой: запруды на Гумти и потеря Читтагонга",
+   "en": "Wars with Tippera: the Gumti dams and the loss of Chittagong"
+  },
+  "text": {
+   "ru": "На востоке Хусейн-шах воюет с Трипурой (Типперой). По придворной хронике «Раджмала», типперский полководец Рай Чайчаг перегородил реку Гумти запрудой и, когда бенгальцы вошли в сухое русло, спустил воду и утопил их армию; лишь четвёртый поход принёс Гауде часть страны (надпись 1513 г.). Около того же времени трипурский царь Дханья Маникья захватывает Читтагонг, а Аракан тоже тянется к этому порту. Хусейн-шах, по сведениям португальцев, пропускал через Читтагонг товары мятежной Трипуры, лишь бы шла торговля.",
+   "en": "In the east Husain Shah wars with Tripura (Tippera). By the court chronicle Rajmala, the Tippera general Rai Chaichag dammed the Gumti and, when the Bengalis entered the dry bed, released the water and drowned their army; only the fourth campaign won Gauda part of the country (inscription of 1513). About the same time the Tripura king Dhanya Manikya seizes Chittagong, and Arakan too reaches for the port. Husain Shah, Portuguese sources say, let the goods of rebellious Tripura pass through Chittagong, so long as trade went on."
+  },
+  "kind": "war",
+  "region": [
+   "bengal",
+   "other"
+  ],
+  "persons": [
+   "hp-husain-shah",
+   "hp-dhanya-manikya"
+  ],
+  "places": [
+   "#chattagrama"
+  ],
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 148–150 (через scholarship-facts № 95)",
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 218–219",
+   "Campos, History of the Portuguese in Bengal (1919), p. 28 n. (по «Раджмале» — 1512)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-ports-chittagong-satgaon"
+  ],
+  "period": "P12",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Захват Читтагонга Трипурой — 1512 (Кампос по «Раджмале») или 1513 (Бхадури); чей был порт в 1517 г. — Аракана или Бенгалии — португальские и английские авторы спорят.",
+   "en": "Tripura's capture of Chittagong is dated 1512 (Campos after the Rajmala) or 1513 (Bhaduri); whose port it was in 1517 — Arakan's or Bengal's — Portuguese and English authors dispute."
+  }
+ },
+ {
+  "id": "hv-1513-ramakeli-sultan-order",
+  "date": {
+   "year": 1513,
+   "month": 11,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Махапрабху в Рамакели; султан велит не чинить Ему препятствий",
+   "en": "Mahaprabhu at Ramakeli; the sultan orders that He be left unhindered"
+  },
+  "text": {
+   "ru": "Направляясь к Вриндавану, Махапрабху приходит к столице и несколько дней живёт в Рамакели; на киртан сбегается вся округа, и даже мусульмане кланяются издали. Котвал доносит султану, описывая Господа так, будто сам стал Его поклонником. Хусейн-шах рассуждает: за кем без жалованья идут тысячи — тот не простой человек, — и велит, чтобы ни кази, ни стражник не мешали Ему идти куда угодно. Ночью к Господу тайно приходят министры Дабир Кхас и Сакар Маллик — будущие Рупа и Санатана. В память об этом в Рамакели и поныне каждый июнь бывает большая ярмарка.",
+   "en": "On His way toward Vrindavana Mahaprabhu comes to the capital and stays some days at Ramakeli; the whole countryside runs to the kirtan, and even Muslims bow from afar. The kotwal reports to the sultan, describing the Lord as if he had become His devotee. Husain Shah reasons that one whom thousands follow without wages is no ordinary man, and orders that neither qazi nor watchman hinder Him wherever He goes. By night the ministers Dabir Khas and Sakar Mallik — the future Rupa and Sanatana — come to the Lord in secret. In memory of this a great fair is held at Ramakeli every June to this day."
+  },
+  "kind": "religious",
+  "region": "bengal",
+  "persons": [
+   "@mahaprabhu",
+   "hp-husain-shah",
+   "@gauda-sultan",
+   "@rupa-gosvami",
+   "@sanatana-gosvami",
+   "@keshava-vasu"
+  ],
+  "places": [
+   "#ramakeli",
+   "#gauda"
+  ],
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 152 (через scholarship-facts № 98)",
+   "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 34–35",
+   "Majumdar, Śrīcaitanyacaritera upādāna (1959), гл. 1 (через scholarship-facts № 109)"
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 1.166–218",
+   "ЧЧ Мадхья 16.85",
+   "ЧБ Антья 4.5–78"
+  ],
+  "lila_events": [
+   "ev-ramakeli-rupa-sanatana",
+   "ev-gauda-sultan-sees-crowds",
+   "ev-lord-calls-narottama-ramakeli"
+  ],
+  "items": [
+   "mc-ramakeli",
+   "mc-sultan-gauda"
+  ],
+  "period": "P13",
+  "evidence": "hagiography",
+  "disputed": {
+   "ru": "По расчёту Б. Маджумдара, Господь вышел из Пури на Виджая-дашами 1435 г. шаки (осень 1513) и был в Рамакели в конце 1513 г.; другие относят приход к 1514 г.; ежегодная ярмарка в джйештху (июнь) — по местному преданию (Абид Али). Чураманидас (кон. XVI в.) пишет, будто султан сам приходил к Господу, — другие жития этого не подтверждают.",
+   "en": "By B. Majumdar's reckoning the Lord left Puri on Vijaya-dashami of Shaka 1435 (autumn 1513) and was at Ramakeli late in 1513; others place the visit in 1514; the annual June (Jyaishtha) fair follows local tradition (Abid Ali). Chudamanidasa (late 16th c.) says the sultan came to the Lord in person — other hagiographies do not confirm this."
+  }
+ },
+ {
+  "id": "hv-1513-pichhalda-truce",
+  "date": {
+   "year": 1513,
+   "month": 10,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Перемирие на границе: мусульманский правитель везёт Господа через реку",
+   "en": "Truce on the frontier: the Muslim governor ferries the Lord across the river"
+  },
+  "text": {
+   "ru": "Когда Махапрабху шёл из Пури в Бенгалию, путь преграждала пограничная река; дальше начинались владения султана, где правил мусульманин, известный как пьяница и злодей. Его шпион, переодевшись, пробрался на орийскую заставу, увидел Господа и вернулся с рассказом, перевернувшим сердце господина. Правитель сам пришёл без оружия, с семью слугами, в одежде индуса, заключил перемирие с наместником Пратапарудры, склонился к стопам Господа и на десяти судах с охраной перевёз Его через опасные воды до Пичхалды. Ненадолго война отступила перед киртаном.",
+   "en": "When Mahaprabhu went from Puri toward Bengal, a frontier river barred the way; beyond it began the sultan's lands, governed by a Muslim known as a drunkard and a villain. His spy, in disguise, slipped into the Oriya post, saw the Lord and came back with an account that turned his master's heart. The governor came himself, unarmed, with seven servants, dressed as a Hindu, made a truce with Prataparudra's officer, bowed at the Lord's feet and on ten guarded boats carried Him across the dangerous waters to Pichhalda. For a while the war gave way to kirtan."
+  },
+  "kind": "war",
+  "region": [
+   "bengal",
+   "orissa"
+  ],
+  "persons": [
+   "@mahaprabhu",
+   "@yavana-governor-pichhalda",
+   "@oriya-border-governor",
+   "@prataparudra"
+  ],
+  "places": [
+   "#pichhalda"
+  ],
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 148 n., 151 n."
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 16.156–200"
+  ],
+  "lila_events": [
+   "ev-yavana-governor-boat"
+  ],
+  "items": [
+   "mc-gauda-orissa-war"
+  ],
+  "period": "P13",
+  "evidence": "hagiography"
+ },
+ {
+  "id": "hv-1514-sanatana-imprisoned",
+  "date": {
+   "year": 1514,
+   "precision": "range",
+   "to": 1515
+  },
+  "title": {
+   "ru": "Султан у постели Санатаны; поход на Ориссу и темница",
+   "en": "The sultan at Sanatana's bedside; the campaign to Orissa and the prison"
+  },
+  "text": {
+   "ru": "Санатана перестал являться ко двору, сказавшись больным, а сам с брахманами изучал «Бхагавату». Однажды Хусейн-шах сам приехал к нему с одним спутником и, застав здорового министра среди пандитов, потребовал вернуться к делам — тем более что султан собирался в поход на Ориссу. Санатана отказался: «Ты идёшь причинять боль Джаганнатхе — я с тобой не пойду». Султан заключил его в темницу и ушёл на войну. Санатана подкупил тюремщика семью тысячами золотых и бежал к Господу в Каши.",
+   "en": "Sanatana stopped attending court, pleading illness, while he studied the Bhagavata with brahmanas. One day Husain Shah came to him in person with a single companion and, finding his minister well and among pandits, demanded that he return to duty — all the more since the sultan was setting out against Orissa. Sanatana refused: 'You go to cause pain to Jagannatha; I will not go with you.' The sultan threw him into prison and marched to war. Sanatana bribed the jailer with seven thousand gold coins and escaped to the Lord at Kashi."
+  },
+  "kind": "political",
+  "region": [
+   "bengal",
+   "orissa"
+  ],
+  "persons": [
+   "hp-husain-shah",
+   "@gauda-sultan",
+   "@sanatana-gosvami",
+   "@rupa-gosvami"
+  ],
+  "places": [
+   "#gauda",
+   "#ramakeli",
+   "#kashi"
+  ],
+  "sources": [
+   "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 34–35",
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 121–122 (через socform-facts)"
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 19.17–31",
+   "ЧЧ Мадхья 20.1–36"
+  ],
+  "lila_events": [
+   "ev-rupa-sanatana-renunciation",
+   "ev-sanatana-escape-kashi"
+  ],
+  "items": [
+   "mc-sultan-gauda",
+   "mc-gauda-orissa-war"
+  ],
+  "period": "P13",
+  "evidence": "hagiography",
+  "disputed": {
+   "ru": "Сумма подкупа: ЧЧ — семь тысяч золотых; по местному преданию у Абид Али тюремщиком был шейх Хаббу из Фатхпура; «Чуринджиттак-калика» — лакх рупий.",
+   "en": "The bribe: the CC says seven thousand gold coins; local tradition in Abid Ali names the jailer as Shaikh Habbu of Fatehpur; the Churinjittak-kalika speaks of a lakh of rupees."
+  }
+ },
+ {
+  "id": "hv-1514-hajipur-horse-trade",
+  "date": {
+   "year": 1514,
+   "precision": "range",
+   "to": 1515
+  },
+  "title": {
+   "ru": "Кони для султана: Шриканта в Хаджипуре",
+   "en": "Horses for the sultan: Shrikanta at Hajipur"
+  },
+  "text": {
+   "ru": "Конница была главной силой бенгальского войска, а своих хороших коней в стране было мало: их гнали с запада и севера и продавали на ярмарках вроде Хаджипура и Гхорагхата, а казна брала с каждой головы особый сбор — «цену коня». Зять Санатаны, Шриканта, сидел в Хаджипуре с тремя сотнями тысяч золотых султанских денег и закупал коней для Гауды. Сюда, бежав из темницы, вечером пришёл Санатана; Шриканта уговаривал его остаться отдохнуть, но тот лишь принял тёплый плед и переправился через Гангу — на запад, к Господу.",
+   "en": "Cavalry was the main strength of the Bengal army, yet the country had few good horses of its own: they were driven in from the west and north and sold at fairs such as Hajipur and Ghoraghat, and the treasury levied a special due on every head — the 'horse price'. Sanatana's brother-in-law Shrikanta sat at Hajipur with three hundred thousand gold coins of the sultan's money, buying horses for Gauda. Here Sanatana arrived one evening after escaping from prison; Shrikanta begged him to stay and rest, but he only accepted a warm blanket and crossed the Ganga — westward, to the Lord."
+  },
+  "kind": "economic",
+  "region": [
+   "bengal",
+   "north-india"
+  ],
+  "persons": [
+   "@shrikanta-hajipur",
+   "@sanatana-gosvami",
+   "hp-husain-shah"
+  ],
+  "places": [
+   "#hajipur",
+   "#ganga"
+  ],
+  "sources": [
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 135, 166–167 (через socform-facts)"
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 20.37–44"
+  ],
+  "lila_events": [
+   "ev-sanatana-escape-kashi"
+  ],
+  "items": [
+   "mc-elephants-horses",
+   "mc-bhota-kambala"
+  ],
+  "period": "P13",
+  "evidence": "hagiography"
+ },
+ {
+  "id": "hv-1515-kondavidu-fall",
+  "date": {
+   "year": 1515,
+   "month": 6,
+   "day": 23,
+   "precision": "exact"
+  },
+  "title": {
+   "ru": "Падение Кондавиду; царевич Вирабхадра в плену",
+   "en": "Fall of Kondavidu; Prince Virabhadra captured"
+  },
+  "text": {
+   "ru": "После долгой осады Кришнадева Рая берёт Кондавиду — главную крепость Ориссы в долине Кистны. В плен попадает сын Пратапарудры, царевич Вирабхадра, оборонявший крепость. Орийское житие рассказывает о тех днях иначе: паводки и засухи губили урожай, в стране был голод, и пятеро друзей-поэтов (Панчасакха) ходили с киртаном по деревням. Для Пури это было время тревожного ожидания: Махапрабху жил там, а царь то и дело уходил с войском на юг.",
+   "en": "After a long siege Krishnadeva Raya takes Kondavidu, Orissa's chief fortress in the Kistna valley. Prataparudra's son, Prince Virabhadra, who defended it, is captured. An Oriya hagiography tells of those days differently: floods and droughts ruined the harvests, there was famine in the land, and the five poet-friends (Panchasakha) went through the villages with kirtan. For Puri it was a time of anxious waiting: Mahaprabhu lived there, while the king kept marching south with his army."
+  },
+  "kind": "war",
+  "region": [
+   "south-india",
+   "orissa"
+  ],
+  "persons": [
+   "@krishnadeva-raya",
+   "@prataparudra",
+   "@virabhadra-gajapati"
+  ],
+  "places": [
+   "#kondavidu"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 323–327 (через scholarship-facts № 139)"
+  ],
+  "hagiography": [
+   "«Вайшнава-лиламрита» 7.31–92"
+  ],
+  "lila_events": [
+   "ev-kondavidu-fall-virabhadra"
+  ],
+  "items": [],
+  "period": "P13",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "По Банерджи и виджаянагарским надписям — 23 июня 1515 г.; по «Вайшнава-лиламрите» царевич погиб, по историкам — взят в плен.",
+   "en": "By Banerji and the Vijayanagara inscriptions, 23 June 1515; the Vaishnava-lilamrita says the prince died, the historians that he was captured."
+  }
+ },
+ {
+  "id": "hv-1515-orissa-famine",
+  "date": {
+   "year": 1515,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Голод в Ориссе в годы войны",
+   "en": "Famine in Orissa in the war years"
+  },
+  "text": {
+   "ru": "Храмовая хроника Пури помнит, что в начале XVI в. Ориссу снова постиг голод, а орийские жития — что «то паводок, то засуха» губили урожай как раз когда войско воевало на юге. Голод в Ориссе означал наплыв нищих паломников в Пури, где кормил храм: махапрасад раздавали всем. Махапрабху в эти годы жил в Пури и ежедневно видел этот поток людей у Львиных врат.",
+   "en": "Puri's temple chronicle remembers that early in the sixteenth century famine struck Orissa again, and the Oriya hagiographies that 'now flood, now drought' destroyed the harvest just when the army was fighting in the south. Famine in Orissa meant a flood of poor pilgrims into Puri, where the temple fed everyone: mahaprasada was given out to all. Mahaprabhu lived in Puri in those years and every day saw this stream of people at the Lion Gate."
+  },
+  "kind": "natural",
+  "region": "orissa",
+  "persons": [
+   "@prataparudra"
+  ],
+  "places": [
+   "#puri"
+  ],
+  "sources": [
+   "Stirling, As. Res. XV (1825), p. 122–123 (через primary-facts № 140)",
+   "Hunter, Orissa I (1872), p. 147–148 (храмовая кухня; через scholarship-facts № 133)"
+  ],
+  "hagiography": [
+   "«Вайшнава-лиламрита» 7.31–92"
+  ],
+  "lila_events": [
+   "ev-kondavidu-fall-virabhadra"
+  ],
+  "items": [
+   "mc-prasad-bazar"
+  ],
+  "period": "P13",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Точный год голода не известен; хроника говорит лишь «в начале века».",
+   "en": "The exact year of the famine is unknown; the chronicle says only 'at the beginning of the century'."
+  }
+ },
+ {
+  "id": "hv-1515-nusrat-heir",
+  "date": {
+   "year": 1515,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Царевич Нусрат чеканит монету как наследник",
+   "en": "Prince Nusrat strikes coins as heir"
+  },
+  "text": {
+   "ru": "Ещё при жизни Хусейн-шаха старший сын Нусрат начинает выпускать монету от своего имени как соправитель-наследник. Для Бенгалии, где наследование трона прежде было редкостью и власть доставалась убийце, это знак новой устойчивости: династия Хусейн-шахи передаёт трон от отца к сыну. Нусрат уже прославился как полководец — с Парагал-ханом он отвоёвывал Читтагонг.",
+   "en": "While Husain Shah still lives, his eldest son Nusrat begins issuing coins in his own name as co-ruling heir. For Bengal, where hereditary succession had been rare and power went to the murderer, this is a sign of new stability: the Husain Shahi dynasty hands the throne from father to son. Nusrat is already famed as a general — with Paragal Khan he was recovering Chittagong."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "hp-nusrat-shah",
+   "hp-husain-shah"
+  ],
+  "places": [
+   "#gauda"
+  ],
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 152–153 (через scholarship-facts № 99)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-mint-treasury",
+   "mc-hl-new-sultan-new-coins"
+  ],
+  "period": "P13",
+  "evidence": "epoch-source"
+ },
+ {
+  "id": "hv-1516-barbosa-bengal-orissa",
+  "date": {
+   "year": 1516,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Барбоза: Орисса воинов и Бенгалия купцов",
+   "en": "Barbosa: Orissa of warriors, Bengal of merchants"
+  },
+  "text": {
+   "ru": "Португальский чиновник Дуарте Барбоза, составляя около 1516 г. описание индийских берегов, кратко рисует оба царства. Орисса — страна «язычников», отличных воинов, сильная пехотой; царь её часто воюет с Нарсингой (Виджаянагарой), а порой и с Бенгалией; портов и торговли там мало. За «Гангой» лежит Бенгалия: внутри живут индусы под властью царя-мусульманина, в портах — арабы, персы, абиссинцы и индийцы, а купцы держат большие суда мекканского образца и китайские джонки. Все индийцы, добавляет он, ходят омываться в Ганге, веря, что она течёт из земного рая.",
+   "en": "The Portuguese official Duarte Barbosa, writing his description of the Indian coasts around 1516, sketches both kingdoms briefly. Orissa is a land of 'heathens', excellent warriors, strong in infantry; its king often wars with Narsinga (Vijayanagara) and sometimes with Bengal; it has few ports and little trade. Beyond the 'Ganga' lies Bengal: inland live Hindus under a Muslim king, in the ports Arabs, Persians, Abyssinians and Indians, and the merchants own great ships of the Mecca type and Chinese junks. All Indians, he adds, go to bathe in the Ganga, believing it flows from the earthly paradise."
+  },
+  "kind": "foreign",
+  "region": [
+   "bengal",
+   "orissa",
+   "sea"
+  ],
+  "persons": [
+   "hp-duarte-barbosa"
+  ],
+  "places": [
+   "#ganga"
+  ],
+  "sources": [
+   "Barbosa, A Description of the Coasts of East Africa and Malabar, tr. Stanley (Hakluyt, 1866), p. 177–179 (через primary-facts P05)",
+   "Barbosa, The Book of Duarte Barbosa, ed. Dames, II (1921), p. 132–134"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-ports-chittagong-satgaon"
+  ],
+  "period": "P14",
+  "evidence": "epoch-source"
+ },
+ {
+  "id": "hv-1516-gopinatha-pattanayaka-debt",
+  "date": {
+   "year": 1516,
+   "precision": "range",
+   "to": 1533
+  },
+  "title": {
+   "ru": "Долг Гопинатхи Паттанаяка орийской казне",
+   "en": "Gopinatha Pattanayaka's debt to the Orissan treasury"
+  },
+  "text": {
+   "ru": "Брат Рамананды Рая, Гопинатха Паттанаяк, собирал подати в округе Маладжатха-дандапата (у Мединипура) и сдавал их в царскую казну. Он задолжал около двух лакхов каханов каури, а предложенных взамен коней казна оценила дёшево; разгневанный наследник, Бада Джана, приговорил его к казни — по обычаю, бросить на мечи. Господь не вмешивался в царские дела, но, узнав о беде, лишь вздохнул; царь же сам простил долг, вернул Гопинатхе должность и прибавил жалованье. История показывает, как жила орийская казна: откупщик собирал подать в каури, а за недоимку мог поплатиться головой.",
+   "en": "Ramananda Raya's brother Gopinatha Pattanayaka collected revenue in the district of Malajatha-dandapata (near Medinipur) and paid it into the royal treasury. He owed about two lakhs of kahans of cowries, and the horses he offered in payment were valued low; the angry heir, Bada Jana, sentenced him to death — to be thrown on swords, as was the custom. The Lord would not interfere in royal affairs, but on hearing of the trouble only sighed; the king himself remitted the debt, restored Gopinatha to his post and raised his salary. The story shows how the Orissan treasury lived: the revenue farmer collected tax in cowries and could pay with his head for arrears."
+  },
+  "kind": "economic",
+  "region": "orissa",
+  "persons": [
+   "@gopinatha-pattanayaka",
+   "@prataparudra",
+   "@purushottama-jana",
+   "@ramananda-raya",
+   "@mahaprabhu"
+  ],
+  "places": [
+   "#puri"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 333 (через scholarship-facts № 142)"
+  ],
+  "hagiography": [
+   "ЧЧ Антья 9.13–54"
+  ],
+  "lila_events": [
+   "ev-gopinatha-pattanayaka-pardoned"
+  ],
+  "items": [
+   "mc-gajapati-court",
+   "mc-mint-treasury"
+  ],
+  "period": "P14",
+  "evidence": "hagiography"
+ },
+ {
+  "id": "hv-1525-ramachandra-khan-ruined",
+  "date": {
+   "year": 1516,
+   "precision": "range",
+   "to": 1533
+  },
+  "title": {
+   "ru": "Разорение Рамачандры Хана за недоимку",
+   "en": "Ramachandra Khan ruined for unpaid revenue"
+  },
+  "text": {
+   "ru": "Заминдар Бенаполя Рамачандра Хан, подославший блудницу к Харидасу и оскорбивший Нитьянанду, не внёс подать в казну султана. Мусульманский сановник явился в его дом, заточил хозяина с семьёй, забрал имущество и осквернил дом, а деревню разорил. Кришнадас Кавирадж видит в этом плод оскорбления вайшнавов; историки — обычную расправу казны с неплательщиком. В тех же главах ЧЧ говорится о брахмане Гопале Чакраварти — главном сборщике податей, отвозившем двенадцать лакхов в Гауду.",
+   "en": "Ramachandra Khan, landholder of Benapol, who had sent a prostitute to tempt Haridasa and insulted Nityananda, failed to pay his revenue to the sultan's treasury. A Muslim official came to his house, imprisoned him and his family, seized his property and defiled the house, and ruined the village. Krishnadasa Kaviraja sees here the fruit of offending Vaishnavas; historians see the treasury's usual reprisal against a defaulter. In the same chapter the CC mentions the brahmana Gopala Chakravarti, chief revenue collector, who took twelve lakhs to Gauda."
+  },
+  "kind": "economic",
+  "region": "bengal",
+  "persons": [
+   "@ramachandra-khan",
+   "@nityananda",
+   "@haridasa-thakura"
+  ],
+  "places": [
+   "#benapola"
+  ],
+  "sources": [
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 136–137 (через socform-facts)"
+  ],
+  "hagiography": [
+   "ЧЧ Антья 3.143–163",
+   "ЧЧ Антья 3.188"
+  ],
+  "lila_events": [
+   "ev-nityananda-ramachandra-khan"
+  ],
+  "items": [
+   "mc-mint-treasury"
+  ],
+  "period": "P14",
+  "evidence": "hagiography"
+ },
+ {
+  "id": "hv-1517-silveira-chittagong",
+  "date": {
+   "year": 1517,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Первый португальский флот у Читтагонга: Жуан да Силвейра",
+   "en": "The first Portuguese fleet at Chittagong: João da Silveira"
+  },
+  "text": {
+   "ru": "Португальцы и раньше заглядывали в Бенгалию на чужих судах как простые купцы, но первая посланная губернатором экспедиция — это Жуан да Силвейра. Прибыв в Читтагонг, главный порт страны, он застал там португальца Жуана Коэлью, приплывшего раньше на мавританском корабле. Читтагонгский наместник, родич купца, чьи суда Силвейра захватил по пути, принял его за пирата: дело дошло до пальбы, Силвейра блокировал порт и всю зиму голодал в заливе, но так ничего и не добился. Зато с тех пор в Бенгалию каждый год стал ходить португальский корабль с товаром.",
+   "en": "Portuguese had already visited Bengal as ordinary traders in other men's ships, but the first expedition sent by the governor was João da Silveira's. Arriving at Chittagong, the country's chief port, he found the Portuguese João Coelho there, who had come earlier in a Moorish vessel. The governor of Chittagong, a relative of a merchant whose ships Silveira had seized on the way, took him for a pirate: it came to gunfire, Silveira blockaded the port and starved in the bay all winter, but achieved nothing. Yet from then on a Portuguese ship with goods went to Bengal every year."
+  },
+  "kind": "foreign",
+  "region": [
+   "bengal",
+   "sea"
+  ],
+  "persons": [
+   "hp-joao-de-silveira"
+  ],
+  "places": [
+   "#chattagrama"
+  ],
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 26–30"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-hl-harmad-armada",
+   "mc-ports-chittagong-satgaon"
+  ],
+  "period": "P14",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Кампос — 1517; в ряде сводок — 1518. Кто владел Читтагонгом в тот год — Бенгалия (Баррош: царь Аракана — вассал Бенгалии) или Аракан (О'Мэлли) — спорно.",
+   "en": "Campos gives 1517; some summaries 1518. Who held Chittagong that year — Bengal (Barros: the King of Arakan was Bengal's vassal) or Arakan (O'Malley) — is disputed."
+  }
+ },
+ {
+  "id": "hv-1517-chittagong-recovered-paragal",
+  "date": {
+   "year": 1517,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Нусрат и Парагал-хан возвращают Читтагонг; «Махабхарата» по-бенгальски",
+   "en": "Nusrat and Paragal Khan recover Chittagong; a Bengali Mahabharata"
+  },
+  "text": {
+   "ru": "Царевич Нусрат вместе с полководцем Парагал-ханом отвоёвывает Читтагонг у Аракана, и порт снова переходит к «царю Бенгалы». Парагал-хан остаётся наместником, и при его дворе поэт Кавиндра Парамешвар перелагает «Махабхарату» на бенгальский — чтобы мусульманский правитель мог слушать её на родном языке страны. Позже сын Парагала, Чхути-хан, закажет бенгальского «Ашвамедху» поэту Шрикаре Нанди. Так на далёкой восточной окраине, при мусульманских правителях, рождается бенгальский эпос.",
+   "en": "Prince Nusrat, with the general Paragal Khan, wins Chittagong back from Arakan, and the port passes again to the 'King of Bengala'. Paragal Khan stays as governor, and at his court the poet Kavindra Parameshvar renders the Mahabharata into Bengali — so that the Muslim governor could hear it in the language of the land. Later Paragal's son Chhuti Khan commissions a Bengali Ashvamedha from the poet Shrikara Nandi. So on the far eastern edge, under Muslim governors, a Bengali epic is born."
+  },
+  "kind": "cultural",
+  "region": "bengal",
+  "persons": [
+   "hp-nusrat-shah",
+   "hp-paragal-khan"
+  ],
+  "places": [
+   "#chattagrama"
+  ],
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 148–150, 152 (через scholarship-facts № 95, 97)",
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 218–219",
+   "Campos, History of the Portuguese in Bengal (1919), p. 28 n."
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-ports-chittagong-satgaon"
+  ],
+  "period": "P14",
+  "evidence": "scholarship"
+ },
+ {
+  "id": "hv-1517-krishnadeva-peace",
+  "date": {
+   "year": 1517,
+   "precision": "range",
+   "to": 1519
+  },
+  "title": {
+   "ru": "Кондапалле, столп в Симхачаламе и мир с Виджаянагарой",
+   "en": "Kondapalle, the pillar at Simhachalam and peace with Vijayanagara"
+  },
+  "text": {
+   "ru": "В 1517 г. Кришнадева Рая берёт Кондапалле и доходит до Симхачалама у моря, где ставит столп победы у храма Нарасимхи. Пратапарудра уступает все земли к югу от Годавари и отдаёт свою дочь Джаганмохини (в народе — Тукка) в жёны победителю; война с югом заканчивается браком. Орийские жития с грустью помнят царевну, уехавшую в далёкую Виджаянагару. Северная граница Ориссы теперь проходит там, где когда-то правил Рамананда Рай.",
+   "en": "In 1517 Krishnadeva Raya takes Kondapalle and reaches Simhachalam by the sea, where he raises a pillar of victory at the temple of Narasimha. Prataparudra cedes all lands south of the Godavari and gives his daughter Jaganmohini (popularly Tukka) in marriage to the victor; the war with the south ends in a wedding. Oriya hagiographies remember with sadness the princess who went away to distant Vijayanagara. Orissa's frontier now runs where Ramananda Raya once governed."
+  },
+  "kind": "war",
+  "region": [
+   "south-india",
+   "orissa"
+  ],
+  "persons": [
+   "@krishnadeva-raya",
+   "@prataparudra",
+   "@jagamohini",
+   "@ramananda-raya"
+  ],
+  "places": [
+   "#godavari",
+   "#vijayanagara"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 323–327 (через scholarship-facts № 139)"
+  ],
+  "hagiography": [
+   "«Вайшнава-лиламрита» 7.31–92"
+  ],
+  "lila_events": [
+   "ev-kondavidu-fall-virabhadra"
+  ],
+  "items": [],
+  "period": "P14",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Был ли брак с Джаганмохини условием мира или частью легенды — спорно; виджаянагарские источники упоминают царевну, орийские — нет.",
+   "en": "Whether the marriage with Jaganmohini was a peace term or legend is disputed; Vijayanagara sources mention the princess, Oriya ones do not."
+  }
+ },
+ {
+  "id": "hv-1519-husain-shah-death",
+  "date": {
+   "year": 1519,
+   "month": 8,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Смерть Хусейн-шаха; на трон восходит Нусрат-шах",
+   "en": "Death of Husain Shah; Nusrat Shah ascends the throne"
+  },
+  "text": {
+   "ru": "Последняя надпись Хусейн-шаха датирована 12 августа 1519 г.; вскоре он умирает в Гауде после четверти века правления, о котором хронисты скажут: от Ориссы до Брахмапутры не было ни одного мятежа. Из восемнадцати сыновей знать избирает старшего — Нусрата; тот, в отличие от обычая Востока, не ослепляет и не заточает братьев, а удваивает им содержание. В Пури в это время Махапрабху живёт в доме Каши Мишры, и каждый год к нему приходят бенгальские преданные — через границу двух враждующих держав.",
+   "en": "Husain Shah's last inscription is dated 12 August 1519; soon after he dies at Gauda after a quarter-century of rule of which chroniclers would say there was not one rebellion from Orissa to the Brahmaputra. Of his eighteen sons the nobles choose the eldest, Nusrat; unlike the custom of the East he neither blinds nor imprisons his brothers but doubles their allowances. In Puri at this time Mahaprabhu lives in the house of Kashi Mishra, and every year Bengali devotees come to Him — across the frontier of the two warring states."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "hp-husain-shah",
+   "@gauda-sultan",
+   "hp-nusrat-shah"
+  ],
+  "places": [
+   "#gauda"
+  ],
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 151–152 (через scholarship-facts № 96, 99)",
+   "Stewart, History of Bengal (1813), p. 114–115",
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 130–132"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-sultan-gauda",
+   "mc-hl-new-sultan-new-coins"
+  ],
+  "period": "P14",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Стюарт ставит смерть в 927 г. х. (1520/21) и воцарение Нусрата в 1521 г.; Бабур-наме (прим. Бевериджа) — правление Нусрата с 1518 г.",
+   "en": "Stewart places the death in AH 927 (1520/21) and Nusrat's accession in 1521; the Babur-nama (Beveridge's note) dates Nusrat's reign from 1518."
+  }
+ },
+ {
+  "id": "hv-1520-saptagrama-revenue-farm",
+  "date": {
+   "year": 1520,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Откуп Саптаграма: двадцать лакхов, двенадцать — в казну",
+   "en": "The Saptagram revenue farm: twenty lakhs collected, twelve to the treasury"
+  },
+  "text": {
+   "ru": "Братья Хиранья и Говардхана Маджумдары держали на откупе Саптаграм: собирали около двадцати лакхов, а в казну султана сдавали двенадцать, оставляя прочее себе. Мусульманский чаудхури, прежде собиравший эту подать, обиделся, что его обделили, донёс в Гауду, и, пока братья скрывались, схватил и запер юного Рагхунатху Даса. Рагхунатха кротко уговорил его, напомнив, что тот — словно брат его отцу и дяде, и дело кончилось миром. Так выглядело хозяйство Бенгалии изнутри: откупщики, их соперники, казна в далёкой Гауде.",
+   "en": "The brothers Hiranya and Govardhana Majumdar held Saptagram in revenue farm: they collected about twenty lakhs and paid twelve into the sultan's treasury, keeping the rest. The Muslim chaudhuri who had formerly collected this revenue, aggrieved at being left out, complained to Gauda and, while the brothers hid, seized and locked up young Raghunatha Dasa. Raghunatha gently won him over, reminding him that he was like a brother to his father and uncle, and the matter ended in peace. So Bengal's economy looked from inside: revenue farmers, their rivals, and the treasury far off in Gauda."
+  },
+  "kind": "economic",
+  "region": "bengal",
+  "persons": [
+   "@hiranya-majumdar",
+   "@govardhana-majumdar",
+   "@raghunatha-dasa"
+  ],
+  "places": [
+   "#saptagrama"
+  ],
+  "sources": [
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 136–137 (через socform-facts)"
+  ],
+  "hagiography": [
+   "ЧЧ Антья 6.16–41"
+  ],
+  "lila_events": [
+   "ev-raghunatha-dasa-saptagrama-arrest"
+  ],
+  "items": [
+   "mc-mint-treasury",
+   "mc-ports-chittagong-satgaon"
+  ],
+  "period": "P14",
+  "evidence": "hagiography",
+  "disputed": {
+   "ru": "Год не указан; событие — до бегства Рагхунатхи в Пури (обычно относят к 1517–1520 гг.).",
+   "en": "The year is not given; it precedes Raghunatha's flight to Puri (usually placed in 1517–1520)."
+  }
+ },
+ {
+  "id": "hv-1522-golconda-raid",
+  "date": {
+   "year": 1522,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Набег Голконды на южную Ориссу",
+   "en": "Golconda raids southern Orissa"
+  },
+  "text": {
+   "ru": "Султан Кули Кутб-шах Голкондский нападает на южные владения Ориссы, отнимая у Пратапарудры то, что осталось за Годавари. После войн с Виджаянагарой это новый удар по державе гаджапати. Царь всё реже бывает в Пури, а когда приезжает — ищет утешения у стоп Джаганнатхи и в общении с преданными Махапрабху.",
+   "en": "Sultan Quli Qutb Shah of Golconda attacks Orissa's southern territories, taking from Prataparudra what remained beyond the Godavari. After the wars with Vijayanagara it is a fresh blow to the Gajapati state. The king is in Puri less and less, and when he comes he seeks consolation at Jagannatha's feet and in the company of Mahaprabhu's devotees."
+  },
+  "kind": "war",
+  "region": [
+   "south-india",
+   "orissa"
+  ],
+  "persons": [
+   "hp-quli-qutb-shah",
+   "@prataparudra"
+  ],
+  "places": [
+   "#godavari"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 329–330 (через scholarship-facts № 141)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P14",
+  "evidence": "scholarship"
+ },
+ {
+  "id": "hv-1524-nusrat-tirhut-hajipur",
+  "date": {
+   "year": 1524,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Нусрат-шах берёт Тирхут, Хаджипур и Монгхир",
+   "en": "Nusrat Shah takes Tirhut, Hajipur and Monghyr"
+  },
+  "text": {
+   "ru": "Пользуясь смутой в Дели, Нусрат-шах нарушает отцовский договор с Лоди: вторгается в Тирхут, казнит его раджу и ставит наместником зятя, затем берёт Хаджипур — им правит другой зять, Махдум-и-Алам, — и крепость Монгхир на Ганге, которую доверяет полководцу Кутб-хану. Хаджипур, где сходились пути и шла торговля конями, стал западным оплотом Бенгалии. Через этот край ещё недавно прошёл в Бенгалию путь паломников из Варанаси.",
+   "en": "Taking advantage of the turmoil in Delhi, Nusrat Shah breaks his father's treaty with the Lodis: he invades Tirhut, puts its raja to death and makes his son-in-law governor, then takes Hajipur — ruled by another son-in-law, Makhdum-i-Alam — and the fortress of Monghyr on the Ganga, entrusted to the general Qutb Khan. Hajipur, where roads met and horses were traded, became Bengal's western bulwark. Pilgrims from Varanasi had only recently passed through this country into Bengal."
+  },
+  "kind": "war",
+  "region": [
+   "bengal",
+   "north-india"
+  ],
+  "persons": [
+   "hp-nusrat-shah",
+   "hp-makhdum-i-alam"
+  ],
+  "places": [
+   "#tirhut",
+   "#hajipur",
+   "#munger"
+  ],
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 115"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P14",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Стюарт не даёт года; поход относят ко времени между смертью Сикандара Лоди (1517) и Панипатом (1526).",
+   "en": "Stewart gives no year; the campaign is placed between Sikandar Lodi's death (1517) and Panipat (1526)."
+  }
+ },
+ {
+  "id": "hv-1526-panipat",
+  "date": {
+   "year": 1526,
+   "month": 4,
+   "day": 21,
+   "precision": "exact"
+  },
+  "title": {
+   "ru": "Панипат: Бабур разбивает Ибрахима Лоди; афганцы бегут в Бенгалию",
+   "en": "Panipat: Babur defeats Ibrahim Lodi; Afghans flee to Bengal"
+  },
+  "text": {
+   "ru": "На поле у Панипата Бабур, правитель Кабула, с пушками и конницей разбивает огромное войско делийского султана Ибрахима Лоди; Ибрахим гибнет в бою. Индостаном теперь правят Великие Моголы. Разбитые афганские вожди уходят вниз по Ганге в Бенгалию; Нусрат-шах принимает их радушно, назначает содержание, а брат Ибрахима, Махмуд Лоди, приводит с собой дочь покойного султана — Нусрат берёт её в жёны. Эта щедрость к врагам Бабура вскоре навлечёт на Бенгалию его гнев.",
+   "en": "On the field of Panipat Babur, ruler of Kabul, with guns and cavalry defeats the vast army of Sultan Ibrahim Lodi of Delhi; Ibrahim falls in battle. The Great Mughals now rule Hindustan. The beaten Afghan chiefs go down the Ganga into Bengal; Nusrat Shah welcomes them with pensions, and Ibrahim's brother Mahmud Lodi brings with him a daughter of the late sultan, whom Nusrat marries. This generosity to Babur's enemies will soon draw his anger on Bengal."
+  },
+  "kind": "war",
+  "region": "north-india",
+  "persons": [
+   "hp-babur",
+   "hp-ibrahim-lodi",
+   "hp-mahmud-lodi",
+   "hp-nusrat-shah"
+  ],
+  "places": [],
+  "sources": [
+   "Babur-nama, tr. Beveridge, II (1922), p. 472–475",
+   "Stewart, History of Bengal (1813), p. 115",
+   "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 3 (через scholarship-facts № 114)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P14",
+  "evidence": "epoch-source"
+ },
+ {
+  "id": "hv-1526-bara-sona-masjid",
+  "date": {
+   "year": 1526,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Большая Золотая мечеть в Гауде",
+   "en": "The Great Golden Mosque at Gauda"
+  },
+  "text": {
+   "ru": "Нусрат-шах завершает в Гауде Бара-Сона-масджид — крупнейшую постройку города: кирпич, облицованный камнем, около 60 × 24 м, с башенками по углам и двором 60 × 60 м за арочными воротами. Позолоченные некогда купола дали ей имя «Золотой». Надпись с полным титулом султана — «Насрат-шах, сын султана Ала-ад-дина Хусейн-шаха» — уцелела, и по ней хронисты потом выверяли родословную династии.",
+   "en": "Nusrat Shah completes the Bara Sona Masjid at Gauda, the city's largest building: brick faced with stone, about 60 × 24 m, with corner turrets and a 60 × 60 m courtyard behind arched gateways. Its once-gilded domes gave it the name 'Golden'. The inscription with the sultan's full title — 'Nasrat Shah, son of Sultan Ala-ud-din Husain Shah' — survived, and chroniclers later checked the dynasty's genealogy by it."
+  },
+  "kind": "building",
+  "region": "bengal",
+  "persons": [
+   "hp-nusrat-shah"
+  ],
+  "places": [
+   "#gauda"
+  ],
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 117–118",
+   "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 35, 45–46 (через scholarship-facts № 164)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-gauda-citadel",
+   "mc-masons-terracotta"
+  ],
+  "period": "P14",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Стюарт: «закончена в 932 г. х.» (1525/26); иногда постройку приписывают Хусейн-шаху, начавшему её.",
+   "en": "Stewart: 'finished AH 932' (1525/26); the building is sometimes credited to Husain Shah, who began it."
+  }
+ },
+ {
+  "id": "hv-1528-melo-captivity",
+  "date": {
+   "year": 1528,
+   "precision": "range",
+   "to": 1529
+  },
+  "title": {
+   "ru": "Мартин Афонсу де Мелу в плену у бенгальского наместника",
+   "en": "Martim Afonso de Melo captive of a Bengal governor"
+  },
+  "text": {
+   "ru": "Буря выбросила корабли португальского капитана Мартина Афонсу де Мелу на мели у берегов Аракана, и рыбаки, обещав проводить до Читтагонга, привели их в Чакарию — к наместнику Худа-Бахш-хану. Тот нанял португальцев воевать с соседом, а после победы заточил их. Рассказывали, что местные брахманы принесли в жертву юного племянника капитана. В 1529 г. богатый персидский купец Ходжа Шихаб-ад-дин, чей корабль португальцы захватили и вернули, выкупил пленников за три тысячи крузадо.",
+   "en": "A storm cast the ships of the Portuguese captain Martim Afonso de Melo onto shoals off Arakan, and fishermen who promised to guide them to Chittagong led them instead to Chakaria — to the governor Khuda Bakhsh Khan. He hired the Portuguese to fight a neighbour and after the victory imprisoned them. It was said that local brahmanas sacrificed the captain's young nephew. In 1529 a rich Persian merchant, Khwaja Shihab-ud-din, whose ship the Portuguese had seized and returned, ransomed the prisoners for three thousand cruzados."
+  },
+  "kind": "foreign",
+  "region": [
+   "bengal",
+   "sea"
+  ],
+  "persons": [
+   "hp-martim-afonso-de-melo"
+  ],
+  "places": [
+   "#chattagrama"
+  ],
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 30–33"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-hl-harmad-armada"
+  ],
+  "period": "P14",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Кампос, вслед за Баррошем, называет сюзереном наместника Махмуд-шаха, хотя в 1528 г. правил Нусрат-шах; рассказ о жертвоприношении — со слов португальских хронистов (Коуту объясняет его подкупом «мавров»).",
+   "en": "Campos, following Barros, names Mahmud Shah as the governor's overlord, though Nusrat Shah reigned in 1528; the sacrifice story comes from Portuguese chroniclers (Couto explains it by bribery of the 'Moors')."
+  }
+ },
+ {
+  "id": "hv-1529-ghaghra",
+  "date": {
+   "year": 1529,
+   "month": 5,
+   "day": 6,
+   "precision": "exact"
+  },
+  "title": {
+   "ru": "Битва на Гогре и мир Бабура с Нусрат-шахом",
+   "en": "The battle on the Gogra and Babur's peace with Nusrat Shah"
+  },
+  "text": {
+   "ru": "Афганцы Махмуда Лоди, поддержанные Бенгалией, пытаются вернуть Индостан; бенгальское войско с лодками и слоном стоит на острове у слияния Гогры и Ганги. Бабур переправляется, и в начале мая 1529 г. бенгальцы отступают. Бабур отметит, что бенгальцы славятся как пушкари, но стреляют «наугад, не целясь». Нусрат-шах шлёт посла, и наступающие дожди и дела на западе склоняют победителя к миру: Бенгалия обещает не помогать афганцам, а границы остаются прежними.",
+   "en": "Mahmud Lodi's Afghans, backed by Bengal, try to regain Hindustan; the Bengal army with boats and an elephant holds an island near the meeting of the Gogra and the Ganga. Babur crosses, and in early May 1529 the Bengalis fall back. Babur notes that Bengalis are famed as gunners but fire 'at random, not at a mark'. Nusrat Shah sends an envoy, and the coming rains and business in the west incline the victor to peace: Bengal promises not to help the Afghans, and the frontiers remain as they were."
+  },
+  "kind": "war",
+  "region": [
+   "bengal",
+   "north-india"
+  ],
+  "persons": [
+   "hp-babur",
+   "hp-nusrat-shah",
+   "hp-mahmud-lodi"
+  ],
+  "places": [],
+  "sources": [
+   "Babur-nama, tr. Beveridge, II (1922), p. 667–676",
+   "Stewart, History of Bengal (1813), p. 115–116"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P14",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Стюарт ставит бегство афганцев «у Хидери» и мир в 936 г. х. (1529/30); Бабур даёт день боя — 6 мая 1529 г. (по ночным событиям 5 мая).",
+   "en": "Stewart places the Afghan rout 'at Hideri' and the peace in AH 936 (1529/30); Babur gives the battle day as 6 May 1529 (after the events of the night of 5 May)."
+  }
+ },
+ {
+  "id": "hv-1530-kadam-rasul",
+  "date": {
+   "year": 1530,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Кадам-расул: след стопы Пророка в Гауде",
+   "en": "Qadam Rasul: the Prophet's footprint at Gauda"
+  },
+  "text": {
+   "ru": "Нусрат-шах строит в цитадели Гауды небольшое святилище Кадам-расул для камня со следом стопы Пророка, привезённого, по преданию, из Аравии. Купольный павильон с верандой стоит у самого вала, недалеко от ворот Дакхил-дарваза. Для мусульман Гауды это место паломничества; у индусов того же времени есть свои святые следы стоп — Вишнупада в Гае, которую посетил Нимай.",
+   "en": "Nusrat Shah builds within the citadel of Gauda a small shrine, the Qadam Rasul, for a stone bearing the Prophet's footprint, brought, tradition says, from Arabia. The domed pavilion with its veranda stands near the rampart, not far from the Dakhil Darwaza gate. For the Muslims of Gauda it is a place of pilgrimage; the Hindus of the same age have their own sacred footprints — the Vishnupada at Gaya, which Nimai visited."
+  },
+  "kind": "building",
+  "region": "bengal",
+  "persons": [
+   "hp-nusrat-shah"
+  ],
+  "places": [
+   "#gauda",
+   "#gaya"
+  ],
+  "sources": [
+   "Abid Ali, Memoirs of Gaur and Pandua (1931), p. 35",
+   "Stewart, History of Bengal (1813), p. 118",
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 130–132"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-gauda-citadel"
+  ],
+  "period": "P14",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Абид Али — 1530 г. (937 г. х.); Стюарт — «воздвигнут в 939 г.» (1532/33).",
+   "en": "Abid Ali gives 1530 (AH 937); Stewart 'erected in 939' (1532/33)."
+  }
+ },
+ {
+  "id": "hv-1530-saptagram-mosque",
+  "date": {
+   "year": 1530,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Соборная мечеть Нусрат-шаха в Саптаграме",
+   "en": "Nusrat Shah's congregational mosque at Saptagram"
+  },
+  "text": {
+   "ru": "В порту Саптаграм, торговом сердце западной Бенгалии, Нусрат-шах ставит соборную мечеть. Город живёт смешанно: купцы-индусы, мусульманские чиновники, моряки со всех берегов. Неподалёку, в доме купца Уддхараны Датты, Нитьянанда с преданными подолгу и без помех пел киртан — мечеть и киртан звучали в одном городе.",
+   "en": "In the port of Saptagram, the trading heart of western Bengal, Nusrat Shah builds a congregational mosque. The town lives mixed: Hindu merchants, Muslim officials, sailors from every coast. Nearby, in the house of the merchant Uddharana Datta, Nityananda and the devotees sang kirtan long and unhindered — mosque and kirtan sounded in the same town."
+  },
+  "kind": "building",
+  "region": "bengal",
+  "persons": [
+   "hp-nusrat-shah",
+   "@nityananda",
+   "@uddharana-datta"
+  ],
+  "places": [
+   "#saptagrama"
+  ],
+  "sources": [
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 239 (через socform-facts)"
+  ],
+  "hagiography": [
+   "ЧБ Антья 5.443–468"
+  ],
+  "lila_events": [],
+  "items": [
+   "mc-ports-chittagong-satgaon"
+  ],
+  "period": "P14",
+  "evidence": "epoch-source"
+ },
+ {
+  "id": "hv-1530-babur-death",
+  "date": {
+   "year": 1530,
+   "month": 12,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Смерть Бабура; на престол восходит Хумаюн",
+   "en": "Death of Babur; Humayun ascends the throne"
+  },
+  "text": {
+   "ru": "В Агре умирает Бабур, и падишахом становится его сын Хумаюн. Афганские вожди тотчас поднимаются вновь: Махмуд Лоди берёт Джаунпур, в Бихаре набирает силу Шер-хан Сур, а султан Гуджарата Бахадур-шах грозит самой Агре. Нусрат-шах, вопреки миру с Бабуром, помогает афганцам и в 1532 г. шлёт посла в Гуджарат заключать союз.",
+   "en": "Babur dies at Agra, and his son Humayun becomes emperor. The Afghan chiefs rise again at once: Mahmud Lodi takes Jaunpur, Sher Khan Sur grows strong in Bihar, and Sultan Bahadur Shah of Gujarat threatens Agra itself. Nusrat Shah, despite his peace with Babur, aids the Afghans and in 1532 sends an envoy to Gujarat to make an alliance."
+  },
+  "kind": "political",
+  "region": "north-india",
+  "persons": [
+   "hp-babur",
+   "hp-humayun",
+   "hp-mahmud-lodi",
+   "hp-sher-shah",
+   "hp-nusrat-shah"
+  ],
+  "places": [
+   "#agra"
+  ],
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 116–117"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P14",
+  "evidence": "later-chronicle"
+ },
+ {
+  "id": "hv-1532-nusrat-death",
+  "date": {
+   "year": 1532,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Нусрат-шах убит у гробницы отца",
+   "en": "Nusrat Shah killed at his father's tomb"
+  },
+  "text": {
+   "ru": "Нусрат-шах, придя помолиться к гробнице отца в Гауде, пригрозил наказать провинившегося евнуха; товарищи того, измученные его гневом, убили султана прежде, чем он вернулся во дворец. На трон знать возводит его сына Ала-ад-дина Фируз-шаха, но через три месяца юношу убивает родной дядя — Махмуд, один из восемнадцати сыновей Хусейн-шаха. Так «обычай Бенгалии», о котором писал Бабур, напомнил о себе всего за год до ухода Махапрабху.",
+   "en": "Nusrat Shah, coming to pray at his father's tomb in Gauda, threatened to punish an offending eunuch; the man's fellows, worn out by his temper, killed the sultan before he returned to the palace. The nobles enthrone his son Ala-ud-din Firuz Shah, but three months later the youth is killed by his own uncle Mahmud, one of Husain Shah's eighteen sons. So the 'custom of Bengal' Babur wrote of reasserted itself just a year before Mahaprabhu's departure."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "hp-nusrat-shah",
+   "hp-firuz-shah-iii",
+   "hp-mahmud-shah-iii"
+  ],
+  "places": [
+   "#gauda"
+  ],
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 117–118",
+   "Sarkar (ed.), History of Bengal II (1948), p. 152–160 (через scholarship-facts № 99)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-hl-who-kills-the-king",
+   "mc-habshi-court"
+  ],
+  "period": "P14",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Саркар: Нусрат — до 1532 г., Фируз — 1532–33, Махмуд — с 1533; Стюарт: убийство Нусрата в 940 г. х. (1533/34), иные историки — в 943 г. х.",
+   "en": "Sarkar: Nusrat until 1532, Firuz 1532–33, Mahmud from 1533; Stewart puts Nusrat's murder in AH 940 (1533/34), other historians in AH 943."
+  }
+ },
+ {
+  "id": "hv-1533-mahaprabhu-disappearance",
+  "date": {
+   "year": 1533,
+   "month": 6,
+   "day": 29,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Сокрытие Махапрабху в Пури",
+   "en": "Mahaprabhu's disappearance in Puri"
+  },
+  "text": {
+   "ru": "В месяц ашадха 1533 г. (Шака 1455) в Пури Шри Чайтанья Махапрабху скрывается от глаз мира; жития по-разному говорят о том, как это произошло, и единодушны в одном — Господь вошёл в Свою вечную лилу. В Гауде в том же году новый султан Махмуд-шах, убивший племянника, принимает португальских послов и вскоре велит их схватить; Пратапарудре, утратившему южные земли, остаётся несколько лет жизни. Для преданных Бенгалии и Ориссы начинается время разлуки, и они собирают воспоминания, из которых родятся жития.",
+   "en": "In the month of Ashadha 1533 (Shaka 1455) Sri Chaitanya Mahaprabhu withdraws from the world's sight in Puri; the hagiographies speak differently of how it happened and agree on one thing — the Lord entered His eternal lila. In Gauda that same year the new sultan Mahmud Shah, who has killed his nephew, receives Portuguese envoys and soon orders them seized; Prataparudra, bereft of his southern lands, has a few years left to live. For the devotees of Bengal and Orissa the time of separation begins, and they gather the memories from which the hagiographies will be born."
+  },
+  "kind": "religious",
+  "region": "orissa",
+  "persons": [
+   "@mahaprabhu",
+   "@prataparudra",
+   "hp-mahmud-shah-iii"
+  ],
+  "places": [
+   "#puri"
+  ],
+  "sources": [
+   "Majumdar, Śrīcaitanyacaritera upādāna (1959), гл. 1 (хронология; через scholarship-facts № 106–110)"
+  ],
+  "hagiography": [
+   "Лочан Дас, «Чайтанья-мангала» (изд. 1983), заключительная часть",
+   "ЧЧ Антья 20 (последние лилы)"
+  ],
+  "lila_events": [
+   "ev-lord-disappearance",
+   "ev-devotees-lament-after-disappearance"
+  ],
+  "items": [],
+  "period": "P15",
+  "evidence": "hagiography",
+  "disputed": {
+   "ru": "Б. Маджумдар переводит традиционную дату (31 ашадха 1455 г. шаки) в 29 июня 1533 г. (юлиан.); жития называют разные лунные дни и разные обстоятельства ухода.",
+   "en": "B. Majumdar converts the traditional date (31 Ashadha, Shaka 1455) to 29 June 1533 (Julian); the hagiographies give different lunar days and circumstances of the departure."
+  }
+ },
+ {
+  "id": "hv-1533-melo-embassy-seized",
+  "date": {
+   "year": 1533,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Посольство Мелу схвачено в Читтагонге",
+   "en": "Melo's embassy seized at Chittagong"
+  },
+  "text": {
+   "ru": "Мартин Афонсу де Мелу приходит в Читтагонг с пятью кораблями и шлёт в Гауду посла с дарами — конями, парчой и ящиками розовой воды. Махмуд-шах, мучимый, как говорили, раскаянием за убийство племянника, узнаёт среди даров розовую воду, награбленную португальским корсаром с мусульманского судна, и приходит в ярость. Его чиновник приглашает капитана и сорок португальцев на пир во дворе с верандами, сам уходит, сославшись на недомогание, и гостей встречают стрелами и выстрелами. Выживших в цепях ведут в Гауду, послов бросают в темницу.",
+   "en": "Martim Afonso de Melo arrives at Chittagong with five ships and sends an envoy to Gauda with gifts — horses, brocade and boxes of rose water. Mahmud Shah, gnawed, people said, by remorse for his nephew's murder, recognises among the gifts rose water plundered by a Portuguese corsair from a Muslim ship, and flies into a rage. His officer invites the captain and forty Portuguese to a feast in a courtyard ringed by verandas, leaves pleading illness, and the guests are met with arrows and gunfire. The survivors are led in chains to Gauda; the envoys are thrown into prison."
+  },
+  "kind": "foreign",
+  "region": [
+   "bengal",
+   "sea"
+  ],
+  "persons": [
+   "hp-martim-afonso-de-melo",
+   "hp-mahmud-shah-iii"
+  ],
+  "places": [
+   "#chattagrama",
+   "#gauda"
+  ],
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 33–35"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-hl-rose-water-embassy",
+   "mc-hl-harmad-armada"
+  ],
+  "period": "P15",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Год экспедиции: Корреа — 1533, Баррош — 1534, Фариа-и-Соуза — 1538 (Кампос следует Корреа).",
+   "en": "The year of the expedition: Correa 1533, Barros 1534, Faria y Sousa 1538 (Campos follows Correa)."
+  }
+ },
+ {
+  "id": "hv-1534-chittagong-burned",
+  "date": {
+   "year": 1534,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Португальцы жгут Читтагонг",
+   "en": "The Portuguese burn Chittagong"
+  },
+  "text": {
+   "ru": "Губернатор Гоа Нуну да Кунья шлёт девять кораблей под началом Антониу да Силва Менезеша с требованием освободить пленников за месяц — иначе война «огнём и кровью». Махмуд-шах не отпускает Мелу, но просит прислать ему португальских плотников и ювелиров. Месяц истекает, и Менезеш сжигает большую часть Читтагонга, убивая и уводя людей. С тех пор слово «фиринги» на бенгальском побережье звучит как угроза.",
+   "en": "The Governor of Goa, Nuno da Cunha, sends nine ships under António da Silva Menezes with a demand to free the prisoners within a month — or war 'with fire and blood'. Mahmud Shah does not release Melo but asks for Portuguese carpenters and jewellers. The month runs out, and Menezes burns most of Chittagong, killing and carrying off people. From then on the word 'firingi' sounds like a threat on the Bengal coast."
+  },
+  "kind": "foreign",
+  "region": [
+   "bengal",
+   "sea"
+  ],
+  "persons": [
+   "hp-mahmud-shah-iii",
+   "hp-martim-afonso-de-melo"
+  ],
+  "places": [
+   "#chattagrama"
+  ],
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 35–36"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-hl-harmad-armada"
+  ],
+  "period": "P15",
+  "evidence": "scholarship"
+ },
+ {
+  "id": "hv-1534-surajgarh",
+  "date": {
+   "year": 1534,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Шер-хан громит бенгальское войско в Бихаре",
+   "en": "Sher Khan routs the Bengal army in Bihar"
+  },
+  "text": {
+   "ru": "Наместник Хаджипура Махдум-и-Алам восстаёт против Махмуд-шаха и сближается с Шер-ханом, регентом Бихара. Махмуд-шах посылает против Шер-хана наместника Монгхира Кутб-хана; тот гибнет от стрелы, упав со слона, и войско бежит, бросив слонов и пушки. Новая армия под началом его сына Ибрахим-хана осаждает Шер-хана в глинобитной крепости Бихара, но после многомесячной осады Шер-хан делает вылазку и разбивает бенгальцев. С этого дня, скажет Стюарт, начинается падение Бенгальского царства.",
+   "en": "Makhdum-i-Alam, governor of Hajipur, rebels against Mahmud Shah and draws close to Sher Khan, regent of Bihar. Mahmud Shah sends the governor of Monghyr, Qutb Khan, against Sher Khan; he is killed by an arrow and falls from his elephant, and his army flees, abandoning elephants and guns. A new army under his son Ibrahim Khan besieges Sher Khan in the mud fort of Bihar, but after a siege of months Sher Khan sallies out and routs the Bengalis. From this day, Stewart says, the fall of the Bengal kingdom begins."
+  },
+  "kind": "war",
+  "region": [
+   "bengal",
+   "north-india"
+  ],
+  "persons": [
+   "hp-sher-shah",
+   "hp-mahmud-shah-iii",
+   "hp-makhdum-i-alam"
+  ],
+  "places": [
+   "#munger"
+  ],
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 118–120"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P15",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Стюарт ставит разгром в конец 942 г. х. (1535/36); обычно битву у Сураджгарха датируют 1534 г.",
+   "en": "Stewart puts the rout at the end of AH 942 (1535/36); the battle of Surajgarh is usually dated 1534."
+  }
+ },
+ {
+  "id": "hv-1535-teliagarhi-portuguese",
+  "date": {
+   "year": 1535,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Португальцы обороняют проходы Телиагархи",
+   "en": "The Portuguese defend the Teliagarhi passes"
+  },
+  "text": {
+   "ru": "В Саптаграм приходит португальский капитан Диогу Ребелу и грозит сделать с портом то же, что с Читтагонгом; Махмуд-шах, теснимый Шер-ханом, теперь сам ищет дружбы, отпускает двадцать два пленника и шлёт посла в Гоа. Впервые португальское судно поднимается по Хугли до самой Гауды. Португальцы с пушками обороняют проходы Телиагархи и Сикригали у Раджмахала — «ворота Бенгалии» между Гангой и горами; но Шер-хан обходит их другой дорогой, и султан откупается от него огромной суммой.",
+   "en": "The Portuguese captain Diogo Rebelo arrives at Saptagram and threatens to do to the port what was done to Chittagong; Mahmud Shah, pressed by Sher Khan, now seeks friendship himself, frees twenty-two prisoners and sends an envoy to Goa. For the first time a Portuguese vessel sails up the Hugli to Gauda itself. Portuguese with guns defend the passes of Teliagarhi and Sikrigali near Rajmahal — the 'gates of Bengal' between the Ganga and the hills; but Sher Khan goes round by another road, and the sultan buys him off with a huge sum."
+  },
+  "kind": "war",
+  "region": [
+   "bengal",
+   "sea"
+  ],
+  "persons": [
+   "hp-mahmud-shah-iii",
+   "hp-sher-shah",
+   "hp-martim-afonso-de-melo"
+  ],
+  "places": [
+   "#saptagrama",
+   "#gauda"
+  ],
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 36–39",
+   "Stewart, History of Bengal (1813), p. 120"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P15",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Выкуп — «тринадцать лакхов золотом» (Каштаньеда); Кампос обсуждает, в какой монете считать. Даты похода у португальцев и Стюарта расходятся на год-два (1535–1537).",
+   "en": "The ransom was 'thirteen lakhs of gold' (Castanheda); Campos discusses which coin is meant. Portuguese and Stewart's dates differ by a year or two (1535–1537)."
+  }
+ },
+ {
+  "id": "hv-1536-portuguese-customs-houses",
+  "date": {
+   "year": 1536,
+   "precision": "range",
+   "to": 1537
+  },
+  "title": {
+   "ru": "Первые поселения португальцев: таможни Читтагонга и Саптаграма",
+   "en": "The first Portuguese settlements: the custom-houses of Chittagong and Saptagram"
+  },
+  "text": {
+   "ru": "В благодарность за помощь Махмуд-шах не позволяет португальцам строить крепости, но даёт им фактории и таможни: Нуну Фернандиш Фрейре становится начальником таможни Читтагонга с землёй и домами, с правом брать ренту с мусульман и индусов, а таможню Саптаграма получает Жуан Корреа. Жители дивятся такой власти чужеземцев. Так возникли «Большая гавань» (Порту-Гранди, Читтагонг) и «Малая гавань» (Порту-Пекену, у Саптаграма) — начало португальской Бенгалии.",
+   "en": "In gratitude for their help Mahmud Shah does not let the Portuguese build forts but grants them factories and custom-houses: Nuno Fernandes Freire becomes chief of the Chittagong custom-house with land and houses and the right to collect rent from Muslims and Hindus, and João Correa receives the custom-house of Saptagram. The people marvel at the power given to foreigners. So arose the 'Great Haven' (Porto Grande, Chittagong) and the 'Little Haven' (Porto Pequeno, near Saptagram) — the beginning of Portuguese Bengal."
+  },
+  "kind": "foreign",
+  "region": [
+   "bengal",
+   "sea"
+  ],
+  "persons": [
+   "hp-mahmud-shah-iii",
+   "hp-martim-afonso-de-melo"
+  ],
+  "places": [
+   "#chattagrama",
+   "#saptagrama"
+  ],
+  "sources": [
+   "Campos, History of the Portuguese in Bengal (1919), p. 39",
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 218–221"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-ports-chittagong-satgaon"
+  ],
+  "period": "P15",
+  "evidence": "scholarship"
+ },
+ {
+  "id": "hv-1538-gauda-falls",
+  "date": {
+   "year": 1538,
+   "month": 4,
+   "day": 6,
+   "precision": "exact"
+  },
+  "title": {
+   "ru": "Падение Гауды: Шер-хан берёт столицу",
+   "en": "The fall of Gauda: Sher Khan takes the capital"
+  },
+  "text": {
+   "ru": "Шер-хан снова идёт на Бенгалию, требуя дани, которой Махмуд-шах не обещал. Его полководец Хавас-хан осаждает Гауду; в городе голод, и султан на быстроходной лодке бежит в Хаджипур. Шестого апреля 1538 г. столица сдаётся; афганцы грабят её и убивают многих жителей. Город, который португалец Баррош описывал как тянущийся на три лиги вдоль Ганги, с огромным населением, переживает свой последний расцвет; раненый Махмуд-шах умирает в лагере Хумаюна.",
+   "en": "Sher Khan marches on Bengal again, demanding a tribute Mahmud Shah had never promised. His general Khawas Khan besieges Gauda; famine grips the city, and the sultan escapes by a fast boat to Hajipur. On 6 April 1538 the capital surrenders; the Afghans plunder it and kill many of its people. The city the Portuguese Barros described as stretching three leagues along the Ganga, with a vast population, has seen its last flowering; the wounded Mahmud Shah dies in Humayun's camp."
+  },
+  "kind": "war",
+  "region": "bengal",
+  "persons": [
+   "hp-sher-shah",
+   "hp-mahmud-shah-iii",
+   "hp-humayun"
+  ],
+  "places": [
+   "#gauda",
+   "#hajipur"
+  ],
+  "sources": [
+   "Sarkar (ed.), History of Bengal II (1948), p. 152–160 (через scholarship-facts № 99)",
+   "Stewart, History of Bengal (1813), p. 120–121",
+   "Campos, History of the Portuguese in Bengal (1919), p. 40–41",
+   "Varthema, Travels (Hakluyt, 1863), p. 211 n. (Баррош в прим. Бадджера; через primary-facts № 143)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-gauda-citadel"
+  ],
+  "period": "P15",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Саркар — 6 апреля 1538 г.; Стюарт — 13 фарвардина 944 г. х. (весна 1537/38). Население по Баррошу — «1 200 000 семейств» — явное преувеличение; Пиреш и Барбоза писали о ~40 тыс. жителей.",
+   "en": "Sarkar: 6 April 1538; Stewart: 13 Farwardin AH 944 (spring 1537/38). Barros's '1,200,000 families' is plainly exaggerated; Pires and Barbosa wrote of ~40,000 inhabitants."
+  }
+ },
+ {
+  "id": "hv-1538-humayun-jannatabad",
+  "date": {
+   "year": 1538,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Хумаюн в Гауде: «город рая» и три месяца праздности",
+   "en": "Humayun in Gauda: the 'city of paradise' and three idle months"
+  },
+  "text": {
+   "ru": "Взяв Чунар, Хумаюн идёт в Бенгалию, Шер-хан отходит, и падишах вступает в опустошённую Гауду. Он велит читать хутбу со своим именем, бить новую монету и переименовывает город в Джаннатабад — «город рая». Говорили, что дворцы там были с фонтанами, садами и полами в китайских изразцах. Три месяца Хумаюн проводит в удовольствиях, пока наступают дожди, войско тает от сырости и болезней, а Шер-хан перерезает дорогу назад.",
+   "en": "Having taken Chunar, Humayun marches into Bengal, Sher Khan withdraws, and the emperor enters ravaged Gauda. He has the khutba read in his name, strikes new coins and renames the city Jannatabad — 'city of paradise'. Its palaces, people said, had fountains, gardens and floors of Chinese tiles. Humayun spends three months in pleasure while the rains set in, his army melts away from damp and sickness, and Sher Khan cuts the road back."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "hp-humayun",
+   "hp-sher-shah"
+  ],
+  "places": [
+   "#gauda"
+  ],
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 121–124",
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 215–216"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-gauda-citadel"
+  ],
+  "period": "P15",
+  "evidence": "later-chronicle"
+ },
+ {
+  "id": "hv-1539-chausa",
+  "date": {
+   "year": 1539,
+   "month": 6,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Чауса: Шер-хан разбивает Хумаюна",
+   "en": "Chausa: Sher Khan defeats Humayun"
+  },
+  "text": {
+   "ru": "На обратном пути Хумаюн почти три месяца стоит против укреплений Шер-хана у Чаусы на реке Кармнаса. Заключается мир: падишах уступает Бенгалию и Бихар, а Шер-хан клянётся на Коране не трогать уходящее войско. Но той же ночью афганцы нападают на лагерь, тысячи моголов гибнут в реке, сам Хумаюн едва спасается. Шер-хан провозглашает себя шахом; через год у Каннауджа он окончательно изгонит Хумаюна из Индостана.",
+   "en": "On the way back Humayun stands for almost three months facing Sher Khan's entrenchments at Chausa on the Karmnasa river. Peace is made: the emperor cedes Bengal and Bihar, and Sher Khan swears on the Quran not to harm the departing army. But that very night the Afghans fall on the camp, thousands of Mughals perish in the river, and Humayun himself barely escapes. Sher Khan proclaims himself Shah; a year later at Kannauj he will drive Humayun out of Hindustan for good."
+  },
+  "kind": "war",
+  "region": "north-india",
+  "persons": [
+   "hp-sher-shah",
+   "hp-humayun"
+  ],
+  "places": [],
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 124–125",
+   "Campos, History of the Portuguese in Bengal (1919), p. 41"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P15",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Кампос по португальским хроникам смешивает Чаусу и битву при Каннаудже (1540); Стюарт описывает Чаусу как «Chowsar».",
+   "en": "Campos, following the Portuguese chroniclers, conflates Chausa with the battle of Kannauj (1540); Stewart calls Chausa 'Chowsar'."
+  }
+ },
+ {
+  "id": "hv-1540-prataparudra-death",
+  "date": {
+   "year": 1540,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Кончина Пратапарудры",
+   "en": "Death of Prataparudra"
+  },
+  "text": {
+   "ru": "Пратапарудра переживает Махапрабху примерно на шесть лет. Храмовая хроника помнит его мудрым и учёным царём, любителем богословских бесед и строителем храмов; при нём, по той же хронике, «Чайтанья Махапрабху пришёл из Надии к храму Джаганнатхи». Для вайшнавов он — царь, которому Господь даровал объятие на Ратха-ятре, когда тот, переодетый простым служителем, читал стихи «Гопи-гиты». С его смертью кончается золотой век Пури, а держава гаджапати клонится к смуте.",
+   "en": "Prataparudra outlives Mahaprabhu by about six years. The temple chronicle remembers him as a wise and learned king, fond of theological discussion and a builder of temples; in his time, the same chronicle says, 'Chaitanya Mahaprabhu came from Nadia to the temple of Jagannatha'. For Vaishnavas he is the king whom the Lord embraced at the Ratha-yatra when, dressed as a humble servant, he recited verses of the Gopi-gita. With his death Puri's golden age ends, and the Gajapati state leans toward turmoil."
+  },
+  "kind": "political",
+  "region": "orissa",
+  "persons": [
+   "@prataparudra",
+   "@mahaprabhu"
+  ],
+  "places": [
+   "#puri",
+   "#cuttack"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 334 (через scholarship-facts № 143)",
+   "Stirling, As. Res. XV (1825), p. 121–122 (через primary-facts № 138)"
+  ],
+  "hagiography": [
+   "ЧЧ Мадхья 14.4–18"
+  ],
+  "lila_events": [
+   "ev-prataparudra-mercy"
+  ],
+  "items": [
+   "mc-gajapati-court"
+  ],
+  "period": "P15",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "По расчёту М. Чакраварти — начало 1540 г.; в заголовке главы у Банерджи — 1497–1541; Стерлинг по хронике — 1524.",
+   "en": "By M. Chakravarti's reckoning, early 1540; Banerji's chapter title has 1497–1541; Stirling, following the chronicle, 1524."
+  }
+ },
+ {
+  "id": "hv-1541-govinda-vidyadhara-usurps",
+  "date": {
+   "year": 1541,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Говинда Видьядхара истребляет род Пратапарудры",
+   "en": "Govinda Vidyadhara destroys Prataparudra's line"
+  },
+  "text": {
+   "ru": "После смерти Пратапарудры на трон садятся его малолетние сыновья, но министр Говинда Видьядхара, по хронике, убивает их одного за другим и сам становится царём, основав династию Бхои. Солнечная династия Капилендры, при которой Махапрабху жил в Пури, пресекается. Сын Пратапарудры Пурушоттама Джана (Бада Джана), знакомый по житиям, тоже исчезает со сцены в эти годы.",
+   "en": "After Prataparudra's death his young sons take the throne, but the minister Govinda Vidyadhara, the chronicle says, kills them one after another and becomes king himself, founding the Bhoi dynasty. Kapilendra's solar dynasty, under which Mahaprabhu lived in Puri, comes to an end. Prataparudra's son Purushottama Jana (Bada Jana), known from the hagiographies, also vanishes from the scene in these years."
+  },
+  "kind": "political",
+  "region": "orissa",
+  "persons": [
+   "hp-govinda-vidyadhara",
+   "@purushottama-jana"
+  ],
+  "places": [
+   "#cuttack"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 334",
+   "Stirling, As. Res. XV (1825), p. 122–123 (через primary-facts № 140)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-gajapati-court"
+  ],
+  "period": "P15",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Хроника говорит о 32 сыновьях Пратапарудры и истреблении всех — вероятно, преувеличение; имена двух царевичей-преемников (Калуа-дева, Какхаруа-дева) известны из поздних источников.",
+   "en": "The chronicle speaks of Prataparudra's 32 sons all being killed — probably exaggerated; the names of two successor princes (Kalua Deva, Kakharua Deva) come from late sources."
+  }
+ },
+ {
+  "id": "hv-1542-satgaon-sur",
+  "date": {
+   "year": 1542,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Саптаграм под властью Суров",
+   "en": "Saptagram under the Surs"
+  },
+  "text": {
+   "ru": "При Ислам-шахе Суре, сыне Шер-шаха, Саптаграм окончательно входит в державу Суров; монетный двор города работает ещё до 1550 г. Порт живёт прежней жизнью — вывозит рис, ткани, лак, сахар, — но русло Сарасвати мелеет, и торговля понемногу уходит к португальскому Хугли. Здесь, в доме Уддхараны Датты и вокруг, ещё живы спутники Нитьянанды, видевшие Махапрабху.",
+   "en": "Under Islam Shah Sur, Sher Shah's son, Saptagram passes finally into the Sur dominion; the town's mint works until 1550. The port goes on as before — shipping rice, cloth, lac, sugar — but the Sarasvati channel silts up, and trade slowly moves to Portuguese Hugli. Here, in and around Uddharana Datta's house, Nityananda's companions who had seen Mahaprabhu still live."
+  },
+  "kind": "economic",
+  "region": "bengal",
+  "persons": [
+   "hp-islam-shah-sur"
+  ],
+  "places": [
+   "#saptagrama"
+  ],
+  "sources": [
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 221–222",
+   "Banglapedia, ст. «Satgaon» (через scholarship-facts № 178)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-ports-chittagong-satgaon"
+  ],
+  "period": "P15",
+  "evidence": "scholarship"
+ },
+ {
+  "id": "hv-1545-sher-shah-death",
+  "date": {
+   "year": 1545,
+   "month": 5,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Гибель Шер-шаха под Калинджаром",
+   "en": "Sher Shah killed at Kalinjar"
+  },
+  "text": {
+   "ru": "Осаждая крепость Калинджар в Бунделкханде, Шер-шах гибнет от взрыва разорвавшейся бомбы. Пять лет его правления оставили по себе дороги с караван-сараями, почтовые станции и серебряную рупию, которая переживёт и его династию. Бенгалией при Сурах правят наместники; в стране — относительный мир, при котором вайшнавы Бенгалии и Ориссы продолжают собирать память о Махапрабху.",
+   "en": "Besieging the fortress of Kalinjar in Bundelkhand, Sher Shah is killed by the explosion of a shell. His five years of rule left roads with caravanserais, post stations and a silver rupee that would outlast his dynasty. Under the Surs Bengal is ruled by governors; the land enjoys a relative peace in which the Vaishnavas of Bengal and Orissa go on gathering the memory of Mahaprabhu."
+  },
+  "kind": "political",
+  "region": "north-india",
+  "persons": [
+   "hp-sher-shah"
+  ],
+  "places": [],
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 144"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P15",
+  "evidence": "later-chronicle"
+ },
+ {
+  "id": "hv-1550-ganga-shifts-east",
+  "date": {
+   "year": 1550,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Ганга уходит на восток: мелеет Бхагиратхи, растёт Падма",
+   "en": "The Ganga turns east: the Bhagirathi silts, the Padma grows"
+  },
+  "text": {
+   "ru": "При Махапрабху главное русло Ганги ещё шло по западному коридору — нынешней Бхагиратхи–Хугли, мимо Навадвипы, Катвы, Тривени; потому все святые места Ганги лежат на западе, а Бхагиратхи и сейчас зовут «Ади-Гангой». На протяжении XVI в. река всё больше уходит на восток, в Падму. Мелеют протоки у Гауды и Сарасвати у Саптаграма, и торговля постепенно переходит к новым гаваням. Для игрока: в юности Нимая у Навадвипы текла полноводная, судоходная «главная» Ганга.",
+   "en": "In Mahaprabhu's day the main channel of the Ganga still ran down the western corridor — the present Bhagirathi–Hugli, past Navadvipa, Katwa and Triveni; that is why all the holy places of the Ganga lie in the west, and the Bhagirathi is still called the 'Adi-Ganga'. Through the sixteenth century the river turns more and more eastward into the Padma. The channels near Gauda and the Sarasvati at Saptagram silt up, and trade gradually moves to new harbours. For the player: in Nimai's youth a full, navigable 'main' Ganga flowed past Navadvipa."
+  },
+  "kind": "natural",
+  "region": "bengal",
+  "persons": [],
+  "places": [
+   "#ganga",
+   "#navadvipa",
+   "#saptagrama",
+   "#gauda"
+  ],
+  "sources": [
+   "Eaton, The Rise of Islam and the Bengal Frontier (1993), ch. 1 (через scholarship-facts № 112)",
+   "Bhaduri, Social Formation in Medieval Bengal (2001), p. 215–216, 222"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-bengal-rivers",
+   "mc-ganga-flood",
+   "mc-river-trade"
+  ],
+  "period": "P15",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Сроки смещения русла и его причины (тектоника, наносы) обсуждаются; процесс шёл столетиями, а не в один год.",
+   "en": "The timing and causes of the shift (tectonics, silting) are debated; the process took centuries, not a single year."
+  }
+ },
+ {
+  "id": "hv-1556-akbar-accession",
+  "date": {
+   "year": 1556,
+   "month": 1,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Воцарение Акбара",
+   "en": "Accession of Akbar"
+  },
+  "text": {
+   "ru": "Хумаюн, вернувший Дели в 1555 г., вскоре умирает, и падишахом в январе 1556 г. становится его тринадцатилетний сын Акбар. Юному государю ещё предстоит отстоять трон, но власть Моголов в Индостане отныне утверждается надолго. Через полвека при Акбаре Бенгалия и Орисса войдут в империю, а его вельможа Ман Сингх в 1590 г. вернёт Пури мирную жизнь.",
+   "en": "Humayun, who regained Delhi in 1555, dies soon after, and in January 1556 his thirteen-year-old son Akbar becomes emperor. The young ruler has yet to defend his throne, but from now on Mughal power in Hindustan is set firm for a long time. Within half a century Bengal and Orissa will join Akbar's empire, and his general Man Singh will restore peace to Puri in 1590."
+  },
+  "kind": "political",
+  "region": "north-india",
+  "persons": [
+   "hp-akbar",
+   "hp-humayun"
+  ],
+  "places": [],
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 149 n.",
+   "Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 323–326 (через cult-facts)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-puri-purushottama-khetra"
+  ],
+  "period": "P15",
+  "evidence": "later-chronicle"
+ },
+ {
+  "id": "hv-1559-mukunda-deva",
+  "date": {
+   "year": 1559,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Мукунда-дева Харичандана — последний независимый царь Ориссы",
+   "en": "Mukunda Deva Harichandana, last independent king of Orissa"
+  },
+  "text": {
+   "ru": "После смут династии Бхои трон Ориссы захватывает военачальник Мукунда-дева Харичандана, родом из Телинганы. Он строит в Катаке девятиярусный дворец, где внизу стоят слоны, а наверху живёт царь, и, по словам венецианца Федеричи, при нём по Ориссе «можно было ходить с золотом в руке» — царь не брал пошлин. В 1565 г. он заключает союз с Акбаром против бенгальского султана Сулеймана Каррани — союз, который обернётся для Ориссы гибелью.",
+   "en": "After the turmoil of the Bhoi dynasty the throne of Orissa is seized by the general Mukunda Deva Harichandana, of Telingana origin. He builds at Cuttack a nine-storeyed palace with elephants below and the king above, and, in the words of the Venetian Federici, under him one 'could walk through Orissa with gold in hand' — the king took no tolls. In 1565 he allies with Akbar against Sulaiman Karrani, Sultan of Bengal — an alliance that will prove Orissa's ruin."
+  },
+  "kind": "political",
+  "region": "orissa",
+  "persons": [
+   "hp-mukunda-deva-harichandana",
+   "hp-akbar",
+   "hp-sulaiman-karrani"
+  ],
+  "places": [
+   "#cuttack"
+  ],
+  "sources": [
+   "Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 322 (через cult-facts)",
+   "J. N. Das Gupta, Bengal in the Sixteenth Century (1914), p. 103 (Федеричи; через dasgupta-facts)",
+   "Stewart, History of Bengal (1813), p. 150"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-cuttack-palace",
+   "mc-hl-nine-storey-palace"
+  ],
+  "period": "P15",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Начало правления — 1557 или 1559 г. по разным расчётам.",
+   "en": "His reign began in 1557 or 1559 by different reckonings."
+  }
+ },
+ {
+  "id": "hv-1568-kalapahar-orissa-falls",
+  "date": {
+   "year": 1568,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Падение Ориссы; Калапахар в Пури",
+   "en": "The fall of Orissa; Kalapahar at Puri"
+  },
+  "text": {
+   "ru": "Пока Акбар занят на западе, Сулейман Каррани вторгается в Ориссу; Мукунда-дева гибнет в смуте, и независимое царство гаджапати перестаёт существовать. Афганский военачальник Калапахар с небольшим отрядом входит в беззащитный Пури, грабит храмовую казну и оскверняет храм; служители заранее укрыли Джаганнатху, но враг, найдя Его, предал Божество огню. Потом почти двести лет жрецы не раз уносили Господа в горы и на острова Чилики. Около 1590 г. царь Кхурды Рамачандра вернул Джаганнатху на Его престол, и его прозвали «вторым Индрадьюмной».",
+   "en": "While Akbar is busy in the west, Sulaiman Karrani invades Orissa; Mukunda Deva dies in the turmoil, and the independent Gajapati kingdom ceases to exist. The Afghan general Kalapahar with a small force enters defenceless Puri, plunders the temple treasury and desecrates the temple; the servants had hidden Jagannatha beforehand, but the enemy found Him and committed the Deity to the fire. For nearly two hundred years afterwards the priests repeatedly carried the Lord away to the hills and the islands of Chilika. Around 1590 King Ramachandra of Khurda restored Jagannatha to His throne and was called 'a second Indradyumna'."
+  },
+  "kind": "war",
+  "region": "orissa",
+  "persons": [
+   "hp-sulaiman-karrani",
+   "hp-kalapahar",
+   "hp-mukunda-deva-harichandana",
+   "@jagannatha-deity",
+   "@indradyumna"
+  ],
+  "places": [
+   "#puri",
+   "#chilika"
+  ],
+  "sources": [
+   "Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 322–326 (через cult-facts)",
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 16–17 n.",
+   "Stewart, History of Bengal (1813), p. 150",
+   "Federici в изд. Hakluyt (1904), V (через primary-facts № 43)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-kalapahar-1568"
+  ],
+  "period": "P15",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Судьба Божества: по одним хроникам, сожжено у моря; по орийским — увезено на слоне к Ганге и сожжено там; предание о спасённом «брахма-падартхе» связывает обновление Божества при Рамачандре с прежним. Дата возвращения в Пури — 1575 (К. Н. Махапатра) или ок. 1590–91 (Кульке, П. Мукерджи).",
+   "en": "The Deity's fate: by some chronicles burnt by the sea; by Oriya ones carried on an elephant to the Ganga and burnt there; the tradition of the rescued brahma-padartha links Ramachandra's renewal of the Deity with the former one. The return to Puri is dated 1575 (K. N. Mahapatra) or c. 1590–91 (Kulke, P. Mukherjee)."
+  }
+ }
+]
