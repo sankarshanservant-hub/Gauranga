@@ -145,7 +145,7 @@
     ru: "Сын Бахлула Лоди. Покорил Джаунпур и Бихар, вышел к границам Бенгалии и заключил с Хусейн-шахом договор о ненападении. Перенёс столицу в Агру."
     en: "Son of Bahlul Lodi. He subdued Jaunpur and Bihar, reached the borders of Bengal and made a non-aggression treaty with Husain Shah. He moved the capital to Agra."
   sources: ["Stewart, History of Bengal (1813), p. 113–114", "Sarkar (ed.), History of Bengal II (1948), p. 145–146"]
-  events: [hv-1489-sikandar-lodi, hv-1495-sharqi-refuge-barh-treaty]
+  events: [hv-1489-sikandar-lodi, hv-1495-sharqi-refuge-barh-treaty, hv-1476-jaunpur-bahlul, hv-1495-sikandar-jaunpur-kabir, hv-1505-kabul-agra-earthquake]
 
 - id: hp-husain-sharqi
   ru: "Хусейн-шах Шарки"
@@ -156,7 +156,7 @@
     ru: "Многолетний соперник Лоди за власть над Индостаном. Разбитый Сикандаром, нашёл приют у Хусейн-шаха Бенгальского, получил содержание и жил в Кахалгаоне; его гробница стояла близ Гауды."
     en: "For years the Lodis' rival for Hindustan. Defeated by Sikandar, he found refuge with Husain Shah of Bengal, received a pension and lived at Kahalgaon; his tomb stood near Gauda."
   sources: ["Stewart, History of Bengal (1813), p. 113", "Sarkar (ed.), History of Bengal II (1948), p. 145"]
-  events: [hv-1495-sharqi-refuge-barh-treaty]
+  events: [hv-1495-sharqi-refuge-barh-treaty, hv-1476-jaunpur-bahlul]
 
 # ───────────── Португальцы ─────────────
 - id: hp-vasco-da-gama
@@ -245,7 +245,7 @@
     ru: "Старший из восемнадцати сыновей Хусейн-шаха; ещё при отце отвоевал Читтагонг у Аракана. Взял Тирхут и Хаджипур, принимал афганских беглецов после Панипата, женился на дочери Ибрахима Лоди, воевал с Бабуром на Гогре и заключил с ним мир. Строил в Гауде Большую Золотую мечеть и Кадам-расул, в Саптаграме — соборную мечеть. Убит дворцовыми евнухами у гробницы отца. Правил в годы, когда Махапрабху жил в Пури."
     en: "Eldest of Husain Shah's eighteen sons; while his father lived he recovered Chittagong from Arakan. He took Tirhut and Hajipur, sheltered Afghan fugitives after Panipat, married Ibrahim Lodi's daughter, fought Babur on the Gogra and made peace with him. He built the Great Golden Mosque and the Qadam Rasul at Gauda and a congregational mosque at Saptagram. He was killed by palace eunuchs at his father's tomb. He reigned in the years Mahaprabhu lived in Puri."
   sources: ["Stewart, History of Bengal (1813), p. 114–118", "Sarkar (ed.), History of Bengal II (1948), p. 152–160", "Babur-nama, tr. Beveridge, II (1922), p. 482–483, 671–676"]
-  events: [hv-1508-yusuf-zulaikha-miniatures, hv-1515-nusrat-heir, hv-1517-chittagong-recovered-paragal, hv-1519-husain-shah-death, hv-1524-nusrat-tirhut-hajipur, hv-1526-panipat, hv-1526-bara-sona-masjid, hv-1529-ghaghra, hv-1530-kadam-rasul, hv-1530-saptagram-mosque, hv-1530-babur-death, hv-1532-nusrat-death]
+  events: [hv-1508-yusuf-zulaikha-miniatures, hv-1515-nusrat-heir, hv-1517-chittagong-recovered-paragal, hv-1519-husain-shah-death, hv-1524-nusrat-tirhut-hajipur, hv-1526-panipat, hv-1526-bara-sona-masjid, hv-1529-ghaghra, hv-1530-kadam-rasul, hv-1530-saptagram-mosque, hv-1530-babur-death, hv-1532-nusrat-death, hv-1526-babur-rulers-of-hindustan]
 
 - id: hp-dhanya-manikya
   ru: "Дханья Маникья"
@@ -334,7 +334,7 @@
     ru: "Правитель Кабула, разбивший Ибрахима Лоди при Панипате (1526). В записках оставил наблюдения о Бенгалии: о «чтимой должности» вместо наследственной власти, о государе, обязанном собрать собственную казну, о бенгальских пушкарях. В 1529 г. на Гогре разбил афганцев и бенгальцев и заключил мир с Нусрат-шахом."
     en: "Ruler of Kabul who defeated Ibrahim Lodi at Panipat (1526). His memoirs record observations on Bengal: the honour paid to the office rather than to hereditary right, the king bound to gather his own treasure, the Bengali gunners. In 1529 on the Gogra he defeated the Afghans and Bengalis and made peace with Nusrat Shah."
   sources: ["Babur-nama, tr. Beveridge, II (1922), p. 472–475, 482–483, 667–676"]
-  events: [hv-1526-panipat, hv-1529-ghaghra, hv-1530-babur-death]
+  events: [hv-1526-panipat, hv-1529-ghaghra, hv-1530-babur-death, hv-1505-kabul-agra-earthquake, hv-1520-saiyidpur, hv-1526-babur-rulers-of-hindustan, hv-1526-afghans-around-mathura, hv-1527-khanwa]
 
 - id: hp-humayun
   ru: "Насир-ад-дин Хумаюн"
@@ -367,7 +367,7 @@
     ru: "Бежал в Бенгалию, был принят Нусрат-шахом. Возглавлял попытки афганцев вернуть Индостан: разбит Бабуром на Гогре (1529), после смерти Бабура занял Джаунпур, затем уступил первенство Шер-хану."
     en: "He fled to Bengal and was received by Nusrat Shah. He led the Afghans' attempts to regain Hindustan: defeated by Babur on the Gogra (1529), he took Jaunpur after Babur's death and later yielded leadership to Sher Khan."
   sources: ["Stewart, History of Bengal (1813), p. 115–117", "Babur-nama, tr. Beveridge, II (1922), p. 667–676"]
-  events: [hv-1526-panipat, hv-1529-ghaghra, hv-1530-babur-death]
+  events: [hv-1526-panipat, hv-1529-ghaghra, hv-1530-babur-death, hv-1527-khanwa]
 
 - id: hp-sher-shah
   ru: "Шер-шах Сур (Шер-хан)"
@@ -931,3 +931,82 @@
     en: "Lived three years in the capital under Achyuta and wrote down from local tradition the history of the Vijayanagara kings from the foundation to his own day, including a detailed account of the battle of Raichur."
   sources: ["Sewell, A Forgotten Empire (1900), p. 291–395"]
   events: [hv-1520-raichur, hv-1530-achyuta-accession]
+
+# ── Этап 2: Северная Индия ──
+- id: hp-bahlul-lodi
+  ru: "Бахлул Лоди"
+  en: "Bahlul Lodi"
+  life: "правил Дели 1451–1489"
+  role: {ru: "султан Дели, основатель династии Лоди", en: "sultan of Delhi, founder of the Lodi dynasty"}
+  summary:
+    ru: "Афганский военачальник, занявший трон Дели после Сайидов. Отнял Джаунпур у Хусейна Шарки и соединил долину Ганги до Бихара под властью Лоди. Отец Сикандара Лоди."
+    en: "An Afghan commander who took the throne of Delhi after the Sayyids. He took Jaunpur from Husain Sharqi and united the Ganga valley as far as Bihar under Lodi rule. Father of Sikandar Lodi."
+  sources: ["Babur-nama, tr. Beveridge II (1922), p. 481"]
+  events: [hv-1476-jaunpur-bahlul]
+
+- id: hp-kabir-hist
+  ru: "Кабир"
+  en: "Kabir"
+  life: "ок. 1440 – ок. 1518 (по Уэсткотту)"
+  role: {ru: "святой-поэт из Каши, ткач", en: "saint-poet of Kashi, a weaver"}
+  summary:
+    ru: "Историческая справка (о его встрече с Джаганнатхой Дасом — в базе лил). Ткач из мусульманской семьи, по преданию ученик Рамананды; пел о Раме-Хари и Его Имени, обличая и обрядоверие брахманов, и мусульманских законников. По преданию, был приведён на суд Сикандара Лоди; умер в Магхаре. Его последователи держали матх в Пури."
+    en: "Historical note (his meeting with Jagannatha Dasa is in the lila database). A weaver of a Muslim family, by tradition a disciple of Ramananda; he sang of Rama-Hari and His Name, denouncing both brahmanical formalism and the Muslim legalists. By tradition he was brought before Sikandar Lodi; he died at Maghar. His followers kept a math in Puri."
+  sources: ["Westcott, Kabir and the Kabir Panth (1907), p. 22–34, 97"]
+  same_as: "@kabir"
+  events: [hv-1495-sikandar-jaunpur-kabir, hv-1518-kabir-maghar]
+
+- id: hp-bodhan
+  ru: "Бодхан (Джодхан), пандит"
+  en: "Bodhan (Jodhan), the pandit"
+  life: "казнён ок. 1490-х"
+  role: {ru: "брахман, казнённый Сикандаром Лоди", en: "brahmana executed by Sikandar Lodi"}
+  summary:
+    ru: "Брахман, утверждавший, по мусульманским хроникам, что вера индусов не менее истинна, чем ислам; за это Сикандар Лоди велел его казнить. Его судьба показывает, чем грозил отказ подчиниться законникам при дворе Лоди."
+    en: "A brahmana who, by the Muslim chronicles, held that the Hindus' faith was no less true than Islam; for this Sikandar Lodi had him executed. His fate shows what refusing the legalists at the Lodi court could cost."
+  sources: ["Westcott, Kabir and the Kabir Panth (1907), p. 33"]
+  events: [hv-1495-sikandar-jaunpur-kabir]
+
+- id: hp-nanak
+  ru: "Гуру Нанак"
+  en: "Guru Nanak"
+  life: "1469 – 1538/39"
+  role: {ru: "основатель сикхской традиции", en: "founder of the Sikh tradition"}
+  summary:
+    ru: "Уроженец Пенджаба, проповедник единого Бога и памятования Его Имени. По сикхским житиям, обошёл Индию; в восточном странствии побывал в Бенаресе, Гае, Камарупе и Пури, где пел гимн-арати. Пережил разорение Сайидпура Бабуром; умер в Картарпуре."
+    en: "A native of the Panjab, preacher of the one God and remembrance of His Name. By the Sikh lives he travelled across India; on his eastern journey he visited Benares, Gaya, Kamarupa and Puri, where he sang his arati hymn. He lived through Babur's sack of Saiyidpur and died at Kartarpur."
+  sources: ["Macauliffe, The Sikh Religion I (1909), p. 1–191"]
+  events: [hv-1506-nanak-at-puri, hv-1520-saiyidpur, hv-1539-nanak-death]
+
+- id: hp-rana-sanga
+  ru: "Рана Санга (Санграма Сингх)"
+  en: "Rana Sanga (Sangram Singh)"
+  life: "правил Меваром 1508–1528"
+  role: {ru: "раджпутский государь Читора", en: "Rajput ruler of Chitor"}
+  summary:
+    ru: "Сильнейший индусский государь севера в 1520-е гг.: разбил Махмуда Хилджи Малвского и отнял его земли. Бабур считал его вторым из двух великих индусских царей после раджи Виджаянагары. Возглавил союз раджпутов против Бабура и был разбит при Кханве (1527)."
+    en: "The strongest Hindu ruler of the north in the 1520s: he defeated Mahmud Khilji of Malwa and took his lands. Babur counted him the second of the two great Hindu kings after the raja of Vijayanagara. He led the Rajput alliance against Babur and was defeated at Khanwa (1527)."
+  sources: ["Babur-nama, tr. Beveridge II (1922), p. 482–483, 557–576"]
+  events: [hv-1526-babur-rulers-of-hindustan, hv-1527-khanwa]
+
+- id: hp-muzaffar-shah-gujarat
+  ru: "Музаффар-шах II Гуджаратский"
+  en: "Muzaffar Shah II of Gujarat"
+  life: "правил 1511–1526"
+  role: {ru: "султан Гуджарата", en: "sultan of Gujarat"}
+  summary:
+    ru: "Султан приморского Гуджарата, соперника португальцев на западном море. Бабур хвалит его учёность в законе и благочестие: он сам переписывал Коран. Умер за несколько дней до Панипата."
+    en: "Sultan of maritime Gujarat, a rival of the Portuguese on the western sea. Babur praises his learning in the law and his piety: he copied the Quran himself. He died a few days before Panipat."
+  sources: ["Babur-nama, tr. Beveridge II (1922), p. 481–482"]
+  events: [hv-1526-babur-rulers-of-hindustan]
+
+- id: hp-mahmud-khilji-malwa
+  ru: "Махмуд II Хилджи Малвский"
+  en: "Mahmud II Khilji of Malwa"
+  life: "правил 1511–1531"
+  role: {ru: "султан Малвы (Манду)", en: "sultan of Malwa (Mandu)"}
+  summary:
+    ru: "Последний султан Малвы из рода Хилджи; разбит и пленён Раной Сангой, потерял большую часть земель. Бабур упоминает его династию как ослабевшую."
+    en: "The last Khilji sultan of Malwa; defeated and captured by Rana Sanga, he lost most of his lands. Babur mentions his dynasty as enfeebled."
+  sources: ["Babur-nama, tr. Beveridge II (1922), p. 482"]
+  events: [hv-1526-babur-rulers-of-hindustan]

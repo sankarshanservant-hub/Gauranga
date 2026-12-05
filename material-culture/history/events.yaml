@@ -2182,3 +2182,182 @@
   items: []
   period: P15
   evidence: later-chronicle
+
+# ═════════════ Этап 2: Северная Индия — Лоди, Кабир, Нанак, Бабур ═════════════
+- id: hv-1476-jaunpur-bahlul
+  date: {year: 1476, precision: circa}
+  title: {ru: "Бахлул Лоди соединяет Джаунпур с Дели", en: "Bahlul Lodi unites Jaunpur with Delhi"}
+  text:
+    ru: "Афганский султан Дели Бахлул Лоди с сыном Сикандаром отнимает Джаунпур у Хусейн-шаха Шарки — последнего государя «восточной» династии, державшей среднее течение Ганги почти столетие. Обе столицы впервые оказываются под одной властью; разбитый Хусейн Шарки уходит в Бихар, а позже находит приют в Бенгалии. Отныне дорога паломников из Бенгалии в Праягу и Каши идёт через земли Лоди."
+    en: "The Afghan sultan of Delhi Bahlul Lodi, with his son Sikandar, takes Jaunpur from Husain Shah Sharqi — the last ruler of the 'Eastern' dynasty which had held the middle Ganga for almost a century. For the first time both capitals are under one power; the defeated Husain Sharqi withdraws to Bihar and later finds refuge in Bengal. From now on the pilgrims' road from Bengal to Prayaga and Kashi runs through Lodi lands."
+  kind: war
+  region: north-india
+  persons: [hp-bahlul-lodi, hp-husain-sharqi, hp-sikandar-lodi]
+  places: ["#prayaga", "#kashi"]
+  sources: ["Babur-nama, tr. Beveridge II (1922), p. 481 (881 г. х. = 1476 г.)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P01
+  evidence: epoch-source
+  disputed: {ru: "Бабур даёт 881 г. х. (1476); поздние историки относят окончательное взятие Джаунпура к 1479 г.", en: "Babur gives 881 AH (1476); later historians place the final capture of Jaunpur in 1479."}
+
+- id: hv-1495-sikandar-jaunpur-kabir
+  date: {year: 1495, precision: year}
+  title: {ru: "Сикандар Лоди в Джаунпуре; суд над Кабиром", en: "Sikandar Lodi at Jaunpur; Kabir before the sultan"}
+  text:
+    ru: "В 1495 г. Сикандар Лоди приходит в Джаунпур усмирять восточные области. По преданию кабирпантхов, и правоверные мусульмане, и брахманы Каши, оскорблённые проповедью ткача Кабира, приводят его на суд султана. Сикандар, известный ревнитель веры, незадолго до того казнил пандита Бодхана (Джодхана), утверждавшего, что и вера индусов истинна. Кабира, по преданию, после испытаний отпускают: мусульманские государи терпимо относились к речам суфиев."
+    en: "In 1495 Sikandar Lodi comes to Jaunpur to subdue the eastern provinces. By the tradition of the Kabir-panthis, both orthodox Muslims and the brahmanas of Kashi, offended by the preaching of the weaver Kabir, bring him before the sultan's court. Sikandar, a known zealot, had shortly before executed the pandit Bodhan (Jodhan), who held that the Hindus' faith too was true. Kabir, by tradition, is released after ordeals: Muslim rulers tolerated the sayings of Sufis."
+  kind: religious
+  region: north-india
+  persons: [hp-sikandar-lodi, hp-kabir-hist, hp-bodhan]
+  places: ["#kashi"]
+  sources: ["Westcott, Kabir and the Kabir Panth (1907), p. 33–34"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P04
+  evidence: later-chronicle
+  disputed: {ru: "Встреча Кабира с Сикандаром известна только из предания; Уэсткотт лишь допускает, что она пришлась на приход султана в Джаунпур в 1495 г.", en: "Kabir's meeting with Sikandar is known only from tradition; Westcott merely suggests that it fell during the sultan's visit to Jaunpur in 1495."}
+
+- id: hv-1505-kabul-agra-earthquake
+  date: {year: 1505, month: 7, day: 5, precision: exact}
+  title: {ru: "Землетрясение от Кабула до Агры", en: "Earthquake from Kabul to Agra"}
+  text:
+    ru: "5 июля 1505 г. (3 сафара 911 г. х.) сильное землетрясение разрушает дома и крепостные стены по всей Кабульской области; Бабур месяц чинит укрепления. По Фириште, в тот же день толчки ощутили и в Агре, только что ставшей резиденцией Сикандара Лоди. Нимаю в Навадвипе было тогда девятнадцать лет: он уже держал собственную школу."
+    en: "On 5 July 1505 (3 Safar 911 AH) a violent earthquake throws down houses and fortress walls all over the Kabul country; Babur spends a month repairing the fortifications. By Firishta, the same day the shock was felt at Agra, newly made Sikandar Lodi's residence. Nimai in Navadvipa was then nineteen and already had His own school."
+  kind: natural
+  region: [north-india, other]
+  persons: [hp-babur, hp-sikandar-lodi]
+  places: ["#agra"]
+  sources: ["Erskine, History of India under Baber and Humayun I (1854), p. 229 и прим. (по Фириште, изд. Бриггса I, p. 579)", "Babur-nama, tr. Beveridge (1922), p. 247"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P05
+  evidence: epoch-source
+  disputed: {ru: "Тождество кабульского землетрясения и толчка в Агре — догадка Эрскина.", en: "That the Kabul earthquake and the shock at Agra were the same is Erskine's conjecture."}
+
+- id: hv-1506-nanak-at-puri
+  date: {year: 1506, precision: circa}
+  title: {ru: "Гуру Нанак у Джаганнатхи (по сикхскому преданию)", en: "Guru Nanak at Jagannatha (by Sikh tradition)"}
+  text:
+    ru: "Сикхские жития («джанамсакхи») рассказывают, что в своём восточном странствии Нанак с музыкантом Марданой прошёл Бенарес, Гаю, Камарупу, а оттуда морем прибыл в Пури. Когда вечером зажгли светильники и началось арати Джаганнатхе, Нанак, по преданию, запел гимн о том, как всё мироздание служит Господу: небо — блюдо, солнце и луна — светильники, звёзды — жемчуг, ветер — опахало, все леса — цветы. Если предание верно, это было ещё до прихода Махапрабху в Пури."
+    en: "The Sikh lives (janamsakhis) tell that on his eastern journey Nanak with the musician Mardana passed Benares, Gaya and Kamarupa, and from there came by sea to Puri. When the lamps were lit in the evening and the arati of Jagannatha began, Nanak, by tradition, sang a hymn of how all creation serves the Lord: the sky is the salver, the sun and moon the lamps, the stars the pearls, the wind the fan, all the forests the flowers. If the tradition is true, this was before Mahaprabhu came to Puri."
+  kind: religious
+  region: [orissa, north-india]
+  persons: [hp-nanak, "@jagannatha-deity"]
+  places: ["#puri", "#kashi", "#gaya"]
+  sources: ["Macauliffe, The Sikh Religion I (1909), p. 73, 81–82"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P05
+  evidence: hagiography
+  disputed: {ru: "Джанамсакхи не дают года; сикхские хронологии относят восточное странствие Нанака примерно к 1500–1510 гг. Историчность похода в Пури не подтверждена документами.", en: "The janamsakhis give no year; Sikh chronologies place Nanak's eastern journey roughly in 1500–1510. The visit to Puri is not confirmed by documents."}
+
+- id: hv-1518-kabir-maghar
+  date: {year: 1518, precision: circa}
+  title: {ru: "Кабир покидает мир в Магхаре", en: "Kabir leaves the world at Maghar"}
+  text:
+    ru: "Глубоким стариком Кабир уходит из Каши в Магхар близ Горакхпура — нарочно туда, где, по поверью, умерший рождается ослом, — чтобы показать: кто носит в сердце Раму, тот не зависит от места смерти. По преданию, индусы и мусульмане спорили о его теле; ныне в Магхаре и гробница, и самадхи. Позже кабирпантхи держали обитель (матх) и в Пури, куда шли на поклонение Джаганнатхе."
+    en: "As a very old man Kabir leaves Kashi for Maghar near Gorakhpur — deliberately the place where, by popular belief, one who dies is reborn as an ass — to show that one who bears Rama in his heart does not depend on the place of death. By tradition, Hindus and Muslims disputed over his body; at Maghar there are now both a tomb and a samadhi. Later the Kabir-panthis kept a math in Puri too, where they went to worship Jagannatha."
+  kind: religious
+  region: north-india
+  persons: [hp-kabir-hist]
+  places: ["#kashi"]
+  sources: ["Westcott, Kabir and the Kabir Panth (1907), p. 22–24 (Магхар), p. 97 (матх в Пури), хронол. таблица (1440–1518)"]
+  hagiography: []
+  lila_events: [ev-kabir-in-puri]
+  items: []
+  period: P14
+  evidence: scholarship
+  disputed: {ru: "Даты жизни Кабира спорны (Уэсткотт: 1440–1518). Орийская «Вайшнава-лиламрита» приводит Кабира в Пури в 24-й анк Пратапарудры (≈1520/21) — позже этой даты.", en: "Kabir's dates are disputed (Westcott: 1440–1518). The Oriya Vaishnava-lilamrita brings Kabir to Puri in Prataparudra's 24th anka (≈1520/21) — later than this date."}
+
+- id: hv-1520-saiyidpur
+  date: {year: 1520, precision: circa}
+  title: {ru: "Бабур разоряет Сайидпур; плач Нанака", en: "Babur sacks Saiyidpur; Nanak's lament"}
+  text:
+    ru: "Во время одного из походов Бабура в Пенджаб его войско берёт городок Сайидпур (ныне Эминабад) и вырезает жителей. По сикхскому преданию, Нанак был тогда в городе, попал в плен, а затем был отпущен; его стихи о Сайидпуре — один из самых горьких откликов эпохи на нашествие Моголов."
+    en: "During one of Babur's expeditions into the Panjab his army takes the town of Saiyidpur (now Eminabad) and massacres its people. By Sikh tradition Nanak was in the town, was taken captive and then released; his verses on Saiyidpur are among the most bitter responses of the age to the Mughal invasion."
+  kind: war
+  region: north-india
+  persons: [hp-babur, hp-nanak]
+  places: []
+  sources: ["Macauliffe, The Sikh Religion I (1909), p. 109–119"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P14
+  evidence: hagiography
+  disputed: {ru: "Год взятия Сайидпура в источниках не указан точно; обычно — 1520–1521 гг.", en: "The year of the sack of Saiyidpur is not stated precisely in the sources; usually 1520–1521."}
+
+- id: hv-1526-babur-rulers-of-hindustan
+  date: {year: 1526, precision: year}
+  title: {ru: "Бабур перечисляет государей Индостана", en: "Babur lists the rulers of Hindustan"}
+  text:
+    ru: "Описывая Индостан после Панипата, Бабур называет пять великих мусульманских государей — афганцев Дели, Гуджарат (Музаффар-шах II, переписчик Корана, умерший за несколько дней до битвы), бессильных Бахмани Декана, Малву (Махмуд Хилджи, разбитый Раной Сангой) и Бенгалию Нусрат-шаха — и двух индусских: раджу Виджаянагары, сильнейшего из всех, и Рану Сангу из Читора. О Бенгалии он пишет с удивлением: там почитают не род, а трон; кто убьёт царя и сядет на его место, тому все подчиняются, а новый государь обязан копить собственную казну. Это взгляд современника на ту Бенгалию, где жили Махапрабху и Его спутники."
+    en: "Describing Hindustan after Panipat, Babur names five great Muslim rulers — the Afghans of Delhi, Gujarat (Muzaffar Shah II, a copyist of the Quran who died a few days before the battle), the powerless Bahmanis of the Deccan, Malwa (Mahmud Khilji, defeated by Rana Sanga) and Nusrat Shah's Bengal — and two Hindu ones: the raja of Vijayanagara, the strongest of all, and Rana Sanga of Chitor. Of Bengal he writes with surprise: there the throne, not the lineage, is honoured; whoever kills the king and takes his seat is obeyed by all, and a new ruler must gather a treasure of his own. This is a contemporary's view of the Bengal where Mahaprabhu and His associates lived."
+  kind: political
+  region: [north-india, bengal, south-india]
+  persons: [hp-babur, hp-nusrat-shah, hp-muzaffar-shah-gujarat, hp-mahmud-khilji-malwa, hp-rana-sanga, "@krishnadeva-raya"]
+  places: []
+  sources: ["Babur-nama, tr. Beveridge II (1922), p. 481–483"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P14
+  evidence: epoch-source
+
+- id: hv-1526-afghans-around-mathura
+  date: {year: 1526, precision: year}
+  title: {ru: "Мятежные афганцы вокруг Агры и Матхуры", en: "Rebel Afghans around Agra and Mathura"}
+  text:
+    ru: "Сразу после Панипата, пишет Бабур, ни одна крепость, кроме Дели и Агры, ему не подчинялась: в Биане, Гвалиоре, Этаве, Калпи сидели афганские военачальники, за Гангой мятежные амиры провозгласили своего султана, а у Махабана близ Матхуры стоял раб Маргуб. Жители Агры разбегались от пришельцев. Это та самая округа Враджа, где в те годы жили и писали Рупа и Санатана, отыскивая забытые места игр Кришны."
+    en: "Right after Panipat, Babur writes, no fort except Delhi and Agra obeyed him: Afghan commanders held Biana, Gwalior, Etawa and Kalpi, beyond the Ganga rebel amirs had proclaimed their own sultan, and at Mahaban near Mathura stood the slave Marghub. The people of Agra fled from the newcomers. This is the very country of Vraja where in those years Rupa and Sanatana lived and wrote, seeking out the forgotten places of Krishna's pastimes."
+  kind: political
+  region: north-india
+  persons: [hp-babur, "@rupa-gosvami", "@sanatana-gosvami"]
+  places: ["#agra", "#mathura", "#vrindavana"]
+  sources: ["Babur-nama, tr. Beveridge II (1922), p. 523"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P14
+  evidence: epoch-source
+
+- id: hv-1527-khanwa
+  date: {year: 1527, month: 3, day: 17, precision: exact}
+  title: {ru: "Битва при Кханве: Бабур разбивает Рану Сангу", en: "The battle of Khanwa: Babur defeats Rana Sanga"}
+  text:
+    ru: "13 джумада II 933 г. х. у Кханвы близ Фатехпур-Сикри Бабур разбивает войско раджпутских князей во главе с Раной Сангой из Мевара, к которому примкнул и афганский царевич Махмуд Лоди. Победа, а за ней взятие Чандери (1528), делают Моголов хозяевами северной Индии — от Агры, в двух переходах от Матхуры, до Бихара."
+    en: "On 13 Jumada II 933 AH, at Khanwa near Fatehpur Sikri, Babur defeats the army of the Rajput princes led by Rana Sanga of Mewar, joined by the Afghan prince Mahmud Lodi. The victory, followed by the storming of Chanderi (1528), makes the Mughals masters of northern India — from Agra, two marches from Mathura, to Bihar."
+  kind: war
+  region: north-india
+  persons: [hp-babur, hp-rana-sanga, hp-mahmud-lodi]
+  places: ["#agra"]
+  sources: ["Babur-nama, tr. Beveridge II (1922), p. 557–576 (Кханва), p. 483, 589–598 (Чандери)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P14
+  evidence: epoch-source
+  disputed: {ru: "Беверидж приравнивает 13 джумада II к 17 марта 1527 г., в примечании — к 16 марта.", en: "Beveridge equates 13 Jumada II with 17 March 1527, in a note with 16 March."}
+
+- id: hv-1539-nanak-death
+  date: {year: 1539, month: 9, precision: circa}
+  title: {ru: "Кончина Гуру Нанака в Картарпуре", en: "Death of Guru Nanak at Kartarpur"}
+  text:
+    ru: "Основатель сикхской традиции Нанак, проповедовавший единого Бога и Его Имя, покидает мир в Картарпуре на Рави; преемником он назначает Ангада. Его жизнь (1469–1539) почти совпадает с жизнью Махапрабху (1486–1534): эпоха, когда по всей Индии зазвучало пение Имени Господа."
+    en: "Nanak, founder of the Sikh tradition, who preached the one God and His Name, leaves the world at Kartarpur on the Ravi; he appoints Angad his successor. His life (1469–1539) almost coincides with Mahaprabhu's (1486–1534): an age when the singing of the Lord's Name resounded all over India."
+  kind: religious
+  region: north-india
+  persons: [hp-nanak]
+  places: []
+  sources: ["Macauliffe, The Sikh Religion I (1909), введение (Нанак-паркаш: Асу самвата 1596)", "Westcott, Kabir and the Kabir Panth (1907), хронол. таблица (1469–1538)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P15
+  evidence: scholarship
+  disputed: {ru: "Сикхские источники дают 1538 или 1539 г. (Асу самвата 1595/1596).", en: "Sikh sources give 1538 or 1539 (Assu, Sambat 1595/1596)."}
