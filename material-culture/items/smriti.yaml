@@ -690,3 +690,206 @@
   images: []
   game: {model: "ночная сцена: двор, лампы, блюдо пайаса под полной луной, у ворот — гирлянды и горки риса с белой горчицей",
          where: ["mishra-house/courtyard", "navadvipa/lane"]}
+
+- id: mc-st-torches-ancestors
+  title: {ru: "Факелы для предков в новолуние картика", en: "Torches for the ancestors on the Karttika new moon"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ I, Титхи-таттва, ок. с. 185–186 (по «Джьотише»): новолуние при Солнце в Весах — омовение, шраддха с
+      простоквашей, молоком, гуром; после полудня царь велит объявить по городу почитать Лакшми и зажечь факелы
+      (*ульки*); вечером мужчины держат факелы, «показывая путь предкам»; кто не зажжёт — предки уходят, проклиная;
+      ночью — Лакшми-пуджа. О Кали-пудже в этом месте не сказано. Ср. `mc-torches`.
+    en: >-
+      Smṛititattva I, Tithi-tattva, c. pp. 185–186: on the new moon with the Sun in Libra — bath, a shraddha with curd,
+      milk and gur; in the afternoon the king has it proclaimed in town to worship Lakshmi and light torches; in the
+      evening men hold torches "to show the ancestors the way"; at night Lakshmi is worshipped.
+  text:
+    ru: >-
+      В тёмное новолуние картика день начинали с омовения и поминок — предкам подносили простоквашу, молоко и
+      тростниковый гур. После полудня глашатай по приказу правителя обходил город: «Чтите Лакшми, зажигайте факелы!»
+      С сумерками мужчины выходили с горящими факелами в руках — светить дорогу душам предков, уходящим в свой мир;
+      считалось, что без света предки уйдут обиженными. А ночью в домах почитали Лакшми, богиню достатка.
+    en: >-
+      On the dark new moon of Karttika the day began with a bath and an offering to the ancestors — curd, milk and cane
+      gur. After noon a crier, by the ruler's order, went round the town: "Worship Lakshmi, light the torches!" At dusk
+      the men came out with burning torches in their hands to light the road for the souls of their forefathers
+      departing to their world; without the light, it was believed, the ancestors would depart offended. At night, in
+      the houses, Lakshmi the goddess of plenty was worshipped.
+  hagiography: []
+  sources: ["Smṛititattva, Calcutta 1895, vol. I, Tithi-tattva, c. pp. 185–186 — ОД"]
+  images: []
+  game: {model: "факел-*ульку* — пучок соломы/тряпки на бамбуковой палке; мужчины на улице лицом к югу", where: ["navadvipa/lane"],
+         notes: "ночной ивент: глашатай днём, факелы в сумерки"}
+
+- id: mc-st-durgotsava
+  title: {ru: "Дургоцсава по Рагхунандане", en: "Durgotsava according to Raghunandana"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ I, Титхи-таттва, с. 60–104 (по «Деви-пуране» и др.): бодхана на бильве вечером пятого дня; на седьмой
+      утром — внесение в дом; восьмой — восемь шакти, Уграчанда, *бали*, кумари-пуджа; десятый — проводы с
+      *шабаротсавой* (что это было, Рагхунандана не описывает; позднейшие описания — вольные песни и пляски, игры с
+      глиной); отвергнут обычай ставить калаш с первого дня. Для вайшнавов — праздник соседей-шактов; ср.
+      `mc-chandi-worship`.
+    en: >-
+      Smṛititattva I, Tithi-tattva, pp. 60–104: the goddess awakened on a bilva tree in the evening; brought into the
+      house on the seventh morning; the eighth day with worship of eight shaktis, offerings and the honouring of a girl;
+      dismissal on the tenth with a "shabara festival".
+  text:
+    ru: >-
+      Осенний праздник Дурги в Надии уже был, и Рагхунандана расписал его по дням. Вечером богиню «будили» у дерева
+      бильвы; на седьмое утро её вносили в дом; на восьмой день чтили восемь её сил и грозную Уграчанду, приносили
+      жертвы и наряжали, как богиню, маленькую девочку. На десятый день богиню отпускали с весёлым «праздником
+      шабаров» — песнями и плясками в простом народном духе. Вайшнавы этих жертв не принимали: для них праздник
+      оставался праздником соседей-шактов, а сама Дурга — служанкой Кришны, Его внешней энергией.
+    en: >-
+      The autumn festival of Durga was already held in Nadia, and Raghunandana set it out day by day. In the evening
+      the goddess was "awakened" by a bilva tree; on the seventh morning she was brought into the house; on the eighth
+      day her eight powers and the fierce Ugrachanda were worshipped, offerings made, and a little girl was dressed
+      and honoured as the goddess. On the tenth day the goddess was sent off with a merry "festival of the Shabaras" —
+      songs and dances in a rough folk spirit. Vaishnavas did not accept these sacrifices: for them it remained the
+      festival of their Shakta neighbours, and Durga herself the servant of Krishna, His external energy.
+  hagiography: []
+  sources: ["Smṛititattva, Calcutta 1895, vol. I, Tithi-tattva, pp. 60–104 — ОД"]
+  images: []
+  game: {model: "ветка бильвы с алым сукном и сосудом воды у дома смарта; нарядная девочка на сиденье", where: ["navadvipa/lane"]}
+
+- id: mc-st-cow-penance
+  title: {ru: "Если по вине хозяина умерла корова", en: "If a cow died through her owner's fault"}
+  rubric: nature
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ I, Праяшчитта-таттва, ок. с. 527–529 (Парашара, Чьявана): доля покаяния по вине — заперли (¼, ногти),
+      неверно привязали (½), перегрузили в упряжке (¾), побои (полное, бритьё с шикхой); палка — в большой палец
+      толщиной, длиной в руку (≈1 `hasta`), зелёная, с листьями; верёвки — из куши или каши, не из кокосового волокна и
+      пальмы; *гомукхи-врата* — обрить голову, надеть шкуру умершей коровы, ночевать среди стада, ходить за ним днём;
+      в конце — дар коровы с быком. Ср. `mc-cow-and-purity`, `mc-plough-bullocks`.
+    en: >-
+      Smṛititattva I, Prayashchitta-tattva, c. pp. 527–529: a graded penance for a cow's death by fault (penned,
+      wrongly tethered, over-yoked, beaten); the goad thumb-thick, arm-long, green; ropes of kusha or kasha grass; the
+      owner wears the dead cow's hide and lives with the herd, then gives a cow and a bull.
+  text:
+    ru: >-
+      Корова в Бенгалии — мать, и смерть её по недосмотру хозяина требовала покаяния. Мера зависела от вины: заперли и
+      не дали пастись — малое покаяние и остриженные ногти; привязали неверно — больше; перегрузили в плуге или
+      повозке — ещё больше; забили — полное покаяние с бритьём головы вместе с шикхой. Палка погонщика должна быть
+      зелёной, с листьями, в палец толщиной и в руку длиной — толще нельзя. Вязать корову велено мягкими верёвками
+      из травы куша, а не жёстким кокосовым волокном. Если же корова по небрежности утонула в болоте или упала в яму,
+      хозяин брил голову, надевал шкуру погибшей и жил среди стада: ночью спал у коров, днём пас их.
+    en: >-
+      In Bengal the cow is a mother, and her death through her owner's neglect called for penance. The measure
+      depended on the fault: penned in and not let out to graze — a small penance and clipped nails; tied wrongly —
+      more; overloaded in plough or cart — more still; beaten to death — a full penance with the head shaved, sikha
+      and all. The herdsman's stick had to be green, with leaves, a thumb thick and an arm long — no thicker. A cow
+      was to be tied with soft ropes of kusha grass, not harsh coconut fibre. If through carelessness she drowned in a
+      bog or fell into a pit, the owner shaved his head, put on the dead cow's hide and lived among the herd: sleeping
+      by the cows at night, grazing them by day.
+  hagiography: ["ЧЧ Ади 17.153"]
+  sources: ["Smṛititattva, Calcutta 1895, vol. I, Prāyaścitta-tattva, c. pp. 527–529 — ОД"]
+  images: []
+  game: {model: "зелёная палка погонщика с листьями (~45 см), верёвка из травы", where: ["navadvipa/fields"],
+         notes: "квест-последствие: грубое обращение с коровой → покаяние"}
+
+- id: mc-st-ploughing-rite
+  title: {ru: "Первая борозда и первые горсти семян", en: "The first furrow and the first handfuls of seed"}
+  rubric: nature
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ I, Джьотиша-таттва, ок. с. 685–687 («Бхима-паракрама» и др.): чёрный вол слева, рыжий справа, пахарь лицом
+      на север; новый плуг в гирлянде, лемех мажут простоквашей, гхи и мёдом; поклон хранителю поля на северо-востоке;
+      одна/три/пять борозд; дурные знаки (сломанный плуг, упавший вол); плохие дни — 6-я, 8-я титхи, новолуние,
+      вторник, суббота. Сев: семена в воде с золотом, хозяин сам бросает первые три горсти лицом на восток с мантрой
+      Васундхаре-Сите; «шесть бед» урожая — ливень, засуха, саранча, крысы, птицы, нашествие царей. ≠ХБВ. Ср.
+      `mc-plough-bullocks`.
+    en: >-
+      Smṛititattva I, Jyotiṣa-tattva, c. pp. 685–687: black ox left, red ox right, ploughman facing north; the new
+      plough garlanded and its share smeared with curd, ghee and honey; omens; seed soaked in water with gold, the
+      owner sowing the first three handfuls facing east with a prayer to Earth as Sita, "the furrow".
+  text:
+    ru: >-
+      Пахоту начинали как обряд. Чёрного вола ставили слева, рыжего справа, пахарь вставал лицом на север. Новый плуг
+      украшали гирляндой, лемех мазали простоквашей, гхи и мёдом, кланялись хранителю поля и проводили одну, три или
+      пять борозд — больше считалось к беде. Если вол на ходу щипал траву — к двойному урожаю; если ломался плуг или
+      падал вол — к несчастью. Семена перед севом смачивали водой, в которую клали золото, и хозяин сам бросал
+      первые три горсти, лицом на восток: «Ты — Земля, ты — Сита-борозда, дарующая плоды; да пошлёт бог дождь
+      вовремя». Боялись шести бед: ливня, засухи, саранчи, крыс, птиц и войны.
+    en: >-
+      Ploughing began as a rite. The black ox was put on the left, the red on the right, and the ploughman stood
+      facing north. The new plough was hung with a garland, its share smeared with curd, ghee and honey; the guardian
+      of the field was honoured, and one, three or five furrows were drawn — more was ill-omened. If an ox cropped
+      grass as it went, the harvest would be double; if the plough broke or an ox fell — misfortune. Before sowing the
+      seed was soaked in water with gold in it, and the owner himself threw the first three handfuls, facing east:
+      "You are Earth, You are Sita the furrow, giver of fruit; may the god send rain in time." Six calamities were
+      feared: flood-rain, drought, locusts, rats, birds and war.
+  hagiography: ["ЧЧ Ади 17.153"]
+  sources: ["Smṛititattva, Calcutta 1895, vol. I, Jyotiṣa-tattva, c. pp. 685–687 — ОД"]
+  images: []
+  game: {model: "пара волов (чёрный слева, рыжий справа), плуг в гирлянде из бархатцев, медная чашка с простоквашей и мёдом",
+         where: ["navadvipa/fields"]}
+
+- id: mc-st-malamasa
+  title: {ru: "«Грязный» месяц: когда ничего не начинают", en: "The \"impure\" month: when nothing is begun"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Мала-маса-таттва (СТ I, с. 690 и далее; ШТ 1908, ок. с. 456): во вставной лунный месяц не делают особых обетов,
+      отпуска быка (*вришотсарга*), первой стрижки, упанаяны, «благоприятных» обрядов, царского помазания, свадеб и
+      путешествий (Бхима-паракрама); обязательное — делают. ХБВ тоже знает вставной месяц (*пурушоттама-маса*), но
+      для вайшнава он — время усиленного служения Господу.
+    en: >-
+      Mala-masa-tattva: in an intercalary lunar month no special vows, bull-release, first tonsure, sacred-thread rite,
+      auspicious ceremonies, royal consecration, weddings or journeys; obligatory rites continue.
+  text:
+    ru: >-
+      Лунный год короче солнечного, и раз в два-три года в него вставляли лишний месяц. Смарты звали его «грязным»
+      (*мала-маса*) и ничего важного в нём не начинали: не играли свадеб, не надевали шнур мальчикам, не стригли
+      детей впервые, не отправлялись в путь, не давали новых обетов. Обязательное — ежедневную молитву, поминки в срок —
+      продолжали. Вайшнавы позже прославили этот же месяц как «месяц Пурушоттамы», лучшее время для служения Кришне.
+    en: >-
+      The lunar year is shorter than the solar one, and every two or three years an extra month was inserted. The
+      smartas called it "impure" (mala-masa) and began nothing important in it: no weddings, no sacred threads for
+      boys, no first haircuts, no journeys, no new vows. The obligatory — daily prayer, memorial rites on their day —
+      went on. Vaishnavas later glorified this same month as "Purushottama's month", the best time for serving Krishna.
+  hagiography: []
+  sources: ["Smṛititattva, Calcutta 1895, vol. I, Malamāsa-tattva, p. 690 ff. — ОД", "Śuddhitattvam, Calcutta 1908 (пер. Х. Шастри), ок. с. 456 — ОД"]
+  images: []
+  game: {model: "календарный флаг «мала-маса»: блокирует свадебные и дорожные квесты", where: [], notes: "механика календаря"}
+
+- id: mc-st-inheritance
+  title: {ru: "Кому достаётся дом: бенгальский закон наследства", en: "Who gets the house: the Bengali law of inheritance"}
+  rubric: home
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      Дайя-таттва (англ. пер. Г. Саркара Шастри, 2-е изд. 1904, ОД; порядок наследования — по таблице переводчика во
+      вводной части): школа Даябхаги — при жизни отца сыновья не имеют доли; затем сыновья, вдова (пожизненно), дочь,
+      сын дочери, отец, мать, брат…; бездетной жене при разделе — доля, равная сыновней; *стридхана* — в т. ч.
+      свадебные дары. Предание (Колбрук 1810, цит. ДТ 1904, с. ii) о соученичестве Рагхунанданы с Чайтаньей — см.
+      `mc-st-raghunandana`.
+    en: >-
+      Dāyatattva (Eng. tr. G. Sarkar Sastri, 2nd ed. 1904): the Dayabhaga school — no share for sons while the father
+      lives; then sons, widow (for life), daughter, daughter's son, father, mother, brother; a childless wife gets a
+      share equal to a son's at partition; stridhana includes wedding gifts.
+  text:
+    ru: >-
+      В Бенгалии наследовали не так, как в остальной Индии. По бенгальской школе «Даябхага», которую свёл Рагхунандана,
+      пока отец жив — он единственный хозяин, и сыновья не могут потребовать раздела. После его смерти дом и землю
+      получали сыновья; если сыновей не было — вдова, пожизненно; затем дочь, сын дочери, родители, братья. Своё у
+      женщины тоже было: *стридхана* — подарки, полученные на свадьбе и от родных. Так после ухода Махапрабху в
+      санньясу дом в Навадвипе оставался домом Шачи-маты и Вишнуприи.
+    en: >-
+      Bengal inherited differently from the rest of India. Under the Bengali Dayabhaga school, which Raghunandana
+      summarised, while the father lived he was the sole owner and the sons could not demand partition. After his death
+      the house and land went to the sons; failing sons, to the widow for life; then the daughter, the daughter's son,
+      the parents, the brothers. A woman also had her own: stridhana — gifts received at her wedding and from her kin.
+      So after Mahaprabhu took sannyasa, the house in Navadvipa remained the home of Shachi-mata and Vishnupriya.
+  hagiography: []
+  sources: ["Dāyatattva, tr. Golapchandra Sarkar Sastri, 2nd ed., Calcutta 1904 — ОД"]
+  images: []
+  game: {model: "свёрнутая грамота о разделе на пальмовых листьях в ларце хозяина", where: ["mishra-house/interior"]}
