@@ -525,3 +525,231 @@
   images: []
   game: {model: "варианты Божеств для тхакур-гхара: малый бронзовый Гопал (~15 см), рисованный пат на ткани, каменный
          четырёхрукий Вишну (атрибуты по 24 формам)", where: ["mishra-house/thakur-ghar"]}
+
+- id: mc-hbv-dhupa
+  title: {ru: "Благовония для Господа (дхупа)", en: "Incense for the Lord (dhupa)"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 8.2–6 (подносить дым, держа курильницу низко, левой рукой звоня в колокольчик, с именами и возгласами «джая»);
+      8.7–9 (составы: рухика, кана, смола даруситхлака, агуру, сахар, порошок раковины, мускатный орех; гуггул, агуру,
+      ушира, сахар, гхи, мёд, сандал — на углях из твёрдого дерева); 8.10–13 (нельзя животное — кроме мускуса; якша-дхупа;
+      смолу саллаки; траву). Курения в житиях — ЧБ Мадхья 9.46–48 (дхупа в перечне). Палочки-агарбатти — ⚠ поздняя
+      форма; в ХБВ — порошок и смолы на углях.
+    en: >-
+      HBV 8.2–6 (offer the smoke holding the censer low, ringing a bell with the left hand, with names and cries of
+      "jaya"); 8.7–9 (mixtures: ruhika, kana, daru-sihlaka resin, aguru, sugar, conch powder, nutmeg; guggulu, aguru,
+      ushira, sugar, ghee, honey, sandal — on coals of hard wood); 8.10–13 (nothing animal — except musk; no
+      yaksha-dhupa; no sallaki resin; no grass). Incense in the hagiographies — CB Madhya 9.46–48. Agarbatti sticks — ⚠
+      a later form; HBV has powder and resins on coals.
+  text:
+    ru: >-
+      Благовоние для Господа — не палочка, а смесь, которую сыплют на тлеющие угли твёрдого дерева в глиняной или медной
+      курильнице: смола гуггул, ароматное дерево агуру, корень ветивера, сандал, немного сахара, гхи и мёда. Курильницу
+      держат низко и медленно обводят перед Божеством, а левой рукой звонят в колокольчик, повторяя имена и возглас
+      «Джая!». Ничего животного в курение класть нельзя — кроме мускуса, который считали чистым. Густой сладковатый дым
+      смолы и сандала — главный запах храма.
+    en: >-
+      Incense for the Lord is not a stick but a blend sprinkled on glowing coals of hard wood in a clay or copper
+      censer: guggulu resin, fragrant aguru wood, vetiver root, sandal, a little sugar, ghee and honey. The censer is
+      held low and slowly waved before the Deity while the left hand rings a bell, repeating names and crying "Jaya!".
+      Nothing of animal origin may go into the incense — except musk, which was held pure. The thick, sweetish smoke of
+      resin and sandal is the main smell of the temple.
+  hagiography: ["ЧБ Мадхья 9.46–48", "ЧЧ Мадхья 24.332"]
+  sources: ["Хари-бхакти-виласа 8.2–36 (санскр., ОД)"]
+  images: []
+  game: {model: "курильница-дхуночи: глиняная чаша на ножке с ручкой (~20 см), угли, щепоть смолы; дым — частицы",
+         where: ["mishra-house/thakur-ghar"], notes: "запах эпохи: гуггул + агуру + сандал"}
+
+- id: mc-hbv-flowers-allowed
+  title: {ru: "Какие цветы подносят Господу и какие нельзя", en: "Which flowers are offered to the Lord and which are not"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 7 (изд. 1909): 7.2 (свежие, без дыр, без насекомых, окроплённые; лесные, городские, садовые); 7.3–4 (жасмин
+      джати, лотос, кунда, карникара, чампака, ашока, олеандр каравира, юутхика, патала, бакула, тилака, гибискус-джава,
+      тагара, кадамба, бандхуджива, маллика, мадхави, соцветия манго; любые красивые и душистые местные цветы сезона;
+      кетаки — по одной цитате исключена); 7.44–45 (цветы из золота и самоцветов); 7.46–54 (нельзя: с кладбищенских и
+      «чайтья»-деревьев, упавшие, бутоны, без запаха или с резким запахом, из чужого сада, понюханные, вялые; лотос,
+      чампака, туласи, бакула, бильва, вода Ганги — не «вчерашние»); 7.55–56 (особо запрещены: арка, дхатура, кутаджа,
+      шалмали, шириша и др.); 7.57–59 (собирать до полуденного омовения); 4.97–99 (просить позволения у Господа).
+    en: >-
+      HBV 7 (1909 ed.): 7.2 (fresh, unholed, free of insects, sprinkled; wild, town or garden); 7.3–4 (jati jasmine,
+      lotus, kunda, karnikara, champaka, ashoka, karavira oleander, yuthika, patala, bakula, tilaka, java hibiscus,
+      tagara, kadamba, bandhujiva, mallika, madhavi, mango blossom; any lovely fragrant local flowers of the season;
+      ketaki excluded by one quotation); 7.44–45 (flowers of gold and jewels); 7.46–54 (not: from cremation-ground or
+      chaitya trees, fallen, buds, scentless or rank, from another's garden, smelled, wilted; lotus, champaka, tulasi,
+      bakula, bilva, Ganga water never go "stale"); 7.55–56 (specially forbidden: arka, dhatura, kutaja, shalmali,
+      shirisha etc.); 7.57–59 (gather before the midday bath); 4.97–99 (ask the Lord's leave).
+  text:
+    ru: >-
+      Для Господа берут свежие, целые, душистые цветы — из своего сада, из леса или с городского рынка; их не нюхают
+      (первым аромат вдыхает Господь), стряхивают с них муравьёв и окропляют водой. Любимы жасмин, лотос, белая кунда,
+      золотая чампака, ашока, бакула, кадамба, олеандр, алый гибискус-джава и соцветия манго; хороши любые красивые и
+      ароматные цветы своего края и сезона. Не годятся упавшие на землю, нераспустившиеся бутоны, вялые, без запаха или
+      с резким запахом, сорванные у места кремации или в чужом саду без спроса, а также цветы арки, дурмана-дхатуры,
+      шалмали и шириши. Лотос, чампака, бакула, лист туласи и бильвы не «устаревают» и на следующий день.
+    en: >-
+      For the Lord one takes fresh, whole, fragrant flowers — from one's own garden, the forest or the town market;
+      they are not smelled (the Lord enjoys the scent first), the ants are shaken off and they are sprinkled with
+      water. Favourites are jasmine, lotus, white kunda, golden champaka, ashoka, bakula, kadamba, oleander, scarlet
+      java hibiscus and mango blossom; any lovely, fragrant flowers of one's own land and season are good. Unfit are
+      flowers fallen on the ground, unopened buds, wilted, scentless or rank ones, those picked by a cremation ground
+      or in another's garden without leave, and the flowers of arka, dhatura, shalmali and shirisha. Lotus, champaka,
+      bakula, tulasi and bilva leaves do not go "stale" even the next day.
+  hagiography: ["ЧЧ Мадхья 24.332"]
+  sources: ["Хари-бхакти-виласа 7.2–59 (изд. 1909, санскр. с хинди, ОД); 4.97–99 (GRETIL)"]
+  images: []
+  game: {model: "плетёная корзинка-саджи с цветами: жасмин, чампака (жёлто-оранж.), гибискус (алый), лотос (розовый/белый)",
+         where: ["mishra-house/backyard", "mishra-house/thakur-ghar"], notes: "сбор цветов: квест-фильтр «годится / не годится»"}
+
+- id: mc-hbv-bhoga-rules
+  title: {ru: "Бхога: что подносят Господу и чего нельзя", en: "Bhoga: what is offered to the Lord and what is not"}
+  rubric: kitchen
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 8.113–151 (рис шали, пайас, пупа, супа, сладости, гхи, кардамон, чёрный перец, шака; Бхаг. 11.27.34 — гур,
+      пайас, гхи, шашкули, апупа, модака, самьява, простокваша; «что тебе самому милее всего — то подноси» —
+      Бхаг. 11.11.41; кханда-ладду и др.; плоды — бильва, ююба, амалаки, финики, виноград, гранат, тала, апельсин;
+      шака — листья тамаринда, гороха, горчицы, водяного шпината, имбиря, шпината; рис — красный шали и др.; ячмень,
+      мунг, кунжут, пшеница; коровье молочное; без пищи — плоды, травы, вода, мысль); 8.115–117 (посуда: золото, серебро,
+      медь, канса, глина, лист палаши, лист лотоса; блюдо 36/24/12 пальцев); 8.152–164 (нельзя: козье и буйволиное
+      молоко, мясо, рыба, редька, удумбара, капиттха; вайшнаву — баклажан, лук, чеснок, сафлор, грибы-кукунда?, тыква-
+      алабу); 8.201 (занавес). Списки — общепуранические; что ели в Бенгалии — см. food.yaml (шукта, мочар-гханта…).
+    en: >-
+      HBV 8.113–151 (shali rice, payasa, cakes, dal, sweets, ghee, cardamom, black pepper, greens; Bhag. 11.27.34 — gur,
+      payasa, ghee, fried cakes, apupa, modaka, samyava, curd; "offer what is dearest to you" — Bhag. 11.11.41; fruits —
+      bilva, jujube, amalaki, dates, grapes, pomegranate, palmyra, orange; greens — tamarind, pea, mustard, water
+      spinach, ginger, spinach leaves; red shali rice etc.; barley, mung, sesame, wheat; cow's milk products; failing
+      food — fruit, herbs, water, the mind); 8.115–117 (vessels: gold, silver, copper, kansa, clay, palasha leaf, lotus
+      leaf; a platter of 36/24/12 fingers); 8.152–164 (not: goat's and buffalo milk, meat, fish, radish, udumbara,
+      kapittha; for a Vaishnava — aubergine, onion, garlic, safflower, kukunda (mushrooms?), alabu gourd); 8.201 (the
+      curtain).
+  text:
+    ru: >-
+      Господу подносят лучшее, что есть в доме: белый рис шали с гхи и сахаром, пайас, лепёшки и пирожки, дал, жареные
+      сладости и ладду, простоквашу, тушёную зелень, спелые плоды — бильву, финики, гранаты, виноград, апельсины.
+      Подают на золоте, серебре, меди, глине или на листе палаши и лотоса; блюдо лучше большое — до шестидесяти
+      сантиметров. Молоко берут только коровье; мясо, рыбу, а также лук, чеснок, баклажан, редьку, грибы вайшнав не
+      подносит и не ест. Поставив бхогу с листом туласи, задёргивают занавеску и выходят, чтобы Господь ел без
+      свидетелей. Если нет ничего — подносят плод, лист, воду или хотя бы угощение в уме.
+    en: >-
+      The Lord is offered the best the house has: white shali rice with ghee and sugar, payasa, flatbreads and cakes,
+      dal, fried sweets and laddus, curd, cooked greens, ripe fruit — bilva, dates, pomegranates, grapes, oranges.
+      It is served on gold, silver, copper, clay or on palasha and lotus leaves; the platter should be large — up to
+      sixty centimetres. Only cow's milk is used; meat, fish, and also onion, garlic, aubergine, radish and mushrooms a
+      Vaishnava neither offers nor eats. Having set down the bhoga with a tulasi leaf, one draws the curtain and goes
+      out so that the Lord may eat unwatched. If there is nothing — one offers a fruit, a leaf, water, or at least a
+      meal in the mind.
+  hagiography: ["ЧЧ Мадхья 3.43–57", "ЧЧ Мадхья 4.59–80", "ЧЧ Мадхья 24.333"]
+  sources: ["Хари-бхакти-виласа 8.96–164, 8.201 (санскр., ОД)"]
+  images: []
+  game: {model: "медное/кансовое блюдо-тхала Ø 30–60 см с горкой риса и чашечками; лист туласи сверху; тканевая
+         занавеска перед Божеством", where: ["mishra-house/thakur-ghar", "mishra-house/kitchen"],
+         notes: "флаг продукта: «нельзя для бхоги» — лук, чеснок, баклажан, редька, масур (на посту), буйволиное молоко"}
+
+- id: mc-hbv-panaka
+  title: {ru: "Панака — прохладные напитки для Господа", en: "Panaka — cool drinks for the Lord"}
+  rubric: kitchen
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 8.197–200 (прохладные душистые напитки с корицей, кардамоном, нагакесаром, камфорой, сахаром-ситой, мёдом,
+      гуром; с цитроном-биджапурой, апельсином-наранга, манго; кокосовая вода). В житиях — кокосы и их вода (ЧЧ Мадхья
+      14, Антья 10), «панаха» на Рама-навами (поздн. обычай) — сверить. Пропорции — ⚠ не указаны; рецепт — реконструкция.
+    en: >-
+      HBV 8.197–200 (cool fragrant drinks with cinnamon, cardamom, nagakesara, camphor, sugar, honey, gur; with citron,
+      orange, mango; coconut water). In the hagiographies — coconuts and their water (CC Madhya 14, Antya 10). Proportions
+      — ⚠ not given; any recipe is a reconstruction.
+  text:
+    ru: >-
+      В жару Господу подносят панаку — прохладный сладкий напиток. Его готовят на воде с сахаром, мёдом или пальмовым
+      гуром, добавляют сок цитрона, апельсина или спелого манго, а для аромата — щепоть корицы, кардамона, тычинок
+      нагакесара и крупинку камфоры. Подносят и простую кокосовую воду прямо в расколотом орехе. После подношения
+      напиток раздают как прасад — в бенгальский зной нет угощения желаннее.
+    en: >-
+      In the heat the Lord is offered panaka — a cool sweet drink. It is made of water with sugar, honey or palm gur,
+      with the juice of citron, orange or ripe mango, and for fragrance a pinch of cinnamon, cardamom, nagakesara
+      stamens and a grain of camphor. Plain coconut water is offered too, right in the split nut. Afterwards the drink
+      is shared as prasada — in the Bengal heat there is no more welcome treat.
+  hagiography: []
+  sources: ["Хари-бхакти-виласа 8.197–200 (санскр., ОД)"]
+  images: []
+  game: {model: "глиняный кувшин с панакой, медные чашечки; кокос с отрубленной верхушкой", where: ["mishra-house/thakur-ghar"],
+         notes: "рецепт-реконструкция: вода + гур/сахар + сок цитрона + кардамон + щепоть камфоры"}
+
+- id: mc-hbv-after-meal
+  title: {ru: "После трапезы Господа: вода, зубочистка, бетель с камфорой", en: "After the Lord's meal: water, a toothpick, betel with camphor"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 8.220–226 (подмазать пол, трижды вода для полоскания рта, зубочистка, ачамана, полотенце; порошок сандала и
+      агуру для рук; камфора «для запаха рта»; тамбула — арека, мускатный орех, мацис, гвоздика, кубеба, кардамон,
+      катпхала, молодые листья бетеля, с камфорой); 8.227–234 (снова сандал, пундра «золотым» составом, кафтан, тюрбан,
+      пояс, венец, гирлянды; чамара, зонт, сандалии, зеркало); 3.145–149 (утром — зубная веточка, скребок для языка,
+      сандалии, глина). Пан у людей эпохи — mc-betel-seller и др.
+    en: >-
+      HBV 8.220–226 (smear the floor, water three times to rinse the mouth, a toothpick, achamana, a towel; sandal and
+      aguru powder for the hands; camphor "to scent the mouth"; tambula — areca, nutmeg, mace, clove, cubeb, cardamom,
+      katphala, tender betel leaves, with camphor); 8.227–234 (sandal again, "golden" pundra, coat, turban, girdle,
+      crown, garlands; chamara, umbrella, sandals, mirror); 3.145–149 (in the morning — tooth-twig, tongue-scraper,
+      sandals, clay).
+  text:
+    ru: >-
+      Когда Господь «поел», служитель подтирает пол, трижды подаёт воду, чтобы прополоскать рот, кладёт зубочистку и
+      полотенце, а для рук — душистый порошок сандала и агуру. Затем подносят тамбулу: свёрнутый лист бетеля с
+      кусочками ореха арека, гвоздикой, кардамоном, мускатным орехом и крупинкой камфоры. Так же утром Господу подают
+      веточку для зубов, изогнутый скребок для языка и деревянные сандалии. Потом Его снова умащают сандалом, наряжают,
+      обмахивают чамарой, раскрывают над Ним зонт и показывают зеркало — как великому царю.
+    en: >-
+      When the Lord has "eaten", the servant wipes the floor, offers water three times to rinse the mouth, sets out a
+      toothpick and a towel, and for the hands a fragrant powder of sandal and aguru. Then tambula is offered: a folded
+      betel leaf with bits of areca nut, clove, cardamom, nutmeg and a grain of camphor. In the same way, in the morning
+      the Lord is given a tooth-twig, a curved tongue-scraper and wooden sandals. Then He is anointed with sandal again,
+      dressed, fanned with a chamara, an umbrella is opened over Him and a mirror is shown — as to a great king.
+  hagiography: ["ЧЧ Мадхья 4.80"]
+  sources: ["Хари-бхакти-виласа 3.145–149, 8.220–234 (санскр., ОД)"]
+  images: []
+  game: {model: "серебряная/медная коробочка для пана, свёрнутые листья бетеля; маленькое металлическое зеркальце на ручке;
+         деревянные сандалии-падуки Божества (~6–10 см)", where: ["mishra-house/thakur-ghar"]}
+
+- id: mc-hbv-deity-garments
+  title: {ru: "Одежды Господа: ткани, кафтан и тюрбан", en: "The Lord's garments: cloths, coat and turban"}
+  rubric: dress
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      ХБВ 6.239–245 (обтереть тонкой тканью, две ткани; по обычаю «срединной страны» — кафтан-канчука и тюрбан; одевать
+      по местному обычаю; ткани новые, пёстрые, окуренные; одевать после бхоги); 6.250–258 (пара хлопковых, шёлк,
+      шерсть-ранкава, ткань из волокна банана; белая, крашенная мареной/шафраном, кумкумой; ткани разных стран);
+      6.259–260 (нельзя индиго — кроме шерсти и шёлка; ветхое; ношеное); 6.261–262 (шнур — белый/жёлтый, шёлковый);
+      8.230 (кафтан, тюрбан, пояс-канчи). Шёлк для Божества в житиях — mc-silk-for-worship.
+    en: >-
+      HBV 6.239–245 (dry with a fine cloth, two cloths; by the custom of the "middle country" a kanchuka coat and a
+      turban; dress by local custom; cloths new, colourful, perfumed with incense; dress after the bhoga); 6.250–258 (a
+      pair of cottons, silk, wool, banana-fibre cloth; white, madder/saffron-dyed, kunkuma-dyed; cloths of many lands);
+      6.259–260 (no indigo — except on wool and silk; nothing worn-out or worn by another); 6.261–262 (a white/yellow
+      silk thread); 8.230 (coat, turban, girdle).
+  text:
+    ru: >-
+      После омовения Господа вытирают мягкой тонкой тканью и одевают в две новые ткани — нижнюю и верхнюю; одежду
+      заранее окуривают благовониями. По обычаю северных земель на Божество надевают и маленький кафтан, и тюрбан, но
+      вообще одевают Его «как принято в своём краю». Подносят хлопок, шёлк, тонкую шерсть, даже ткань из волокна
+      банана; белое — к богатству, шафрановое и алое — к удаче. Ткани, крашенные индиго, ветхие или уже кем-то ношенные,
+      Господу не дают; синий допустим только на шерсти и шёлке. Довершают наряд шёлковый шнур, пояс, венец и гирлянды.
+    en: >-
+      After His bath the Lord is dried with a soft fine cloth and dressed in two new cloths, lower and upper; the
+      garments are first perfumed with incense. By the custom of the northern lands the Deity also wears a little coat
+      and a turban, but in general He is dressed "as is the custom of one's own land". Cotton, silk, fine wool, even
+      banana-fibre cloth are offered; white brings wealth, saffron and red bring good fortune. Cloth dyed with indigo,
+      worn-out or already worn by someone is not given to the Lord; blue is allowed only on wool and silk. A silk
+      thread, a girdle, a crown and garlands complete the dress.
+  hagiography: ["ЧЧ Мадхья 4.59–66"]
+  sources: ["Хари-бхакти-виласа 6.239–262, 8.230 (санскр., ОД)"]
+  images: []
+  game: {model: "гардероб Божества: шёлковые дхоти/чадар (жёлтый, алый), крошечный кафтан и тюрбан, пояс; без синего
+         (индиго) на хлопке", where: ["mishra-house/thakur-ghar"]}
