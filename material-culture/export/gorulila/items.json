@@ -21583,7 +21583,8 @@
    "J. Prinsep, Essays on Indian Antiquities… Useful Tables, 1858, vol. II, p. 96–97",
    "Tarafdar, Husain Shahi Bengal (1965), с. 133, 152–156",
    "Pires, Suma Oriental (ed. Cortesão 1944), p. 95",
-   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 45–46; перевод — primary/chandimangal/02-market.md"
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 45–46; перевод — primary/chandimangal/02-market.md",
+   "Raghunandana, Divya-tattva, in Smṛititattva, Calcutta 1895, vol. II, c. pp. 606–608: пересчёт «ведийских» мер в «мирские» (*лаукика*) — 10 пал = 33 толы 2 маши 8 рати, 20 пал = 66 тол 5 маш 4 рати, 12 пал = 40 тол (т. е. пала ≈ 3⅓ толы) — ОД; см. mc-st-ordeal-objects"
   ],
   "lilas": [
    "cc-4067"
@@ -25030,7 +25031,8 @@
    "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Tripathi, p. 55, 261",
    "Eschmann, Kulke, Tripathi (eds.), The Cult of Jagannath (1978), Kulke, p. 330–331",
    "Michell (ed.), Brick Temples of Bengal (1983), p. 179; fig. 783 (бенгальская колесница, XIX в.)",
-   "Хари-бхакти-виласа 14.104, 16.175–183 (изд. 1891, ОД)"
+   "Хари-бхакти-виласа 14.104, 16.175–183 (изд. 1891, ОД)",
+   "Raghunandana, Puruṣottama-tattva, in Smṛititattva, Calcutta 1895, vol. II, c. pp. 563–573 (Ратха-ятра 2-й светлой ашадхи при Пушье; путь на юг к мандапе Гундичи, «семь дней в мандапе»; Снана-пурнима, Акшая-тритийя, Дола) — ОД; см. mc-st-puri-guide"
   ],
   "lilas": [
    "cc-2044",
@@ -28670,8 +28672,8 @@
     "en": "from the hagiographies"
    },
    "note": {
-    "ru": "ЧЧ Антья 3.215–220 (Адвайта кормит Харидаса ежедневно и отдаёт ему шраддха-патру); позднее предание о расколе брахманов Шантипура — «Према-виласа» 24.232–249 (⚠ поздняя виласа, подлинность оспаривается). Вайшнавская шраддха — остатками пищи Вишну: «Чаритавали», с. 620 (о ХБВ, 9-я виласа, и «Сат-крия-сара-дипике»).",
-    "en": "CC Antya 3.215–220 (Advaita feeds Haridasa daily and gives him the shraddha-patra); a later tradition of a split among the brahmanas of Shantipura — Prema-vilasa 24.232–249 (⚠ a late vilasa of disputed authenticity). Vaishnava shraddha with the remnants of Vishnu's food — Charitavali, p. 620 (on HBV, vilasa 9, and the Sat-kriya-sara-dipika)."
+    "ru": "ЧЧ Антья 3.215–220 (Адвайта кормит Харидаса ежедневно и отдаёт ему шраддха-патру); позднее предание о расколе брахманов Шантипура — «Према-виласа» 24.232–249 (⚠ поздняя виласа, подлинность оспаривается). Вайшнавская шраддха — остатками пищи Вишну: «Чаритавали», с. 620 (о ХБВ, 9-я виласа, и «Сат-крия-сара-дипике»). Для сравнения — смартская норма Навадвипы XVI в.: шраддха допускает мясо («так поступают в Гауде и на юге» — Рагхунандана, СТ I, ок. с. 225–226), подают обеими руками, еду горячей, брахманы едят молча (mc-st-shraddha-meat, mc-st-shraddha-serving).",
+    "en": "CC Antya 3.215–220 (Advaita feeds Haridasa daily and gives him the shraddha-patra); a later tradition of a split among the brahmanas of Shantipura — Prema-vilasa 24.232–249 (⚠ a late vilasa of disputed authenticity). Vaishnava shraddha with the remnants of Vishnu's food — Charitavali, p. 620 (on HBV, vilasa 9, and the Sat-kriya-sara-dipika). For comparison, the smarta norm of 16th-c. Navadvipa: meat is allowed at a shraddha ('so it is done in Gauda and the south' — Raghunandana), food is served with both hands and hot, the brahmins eat in silence (mc-st-shraddha-meat, -serving)."
    }
   },
   "hagiography": [
@@ -28679,7 +28681,8 @@
    "«Према-виласа» 24.232–249 (поздн.)"
   ],
   "sources": [
-   "«Шри Гаура-паршада о Гаудия-ачарьяганера чаритавали» (Майяпур, 2019), с. 619–620 (через parshadas/facts/gopala-bhatta.md, F81–F83)"
+   "«Шри Гаура-паршада о Гаудия-ачарьяганера чаритавали» (Майяпур, 2019), с. 619–620 (через parshadas/facts/gopala-bhatta.md, F81–F83)",
+   "Raghunandana, Śrāddha-tattva, in Smṛititattva, Calcutta 1895, vol. I, c. pp. 224–230 (что подают, мясо — «так в Гауде», подача) — ОД; см. mc-st-shraddha-meat"
   ],
   "lilas": [
    "cc-4034"
@@ -30436,6 +30439,760 @@
   }
  },
  {
+  "id": "mc-st-shraddha-eve",
+  "kind": "item",
+  "title": {
+   "ru": "Накануне шраддхи: воздержание, полоскание рта и вторая ткань",
+   "en": "Before a shraddha: continence, rinsing and a second cloth"
+  },
+  "text": {
+   "ru": "«Шраддха» значит «то, что отдают с верой»: варёную еду с молоком, простоквашей и гхи подносят трём предкам по отцу и трём по матери. Накануне и хозяин, и приглашённый брахман хранят воздержание. В сам день не чистят зубы веточкой, как обычно, — вместо этого двенадцать раз полощут рот. Утром — омовение, и обязательно вторая, верхняя ткань: «в одной ткани человек всё равно что наг», и пучок травы куша её не заменит. Так готовился и Нимай, когда после смерти Джаганнатхи Мишры «на накопленное имущество» совершил шраддху и одарил брахманов.",
+   "en": "\"Shraddha\" means \"what is given with faith\": cooked food with milk, curd and ghee is offered to three ancestors on the father's side and three on the mother's. The night before, both the host and the invited brahmin keep continent. On the day itself one does not clean the teeth with a twig as usual — instead one rinses the mouth twelve times. In the morning — a bath, and without fail a second, upper cloth: \"in a single cloth a man is as good as naked\", and a bunch of kusha grass will not do instead. So Nimai too prepared when, after Jagannatha Mishra's death, He performed the shraddha \"with the wealth laid by\" and gave gifts to the brahmins."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ I, Шраддха-таттва, ок. с. 190–196 (Пуластья — определение шраддхи; Дакша — «восемь видов» близости; «Вишну- пурана» и Девала — без палочки для зубов, 12 полосканий; Девала — «приглашённый, с утра омывшись, во второй ткани», кушей ткань не заменить). Шраддха по отцу у Махапрабху — Мурари 1.8.23; ЧБ Ади 8.109–112, 17.11.",
+    "en": "Smṛititattva I, Shraddha-tattva, c. pp. 190–196 (Pulastya's definition; Daksha's \"eight kinds\" of intimacy; Vishnu Purana and Devala — no tooth-stick, 12 rinses; Devala — bathed in the morning, wearing a second cloth, which kusha cannot replace). Mahaprabhu's shraddha for His father — Murari 1.8.23; CB Adi 8.109–112, 17.11."
+   }
+  },
+  "hagiography": [
+   "Мурари 1.8.23",
+   "ЧБ Ади 8.109–112",
+   "ЧБ Ади 17.11"
+  ],
+  "sources": [
+   "Smṛititattva, ed. Jivananda Vidyasagara, Calcutta 1895, vol. I, Śrāddha-tattva, c. pp. 190–196 — ОД"
+  ],
+  "lilas": [
+   "cb-0060",
+   "cb-0119"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "белое дхоти и чадар на плече (вторая ткань), медный кувшинчик для полоскания рта у колодца",
+   "where": [
+    "mishra-house/courtyard"
+   ],
+   "notes": "день шраддхи: нельзя «почистить зубы» веточкой — только полоскание"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-shraddha-vessels",
+  "kind": "item",
+  "title": {
+   "ru": "Серебро для предков: посуда шраддхи",
+   "en": "Silver for the ancestors: the vessels of a shraddha"
+  },
+  "text": {
+   "ru": "Для поминок доставали лучшую посуду. Поднесённое предкам в золотом, серебряном или медном сосуде, а то и в чаше из рога носорога, «становится неистощимым». Годились даже черепки драгоценной посуды, а у бедных — сосуды из листьев и банановой коры. Особое место у серебра: «серебро — для отцов», показать или подарить его в шраддху — похвально, но в поклонении богам серебро считали неблагоприятным. Поэтому в одном доме серебряная чаша служила предкам, а у алтаря стояли медь и бронза.",
+   "en": "For the rite of the ancestors the best vessels came out. What is offered to the forefathers in a gold, silver or copper vessel — or even a cup of rhinoceros horn — \"becomes inexhaustible\". Even broken pieces of precious ware would do, and among the poor, cups of leaves and banana bark. Silver had a special place: \"silver is for the fathers\"; to show or give silver at a shraddha was praiseworthy, but in worship of the gods silver was thought inauspicious. So in one house a silver cup served the ancestors while copper and bronze stood at the altar."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ I, Шраддха-таттва, ок. с. 211–218: Харита — золото, серебро, медь (*аудумбара* = медный), рог носорога (*кхадга*, «из кости головы носорога»); «Брахма-пурана» — годятся и битые сосуды из золота, серебра, меди, камня, хрусталя, раковины; Калпатару — листья и банановая кора; «серебро — для предков, в обрядах богам неблагоприятно».",
+    "en": "Smṛititattva I, Shraddha-tattva, c. pp. 211–218: Harita — gold, silver, copper, rhinoceros horn; Brahma Purana — even broken vessels of gold, silver, copper, stone, crystal, conch; Kalpataru — leaves and banana bark; \"silver is for the ancestors, inauspicious in rites for the gods\"."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. I, Śrāddha-tattva, c. pp. 211–218 — ОД"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "серебряная чаша-патра (~12 см) и чашечка из тёмного рога; рядом — чашки из листьев",
+   "where": [
+    "mishra-house/courtyard"
+   ]
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-shraddha-menu",
+  "kind": "item",
+  "title": {
+   "ru": "Что подавали на поминках — и чего нельзя",
+   "en": "What was served at a shraddha — and what was not"
+  },
+  "text": {
+   "ru": "Лучшим для предков считали чёрный маш, кунжут, ячмень и зимний рис шали, а из плодов — бильву, амалаки, виноград, джекфрут, гранат, финики и карамболу. Пайас «даёт удачу и здоровье», а плющеный рис с сахаром и молоком, толокно, воздушный рис, лепёшки и тыква, всё на гхи, радуют отцов. Асафетида, камфара, чёрный перец, гур, каменная соль и огурец в шраддхе хороши, а соль, выпаренную из щёлока, и побеги бамбука не подают. Под запретом — чечевица масура, коровий горох, горлянка, лук, чеснок, молоко буйволицы и зерно нового урожая, пока его не поднесли богам. Рагхунандана даже называет травы по-бенгальски — *сушуни*, *худхуйа̄*: так говорили на рынке Надии.",
+   "en": "The best for the ancestors were black urad, sesame, barley and winter shali rice, and among fruits bilva, amalaki, grapes, jackfruit, pomegranate, dates and carambola. Payasa \"brings luck and health\", and flattened rice with sugar and milk, barley flour, puffed rice, cakes and pumpkin, all in ghee, please the fathers. Asafoetida, camphor, black pepper, jaggery, rock salt and cucumber are good at a shraddha, but salt boiled out of lye and bamboo shoots are not served. Forbidden are masur lentils, cowpeas, bottle gourd, onion, garlic, buffalo milk, and new-harvest grain until it has been offered to the gods. Raghunandana even names greens in Bengali — sushuni, hudhuya — as they were called at the Nadia market."
+  },
+  "rubric": "kitchen",
+  "rubric_title": {
+   "ru": "Кухня и еда",
+   "en": "Kitchen and food"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ I, Шраддха-таттва, ок. с. 224–229: «Вайю-пурана» (чёрный маш, кунжут, ячмень, рис *шали*; бильва, амалаки, виноград, джекфрут, гранат, *бхавья* — «каманга» в глоссе Рагхунанданы, каранда, финики; притхука с сахаром и молоком, шакту, ладжа, пупа, кушманда); Харита (пайас — для удачи и здоровья); «Адитья-пурана» (асафетида — *раматха* = *хингу*, камфара, чёрный перец, гур, каменная соль, огурец); Шанкха (без искусственной соли и побегов бамбука); «Вараха-пурана» (без нового зерна до аграяны, коровьего гороха, масуры); «Вишну-пурана» (без горлянки, чеснока, лука; без молока буйволицы, овцы, верблюдицы); зелень с бенгальскими именами — *худхуйа̄*, *сушуни* (глоссы Рагхунанданы). ≈ХБВ в запретах (лук, чеснок, масура).",
+    "en": "Smṛititattva I, Shraddha-tattva, c. pp. 224–229: Vayu Purana, Harita, Aditya Purana, Shankha, Varaha and Vishnu Puranas; Raghunandana glosses bhavya as kamaranga (carambola), ramatha as hingu (asafoetida), and gives Bengali names of greens (hudhuya, sushuni). Prohibitions overlap with HBV (onion, garlic, masur)."
+   }
+  },
+  "hagiography": [
+   "ЧЧ Антья 3.220"
+  ],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. I, Śrāddha-tattva, c. pp. 224–229 — ОД"
+  ],
+  "lilas": [
+   "cc-4034"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "банановый лист: горка риса, чёрный кунжут, пайас в глиняной чашке, бильва и гранат, лепёшки; рядом — запрещённое (лук, горлянка) в корзине «не для шраддхи»",
+   "where": [
+    "mishra-house/kitchen"
+   ],
+   "notes": "мини-игра: собрать поминальное угощение по Рагхунандане (вайшнавский вариант — всё сначала поднести Вишну)"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-shraddha-meat",
+  "kind": "item",
+  "title": {
+   "ru": "«Так делают в Гауде»: мясо в смартской шраддхе",
+   "en": "\"So it is done in Gauda\": meat in the smarta shraddha"
+  },
+  "text": {
+   "ru": "По книгам смартов предков можно было угощать и мясом: рыба, говорят Ману и Яджнавалкья, насыщает отцов на два месяца, оленина — на три, и так далее, а пайас — на целый год. Учёные спорили лишь о мелочах — можно ли давать мясо сырым; Рагхунандана отвечает: можно, «так поступают в Гауде и на юге». Вайшнавы шли другим путём: их поминки — это прасад, остатки пищи, поднесённой Вишну, без мяса и рыбы, и лучшую долю они отдавали не по рождению, а по преданности. Поэтому, когда Адвайта Ачарья подал шраддха-патру Харидасу, родившемуся в мусульманской семье, это было вызовом всему укладу соседей.",
+   "en": "By the smartas' books the ancestors could be fed meat as well: fish, say Manu and Yajnavalkya, satisfies the fathers for two months, venison for three, and so on, while payasa satisfies them for a whole year. Scholars argued only over details — whether meat may be offered raw; Raghunandana answers that it may, \"so it is done in Gauda and in the south\". The Vaishnavas went another way: their rite of the ancestors is prasada, the remnants of food offered to Vishnu, with no meat or fish, and the best share went not by birth but by devotion. So when Advaita Acharya served the shraddha-patra to Haridasa, born in a Muslim family, it was a challenge to the whole order of his neighbours."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ I, Шраддха-таттва, ок. с. 225–226: Ману 3.267 сл. и Яджнавалкья 1.257–259 (сроки насыщения предков: рыба, олень, баран, птица, козёл, вепрь, заяц; пайас — год); Бхатта толкует запретное «мясо» как сырое; Рагхунандана возражает (Ману: «мясо без приправ — тоже *хавис*») — «так поступают в Гауде и на юге». ≠ХБВ: вайшнавская шраддха — остатками пищи Вишну, без мяса («Чаритавали», с. 620, о ХБВ 9 и «Сат-крия-сара-дипике»; ср. `mc-shraddha-patra`). Харидас о себе: «происхожу из семьи мясоедов» — ЧЧ Антья 11.30.",
+    "en": "Smṛititattva I, Shraddha-tattva, c. pp. 225–226: Manu 3.267 ff. and Yajnavalkya 1.257–259 (how long each offering satisfies the ancestors); Raghunandana rejects the view that meat must not be given raw — \"so it is done in Gauda and the south\". ≠HBV: the Vaishnava shraddha uses Vishnu's remnants, no meat."
+   }
+  },
+  "hagiography": [
+   "ЧЧ Антья 3.215–220",
+   "ЧЧ Антья 11.30",
+   "ЧЧ Ади 10.44"
+  ],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. I, Śrāddha-tattva, c. pp. 225–226 — ОД",
+   "«Чаритавали», с. 620 (о ХБВ 9 и «Сат-крия-сара-дипике») — по mc-shraddha-patra"
+  ],
+  "lilas": [
+   "cc-0121",
+   "cc-4034",
+   "cc-4109"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "два двора рядом: у смарты — поминальные блюда с рыбой; у вайшнава — прасад на банановых листьях",
+   "where": [
+    "navadvipa/lane"
+   ],
+   "notes": "см. mc-shraddha-patra"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-shraddha-serving",
+  "kind": "item",
+  "title": {
+   "ru": "Как кормили брахманов на шраддхе",
+   "en": "How the brahmins were fed at a shraddha"
+  },
+  "text": {
+   "ru": "Поминальную трапезу начинали после полудня, с восьмой мухурты — «кутапы». Горшок с едой сначала ставили на землю у листа и лишь потом подавали обеими руками: поданное одной рукой — «всё равно что подано шудрой» (в Митхиле подавали правой, и Рагхунандана с этим спорит). Железной ложкой не подают. Еда должна быть горячей: «предки едят, пока она тёплая и пока брахманы едят молча, не хваля кушаний». После шраддхи в тот день не ели второй раз, не пускались в путь, не играли в кости, не учились и не носили тяжестей. Первый год после смерти поминки шли каждый месяц, а через год умершего «соединяли» с предками — *сапиндикарана*.",
+   "en": "The memorial meal began after noon, at the eighth muhurta, the \"kutapa\". The pot was first set on the ground by the leaf and only then served with both hands: food served with one hand \"is as if served by a shudra\" (in Mithila they served with the right hand, and Raghunandana disputes it). No iron ladle was used. The food had to be hot: \"the ancestors eat while it is warm and while the brahmins eat in silence, not praising the dishes\". After a shraddha one did not eat a second time that day, set out on a journey, play dice, study or carry loads. In the first year after a death the rite was repeated every month, and after a year the dead was \"joined\" to the ancestors — the sapindikarana."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ I, Шраддха-таттва: подача — ок. с. 228–230 (Ману 3.224, 3.237; «Матсья-пурана» — обеими руками; майтхилы — одной правой, Рагхунандана против; не железной ложкой; мясное и питьё — справа); *канду-пакка*, пайас, простокваша, шакту из дома шудры — «Курма-пурана», ок. с. 227; время — ок. с. 265–268 (*апарахна*, *кутапа* — 8-я мухурта; мухурта = 48 мин, `units.yaml`); после шраддхи — ок. с. 249 («Раджа-мартанда», Вардхамана); год поминок — ок. с. 276–290.",
+    "en": "Smṛititattva I, Shraddha-tattva: serving — c. pp. 228–230 (Manu 3.224, 3.237; Matsya Purana — with both hands; the Maithilas — right hand only, rejected); pan-roasted food etc. from a shudra house — Kurma Purana, c. p. 227; time — c. pp. 265–268 (afternoon, the kutapa — 8th muhurta); after the rite — c. p. 249; the year of rites — c. pp. 276–290."
+   }
+  },
+  "hagiography": [
+   "ЧЧ Антья 3.220"
+  ],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. I, Śrāddha-tattva, c. pp. 227–230, 249, 265–268, 276–290 — ОД"
+  ],
+  "lilas": [
+   "cc-4034"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "брахманы на земле в ряд, перед каждым банановый лист; хозяин подаёт обеими руками из горшка, поставленного на землю",
+   "where": [
+    "mishra-house/courtyard"
+   ],
+   "notes": "тишина за едой: «не хвалить блюда»"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-vrata-rules",
+  "kind": "item",
+  "title": {
+   "ru": "Обет можно сдержать за другого: правила врат",
+   "en": "A vow kept for another: the rules of vratas"
+  },
+  "text": {
+   "ru": "Врата — обет: пост, бдение, особое поклонение в назначенный день. Начинали его утром, натощак, после омовения, поднеся воду Солнцу; на время обета — целомудрие, чистота и никакого мяса. Беременная, только что родившая, девочка или женщина в нечистые дни просили провести обряд другого человека, но пост держали сами, а кто не мог голодать, ел один раз — ночью. Жена могла держать обет за мужа, муж — за жену. Нарушивший обет постился три дня или брил голову; женщинам голову не брили — отрезали прядь в два пальца. Змея на пути, болезнь или приказ гуру обета не нарушали.",
+   "en": "A vrata is a vow: a fast, a vigil, a special worship on an appointed day. It began in the morning, fasting, after a bath and an offering of water to the Sun; for the vow's duration — chastity, purity and no meat. A pregnant woman, a new mother, a girl or a woman in her impure days asked someone else to perform the rite but kept the fast herself, and one who could not go hungry ate once — at night. A wife could keep a vow for her husband, a husband for his wife. One who broke a vow fasted three days or shaved the head; women's heads were not shaved — a lock two fingers long was cut. A snake on the road, illness or a guru's order did not break a vow."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ II, Врата-таттва, ок. с. 153–156 (Девала — начинать натощак, утром; целомудрие, чистота, отказ от мяса; «Матсья-пурана» — беременная, родильница, девочка, женщина в месячных: обряд — через другого, пост — сама; «Гаруда-пурана» — жена за мужа, муж за жену, затем сестра, брат, брахман; «Падма-пурана» — нарушенный обет: три дня поста или бритьё; женщинам — отрезать два пальца волос; «Девипурана» — змея, болезнь, приказ гуру обета не нарушают; *врата-пратиштха* — огонь в кансовой чаше, чару из ячменя на молоке рыжей коровы, ложка в *прадешу*, 108 поленьев палаши, дар — сосуд с кунжутом и золотом, ткань, корова). Отдельного свода женских врат нет — они в Титхи-таттве (см. `mc-st-savitri-vrata`).",
+    "en": "Smṛititattva II, Vrata-tattva, c. pp. 153–156: begin fasting, in the morning; chastity, purity, no meat; a pregnant woman, new mother, girl or menstruating woman — the rite through another, the fast herself; wife for husband and vice versa; a broken vow — three days' fast or shaving, women cut two finger-breadths of hair; consecrating a vow — fire in a bronze bowl, barley porridge, 108 palasha sticks, a gift of a sesame vessel with gold, cloth and a cow."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. II, Vrata-tattva, c. pp. 153–156 — ОД"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "кансовая чаша с огнём, горсть кунжута в медном сосуде, связка палочек палаши",
+   "where": [
+    "mishra-house/thakur-ghar"
+   ]
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-savitri-vrata",
+  "kind": "item",
+  "title": {
+   "ru": "Савитри-врата: жёны у корней баньяна",
+   "en": "Savitri-vrata: wives at the foot of the banyan"
+  },
+  "text": {
+   "ru": "В душный день перед новолунием месяца джьяйштха (май — июнь) женщины Надии постились и шли к старому баньяну. У его корней они чтили Савитри — царевну, которая упорством и верностью вернула мужа Сатьявана от самого Ямы, — и молились, чтобы не знать вдовства. Обет держали «ради долгой жизни мужа», по образцу других женских обетов; если нужный лунный день начинался к вечеру, поклонялись в сумерках. Нечистая в эти дни женщина просила провести обряд другую, но пост держала сама.",
+   "en": "On a sultry day before the new moon of Jyaishtha (May–June) the women of Nadia fasted and went to an old banyan. At its roots they worshipped Savitri — the princess who by steadfastness and fidelity won back her husband Satyavan from Yama himself — and prayed never to be widowed. The vow was kept \"for the husband's long life\", on the pattern of other women's vows; if the proper lunar day began towards evening, they worshipped at dusk. A woman impure in those days asked another to perform the rite but kept the fast herself."
+  },
+  "rubric": "rites",
+  "rubric_title": {
+   "ru": "Обряды и поклонение",
+   "en": "Rites and worship"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ I, Титхи-таттва, ок. с. 121–122: 14-я титхи тёмной половины джьяйштхи (сливается с новолунием); «Раджа- мартанда» — чтут Савитри у корней баньяна с постом — «не знают вдовства»; «женщины держат ради нерушимости мужа»; по образцу обета Ананта-тритии; молитва Савитри с Сатьяваном; при совпадении с 13-й — вечером (*прадоша*); «Матсья-пурана» — нечистая женщина поручает обряд другому. Обряд у баньяна — данные XVI в. из свода, а не описание очевидца.",
+    "en": "Smṛititattva I, Tithi-tattva, c. pp. 121–122: the dark fourteenth of Jyaishtha; Raja-martanda — women fasting worship Savitri at the root of a banyan \"and are not widowed\"; kept for the husband's long life; prayer to Savitri with Satyavan; if joined with the thirteenth — in the evening."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. I, Tithi-tattva, c. pp. 121–122 — ОД"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "женщины в белых сари с красной каймой у корней баньяна, нити, обмотанные вокруг ствола (⚠ обмотка нитью — поздний обычай, в своде не упомянута), глиняные плошки с водой и цветами",
+   "where": [
+    "navadvipa/banyan"
+   ]
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-court",
+  "kind": "item",
+  "title": {
+   "ru": "Суд по Рагхунандане: судья, заседатели и часы суда",
+   "en": "A court by Raghunandana: judge, assessors and court hours"
+  },
+  "text": {
+   "ru": "Судить — долг царя, а если он занят, его место занимает судья-*праḍвивака*, «тот, кто спрашивает и различает»: учёный брахман, на худой конец — кшатрий или вайшья, знающий законы, но не шудра. С ним сидят трое заседателей — знатоки писания, «родовитые и правдивые»; купцов судят купцы. Суд открывался утром, в начале второй восьмой части дня, и шёл до полудня. Не вызывали пастуха, пока скот на выпасе, пахаря в пору сева, ремесленника за работой, жениха перед свадьбой и мальчика до шестнадцати лет. А правило над правилами — «где книга спорит, решает разумный довод: обычай сильнее».",
+   "en": "To judge is the king's duty, and when he is busy his place is taken by the prāḍvivāka judge, \"the one who asks and discerns\": a learned brahmin, failing that a kshatriya or vaishya who knows the law, but never a shudra. Beside him sit three assessors — men versed in scripture, \"well-born and truthful\"; merchants are judged by merchants. Court opened in the morning, at the start of the second eighth of the day, and sat until noon. No one summoned a herdsman while the cattle were at pasture, a ploughman at sowing time, an artisan at his work, a bridegroom before his wedding or a boy under sixteen. And the rule above the rules: \"where the book conflicts, sound reason decides — custom is stronger\"."
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ II, Вьявахара-таттва, ок. с. 197–201 (Брихаспати, Катьяяна — *праḍвивака*, брахман, не шудра; Вьяса — штраф шудре-толкователю; Яджнавалкья — три заседателя; Ману — *сабха*; Нарада — «обычай сильнее»; Катьяяна — часы суда; Нарада — кого нельзя вызывать). Отд. изд.: *Vyavahāra-tattva*, Calcutta, Education Press, 1828 (archive.org in.ernet.dli.2015.311993). Местные авторитеты — Шулапани, майтхилы. Это норма индусского права; при Хуссейн-шахе уголовные дела вёл кази (см. `mc-kazi`) — свод показывает суд брахманов, касты и деревни. Прахара = 3 ч (`units.yaml`).",
+    "en": "Smṛititattva II, Vyavahara-tattva, c. pp. 197–201; separate ed. Calcutta 1828. Under Husain Shah criminal cases went to the qazi (see mc-kazi); the digest describes the brahmin, caste and village court."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. II, Vyavahāra-tattva, c. pp. 197–201 — ОД",
+   "Raghunandana, Vyavahāra Tatwa, Calcutta, Education Press, 1828 (archive.org in.ernet.dli.2015.311993) — ОД"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "навес у дома старосты: судья-брахман на возвышении, трое заседателей на циновках, стороны стоят",
+   "where": [
+    "navadvipa/lane"
+   ]
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-plaint-board",
+  "kind": "item",
+  "title": {
+   "ru": "Иск мелом на доске, грамота на листе, двадцать лет владения",
+   "en": "A plaint chalked on a board, a deed on a leaf, twenty years' possession"
+  },
+  "text": {
+   "ru": "Жалобу сначала писали «бледным письмом» на деревянной дощечке или прямо на земле — так было легко стереть лишнее и дописать недостающее, — и лишь выверенный текст переносили на лист. Ответчику давали три дня или неделю, а если поручителя не было, обоих держали под стражей и сторожу к вечеру платили жалованье. Грамоту писали своей рукой или через писца при свидетелях; написанная пьяным, ребёнком, ночью или под угрозой не имела силы. Свои обычаи были у цехов — торговцев бетелем, ткачей, кожевников. А кто двадцать лет молча смотрел, как другой пашет его землю, терял её — кроме земли в залоге, межи и имущества детей, женщин и знатоков Вед.",
+   "en": "A complaint was first written \"in pale writing\" on a wooden board or straight on the ground — so that what was wrong could be wiped out and what was missing added — and only the checked text was copied onto a leaf. The defendant got three days or a week, and if there was no surety both were kept under guard, the guard being paid his wage at evening. A deed was written in one's own hand or by a scribe before witnesses; one written by a drunk, a child, at night or under threat had no force. Guilds — betel-sellers, weavers, leatherworkers — had their own customs. And whoever watched in silence for twenty years while another tilled his land lost it — except land in pledge, a boundary, and the property of children, women and Vedic scholars."
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ II, Вьявахара-таттва: иск — ок. с. 204 (Вьяса, Катьяяна: *пан̣д̣у-лекха* «на дощечке (*пхалака* — деревянной или иной) или на земле», затем на лист — *патра*); срок ответа 3 или 7 дней, поручитель, стража «до конца дня» — ок. с. 202–203; документы — ок. с. 219–222 (своей рукой / через писца; свидетели — заимодавец, должник, писец; недействительны составленные пьяным, больным, женщиной, рабом, ребёнком, ночью, силой; гильдии *пуга* и *шрени* — «торговцы бетелем, ткачи, кожевники»); владение — ок. с. 222–224 (Яджнавалкья: земля 20 лет, движимое 10; счёт по гражданскому календарю; исключения — залог, межа, вклад, имущество детей до 16, царя, женщин, шротриев). Чем писали «бледным письмом» (мел, глина?) — не сказано.",
+    "en": "Smṛititattva II, Vyavahara-tattva: the plaint \"in pale writing on a board (wooden or other) or on the ground\", then on a leaf — c. p. 204; documents and guilds (betel-sellers, weavers, leatherworkers) — c. pp. 219–222; possession (land 20 years, movables 10; exceptions — pledges, boundaries, deposits, minors' and women's property) — c. pp. 222–224."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. II, Vyavahāra-tattva, c. pp. 202–204, 219–224 — ОД"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "деревянная дощечка-пхалака (~30×20 см) с белыми строками, пальмовый лист с переписанным иском, писец с тростниковым калямом",
+   "where": [
+    "navadvipa/lane"
+   ],
+   "notes": "квест: исправить иск на доске, затем «переписать» на лист"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-witnesses",
+  "kind": "item",
+  "title": {
+   "ru": "Свидетели и клятвы: «кто знает и молчит — грешит»",
+   "en": "Witnesses and oaths: \"who knows and keeps silent sins\""
+  },
+  "text": {
+   "ru": "Свидетелей нужно было не меньше трёх, и «своих»: для женщин — женщины, для брахманов — брахманы, для неприкасаемых — неприкасаемые. Но одного довольно, если его признают обе стороны. Не годились в свидетели ребёнок, родич, враг, вор, игрок в кости; знатоков Вед, аскетов и санньяси не вызывали вовсе. Допрашивали утром, «перед богами и брахманами»: брахмана просили просто «говорить», вайшья клялся коровами, зерном и золотом, шудра — всеми грехами. «Кто знает и молчит — равен лжесвидетелю». Потому юный брахман из истории Сакши-Гопала и сказал Господу: «Кто знает истину и молчит, тот вовлекается во грех» — а старший брахман при всех согласился принять Гопала единственным свидетелем.",
+   "en": "At least three witnesses were needed, and \"of their own kind\": women for women, brahmins for brahmins, outcastes for outcastes. But one was enough if both sides accepted him. A child, a kinsman, an enemy, a thief or a dice player would not do; Vedic scholars, ascetics and sannyasis were not summoned at all. Witnesses were questioned in the morning, \"before the gods and the brahmins\": a brahmin was simply asked to \"speak\", a vaishya swore by cows, grain and gold, a shudra by all sins. \"Who knows and keeps silent is equal to a false witness.\" That is why the young brahmin in the story of Sakshi-Gopala said to the Lord, \"Whoever knows the truth and keeps silent is drawn into sin\" — and the elder brahmin agreed before everyone to accept Gopala as the one witness."
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ II, Вьявахара-таттва, ок. с. 211–216: Яджнавалкья — не меньше трёх, своей касты, «одного достаточно, если признан обеими сторонами»; Нарада, Ману — кто не свидетель; шротрии, аскеты, старцы, санньяси не вызываются; при насилии — все; допрос утром, перед богами и брахманами, лицом на север или восток; клятвы по варнам (Ману 8.113: вайшья — коровами, зерном, золотом); Яджнавалкья 2.76 — «кто знает и не свидетельствует — равен лжесвидетелю»; Катьяяна — лжесвидетели в аду Авичи. Перекличка с ЧЧ Мадхья 5.77–78 (обе стороны принимают Гопала как свидетеля) и 5.90 («кто знает истину и молчит, тот вовлекается во грех»).",
+    "en": "Smṛititattva II, Vyavahara-tattva, c. pp. 211–216: at least three witnesses of the parties' caste, one suffices if accepted by both; oaths by varna; \"who knows and does not testify equals a false witness\". Echoed in CC Madhya 5.77–78 and 5.90 (Sakshi-Gopala)."
+   }
+  },
+  "hagiography": [
+   "ЧЧ Мадхья 5.42–43",
+   "ЧЧ Мадхья 5.77–80",
+   "ЧЧ Мадхья 5.90",
+   "ЧЧ Мадхья 5.112"
+  ],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. II, Vyavahāra-tattva, c. pp. 211–216 — ОД"
+  ],
+  "lilas": [
+   "cc-1038"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "свидетель стоит лицом на восток перед собранием; горсть зерна и золотая монетка для клятвы вайшьи",
+   "where": [
+    "navadvipa/lane",
+    "puri/road"
+   ],
+   "notes": "см. mc-sakshi-gopala"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-interest",
+  "kind": "item",
+  "title": {
+   "ru": "Проценты по смрити: 1/80 в месяц",
+   "en": "Interest by the smriti: one-eightieth a month"
+  },
+  "text": {
+   "ru": "Закон позволял заимодавцу брать в месяц восьмидесятую часть долга — со ста монет-каханов двадцать пан, то есть полтора с небольшим процента в месяц, — или, «по обычаю добрых людей», два процента. Брахману ростовщичество, торговля и пахота разрешались только чужими руками; а уж если нужда заставила самому, он кормил брахманов и богов, чтобы снять с себя грех. Купец и ростовщик отдавали брахманам ткани, коров и золото, пахарь — шестую долю урожая царю, двадцатую богам и тридцатую брахманам. Добрый пахарь запрягал в плуг восемь быков, жадный — четыре, а запрячь двоих значило мучить скот «как убийца брахмана».",
+   "en": "The law let a lender take one-eightieth of a debt each month — twenty pan on a hundred kahan, a little over one and a quarter per cent a month — or, \"by the custom of good men\", two per cent. Moneylending, trade and ploughing were allowed a brahmin only through other hands; and if need drove him to do it himself, he fed brahmins and the gods to lift the sin. The merchant and the lender gave the brahmins cloth, cows and gold; the ploughman gave a sixth of the harvest to the king, a twentieth to the gods and a thirtieth to the brahmins. A good ploughman yoked eight oxen to the plough, a greedy one four, and to yoke two was to torment the cattle \"like a brahmin-killer\"."
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ I, Ахника-таттва, ок. с. 349–350: Ману 8.140–142 — 1/80 в месяц со ста или «двойка» (2 %); глосса Рагхунанданы — со 100 каршапан 20 пан, «двойка» — 2 пураны (`units.yaml`: кахан = 16 пан → 1¼ % в месяц); Брихаспати — ростовщичество, торговлю и пахоту брахман ведёт чужими руками; купец и ростовщик дарят брахманам ткань, коров, золото; пахарь — царю 1/6, богам 1/20, брахманам 1/30; Харита — плуг в 8, 6, 4, 2 быка. Реальные ставки XVI в. были выше: у Мукундарама (ок. 1590) ростовщик берёт 1 паи в день с рупии — см. `mc-moneylender`.",
+    "en": "Smṛititattva I, Ahnika-tattva, c. pp. 349–350: Manu — 1/80 a month or 2 %; Raghunandana: on 100 karshapanas 20 panas a month (1¼ %); a brahmin lends, trades and farms only through others; shares to king, gods and brahmins; Harita on ploughs with 8/6/4/2 oxen. Actual rates in Mukundaram (c. 1590) were higher — see mc-moneylender."
+   }
+  },
+  "hagiography": [
+   "ЧЧ Мадхья 19.8–9"
+  ],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. I, Āhnika-tattva, c. pp. 349–350 — ОД"
+  ],
+  "lilas": [
+   "cc-3021"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [
+   {
+    "lang": "en",
+    "match": "twenty pan",
+    "value": 20,
+    "unit": "pana"
+   }
+  ],
+  "game": {
+   "model": "счётная доска менялы, кучки каури по 80 (пана) и 16 пан (кахан)",
+   "where": [
+    "navadvipa/market"
+   ],
+   "notes": "калькулятор процентов: 1/80 в месяц; см. units.yaml (kahan, pana)"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-ordeals",
+  "kind": "item",
+  "title": {
+   "ru": "Божий суд: девять ордалий",
+   "en": "The judgment of the gods: nine ordeals"
+  },
+  "text": {
+   "ru": "Если не было ни свидетелей, ни грамоты, а обвинение было тяжким — прелюбодеяние, кража, измена, — дело отдавали «божьему суду», дивье. Таких испытаний девять: весы, огонь, вода, яд, питьё *коша*, рис, горячая монетка, лемех и жребий «дхармы». Великих грешников испытывали у стяга Индры, изменников — у царских ворот, остальных — в зале суда. Для каждого — своё: брахману — весы, кшатрию — огонь, вайшье — вода, шудре — яд; женщин, детей, стариков, слепых и больных — только весами. Кузнецу не давали огня, рыбаку — воды, а для неприкасаемых были «местные» испытания вроде змеи в горшке. Вайшнавские жития таких судов не знают: там Свидетелем приходит Сам Господь.",
+   "en": "When there were neither witnesses nor a deed and the charge was grave — adultery, theft, treason — the case went to the \"judgment of the gods\", the divya. There were nine such tests: the balance, fire, water, poison, the kosha drink, rice, the hot coin, the ploughshare and the \"dharma\" lot. Great sinners were tried by Indra's banner, traitors at the king's gate, others in the court hall. Each had his own: a brahmin — the balance, a kshatriya — fire, a vaishya — water, a shudra — poison; women, children, the old, the blind and the sick — only the balance. A smith was not given fire, a fisherman not water, and for outcastes there were \"local\" tests such as a snake in a pot. The Vaishnava hagiographies know no such trials: there the Lord Himself comes as the Witness."
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ II, Дивья-таттва, ок. с. 575–580 (Брихаспати — девять ордалий; Яджнавалкья, «Калика-пурана» — только при великих обвинениях и без людских доказательств; Катьяяна — место: стяг Индры, царские ворота, перекрёсток, зал суда; Питамаха, Нарада — сезоны; «Джьотиша» — не в 8-ю и 14-ю, не во вторник и субботу; Нарада — по варнам; Яджнавалкья 2.98 — весы для женщин, детей, стариков, слепых, хромых, брахманов, больных; Катьяяна — кузнецам не огонь, рыбакам не вода; для неприкасаемых и млеччхов — местные, «змея в горшке»). Применялись ли ордалии в Надии XVI в. на деле — свод не говорит. В житиях ордалий нет.",
+    "en": "Smṛititattva II, Divya-tattva, c. pp. 575–580: nine ordeals; only for grave charges without human proof; places, seasons, days; by varna; the balance for women, children, the old and brahmins; local ordeals (\"a snake in a pot\") for outcastes. Whether they were actually used in 16th-c. Nadia the digest does not say. No ordeals in the hagiographies."
+   }
+  },
+  "hagiography": [
+   "ЧЧ Мадхья 5.112"
+  ],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. II, Divya-tattva, c. pp. 575–580 — ОД"
+  ],
+  "lilas": [
+   "cc-1038"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "площадка у царских ворот: шест со стягом Индры, круг из коровьего навоза",
+   "where": [
+    "navadvipa/lane"
+   ],
+   "notes": "только как рассказ NPC-пандита, не как игровое испытание"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-ordeal-objects",
+  "kind": "item",
+  "title": {
+   "ru": "Весы, железный шар, кольцо в кипящем масле: снаряжение ордалий",
+   "en": "Balance, iron ball, a ring in boiling oil: the gear of the ordeals"
+  },
+  "text": {
+   "ru": "Для весов ставили два столба из дерева шала в рост человека с половиной и коромысло почти в два метра; испытуемого взвешивали дважды — стал легче, значит чист. В огненном испытании на ладони клали семь листьев пипала и раскалённый железный шар весом около двух килограммов; с ним проходили семь кругов шириной в пядь и бросали шар в девятом. В водном — ныряли, стоя по пояс у столба, пока бегун приносил пущенную из лука стрелу. В медную или глиняную чашу в пядь шириной наливали гхи с маслом, бросали в кипящее золотое колечко — его доставали двумя пальцами, и волдырей быть не должно. Самым тихим был жребий: две фигурки — белую «Дхарму» и чёрную «Адхарму» — рисовали на листьях, закатывали в комки глины и прятали в кувшин.",
+   "en": "For the balance two posts of shala wood, a man and a half tall, were set up with a beam almost two metres long; the accused was weighed twice — if lighter, innocent. In the fire ordeal seven pipal leaves were laid on the palms and on them a red-hot iron ball of some two kilograms; carrying it one walked seven circles a span wide and threw the ball down in the ninth. In the water ordeal one dived, standing waist-deep by a post, while a runner fetched an arrow shot from a bow. Into a copper or clay bowl a span across ghee and oil were poured and a little gold ring dropped into the boiling liquid — it had to be picked out with two fingers, and no blisters must rise. Quietest of all was the lot: two figures — a white \"Dharma\" and a black \"Adharma\" — were drawn on leaves, rolled into balls of clay and hidden in a pot."
+  },
+  "rubric": "town",
+  "rubric_title": {
+   "ru": "Общество и труд",
+   "en": "Society and work"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ II, Дивья-таттва: весы — ок. с. 582 (коромысло 4 локтя, по Вишну 5, из *шала*; столбы 6 локтей, врыты на 2, промежуток 2 или 1½ локтя); огонь — ок. с. 595–597 (Яджнавалкья 2.106–107: шар в 50 пал, 7 листьев ашваттхи на ладонях, натёртых рисом, 7 кругов по 16 *ангул*, бросить в 9-м); вода — ок. с. 601–602 (стоять по пупок у столба «высотой до уха»; три стрелы, бегуны «быстрейшие из пятидесяти»); *коша* — ок. с. 605 (три пригоршни воды, омывшей образ «грозного» божества; срок 7 или 14 дней); рис — ок. с. 606 (выплюнуть на лист пипала); горячая монетка — ок. с. 606–607 (сосуд 16 × 4 *ангулы*, медь, железо или глина; 20 пал гхи с маслом = «66 тол 5 маш 4 рати мирской меры»; золотое кольцо в 5 рати); лемех — ок. с. 608 (12 пал = «40 тол», 8 × 4 *ангулы*); «дхарма» — ок. с. 609 (белая и чёрная фигуры на листьях в комках глины, в кувшине). Пересчёт в метры и граммы — по `units.yaml` (ангула 1,9 см, локоть ≈ 46 см, тола ≈ 11,7 г; «мирская» тола Рагхунанданы могла отличаться — оценка).",
+    "en": "Smṛititattva II, Divya-tattva, c. pp. 582–609: balance beam 4 cubits of shala wood on 6-cubit posts; a 50-pala iron ball carried on seven pipal leaves through seven 16-finger circles; water — under while runners fetch an arrow; kosha — three handfuls of a deity's bathing water; hot coin — a 16 × 4-finger pan, 20 palas of ghee and oil (\"66 tolas 5 mashas 4 rattis\"), a 5-ratti gold ring; ploughshare of 12 palas (\"40 tolas\"), 8 × 4 fingers; the dharma lot — white and black figures on leaves in clay balls."
+   }
+  },
+  "hagiography": [],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. II, Divya-tattva, c. pp. 582–609 — ОД"
+  ],
+  "lilas": [],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "весы: 2 столба ~2,7 м (над землёй ~1,8 м), промежуток ~0,9 м, коромысло ~1,8 м; железный шар ~1,9 кг (50 пал × ≈39 г); чаша Ø ~30 см, глубина ~7,5 см, ~0,8 кг гхи с маслом, золотое колечко ~0,6 г; лемех ~15 × 7,5 см, ~0,47 кг; два глиняных комка в кувшине",
+   "where": [
+    "navadvipa/lane"
+   ],
+   "notes": "музейные предметы в доме судьи; размеры — пересчёт по units.yaml, «мирская» тола XVI в. — оценка"
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
+  "id": "mc-st-puri-guide",
+  "kind": "item",
+  "title": {
+   "ru": "Путеводитель смарты в Пури: Вираджа, Гундича, Конарк",
+   "en": "A smarta's guide to Puri: Viraja, Gundicha, Konark"
+  },
+  "text": {
+   "ru": "Рагхунандана, «поклонившись Говинде», написал для бенгальцев целый путеводитель в Пури. По пути — ночь поста, омовение в святой Вирадже и пинда предкам; в самом Пури — океан, где омовение равно великому жертвоприношению, и Господь, чьё тело — дерево, приплывшее «без человека» по морю. Он перечисляет праздники: сандаловое умащение на Акшая-тритийю, омовение в полнолуние джьяйштхи, Ратха-ятру во второй светлый день ашадхи, когда Кришна с Баларамой и Субхадрой едет на юг, к мандапе Гундичи, и проводит там семь дней, качели Долы весной. Кто умрёт в Пури — где угодно, хоть на улице, — получает освобождение. На обратном пути — Бхубанешвар с прудом Биндусарас и солнечный храм в Конарке. По такому маршруту паломники из Надии шли тогда же, когда в Пури жил Махапрабху.",
+   "en": "Raghunandana, \"bowing to Govinda\", wrote the Bengalis a whole guide to Puri. On the way — a night of fasting, a bath in holy Viraja and a pinda for the ancestors; in Puri itself — the ocean, where a bath equals a great sacrifice, and the Lord whose body is the wood that floated \"without a man\" over the sea. He lists the festivals: the sandal anointing on Akshaya-tritiya, the bathing at the full moon of Jyaishtha, the Car festival on the second bright day of Ashadha, when Krishna with Balarama and Subhadra rides south to the Gundicha mandapa and stays there seven days, the swings of Dola in spring. Whoever dies in Puri — anywhere, even in the street — is liberated. On the way back — Bhubaneswar with the Bindusaras tank and the sun temple at Konark. Pilgrims from Nadia walked this route at the very time Mahaprabhu lived in Puri."
+  },
+  "rubric": "travel",
+  "rubric_title": {
+   "ru": "Путь и края",
+   "en": "Roads and lands"
+  },
+  "evidence": {
+   "level": "epoch",
+   "label": {
+    "ru": "свидетельство эпохи",
+    "en": "evidence of the period"
+   },
+   "note": {
+    "ru": "СТ II, Пурушоттама-таттва, ок. с. 563–573 (цитаты из «Брахма-», «Сканда-», «Вамана-», «Агни-», «Матсья-пураны»): пост и пинда в Вирадже (Джаджпур); ведийская строка о дереве в море «без человека» с толкованием Саяны — «деревянное тело Пурушоттамы»; Акшая-тритийя (сандал), Снана-пурнима, Ратха-ятра 2-й светлой ашадхи при Пушье, путь на юг к мандапе Гундичи и «семь дней в мандапе», Дола в пхалгуну, Вишува-санкранти (Господь на помосте); смерть в Пури, у Калпа-вриксы и моря — освобождение; Экамра (Бхубанешвар), Биндусарас, Конарк. Совпадает с ЧЧ: Яджапур (Вираджа) — ЧЧ Мадхья 5.3–4, ЧБ Антья 2.280–285; Бхуванешвар — ЧЧ Мадхья 16.99; Снана-ятра — Мадхья 1.121; Гундича и путь колесниц — Мадхья 12–14.",
+    "en": "Smṛititattva II, Purushottama-tattva, c. pp. 563–573 (Purana quotations): Viraja (Jajpur); the wooden form of Purushottama; Akshaya-tritiya, Snana-purnima, the Car festival with Pushya, Gundicha and the seven days; dying in Puri; Ekamra (Bhubaneswar), Bindusaras, Konark. Matches the CC calendar of Puri."
+   }
+  },
+  "hagiography": [
+   "ЧЧ Мадхья 5.3–4",
+   "ЧБ Антья 2.280–285",
+   "ЧЧ Мадхья 16.99",
+   "ЧЧ Мадхья 1.121",
+   "ЧЧ Мадхья 13–14"
+  ],
+  "sources": [
+   "Smṛititattva, Calcutta 1895, vol. II, Puruṣottama-tattva, c. pp. 563–573 — ОД"
+  ],
+  "lilas": [
+   "cb-3029",
+   "cc-0324",
+   "cc-1036",
+   "cc-2102"
+  ],
+  "see": [],
+  "images": [],
+  "audio": [],
+  "recipe": null,
+  "quantities": [],
+  "game": {
+   "model": "свиток-путеводитель паломника; на карте — Джаджпур (Вираджа), Пури, Бхубанешвар, Конарк",
+   "where": [
+    "puri/road"
+   ]
+  },
+  "internal": {
+   "visual_refs": [],
+   "todo": null,
+   "file": "smriti.yaml"
+  }
+ },
+ {
   "id": "mc-irrigation",
   "kind": "item",
   "title": {
@@ -31503,8 +32260,8 @@
     "en": "evidence of the period"
    },
    "note": {
-    "ru": "Рупа оставляет 10 000 *мудра̄* у бенгальского торговца (*ба̄н̣ийа̄*) — ЧЧ Мадхья 19.9, 19.34; часть богатства — у «почтенного брахмана» — 19.8; Субуддхи Рай хранит пайсы у торговца — Мадхья 25.198. Мукундарам (ок. 1590-х): меняла Мурари «давал в долг и вёл счета», взвешивает кольцо на весах; ростовщики «стали жестоки, каждая рупия была короче на 2½ аны» — Sen 1911, с. 337, 353–357. Поддар у Мукундарама (ок. 1590) — и приёмщик подати (за рупию давал на 2½ анны меньше), и деревенский ростовщик (1 паи в день с рупии); слово — от «фотадар», казначей (Das Gupta 1914, с. 62, 73). Bhaduri (2001): ростовщики-*махаджаны* пользовались переводными векселями (*хунди*) и брали плату за обмен (*батта*) (с. 167); в поэмах золотых дел мастера богатели, держа в закладе чужие украшения (с. 230).",
-    "en": "Rupa leaves 10,000 mudras with a Bengali merchant (baniya) — CC Madhya 19.9, 19.34; part of the wealth with 'a respectable brahmin' — 19.8; Subuddhi Raya keeps his paisa with a merchant — Madhya 25.198. Mukundaram (c. 1590s): the money-changer Murari 'used to lend money and keep accounts' and weighs a ring on his scales; the moneylenders 'became exacting, each rupee was short by 2½ annas' — Sen 1911, pp. 337, 353–357. Mukundaram's poddar (c. 1590) is both receiver of dues (2½ annas short on the rupee) and village lender (1 pie a day per rupee); the word comes from fotadar, treasurer (Das Gupta 1914, p. 62, 73). Bhaduri (2001): *mahajan* moneylenders used bills of exchange (*hundi*) and charged for exchange (*batta*) (p. 167); in the poems goldsmiths grew rich holding other people's ornaments in pledge (p. 230)."
+    "ru": "Рупа оставляет 10 000 *мудра̄* у бенгальского торговца (*ба̄н̣ийа̄*) — ЧЧ Мадхья 19.9, 19.34; часть богатства — у «почтенного брахмана» — 19.8; Субуддхи Рай хранит пайсы у торговца — Мадхья 25.198. Мукундарам (ок. 1590-х): меняла Мурари «давал в долг и вёл счета», взвешивает кольцо на весах; ростовщики «стали жестоки, каждая рупия была короче на 2½ аны» — Sen 1911, с. 337, 353–357. Поддар у Мукундарама (ок. 1590) — и приёмщик подати (за рупию давал на 2½ анны меньше), и деревенский ростовщик (1 паи в день с рупии); слово — от «фотадар», казначей (Das Gupta 1914, с. 62, 73). Bhaduri (2001): ростовщики-*махаджаны* пользовались переводными векселями (*хунди*) и брали плату за обмен (*батта*) (с. 167); в поэмах золотых дел мастера богатели, держа в закладе чужие украшения (с. 230). Законная ставка по своду Навадвипы XVI в. — 1/80 в месяц (со 100 каршапан 20 пан, ≈1¼ %) или 2 %; брахман даёт в рост лишь чужими руками (Рагхунандана, mc-st-interest); залог и вклад «на хранении» не теряются за давностью (mc-st-plaint-board).",
+    "en": "Rupa leaves 10,000 mudras with a Bengali merchant (baniya) — CC Madhya 19.9, 19.34; part of the wealth with 'a respectable brahmin' — 19.8; Subuddhi Raya keeps his paisa with a merchant — Madhya 25.198. Mukundaram (c. 1590s): the money-changer Murari 'used to lend money and keep accounts' and weighs a ring on his scales; the moneylenders 'became exacting, each rupee was short by 2½ annas' — Sen 1911, pp. 337, 353–357. Mukundaram's poddar (c. 1590) is both receiver of dues (2½ annas short on the rupee) and village lender (1 pie a day per rupee); the word comes from fotadar, treasurer (Das Gupta 1914, p. 62, 73). Bhaduri (2001): *mahajan* moneylenders used bills of exchange (*hundi*) and charged for exchange (*batta*) (p. 167); in the poems goldsmiths grew rich holding other people's ornaments in pledge (p. 230). The lawful rate in the 16th-c. Navadvipa digest — 1/80 a month (20 pan on 100 karshapanas, ≈1¼ %) or 2 %; a brahmin lends only through others (Raghunandana, mc-st-interest); pledges and deposits are not lost by prescription (mc-st-plaint-board)."
    }
   },
   "hagiography": [
@@ -31516,7 +32273,8 @@
    "Sen 1911, с. 337, 353–357 (Мукундарам, «Чанди-мангал»: меняла Мурари, ростовщики)",
    "Das Gupta, Bengal in the Sixteenth Century (1914), p. 61–62, 73",
    "Bhaduri, Social Formation in Medieval Bengal (2001), p. 167, 230",
-   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 45–46, 3; перевод — primary/chandimangal/02-market.md"
+   "Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), печатн. с. 45–46, 3; перевод — primary/chandimangal/02-market.md",
+   "Raghunandana, Āhnika-tattva, in Smṛititattva, Calcutta 1895, vol. I, c. pp. 349–350 (законный процент 1/80 в месяц или 2 %) — ОД; см. mc-st-interest"
   ],
   "lilas": [
    "cc-3021",
@@ -31974,7 +32732,8 @@
    "Tarafdar, Husain Shahi Bengal (1965), с. 136–138",
    "Bhaduri, Social Formation in Medieval Bengal (2001), p. 150–156",
    "Smṛititattva, Calcutta 1895, vol. I, Jyotiṣa-tattva, c. pp. 685–687; Prāyaścitta-tattva, c. pp. 527–529 — ОД",
-   "«Шунья-пурана», изд. Н. Васу 1907, с. 109.14–18 — снасть: лемех, клинья, штыри в ярме, борона-маи, погонная палка; перевод — primary/shunya-purana/01-rice.md; см. mc-sp-plough-tackle"
+   "«Шунья-пурана», изд. Н. Васу 1907, с. 109.14–18 — снасть: лемех, клинья, штыри в ярме, борона-маи, погонная палка; перевод — primary/shunya-purana/01-rice.md; см. mc-sp-plough-tackle",
+   "Raghunandana, Āhnika-tattva, in Smṛititattva, Calcutta 1895, vol. I, c. p. 349 (Харита: плуг в 8 быков — по дхарме, в 6 — ради жизни, в 4 — жестоко, в 2 — «как убийца брахмана»; доли урожая царю 1/6, богам 1/20, брахманам 1/30) — ОД"
   ],
   "lilas": [
    "cc-0131",
@@ -35061,14 +35820,16 @@
     "en": "from the hagiographies"
    },
    "note": {
-    "ru": "ЧЧ Мадхья 5.10–125 и далее (рассказ Нитьянанды по пути в Пури); посещение Махапрабху — ЧЧ Мадхья 5.",
-    "en": "CC Madhya 5.10–125 ff. (Nityananda's account on the way to Puri); Mahaprabhu's visit — CC Madhya 5."
+    "ru": "ЧЧ Мадхья 5.10–125 и далее (рассказ Нитьянанды по пути в Пури); посещение Махапрабху — ЧЧ Мадхья 5. Правовой фон эпохи (Рагхунандана, Вьявахара-таттва): одного свидетеля довольно, если его признают обе стороны (ср. ЧЧ Мадхья 5.77–80); «кто знает и молчит — равен лжесвидетелю» (ср. 5.90) — mc-st-witnesses.",
+    "en": "CC Madhya 5.10–125 ff. (Nityananda's account on the way to Puri); Mahaprabhu's visit — CC Madhya 5. Legal background of the period (Raghunandana, Vyavahara-tattva): one witness suffices if both parties accept him (cf. CC Madhya 5.77–80); 'who knows and keeps silent equals a false witness' (cf. 5.90) — mc-st-witnesses."
    }
   },
   "hagiography": [
    "ЧЧ Мадхья 5.10–125"
   ],
-  "sources": [],
+  "sources": [
+   "Raghunandana, Vyavahāra-tattva, in Smṛititattva, Calcutta 1895, vol. II, c. pp. 211–216 (один свидетель, признанный обеими сторонами, достаточен; «кто знает и не свидетельствует — равен лжесвидетелю») — ОД; см. mc-st-witnesses"
+  ],
   "lilas": [
    "cc-1038",
    "cc-1039"
@@ -36133,8 +36894,8 @@
     "en": "from the hagiographies"
    },
    "note": {
-    "ru": "Шраддха по отцу перед путешествием — ЧБ Ади 17.11; пинды по святым местам Гаи — ЧБ Ади 17.66–79; Лочан, Ади-кханда, ч. 15, ст. 8, 16, 78–92; Мадхья-кханда, ч. 21, ст. 32 (Набхи-гая); угощение шраддхи — ЧЧ Антья 3.220, 11.30. Порядок обрядов (10 дней траура, 10 шариков у реки, 16 даров на 11-й день) — Ward 1863, p. 261–262 (поздн.). Еда в трауре (Achaya 1994, p. 67–68, общая норма): семья не ест до кремации; в дни траура дома не жарят пряностей, еду присылает родня, отказываются от «благоприятного» (молочное, урад, куркума); старый очаг нередко ломают и после траура ставят новый; на шраддху — сладкие лепёшки *апупа*, каша из мунга, чёрный кунжут, зелёные бананы.",
-    "en": "Shraddha for the father before the journey — CB Adi 17.11; pindas at the holy places of Gaya — CB Adi 17.66–79; Lochana, Adi-khanda pt. 15 vv. 8, 16, 78–92; Madhya-khanda pt. 21 v. 32 (Nabhi-gaya); the shraddha meal — CC Antya 3.220, 11.30. The order of rites (10 days of mourning, 10 balls by the river, 16 gifts on the 11th day) — Ward 1863, p. 261–262 (later). Food in mourning (Achaya 1994, pp. 67–68, general norm): the family does not eat until the cremation; during mourning no spices are fried at home, relatives send food, 'auspicious' foods (milk products, urad, turmeric) are given up; the old hearth is often broken and a new one built after mourning; for shraddha — sweet *apupa* cakes, mung gruel, black sesame, green bananas."
+    "ru": "Шраддха по отцу перед путешествием — ЧБ Ади 17.11; пинды по святым местам Гаи — ЧБ Ади 17.66–79; Лочан, Ади-кханда, ч. 15, ст. 8, 16, 78–92; Мадхья-кханда, ч. 21, ст. 32 (Набхи-гая); угощение шраддхи — ЧЧ Антья 3.220, 11.30. Порядок обрядов (10 дней траура, 10 шариков у реки, 16 даров на 11-й день) — Ward 1863, p. 261–262 (поздн.). Еда в трауре (Achaya 1994, p. 67–68, общая норма): семья не ест до кремации; в дни траура дома не жарят пряностей, еду присылает родня, отказываются от «благоприятного» (молочное, урад, куркума); старый очаг нередко ломают и после траура ставят новый; на шраддху — сладкие лепёшки *апупа*, каша из мунга, чёрный кунжут, зелёные бананы. Смартский порядок XVI в. (Рагхунандана): время — после полудня, с 8-й мухурты (кутапа); первый год — ежемесячные шраддхи, затем сапиндикарана; пинда — по «Брахма-пуране» у Рагхунанданы (СТ I, ок. с. 312): рис шали с простоквашей и мёдом, ягоды бадари (зизифус) и ячмень, смешанные вместе, шарики «величиной с плод бильвы»; в Гае шраддху матери совершают вместе с отцовской, начиная с отца — карточки mc-st-shraddha-eve, -vessels, -menu, -meat, -serving. Мурари 1.8.23 (шраддха по отцу, дары брахманам землёй), 1.16.4 (у Шестнадцати алтарей Джаганнатха Мишра «явился воочию и принял пинду»).",
+    "en": "Shraddha for the father before the journey — CB Adi 17.11; pindas at the holy places of Gaya — CB Adi 17.66–79; Lochana, Adi-khanda pt. 15 vv. 8, 16, 78–92; Madhya-khanda pt. 21 v. 32 (Nabhi-gaya); the shraddha meal — CC Antya 3.220, 11.30. The order of rites (10 days of mourning, 10 balls by the river, 16 gifts on the 11th day) — Ward 1863, p. 261–262 (later). Food in mourning (Achaya 1994, pp. 67–68, general norm): the family does not eat until the cremation; during mourning no spices are fried at home, relatives send food, 'auspicious' foods (milk products, urad, turmeric) are given up; the old hearth is often broken and a new one built after mourning; for shraddha — sweet *apupa* cakes, mung gruel, black sesame, green bananas. The smarta order of the 16th c. (Raghunandana): afternoon, from the 8th muhurta (kutapa); monthly shraddhas in the first year, then sapindikarana; the pinda — after the Brahma Purana quoted by Raghunandana: shali rice with curd and honey, jujubes and barley mixed, balls \"the size of a bilva fruit\"; at Gaya the mother's shraddha is joined to the father's — cards mc-st-shraddha-*. Murari 1.8.23, 1.16.4."
    }
   },
   "hagiography": [
@@ -36146,7 +36907,8 @@
   ],
   "sources": [
    "Ward 1863, p. 261–262 (три вида шраддхи; 10 дней траура; 10 шариков у реки и бритьё; навес, 16 даров, кунжут, золото)",
-   "Achaya, Indian Food: A Historical Companion (1994), p. 67–68"
+   "Achaya, Indian Food: A Historical Companion (1994), p. 67–68",
+   "Raghunandana, Śrāddha-tattva, in Smṛititattva, Calcutta 1895, vol. I, c. pp. 190–325 (накануне, посуда, угощение, подача, кутапа, год поминок; в Гае — шраддха матери вместе с отцовской, c. p. 312; пинда: рис шали с простоквашей и мёдом, зизифус, ячмень — «величиной с плод бильвы», c. p. 312) — ОД; см. mc-st-shraddha-*"
   ],
   "lilas": [
    "cb-0119",
@@ -36168,7 +36930,7 @@
   },
   "internal": {
    "visual_refs": [],
-   "todo": "состав пинды (рис, кунжут, мёд, молоко) — по смрити; в житиях не детализирован.",
+   "todo": null,
    "file": "worship.yaml"
   }
  },

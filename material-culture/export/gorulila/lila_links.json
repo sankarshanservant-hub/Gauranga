@@ -208,6 +208,7 @@
   "mc-hl-dying-by-the-ganga",
   "mc-st-after-cremation",
   "mc-st-ashaucha",
+  "mc-st-shraddha-eve",
   "mc-st-widow-life"
  ],
  "cb-0061": [
@@ -423,7 +424,8 @@
  ],
  "cb-0119": [
   "mc-seeing-off",
-  "mc-shraddha-gaya"
+  "mc-shraddha-gaya",
+  "mc-st-shraddha-eve"
  ],
  "cb-0123": [
   "mc-shraddha-gaya"
@@ -779,7 +781,8 @@
  ],
  "cb-3029": [
   "mc-orissa-towns",
-  "mc-road-to-puri"
+  "mc-road-to-puri",
+  "mc-st-puri-guide"
  ],
  "cb-3030": [
   "mc-orissa-towns"
@@ -1027,7 +1030,8 @@
   "mc-torches"
  ],
  "cc-0121": [
-  "mc-japa-counting"
+  "mc-japa-counting",
+  "mc-st-shraddha-meat"
  ],
  "cc-0124": [
   "mc-vaidya-physician"
@@ -1375,7 +1379,8 @@
  "cc-0324": [
   "mc-festival-year",
   "mc-hl-lord-takes-ill",
-  "mc-snana-anavasara"
+  "mc-snana-anavasara",
+  "mc-st-puri-guide"
  ],
  "cc-0338": [
   "mc-seeing-off"
@@ -1564,7 +1569,8 @@
   "mc-hl-deity-who-stole-khir"
  ],
  "cc-1036": [
-  "mc-orissa-towns"
+  "mc-orissa-towns",
+  "mc-st-puri-guide"
  ],
  "cc-1037": [
   "mc-cuttack-palace",
@@ -1573,7 +1579,9 @@
  ],
  "cc-1038": [
   "mc-kayastha-scribe",
-  "mc-sakshi-gopala"
+  "mc-sakshi-gopala",
+  "mc-st-ordeals",
+  "mc-st-witnesses"
  ],
  "cc-1039": [
   "mc-cuttack-palace",
@@ -2004,7 +2012,8 @@
  "cc-2102": [
   "mc-bakula-tree",
   "mc-orissa-towns",
-  "mc-palanquin-rank"
+  "mc-palanquin-rank",
+  "mc-st-puri-guide"
  ],
  "cc-2103": [
   "mc-boat-types",
@@ -2174,7 +2183,8 @@
   "mc-moneylender",
   "mc-river-trade",
   "mc-royal-ministers",
-  "mc-silver-taka"
+  "mc-silver-taka",
+  "mc-st-interest"
  ],
  "cc-3022": [
   "mc-extended-household",
@@ -2402,7 +2412,10 @@
  ],
  "cc-4034": [
   "mc-shraddha-gaya",
-  "mc-shraddha-patra"
+  "mc-shraddha-patra",
+  "mc-st-shraddha-meat",
+  "mc-st-shraddha-menu",
+  "mc-st-shraddha-serving"
  ],
  "cc-4035": [
   "mc-japa-counting"
@@ -2638,7 +2651,8 @@
  ],
  "cc-4109": [
   "mc-cow-and-purity",
-  "mc-japa-counting"
+  "mc-japa-counting",
+  "mc-st-shraddha-meat"
  ],
  "cc-4110": [
   "mc-cow-and-purity",
