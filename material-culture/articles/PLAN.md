@@ -48,3 +48,9 @@
   Замечено для владельцев карточек: в `mc-king-attire` (dress2.yaml) ЧЧ Мадхья 14.129–130 описывает шествие Лакшми
   на Хера-панчами, а не царское; в переводе ЧЧ Мадхья 3.56 «розовая вода» — в оригинале *сува̄сита джала*
   («благоуханная вода»). Следующие по приоритету: clothes-and-look, childhood-nimai, sannyasi-life.
+- 2026-12-05 — написаны ещё 13 статей (RU+EN, ок. 1470–1940 слов RU / 1820–2390 EN): clothes-and-look,
+  childhood-nimai, sannyasi-life, hussain-shah-bengal, rivers-and-boats, womens-life, kirtan-music, wedding,
+  worship-at-home, crafts-trades, sounds-animals, south-india-1510, vrindavan-1515 — все темы приоритетов 1–2 закрыты.
+  Использованы `history/rulers.md`, `eclipses.md`, `calendar.md` и события `events.yaml` (только чтение). Новых карточек
+  не понадобилось. Осталось 6 тем приоритета 3: healers-medicine, no-chili, portuguese-coast, neighbours-faiths,
+  night-and-danger, gauda-capital.
