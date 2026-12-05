@@ -179,7 +179,7 @@
     ru: "Взял Гоа (1510), Малакку (1511) и Ормуз (1515), поставив под контроль главные морские пути Индийского океана. В письме королю (1513) писал, что Бенгалия нуждается во всех португальских товарах, но сам до неё не дошёл. С его завоеваний начался путь португальцев в Бенгальский залив."
     en: "He took Goa (1510), Malacca (1511) and Ormuz (1515), gaining control of the main sea lanes of the Indian Ocean. In a letter to the king (1513) he wrote that Bengal needed all Portuguese goods, but never reached it himself. His conquests opened the Portuguese way into the Bay of Bengal."
   sources: ["Campos, History of the Portuguese in Bengal (1919), p. 13–14, 26"]
-  events: [hv-1510-goa-taken, hv-1511-malacca-taken]
+  events: [hv-1510-goa-taken, hv-1510-horses-for-vijayanagara, hv-1511-malacca-taken]
 
 - id: hp-tome-pires
   ru: "Томе Пиреш"
@@ -223,7 +223,7 @@
     ru: "По «Мадала-панджи», изменил царю при осаде Мандарана. Пережив Пратапарудру, истребил его сыновей и сам занял трон, основав династию Бхои. Его правление открыло смутные десятилетия, закончившиеся падением Ориссы в 1568 г."
     en: "According to the Madala Panji he betrayed the king at the siege of Mandaran. Outliving Prataparudra, he killed his sons and took the throne himself, founding the Bhoi dynasty. His reign opened the troubled decades that ended with Orissa's fall in 1568."
   sources: ["Banerji, History of Orissa I (1930), p. 327–328, 334", "Stirling, As. Res. XV (1825), p. 122–123"]
-  events: [hv-1510-mandaran-siege, hv-1541-govinda-vidyadhara-usurps]
+  events: [hv-1510-mandaran-siege, hv-1541-govinda-vidyadhara-usurps, hv-1545-golconda-orissa-raghu-bhanja, hv-1557-bhoi-strife]
 
 - id: hp-gopinath-basu
   ru: "Гопинатх Басу (Пурандар-хан)"
@@ -423,7 +423,7 @@
     ru: "Перенёс столицу из Гауды в Танду. Пока Акбар был занят на западе, в 1568 г. вторгся в Ориссу и покорил её; его полководцем был Калапахар. После восстания ориев снова послал войско и удержал страну."
     en: "He moved the capital from Gauda to Tanda. While Akbar was busy in the west, in 1568 he invaded and subdued Orissa; his general was Kalapahar. After the Oriyas rose, he sent troops again and kept the country."
   sources: ["Stewart, History of Bengal (1813), p. 149–150", "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 16–17 n."]
-  events: [hv-1559-mukunda-deva, hv-1568-kalapahar-orissa-falls]
+  events: [hv-1557-bhoi-strife, hv-1559-mukunda-deva, hv-1560-sur-jajpur-mint, hv-1568-kalapahar-orissa-falls]
 
 - id: hp-kalapahar
   ru: "Калапахар"
@@ -445,7 +445,7 @@
     ru: "Военачальник из Телинганы, захвативший трон после смут династии Бхои. Строитель девятиярусного дворца в Катаке; союзник Акбара против Сулеймана Каррани. Погиб в смуте 1568 г., после чего Орисса пала. Вероятно, не тот Мукунда-дева, что в lila-db (@mukundadeva-gangamata) — царь Пури, ученик Гангаматы (XVII в.)."
     en: "A general from Telingana who seized the throne after the turmoil of the Bhoi dynasty. Builder of a nine-storeyed palace at Cuttack; Akbar's ally against Sulaiman Karrani. He died in the turmoil of 1568, after which Orissa fell. Probably not the Mukunda Deva of lila-db (@mukundadeva-gangamata), the king of Puri who was Gangamata's disciple (17th c.)."
   sources: ["Kulke, in: The Cult of Jagannath (1978), ch. 17, p. 322", "J. N. Das Gupta, Bengal in the Sixteenth Century (1914), p. 103"]
-  events: [hv-1559-mukunda-deva, hv-1568-kalapahar-orissa-falls]
+  events: [hv-1557-bhoi-strife, hv-1559-mukunda-deva, hv-1560-sur-jajpur-mint, hv-1568-kalapahar-orissa-falls]
 
 # ═════════════ Этап 2 (2026-12-05) ═════════════
 # Лица, уже имеющие тег в lila-db, даются здесь как историческая справка (same_as → тег); житийная биография — в lila-db.
@@ -738,3 +738,196 @@
     en: "A young and able king in whose reign the Portuguese first came to the coast of Arakan. He fortified his capital with ramparts and a moat and withstood the campaign of the Burmese king Tabinshwehti (1544–46). The Arakanese kings of his day also bore Muslim titles and held Chittagong, disputing it with Gauda."
   sources: ["Phayre, History of Burma (1883), p. 78–79, 172"]
   events: [hv-1531-min-bin-arakan]
+
+# ── Этап 2: Орисса (гаджапати и их окружение — исторические справки) ──
+- id: hp-kapilendra-hist
+  ru: "Капилендра-дева (Капилешвара)"
+  en: "Kapilendra-deva (Kapileshvara)"
+  life: "правил ок. 1435–1467"
+  role: {ru: "основатель династии Сурьяванши в Ориссе", en: "founder of the Suryavamsha dynasty of Orissa"}
+  summary:
+    ru: "Историческая справка (житийный образ — в базе лил). Военачальник, занявший трон Ориссы и раздвинувший её от Ганги до Кавери. На вратах Джая-Виджая в Пури сохранились его указы: об освобождении от налогов на соль и раковины-каури (1436), о танцах и пении «Гита-говинды» перед Джаганнатхой (1450), о дарах утвари и украшений Господу (1466). Дед Пратапарудры."
+    en: "Historical note (his hagiographic portrait is in the lila database). A general who took the throne of Orissa and extended it from the Ganga to the Kaveri. His orders survive on the Jaya-Vijaya gate at Puri: remission of the salt and cowrie taxes (1436), dances and the singing of the Gita-govinda before Jagannatha (1450), gifts of vessels and ornaments to the Lord (1466). Prataparudra's grandfather."
+  sources: ["Banerji, History of Orissa I (1930), p. 289–301"]
+  same_as: "@kapilendra"
+  events: [hv-1450-kapilendra-gita-govinda-order, hv-1466-kapilendra-ornaments, hv-1467-purushottama-accession]
+
+- id: hp-prataparudra-hist
+  ru: "Пратапарудра-дева"
+  en: "Prataparudra-deva"
+  life: "правил 1497–1540"
+  role: {ru: "гаджапати Ориссы", en: "Gajapati of Orissa"}
+  summary:
+    ru: "Историческая справка; о нём как о преданном Махапрабху — в базе лил. Его правление прошло в войнах на два фронта: с Бенгалией Хусейн-шаха на севере и с Виджаянагарой Кришнадевы на юге. Грамота из Кавали (1510–11) величает его «победителем царя Гауды»; в 1513–1519 гг. он потерял земли южнее Годавари и заключил мир, выдав дочь за Кришнадеву. В 1499 г. подтвердил указ о пении в храме одной лишь «Гита-говинды». Умер на рубеже 1539–1540 гг.; вскоре его род был истреблён министром Говиндой Видьядхарой."
+    en: "Historical note; as Mahaprabhu's devotee he is in the lila database. His reign was spent in wars on two fronts: with Husain Shah's Bengal in the north and Krishnadeva's Vijayanagara in the south. The Kavali charter (1510–11) styles him 'victor over the king of Gauda'; in 1513–1519 he lost the lands south of the Godavari and made peace, giving his daughter to Krishnadeva. In 1499 he confirmed the order that only the Gita-govinda be sung in the temple. He died at the turn of 1539–1540; soon afterwards his line was destroyed by the minister Govinda Vidyadhara."
+  sources: ["Banerji, History of Orissa I (1930), p. 318–338", "Sewell, A Forgotten Empire (1900), p. 130–132"]
+  same_as: "@prataparudra"
+  events: [hv-1497-prataparudra-accession, hv-1499-gita-govinda-decree, hv-1510-kavali-plates, hv-1517-krishnadeva-peace, hv-1540-prataparudra-death]
+
+- id: hp-sarala-dasa
+  ru: "Сарала Дас"
+  en: "Sarala Dasa"
+  life: "сер. XV в."
+  role: {ru: "поэт, автор орийской «Махабхараты»", en: "poet, author of the Oriya Mahabharata"}
+  summary:
+    ru: "Поэт из Канакпура близ Джханкада, почитатель богини Сарала; по преданию — простой земледелец. При Капилендре сложил на ория «Махабхарату», «Виланка-Рамаяну» и «Чанди-пурану», положив начало орийской литературе. Его «Махабхарата» вольно пересказывает эпос, вплетая в него жизнь Ориссы своего века."
+    en: "A poet from Kanakpur near Jhankad, devotee of the goddess Sarala; by tradition a simple farmer. Under Kapilendra he composed in Oriya the Mahabharata, the Vilanka-Ramayana and the Chandi-purana, beginning Oriya literature. His Mahabharata retells the epic freely, weaving in the Orissan life of his age."
+  sources: ["research/primary-sources.md, P30"]
+  events: [hv-1450-sarala-mahabharata]
+
+- id: hp-chakrapratapa
+  ru: "Чакрапратапа"
+  en: "Chakrapratapa"
+  life: "правил ок. 1549–1557"
+  role: {ru: "второй царь Ориссы из династии Бхои", en: "second Bhoi king of Orissa"}
+  summary:
+    ru: "Сын Говинды Видьядхары. Храмовая хроника помнит его тираном; по «Акбар-наме», убит собственным сыном. После него трон на полтора месяца занял Нарасимха Рая Джена, вскоре убитый Мукундой Харичанданой."
+    en: "Son of Govinda Vidyadhara. The temple chronicle remembers him as a tyrant; by the Akbar-nama he was killed by his own son. After him Narasimha Raya Jena held the throne for a month and a half, soon killed by Mukunda Harichandana."
+  sources: ["Banerji, History of Orissa I (1930), p. 340–341"]
+  events: [hv-1557-bhoi-strife]
+
+- id: hp-raghu-bhanja
+  ru: "Рагху Бханджа Чхота Рая"
+  en: "Raghu Bhanja Chhota Raya"
+  life: "сер. XVI в."
+  role: {ru: "князь из рода Бханджа, мятежник", en: "prince of the Bhanja house, rebel"}
+  summary:
+    ru: "Племянник Говинды Видьядхары, князь гористых владений Бханджа на севере Ориссы. Около 1545–46 гг., пока царь отражал Голконду, поднял мятеж с помощью мусульманских соседей; был усмирён."
+    en: "Govinda Vidyadhara's nephew, a prince of the hilly Bhanja lands in northern Orissa. Around 1545–46, while the king was repelling Golconda, he rebelled with the help of Muslim neighbours; he was subdued."
+  sources: ["Banerji, History of Orissa I (1930), p. 338–339"]
+  events: [hv-1545-golconda-orissa-raghu-bhanja]
+
+- id: hp-ghiyasuddin-jalal-shah-sur
+  ru: "Гияс-ад-дин Джалал-шах Сур"
+  en: "Ghiyas-ud-din Jalal Shah Sur"
+  life: "правил Бенгалией ок. 1560–1563"
+  role: {ru: "султан Бенгалии из афганского рода Суров", en: "sultan of Bengal of the Afghan Sur line"}
+  summary:
+    ru: "Один из последних бенгальских Суров. Около 1560 г. захватил северную Ориссу до Джаджпура и чеканил там монету; Мукунда-дева отбросил его к Бхагиратхи."
+    en: "One of the last Bengal Surs. Around 1560 he took northern Orissa as far as Jajpur and struck coin there; Mukunda-deva drove him back to the Bhagirathi."
+  sources: ["Banerji, History of Orissa I (1930), p. 341–342"]
+  events: [hv-1560-sur-jajpur-mint]
+
+# ── Этап 2: Виджаянагара и Деккан ──
+- id: hp-krishnadeva-hist
+  ru: "Кришнадева Рая"
+  en: "Krishnadeva Raya"
+  life: "правил 1509–1529/30"
+  role: {ru: "царь Виджаянагары из династии Тулува", en: "king of Vijayanagara of the Tuluva dynasty"}
+  summary:
+    ru: "Историческая справка (в житиях — в базе лил). Величайший государь Виджаянагары. Отнял у Ориссы Удаягири (1513), Кондавиду (1515), Кондапалле, дошёл до Раджамахендри и Симхачалама; мир скрепил браком с дочерью Пратапарудры. В 1520 г. разбил Биджапур при Райчуре. Перенёс в столицу Божество Бала-Кришны из Удаягири и построил для Него храм; покровительствовал поэтам и сам писал на телугу и санскрите. Его описали португальцы Паиш и Нуниш."
+    en: "Historical note (as in the hagiographies — in the lila database). The greatest sovereign of Vijayanagara. He took Udayagiri (1513), Kondavidu (1515) and Kondapalle from Orissa and reached Rajamahendri and Simhachalam; he sealed peace by marrying Prataparudra's daughter. In 1520 he defeated Bijapur at Raichur. He brought the Bala-Krishna Deity from Udayagiri to his capital and built a temple for Him; he patronised poets and wrote in Telugu and Sanskrit himself. The Portuguese Paes and Nuniz described him."
+  sources: ["Sewell, A Forgotten Empire (1900), p. 112–165, 236–290"]
+  same_as: "@krishnadeva-raya"
+  events: [hv-1509-krishnadeva-accession, hv-1513-udayagiri-balakrishna, hv-1517-krishnadeva-peace, hv-1520-raichur, hv-1530-achyuta-accession]
+
+- id: hp-saluva-narasimha-hist
+  ru: "Салува Нарасимха"
+  en: "Saluva Narasimha"
+  life: "ум. ок. 1490–93"
+  role: {ru: "правитель Виджаянагары, основатель династии Салува", en: "ruler of Vijayanagara, founder of the Saluva dynasty"}
+  summary:
+    ru: "Наместник Чандрагири, взявший власть в Виджаянагаре у слабых наследников прежней династии (Нуниш называет его узурпатором). Воевал с Ориссой Пурушоттамы за побережье. После его смерти власть перешла к министру Нарасе Наяку и его сыновьям из рода Тулува."
+    en: "Governor of Chandragiri who took power in Vijayanagara from the weak heirs of the old dynasty (Nuniz calls him a usurper). He fought Purushottama's Orissa for the coast. After his death power passed to his minister Narasa Nayaka and his Tuluva sons."
+  sources: ["Sewell, A Forgotten Empire (1900), p. 99–110"]
+  same_as: "@saluva-narasimha"
+  events: [hv-1505-vira-narasimha-tuluva]
+
+- id: hp-vira-narasimha
+  ru: "Вира Нарасимха (Тулува)"
+  en: "Vira Narasimha (Tuluva)"
+  life: "правил ок. 1503–1509"
+  role: {ru: "царь Виджаянагары, старший брат Кришнадевы", en: "king of Vijayanagara, elder brother of Krishnadeva"}
+  summary:
+    ru: "Сын Нарасы Наяка; у Нуниша — «Бусбалрао». Около шести лет воевал с Биджапуром и мятежными наместниками. Перед смертью, по Нунишу, хотел оставить трон сыну, но власть перешла к брату Кришнадеве."
+    en: "Son of Narasa Nayaka; Nuniz's 'Busbalrao'. For about six years he fought Bijapur and rebellious governors. Before his death, by Nuniz, he wished to leave the throne to his son, but power passed to his brother Krishnadeva."
+  sources: ["Sewell, A Forgotten Empire (1900), p. 109–112"]
+  events: [hv-1505-vira-narasimha-tuluva]
+
+- id: hp-achyuta-raya
+  ru: "Ачьюта Рая"
+  en: "Achyuta Raya"
+  life: "правил 1529/30–1542"
+  role: {ru: "царь Виджаянагары, брат Кришнадевы", en: "king of Vijayanagara, brother of Krishnadeva"}
+  summary:
+    ru: "Наследовал Кришнадеве. Хронист Нуниш, писавший при нём, рисует его слабым и жестоким; при нём Биджапур вернул Райчур, а придворные Рама Рая и его братья набрали силу."
+    en: "Succeeded Krishnadeva. The chronicler Nuniz, writing in his reign, paints him as weak and cruel; under him Bijapur regained Raichur, and the courtiers Rama Raya and his brothers grew powerful."
+  sources: ["Sewell, A Forgotten Empire (1900), p. 165–180"]
+  events: [hv-1530-achyuta-accession, hv-1542-sadashiva-rama-raya]
+
+- id: hp-rama-raya
+  ru: "Рама Рая (Арвиду)"
+  en: "Rama Raya (Aravidu)"
+  life: "ум. 23 января 1565"
+  role: {ru: "фактический правитель Виджаянагары при Садашиве", en: "de facto ruler of Vijayanagara under Sadashiva"}
+  summary:
+    ru: "Зять Кришнадевы, державший царя Садашиву в почётном плену. Ловко играл на вражде султанов Деккана, пока те не объединились; погиб в битве при Талликоте, после которой столица была разрушена."
+    en: "Son-in-law of Krishnadeva, who kept King Sadashiva in honourable captivity. He played skilfully on the feuds of the Deccan sultans until they united; he died at the battle of Talikota, after which the capital was destroyed."
+  sources: ["Sewell, A Forgotten Empire (1900), p. 180–207"]
+  events: [hv-1542-sadashiva-rama-raya, hv-1565-talikota]
+
+- id: hp-yusuf-adil-shah
+  ru: "Юсуф Адил-шах"
+  en: "Yusuf Adil Shah"
+  life: "правил Биджапуром 1489–1510"
+  role: {ru: "основатель султаната Биджапур", en: "founder of the Bijapur sultanate"}
+  summary:
+    ru: "Наместник Бахмани, объявивший себя независимым в Биджапуре. При нём португальцы взяли у Биджапура Гоа (1510); он умер в том же году."
+    en: "A Bahmani governor who declared himself independent at Bijapur. In his time the Portuguese took Goa from Bijapur (1510); he died the same year."
+  sources: ["Sewell, A Forgotten Empire (1900), p. 408"]
+  events: [hv-1490-deccan-sultanates]
+
+- id: hp-ismail-adil-shah
+  ru: "Исмаил Адил-шах"
+  en: "Ismail Adil Shah"
+  life: "правил Биджапуром 1510–1534"
+  role: {ru: "султан Биджапура", en: "sultan of Bijapur"}
+  summary:
+    ru: "Сын Юсуфа. Главный противник Кришнадевы; разбит им при Райчуре 19 мая 1520 г., но при Ачьюте вернул Райчур. Соперник португальцев за Гоа и торговлю конями."
+    en: "Son of Yusuf. Krishnadeva's chief opponent; defeated by him at Raichur on 19 May 1520, but under Achyuta regained Raichur. A rival of the Portuguese for Goa and the horse trade."
+  sources: ["Sewell, A Forgotten Empire (1900), p. 137–149, 408"]
+  events: [hv-1510-horses-for-vijayanagara, hv-1520-raichur]
+
+- id: hp-mahmud-shah-bahmani
+  ru: "Махмуд-шах II Бахмани"
+  en: "Mahmud Shah II Bahmani"
+  life: "правил 1482/83–1518"
+  role: {ru: "последний значимый султан Бахмани", en: "last significant Bahmani sultan"}
+  summary:
+    ru: "При нём держава Бахмани распалась на пять султанатов; сам он оставался в Бидаре пленником вельмож. Бабур в 1526 г. отмечает, что у Бахмани «не осталось власти»."
+    en: "Under him the Bahmani realm broke into five sultanates; he himself remained at Bidar a prisoner of his nobles. In 1526 Babur notes that the Bahmanis 'had no power left'."
+  sources: ["Sewell, A Forgotten Empire (1900), p. 407", "Babur-nama, tr. Beveridge II (1922), p. 482"]
+  events: [hv-1490-deccan-sultanates]
+
+- id: hp-ahmad-nizam-shah
+  ru: "Ахмад Низам-шах"
+  en: "Ahmad Nizam Shah"
+  life: "правил Ахмаднагаром 1490–1508"
+  role: {ru: "основатель султаната Ахмаднагар", en: "founder of the Ahmadnagar sultanate"}
+  summary:
+    ru: "Наместник Бахмани, основавший Ахмаднагар (1490). Его сын Бурхан Низам-шах I (1508–1553) правил северо-западным Деканом в годы, когда Махапрабху проходил через Насик и Пандарпур."
+    en: "A Bahmani governor who founded Ahmadnagar (1490). His son Burhan Nizam Shah I (1508–1553) ruled the north-western Deccan in the years when Mahaprabhu passed through Nasik and Pandharpur."
+  sources: ["Sewell, A Forgotten Empire (1900), p. 409"]
+  events: [hv-1490-deccan-sultanates]
+
+- id: hp-domingos-paes
+  ru: "Домингуш Паиш"
+  en: "Domingos Paes"
+  life: "в Виджаянагаре ок. 1520–22"
+  role: {ru: "португальский путешественник", en: "Portuguese traveller"}
+  summary:
+    ru: "Пришёл в Виджаянагару с посольством Кришташана ди Фигейреду и оставил восторженное описание столицы, двора Кришнадевы и праздника Маханавами."
+    en: "Came to Vijayanagara with the embassy of Cristovão de Figueiredo and left an enthusiastic description of the capital, Krishnadeva's court and the Mahanavami festival."
+  sources: ["Sewell, A Forgotten Empire (1900), p. 236–290"]
+  events: [hv-1520-paes-vijayanagara]
+
+- id: hp-fernao-nuniz
+  ru: "Фернан Нуниш"
+  en: "Fernão Nuniz"
+  life: "в Виджаянагаре ок. 1535–37"
+  role: {ru: "португальский торговец конями, хронист Виджаянагары", en: "Portuguese horse-trader, chronicler of Vijayanagara"}
+  summary:
+    ru: "Прожил в столице три года при Ачьюте и записал по местным преданиям историю царей Виджаянагары от основания до своего времени, включая подробный рассказ о битве при Райчуре."
+    en: "Lived three years in the capital under Achyuta and wrote down from local tradition the history of the Vijayanagara kings from the foundation to his own day, including a detailed account of the battle of Raichur."
+  sources: ["Sewell, A Forgotten Empire (1900), p. 291–395"]
+  events: [hv-1520-raichur, hv-1530-achyuta-accession]

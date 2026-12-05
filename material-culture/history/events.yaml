@@ -1904,3 +1904,281 @@
   period: P15
   evidence: epoch-source
   disputed: {ru: "Гейт переводит год надписи как 1566; 1487 г. шаки соответствует 1565–66 гг.", en: "Gait renders the inscription's year as 1566; Shaka 1487 corresponds to 1565–66."}
+
+# ═════════════ Этап 2: Орисса — надписи гаджапати, Бхои (Banerji 1930) ═════════════
+- id: hv-1450-kapilendra-gita-govinda-order
+  date: {year: 1450, month: 4, day: 12, precision: exact}
+  title: {ru: "Указ Капилендры о танцах и «Гита-говинде» в храме Джаганнатхи", en: "Kapilendra's order on dances and the Gita-govinda in the Jagannatha temple"}
+  text:
+    ru: "12 апреля 1450 г. на вратах Джая-Виджая в храме Джаганнатхи высечен указ гаджапати Капилендры: во время бхоги, от вечернего дхупы до укладывания Господа на покой, должны идти танцы; среди танцовщиц названа и труппа из Телинганы, а четыре певца-вайшнава должны петь «Гита-говинду» Джаядевы. Соседняя надпись поминает победу над «Маллика-паришей» — видимо, султаном Гауды — и дар Джаганнатхе. Через полвека, в 1499 г., Пратапарудра подтвердит и ужесточит этот порядок: петь «только „Гита-говинду“»."
+    en: "On 12 April 1450 an order of the Gajapati Kapilendra is incised on the Jaya-Vijaya gate of the Jagannatha temple: during the bhoga, from the evening dhupa until the Lord is laid to rest, there are to be dances; among the dancers a troupe from Telingana is named, and four Vaishnava singers are to sing Jayadeva's Gita-govinda. A neighbouring record commemorates a victory over 'Mallika Parisha' — apparently the sultan of Gauda — and a gift to Jagannatha. Half a century later, in 1499, Prataparudra would confirm and tighten this order: to sing 'only the Gita-govinda'."
+  kind: religious
+  region: orissa
+  persons: ["@kapilendra", "@jagannatha-deity"]
+  places: ["#puri"]
+  sources: ["Banerji, History of Orissa I (1930), p. 300–301 (надписи Капилендры на вратах Джая-Виджая; 19-й анка = 12.4.1450)"]
+  hagiography: []
+  lila_events: []
+  items: [mc-gita-govinda-decree]
+  period: P01
+  evidence: epoch-source
+
+- id: hv-1466-kapilendra-ornaments
+  date: {year: 1466, month: 12, precision: circa}
+  title: {ru: "Капилендра подносит Джаганнатхе утварь и украшения", en: "Kapilendra offers vessels and ornaments to Jagannatha"}
+  text:
+    ru: "В декабре 1466 г., в 41-й анка своего правления, гаджапати Капилендра приходит поклониться Джаганнатхе и подносит Ему утварь и украшения; чиновники вносят в зал приёмов золото вместе с прочими дарами. Ещё в 1893 г. храмовые служители показывали многие из этих украшений, по-прежнему служившие Господу. Значит, Махапрабху, созерцая Джаганнатху в Пури, видел на Нём и дары Капилендры, деда Пратапарудры."
+    en: "In December 1466, in the 41st anka of his reign, the Gajapati Kapilendra comes to worship Jagannatha and offers Him vessels and ornaments; officers bring gold into the audience hall with the other gifts. As late as 1893 the temple servants showed many of these ornaments, still in the Lord's service. So when Mahaprabhu beheld Jagannatha in Puri, He also saw on Him the gifts of Kapilendra, Prataparudra's grandfather."
+  kind: religious
+  region: orissa
+  persons: ["@kapilendra", "@jagannatha-deity"]
+  places: ["#puri"]
+  sources: ["Banerji, History of Orissa I (1930), p. 300 (надпись 41-го анка, декабрь 1466; замечание М. Чакраварти 1893 г.)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P01
+  evidence: epoch-source
+
+- id: hv-1450-sarala-mahabharata
+  date: {year: 1450, precision: circa}
+  title: {ru: "Сарала Дас слагает орийскую «Махабхарату»", en: "Sarala Dasa composes the Oriya Mahabharata"}
+  text:
+    ru: "При Капилендре крестьянский поэт Сарала Дас, почитатель богини Сарала-Чанди из Джханкада, слагает на ория огромную «Махабхарату» — не перевод, а пересказ, полный орийской жизни: еды, одежды, военного дела, рыбаков и каст. Это первая большая книга на языке Ориссы; она сделала ория языком священного повествования. Её читали и пели по деревням в годы, когда Махапрабху жил в Пури, а поэты Панчасакхи писали уже в её русле."
+    en: "Under Kapilendra the peasant poet Sarala Dasa, devotee of the goddess Sarala-Chandi of Jhankad, composes in Oriya a vast Mahabharata — not a translation but a retelling full of Oriya life: food, dress, warfare, fishermen and castes. It is the first great book in the language of Orissa; it made Oriya a language of sacred narrative. It was read and sung in the villages in the years when Mahaprabhu lived in Puri, and the poets of the Panchasakha wrote in its wake."
+  kind: cultural
+  region: orissa
+  persons: [hp-sarala-dasa, "@kapilendra"]
+  places: ["#jhankad"]
+  sources: ["research/primary-sources.md, P30 (Сарала Дас, сер. XV в., при Капилендре; изд. 1898–1923)"]
+  hagiography: []
+  lila_events: [ev-jhankad-sarala-rasa]
+  items: []
+  period: P01
+  evidence: scholarship
+  disputed: {ru: "Датировка — по традиции и сводкам историков (правление Капилендры, 1435–1467); колофона с годом нет.", en: "The dating follows tradition and historians' surveys (reign of Kapilendra, 1435–1467); there is no dated colophon."}
+
+- id: hv-1510-kavali-plates
+  date: {year: 1510, precision: range, to: 1511}
+  title: {ru: "Медные пластины из Кавали: Пратапарудра — «победитель царя Гауды»", en: "The Kavali copper plates: Prataparudra, 'victor over the king of Gauda'"}
+  text:
+    ru: "В 1432 г. шаки (1510–11) Пратапарудра жалует брахману Кондае из рода Бхарадваджи деревню Величерла близ горной крепости Удаягири; в грамоте царь величается «победителем царя Гауды» — после того как отогнал Исмаила Гази до Ганги. Это единственная известная его дарственная грамота; она показывает, что ещё в 1511 г. Неллур и бывшая виджаянагарская столица Удаягири принадлежали Ориссе. В эти же месяцы Махапрабху шёл по Югу через владения гаджапати к Годавари и дальше."
+    en: "In Shaka 1432 (1510–11) Prataparudra grants the village of Velicherla near the hill fort of Udayagiri to a brahmana named Kondaya of the Bharadvaja gotra; in the charter the king is styled 'victor over the king of Gauda' — after he had driven Ismail Ghazi back to the Ganga. It is his only known land grant; it shows that even in 1511 Nellore and the former Vijayanagara capital Udayagiri belonged to Orissa. In these same months Mahaprabhu was walking south through the Gajapati's lands to the Godavari and beyond."
+  kind: political
+  region: [orissa, south-india]
+  persons: ["@prataparudra", hp-ismail-gazi]
+  places: ["#godavari"]
+  sources: ["Banerji, History of Orissa I (1930), p. 327–328, 335 (пластины из Кавали, 1432 г. шаки)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P11
+  evidence: epoch-source
+
+- id: hv-1545-golconda-orissa-raghu-bhanja
+  date: {year: 1545, precision: range, to: 1546}
+  title: {ru: "Голконда на юге, мятеж Рагху Бханджи на севере", en: "Golconda in the south, Raghu Bhanja's revolt in the north"}
+  text:
+    ru: "Через несколько лет после смерти Пратапарудры Орисса Говинды Видьядхары оказывается между двух огней. С юга идёт войско Джамшида Кули Кутб-шаха Голкондского; пока царь воюет там, на севере поднимает мятеж его племянник Рагху Бханджа Чхота Рая, правитель из гористых княжеств Бханджа, опираясь на мусульманских соседей. Говинда спешит назад и усмиряет его, оставляя южные земли. Единственная надпись Говинды на вратах Джая-Виджая велит горным князьям (гархджат) повиноваться — «кто нарушит, восстаёт против Джаганнатхи»."
+    en: "A few years after Prataparudra's death Govinda Vidyadhara's Orissa is caught between two fires. From the south comes the army of Jamshid Quli Qutb Shah of Golconda; while the king fights there, in the north his sister's son Raghu Bhanja Chhota Raya, a prince of the hilly Bhanja states, rebels with the help of Muslim neighbours. Govinda hurries back and subdues him, leaving the southern lands. Govinda's only inscription, on the Jaya-Vijaya gate, orders the hill chiefs (garhjat) to obey — 'whoever violates this rebels against Jagannatha'."
+  kind: war
+  region: [orissa, south-india]
+  persons: [hp-govinda-vidyadhara, hp-raghu-bhanja]
+  places: ["#puri"]
+  sources: ["Banerji, History of Orissa I (1930), p. 338–340 (поход Голконды 1545–46; мятеж Рагху Бханджи; надпись Говинды Видьядхары)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P15
+  evidence: later-chronicle
+
+- id: hv-1557-bhoi-strife
+  date: {year: 1549, precision: range, to: 1559}
+  title: {ru: "Смуты династии Бхои: Чакрапратапа, Нарасимха и Рагхурама Джена", en: "Strife in the Bhoi dynasty: Chakrapratapa, Narasimha and Raghurama Jena"}
+  text:
+    ru: "Около 1549 г. Говинде Видьядхаре наследует сын Чакрапратапа; храмовая хроника помнит его тираном, заставлявшим брахманов косить траву для его коней. Около 1557 г. он умирает (по Абу-л-Фазлу — убит собственным сыном), и на трон садится Нарасимха Рая Джена, но через полтора месяца его убивает военачальник Мукунда Харичандана — по хронике, введя во дворец воинов, переодетых женщинами, в крытых носилках. Мукунда сажает на трон младшего брата, Рагхураму Джену, и в 1559 г. убивает и его, сам становясь царём. За двадцать лет после ухода Махапрабху из Его Нилачалы ушли спокойствие и сила."
+    en: "Around 1549 Govinda Vidyadhara is succeeded by his son Chakrapratapa; the temple chronicle remembers him as a tyrant who made brahmanas cut grass for his horses. Around 1557 he dies (by Abul Fazl, murdered by his own son), and Narasimha Raya Jena takes the throne, but after a month and a half the general Mukunda Harichandana kills him — by the chronicle, bringing soldiers disguised as women into the palace in covered litters. Mukunda sets up the younger brother, Raghurama Jena, and in 1559 kills him too, becoming king himself. In the twenty years after Mahaprabhu's departure peace and strength left His Nilachala."
+  kind: political
+  region: orissa
+  persons: [hp-govinda-vidyadhara, hp-chakrapratapa, hp-mukunda-deva-harichandana]
+  places: ["#cuttack", "#puri"]
+  sources: ["Banerji, History of Orissa I (1930), p. 340–341, 346–347 (по «Мадала-панджи» и «Акбар-наме»; М. Чакраварти)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P15
+  evidence: later-chronicle
+  disputed: {ru: "Две редакции «Мадала-панджи» дают Говинде 7 или 11,5 лет, Чакрапратапе — 8 или 12,5 лет; Чакраварти принимает краткие сроки (смерть Говинды ок. 1549, Чакрапратапы ок. 1557).", en: "The two recensions of the Madala Panji give Govinda 7 or 11½ years and Chakrapratapa 8 or 12½; Chakravarti accepts the shorter (Govinda's death c. 1549, Chakrapratapa's c. 1557)."}
+
+- id: hv-1560-sur-jajpur-mint
+  date: {year: 1560, precision: year}
+  title: {ru: "Суры Бенгалии доходят до Джаджпура; гхат Мукунды в Тривени", en: "The Bengal Surs reach Jajpur; Mukunda's ghat at Triveni"}
+  text:
+    ru: "В 1560 г., в первый или второй год Мукунда-девы, султан Бенгалии Гияс-ад-дин Джалал-шах из рода Суров захватывает северную Ориссу до Джаджпура и открывает там монетный двор — от него известна одна-единственная монета. Мукунда отвечает войной и, по «Мадала-панджи», выгоняет мусульман до самой Бхагиратхи; в Тривени на Ганге, у Саптаграма, ещё в XX в. показывали гхат, приписываемый ему. Джаджпур — тиртха Вираджи на Вайтарани, через которую проходил Господь на пути в Пури."
+    en: "In 1560, the first or second year of Mukunda-deva, the Bengal sultan Ghiyas-ud-din Jalal Shah of the Sur line seizes northern Orissa as far as Jajpur and opens a mint there — a single coin from it is known. Mukunda answers with war and, by the Madala Panji, drives the Muslims back to the Bhagirathi itself; at Triveni on the Ganga, near Saptagrama, a ghat ascribed to him was still shown in the twentieth century. Jajpur is the tirtha of Viraja on the Vaitarani, through which the Lord passed on His way to Puri."
+  kind: war
+  region: [bengal, orissa]
+  persons: [hp-mukunda-deva-harichandana, hp-ghiyasuddin-jalal-shah-sur]
+  places: ["#jajpur", "#saptagrama"]
+  sources: ["Banerji, History of Orissa I (1930), p. 341–342 (монетный двор в Джаджпуре 1560; гхат в Тривени)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P15
+  evidence: epoch-source
+
+# ═════════════ Этап 2: Виджаянагара и Деккан (Sewell 1900; Babur-nama) ═════════════
+- id: hv-1490-deccan-sultanates
+  date: {year: 1489, precision: range, to: 1490}
+  title: {ru: "Распад державы Бахмани: Биджапур и Ахмаднагар", en: "The Bahmani realm breaks up: Bijapur and Ahmadnagar"}
+  text:
+    ru: "Пока в Навадвипе подрастает маленький Нимай, на Деккане распадается султанат Бахмани. Наместники объявляют себя самостоятельными государями: Юсуф Адил-шах — в Биджапуре (1489), Ахмад Низам-шах — в Ахмаднагаре (1490); позднее отпадут Берар, Бидар, а в 1512 г. — Голконда. Номинальный султан Махмуд-шах Бахмани остаётся пленником своих вельмож. Отсюда пять враждующих султанатов, с которыми полвека будут воевать Виджаянагара и португальцы, а земли у Пандарпура и Насика, через которые пройдёт Махапрабху, окажутся на их границах."
+    en: "While little Nimai is growing up in Navadvipa, the Bahmani sultanate in the Deccan falls apart. Governors declare themselves independent rulers: Yusuf Adil Shah at Bijapur (1489), Ahmad Nizam Shah at Ahmadnagar (1490); later Berar and Bidar break away, and in 1512 Golconda. The nominal sultan Mahmud Shah Bahmani remains a prisoner of his nobles. Hence the five warring sultanates that Vijayanagara and the Portuguese would fight for half a century, and the lands around Pandharpur and Nasik, through which Mahaprabhu would pass, lay on their borders."
+  kind: political
+  region: south-india
+  persons: [hp-yusuf-adil-shah, hp-mahmud-shah-bahmani, hp-ahmad-nizam-shah]
+  places: ["#pandharpur", "#nasik"]
+  sources: ["Sewell, A Forgotten Empire (1900), p. 407–409 (списки Бахмани, Адил-шахов: Юсуф 1489–1510; Низам-шахов: Ахмад 1490–1508)", "Babur-nama, tr. Beveridge II (1922), p. 482 (у Бахмани «не осталось самостоятельной власти»)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P03
+  evidence: scholarship
+
+- id: hv-1505-vira-narasimha-tuluva
+  date: {year: 1503, precision: range, to: 1509}
+  title: {ru: "Тулува у власти в Виджаянагаре: Нараса и Вира Нарасимха", en: "The Tuluvas take power in Vijayanagara: Narasa and Vira Narasimha"}
+  text:
+    ru: "По хронике Нуниша, после смерти узурпатора Нарасимхи (Салувы) власть взял его министр Нараса Наяк, а затем его сын «Бусбалрао» (Вира Нарасимха) правил около шести лет; так на престоле Виджаянагары утвердилась династия Тулува. Это были годы непрерывных войн с Биджапуром за Райчур и с мятежными вассалами. В 1509 г. Виру Нарасимху сменил его брат Кришнадева Рая — тот самый, что потом отнимет у Пратапарудры земли за Годавари."
+    en: "By Nuniz's chronicle, after the death of the usurper Narasimha (Saluva) power passed to his minister Narasa Nayaka, and then his son 'Busbalrao' (Vira Narasimha) reigned about six years; so the Tuluva dynasty established itself on the throne of Vijayanagara. These were years of ceaseless war with Bijapur over Raichur and with rebellious vassals. In 1509 Vira Narasimha was succeeded by his brother Krishnadeva Raya — the one who would later take from Prataparudra the lands beyond the Godavari."
+  kind: political
+  region: south-india
+  persons: [hp-vira-narasimha, "@saluva-narasimha", "@krishnadeva-raya"]
+  places: ["#vijayanagara"]
+  sources: ["Sewell, A Forgotten Empire (1900), p. 109–111 (Нуниш о Нарасе и «Бусбалрао»; Кришнадева с 1509)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P05
+  evidence: later-chronicle
+  disputed: {ru: "Надписи противоречат друг другу о родстве Нарасы, Виры Нарасимхи и Кришнадевы; Сьюэлл даёт Нарасе ок. 1498–1503 (по догадке), Вире Нарасимхе — ок. 1503–1509.", en: "The inscriptions contradict each other on the relationship of Narasa, Vira Narasimha and Krishnadeva; Sewell gives Narasa c. 1498–1503 (a guess) and Vira Narasimha c. 1503–1509."}
+
+- id: hv-1510-horses-for-vijayanagara
+  date: {year: 1510, precision: year}
+  title: {ru: "Кони для Виджаянагары: посольства португальцев", en: "Horses for Vijayanagara: the Portuguese embassies"}
+  text:
+    ru: "Взяв Гоа (март и снова ноябрь 1510 г.), Албукерки шлёт в Виджаянагару посольства — монаха фра Луиша, затем Гашпара Шанока: он просит места для крепости в Бхаткале и обещает поставлять арабских и персидских коней только индусскому царю, а не султану Биджапура. Кришнадева отвечает учтиво, но уклончиво — ему нужны прежде всего кони, «кони и снова кони» для войн с Адил-шахом. Фра Луиш так и не вернулся: его убили в столице. Морская торговля конями из Ормуза через Гоа теперь в руках португальцев — от неё зависели и войны юга с Ориссой."
+    en: "Having taken Goa (in March and again in November 1510), Albuquerque sends embassies to Vijayanagara — the friar Luis, then Gaspar Chanoca: he asks for a site for a fort at Bhatkal and promises to supply Arab and Persian horses only to the Hindu king, not to the sultan of Bijapur. Krishnadeva replies courteously but evasively — what he needs above all is horses, 'horses and again horses', for his wars with the Adil Shah. Friar Luis never returned: he was murdered in the capital. The sea trade in horses from Hormuz via Goa was now in Portuguese hands — and the southern wars with Orissa depended on it too."
+  kind: foreign
+  region: [south-india, sea]
+  persons: [hp-albuquerque, "@krishnadeva-raya", hp-ismail-adil-shah]
+  places: ["#vijayanagara"]
+  sources: ["Sewell, A Forgotten Empire (1900), p. 123–127 (посольства фра Луиша и Шанока; кони; гибель фра Луиша)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P09
+  evidence: later-chronicle
+
+- id: hv-1513-udayagiri-balakrishna
+  date: {year: 1513, precision: range, to: 1515}
+  title: {ru: "Божество Бала-Кришны из Удаягири в Виджаянагаре", en: "The Bala-Krishna Deity from Udayagiri at Vijayanagara"}
+  text:
+    ru: "Взяв орийскую крепость Удаягири в Неллуре, Кришнадева Рая увёз из храма на горе Божество Кришны-младенца (Бала-Кришну) и установил Его в своей столице, наделив землями; в честь этого возведён большой храм Кришнасвами, о чём говорит длинная надпись в Виджаянагаре. Для царя-вайшнава это было не трофеем, а приглашением Господа в свою столицу. Так Божество, которому прежде служили в державе Пратапарудры, стало Божеством Виджаянагары — как раз в те годы, когда Махапрабху жил в Пури и встречал преданных из Бенгалии."
+    en: "Having taken the Oriya fort of Udayagiri in Nellore, Krishnadeva Raya carried away from the hill temple the Deity of child Krishna (Bala-Krishna) and installed Him in his capital, endowing Him with lands; in His honour the great Krishnasvami temple was raised, as a long inscription at Vijayanagara records. For the Vaishnava king it was not a trophy but an invitation of the Lord into his capital. So a Deity formerly served in Prataparudra's realm became a Deity of Vijayanagara — in the very years when Mahaprabhu lived in Puri and received the devotees from Bengal."
+  kind: religious
+  region: [south-india, orissa]
+  persons: ["@krishnadeva-raya", "@prataparudra"]
+  places: ["#vijayanagara"]
+  sources: ["Sewell, A Forgotten Empire (1900), p. 130–131 (Удаягири 1513; Божество Кришны из храма на горе; храм Кришнасвами; надпись)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P12
+  evidence: epoch-source
+  disputed: {ru: "Сьюэлл относит поход к 1513 г., надпись храма Кришнасвами — к 1515 г.", en: "Sewell dates the campaign to 1513 and the Krishnasvami temple inscription to 1515."}
+
+- id: hv-1520-raichur
+  date: {year: 1520, month: 5, day: 19, precision: exact}
+  title: {ru: "Битва при Райчуре: Кришнадева разбивает Исмаила Адил-шаха", en: "The battle of Raichur: Krishnadeva defeats Ismail Adil Shah"}
+  text:
+    ru: "В субботу 19 мая 1520 г. под крепостью Райчур в междуречье Кришны и Тунгабхадры Кришнадева Рая наголову разбивает султана Биджапура Исмаила Адил-шаха. Нуниш насчитывает в индусском войске сотни тысяч пехоты, тридцать с лишним тысяч конных и пятьсот слонов — число явно преувеличенное, но сама битва — одна из крупнейших в Индии того века; в лагере были и португальцы. Райчур перешёл к Виджаянагаре, а слава Кришнадевы достигла вершины. Через год после мира с Ориссой юг обратил силы против султанов."
+    en: "On Saturday 19 May 1520, beneath the fortress of Raichur between the Krishna and the Tungabhadra, Krishnadeva Raya utterly defeats Sultan Ismail Adil Shah of Bijapur. Nuniz counts hundreds of thousands of foot, over thirty thousand horse and five hundred elephants in the Hindu army — clearly exaggerated, but the battle was one of the greatest in India of that century; Portuguese were present in the camp. Raichur passed to Vijayanagara, and Krishnadeva's fame reached its height. A year after the peace with Orissa the south turned its strength against the sultans."
+  kind: war
+  region: south-india
+  persons: ["@krishnadeva-raya", hp-ismail-adil-shah, hp-fernao-nuniz]
+  places: []
+  sources: ["Sewell, A Forgotten Empire (1900), p. 137–147 (осада и битва при Райчуре; дата 19.5.1520; числа Нуниша)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P14
+  evidence: later-chronicle
+
+- id: hv-1520-paes-vijayanagara
+  date: {year: 1520, month: 9, precision: circa}
+  title: {ru: "Паиш в Виджаянагаре: праздник Маханавами", en: "Paes at Vijayanagara: the Mahanavami festival"}
+  text:
+    ru: "Около 1520–22 гг. португалец Домингуш Паиш, приехав с посольством Кришташана ди Фигейреду, описывает столицу Кришнадевы: город шире Рима, улицы-базары с драгоценными камнями, тканями и конями, дворцы и храмы. Он видел девятидневный праздник Маханавами (по расчёту Сьюэлла — с 12 сентября 1520 г.): смотр войск, слонов и коней, танцовщиц, жертвоприношения, царя, восседающего в высоком павильоне. Его рассказ, вместе с хроникой Нуниша, — лучшее свидетельство очевидцев о городе, где царствовал зять Пратапарудры."
+    en: "Around 1520–22 the Portuguese Domingos Paes, who came with the embassy of Cristovão de Figueiredo, describes Krishnadeva's capital: a city larger than Rome, bazaar streets of precious stones, cloth and horses, palaces and temples. He saw the nine-day Mahanavami festival (by Sewell's reckoning beginning on 12 September 1520): reviews of troops, elephants and horses, dancers, sacrifices, the king seated in a lofty pavilion. His account, with Nuniz's chronicle, is the best eyewitness witness to the city where Prataparudra's son-in-law reigned."
+  kind: foreign
+  region: south-india
+  persons: [hp-domingos-paes, "@krishnadeva-raya"]
+  places: ["#vijayanagara"]
+  sources: ["Sewell, A Forgotten Empire (1900), p. 93 (праздник 1520 г.: Маханавами с 12 сентября), p. 236–290 (повествование Паиша)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P14
+  evidence: epoch-source
+
+- id: hv-1530-achyuta-accession
+  date: {year: 1529, precision: range, to: 1530}
+  title: {ru: "Смерть Кришнадевы; на трон Виджаянагары восходит Ачьюта", en: "Death of Krishnadeva; Achyuta ascends the throne of Vijayanagara"}
+  text:
+    ru: "Около 1529–30 гг. умирает Кришнадева Рая; ему наследует брат Ачьюта Рая. Хронист Нуниш, живший в столице в его правление, описывает его слабым и жестоким; при нём Биджапур отбивает Райчур и Мудгал, а при дворе усиливаются братья Рама Рая, Тирумала и Венкатадри. Для Ориссы это означало покой на южной границе, заключённый ещё браком Джаганмохини."
+    en: "Around 1529–30 Krishnadeva Raya dies; his brother Achyuta Raya succeeds him. The chronicler Nuniz, who lived in the capital during his reign, describes him as weak and cruel; under him Bijapur retakes Raichur and Mudgal, and at court the brothers Rama Raya, Tirumala and Venkatadri grow powerful. For Orissa it meant quiet on the southern border, sealed earlier by Jaganmohini's marriage."
+  kind: political
+  region: south-india
+  persons: ["@krishnadeva-raya", hp-achyuta-raya, hp-fernao-nuniz, "@jagamohini"]
+  places: ["#vijayanagara"]
+  sources: ["Sewell, A Forgotten Empire (1900), p. 109, 165–173 (Ачьюта с 1530; его правление по Нунишу)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P14
+  evidence: later-chronicle
+
+- id: hv-1542-sadashiva-rama-raya
+  date: {year: 1542, precision: year}
+  title: {ru: "Садашива на троне, Рама Рая у власти", en: "Sadashiva on the throne, Rama Raya in power"}
+  text:
+    ru: "В 1542 г. Ачьюте наследует Садашива — всю жизнь фактически пленник своего министра Рама Раи. Рама Рая и его братья Тирумала и Венкатадри правят Виджаянагарой, ловко стравливая султанов Деккана друг с другом. Эта игра закончится через двадцать три года объединением пяти султанатов против них."
+    en: "In 1542 Achyuta is succeeded by Sadashiva — in effect a prisoner of his minister Rama Raya all his life. Rama Raya and his brothers Tirumala and Venkatadri rule Vijayanagara, skilfully setting the Deccan sultans against one another. The game would end twenty-three years later with the five sultanates uniting against them."
+  kind: political
+  region: south-india
+  persons: [hp-rama-raya, hp-achyuta-raya]
+  places: ["#vijayanagara"]
+  sources: ["Sewell, A Forgotten Empire (1900), p. 109, 404 (Садашива 1542–1567 — «пленник всю жизнь»; Рама Рая — фактический правитель до 1565)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P15
+  evidence: scholarship
+
+- id: hv-1565-talikota
+  date: {year: 1565, month: 1, day: 23, precision: exact}
+  title: {ru: "Битва при Талликоте и гибель Виджаянагары", en: "The battle of Talikota and the fall of Vijayanagara"}
+  text:
+    ru: "Во вторник 23 января 1565 г. к югу от Кришны соединённые войска султанов Деккана разбивают армию Виджаянагары; Рама Рая взят в плен и казнён. Столица, полтора века бывшая величайшим городом юга, разграблена и почти стёрта с лица земли. Храмы, куда ходили поклониться паломники с севера, лежат в руинах. Через три года падёт и Орисса — индусские царства юга и востока рушатся почти одновременно."
+    en: "On Tuesday 23 January 1565, south of the Krishna, the combined armies of the Deccan sultans defeat the army of Vijayanagara; Rama Raya is captured and beheaded. The capital, for a century and a half the greatest city of the south, is plundered and almost wiped from the earth. Temples where pilgrims from the north came to worship lie in ruins. Three years later Orissa too would fall — the Hindu kingdoms of the south and east collapsed almost together."
+  kind: war
+  region: south-india
+  persons: [hp-rama-raya]
+  places: ["#vijayanagara"]
+  sources: ["Sewell, A Forgotten Empire (1900), p. 196–207 (поход к Талликоте; битва 23.1.1565; разрушение столицы)"]
+  hagiography: []
+  lila_events: []
+  items: []
+  period: P15
+  evidence: later-chronicle
