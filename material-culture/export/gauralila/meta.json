@@ -55,12 +55,12 @@
   }
  },
  "attribution": "Изображения и звуки CC BY / CC BY-SA — показывать автора и лицензию (media.json); курсы валют — ExchangeRate-API (open.er-api.com).",
- "history_events": 146,
+ "history_events": 160,
  "history_persons": 102,
  "history_layers": {
   "events": {
-   "lila": 30,
-   "context": 116
+   "lila": 36,
+   "context": 124
   },
   "persons": {
    "lila": 14,
@@ -70,7 +70,7 @@
  "eclipses": 550,
  "eclipses_visible": 151,
  "calendar_feasts": 637,
- "articles": 9,
+ "articles": 10,
  "quantities": 76,
  "codex_keys": 16
 }

@@ -4694,5 +4694,325 @@
    "en": "Prataparudra died c. 1540; the prologue's reference to his order conflicts with the colophon date (1572) — it is the drama's frame, not a chronicle."
   },
   "lila_links": []
+ },
+ {
+  "id": "hv-1590-govindadeva-temple",
+  "layer": "context",
+  "date": {
+   "year": 1590,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Ман Сингх возводит храм Говинда-девы",
+   "en": "Man Singh raises the temple of Govinda-deva"
+  },
+  "text": {
+   "ru": "На Гома-тиле, где Рупе явился Говинда, раджа Амбера Ман Сингх, военачальник Акбара, возводит из красного песчаника огромный храм. Надпись в малом святилище называет 34-й год правления Акбара, строителя и мастеров. Вместе с храмами Мадана-моханы, Гопинатхи, Радха-валлабхи и Югала-кишоры он входит в пятёрку ранних каменных храмов Вриндавана; позднейшие путешественники считали его лучшим индусским зданием Северной Индии.",
+   "en": "On Goma-tila, where Govinda revealed Himself to Rupa, Raja Man Singh of Amber, Akbar's general, raises a huge temple of red sandstone. An inscription in the small shrine names the 34th regnal year of Akbar, the builder and the craftsmen. With the temples of Madana-mohana, Gopinatha, Radha-vallabha and Yugala-kishora it is one of the five early stone temples of Vrindavana; later travellers held it the finest Hindu building of North India."
+  },
+  "kind": "building",
+  "region": "north-india",
+  "persons": [
+   "hp-man-singh",
+   "@govinda-deity",
+   "@akbar"
+  ],
+  "places": [
+   "#vrindavana",
+   "#gomatila",
+   "#amber"
+  ],
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 188 (через research/ghosh-facts.md, разд. 7)",
+   "надпись Ман Сингха — по parshadas/facts/rupa-gosvami.md F240, F244 (B 327–328; T 161)"
+  ],
+  "hagiography": [],
+  "lila_events": [
+   "ev-govinda-deva-appearance"
+  ],
+  "items": [],
+  "period": "P15",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "34-й год Акбара — 1589/90; T: в 1590 г. Ман Сингх обновил прежнее строение и пристроил к нему.",
+   "en": "Akbar's 34th year is 1589/90; T: in 1590 Man Singh renovated the earlier building and added to it."
+  },
+  "lila_links": [
+   "ev-govinda-deva-appearance"
+  ]
+ },
+ {
+  "id": "hv-1590-vira-hambira-akbarnama",
+  "layer": "context",
+  "date": {
+   "year": 1590,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Вира Хамбир в «Акбар-наме»",
+   "en": "Vira Hambira in the Akbar-nama"
+  },
+  "text": {
+   "ru": "Единственный современник, назвавший Виру Хамбира по имени, — Абу-л Фазл. В 1590 г., когда сын Ман Сингха Джагат Сингх шёл против афганца Кутлу-хана, правитель Бишнупура предупредил его о засаде, а после разгрома вывез юношу к себе в Бишнупур. Так царь-ученик Шринивасы предстаёт в имперской хронике осторожным союзником Моголов на границе Бенгалии и Ориссы.",
+   "en": "The only contemporary who names Vira Hambira is Abu-l Fazl. In 1590, when Man Singh's son Jagat Singh marched against the Afghan Qutlu Khan, the ruler of Bishnupur warned him of an ambush and, after the defeat, carried the young man off to safety in Bishnupur. Thus Srinivasa's royal disciple appears in the imperial chronicle as a cautious ally of the Mughals on the Bengal–Orissa frontier."
+  },
+  "kind": "war",
+  "region": [
+   "bengal",
+   "orissa"
+  ],
+  "persons": [
+   "@vira-hambira",
+   "hp-man-singh",
+   "@akbar"
+  ],
+  "places": [
+   "#vana-vishnupura"
+  ],
+  "sources": [
+   "Абу-л Фазл, «Акбар-наме» — через Ghosh, Temple to Love (2005), p. 91 и прим. 19 к введению (research/ghosh-facts.md, разд. 3)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P15",
+  "evidence": "epoch-source",
+  "lila_links": []
+ },
+ {
+  "id": "hv-1608-vira-hambira-submits",
+  "layer": "context",
+  "date": {
+   "year": 1608,
+   "precision": "range",
+   "to": 1613
+  },
+  "title": {
+   "ru": "Вира Хамбир покоряется шейху Камалу",
+   "en": "Vira Hambira submits to Shaikh Kamal"
+  },
+  "text": {
+   "ru": "В начале правления Джахангира наместник Бенгалии Ислам-хан посылает против Бишнупура шейха Камала с двумя тысячами всадников и четырьмя тысячами пеших. Вира Хамбир не принимает боя и признаёт власть Моголов; царство Малла сохраняет своих раджей и храмы, платя дань. Об этом рассказывает Мирза Натан.",
+   "en": "Early in Jahangir's reign the governor of Bengal, Islam Khan, sends Shaikh Kamal against Bishnupur with two thousand horse and four thousand foot. Vira Hambira does not give battle and accepts Mughal authority; the Malla kingdom keeps its rajas and temples, paying tribute. Mirza Nathan tells the story."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "@vira-hambira"
+  ],
+  "places": [
+   "#vana-vishnupura"
+  ],
+  "sources": [
+   "Мирза Натан, «Бахаристан-и Гайби» — через Ghosh, Temple to Love (2005), p. 91–92 (research/ghosh-facts.md, разд. 3)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P15",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Год не указан; Ислам-хан наместничал при Джахангире ок. 1608–1613 — отсюда диапазон.",
+   "en": "No year given; Islam Khan governed under Jahangir c. 1608–1613 — hence the range."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1622-bishnupur-temples",
+  "layer": "context",
+  "date": {
+   "year": 1622,
+   "precision": "range",
+   "to": 1665
+  },
+  "title": {
+   "ru": "Храмы Бишнупура: от Маллешвара до Мадана-гопалы (1622–1665)",
+   "en": "The temples of Bishnupur: from Malleshvar to Madana-gopala (1622–1665)"
+  },
+  "text": {
+   "ru": "Наследники Виры Хамбира превращают свою столицу в «Гупта-Вриндаван»: Маллешвар из латерита (1622; строитель Вир Сингх — возможно, сам Вира Хамбир), Гокул-чанд в Гокулнагаре (1638) — первый храм Малла с верхним павильоном, Шьяма-рай (1643) сына Виры Хамбира Рагхунатха Сингха с надписью «для радости Шри Радхики и Кришны», затем Кешта-рай (1655), Кала-чанд (1656), Лалджи (1658), Радха-винода (1659), Мадана-гопала и Мурали-мохана (1665). Божествам дают вриндаванские имена, при храмах селят брахманов, гончаров, гирляндщиков, резчиков раковин и ткачей; общиной вайшнавов после Шринивасы руководит его дочь Хемалата. Царский род Малла по преданию ведёт начало от Ади Маллы — мальчика, выросшего у лесных багди.",
+   "en": "Vira Hambira's heirs turn their capital into a 'Hidden Vrindavana': the laterite Malleshvar (1622; builder Vir Singh — perhaps Vira Hambira himself), Gokul-chand at Gokulnagar (1638) — the first Malla temple with an upper pavilion, the Shyama-raya (1643) of Vira Hambira's son Raghunatha Singh, inscribed 'for the joy of Sri Radhika and Krishna', then Keshta-raya (1655), Kala-chand (1656), Lalji (1658), Radha-vinoda (1659), Madana-gopala and Murali-mohana (1665). The Deities receive Vrindavana names; brahmanas, potters, garland-makers, conch-carvers and weavers are settled by the temples; after Srinivasa his daughter Hemalata leads the Vaishnava community. By tradition the Malla line goes back to Adi Malla — a boy raised among the forest Bagdis."
+  },
+  "kind": "building",
+  "region": "bengal",
+  "persons": [
+   "@vira-hambira",
+   "hp-raghunatha-singh-malla",
+   "@hemalata",
+   "hp-adi-malla",
+   "@srinivasa-acharya"
+  ],
+  "places": [
+   "#vana-vishnupura"
+  ],
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 1–3, 9–10, 18–20, 41, 114–115, 191 (через research/ghosh-facts.md, разд. 1, 3, 5, 7)"
+  ],
+  "hagiography": [],
+  "lila_events": [
+   "ev-vira-hambira-conversion",
+   "ev-kalachand-installation"
+  ],
+  "items": [],
+  "period": "P15",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Гокул-чанд — 1638 у Гхош, 1639 у МакКатчена. Вир Сингх Маллешвара отождествляется с Вирой Хамбиром лишь предположительно. Связан ли храм Кала-чанда (1656) с Калачандом, которому служил Вира Хамбир («Бхакти-ратнакара» 9.270–281), — не установлено.",
+   "en": "Gokul-chand — 1638 in Ghosh, 1639 in McCutchion. Malleshvar's Vir Singh is only tentatively identified with Vira Hambira. Whether the Kala-chand temple (1656) is connected with the Kalachand served by Vira Hambira (Bhakti-ratnakara 9.270–281) is not established."
+  },
+  "lila_links": [
+   "ev-vira-hambira-conversion",
+   "ev-kalachand-installation"
+  ]
+ },
+ {
+  "id": "hv-1669-govindadeva-leaves-vrindavana",
+  "layer": "context",
+  "date": {
+   "year": 1669,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Говинда-дева покидает Вриндаван",
+   "en": "Govinda-deva leaves Vrindavana"
+  },
+  "text": {
+   "ru": "При Аурангзебе, когда войска падишаха разоряют храмы Матхуры и Вриндавана, служители тайно уносят Говинда-деву лесными тропами на запад, в землю раджпутов; со временем Ему воздвигают храм в Джайпуре, где Ему служат поныне, а Джайпур называют «Канака-Вриндаваном». Вайшнавы видят в этом лилу: всемогущий Господь играет роль как бы нуждающегося в защите, привлекая служение Своих преданных. Опустевший храм Ман Сингха лишился верхних ярусов.",
+   "en": "Under Aurangzeb, when the emperor's troops lay waste the temples of Mathura and Vrindavana, the servants secretly carry Govinda-deva by forest paths westward to the Rajput lands; in time a temple is raised to Him in Jaipur, where He is served to this day, and Jaipur is called 'Kanaka-Vrindavana'. Vaishnavas see in this a lila: the almighty Lord plays as if He needed protection, drawing forth the service of His devotees. Man Singh's emptied temple lost its upper storeys."
+  },
+  "kind": "religious",
+  "region": "north-india",
+  "persons": [
+   "@govinda-deity"
+  ],
+  "places": [
+   "#vrindavana",
+   "#jaipur",
+   "#amber"
+  ],
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 45, 198 (через research/ghosh-facts.md, разд. 7)",
+   "parshadas/facts/rupa-gosvami.md F240–F242 (B 327–328, 989, 994; T 161)"
+  ],
+  "hagiography": [],
+  "lila_events": [
+   "ev-govinda-deva-appearance"
+  ],
+  "items": [],
+  "period": "P15",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Путь Божества: B 327–328 — прямо в Джайпур; T — сперва в Бхаратпур, затем в Джайпур; B 989, 994 — в Галту близ Амбера, где раджа Джай Сингх поставил храм. Гхош — Амбер/Джайпур, 1669 г.",
+   "en": "The Deity's route: B 327–328 — straight to Jaipur; T — first Bharatpur, then Jaipur; B 989, 994 — to Galta near Amber, where Raja Jai Singh built a temple. Ghosh — Amber/Jaipur, 1669."
+  },
+  "lila_links": [
+   "ev-govinda-deva-appearance"
+  ]
+ },
+ {
+  "id": "hv-1694-bishnupur-temples-late",
+  "layer": "context",
+  "date": {
+   "year": 1694,
+   "precision": "range",
+   "to": 1758
+  },
+  "title": {
+   "ru": "Поздние храмы Бишнупура и цари-поэты (1694–1758)",
+   "en": "The later temples of Bishnupur and the poet-kings (1694–1758)"
+  },
+  "text": {
+   "ru": "Строительство продолжается ещё три поколения: Мадана-мохана (1694), Радха-мадхава (1737), Радха-шьяма (1758). Цари Малла остаются вайшнавами-стихотворцами: Гопал Сингх (1713–1752) переписывает «Чайтанья-чаритамриту» и слагает «Кришна-мангал-кавью», отражает войско Зафар-хана, а затем признаёт власть наваба Шуджа-хана; Чайтанья Сингх (с 1752/53) сочиняет киртаны. В XVIII в. появляется гимн «Мадана-мохана-вандана», где Бишнупур впервые назван «Гупта-Вриндаваном».",
+   "en": "Building goes on for three more generations: Madana-mohana (1694), Radha-madhava (1737), Radha-shyama (1758). The Malla kings remain Vaishnava poets: Gopal Singh (1713–1752) copies the Chaitanya-charitamrita and composes the Krishna-mangal-kavya, repels Zafar Khan's army and then accepts the authority of Nawab Shuja Khan; Chaitanya Singh (from 1752/53) composes kirtans. In the 18th century the hymn Madana-mohana-vandana appears, where Bishnupur is first called a 'Hidden Vrindavana'."
+  },
+  "kind": "building",
+  "region": "bengal",
+  "persons": [
+   "hp-gopala-singh-malla",
+   "hp-chaitanya-singh-malla"
+  ],
+  "places": [
+   "#vana-vishnupura"
+  ],
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 3, 92, 194, 196 (через research/ghosh-facts.md, разд. 1, 3, 7)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "PX",
+  "evidence": "epoch-source",
+  "lila_links": []
+ },
+ {
+  "id": "hv-1740-maratha-raids-bishnupur",
+  "layer": "context",
+  "date": {
+   "year": 1740,
+   "precision": "range",
+   "to": 1749
+  },
+  "title": {
+   "ru": "Набеги маратхов-барги на Бишнупур; предание о Мадана-мохане",
+   "en": "The Maratha Bargi raids on Bishnupur; the tradition of Madana-mohana"
+  },
+  "text": {
+   "ru": "В 1740-х гг. конные отряды маратхов-«барги» опустошают западную Бенгалию и подступают к Бишнупуру. Предание города говорит: жители собрались в храме петь святые имена, а Мадана-мохана на красном коне выехал к краю крепости и сам выстрелил из царской пушки «Дал-мадал» — и враг отступил. Пушка и поныне стоит в Бишнупуре.",
+   "en": "In the 1740s the mounted Maratha 'Bargi' bands lay waste western Bengal and approach Bishnupur. The town's tradition says the people gathered in the temple to sing the holy names, while Madana-mohana rode out on a red horse to the edge of the fort and Himself fired the royal cannon 'Dal-madal' — and the enemy withdrew. The cannon still stands in Bishnupur."
+  },
+  "kind": "war",
+  "region": "bengal",
+  "persons": [
+   "hp-gopala-singh-malla"
+  ],
+  "places": [
+   "#vana-vishnupura"
+  ],
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 194 (через research/ghosh-facts.md, разд. 7; предание)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "PX",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Гхош — «1740-е»; точный год набега на Бишнупур не указан. Чудо — местное предание.",
+   "en": "Ghosh says 'the 1740s'; no exact year for the raid on Bishnupur. The miracle is a local tradition."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1765-holwell-bishnupur",
+  "layer": "context",
+  "date": {
+   "year": 1765,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Холвелл насчитывает 360 храмов Бишнупура",
+   "en": "Holwell counts 360 temples in Bishnupur"
+  },
+  "text": {
+   "ru": "Английский чиновник Ост-Индской компании Дж. З. Холвелл пишет (1765), что в округе Бишнупура «не менее 360 значительных пагод»; в 1789 г. Хеселриг насчитывает в округе 453 индусских храма. Так через двести лет после Шринивасы вайшнавская столица Малла предстаёт перед первыми британскими наблюдателями — городом храмов, прудов-бандх и садов, разбитых по образцу Вриндавана.",
+   "en": "The East India Company official J. Z. Holwell writes (1765) that the Bishnupur district has 'no fewer than 360 considerable pagodas'; in 1789 Hesilrige counts 453 Hindu temples in the district. So two hundred years after Srinivasa the Vaishnava capital of the Mallas appears to the first British observers as a city of temples, bandh-ponds and gardens laid out after the pattern of Vrindavana."
+  },
+  "kind": "cultural",
+  "region": "bengal",
+  "persons": [
+   "hp-holwell"
+  ],
+  "places": [
+   "#vana-vishnupura"
+  ],
+  "sources": [
+   "Holwell (1765), Hesilrige (1789) — через Ghosh, Temple to Love (2005), p. 190 (research/ghosh-facts.md, разд. 7)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "PX",
+  "evidence": "epoch-source",
+  "lila_links": []
  }
 ]

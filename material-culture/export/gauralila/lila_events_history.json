@@ -1080,6 +1080,54 @@
   ]
  },
  {
+  "id": "hv-1517-rupa-vrindavana",
+  "layer": "lila",
+  "date": {
+   "year": 1517,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Рупа Госвами поселяется во Вриндаване",
+   "en": "Rupa Gosvami settles in Vrindavana"
+  },
+  "text": {
+   "ru": "После Дола-ятры в Пури Махапрабху отпускает Рупу во Вриндаван — писать о расах преданности и восстанавливать забытые места игр Кришны. С этих лет Рупа и Санатана живут во Врадже в отречении, под деревьями, собирая подаяние, и пишут книги; вокруг них постепенно собирается община бенгальских вайшнавов. Историки датируют окончательный приход Рупы во Вриндаван около 1517 г.",
+   "en": "After the Dola-yatra in Puri Mahaprabhu sends Rupa to Vrindavana to write on the rasas of devotion and to restore the forgotten places of Krishna's pastimes. From these years Rupa and Sanatana live in Vraja in renunciation, under trees, on alms, writing their books; little by little a community of Bengali Vaishnavas gathers round them. Historians date Rupa's final arrival in Vrindavana to about 1517."
+  },
+  "kind": "religious",
+  "region": "north-india",
+  "persons": [
+   "@rupa-gosvami",
+   "@mahaprabhu",
+   "@sanatana-gosvami"
+  ],
+  "places": [
+   "#puri",
+   "#vrindavana"
+  ],
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 188 (через research/ghosh-facts.md, разд. 7)"
+  ],
+  "hagiography": [
+   "ЧЧ Антья 1.213–221"
+  ],
+  "lila_events": [
+   "ev-rupa-sent-vrindavana-after-dola",
+   "ev-rupa-sanatana-books-vrindavana"
+  ],
+  "items": [],
+  "period": "P14",
+  "evidence": "hagiography",
+  "disputed": {
+   "ru": "Гхош — 1517; по ЧЧ Рупа уходит во Вриндаван после Дола-ятры в Пури (1516/17); первое пребывание Рупы с Анупамой во Врадже — 1514–1516 (`ev-rupa-first-vrindavana-stay`).",
+   "en": "Ghosh gives 1517; in CC Rupa leaves for Vrindavana after the Dola-yatra in Puri (1516/17); Rupa's first stay in Vraja with Anupama was in 1514–1516 (`ev-rupa-first-vrindavana-stay`)."
+  },
+  "lila_links": [
+   "ev-rupa-sent-vrindavana-after-dola",
+   "ev-rupa-sanatana-books-vrindavana"
+  ]
+ },
+ {
   "id": "hv-1520-saptagrama-revenue-farm",
   "layer": "lila",
   "date": {
@@ -1218,6 +1266,54 @@
   "lila_links": [
    "ev-lord-disappearance",
    "ev-devotees-lament-after-disappearance"
+  ]
+ },
+ {
+  "id": "hv-1533-govinda-first-temple",
+  "layer": "lila",
+  "date": {
+   "year": 1533,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Первый храм Говинды во Вриндаване",
+   "en": "The first temple of Govinda in Vrindavana"
+  },
+  "text": {
+   "ru": "На холме Гома-тила Рупе является Говинда-дева, Божество Кришны, и Рупа начинает Ему служение — сначала в простой хижине. Рагхунатха Бхатта, чья жизнь — один Говинда, велит своим ученикам построить для Него храм и сам делает Божеству украшения: флейту, серьги в виде макар. По историкам, первый храм Говинды стоял к 1533 г.; нынешний каменный храм воздвигнут позднее (1590).",
+   "en": "On the hill of Goma-tila Govinda-deva, the Deity of Krishna, reveals Himself to Rupa, and Rupa begins His service — at first in a simple hut. Raghunatha Bhatta, whose whole life was Govinda, bids his disciples build Him a temple and himself makes ornaments for the Deity: a flute, makara earrings. Historians date the first temple of Govinda to about 1533; the present stone temple was raised later (1590)."
+  },
+  "kind": "building",
+  "region": "north-india",
+  "persons": [
+   "@govinda-deity",
+   "@rupa-gosvami",
+   "@raghunatha-bhatta"
+  ],
+  "places": [
+   "#vrindavana",
+   "#gomatila"
+  ],
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 188 (через research/ghosh-facts.md, разд. 7)",
+   "Бхактивинода/«Бхакти-ратнакара» в справке parshadas/facts/rupa-gosvami.md F239–F247 (B 327–329; T 161)"
+  ],
+  "hagiography": [
+   "«Бхакти-ратнакара» 2.404–436 (явление Говинды Рупе на Гома-тиле)",
+   "ЧЧ Антья 13.131 (Рагхунатха Бхатта велит ученикам построить храм Говинды)"
+  ],
+  "lila_events": [
+   "ev-govinda-deva-appearance"
+  ],
+  "items": [],
+  "period": "P14",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Год 1533 — у Гхош; жития года не дают. По ЧЧ храм строят ученики Рагхунатхи Бхатты, т. е. после явления Говинды Рупе; первое служение — в хижине (T 161).",
+   "en": "The year 1533 is Ghosh's; the hagiographies give no year. In CC the temple is built by Raghunatha Bhatta's disciples, i.e. after Govinda's appearance to Rupa; the first service was in a hut (T 161)."
+  },
+  "lila_links": [
+   "ev-govinda-deva-appearance"
   ]
  },
  {
@@ -1432,6 +1528,57 @@
   ]
  },
  {
+  "id": "hv-1546-radha-kunda-excavation",
+  "layer": "lila",
+  "date": {
+   "year": 1546,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Радха-кунда и Шьяма-кунда обретают берега и воду",
+   "en": "Radha-kunda and Shyama-kunda receive banks and water"
+  },
+  "text": {
+   "ru": "Пруды Радха-кунда и Шьяма-кунда, открытые Махапрабху у Ариты, при Рагхунатхе Дасе Госвами обретают нынешний облик: по «Бхакти-ратнакаре», богатый купец, пришедший из Бадарикашрамы, по велению свыше приносит Рагхунатхе дар, и на эти средства кунды расчищают и они наполняются водой. Местная традиция и поздняя литература относят это к 1546 г. Рагхунатха Дас до конца дней живёт на берегу Радха-кунды; позже здесь его навещают Шриниваса и Нароттама.",
+   "en": "The ponds Radha-kunda and Shyama-kunda, discovered by Mahaprabhu at Arita, take their present shape under Raghunatha Dasa Gosvami: in the Bhakti-ratnakara a rich merchant from Badarikashrama, prompted from above, brings Raghunatha a gift, and with it the kundas are cleared and fill with water. Local tradition and later writers place this in 1546. Raghunatha Dasa lives on the bank of Radha-kunda to the end of his days; later Srinivasa and Narottama visit him here."
+  },
+  "kind": "building",
+  "region": "north-india",
+  "persons": [
+   "@raghunatha-dasa",
+   "@mahaprabhu",
+   "@srinivasa-acharya",
+   "@narottama-dasa"
+  ],
+  "places": [
+   "#radha-kunda",
+   "#arita",
+   "#badarikashrama"
+  ],
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 192 (через research/ghosh-facts.md, разд. 7; у Гхош — по преданию и вторичной литературе)"
+  ],
+  "hagiography": [
+   "«Бхакти-ратнакара» 5.531–553",
+   "ЧЧ Мадхья 18.3–14 (Господь открывает кунды)"
+  ],
+  "lila_events": [
+   "ev-radha-kunda-excavation",
+   "ev-radha-kunda-discovery"
+  ],
+  "items": [],
+  "period": "P15",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "«Бхакти-ратнакара» года не называет; 1546 — у Гхош со ссылкой на предание/вторичную литературу.",
+   "en": "The Bhakti-ratnakara names no year; 1546 is Ghosh's, citing tradition/secondary literature."
+  },
+  "lila_links": [
+   "ev-radha-kunda-excavation",
+   "ev-radha-kunda-discovery"
+  ]
+ },
+ {
   "id": "hv-1554-brihad-vaishnava-toshani",
   "layer": "lila",
   "date": {
@@ -1470,6 +1617,155 @@
   "evidence": "later-chronicle",
   "lila_links": [
    "ev-gosvami-works-vraja"
+  ]
+ },
+ {
+  "id": "hv-1565-akbar-govinda-grants",
+  "layer": "lila",
+  "date": {
+   "year": 1565,
+   "precision": "range",
+   "to": 1568
+  },
+  "title": {
+   "ru": "Дары Акбара храму Говинды и фирман Дживе Госвами",
+   "en": "Akbar's grants to the Govinda temple and the firman to Jiva Gosvami"
+  },
+  "text": {
+   "ru": "Падишах Акбар, утвердивший власть над Агрой и Матхурой, жалует землю жрецу храма Говинды (1565), а в 1568 г. фирманом признаёт Дживу Госвами хранителем храмов Вриндавана. Вайшнавская традиция («Бхакта-калпадрума») помнит и встречу иного рода: Акбар почтительно звал Дживу рассудить спор князей, что выше — Ганга или Ямуна; Джива не взял даров, попросив лишь рукописей из Варанаси и бумаги из Агры для переписки книг. Так при Дживе Вриндаван Госвами получил покровительство державы, сохраняя отречённый уклад.",
+   "en": "The emperor Akbar, master of Agra and Mathura, grants land to the priest of the Govinda temple (1565), and in 1568 by a firman recognises Jiva Gosvami as custodian of the temples of Vrindavana. Vaishnava tradition (the Bhakta-kalpadruma) remembers a meeting of another kind: Akbar respectfully summoned Jiva to settle the princes' dispute whether the Ganga or the Yamuna is higher; Jiva took no gifts, asking only for manuscripts from Varanasi and paper from Agra for copying books. Thus under Jiva the Vrindavana of the Gosvamis gained imperial protection while keeping its renounced way of life."
+  },
+  "kind": "religious",
+  "region": "north-india",
+  "persons": [
+   "@akbar",
+   "@jiva-gosvami",
+   "@govinda-deity"
+  ],
+  "places": [
+   "#vrindavana",
+   "#agra"
+  ],
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 188 (через research/ghosh-facts.md, разд. 7)",
+   "«Бхакта-калпадрума» через parshadas/facts/jiva-gosvami.md F88–F90 (B 525–526)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P15",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Даты 1565 (дар) и 1568 (фирман) — у Гхош по исследованиям могольских документов; рассказ «Бхакта-калпадрумы» не датирован.",
+   "en": "The dates 1565 (grant) and 1568 (firman) are Ghosh's, from studies of Mughal documents; the Bhakta-kalpadruma story is undated."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1580-books-stolen-vishnupura",
+  "layer": "lila",
+  "date": {
+   "year": 1580,
+   "precision": "range",
+   "to": 1600
+  },
+  "title": {
+   "ru": "Книги Госвами похищены в Вишнупуре; царь Вира Хамбир становится вайшнавом",
+   "en": "The Gosvamis' books stolen in Vishnupur; King Vira Hambira becomes a Vaishnava"
+  },
+  "text": {
+   "ru": "Шриниваса, Нароттама и Шьямананда везут из Вриндавана в Бенгалию повозку с рукописями Госвами. В лесах Маллабхума люди царя Виры Хамбира, приняв сундуки за сокровища, угоняют повозку в Вишнупур. Шриниваса приходит ко двору, читает и толкует «Бхагавату»; царь узнаёт в нём учителя, возвращает книги и с семьёй и двором принимает прибежище, получив имя Харичарана Дас. С этого начинается вайшнавский Бишнупур — позднее его назовут «Гупта-Вриндаваном».",
+   "en": "Srinivasa, Narottama and Shyamananda carry a cart of the Gosvamis' manuscripts from Vrindavana to Bengal. In the forests of Mallabhum King Vira Hambira's men, taking the chests for treasure, drive the cart off to Vishnupur. Srinivasa comes to the court and reads and explains the Bhagavata; the king recognises in him a teacher, returns the books and with his family and court takes shelter, receiving the name Haricharana Dasa. Thus begins Vaishnava Bishnupur — later called a 'Hidden Vrindavana'."
+  },
+  "kind": "religious",
+  "region": "bengal",
+  "persons": [
+   "@srinivasa-acharya",
+   "@narottama-dasa",
+   "@shyamananda",
+   "@vira-hambira",
+   "@jiva-gosvami"
+  ],
+  "places": [
+   "#vrindavana",
+   "#vana-vishnupura"
+  ],
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 13 (прим. 19–20), 186 (через research/ghosh-facts.md, разд. 3, 7)"
+  ],
+  "hagiography": [
+   "«Бхакти-ратнакара» 7.22–212",
+   "«Према-виласа» 13.70–372 (имя Харичарана Дас — 13.336, 25.367)",
+   "«Нароттама-виласа» 3.22–53",
+   "«Карнананда» 1.247–288"
+  ],
+  "lila_events": [
+   "ev-books-stolen-vana-vishnupura",
+   "ev-vira-hambira-conversion"
+  ],
+  "items": [],
+  "period": "P15",
+  "evidence": "hagiography",
+  "disputed": {
+   "ru": "Года жития не дают; Гхош тоже. Годы Виры Хамбира у большинства историков — с последнего десятилетия XVI до второго десятилетия XVII в.; база лил условно ставит событие в период «после ухода» (P15). Диапазон 1580–1600 — оценка.",
+   "en": "The hagiographies give no year, nor does Ghosh. Most historians place Vira Hambira from the last decade of the 16th to the second decade of the 17th century; the lila database puts the event in the period 'after the departure' (P15). The range 1580–1600 is an estimate."
+  },
+  "lila_links": [
+   "ev-books-stolen-vana-vishnupura",
+   "ev-vira-hambira-conversion"
+  ]
+ },
+ {
+  "id": "hv-1580-kheturi-festival",
+  "layer": "lila",
+  "date": {
+   "year": 1580,
+   "precision": "range",
+   "to": 1600
+  },
+  "title": {
+   "ru": "Великий праздник в Кхетури",
+   "en": "The great festival at Kheturi"
+  },
+  "text": {
+   "ru": "Нароттама в родном Кхетури на Падме устанавливает шесть Божеств и Гаура-Вишнуприю и созывает вайшнавов всей Гауды: приходят Джахнава-деви, Шриниваса, Шьямананда, Рамачандра Кавираджа, сыновья и ученики спутников Господа. Несколько дней идут абхишека, пиры и небывалый киртан Нароттамы; жития говорят, что Махапрабху со спутниками явился посреди этого киртана. Праздник в Кхетури задал образец служения Божествам, вечерней арати и киртана — и вместе с Яджиграмом и Бишнупуром стал одним из трёх новых центров вайшнавской Бенгалии.",
+   "en": "In his native Kheturi on the Padma Narottama installs six Deities and Gaura-Vishnupriya and invites the Vaishnavas of all Gauda: Jahnava-devi, Srinivasa, Shyamananda, Ramachandra Kaviraja, sons and disciples of the Lord's associates come. For several days there are abhisheka, feasts and Narottama's unprecedented kirtan; the hagiographies say that Mahaprabhu with His associates appeared in the midst of that kirtan. The Kheturi festival set the pattern of Deity service, evening arati and kirtan — and with Yajigram and Bishnupur became one of the three new centres of Vaishnava Bengal."
+  },
+  "kind": "religious",
+  "region": "bengal",
+  "persons": [
+   "@narottama-dasa",
+   "@srinivasa-acharya",
+   "@shyamananda",
+   "@jahnava",
+   "@ramachandra-kaviraja",
+   "@santosha-datta",
+   "@gaura-vishnupriya-kheturi",
+   "@mahaprabhu"
+  ],
+  "places": [
+   "#kheturi"
+  ],
+  "sources": [
+   "Ghosh, Temple to Love (2005), p. 14–15 (через research/ghosh-facts.md, разд. 3)"
+  ],
+  "hagiography": [
+   "«Бхакти-ратнакара» 10.331–722",
+   "«Нароттама-виласа» 6.138–8.99",
+   "«Према-виласа» 19.301–411"
+  ],
+  "lila_events": [
+   "ev-kheturi-festival"
+  ],
+  "items": [],
+  "period": "P15",
+  "evidence": "hagiography",
+  "disputed": {
+   "ru": "Года жития не дают; Гхош — без даты (кон. XVI в.). Диапазон 1580–1600 — оценка.",
+   "en": "The hagiographies give no year; Ghosh gives none (late 16th century). The range 1580–1600 is an estimate."
+  },
+  "lila_links": [
+   "ev-kheturi-festival"
   ]
  }
 ]
