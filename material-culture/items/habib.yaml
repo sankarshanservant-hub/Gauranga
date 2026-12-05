@@ -1,0 +1,240 @@
+# Карточки исполнителя habib: Irfan Habib, An Atlas of the Mughal Empire (1982) — © OUP, только факты своими словами.
+# Листы 11A/11B (Бенгалия 1595), 12A/12B (Орисса 1595), 10B (Бихар). Выписки — research/habib-facts.md,
+# шпаргалка для карты игры — research/habib-maps.md. Формат — material-culture/README.md.
+
+- id: mc-bengal-rivers
+  title: {ru: "Реки Бенгалии: Падма, Бхагиратхи, Джаланги", en: "The rivers of Bengal: Padma, Bhagirathi, Jalangi"}
+  rubric: nature
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Описание рукавов — по «Айн-и Акбари» (1595) и путешественникам XVII в., сведённым в атласе Хабиба (лист 11B,
+      Notes с. 46–48): у Казихатти Ганга делится на Падму (на восток, к Читтагонгу) и южный рукав, который у Тривени
+      расходится на Сарасвати, Джамуну и Гангу, а у Сатгаона — «на тысячу рукавов»; главный южный путь —
+      Каурия-Ганга (Джаланги), судоходная круглый год; Бхагиратхи в XVII в. мелела, у истока в мае почти пересыхала, зимой
+      её переходили вброд; прилив доходил до Надии (Тавернье). Для эпохи Махапрабху — реконструкция: русла за 60–100 лет
+      могли сместиться. Жития: Ганга у Чхатрабхоги «разливается на сотни потоков» — ЧБ Антья 2.61–62; Тривени у
+      Саптаграма, где сходятся Джахнави, Ямуна и Сарасвати, — ЧБ Антья 5.444–447.
+    en: >-
+      The pattern of channels follows the Ain-i Akbari (1595) and 17th-century travellers as compiled in Habib's atlas
+      (sheet 11B, Notes pp. 46–48): at Qazihatti the Ganges splits into the Padma (east, towards Chittagong) and a
+      southern arm, which at Tribeni divides into the Saraswati, the Jamuna and the Ganga, and near Satgaon into 'a
+      thousand branches'; the main southern route was the Kauriya Ganga (Jalangi), navigable all year; in the 17th c.
+      the Bhagirathi was shallow, almost dry at its head in May and fordable in winter; the tide reached Nadia
+      (Tavernier). For Mahaprabhu's time this is a reconstruction: channels may have shifted in 60–100 years.
+      Hagiography: at Chhatrabhoga the Ganga 'spreads into hundreds of streams' — CB Antya 2.61–62; Triveni by
+      Saptagram, where Jahnavi, Yamuna and Saraswati meet — CB Antya 5.444–447.
+  text:
+    ru: >-
+      Ганга входит в Бенгалию у холмов Раджмахала и вскоре делится: бóльшая часть воды уходит на восток Падмой, к морю у
+      Читтагонга, а святая Ганга — Бхагиратхи — поворачивает на юг. Летом Бхагиратхи у истока мелеет так, что лодки
+      садятся на мель, и купеческие барки идут другим рукавом — Джаланги; оба рукава сходятся у самой Навадвипы. Ниже, у
+      Тривени, река снова делится на три — Сарасвати, Джамуну и Гангу, — а за Чхатрабхогой расходится на сотни проток
+      среди лесов дельты. Морской прилив чувствуется до самой Надии: дважды в день вода у гхатов то прибывает, то уходит.
+    en: >-
+      The Ganges enters Bengal by the Rajmahal hills and soon divides: most of its water runs east as the Padma, to the
+      sea near Chittagong, while the holy Ganga — the Bhagirathi — turns south. In the hot season the Bhagirathi grows
+      so shallow at its head that boats run aground, and merchant barges take another arm, the Jalangi; the two meet
+      right at Navadvipa. Lower down, at Triveni, the river splits again into three — Saraswati, Jamuna and Ganga — and
+      beyond Chhatrabhoga it spreads into hundreds of channels among the delta forests. The sea tide is felt as far as
+      Nadia: twice a day the water at the ghats rises and falls.
+  hagiography: ["ЧБ Антья 2.61–62", "ЧБ Антья 5.444–447"]
+  sources: ["Habib, An Atlas of the Mughal Empire (1982), лист 11B; Notes, с. 46–48",
+            "Ain-i Akbari (1590-е), т. II, по Habib 1982, с. 47"]
+  images: []
+  visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11B (PDF 38)", "shows": "Ганга, Падма, Бхагиратхи, Каурия-Ганга (Джаланги) с пометкой «главный судоходный канал», Тривени, эстуарий Хугли, Дамодар и Рупнараян", "use": "речная сеть карты игры; толщину линий — по судоходности"}]
+  game: {model: "слой карты: Ганга → Падма (восток) и Бхагиратхи (юг); Джаланги вливается у Навадвипы; у Тривени три рукава; дельта — веер проток; приливная анимация воды у гхатов Надии",
+         where: ["map/rivers", "ganga-ghat"], notes: "координаты и расстояния — research/habib-maps.md; см. mc-ganga-flood, mc-river-trade"}
+  todo: "Сверить с картой Ван ден Брука (1660) и атласом Реннелла (1781, PD) — скачать PD-карту Реннелла для img/."
+
+- id: mc-triveni
+  title: {ru: "Тривени: где Ганга делится на три", en: "Triveni: where the Ganga divides in three"}
+  rubric: travel
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      Жития: в деревне Саптаграм — место семи мудрецов, Тривени-гхат, где соединились «три богини — Джахнави, Ямуна и
+      Сарасвати»; одно лишь его созерцание очищает от грехов; Нитьянанда жил на берегу Тривени в доме Уддхараны Датты —
+      ЧБ Антья 5.444–449; Мурари 4.22.14. Эпоха и позже: «Айн-и Акбари» (1595) — у Тривени южный рукав Ганги делится на
+      Сарасвати, Джамуну (Джаун) и Гангу; Сарасвати к XVII в. заилилась, но в её русле глубоко в земле находили остатки
+      больших кораблей (Хабиб, Notes с. 47, по Hunter). Мост Хусейн-шаха между Тривени и Саптаграмом — mc-roads-embankments.
+    en: >-
+      Hagiography: in the village of Saptagram is the place of the seven sages, Triveni-ghat, where 'three goddesses —
+      Jahnavi, Yamuna and Saraswati — united'; merely seeing it cleanses sin; Nityananda stayed on the bank of Triveni
+      in the house of Uddharana Datta — CB Antya 5.444–449; Murari 4.22.14. Period and later: the Ain-i Akbari (1595) —
+      at Tribeni the southern arm of the Ganges divides into the Saraswati, the Jamuna (Jaun) and the Ganga; by the 17th
+      c. the Saraswati had silted up, yet remains of large ships were found deep in the ground of its bed (Habib, Notes
+      p. 47, after Hunter). Husain Shah's bridge between Triveni and Saptagram — mc-roads-embankments.
+  text:
+    ru: >-
+      Ниже Навадвипы Ганга подходит к Тривени — месту, где от неё отходят ещё две реки: Сарасвати на запад и Джамуна на
+      восток. Здесь, говорили, встретились три богини, и купание на Тривени-гхате очищает от всех грехов. По Сарасвати
+      поднимались к Саптаграму — большому порту, куда приходили морские суда; на её берегу стоял дом богатого купца
+      Уддхараны Датты, где жил Нитьянанда Прабху. Позже Сарасвати обмелела, порт угас, и крестьяне, копая землю,
+      находили в бывшем русле обломки кораблей.
+    en: >-
+      Below Navadvipa the Ganga reaches Triveni, where two more rivers branch from it: the Saraswati to the west and the
+      Jamuna to the east. Here, people said, three goddesses met, and bathing at Triveni-ghat washes away every sin. Up
+      the Saraswati one sailed to Saptagram, a great port visited by sea-going ships; on its bank stood the house of the
+      rich merchant Uddharana Datta, where Nityananda Prabhu stayed. Later the Saraswati silted up, the port faded, and
+      peasants digging the fields found the timbers of ships in the old riverbed.
+  hagiography: ["ЧБ Антья 5.444–449", "Мурари 4.22.14"]
+  sources: ["Habib, An Atlas of the Mughal Empire (1982), листы 11A, 11B; Notes, с. 44, 47"]
+  images: []
+  visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11B (PDF 38)", "shows": "Тривени, Сатгаон на Сарасвати, Хугли, Чинсура; развилка трёх рукавов", "use": "положение гхата и порта, направление рукавов"}]
+  game: {model: "широкий гхат со ступенями у развилки трёх рек; на западном рукаве — пристань Саптаграма с морскими судами",
+         where: ["saptagram/triveni-ghat"], notes: "см. mc-merchants-saptagram, mc-ports-chittagong-satgaon, mc-bengal-rivers"}
+
+- id: mc-puri-purushottama-khetra
+  title: {ru: "Пурушоттам и Кхетра: Пури в ведомостях Акбара", en: "Purushottam and Khetra: Puri in Akbar's registers"}
+  rubric: puri
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      «Айн-и Акбари» (1595) по Хабибу (лист 12A, Notes с. 50): в саркаре Катак два податных округа — *Пурушоттам* и
+      *Кхетра*; город Пурушоттам заключает храм Джаганнатхи, Кхетра — священная зона вокруг; имя «Пури» тоже
+      встречается в «Айн». Экономический лист 12B (Notes с. 51–52): у Пури — ткань из эри-шёлка (*татбанд* Пури, «Айн»),
+      муслин и коленкор (английские источники 1630-х); каменный мост в Пури (очевидно, Атхаранала); Конарак — «Чёрная
+      пагода», ориентир моряков; у устья Чилки, в Маникпатне, — соль. В житиях: город зовётся Нилачала и
+      Пурушоттама-кшетра; мост Атхаранала — mc-road-to-puri.
+    en: >-
+      The Ain-i Akbari (1595) as read by Habib (sheet 12A, Notes p. 50): in sarkar Cuttack there are two revenue units,
+      *Purushottam* and *Khetra*; the city of Purushottam contains the temple of Jagannatha, Khetra being the sacred zone
+      around it; the name 'Puri' also occurs in the Ain. Economic sheet 12B (Notes pp. 51–52): at Puri — cloth of eri
+      silk (the *tatband* of Puri, Ain), muslin and calico (English sources of the 1630s); a stone bridge at Puri
+      (evidently the Atharanala); Konarak — the 'Black Pagoda', a landmark for sailors; salt at Manikpatna by the mouth
+      of the Chilka. In the hagiographies the town is Nilachala and Purushottama-kshetra; the Atharanala bridge —
+      mc-road-to-puri.
+  text:
+    ru: >-
+      Для писцов императора Акбара Пури был не одним, а двумя участками налоговой ведомости: «Пурушоттам» — город с
+      храмом Господа Джаганнатхи, и «Кхетра» — святая земля вокруг него, куда входят пруды, сады и деревни паломников.
+      Ткачи Пури делали лёгкий муслин и плотную ткань из шёлка эри; с моря путь к берегу указывала тёмная громада храма
+      Солнца в Конараке, которую моряки звали «Чёрной пагодой», а соль для кухонь шла с берегов озера Чилка.
+    en: >-
+      To Emperor Akbar's clerks Puri was not one but two entries in the revenue register: 'Purushottam', the city with
+      the temple of Lord Jagannatha, and 'Khetra', the holy land around it with its tanks, gardens and pilgrims'
+      villages. The weavers of Puri made light muslin and a dense cloth of eri silk; from the sea, sailors found the
+      coast by the dark mass of the Sun temple at Konarak, which they called the 'Black Pagoda', and salt for the
+      kitchens came from the shores of the Chilka lake.
+  hagiography: []
+  sources: ["Habib, An Atlas of the Mughal Empire (1982), листы 12A, 12B; Notes, с. 50–52",
+            "Ain-i Akbari (1590-е), по Habib 1982, с. 50, 52"]
+  images: []
+  visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 12A (PDF 39)", "shows": "надпись «Purusottam, Khetra or Puri», Кхурда, Сарангарх, Катак, Конарак, Чилка, Маникпатна", "use": "окрестности Пури на карте игры"},
+                {"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 12B (PDF 40)", "shows": "значки «muslin, calico, eri-silk cloth» у Джаганнатх-Пури; «Black Pagoda (Konarak)»; дорога Катак — Пури", "use": "ремёсла Пури и ориентиры побережья"}]
+  game: {model: "карта-окрестность: город у храма + граница кшетры; на горизонте моря — Конарак",
+         where: ["puri/map"], notes: "см. mc-road-to-puri, mc-ghee-oil-salt, mc-silk-kinds"}
+
+- id: mc-craft-map
+  title: {ru: "Что где делали: ремёсла Бенгалии и Ориссы по округам", en: "What was made where: crafts of Bengal and Orissa by district"}
+  rubric: town
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Сводка по экономическим листам Хабиба 11B и 12B (Notes с. 48–52): данные «Айн-и Акбари» (1595), «Хафт иклим»
+      (1590-е) и европейцев XVII в. Муслин — Сонаргаон–Дакка, Гаур, Барбакабад (ткань «Ганга-джал»), Малда, Сатгаон, Надия,
+      Кална, Пури; шёлк — Касимбазар, Малда, Гхорагхат (эри); тасар — Удайгандж, Касиари, Баласор; сахар — Барбакабад,
+      Удайгандж, Чандракона, Гогхат; соль — Хиджли, Кхаджури, Маникпатна, Читтагонг; латунная посуда — Дантан;
+      судостроение — Читтагонг, Пипли, Джалесар; «душистые масла» — Мидна­пур; длинный перец — Барбакабад; гранаты —
+      Сатгаон. Для 1486–1534 гг. — реконструкция; часть промыслов (Хугли, Касимбазар) возникла позже.
+    en: >-
+      Summary of Habib's economic sheets 11B and 12B (Notes pp. 48–52): data from the Ain-i Akbari (1595), the Haft
+      Iqlim (1590s) and 17th-century Europeans. Muslin — Sonargaon–Dacca, Gaur, Barbakabad ('Ganga-jal' cloth), Malda,
+      Satgaon, Nadia, Kalna, Puri; silk — Qasimbazar, Malda, Ghoraghat (eri); tasar — Udaiganj, Kasiari, Balasore;
+      sugar — Barbakabad, Udaiganj, Chandrakona, Goghat; salt — Hijili, Khajuri, Manikpatna, Chittagong; brassware —
+      Dantan; shipbuilding — Chittagong, Pipli, Jalesar; 'odoriferous oils' — Midnapore; long pepper — Barbakabad;
+      pomegranates — Satgaon. For 1486–1534 this is a reconstruction; some centres (Hugli, Qasimbazar) arose later.
+  text:
+    ru: >-
+      Каждый край Бенгалии славился своим. Восток, у Сонаргаона, ткал муслин такой тонкости, что его возили за моря;
+      Гауда и Малда — муслин и полосатый шёлк, а саркар к востоку от столицы — ещё и сахарный тростник да длинный перец.
+      Запад, ближе к лесам, давал грубый «дикий» шёлк тасар, сахар и душистые масла; на взморье выпаривали соль, в
+      Дантане ковали латунную посуду, в Ориссе ткали хлопок и шёлк эри. А Надия на Ганге, по рассказам приезжих
+      XVII в., и сама ткала муслин.
+    en: >-
+      Each part of Bengal was famous for its own goods. The east, around Sonargaon, wove muslin so fine that it was
+      shipped overseas; Gauda and Malda made muslin and striped silk, and the district east of the capital also grew
+      sugarcane and long pepper. The west, nearer the forests, gave coarse 'wild' tasar silk, sugar and fragrant oils;
+      on the coast salt was boiled from sea water, at Dantan brass vessels were beaten out, and in Orissa cotton and eri
+      silk were woven. And Nadia on the Ganga, according to 17th-century visitors, wove muslin of its own.
+  hagiography: []
+  sources: ["Habib, An Atlas of the Mughal Empire (1982), листы 11B, 12B; Notes, с. 48–52"]
+  images: []
+  visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11B (PDF 38); sheet 12B (PDF 40)", "shows": "надписи-значки ремёсел и продуктов по округам (muslin, silk, sugarcane, salt, ship-building, brassware)", "use": "слой «ремёсла» карты игры: иконка товара у города"}]
+  game: {model: "слой карты: иконки товаров у городов (рулон ткани, кокон, тростник, мешок соли, латунный сосуд, корабль)",
+         where: ["map/crafts"], notes: "см. mc-muslin, mc-silk-kinds, mc-sugarcane-gur, mc-ghee-oil-salt, mc-navadvipa-crafts"}
+
+- id: mc-sarkars-mahals
+  title: {ru: "Саркары и махалы: как делилась страна", en: "Sarkars and mahals: how the land was divided"}
+  rubric: town
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Хабиб (лист 11A, 12A; Notes с. 42–50): «Айн-и Акбари» делит Бенгалию на саркары (Джаннатабад-Гаур, Танда, Сатгаон,
+      Сулейманабад, Мадаран, Шарифабад, Барбакабад, Махмудабад, Халифатабад, Фатехабад, Бакла, Сонаргаон, Силхет,
+      Читтагонг, Гхорагхат, Пурнея, Таджпур, Панджра, Базуха), а их — на махалы (*парганы*), в Гауре — 66 махалов в шести
+      округах-*джуварах*; Орисса — саркары Джалесар, Бхадрак, Катак. Сведения о Читтагонге могольская канцелярия просто
+      переписывала из записей султанов (Notes с. 45) — значит, по крайней мере часть этой сетки, по-видимому, досталась
+      от султанов Гауды. Для
+      1486–1534 гг. — реконструкция по данным 1595 г.
+    en: >-
+      Habib (sheets 11A, 12A; Notes pp. 42–50): the Ain-i Akbari divides Bengal into sarkars (Jannatabad-Gaur, Tanda,
+      Satgaon, Sulaimanabad, Madaran, Sharifabad, Barbakabad, Mahmudabad, Khalifatabad, Fatehabad, Bakla, Sonargaon,
+      Sylhet, Chittagong, Ghoraghat, Purnea, Tajpur, Panjra, Bazuha), and these into mahals (*parganas*), Gaur having 66
+      mahals in six *juwar* divisions; Orissa — sarkars Jalesar, Bhadrak, Cuttack. The Mughal chancery simply copied the
+      Chittagong figures from the Sultans' records (Notes p. 45) — so at least part of this grid was apparently inherited
+      from the Sultans of Gauda. For 1486–1534 a reconstruction from the 1595 data.
+  text:
+    ru: >-
+      Для сборщиков податей Бенгалия была сеткой округов: крупные назывались саркарами, мелкие — махалами или парганами;
+      за каждым числился свой оклад, который в казне считали в медных монетах-дамах. Саркар Сатгаон тянулся вдоль Ганги к морю, на западе лежали
+      пограничные Мадаран и Шарифабад, за ними — уже Орисса с округами Джалесар, Бхадрак и Катак. Когда в деревню
+      приходил чиновник-сборщик, он записывал её по имени параганы — эти имена порой живут на карте и сегодня.
+    en: >-
+      To the tax-collectors Bengal was a grid of districts: the large ones were called sarkars, the small ones mahals or
+      parganas, and each had its assessment, reckoned in the treasury in copper dams. Sarkar Satgaon stretched along the Ganga
+      to the sea; to the west lay the border districts of Madaran and Sharifabad, and beyond them Orissa with
+      its districts of Jalesar, Bhadrak and Cuttack. When a revenue officer came to a village he entered it under the name
+      of its pargana — and some of those names are still on the map today.
+  hagiography: []
+  sources: ["Habib, An Atlas of the Mughal Empire (1982), листы 11A, 12A; Notes, с. 42–50"]
+  images: []
+  visual_refs: [{"source": "Habib, Atlas of the Mughal Empire (1982)", "where": "sheet 11A (PDF 37); sheet 12A (PDF 39)", "shows": "границы саркаров (пунктир) и центры саркаров Бенгалии и Ориссы на 1595 г.", "use": "политический слой карты игры (подписи округов)"}]
+  game: {model: "слой карты: пунктирные границы округов с подписями", where: ["map/politics"],
+         notes: "см. mc-sultan-gauda, mc-kazi, mc-gauda-orissa-war"}
+  todo: "Проверить, какие саркары существовали уже при Хусейн-шахе (монеты, надписи; Sarkar ed., History of Bengal II)."
+
+- id: mc-hl-jalangi-highway
+  kind: highlight
+  title: {ru: "Главная водная дорога шла к Навадвипе", en: "The main waterway ran to Navadvipa"}
+  rubric: nature
+  era_evidence: later-reconstruction
+  evidence_note:
+    ru: >-
+      Хабиб (лист 11B, Notes с. 47–48): южный рукав Ганги «Айн-и Акбари» — это Каурия-Ганга (Джаланги), судоходная круглый
+      год; по ней, а не по Бхагиратхи, барки в 4000–6000 манов ходили из Патны в Хугли; Бхагиратхи у истока в мае почти
+      сухая, зимой проходима вброд; Джаланги и Бхагиратхи сливаются у Надии; прилив поднимался до Надии. Данные 1595 г. и
+      XVII в.; для 1486–1534 гг. — реконструкция.
+    en: >-
+      Habib (sheet 11B, Notes pp. 47–48): the southern arm of the Ganges in the Ain-i Akbari is the Kauriya Ganga
+      (Jalangi), navigable all year; barges of 4,000–6,000 maunds went from Patna to Hugli by it, not by the
+      Bhagirathi; the Bhagirathi at its head was almost dry in May and fordable in winter; the Jalangi and the
+      Bhagirathi meet at Nadia; the tide rose as far as Nadia. Data of 1595 and the 17th c.; for 1486–1534 a
+      reconstruction.
+  text:
+    ru: >-
+      Знаете ли вы, что тяжёлые купеческие барки из Патны в Бенгалию ходили не по святой Бхагиратхи, а по её «сестре»
+      Джаланги? Летом Бхагиратхи у истока мелела почти до дна, а Джаланги оставалась глубокой круглый год — и обе реки
+      сходились прямо у Навадвипы. Город Махапрабху стоял на перекрёстке водных дорог: сюда приплывали учёные, купцы и
+      паломники со всей Бенгалии, а морской прилив поднимал воду у его гхатов.
+    en: >-
+      Did you know that the heavy merchant barges from Patna to Bengal did not sail down the holy Bhagirathi but down
+      its 'sister', the Jalangi? In summer the Bhagirathi at its head dropped almost to its bed, while the Jalangi stayed
+      deep all year — and the two rivers met right at Navadvipa. Mahaprabhu's town stood at a crossroads of waterways:
+      scholars, merchants and pilgrims sailed in from all over Bengal, and the sea tide lifted the water at its ghats.
+  hagiography: []
+  sources: ["Habib, An Atlas of the Mughal Empire (1982), лист 11B; Notes, с. 47–48"]
+  see: [mc-bengal-rivers, mc-river-trade, mc-navadvipa-city, mc-boat-types]
+  images: []
+  game: {model: "—", where: ["map/rivers"], notes: "сводная карточка «знаете ли вы»"}
