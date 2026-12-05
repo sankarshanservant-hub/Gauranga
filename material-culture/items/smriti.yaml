@@ -893,3 +893,186 @@
   sources: ["Dāyatattva, tr. Golapchandra Sarkar Sastri, 2nd ed., Calcutta 1904 — ОД"]
   images: []
   game: {model: "свёрнутая грамота о разделе на пальмовых листьях в ларце хозяина", where: ["mishra-house/interior"]}
+
+# --- Второй проход (2026-12-05): Шраддха-, Врата-, Вьявахара-, Дивья-, Пурушоттама-таттва ---
+
+- id: mc-st-shraddha-eve
+  title: {ru: "Накануне шраддхи: воздержание, полоскание рта и вторая ткань", en: "Before a shraddha: continence, rinsing and a second cloth"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ I, Шраддха-таттва, ок. с. 190–196 (Пуластья — определение шраддхи; Дакша — «восемь видов» близости; «Вишну-
+      пурана» и Девала — без палочки для зубов, 12 полосканий; Девала — «приглашённый, с утра омывшись, во второй
+      ткани», кушей ткань не заменить). Шраддха по отцу у Махапрабху — Мурари 1.8.23; ЧБ Ади 8.109–112, 17.11.
+    en: >-
+      Smṛititattva I, Shraddha-tattva, c. pp. 190–196 (Pulastya's definition; Daksha's "eight kinds" of intimacy; Vishnu
+      Purana and Devala — no tooth-stick, 12 rinses; Devala — bathed in the morning, wearing a second cloth, which kusha
+      cannot replace). Mahaprabhu's shraddha for His father — Murari 1.8.23; CB Adi 8.109–112, 17.11.
+  text:
+    ru: >-
+      «Шраддха» значит «то, что отдают с верой»: варёную еду с молоком, простоквашей и гхи подносят трём предкам по
+      отцу и трём по матери. Накануне и хозяин, и приглашённый брахман хранят воздержание. В сам день не чистят зубы
+      веточкой, как обычно, — вместо этого двенадцать раз полощут рот. Утром — омовение, и обязательно вторая, верхняя
+      ткань: «в одной ткани человек всё равно что наг», и пучок травы куша её не заменит. Так готовился и Нимай, когда
+      после смерти Джаганнатхи Мишры «на накопленное имущество» совершил шраддху и одарил брахманов.
+    en: >-
+      "Shraddha" means "what is given with faith": cooked food with milk, curd and ghee is offered to three ancestors
+      on the father's side and three on the mother's. The night before, both the host and the invited brahmin keep
+      continent. On the day itself one does not clean the teeth with a twig as usual — instead one rinses the mouth
+      twelve times. In the morning — a bath, and without fail a second, upper cloth: "in a single cloth a man is as
+      good as naked", and a bunch of kusha grass will not do instead. So Nimai too prepared when, after Jagannatha
+      Mishra's death, He performed the shraddha "with the wealth laid by" and gave gifts to the brahmins.
+  hagiography: ["Мурари 1.8.23", "ЧБ Ади 8.109–112", "ЧБ Ади 17.11"]
+  sources: ["Smṛititattva, ed. Jivananda Vidyasagara, Calcutta 1895, vol. I, Śrāddha-tattva, c. pp. 190–196 — ОД"]
+  images: []
+  game: {model: "белое дхоти и чадар на плече (вторая ткань), медный кувшинчик для полоскания рта у колодца",
+         where: ["mishra-house/courtyard"], notes: "день шраддхи: нельзя «почистить зубы» веточкой — только полоскание"}
+
+- id: mc-st-shraddha-vessels
+  title: {ru: "Серебро для предков: посуда шраддхи", en: "Silver for the ancestors: the vessels of a shraddha"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ I, Шраддха-таттва, ок. с. 211–218: Харита — золото, серебро, медь (*аудумбара* = медный), рог носорога
+      (*кхадга*, «из кости головы носорога»); «Брахма-пурана» — годятся и битые сосуды из золота, серебра, меди,
+      камня, хрусталя, раковины; Калпатару — листья и банановая кора; «серебро — для предков, в обрядах богам
+      неблагоприятно».
+    en: >-
+      Smṛititattva I, Shraddha-tattva, c. pp. 211–218: Harita — gold, silver, copper, rhinoceros horn; Brahma Purana —
+      even broken vessels of gold, silver, copper, stone, crystal, conch; Kalpataru — leaves and banana bark; "silver is
+      for the ancestors, inauspicious in rites for the gods".
+  text:
+    ru: >-
+      Для поминок доставали лучшую посуду. Поднесённое предкам в золотом, серебряном или медном сосуде, а то и в чаше
+      из рога носорога, «становится неистощимым». Годились даже черепки драгоценной посуды, а у бедных — сосуды из
+      листьев и банановой коры. Особое место у серебра: «серебро — для отцов», показать или подарить его в шраддху —
+      похвально, но в поклонении богам серебро считали неблагоприятным. Поэтому в одном доме серебряная чаша служила
+      предкам, а у алтаря стояли медь и бронза.
+    en: >-
+      For the rite of the ancestors the best vessels came out. What is offered to the forefathers in a gold, silver or
+      copper vessel — or even a cup of rhinoceros horn — "becomes inexhaustible". Even broken pieces of precious ware
+      would do, and among the poor, cups of leaves and banana bark. Silver had a special place: "silver is for the
+      fathers"; to show or give silver at a shraddha was praiseworthy, but in worship of the gods silver was thought
+      inauspicious. So in one house a silver cup served the ancestors while copper and bronze stood at the altar.
+  hagiography: []
+  sources: ["Smṛititattva, Calcutta 1895, vol. I, Śrāddha-tattva, c. pp. 211–218 — ОД"]
+  images: []
+  game: {model: "серебряная чаша-патра (~12 см) и чашечка из тёмного рога; рядом — чашки из листьев", where: ["mishra-house/courtyard"]}
+
+- id: mc-st-shraddha-menu
+  title: {ru: "Что подавали на поминках — и чего нельзя", en: "What was served at a shraddha — and what was not"}
+  rubric: kitchen
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ I, Шраддха-таттва, ок. с. 224–229: «Вайю-пурана» (чёрный маш, кунжут, ячмень, рис *шали*; бильва, амалаки,
+      виноград, джекфрут, гранат, *бхавья* — «каманга» в глоссе Рагхунанданы, каранда, финики; притхука с сахаром и
+      молоком, шакту, ладжа, пупа, кушманда); Харита (пайас — для удачи и здоровья); «Адитья-пурана» (асафетида —
+      *раматха* = *хингу*, камфара, чёрный перец, гур, каменная соль, огурец); Шанкха (без искусственной соли и
+      побегов бамбука); «Вараха-пурана» (без нового зерна до аграяны, коровьего гороха, масуры); «Вишну-пурана»
+      (без горлянки, чеснока, лука; без молока буйволицы, овцы, верблюдицы); зелень с бенгальскими именами — *худхуйа̄*,
+      *сушуни* (глоссы Рагхунанданы). ≈ХБВ в запретах (лук, чеснок, масура).
+    en: >-
+      Smṛititattva I, Shraddha-tattva, c. pp. 224–229: Vayu Purana, Harita, Aditya Purana, Shankha, Varaha and Vishnu
+      Puranas; Raghunandana glosses bhavya as kamaranga (carambola), ramatha as hingu (asafoetida), and gives Bengali
+      names of greens (hudhuya, sushuni). Prohibitions overlap with HBV (onion, garlic, masur).
+  text:
+    ru: >-
+      Лучшим для предков считали чёрный маш, кунжут, ячмень и зимний рис шали, а из плодов — бильву, амалаки, виноград,
+      джекфрут, гранат, финики и карамболу. Пайас «даёт удачу и здоровье», а плющеный рис с сахаром и молоком, толокно,
+      воздушный рис, лепёшки и тыква, всё на гхи, радуют отцов. Асафетида, камфара, чёрный перец, гур, каменная соль и
+      огурец в шраддхе хороши, а соль, выпаренную из щёлока, и побеги бамбука не подают. Под запретом — чечевица масура,
+      коровий горох, горлянка, лук, чеснок, молоко буйволицы и зерно нового урожая, пока его не поднесли богам.
+      Рагхунандана даже называет травы по-бенгальски — *сушуни*, *худхуйа̄*: так говорили на рынке Надии.
+    en: >-
+      The best for the ancestors were black urad, sesame, barley and winter shali rice, and among fruits bilva, amalaki,
+      grapes, jackfruit, pomegranate, dates and carambola. Payasa "brings luck and health", and flattened rice with sugar
+      and milk, barley flour, puffed rice, cakes and pumpkin, all in ghee, please the fathers. Asafoetida, camphor, black
+      pepper, jaggery, rock salt and cucumber are good at a shraddha, but salt boiled out of lye and bamboo shoots are
+      not served. Forbidden are masur lentils, cowpeas, bottle gourd, onion, garlic, buffalo milk, and new-harvest grain
+      until it has been offered to the gods. Raghunandana even names greens in Bengali — sushuni, hudhuya — as they were
+      called at the Nadia market.
+  hagiography: ["ЧЧ Антья 3.220"]
+  sources: ["Smṛititattva, Calcutta 1895, vol. I, Śrāddha-tattva, c. pp. 224–229 — ОД"]
+  images: []
+  game: {model: "банановый лист: горка риса, чёрный кунжут, пайас в глиняной чашке, бильва и гранат, лепёшки; рядом —
+           запрещённое (лук, горлянка) в корзине «не для шраддхи»", where: ["mishra-house/kitchen"],
+         notes: "мини-игра: собрать поминальное угощение по Рагхунандане (вайшнавский вариант — всё сначала поднести Вишну)"}
+
+- id: mc-st-shraddha-meat
+  title: {ru: "«Так делают в Гауде»: мясо в смартской шраддхе", en: "\"So it is done in Gauda\": meat in the smarta shraddha"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ I, Шраддха-таттва, ок. с. 225–226: Ману 3.267 сл. и Яджнавалкья 1.257–259 (сроки насыщения предков: рыба,
+      олень, баран, птица, козёл, вепрь, заяц; пайас — год); Бхатта толкует запретное «мясо» как сырое; Рагхунандана
+      возражает (Ману: «мясо без приправ — тоже *хавис*») — «так поступают в Гауде и на юге». ≠ХБВ: вайшнавская
+      шраддха — остатками пищи Вишну, без мяса («Чаритавали», с. 620, о ХБВ 9 и «Сат-крия-сара-дипике»; ср.
+      `mc-shraddha-patra`). Харидас о себе: «происхожу из семьи мясоедов» — ЧЧ Антья 11.30.
+    en: >-
+      Smṛititattva I, Shraddha-tattva, c. pp. 225–226: Manu 3.267 ff. and Yajnavalkya 1.257–259 (how long each offering
+      satisfies the ancestors); Raghunandana rejects the view that meat must not be given raw — "so it is done in Gauda
+      and the south". ≠HBV: the Vaishnava shraddha uses Vishnu's remnants, no meat.
+  text:
+    ru: >-
+      По книгам смартов предков можно было угощать и мясом: рыба, говорят Ману и Яджнавалкья, насыщает отцов на два
+      месяца, оленина — на три, и так далее, а пайас — на целый год. Учёные спорили лишь о мелочах — можно ли давать
+      мясо сырым; Рагхунандана отвечает: можно, «так поступают в Гауде и на юге». Вайшнавы шли другим путём: их
+      поминки — это прасад, остатки пищи, поднесённой Вишну, без мяса и рыбы, и лучшую долю они отдавали не по
+      рождению, а по преданности. Поэтому, когда Адвайта Ачарья подал шраддха-патру Харидасу, родившемуся в мусульманской
+      семье, это было вызовом всему укладу соседей.
+    en: >-
+      By the smartas' books the ancestors could be fed meat as well: fish, say Manu and Yajnavalkya, satisfies the
+      fathers for two months, venison for three, and so on, while payasa satisfies them for a whole year. Scholars argued
+      only over details — whether meat may be offered raw; Raghunandana answers that it may, "so it is done in Gauda and
+      in the south". The Vaishnavas went another way: their rite of the ancestors is prasada, the remnants of food
+      offered to Vishnu, with no meat or fish, and the best share went not by birth but by devotion. So when Advaita
+      Acharya served the shraddha-patra to Haridasa, born in a Muslim family, it was a challenge to the whole order of
+      his neighbours.
+  hagiography: ["ЧЧ Антья 3.215–220", "ЧЧ Антья 11.30", "ЧЧ Ади 10.44"]
+  sources: ["Smṛititattva, Calcutta 1895, vol. I, Śrāddha-tattva, c. pp. 225–226 — ОД",
+            "«Чаритавали», с. 620 (о ХБВ 9 и «Сат-крия-сара-дипике») — по mc-shraddha-patra"]
+  images: []
+  game: {model: "два двора рядом: у смарты — поминальные блюда с рыбой; у вайшнава — прасад на банановых листьях",
+         where: ["navadvipa/lane"], see: "mc-shraddha-patra"}
+
+- id: mc-st-shraddha-serving
+  title: {ru: "Как кормили брахманов на шраддхе", en: "How the brahmins were fed at a shraddha"}
+  rubric: rites
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ I, Шраддха-таттва: подача — ок. с. 228–230 (Ману 3.224, 3.237; «Матсья-пурана» — обеими руками; майтхилы —
+      одной правой, Рагхунандана против; не железной ложкой; мясное и питьё — справа); *канду-пакка*, пайас,
+      простокваша, шакту из дома шудры — «Курма-пурана», ок. с. 227; время — ок. с. 265–268 (*апарахна*, *кутапа* —
+      8-я мухурта; мухурта = 48 мин, `units.yaml`); после шраддхи — ок. с. 249 («Раджа-мартанда», Вардхамана); год
+      поминок — ок. с. 276–290.
+    en: >-
+      Smṛititattva I, Shraddha-tattva: serving — c. pp. 228–230 (Manu 3.224, 3.237; Matsya Purana — with both hands;
+      the Maithilas — right hand only, rejected); pan-roasted food etc. from a shudra house — Kurma Purana, c. p. 227;
+      time — c. pp. 265–268 (afternoon, the kutapa — 8th muhurta); after the rite — c. p. 249; the year of rites —
+      c. pp. 276–290.
+  text:
+    ru: >-
+      Поминальную трапезу начинали после полудня, с восьмой мухурты — «кутапы». Горшок с едой сначала ставили на землю
+      у листа и лишь потом подавали обеими руками: поданное одной рукой — «всё равно что подано шудрой» (в Митхиле
+      подавали правой, и Рагхунандана с этим спорит). Железной ложкой не подают. Еда должна быть горячей: «предки едят,
+      пока она тёплая и пока брахманы едят молча, не хваля кушаний». После шраддхи в тот день не ели второй раз, не
+      пускались в путь, не играли в кости, не учились и не носили тяжестей. Первый год после смерти поминки шли каждый
+      месяц, а через год умершего «соединяли» с предками — *сапиндикарана*.
+    en: >-
+      The memorial meal began after noon, at the eighth muhurta, the "kutapa". The pot was first set on the ground by
+      the leaf and only then served with both hands: food served with one hand "is as if served by a shudra" (in
+      Mithila they served with the right hand, and Raghunandana disputes it). No iron ladle was used. The food had to be
+      hot: "the ancestors eat while it is warm and while the brahmins eat in silence, not praising the dishes". After a
+      shraddha one did not eat a second time that day, set out on a journey, play dice, study or carry loads. In the
+      first year after a death the rite was repeated every month, and after a year the dead was "joined" to the
+      ancestors — the sapindikarana.
+  hagiography: ["ЧЧ Антья 3.220"]
+  sources: ["Smṛititattva, Calcutta 1895, vol. I, Śrāddha-tattva, c. pp. 227–230, 249, 265–268, 276–290 — ОД"]
+  images: []
+  game: {model: "брахманы на земле в ряд, перед каждым банановый лист; хозяин подаёт обеими руками из горшка,
+           поставленного на землю", where: ["mishra-house/courtyard"], notes: "тишина за едой: «не хвалить блюда»"}
