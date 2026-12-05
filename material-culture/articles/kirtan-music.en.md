@@ -62,6 +62,18 @@ stop Him[^16]. And in the Gambhira, Svarupa Damodara and Ramananda Raya sang to 
 Chandidasa, Vidyapati and the *Gita-govinda*; Svarupa "in singing and playing instruments was like the heavenly
 gandharvas"[^17].
 
+## Kirtan on the night of His appearance
+
+The biography opens with kirtan. On the evening of 18 February 1486, the full moon of Phalguna, there was a lunar
+eclipse, and by custom all Nadia went down to the Ganga to bathe and sing the names of Hari; at that very moment the
+Lord appeared[^28]. Hindus sang Krishna's name, Muslims mimicked it in jest — yet they too repeated it; women,
+chanting the name, trilled the *ulu*, the warbling cry of an auspicious event. Advaita, in his own house, jumped up and
+began to dance, loudly singing sankirtana with Haridasa — and so, wherever the eclipse found them, all the devotees
+sang and danced[^29]. In the following days musicians came to Mishra's house with drums, flutes and horns and played
+without pause; Jagannatha Mishra gave away to the singers, dancers and all who came everything there was in the
+house[^30]. For the game this is the first musical scene: the eclipse, the moonlit night, thousands of people by the
+river and the hum of the names over the water.
+
 ## The festival band
 
 Kirtan was not the only music of the age. Vrindavana dasa loves to list the music of a festival. At Nimai's
@@ -145,3 +157,6 @@ mc-dawn-musicians, mc-conch-and-bells, mc-ulu-dhvani, mc-panchali-singer, mc-bha
 [^25]: CC Antya 13.126–128; card `mc-bhagavata-reading`.
 [^26]: CC Antya 11.58, 11.68; CB Madhya 28.151; card `mc-hari-bol`.
 [^27]: CC Antya 20.21 (*Shikshashtaka*, 3).
+[^28]: CC Adi 13.89–94; CB Adi 2.199–205; eclipse checked: `material-culture/history/eclipses.md` (18.02.1486).
+[^29]: CC Adi 13.95–103; card `mc-ulu-dhvani`.
+[^30]: CB Adi 3.33; CC Adi 13.106–109; card `mc-birth-music`.
