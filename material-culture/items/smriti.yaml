@@ -1186,3 +1186,245 @@
   images: []
   game: {model: "навес у дома старосты: судья-брахман на возвышении, трое заседателей на циновках, стороны стоят",
          where: ["navadvipa/lane"]}
+
+- id: mc-st-plaint-board
+  title: {ru: "Иск мелом на доске, грамота на листе, двадцать лет владения", en: "A plaint chalked on a board, a deed on a leaf, twenty years' possession"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ II, Вьявахара-таттва: иск — ок. с. 204 (Вьяса, Катьяяна: *пан̣д̣у-лекха* «на дощечке (*пхалака* — деревянной
+      или иной) или на земле», затем на лист — *патра*); срок ответа 3 или 7 дней, поручитель, стража «до конца дня» —
+      ок. с. 202–203; документы — ок. с. 219–222 (своей рукой / через писца; свидетели — заимодавец, должник, писец;
+      недействительны составленные пьяным, больным, женщиной, рабом, ребёнком, ночью, силой; гильдии *пуга* и *шрени*
+      — «торговцы бетелем, ткачи, кожевники»); владение — ок. с. 222–224 (Яджнавалкья: земля 20 лет, движимое 10;
+      счёт по гражданскому календарю; исключения — залог, межа, вклад, имущество детей до 16, царя, женщин,
+      шротриев). Чем писали «бледным письмом» (мел, глина?) — не сказано.
+    en: >-
+      Smṛititattva II, Vyavahara-tattva: the plaint "in pale writing on a board (wooden or other) or on the ground", then
+      on a leaf — c. p. 204; documents and guilds (betel-sellers, weavers, leatherworkers) — c. pp. 219–222; possession
+      (land 20 years, movables 10; exceptions — pledges, boundaries, deposits, minors' and women's property) — c.
+      pp. 222–224.
+  text:
+    ru: >-
+      Жалобу сначала писали «бледным письмом» на деревянной дощечке или прямо на земле — так было легко стереть лишнее и
+      дописать недостающее, — и лишь выверенный текст переносили на лист. Ответчику давали три дня или неделю, а если
+      поручителя не было, обоих держали под стражей и сторожу к вечеру платили жалованье. Грамоту писали своей рукой
+      или через писца при свидетелях; написанная пьяным, ребёнком, ночью или под угрозой не имела силы. Свои обычаи
+      были у цехов — торговцев бетелем, ткачей, кожевников. А кто двадцать лет молча смотрел, как другой пашет его
+      землю, терял её — кроме земли в залоге, межи и имущества детей, женщин и знатоков Вед.
+    en: >-
+      A complaint was first written "in pale writing" on a wooden board or straight on the ground — so that what was
+      wrong could be wiped out and what was missing added — and only the checked text was copied onto a leaf. The
+      defendant got three days or a week, and if there was no surety both were kept under guard, the guard being paid
+      his wage at evening. A deed was written in one's own hand or by a scribe before witnesses; one written by a drunk,
+      a child, at night or under threat had no force. Guilds — betel-sellers, weavers, leatherworkers — had their own
+      customs. And whoever watched in silence for twenty years while another tilled his land lost it — except land in
+      pledge, a boundary, and the property of children, women and Vedic scholars.
+  hagiography: []
+  sources: ["Smṛititattva, Calcutta 1895, vol. II, Vyavahāra-tattva, c. pp. 202–204, 219–224 — ОД"]
+  images: []
+  game: {model: "деревянная дощечка-пхалака (~30×20 см) с белыми строками, пальмовый лист с переписанным иском, писец с
+           тростниковым калямом", where: ["navadvipa/lane"], notes: "квест: исправить иск на доске, затем «переписать» на лист"}
+
+- id: mc-st-witnesses
+  title: {ru: "Свидетели и клятвы: «кто знает и молчит — грешит»", en: "Witnesses and oaths: \"who knows and keeps silent sins\""}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ II, Вьявахара-таттва, ок. с. 211–216: Яджнавалкья — не меньше трёх, своей касты, «одного достаточно, если
+      признан обеими сторонами»; Нарада, Ману — кто не свидетель; шротрии, аскеты, старцы, санньяси не вызываются;
+      при насилии — все; допрос утром, перед богами и брахманами, лицом на север или восток; клятвы по варнам (Ману
+      8.113: вайшья — коровами, зерном, золотом); Яджнавалкья 2.76 — «кто знает и не свидетельствует — равен
+      лжесвидетелю»; Катьяяна — лжесвидетели в аду Авичи. Перекличка с ЧЧ Мадхья 5.77–78 (обе стороны принимают
+      Гопала как свидетеля) и 5.90 («кто знает истину и молчит, тот вовлекается во грех»).
+    en: >-
+      Smṛititattva II, Vyavahara-tattva, c. pp. 211–216: at least three witnesses of the parties' caste, one suffices if
+      accepted by both; oaths by varna; "who knows and does not testify equals a false witness". Echoed in CC Madhya
+      5.77–78 and 5.90 (Sakshi-Gopala).
+  text:
+    ru: >-
+      Свидетелей нужно было не меньше трёх, и «своих»: для женщин — женщины, для брахманов — брахманы, для
+      неприкасаемых — неприкасаемые. Но одного довольно, если его признают обе стороны. Не годились в свидетели
+      ребёнок, родич, враг, вор, игрок в кости; знатоков Вед, аскетов и санньяси не вызывали вовсе. Допрашивали утром,
+      «перед богами и брахманами»: брахмана просили просто «говорить», вайшья клялся коровами, зерном и золотом, шудра —
+      всеми грехами. «Кто знает и молчит — равен лжесвидетелю». Потому юный брахман из истории Сакши-Гопала и сказал
+      Господу: «Кто знает истину и молчит, тот вовлекается во грех» — а старший брахман при всех согласился принять
+      Гопала единственным свидетелем.
+    en: >-
+      At least three witnesses were needed, and "of their own kind": women for women, brahmins for brahmins, outcastes
+      for outcastes. But one was enough if both sides accepted him. A child, a kinsman, an enemy, a thief or a dice
+      player would not do; Vedic scholars, ascetics and sannyasis were not summoned at all. Witnesses were questioned in
+      the morning, "before the gods and the brahmins": a brahmin was simply asked to "speak", a vaishya swore by cows,
+      grain and gold, a shudra by all sins. "Who knows and keeps silent is equal to a false witness." That is why the
+      young brahmin in the story of Sakshi-Gopala said to the Lord, "Whoever knows the truth and keeps silent is drawn
+      into sin" — and the elder brahmin agreed before everyone to accept Gopala as the one witness.
+  hagiography: ["ЧЧ Мадхья 5.42–43", "ЧЧ Мадхья 5.77–80", "ЧЧ Мадхья 5.90", "ЧЧ Мадхья 5.112"]
+  sources: ["Smṛititattva, Calcutta 1895, vol. II, Vyavahāra-tattva, c. pp. 211–216 — ОД"]
+  images: []
+  game: {model: "свидетель стоит лицом на восток перед собранием; горсть зерна и золотая монетка для клятвы вайшьи",
+         where: ["navadvipa/lane", "puri/road"], notes: "см. mc-sakshi-gopala"}
+
+- id: mc-st-interest
+  title: {ru: "Проценты по смрити: 1/80 в месяц", en: "Interest by the smriti: one-eightieth a month"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ I, Ахника-таттва, ок. с. 349–350: Ману 8.140–142 — 1/80 в месяц со ста или «двойка» (2 %); глосса
+      Рагхунанданы — со 100 каршапан 20 пан, «двойка» — 2 пураны (`units.yaml`: кахан = 16 пан → 1¼ % в месяц);
+      Брихаспати — ростовщичество, торговлю и пахоту брахман ведёт чужими руками; купец и ростовщик дарят брахманам
+      ткань, коров, золото; пахарь — царю 1/6, богам 1/20, брахманам 1/30; Харита — плуг в 8, 6, 4, 2 быка. Реальные
+      ставки XVI в. были выше: у Мукундарама (ок. 1590) ростовщик берёт 1 паи в день с рупии — см. `mc-moneylender`.
+    en: >-
+      Smṛititattva I, Ahnika-tattva, c. pp. 349–350: Manu — 1/80 a month or 2 %; Raghunandana: on 100 karshapanas 20 panas
+      a month (1¼ %); a brahmin lends, trades and farms only through others; shares to king, gods and brahmins; Harita on
+      ploughs with 8/6/4/2 oxen. Actual rates in Mukundaram (c. 1590) were higher — see mc-moneylender.
+  text:
+    ru: >-
+      Закон позволял заимодавцу брать в месяц восьмидесятую часть долга — со ста монет-каханов двадцать пан, то есть
+      полтора с небольшим процента в месяц, — или, «по обычаю добрых людей», два процента. Брахману ростовщичество,
+      торговля и пахота разрешались только чужими руками; а уж если нужда заставила самому, он кормил брахманов и
+      богов, чтобы снять с себя грех. Купец и ростовщик отдавали брахманам ткани, коров и золото, пахарь — шестую долю
+      урожая царю, двадцатую богам и тридцатую брахманам. Добрый пахарь запрягал в плуг восемь быков, жадный — четыре,
+      а запрячь двоих значило мучить скот «как убийца брахмана».
+    en: >-
+      The law let a lender take one-eightieth of a debt each month — twenty pan on a hundred kahan, a little over one
+      and a quarter per cent a month — or, "by the custom of good men", two per cent. Moneylending, trade and ploughing
+      were allowed a brahmin only through other hands; and if need drove him to do it himself, he fed brahmins and the
+      gods to lift the sin. The merchant and the lender gave the brahmins cloth, cows and gold; the ploughman gave a sixth
+      of the harvest to the king, a twentieth to the gods and a thirtieth to the brahmins. A good ploughman yoked eight
+      oxen to the plough, a greedy one four, and to yoke two was to torment the cattle "like a brahmin-killer".
+  hagiography: ["ЧЧ Мадхья 19.8–9"]
+  sources: ["Smṛititattva, Calcutta 1895, vol. I, Āhnika-tattva, c. pp. 349–350 — ОД"]
+  images: []
+  game: {model: "счётная доска менялы, кучки каури по 80 (пана) и 16 пан (кахан)", where: ["navadvipa/market"],
+         notes: "калькулятор процентов: 1/80 в месяц; см. units.yaml (kahan, pana)"}
+
+- id: mc-st-ordeals
+  title: {ru: "Божий суд: девять ордалий", en: "The judgment of the gods: nine ordeals"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ II, Дивья-таттва, ок. с. 575–580 (Брихаспати — девять ордалий; Яджнавалкья, «Калика-пурана» — только при
+      великих обвинениях и без людских доказательств; Катьяяна — место: стяг Индры, царские ворота, перекрёсток, зал
+      суда; Питамаха, Нарада — сезоны; «Джьотиша» — не в 8-ю и 14-ю, не во вторник и субботу; Нарада — по варнам;
+      Яджнавалкья 2.98 — весы для женщин, детей, стариков, слепых, хромых, брахманов, больных; Катьяяна — кузнецам не
+      огонь, рыбакам не вода; для неприкасаемых и млеччхов — местные, «змея в горшке»). Применялись ли ордалии в
+      Надии XVI в. на деле — свод не говорит. В житиях ордалий нет.
+    en: >-
+      Smṛititattva II, Divya-tattva, c. pp. 575–580: nine ordeals; only for grave charges without human proof; places,
+      seasons, days; by varna; the balance for women, children, the old and brahmins; local ordeals ("a snake in a pot")
+      for outcastes. Whether they were actually used in 16th-c. Nadia the digest does not say. No ordeals in the
+      hagiographies.
+  text:
+    ru: >-
+      Если не было ни свидетелей, ни грамоты, а обвинение было тяжким — прелюбодеяние, кража, измена, — дело отдавали
+      «божьему суду», дивье. Таких испытаний девять: весы, огонь, вода, яд, питьё *коша*, рис, горячая монетка, лемех
+      и жребий «дхармы». Великих грешников испытывали у стяга Индры, изменников — у царских ворот, остальных — в зале
+      суда. Для каждого — своё: брахману — весы, кшатрию — огонь, вайшье — вода, шудре — яд; женщин, детей, стариков,
+      слепых и больных — только весами. Кузнецу не давали огня, рыбаку — воды, а для неприкасаемых были «местные»
+      испытания вроде змеи в горшке. Вайшнавские жития таких судов не знают: там Свидетелем приходит Сам Господь.
+    en: >-
+      When there were neither witnesses nor a deed and the charge was grave — adultery, theft, treason — the case went to
+      the "judgment of the gods", the divya. There were nine such tests: the balance, fire, water, poison, the kosha
+      drink, rice, the hot coin, the ploughshare and the "dharma" lot. Great sinners were tried by Indra's banner,
+      traitors at the king's gate, others in the court hall. Each had his own: a brahmin — the balance, a kshatriya —
+      fire, a vaishya — water, a shudra — poison; women, children, the old, the blind and the sick — only the balance.
+      A smith was not given fire, a fisherman not water, and for outcastes there were "local" tests such as a snake in a
+      pot. The Vaishnava hagiographies know no such trials: there the Lord Himself comes as the Witness.
+  hagiography: ["ЧЧ Мадхья 5.112"]
+  sources: ["Smṛititattva, Calcutta 1895, vol. II, Divya-tattva, c. pp. 575–580 — ОД"]
+  images: []
+  game: {model: "площадка у царских ворот: шест со стягом Индры, круг из коровьего навоза", where: ["navadvipa/lane"],
+         notes: "только как рассказ NPC-пандита, не как игровое испытание"}
+
+- id: mc-st-ordeal-objects
+  title: {ru: "Весы, железный шар, кольцо в кипящем масле: снаряжение ордалий", en: "Balance, iron ball, a ring in boiling oil: the gear of the ordeals"}
+  rubric: town
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ II, Дивья-таттва: весы — ок. с. 582 (коромысло 4 локтя, по Вишну 5, из *шала*; столбы 6 локтей, врыты на 2,
+      промежуток 2 или 1½ локтя); огонь — ок. с. 595–597 (Яджнавалкья 2.106–107: шар в 50 пал, 7 листьев ашваттхи на
+      ладонях, натёртых рисом, 7 кругов по 16 *ангул*, бросить в 9-м); вода — ок. с. 601–602 (стоять по пупок у
+      столба «высотой до уха»; три стрелы, бегуны «быстрейшие из пятидесяти»); *коша* — ок. с. 605 (три пригоршни
+      воды, омывшей образ «грозного» божества; срок 7 или 14 дней); рис — ок. с. 606 (выплюнуть на лист пипала);
+      горячая монетка — ок. с. 606–607 (сосуд 16 × 4 *ангулы*, медь, железо или глина; 20 пал гхи с маслом =
+      «66 тол 5 маш 4 рати мирской меры»; золотое кольцо в 5 рати); лемех — ок. с. 608 (12 пал = «40 тол», 8 × 4
+      *ангулы*); «дхарма» — ок. с. 609 (белая и чёрная фигуры на листьях в комках глины, в кувшине). Пересчёт в
+      метры и граммы — по `units.yaml` (ангула 1,9 см, локоть ≈ 46 см, тола ≈ 11,7 г; «мирская» тола Рагхунанданы
+      могла отличаться — оценка).
+    en: >-
+      Smṛititattva II, Divya-tattva, c. pp. 582–609: balance beam 4 cubits of shala wood on 6-cubit posts; a 50-pala iron
+      ball carried on seven pipal leaves through seven 16-finger circles; water — under while runners fetch an arrow;
+      kosha — three handfuls of a deity's bathing water; hot coin — a 16 × 4-finger pan, 20 palas of ghee and oil
+      ("66 tolas 5 mashas 4 rattis"), a 5-ratti gold ring; ploughshare of 12 palas ("40 tolas"), 8 × 4 fingers; the
+      dharma lot — white and black figures on leaves in clay balls.
+  text:
+    ru: >-
+      Для весов ставили два столба из дерева шала в рост человека с половиной и коромысло почти в два метра; испытуемого
+      взвешивали дважды — стал легче, значит чист. В огненном испытании на ладони клали семь листьев пипала и
+      раскалённый железный шар весом около двух килограммов; с ним проходили семь кругов шириной в пядь и бросали
+      шар в девятом. В водном — ныряли, стоя по пояс у столба, пока бегун приносил пущенную из лука стрелу. В медную
+      или глиняную чашу в пядь шириной наливали гхи с маслом, бросали в кипящее золотое колечко — его доставали двумя
+      пальцами, и волдырей быть не должно. Самым тихим был жребий: две фигурки — белую «Дхарму» и чёрную «Адхарму» —
+      рисовали на листьях, закатывали в комки глины и прятали в кувшин.
+    en: >-
+      For the balance two posts of shala wood, a man and a half tall, were set up with a beam almost two metres long; the
+      accused was weighed twice — if lighter, innocent. In the fire ordeal seven pipal leaves were laid on the palms and
+      on them a red-hot iron ball of some two kilograms; carrying it one walked seven circles a span wide and threw the
+      ball down in the ninth. In the water ordeal one dived, standing waist-deep by a post, while a runner fetched an
+      arrow shot from a bow. Into a copper or clay bowl a span across ghee and oil were poured and a little gold ring
+      dropped into the boiling liquid — it had to be picked out with two fingers, and no blisters must rise. Quietest of
+      all was the lot: two figures — a white "Dharma" and a black "Adharma" — were drawn on leaves, rolled into balls of
+      clay and hidden in a pot.
+  hagiography: []
+  sources: ["Smṛititattva, Calcutta 1895, vol. II, Divya-tattva, c. pp. 582–609 — ОД"]
+  images: []
+  game: {model: "весы: 2 столба ~2,7 м (над землёй ~1,8 м), промежуток ~0,9 м, коромысло ~1,8 м; железный шар ~1,9 кг
+           (50 пал × ≈39 г); чаша Ø ~30 см, глубина ~7,5 см, ~0,8 кг гхи с маслом, золотое колечко ~0,6 г; лемех
+           ~15 × 7,5 см, ~0,47 кг; два глиняных комка в кувшине", where: ["navadvipa/lane"],
+         notes: "музейные предметы в доме судьи; размеры — пересчёт по units.yaml, «мирская» тола XVI в. — оценка"}
+
+- id: mc-st-puri-guide
+  title: {ru: "Путеводитель смарты в Пури: Вираджа, Гундича, Конарк", en: "A smarta's guide to Puri: Viraja, Gundicha, Konark"}
+  rubric: travel
+  era_evidence: epoch
+  evidence_note:
+    ru: >-
+      СТ II, Пурушоттама-таттва, ок. с. 563–573 (цитаты из «Брахма-», «Сканда-», «Вамана-», «Агни-», «Матсья-пураны»):
+      пост и пинда в Вирадже (Джаджпур); ведийская строка о дереве в море «без человека» с толкованием Саяны —
+      «деревянное тело Пурушоттамы»; Акшая-тритийя (сандал), Снана-пурнима, Ратха-ятра 2-й светлой ашадхи при Пушье,
+      путь на юг к мандапе Гундичи и «семь дней в мандапе», Дола в пхалгуну, Вишува-санкранти (Господь на помосте);
+      смерть в Пури, у Калпа-вриксы и моря — освобождение; Экамра (Бхубанешвар), Биндусарас, Конарк. Совпадает с ЧЧ:
+      Яджапур (Вираджа) — ЧЧ Мадхья 5.3–4, ЧБ Антья 2.280–285; Бхуванешвар — ЧЧ Мадхья 16.99; Снана-ятра — Мадхья 1.121; Гундича и путь колесниц — Мадхья 12–14.
+    en: >-
+      Smṛititattva II, Purushottama-tattva, c. pp. 563–573 (Purana quotations): Viraja (Jajpur); the wooden form of
+      Purushottama; Akshaya-tritiya, Snana-purnima, the Car festival with Pushya, Gundicha and the seven days; dying in
+      Puri; Ekamra (Bhubaneswar), Bindusaras, Konark. Matches the CC calendar of Puri.
+  text:
+    ru: >-
+      Рагхунандана, «поклонившись Говинде», написал для бенгальцев целый путеводитель в Пури. По пути — ночь поста,
+      омовение в святой Вирадже и пинда предкам; в самом Пури — океан, где омовение равно великому жертвоприношению,
+      и Господь, чьё тело — дерево, приплывшее «без человека» по морю. Он перечисляет праздники: сандаловое умащение на
+      Акшая-тритийю, омовение в полнолуние джьяйштхи, Ратха-ятру во второй светлый день ашадхи, когда Кришна с Баларамой
+      и Субхадрой едет на юг, к мандапе Гундичи, и проводит там семь дней, качели Долы весной. Кто умрёт в Пури — где
+      угодно, хоть на улице, — получает освобождение. На обратном пути — Бхубанешвар с прудом Биндусарас и солнечный
+      храм в Конарке. По такому маршруту паломники из Надии шли тогда же, когда в Пури жил Махапрабху.
+    en: >-
+      Raghunandana, "bowing to Govinda", wrote the Bengalis a whole guide to Puri. On the way — a night of fasting, a bath
+      in holy Viraja and a pinda for the ancestors; in Puri itself — the ocean, where a bath equals a great sacrifice, and
+      the Lord whose body is the wood that floated "without a man" over the sea. He lists the festivals: the sandal
+      anointing on Akshaya-tritiya, the bathing at the full moon of Jyaishtha, the Car festival on the second bright day
+      of Ashadha, when Krishna with Balarama and Subhadra rides south to the Gundicha mandapa and stays there seven days,
+      the swings of Dola in spring. Whoever dies in Puri — anywhere, even in the street — is liberated. On the way back —
+      Bhubaneswar with the Bindusaras tank and the sun temple at Konark. Pilgrims from Nadia walked this route at the very
+      time Mahaprabhu lived in Puri.
+  hagiography: ["ЧЧ Мадхья 5.3–4", "ЧБ Антья 2.280–285", "ЧЧ Мадхья 16.99", "ЧЧ Мадхья 1.121", "ЧЧ Мадхья 13–14"]
+  sources: ["Smṛititattva, Calcutta 1895, vol. II, Puruṣottama-tattva, c. pp. 563–573 — ОД"]
+  images: []
+  game: {model: "свиток-путеводитель паломника; на карте — Джаджпур (Вираджа), Пури, Бхубанешвар, Конарк",
+         where: ["puri/road"]}
