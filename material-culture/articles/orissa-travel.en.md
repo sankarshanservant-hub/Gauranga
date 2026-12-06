@@ -111,5 +111,5 @@ mc-gauda-orissa-war, mc-ferries-tolls, mc-chaturmasya
 [^14]: CC Madhya 16.156–200.
 [^15]: Card `mc-gauda-orissa-war`; CB Antya 2.11–13, 2.95–102.
 [^16]: CC Madhya 17.15–25.
-[^17]: CC Madhya 7.97–100.
+[^17]: CC Madhya 7.39, 7.97–100.
 [^18]: CC Madhya 8.8, 16.152; card `mc-lodging-on-road`.
