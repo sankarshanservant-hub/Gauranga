@@ -102,3 +102,22 @@
   license: "CC BY-SA 4.0"
   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
   url: "https://commons.wikimedia.org/wiki/File:Narkel_Naru_Pitha_(নারকেল_নাড়ু_পিঠা)_(1).jpg"
+
+- file: lia-khaja-commons.jpg
+  recipe: rc-ukhda
+  caption: {ru: "Лиа-кхаджа (Орисса): воздушный рис-кхаи, залитый уваренным гуром, на банановом листе — близкая родня укхды, но не она сама",
+            en: "Lia-khaja (Odisha): popped rice (khai) set with boiled gur, on a banana leaf — a close cousin of ukhda, not ukhda itself"}
+  author: "Manaswini sahu / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  url: "https://commons.wikimedia.org/wiki/File:Lia_khaja.jpg"
+
+- file: neem-leaves-commons.jpg
+  recipe: rc-nimba-begun
+  position: "center 55%"
+  caption: {ru: "Листья нима (Azadirachta indica) — для блюда берут самые молодые, весенние",
+            en: "Neem leaves (Azadirachta indica) — the dish wants the youngest spring ones"}
+  author: "Mokkie / Wikimedia Commons"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+  url: "https://commons.wikimedia.org/wiki/File:Neem_Tree_(Azadirachta_indica).jpg"

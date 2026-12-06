@@ -739,14 +739,32 @@ def build_html(L, recipes, cards, photos, pages):
 
 # ───────────────────────── PDF ─────────────────────────
 
-def render_pdf(html_path, pdf_path):
+def render_pdf(html_path, pdf_path, tight=None):
     env = dict(os.environ)
+    env["BOOK_TIGHT"] = ",".join(f"{k}:{v}" for k, v in (tight or {}).items())
     try:
         root = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
         env["NODE_PATH"] = root + (":" + env["NODE_PATH"] if env.get("NODE_PATH") else "")
     except FileNotFoundError:
         pass
     subprocess.run(["node", os.path.join(BOOK, "render.js"), html_path, pdf_path], check=True, env=env)
+
+
+def short_spills(pdf_path, ids):
+    """Рецепты, у которых на вторую страницу ушёл лишь хвост (меньше ~900 знаков)."""
+    import pypdf
+    r = pypdf.PdfReader(pdf_path)
+    d = {k.lstrip("/"): r.get_destination_page_number(v) for k, v in r.named_destinations.items()}
+    starts = sorted(set(d.values()))
+    res = []
+    for i in ids:
+        p = d.get(i)
+        if p is None:
+            continue
+        nxt = min([s for s in starts if s > p] + [len(r.pages)])
+        if nxt - p == 2 and len(r.pages[p + 1].extract_text() or "") < 900:
+            res.append(i)
+    return res
 
 
 def pdf_pages(pdf_path):
@@ -784,10 +802,19 @@ def main():
         # проход 1 — узнаём страницы; проход 2 — с номерами страниц
         tmp = tempfile.mkdtemp()
         tmp_pdf = os.path.join(tmp, "pass1.pdf")
-        render_pdf(out, tmp_pdf)
+        tight = {}
+        ids = [r["id"] for r in recipes]
+        for _ in range(4):
+            render_pdf(out, tmp_pdf, tight)
+            spill = [i for i in short_spills(tmp_pdf, ids) if tight.get(i, 0) < 3]
+            if not spill:
+                break
+            for i in spill:
+                tight[i] = tight.get(i, 0) + 1
+            print("  ужимаю:", ", ".join(f"{i}:{tight[i]}" for i in spill))
         pages, n1 = pdf_pages(tmp_pdf)
         open(out, "w", encoding="utf-8").write(build_html(L, recipes, cards, photos, pages))
-        render_pdf(out, pdf)
+        render_pdf(out, pdf, tight)
         pages2, n2 = pdf_pages(pdf)
         bad = [k for k in pages if pages2.get(k) != pages[k]]
         if bad:

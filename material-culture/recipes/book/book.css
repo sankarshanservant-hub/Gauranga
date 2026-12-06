@@ -293,3 +293,12 @@ figcaption .credit a { text-decoration: underline; text-decoration-color: var(--
 .recipe.tighter .ingr li { font-size: 10.3pt; }
 .recipe.tighter .method li { font-size: 10.1pt; line-height: 1.36; }
 .recipe.tighter .offering, .recipe.tighter .notes { font-size: 8.4pt; }
+.recipe.tightest .r-photos img { height: 30mm; }
+.recipe.tightest .r-sub { display: none; }
+.recipe.tightest .served { font-size: 7.8pt; line-height: 1.3; }
+.recipe.tightest .hag { font-size: 8.8pt; line-height: 1.35; }
+.recipe.tightest .ingr li { font-size: 9.9pt; padding: .4mm 0 .5mm; }
+.recipe.tightest .ingr .q { font-size: 9pt; }
+.recipe.tightest .method li { font-size: 9.8pt; line-height: 1.32; margin-bottom: 1mm; }
+.recipe.tightest .offering, .recipe.tightest .notes { font-size: 8pt; line-height: 1.32; padding: 2mm 2.6mm; }
+.recipe.tightest .ingr h3, .recipe.tightest .method h3 { font-size: 15pt; }
