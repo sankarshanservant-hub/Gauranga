@@ -74,3 +74,31 @@
   license: "CC BY-SA 4.0"
   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
   url: "https://commons.wikimedia.org/wiki/File:Rice_Kheer_or_Rice_Pudding.JPG"
+
+- file: kshira-puli-commons.jpg
+  recipe: rc-kshira-puli
+  position: "center 45%"
+  caption: {ru: "Дудх-пули — рисовые пирожки, сваренные в молоке (Западная Бенгалия)",
+            en: "Dudh-puli — rice dumplings simmered in milk (West Bengal)"}
+  author: "Pinakpani / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  url: "https://commons.wikimedia.org/wiki/File:Dudh_Puli_Pitha_in_West_Bengal_05.jpg"
+
+- file: khaja-puri-commons.jpg
+  recipe: rc-khaja
+  caption: {ru: "Кхаджа в лавке Пури — слоёная сладость, прасад Джаганнатхи",
+            en: "Khaja at a shop in Puri — the layered sweet, Jagannatha’s prasad"}
+  author: "Rupasree / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  url: "https://commons.wikimedia.org/wiki/File:Khaja_from_Puri,_Odisha.jpg"
+
+- file: narkel-naru-commons.jpg
+  recipe: rc-narikela-khanda
+  caption: {ru: "Наркел-нару — кокосовые шарики (Бангладеш)",
+            en: "Narkel naru — coconut balls (Bangladesh)"}
+  author: "Nurunnaby Chowdhury (Hasive) / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  url: "https://commons.wikimedia.org/wiki/File:Narkel_Naru_Pitha_(নারকেল_নাড়ু_পিঠা)_(1).jpg"
