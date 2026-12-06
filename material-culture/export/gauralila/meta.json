@@ -1,11 +1,11 @@
 {
  "generated": "2026-12-06",
- "items": 604,
+ "items": 605,
  "highlights": 60,
- "recipes": 40,
+ "recipes": 41,
  "images": 64,
  "audio": 8,
- "items_linked_to_lilas": 468,
+ "items_linked_to_lilas": 469,
  "lilas_with_items": 602,
  "rubrics": {
   "dress": {
@@ -19,7 +19,7 @@
    "en": "Home"
   },
   "kitchen": {
-   "count": 81,
+   "count": 82,
    "ru": "Кухня и еда",
    "en": "Kitchen and food"
   },

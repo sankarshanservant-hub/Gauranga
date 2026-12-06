@@ -3224,5 +3224,124 @@
    "ru": "Пшеничная мука в Бенгалии и Ориссе шла больше на жаренные в гхи сладости, чем на лепёшки (mc-ruti-wheat). Анахронизмов нет.",
    "en": "In Bengal and Orissa wheat flour went more into ghee-fried sweets than into flatbreads (mc-ruti-wheat). No anachronisms."
   }
+ },
+ {
+  "id": "rc-laphra",
+  "title": {
+   "ru": "Лапхра — простые овощи, которые просил Господь",
+   "en": "Laphra — the plain vegetables the Lord asked for"
+  },
+  "card": "mc-laphra",
+  "served": [
+   {
+    "ref": "ЧЧ Мадхья 6.43",
+    "ru": "Пури, дом Сарвабхаумы: «Мне — лапхру, а пирожки и сладкое — им»",
+    "en": "Puri, Sarvabhauma's house: 'Laphra for Me; cakes and sweets for them'"
+   },
+   {
+    "ref": "ЧЧ Мадхья 12.167",
+    "ru": "Пури, сад после омовения Гундичи: Себе — лапхру, спутникам — лепёшки и сладкое",
+    "en": "Puri, the garden after the Gundicha cleansing: laphra for Himself, cakes and sweets for His associates"
+   },
+   {
+    "ref": "ЧЧ Мадхья 15.211",
+    "ru": "Пури, угощение Сарвабхаумы",
+    "en": "Puri, Sarvabhauma's feast"
+   },
+   {
+    "ref": "Джаянанда, фр. 10, дв. 20",
+    "ru": "Навадвипа: Лакшмиприя подаёт вайшнавам лапхру",
+    "en": "Navadvipa: Lakshmipriya serves laphra to the Vaishnavas"
+   }
+  ],
+  "from_hagiography": {
+   "ru": "Названо только блюдо — «лапхра-вьянджана», простые смешанные овощи, которые едят с рисом. Способ не описан.",
+   "en": "Only the name is given — 'laphra-vyanjana', plain mixed vegetables eaten with rice. The method is not described."
+  },
+  "ingredients": [
+   {
+    "ru": "тыква-лау (горлянка), очищенная",
+    "en": "lau (bottle gourd), peeled",
+    "qty": "250 г"
+   },
+   {
+    "ru": "баклажан",
+    "en": "eggplant",
+    "qty": "1 средний (≈ 200 г)"
+   },
+   {
+    "ru": "зелёный банан (кача-кола)",
+    "en": "green plantain (kacha-kola)",
+    "qty": "1"
+   },
+   {
+    "ru": "редька (мула) или клубень колоказии (каччу)",
+    "en": "radish (mula) or taro corm (kachu)",
+    "qty": "150 г"
+   },
+   {
+    "ru": "сердцевина стебля банана (тхор) или стебли зелени",
+    "en": "banana-stem pith (thor) or greens stalks",
+    "qty": "100 г"
+   },
+   {
+    "ru": "бари — сушёные шарики из бобовой пасты",
+    "en": "bari — dried bean-paste dumplings",
+    "qty": "10–12 шт."
+   },
+   {
+    "ru": "паста из горчичных зёрен",
+    "en": "mustard-seed paste",
+    "qty": "1 ст. л."
+   },
+   {
+    "ru": "куркума; соль; немного гура",
+    "en": "turmeric; salt; a little gur",
+    "qty": "1/2 ч. л.; по вкусу; 1 ч. л."
+   },
+   {
+    "ru": "тёртый имбирь и молотый чёрный (или длинный) перец — вместо чили",
+    "en": "grated ginger and ground black (or long) pepper — instead of chilli",
+    "qty": "1 ч. л. / 1/2 ч. л."
+   },
+   {
+    "ru": "панч-пхорон (фенхель, тмин, пажитник, черный тмин, радхуни) и лавровый лист",
+    "en": "panch-phoron (fennel, cumin, fenugreek, nigella, radhuni) and bay leaf",
+    "qty": "1 ч. л. / 2"
+   },
+   {
+    "ru": "гхи (для подношения; в будни — горчичное масло)",
+    "en": "ghee (for the offering; on ordinary days mustard oil)",
+    "qty": "3 ст. л."
+   }
+  ],
+  "method": {
+   "ru": [
+    "Нарежь все овощи кусками примерно одного размера; банан и баклажан держи в воде, чтобы не потемнели.",
+    "Обжарь бари в части гхи до золотистого цвета, отложи.",
+    "В оставшемся гхи прогрей лавровый лист и панч-пхорон, пока не затрещат.",
+    "Выложи сначала твёрдые овощи (редьку или каччу, стебель банана), через несколько минут — остальные; посоли, добавь куркуму, накрой.",
+    "Когда овощи пустят сок и сок начнёт уходить, добавь горчичную пасту, имбирь, перец, гур и немного воды; верни бари.",
+    "Туши под крышкой, помешивая, пока вода не уйдёт и всё не станет мягким и густым, но куски сохранят форму."
+   ],
+   "en": [
+    "Cut all the vegetables in pieces of about one size; keep the plantain and eggplant in water so they do not darken.",
+    "Fry the bari in part of the ghee until golden; set aside.",
+    "In the remaining ghee warm the bay leaves and panch-phoron until they crackle.",
+    "Put in the hard vegetables first (radish or kachu, banana stem), the rest a few minutes later; salt, add turmeric, cover.",
+    "When the vegetables give up their juice and it begins to dry, add the mustard paste, ginger, pepper, gur and a little water; return the bari.",
+    "Simmer covered, stirring, until the water is gone and all is soft and thick but the pieces keep their shape."
+   ]
+  },
+  "source_of_method": "Пак-пранали (изд. 1906), ч. II — «дата-чаччари» (смешанные овощи со стеблями и бари, панч-пхорон, горчица, лавровый лист)",
+  "evidence": "later-reconstruction",
+  "offering": {
+   "ru": "Подаётся горкой на банановом листе рядом с рисом; лист туласи. Самое простое блюдо — и то, что Господь выбирал Себе.",
+   "en": "Served in a mound on a banana leaf beside the rice; a tulasi leaf. The plainest dish — and the one the Lord chose for Himself."
+  },
+  "notes": {
+   "ru": "⚠ В книге XIX в. — чили, картофель и «заморская» тыква (бил̣а̄ти кумр̣а̄): все они пришли в Бенгалию после Махапрабху; чили заменён имбирём и перцем, картофель и тыква — редькой, каччу и лау. Название «лабра/лапхра» живо и сегодня — так в Бенгалии зовут овощное ассорти к кхичури.",
+   "en": "⚠ The 19th-c. book has chilli, potato and 'foreign' pumpkin (bilati kumra): all reached Bengal after Mahaprabhu; chilli is replaced by ginger and pepper, potato and pumpkin by radish, kachu and lau. The name 'labra/laphra' is still alive — it is what Bengal calls the mixed vegetables served with khichuri."
+  }
  }
 ]

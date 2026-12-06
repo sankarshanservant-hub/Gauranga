@@ -1987,3 +1987,56 @@
   images: []
   game: {model: "длинные ряды листьев на земле, горы риса, раздатчики с корзинами; разбитые горшки в стороне",
          where: ["shantipur/advaita-house", "panihati/ganga-bank", "puri/jagannatha-vallabha-garden"]}
+
+- id: mc-laphra
+  title: {ru: "Лапхра (лабра) — простое овощное ассорти, которое просил Господь", en: "Laphra (labra) — the plain mixed vegetables the Lord asked for"}
+  rubric: kitchen
+  era_evidence: hagiography
+  evidence_note:
+    ru: >-
+      ЧЧ Мадхья 6.43 (в доме Сарвабхаумы Господь просит: «Мне дай *ла̄пхра̄-вйан̃джана*, а пирожки и сладкое — им»);
+      Мадхья 12.167 (то же на пиру после омовения Гундичи: Себе — лапхру, спутникам — лепёшки, сладкие напитки и
+      *амрита-гутику*); Мадхья 15.211 (лапхра в угощении Сарвабхаумы среди тыквы в молоке и моча-гханты). Джаянанда,
+      «Чайтанья-мангала», фр. 10 (Надия-кханда 55), дв. 20 — Лакшмиприя подаёт вайшнавам «шак, суп из мунга, чхену,
+      бари, лапхру»; перечень кушаний эпохи у Джаянанды (по статье Н. Васу 1897, раздел «Состояние страны») открывается
+      лапхрой. Мукундарам, «Чанди-мангал», изд. 1868, с. 149.6 — *лабра* среди кушаний пуринского базара. Значение
+      «смешанные овощи» — по комментарию Бхактивиноды/Бхактисиддханты к ЧЧ Мадхья 6.43 и 12.167 (простое блюдо вроде
+      чаччари, его смешивают с рисом и подают беднякам). Способ приготовления в эпоху не описан — реконструкция по
+      «Пак-пранали» (чаччари из стеблей и смешанных овощей).
+    en: >-
+      CC Madhya 6.43 (at Sarvabhauma's house the Lord asks: "Give Me *laphra-vyanjana*; give the cakes and sweets to
+      them"); Madhya 12.167 (the same at the feast after cleansing the Gundicha temple: laphra for Himself, cakes,
+      sweet drinks and *amrita-gutika* for His associates); Madhya 15.211 (laphra in Sarvabhauma's feast, among gourd
+      in milk and mocha-ghanta). Jayananda, Chaitanya-mangala, fr. 10 (Nadiya-khanda 55), v. 20 — Lakshmipriya serves
+      the Vaishnavas "shak, mung soup, chhena, bari, laphra"; Jayananda's list of dishes of the period (after N. Vasu's
+      1897 essay, section "State of the country") begins with laphra. Mukundaram, Chandi-mangal, 1868 ed., p. 149.6 —
+      *labra* among the dishes of the Puri bazaar. The sense "mixed vegetables" follows the commentary of
+      Bhaktivinoda/Bhaktisiddhanta on CC Madhya 6.43 and 12.167 (a plain dish like chachchari, mixed with rice and given
+      to the poor). The period does not describe how it was cooked — reconstruction after Pak-pranali (chachchari of
+      stems and mixed vegetables).
+  text:
+    ru: >-
+      Лапхра, или лабра, — самое простое бенгальское блюдо: всё, что есть в огороде, — тыква-лау, баклажан, редька,
+      стебель банана, клубни, зелень, — порезанное кусками и сваренное вместе с горчицей, имбирём и сушёными
+      бобовыми шариками-бари, пока сок не уйдёт и всё не станет густым. Такое ели с рисом в каждом доме, им кормили
+      бедняков. И именно его просил Господь. В доме Сарвабхаумы, когда хозяин сам разносил угощение, Махапрабху сказал:
+      «Мне — лапхру, а пирожки и сладкое отдай им». И после омовения храма Гундичи, когда в саду ставили сотни
+      кушаний, Он снова взял Себе простые овощи, а лепёшки и сладости велел раздать спутникам. Санньяси не ищет вкусного
+      для себя — а радость для Него в том, чтобы угощались Его преданные.
+    en: >-
+      Laphra, or labra, is the simplest Bengali dish: whatever the garden gives — lau gourd, eggplant, radish, banana
+      stem, tubers, greens — cut in pieces and cooked together with mustard, ginger and dried bean-paste *bari* until
+      the juice dries and all turns thick. Every household ate it with rice; it was what the poor were fed. And this is
+      what the Lord asked for. At Sarvabhauma's house, when the host himself was serving, Mahaprabhu said: "Give Me
+      laphra, and give the cakes and sweets to them." After the cleansing of the Gundicha temple, when hundreds of dishes
+      were set out in the garden, He again took the plain vegetables for Himself and had the cakes and sweets given to
+      His associates. A sannyasi does not seek fine food for himself — His joy is that His devotees feast.
+  hagiography: ["ЧЧ Мадхья 6.43", "ЧЧ Мадхья 12.167", "ЧЧ Мадхья 15.211", "Джаянанда, фр. 10 (Надия 55), дв. 20"]
+  sources: ["Джаянанда, «Чайтанья-мангала», пер.: jayananda/Jayananda-Chaitanya-Mangala-ru.md (фр. 10; перечень кушаний — раздел «Состояние страны»)",
+            "Мукундарам, «Чанди-мангал», изд. 1868, с. 149.6; пер.: material-culture/primary/chandimangal/05-voyage.md",
+            "Бхактивинода Тхакур, «Амрита-праваха-бхашья»; Бхактисиддханта Сарасвати, «Анубхашья» к ЧЧ Мадхья 6.43, 12.167",
+            "Бипрадас Мукхопадхьяй, «Пак-пранали» (изд. 1906), ч. II — «дата-чаччари» (смешанные овощи со стеблями)"]
+  images: []
+  game: {model: "глиняный горшок с густым овощным варевом: кусочки лау, баклажана, стебля банана, бари; подаётся на банановом листе горкой рядом с рисом",
+         where: ["puri/sarvabhauma-house", "puri/gundicha-garden", "navadvipa/mishra-house"]}
+  see: [mc-shak, mc-mocha-ghanta, mc-bari, mc-bhiksha]
