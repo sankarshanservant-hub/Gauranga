@@ -15,7 +15,7 @@ const { chromium } = require('playwright');
   const force = (process.env.BOOK_TIGHT || '').split(',').filter(Boolean);
   const tightened = await page.evaluate((force) => {
     for (const f of force) { const [id, lvl] = f.split(':'); const el = document.getElementById(id);
-      if (el) { el.classList.add('tight'); if (lvl >= '2') el.classList.add('tighter'); if (lvl >= '3') el.classList.add('tightest'); } }
+      if (el) { el.classList.add('tight'); if (lvl >= '2') el.classList.add('tighter'); if (lvl >= '3') el.classList.add('tightest'); if (lvl >= '4') el.classList.add('ultra'); } }
     const mm = 96 / 25.4, H = 261 * mm, out = [];
     document.body.style.width = (176 * mm) + 'px';
     for (const s of document.querySelectorAll('section.recipe')) {

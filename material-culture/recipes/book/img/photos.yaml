@@ -77,7 +77,7 @@
 
 - file: kshira-puli-commons.jpg
   recipe: rc-kshira-puli
-  position: "center 45%"
+  layout: tall
   caption: {ru: "Дудх-пули — рисовые пирожки, сваренные в молоке (Западная Бенгалия)",
             en: "Dudh-puli — rice dumplings simmered in milk (West Bengal)"}
   author: "Pinakpani / Wikimedia Commons"
@@ -114,7 +114,7 @@
 
 - file: neem-leaves-commons.jpg
   recipe: rc-nimba-begun
-  position: "center 55%"
+  layout: tall
   caption: {ru: "Листья нима (Azadirachta indica) — для блюда берут самые молодые, весенние",
             en: "Neem leaves (Azadirachta indica) — the dish wants the youngest spring ones"}
   author: "Mokkie / Wikimedia Commons"
@@ -132,6 +132,7 @@
 
 - file: bel-pana-commons.jpg
   recipe: rc-pana
+  position: "center 72%"
   caption: {ru: "Бела-пана (Орисса): напиток из мякоти спелого беля; рядом — расколотый плод и горошины перца",
             en: "Bela pana (Odisha): a drink of ripe bel pulp, with the split fruit and peppercorns beside it"}
   author: "Subhransuphotography / Wikimedia Commons"
@@ -147,3 +148,12 @@
   license: "CC BY-SA 4.0"
   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
   url: "https://commons.wikimedia.org/wiki/File:Aamsotto_or_Aam_papad,_Kolkata_-_West_Bengal_-_DSC_0033.jpg"
+
+- file: bari-commons.jpg
+  recipe: rc-bari
+  caption: {ru: "Бади из биули-дала (урада), высушенные на солнце (Западная Бенгалия)",
+            en: "Bari of biuli (urad) dal, dried in the sun (West Bengal)"}
+  author: "Billjones94 / Wikimedia Commons"
+  license: "CC0 1.0"
+  license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+  url: "https://commons.wikimedia.org/wiki/File:Biuli_daler_Bori_(dried_lentil_dumpling),_popular_in_authentic_Bengali_cuisine,_photographed_in_West_Bengal,_India,_April_24,_2024.jpg"

@@ -572,7 +572,9 @@ def recipe_html(r, n, ch, L, U, photos, pages):
     out.append("</header>")
     ph = [p for p in photos if p.get("recipe") == r["id"]]
     if ph:
-        out.append('<div class="r-photos' + (' two' if len(ph) > 1 else '') + '">' +
+        lay = ph[0].get("layout", "side")
+        side = {"side": " side", "tall": " side tall", "banner": ""}[lay]
+        out.append('<div class="r-photos' + (' two' if len(ph) > 1 else '') + side + '">' +
                    "".join(figure(p, L) for p in ph[:2]) + "</div>")
     else:
         out.append(f'<div class="r-orn">{LEAF_PLATE}</div>')
@@ -609,7 +611,7 @@ def recipe_html(r, n, ch, L, U, photos, pages):
             print("  ! source_of_method without EN:", src, file=sys.stderr)
         src = SRC_EN.get(src, src)
     evtxt = U["ev_hag"] if ev == "hagiography" else U["ev_rec"]
-    out.append(f'<p class="r-src"><b>{U["src"]}:</b> {md(src)}. <span class="ev">◆ {evtxt}.</span></p>')
+    out.append(f'<p class="r-src"><b>{U["src"]}:</b> {md(src.rstrip("."))}. <span class="ev">◆ {evtxt.rstrip(".")}.</span></p>')
     out.append("</section>")
     return "\n".join(out)
 
@@ -824,9 +826,9 @@ def main():
         tmp_pdf = os.path.join(tmp, "pass1.pdf")
         tight = {}
         ids = [r["id"] for r in recipes]
-        for _ in range(4):
+        for _ in range(5):
             render_pdf(out, tmp_pdf, tight)
-            spill = [i for i in short_spills(tmp_pdf, ids) if tight.get(i, 0) < 3]
+            spill = [i for i in short_spills(tmp_pdf, ids) if tight.get(i, 0) < 4]
             if not spill:
                 break
             for i in spill:

@@ -123,13 +123,14 @@ p { margin: 0 0 .55em; }
 .howto-item { display: flex; gap: 3mm; align-items: flex-start; font-size: 10pt; break-inside: avoid; }
 .howto-mark {
   flex: none; width: 8mm; height: 8mm; border-radius: 50%; display: flex; align-items: center; justify-content: center;
-  font-family: var(--display); font-weight: 700; font-size: 14pt; line-height: 1;
+  font-family: var(--display); font-weight: 700; font-size: 14pt; line-height: 1; font-variant-numeric: lining-nums;
 }
 .mark-hag { background: var(--paper-3); color: var(--kumkum); font-size: 20pt; padding-top: 2.5mm; }
 .mark-step { background: var(--saffron); color: #fff; }
-.mark-badge { border: 1pt solid var(--saffron); color: var(--saffron); font-size: 10pt; }
+.mark-badge { border: 1pt solid var(--saffron); color: var(--saffron); font-size: 10pt; font-family: "DejaVu Sans", sans-serif; }
 .mark-warn { background: #f1d3c2; color: var(--kumkum); }
-table.subst { width: 100%; border-collapse: collapse; margin: 2mm 0 4mm; font-size: 10.2pt; break-inside: avoid; }
+table.subst { width: 100%; border-collapse: collapse; margin: 2mm 0 4mm; font-size: 10.2pt; }
+table.subst tr { break-inside: avoid; }
 table.subst th {
   text-align: left; font-family: var(--display); font-size: 12.5pt; color: var(--kumkum);
   border-bottom: 1.2pt solid var(--saffron); padding: 1mm 2mm;
@@ -302,3 +303,27 @@ figcaption .credit a { text-decoration: underline; text-decoration-color: var(--
 .recipe.tightest .method li { font-size: 9.8pt; line-height: 1.32; margin-bottom: 1mm; }
 .recipe.tightest .offering, .recipe.tightest .notes { font-size: 8pt; line-height: 1.32; padding: 2mm 2.6mm; }
 .recipe.tightest .ingr h3, .recipe.tightest .method h3 { font-size: 15pt; }
+.recipe.ultra .r-head { margin-bottom: 1mm; }
+.recipe.ultra .r-kicker { margin-bottom: 1.2mm; }
+.recipe.ultra .r-title { font-size: 21pt; }
+.recipe.ultra .r-top { gap: 3.5mm; margin-bottom: 2mm; }
+.recipe.ultra .served, .recipe.ultra .offering, .recipe.ultra .notes { padding: 1.6mm 2.2mm; }
+.recipe.ultra .ingr, .recipe.ultra .method { margin-bottom: 2.5mm; }
+.recipe.ultra .ingr li { line-height: 1.2; }
+.recipe.ultra .method li { line-height: 1.26; margin-bottom: .7mm; }
+.recipe.ultra .r-bottom { gap: 3.5mm; margin-bottom: 1.5mm; }
+.recipe.ultra .r-src { font-size: 7.4pt; }
+
+/* вертикальное фото — справа, рядом с плашками */
+.r-photos.side { float: right; width: 74mm; margin: 0 0 3mm 5mm; }
+.r-photos.side img { height: 56mm; }
+.r-photos.side.tall { width: 58mm; }
+.r-photos.side.tall img { height: 68mm; }
+.r-photos.side + .r-top { grid-template-columns: 1fr; gap: 3mm; }
+.recipe .ingr { clear: both; }
+.recipe.tight .r-photos.side img { height: 50mm; }
+.recipe.tighter .r-photos.side img { height: 46mm; }
+.recipe.tightest .r-photos.side img { height: 42mm; }
+.recipe.tight .r-photos.side.tall img { height: 62mm; }
+.recipe.tighter .r-photos.side.tall img { height: 56mm; }
+.recipe.tightest .r-photos.side.tall img { height: 50mm; }
