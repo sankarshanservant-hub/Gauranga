@@ -1,0 +1,4522 @@
+{
+ "recipes": [
+  {
+   "id": "gl-shali-anna",
+   "base": "gl-shali-anna",
+   "title": "Рис шали горой, политый гхи",
+   "titleEn": "A mound of shali rice crowned with ghee",
+   "kind": "main",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "servings": 4,
+   "portion": 250,
+   "prep": 15,
+   "cook": 35,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "рис шали (ароматный, непропаренный — атап; можно гобиндобхог)",
+     "nameEn": "shali rice (fragrant, unparboiled — atap; gobindobhog will do)",
+     "q": 400,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "вода",
+     "nameEn": "water",
+     "q": 3,
+     "u": "l",
+     "scale": "lin"
+    },
+    {
+     "name": "гхи коровье, топлёное до золотистого",
+     "nameEn": "cow’s ghee, clarified till golden",
+     "q": 70,
+     "u": "g",
+     "scale": "lin",
+     "note": "60–80 г",
+     "noteEn": "60–80 g"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "q": 1,
+     "u": "pinch",
+     "scale": "salt"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Рис перебери на веялке-куле, промой в трёх водах, пока вода не станет чистой.",
+     "tEn": "Pick the rice over on the winnowing fan and wash it in three waters until the water runs clear."
+    },
+    {
+     "t": "Вскипяти воду в большом глиняном горшке-ханди, всыпь рис, посоли и вари на ровном огне, не мешая без нужды.",
+     "tEn": "Boil the water in a big clay handi, add the rice and salt, and cook over an even fire without needless stirring."
+    },
+    {
+     "t": "Когда зерно станет мягким, но целым, плесни горсть холодной воды, прикрой горшок крышкой и, наклонив, слей отвар (пхен) — его отдают корове.",
+     "tEn": "When the grains are soft but whole, throw in a handful of cold water, cover, tilt the pot and pour off the starch-water (phen) — it goes to the cow."
+    },
+    {
+     "t": "Дай рису постоять под крышкой у края очага, чтобы обсох.",
+     "tEn": "Let the rice stand covered at the edge of the hearth to dry."
+    },
+    {
+     "t": "Выложи на банановый лист высокой горкой, сверху полей растопленным горячим гхи — пусть растечётся по склонам.",
+     "tEn": "Heap it high on a banana leaf and pour hot melted ghee over the top so that it runs down the slopes."
+    }
+   ],
+   "tips": [
+    "Как подносить: Рис для Господа варят первым и никого не кормят из этого горшка, пока не поднесено. На вершину горы — лист или манджари туласи; рис ставят на целый лист посередине, а чашечки с овощами — кругом.",
+    "Гора риса с гхи — знак щедрого пира. Сарвабхаума велел сварить три мана — гипербола любви. Отвар не пьют за трапезой: по Чараке, промытый и откинутый тёплый рис лёгок, а непромытый холодный — тяжёл (Амиш 1902, с. 40)."
+   ],
+   "tipsEn": [
+    "Offering: The Lord’s rice is cooked first, and nobody is fed from that pot before it is offered. A tulasi leaf or manjari goes on the summit; the rice stands in the middle of a whole leaf, the vegetable cups in a ring around it.",
+    "A ghee-crowned mound of rice is the mark of a generous feast. Sarvabhauma’s three mans are the hyperbole of love. The phen is not drunk at the meal: by Charaka, washed, drained, warm rice is light, unwashed cold rice heavy (Amish 1902, p. 40)."
+   ],
+   "story": "Рис — ш́а̄лй-анна, рис лучшего сорта шали; его выкладывают горой (стӯпа) на цельный банановый лист и поливают сверху пӣта-сугандхи гхр̣та — жёлтым душистым гхи, так что масло стекает во все стороны. На гору риса кладут цветы-манджари туласи.\n\nГде и кому подавали: ЧЧ Мадхья 3.44 — Шантипур, дом Адвайты: посреди листа — гора риса, политая жёлтым гхи, вокруг чашечки с овощами; ЧЧ Мадхья 15.207–208 — Пури, Сарвабхаума: на лист положили рис из трёх манов зерна, гхи растеклось по всему листу; ЧЧ Антья 12.125 — Пури, Джагадананда после ссоры о масле: лучший рис горой с гхи",
+   "storyEn": "The rice is shaly-anna, the best shali rice; it is heaped (stupa) on a whole banana leaf and pita-sugandhi ghrita — yellow fragrant ghee — is poured over the top so that it runs down on all sides. Tulasi manjaris are laid on the mound.\n\nWhere and to whom it was served: CC Madhya 3.44 — Shantipur, Advaita’s house: a mound of rice with yellow ghee in the middle of the leaf, cups of vegetables around it; CC Madhya 15.207–208 — Puri, Sarvabhauma: rice from three mans of grain on one leaf, the ghee running all over it; CC Antya 12.125 — Puri, Jagadananda after the quarrel over the oil: the finest rice heaped up with ghee",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (подача); варка с отливом отвара — Амиш 1902, с. 39–40 — по житию",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (serving); boiling and draining the starch-water — Amish 1902, pp. 39–40 — from the hagiography",
+   "tone": "rice"
+  },
+  {
+   "id": "gl-shukta",
+   "base": "gl-shukta",
+   "title": "Шукта — горькое первое блюдо",
+   "titleEn": "Shukta — the bitter first course",
+   "kind": "side",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 25,
+   "cook": 45,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "сырые зелёные бананы",
+     "nameEn": "green cooking bananas",
+     "q": 2,
+     "u": "pcs",
+     "scale": "lin",
+     "note": "2 шт. (≈ 200 г)",
+     "noteEn": "2 pcs (≈ 200 g)"
+    },
+    {
+     "name": "баклажан",
+     "nameEn": "aubergine",
+     "q": 1,
+     "u": "pcs",
+     "scale": "lin",
+     "note": "1 небольшой (≈ 150 г)",
+     "noteEn": "1 small (≈ 150 g)"
+    },
+    {
+     "name": "редька белая",
+     "nameEn": "white radish",
+     "q": 100,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "стебли моринги (сажна) или восковая тыква",
+     "nameEn": "drumsticks (sajna) or ash gourd",
+     "q": 100,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "горькая тыква-уччхе (каралла) или горькая зелень (хинче, палта)",
+     "nameEn": "bitter gourd (uchchhe) or bitter greens (hinche, palta)",
+     "note": "1 шт. / горсть",
+     "noteEn": "1 / a handful"
+    },
+    {
+     "name": "бади из урада",
+     "nameEn": "urad bari",
+     "q": 13,
+     "u": "pcs",
+     "scale": "lin",
+     "note": "12–15 шт.",
+     "noteEn": "12–15 pcs"
+    },
+    {
+     "name": "горчичное масло",
+     "nameEn": "mustard oil",
+     "q": 3,
+     "u": "tbsp",
+     "scale": "lin",
+     "note": "3 ст. л. (45 мл)",
+     "noteEn": "3 tbsp (45 ml)"
+    },
+    {
+     "name": "паста куркумы",
+     "nameEn": "turmeric paste",
+     "q": 1,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "паста горчицы (растёртые на шил-норе)",
+     "nameEn": "mustard paste (ground on the shil-nora)",
+     "q": 1,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "паста тмина с чёрным перцем; по возможности длинный перец-чаи",
+     "nameEn": "cumin and black-pepper paste; chai (long pepper) if you have it",
+     "q": 1,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "молоко",
+     "nameEn": "milk",
+     "q": 100,
+     "u": "ml",
+     "scale": "lin"
+    },
+    {
+     "name": "гур (вместо сахара)",
+     "nameEn": "gur (instead of sugar)",
+     "q": 1,
+     "u": "tsp",
+     "scale": "lin"
+    },
+    {
+     "name": "гхи",
+     "nameEn": "ghee",
+     "q": 1,
+     "u": "tbsp",
+     "scale": "lin"
+    },
+    {
+     "name": "лавровый лист",
+     "nameEn": "bay leaf",
+     "q": 2,
+     "u": "pcs",
+     "scale": "spice",
+     "note": "2 листа",
+     "noteEn": "2 leaves"
+    },
+    {
+     "name": "пять пряностей (пхорон: тмин, фенхель, пажитник, чёрный тмин, горчица)",
+     "nameEn": "five-spice phoron (cumin, fennel, fenugreek, nigella, mustard)",
+     "q": 1,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "note": "по вкусу",
+     "noteEn": "to taste"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Овощи очисти, нарежь брусочками и держи в холодной воде, чтобы не потемнели.",
+     "tEn": "Peel the vegetables, cut them into sticks and keep them in cold water so they do not darken."
+    },
+    {
+     "t": "В горчичном масле обжарь бади до румянца и отложи.",
+     "tEn": "Fry the bari in mustard oil till golden and set aside."
+    },
+    {
+     "t": "В том же масле обжарь горькую тыкву кружочками, вынь; затем — остальные овощи с солью.",
+     "tEn": "In the same oil fry the bitter gourd rounds and take them out; then the other vegetables with salt."
+    },
+    {
+     "t": "Влей разведённые в воде пасты куркумы и горчицы, накрой и туши, пока овощи не станут мягкими.",
+     "tEn": "Pour in the turmeric and mustard pastes loosened in water, cover and stew till tender."
+    },
+    {
+     "t": "Верни горькую тыкву, добавь гур, молоко с пастой тмина и перца, положи бади; дай раз вскипеть.",
+     "tEn": "Return the bitter gourd, add the gur, the milk with cumin-pepper paste and the bari; let it boil up once."
+    },
+    {
+     "t": "В отдельной ложке гхи обжарь лавровый лист и пхорон и влей в шукту. Подавай жидкой, первой.",
+     "tEn": "In a spoon of ghee fry the bay leaf and phoron and pour it into the shukta. Serve thin, and first."
+    }
+   ],
+   "tips": [
+    "Как подносить: Шукту ставят перед Господом в отдельной чашечке слева от риса, первой в ряду. Не пробуй на соль — соли клади меру, как учила мать. Сверху — лист туласи.",
+    "Горькое открывает трапезу: оно будит огонь пищеварения и очищает кровь. ⚠ В книгах XIX в. в шукту кладут картофель («вилати алу») и чили — их во времена Господа не было: берём сырой банан и чёрный перец. Маковую пасту (посто) опускаем как позднюю. В переводе ЧЧ Мадхья 3.46 «горькая дыня» — оригинал говорит о чаи и перце (см. research/translation-flags.md)."
+   ],
+   "tipsEn": [
+    "Offering: The shukta is set before the Lord in its own cup to the left of the rice, first in the row. Do not taste it for salt — salt by measure, as your mother taught you. A tulasi leaf on top.",
+    "Bitterness opens the meal: it kindles digestion and cleans the blood. ⚠ 19th-c. books put potato (‘bilati alu’) and chilli into shukta — neither existed in the Lord’s time: use green banana and black pepper. Poppy paste (posto) is omitted as later. The Russian rendering of CC Madhya 3.46 has ‘bitter melon’ — the original speaks of chai and pepper."
+   ],
+   "story": "Шукта — горькое жидкое блюдо (джхол) из овощей и кореньев (пхала-мӯла), острое от чаи и чёрного перца; с ней начинают трапезу. Состав по шагам в житии не дан.\n\nГде и кому подавали: ЧЧ Мадхья 3.46 — Шантипур: пять видов тикта-джха̄ла — горьких блюд с ча-и-марича, «превосходящих нектар»; ЧЧ Мадхья 15.210 — Пури, Сарвабхаума: нимба-тикта-сукута-джхола — горькая шукта с нимом, жидкая; ЧЧ Антья 10.136 — Пури, обеды у Адвайты и других: ш́укта̄ра джхола",
+   "storyEn": "Shukta is a thin bitter dish (jhol) of vegetables and roots (phala-mula), hot with chai and black pepper; the meal begins with it. The hagiography gives no step-by-step method.\n\nWhere and to whom it was served: CC Madhya 3.46 — Shantipur: five kinds of tikta-jhala — bitter dishes with chai-maricha, ‘surpassing nectar’; CC Madhya 15.210 — Puri, Sarvabhauma: nimba-tikta-sukuta-jhola — a thin bitter shukta with neem; CC Antya 10.136 — Puri, dinners at Advaita’s and others’: shuktara jhola",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Пак-пранали, с. 59–63 («сукта», «уччхер сукта»); Мукундарам, «Чанди-мангал», изд. 1868, с. 100 (шукто, обжаренное в гхи с хингом и тмином) — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Pak-pranali, pp. 59–63 (‘sukta’, ‘uchchher sukta’); Mukundaram, Chandi-mangal, 1868 ed., p. 100 (shukto fried in ghee with hing and cumin) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "tulasi"
+  },
+  {
+   "id": "gl-nimba-begun",
+   "base": "gl-nimba-begun",
+   "title": "Баклажаны с молодыми листьями нима",
+   "titleEn": "Aubergine fried with tender neem leaves",
+   "kind": "side",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 10,
+   "cook": 20,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "баклажаны",
+     "nameEn": "aubergines",
+     "q": 2,
+     "u": "pcs",
+     "scale": "lin",
+     "note": "2 шт. (≈ 400 г)",
+     "noteEn": "2 pcs (≈ 400 g)"
+    },
+    {
+     "name": "молодые листья нима (весенние, красноватые)",
+     "nameEn": "young neem leaves (spring, reddish)",
+     "q": 22,
+     "u": "pcs",
+     "scale": "lin",
+     "note": "20–25 шт.",
+     "noteEn": "20–25 pcs"
+    },
+    {
+     "name": "горчичное масло",
+     "nameEn": "mustard oil",
+     "q": 2,
+     "u": "tbsp",
+     "scale": "lin",
+     "note": "2 ст. л. (≈ 20 г)",
+     "noteEn": "2 tbsp (≈ 20 g)"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "q": 2,
+     "u": "pinch",
+     "scale": "salt"
+    },
+    {
+     "name": "куркума (по желанию)",
+     "nameEn": "turmeric (optional)",
+     "q": 1,
+     "u": "pinch",
+     "scale": "spice"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Баклажан нарежь на 6–8 долек или кубиками, посоли.",
+     "tEn": "Cut the aubergine into 6–8 wedges or cubes and salt them."
+    },
+    {
+     "t": "Листья нима промой и обсуши на ткани.",
+     "tEn": "Wash the neem leaves and dry them on a cloth."
+    },
+    {
+     "t": "Разогрей масло, брось листья нима и жарь 2–3 минуты, пока не хрустнут.",
+     "tEn": "Heat the oil, drop in the neem leaves and fry 2–3 minutes till crisp.",
+     "timer": 180
+    },
+    {
+     "t": "Добавь баклажан и жарь 3–4 минуты, пока не станет тёмно-красным и мягким.",
+     "tEn": "Add the aubergine and fry 3–4 minutes until deep red and soft.",
+     "timer": 240
+    }
+   ],
+   "tips": [
+    "Как подносить: Подаётся сразу после шукты, горсткой на краю листа. Листья нима для Господа рвут утром, с чистыми руками, не с земли.",
+    "Ним едят весной (чайтра) — горечь гонит болезни жаркого сезона. В пхалгуне так же жарят с нимом плоские бобы-шим (Амиш, с. 283). Анахронизмов нет."
+   ],
+   "tipsEn": [
+    "Offering: Served right after the shukta, a little heap at the edge of the leaf. Neem leaves for the Lord are picked in the morning with clean hands, never from the ground.",
+    "Neem is eaten in spring (Chaitra) — its bitterness drives off the diseases of the hot season. In Phalguna flat shim beans are fried with neem the same way (Amish, p. 283). No anachronisms."
+   ],
+   "story": "Баклажан (ва̄рта̄кӣ) жарят вместе с нежными, только что распустившимися (комала, нава) листьями нима — горькая закуска к рису.\n\nГде и кому подавали: ЧЧ Мадхья 3.47 — Шантипур: комала нимба-патра саха бха̄джа̄ ва̄рта̄кӣ; ЧЧ Мадхья 15.55 — Навадвипа: Шачи подносит Шалаграме бхр̣ш̣т̣а пат̣ола-нимба-па̄та — любимое Нимая; ЧЧ Мадхья 15.213 — Пури, Сарвабхаума: нава-нимбапатра-саха бхр̣ш̣т̣а-ва̄рта̄кӣ; ЧЧ Антья 10.136 — Пури, обеды у преданных: нимба-ва̄рта̄кӣ",
+   "storyEn": "Aubergine (vartaki) is fried together with soft, freshly opened (komala, nava) neem leaves — a bitter relish for rice.\n\nWhere and to whom it was served: CC Madhya 3.47 — Shantipur: komala nimba-patra saha bhaja vartaki; CC Madhya 15.55 — Navadvipa: Shachi offers Shalagrama bhrishta patola-nimba-pata — Nimai’s favourite; CC Madhya 15.213 — Puri, Sarvabhauma: nava-nimbapatra-saha bhrishta-vartaki; CC Antya 10.136 — Puri, the devotees’ dinners: nimba-vartaki",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Амиш 1902, с. 283 («ним-бегун чхечки») — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Amish 1902, p. 283 (‘nim-begun chhechki’) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "tulasi"
+  },
+  {
+   "id": "gl-patol-bhaja",
+   "base": "gl-patol-bhaja",
+   "title": "Жареные патолы с пхула-бади",
+   "titleEn": "Fried patol with phula-bari",
+   "kind": "main",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 250,
+   "prep": 15,
+   "cook": 20,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "патолы",
+     "nameEn": "patols (pointed gourd)",
+     "q": 10,
+     "u": "pcs",
+     "scale": "lin",
+     "note": "10 шт. (≈ 350 г)",
+     "noteEn": "10 pcs (≈ 350 g)"
+    },
+    {
+     "name": "паста куркумы",
+     "nameEn": "turmeric paste",
+     "note": "щепоть / 1/2 ч. л.",
+     "noteEn": "a pinch / 1/2 tsp"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "q": 1,
+     "u": "pinch",
+     "scale": "salt"
+    },
+    {
+     "name": "горчичное масло",
+     "nameEn": "mustard oil",
+     "q": 60,
+     "u": "ml",
+     "scale": "lin",
+     "note": "≈ 60 мл",
+     "noteEn": "≈ 60 ml"
+    },
+    {
+     "name": "пхула-бади (пышные шарики из урада)",
+     "nameEn": "phula-bari (puffy urad drops)",
+     "q": 18,
+     "u": "pcs",
+     "scale": "lin",
+     "note": "16–20 шт.",
+     "noteEn": "16–20 pcs"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Патолы очисти полосками, оставив часть кожицы; надрежь вдоль, не разрезая до конца.",
+     "tEn": "Peel the patols in stripes, leaving some skin; slit lengthwise without cutting through."
+    },
+    {
+     "t": "Натри солью и пастой куркумы.",
+     "tEn": "Rub with salt and turmeric paste."
+    },
+    {
+     "t": "Раскали масло до дымка, жарь патолы 3–4 минуты, пока не станут «зелёными с румянцем»; вынь.",
+     "tEn": "Heat the oil till it smokes, fry the patols 3–4 minutes until ‘green with a blush’; lift out.",
+     "timer": 240
+    },
+    {
+     "t": "В том же масле на слабом огне обжарь пхула-бади до золотистого — они быстро темнеют.",
+     "tEn": "In the same oil over a low fire fry the phula-bari golden — they darken quickly."
+    },
+    {
+     "t": "Подай вместе.",
+     "tEn": "Serve together."
+    }
+   ],
+   "tips": [
+    "Как подносить: Патолы — в чашечку из банановой коры (кхола) рядом с рисом; бади сверху. Лист туласи.",
+    "Пословица (Пак-пранали, с. 63): у хорошего патола семена мягкие — твёрдые выскребают. Анахронизмов нет."
+   ],
+   "tipsEn": [
+    "Offering: The patols go into a banana-bark cup (khola) by the rice, the bari on top. A tulasi leaf.",
+    "A saying (Pak-pranali p. 63): a good patol has soft seeds — hard ones are scraped out. No anachronisms."
+   ],
+   "story": "Патол (бенгальский остроконечный огурчик) жарят, к нему — пышные бади (пхула-бад̣и), тоже жаренные. Это одно из блюд, которые жития прямо называют любимыми у Господа.\n\nГде и кому подавали: ЧЧ Мадхья 3.47 — Шантипур: пат̣ола-пхула-бад̣и-бха̄джа̄; ЧЧ Мадхья 15.213 — Пури, Сарвабхаума: пхула-бад̣ӣ, пат̣ола-бха̄джа̄; ЧЧ Антья 10.136–137 — Пури: бхр̣ш̣т̣а-пат̣ола, бхр̣ш̣т̣а пхула-бад̣ӣ — «по вкусу Господа»",
+   "storyEn": "Patol (the pointed gourd) is fried, and with it puffy bari (phula-badi), fried too. This is one of the dishes the hagiographies name outright as the Lord’s favourites.\n\nWhere and to whom it was served: CC Madhya 3.47 — Shantipur: patola-phula-badi-bhaja; CC Madhya 15.213 — Puri, Sarvabhauma: phula-badi, patola-bhaja; CC Antya 10.136–137 — Puri: bhrishta-patola, bhrishta phula-badi — ‘to the Lord’s liking’",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Амиш 1902, с. ~196 («патол бхаджа»); бади — с. 351–354 — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Amish 1902, p. ~196 (‘patol bhaja’); bari — pp. 351–354 — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "rice"
+  },
+  {
+   "id": "gl-shak",
+   "base": "gl-shak",
+   "title": "Шак — тушёная зелень, любимое блюдо Господа",
+   "titleEn": "Shak — stewed greens, the Lord’s favourite",
+   "kind": "side",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 20,
+   "cook": 25,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "зелень: марь белая (вастука, бетхо), листья джута (пат), водяной шпинат (калми) или иная съедобная листва",
+     "nameEn": "greens: lamb’s quarters (vastuka, betho), jute leaves (pat), water spinach (kalmi) or other edible leaves",
+     "q": 650,
+     "u": "g",
+     "scale": "lin",
+     "note": "600–700 г",
+     "noteEn": "600–700 g"
+    },
+    {
+     "name": "горчичное масло",
+     "nameEn": "mustard oil",
+     "q": 2,
+     "u": "tbsp",
+     "scale": "lin"
+    },
+    {
+     "name": "тмин или пять пряностей",
+     "nameEn": "cumin or five-spice phoron",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "свежий имбирь, тёртый (для вастуки)",
+     "nameEn": "fresh ginger, grated (for vastuka)",
+     "q": 1,
+     "u": "tbsp",
+     "scale": "spice"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "note": "по вкусу",
+     "noteEn": "to taste"
+    },
+    {
+     "name": "для горького шака — бади",
+     "nameEn": "for bitter greens — bari",
+     "q": 8,
+     "u": "pcs",
+     "scale": "lin"
+    },
+    {
+     "name": "щепоть гура",
+     "nameEn": "a pinch of gur",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "lin"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Зелень перебери, отрежь грубые стебли, вымой в нескольких водах и мелко нарежь.",
+     "tEn": "Pick over the greens, cut off tough stalks, wash in several waters and chop fine."
+    },
+    {
+     "t": "Разогрей масло, брось тмин или пхорон, затем имбирь.",
+     "tEn": "Heat the oil, drop in cumin or phoron, then the ginger."
+    },
+    {
+     "t": "Положи шак, посоли, накрой — зелень даст сок.",
+     "tEn": "Add the shak and salt, cover — the greens will give up their juice."
+    },
+    {
+     "t": "Томи без крышки, помешивая, пока вода не уйдёт и зелень не станет мягкой.",
+     "tEn": "Cook uncovered, stirring, until the water is gone and the greens are soft."
+    },
+    {
+     "t": "Горькую зелень (хинче, гиме) жарь с обжаренными бади и щепотью гура.",
+     "tEn": "Bitter greens (hinche, gime) are fried with fried bari and a pinch of gur."
+    }
+   ],
+   "tips": [
+    "Как подносить: Каждый вид шака — в своей чашечке; ставь их рядом, как ставила Шачи. Лист туласи на каждую.",
+    "Названия трав житий отождествлены не все: ачьюта, кала, салинча — вопрос к ботанику (см. mc-shak). Анахронизмов нет."
+   ],
+   "tipsEn": [
+    "Offering: Each kind of shak in its own cup; set them side by side, as Shachi did. A tulasi leaf on each.",
+    "Not all the herbs of the hagiographies are identified: achyuta, kala, salincha remain for a botanist (see mc-shak). No anachronisms."
+   ],
+   "story": "Зелень разных видов, тушёная; вастуку готовят с имбирём (са̄рдрака). Господь говорит, что ачьюта-шак даёт привязанность к Кришне, а салинча и хеленча хранят от болезней (ЧБ Антья 4.296–298).\n\nГде и кому подавали: ЧБ Антья 4.279–299 — Шантипур: Шачи готовит двадцать видов шака; Господь ест его не переставая и славит: ачьюта, патала, вастука, кала, салинча, хеленча; ЧЧ Мадхья 3.45 — Шантипур: са̄рдрака ва̄стука-ш́а̄ка — вастука с имбирём; ЧЧ Мадхья 15.55 — Навадвипа: шак в подношении Шачи Шалаграме; ЧЧ Мадхья 15.210 — Пури, Сарвабхаума: даш́а-прака̄ра ш́а̄ка — десять видов",
+   "storyEn": "Greens of many kinds, stewed; vastuka is cooked with ginger (sardraka). The Lord says achyuta-shak gives attachment to Krishna, and salincha and helencha guard against illness (CB Antya 4.296–298).\n\nWhere and to whom it was served: CB Antya 4.279–299 — Shantipur: Shachi cooks twenty kinds of shak; the Lord eats it without stopping and praises achyuta, patala, vastuka, kala, salincha, helencha; CC Madhya 3.45 — Shantipur: sardraka vastuka-shaka — vastuka with ginger; CC Madhya 15.55 — Navadvipa: shak in Shachi’s offering to Shalagrama; CC Madhya 15.210 — Puri, Sarvabhauma: dasha-prakara shaka — ten kinds",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Амиш 1902, с. 194 и сл. («шак бхаджа»; вастука — с имбирём; джутовый шак — с рисовой пастой, № 156); Пак-пранали (общее правило) — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Amish 1902, pp. 194 ff. (‘shak bhaja’; vastuka with ginger; jute greens with rice paste, no. 156); Pak-pranali (general rule) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "tulasi"
+  },
+  {
+   "id": "gl-mocha-ghanta",
+   "base": "gl-mocha-ghanta",
+   "title": "Моча-гханта — банановое соцветие в гхи",
+   "titleEn": "Mocha-ghanta — banana flower cooked in ghee",
+   "kind": "main",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 250,
+   "prep": 45,
+   "cook": 35,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "банановое соцветие",
+     "nameEn": "banana flower",
+     "q": 1,
+     "u": "pcs",
+     "scale": "lin",
+     "note": "1 крупное (≈ 450 г очищенных цветков)",
+     "noteEn": "1 large (≈ 450 g cleaned florets)"
+    },
+    {
+     "name": "паста тмина с чёрным перцем",
+     "nameEn": "cumin and black-pepper paste",
+     "q": 1,
+     "u": "tsp",
+     "scale": "spice",
+     "note": "1 ч. л. (≈ 6 г)",
+     "noteEn": "1 tsp (≈ 6 g)"
+    },
+    {
+     "name": "паста кориандра",
+     "nameEn": "coriander paste",
+     "q": 1,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "q": 1,
+     "u": "tsp",
+     "scale": "salt"
+    },
+    {
+     "name": "гур или кханда",
+     "nameEn": "gur or khanda",
+     "q": 1,
+     "u": "tsp",
+     "scale": "lin"
+    },
+    {
+     "name": "молоко",
+     "nameEn": "milk",
+     "q": 120,
+     "u": "ml",
+     "scale": "lin"
+    },
+    {
+     "name": "гхи",
+     "nameEn": "ghee",
+     "q": 4,
+     "u": "tbsp",
+     "scale": "lin",
+     "note": "4 ст. л. (≈ 60 г)",
+     "noteEn": "4 tbsp (≈ 60 g)"
+    },
+    {
+     "name": "хинг",
+     "nameEn": "hing",
+     "q": 1,
+     "u": "pinch",
+     "scale": "spice"
+    },
+    {
+     "name": "лавровый лист",
+     "nameEn": "bay leaf",
+     "q": 1,
+     "u": "pcs",
+     "scale": "spice"
+    },
+    {
+     "name": "цельный тмин",
+     "nameEn": "whole cumin",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "рисовая мука, подсушенная на сухой сковороде",
+     "nameEn": "rice flour, toasted in a dry pan",
+     "q": 1,
+     "u": "tbsp",
+     "scale": "lin"
+    },
+    {
+     "name": "тёртый имбирь (вместо чили)",
+     "nameEn": "grated ginger (instead of chilli)",
+     "q": 1,
+     "u": "tsp",
+     "scale": "spice"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Сними красные лепестки, вынь из каждого цветка жёсткую тычинку и прозрачную плёнку; мелко нарежь и сразу клади в воду с щепотью куркумы.",
+     "tEn": "Strip off the red bracts, pull the hard stamen and clear sheath from each floret; chop fine and drop at once into water with a pinch of turmeric."
+    },
+    {
+     "t": "Вари в глиняном горшке (никогда не в железном — почернеет) около 20 минут, откинь, отожми и разомни руками.",
+     "tEn": "Boil in a clay pot (never iron — it blackens) about 20 minutes, drain, squeeze and mash by hand.",
+     "timer": 1200
+    },
+    {
+     "t": "Смешай с пастами, солью, гуром, имбирём и молоком.",
+     "tEn": "Mix with the pastes, salt, gur, ginger and milk."
+    },
+    {
+     "t": "Раскали гхи, брось лавровый лист, тмин и разведённый хинг — и сразу вывали мочу, накрой.",
+     "tEn": "Heat the ghee, drop in bay leaf, cumin and dissolved hing — and tip in the mocha at once; cover."
+    },
+    {
+     "t": "Помешивай, пока не загустеет и не начнёт отставать от стенок; посыпь поджаренной мукой.",
+     "tEn": "Stir until thick and leaving the sides; sprinkle with the toasted flour."
+    }
+   ],
+   "tips": [
+    "Как подносить: Подаётся горячей, в чашечке из банановой коры — от того же дерева, что дало цветок. Лист туласи.",
+    "⚠ В книге — зелёный чили: заменён имбирём (можно длинным перцем). Чистить мочу — работа для всех женщин дома: руки смазывают маслом, иначе чернеют."
+   ],
+   "tipsEn": [
+    "Offering: Served hot, in a cup of banana bark — from the same tree that gave the flower. A tulasi leaf.",
+    "⚠ The book has green chilli: replaced by ginger (or long pepper). Cleaning mocha is work for all the women of the house: hands are oiled first or they blacken."
+   ],
+   "story": "Из бананового соцветия (моча̄) делали два блюда: густое тушёное «гханта» и жареное «бхаджа». Способ не описан.\n\nГде и кому подавали: ЧЧ Мадхья 3.48 — Шантипур: моча̄-гхан̣т̣а; ЧЧ Мадхья 15.55 — Навадвипа: в подношении Шачи — любимое Нимая; ЧЧ Мадхья 15.211 — Пури, Сарвабхаума: моча̄-гхан̣т̣а, моча̄-бха̄джа̄ — тушёное и жареное соцветие",
+   "storyEn": "Two dishes were made of the banana flower (mocha): a thick stew, ‘ghanta’, and a fry, ‘bhaja’. The method is not described.\n\nWhere and to whom it was served: CC Madhya 3.48 — Shantipur: mocha-ghanta; CC Madhya 15.55 — Navadvipa: in Shachi’s offering — Nimai’s favourite; CC Madhya 15.211 — Puri, Sarvabhauma: mocha-ghanta, mocha-bhaja — stewed and fried flower",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Амиш 1902, с. 329–330 («мочар гханта») — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Amish 1902, pp. 329–330 (‘mochar ghanta’) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "rice"
+  },
+  {
+   "id": "gl-dugdha-lau",
+   "base": "gl-dugdha-lau",
+   "title": "Лау в молоке с чёрным перцем",
+   "titleEn": "Lau gourd in milk with black pepper",
+   "kind": "main",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "servings": 4,
+   "portion": 250,
+   "prep": 15,
+   "cook": 30,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "молодая лау (горлянка)",
+     "nameEn": "young lau (bottle gourd)",
+     "q": 1,
+     "u": "pcs",
+     "scale": "lin",
+     "note": "1 небольшая (≈ 700 г)",
+     "noteEn": "1 small (≈ 700 g)"
+    },
+    {
+     "name": "молоко",
+     "nameEn": "milk",
+     "q": 400,
+     "u": "ml",
+     "scale": "lin"
+    },
+    {
+     "name": "гхи",
+     "nameEn": "ghee",
+     "q": 2,
+     "u": "tbsp",
+     "scale": "lin"
+    },
+    {
+     "name": "лавровый лист",
+     "nameEn": "bay leaf",
+     "q": 2,
+     "u": "pcs",
+     "scale": "spice"
+    },
+    {
+     "name": "цельный тмин",
+     "nameEn": "whole cumin",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "свежемолотый чёрный перец",
+     "nameEn": "freshly ground black pepper",
+     "q": 1,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "фенхель (маури)",
+     "nameEn": "fennel (mauri)",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "кханда или гур",
+     "nameEn": "khanda or gur",
+     "q": 1.5,
+     "u": "tsp",
+     "scale": "lin",
+     "note": "1–2 ч. л.",
+     "noteEn": "1–2 tsp"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "note": "по вкусу",
+     "noteEn": "to taste"
+    },
+    {
+     "name": "рисовая мука",
+     "nameEn": "rice flour",
+     "q": 1,
+     "u": "tsp",
+     "scale": "lin"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Лау очисти, удали семена, нарежь тонкой соломкой; отвари в воде несколько минут и откинь.",
+     "tEn": "Peel the lau, remove the seeds and cut it into fine shreds; boil a few minutes in water and drain."
+    },
+    {
+     "t": "В гхи брось лавровый лист и тмин, затем лау; помешивай, пока не обсохнет.",
+     "tEn": "Drop bay leaf and cumin into ghee, then the lau; stir until it dries."
+    },
+    {
+     "t": "Влей молоко, посоли, добавь кханду и фенхель; томи на тихом огне — у Кхулланы «на огне два данда», около часа, — пока молоко не загустеет.",
+     "tEn": "Pour in the milk, salt, add khanda and fennel; simmer gently — with Khullana ‘two dandas on the fire’, about an hour — until the milk thickens."
+    },
+    {
+     "t": "Разведи рисовую муку в ложке молока и загусти; в конце щедро поперчи.",
+     "tEn": "Loosen the rice flour in a spoon of milk and thicken; pepper generously at the end."
+    }
+   ],
+   "tips": [
+    "Как подносить: Лау для Господа срывают с плети, не давая ей коснуться земли; чашечку ставь рядом с рисом, перец — в самом блюде, не отдельно. Лист туласи.",
+    "Сочетание «молоко + чёрный перец» засвидетельствовано житием прямо; приёмы варки — из книг XIX в. ⚠ «Гарам масалу» (корица, гвоздика) в конце, которую дают книги, опускаем; чили — нет. Тот же способ годится для кушманды (восковой тыквы)."
+   ],
+   "tipsEn": [
+    "Offering: Lau for the Lord is cut from the vine without letting it touch the ground; set the cup beside the rice — the pepper goes in the dish, not on the side. A tulasi leaf.",
+    "The pairing of milk and black pepper is attested by the hagiography itself; the cooking technique is from 19th-c. books. ⚠ The final ‘garam masala’ (cinnamon, clove) of the books is omitted; no chilli. The same method serves for kushmanda (ash gourd)."
+   ],
+   "story": "Тыкву-горлянку (ла̄у, тумбӣ) или тыкву-кушманду варят в молоке; острота — от чёрного перца. Это блюдо бедного Шридхары, которое Господь сам выбирал.\n\nГде и кому подавали: ЧБ Ади 12.205 — Навадвипа: тыкву-лау с крыши Шридхары Господь ел «сварив с молоком и чёрным перцем» (дугдха-маричера джха̄ле); ЧЧ Мадхья 3.48 — Шантипур: дугдха-куш̣ма̄н̣д̣а — тыква в молоке; ЧЧ Мадхья 15.211 — Пури, Сарвабхаума: дугдха-тумбӣ, дугдха-куш̣ма̄н̣д̣а",
+   "storyEn": "The bottle gourd (lau, tumbi) or the kushmanda pumpkin is cooked in milk, made hot with black pepper. It is poor Shridhara’s dish, which the Lord chose for Himself.\n\nWhere and to whom it was served: CB Adi 12.205 — Navadvipa: the lau from Shridhara’s roof the Lord ate ‘cooked with milk and black pepper’ (dugdha-maricera jhale); CC Madhya 3.48 — Shantipur: dugdha-kushmanda — pumpkin in milk; CC Madhya 15.211 — Puri, Sarvabhauma: dugdha-tumbi, dugdha-kushmanda",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Пак-пранали, с. 78 («лауэр гханта», нирамиш); Амиш 1902, с. 322–323; Мукундарам, «Чанди-мангал», изд. 1868, с. 101 (лау в молоке с кхандой и фенхелем) — по житию",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Pak-pranali, p. 78 (‘lauer ghanta’, niramish); Amish 1902, pp. 322–323; Mukundaram, Chandi-mangal, 1868 ed., p. 101 (lau in milk with khanda and fennel) — from the hagiography",
+   "tone": "rice"
+  },
+  {
+   "id": "gl-bari",
+   "base": "gl-bari",
+   "title": "Бади — сушёные шарики из урада (пхула-бади и кумра-бади)",
+   "titleEn": "Bari — sun-dried urad drops (phula-bari and kumra-bari)",
+   "kind": "savory",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 60,
+   "prep": 30,
+   "cook": 20,
+   "lead": 48,
+   "ingredients": [
+    {
+     "name": "урад-дал без шелухи",
+     "nameEn": "skinned urad dal",
+     "q": 250,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "восковая тыква (для кумра-бади)",
+     "nameEn": "ash gourd (for kumra-bari)",
+     "q": 250,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "хинг",
+     "nameEn": "hing",
+     "q": 1,
+     "u": "pinch",
+     "scale": "spice"
+    },
+    {
+     "name": "тмин молотый",
+     "nameEn": "ground cumin",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "salt"
+    },
+    {
+     "name": "горчичное масло для ткани",
+     "nameEn": "mustard oil for the cloth",
+     "q": 1,
+     "u": "tsp",
+     "scale": "lin"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Урад замочи на ночь; утром отмой остатки шелухи в большой воде (лучше в пруду).",
+     "tEn": "Soak the urad overnight; in the morning wash off the last husks in plenty of water (a pond is best)."
+    },
+    {
+     "t": "Разотри на камне-шиле в густую пасту, почти без воды.",
+     "tEn": "Grind on the shil stone to a thick paste with hardly any water."
+    },
+    {
+     "t": "Для пхула-бади: взбивай пасту горстью, пока она не побелеет и капля не станет держаться на воде.",
+     "tEn": "For phula-bari: whip the paste by the handful until it turns white and a drop floats on water."
+    },
+    {
+     "t": "Для кумра-бади: тыкву натри, слегка подсуши на веялке, отожми и вмешай в пасту с хингом, тмином и солью; тоже взбей.",
+     "tEn": "For kumra-bari: grate the gourd, half-dry it on the winnowing fan, squeeze and work it into the paste with hing, cumin and salt; whip as well."
+    },
+    {
+     "t": "Капай пасту пальцами на смазанную маслом ткань, острым хвостиком вверх; суши на солнце 2–3 дня, переворачивая.",
+     "tEn": "Drop the paste with your fingers onto an oiled cloth, peak upward; sun-dry 2–3 days, turning."
+    },
+    {
+     "t": "Храни в глиняном горшке; перед едой жарь на слабом огне.",
+     "tEn": "Store in a clay pot; fry over a low fire before eating."
+    }
+   ],
+   "tips": [
+    "Как подносить: Бади сами по себе не подносят — их жарят в день стряпни и кладут к патолам, в шукту, в тыкву. Сушат их в чистом дворе, накрыв от ворон и пыли.",
+    "Бади ставят в начале холодного сезона, в ясные дни. Анахронизмов нет."
+   ],
+   "tipsEn": [
+    "Offering: Bari are not offered on their own — they are fried on the cooking day and added to patol, shukta, pumpkin. They are dried in a clean yard, covered from crows and dust.",
+    "Bari are made at the start of the cool season, on clear days. No anachronisms."
+   ],
+   "story": "Бади бывают пышные (пхула) и с тыквой (куш̣ма̄н̣д̣а-бад̣ӣ); их жарят и кладут в овощные блюда. Как их делают, житие не говорит — это заготовка, которую хозяйка держит в доме весь год.\n\nГде и кому подавали: ЧЧ Мадхья 3.47 — Шантипур: пат̣ола-пхула-бад̣и-бха̄джа̄; ЧЧ Мадхья 15.212–213 — Пури, Сарвабхаума: вр̣ддха куш̣ма̄н̣д̣а-бад̣ӣ, пхула-бад̣ӣ; ЧЧ Антья 10.137 — Пури: бхр̣ш̣т̣а пхула-бад̣ӣ — среди любимого Господом",
+   "storyEn": "Bari come puffy (phula) and with pumpkin (kushmanda-badi); they are fried and put into vegetable dishes. The hagiography does not say how they are made — it is a store the housewife keeps all year.\n\nWhere and to whom it was served: CC Madhya 3.47 — Shantipur: patola-phula-badi-bhaja; CC Madhya 15.212–213 — Puri, Sarvabhauma: vriddha kushmanda-badi, phula-badi; CC Antya 10.137 — Puri: bhrishta phula-badi — among the Lord’s favourites",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Амиш 1902, с. 351–354 («кумра-бари»); Пак-пранали, с. 59 (крепкие бади кладут в начале, пышные — в конце) — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Amish 1902, pp. 351–354 (‘kumra-bari’); Pak-pranali, p. 59 (hard bari go in first, puffy ones at the end) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "turmeric"
+  },
+  {
+   "id": "gl-kushmanda-bari",
+   "base": "gl-kushmanda-bari",
+   "title": "Спелая тыква с бади",
+   "titleEn": "Ripe pumpkin with bari",
+   "kind": "main",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 250,
+   "prep": 15,
+   "cook": 30,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "спелая тыква (кушманда, «мишти кумро»)",
+     "nameEn": "ripe pumpkin (kushmanda, ‘mishti kumro’)",
+     "q": 600,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "бади",
+     "nameEn": "bari",
+     "q": 12,
+     "u": "pcs",
+     "scale": "lin"
+    },
+    {
+     "name": "горчичное масло",
+     "nameEn": "mustard oil",
+     "q": 2,
+     "u": "tbsp",
+     "scale": "lin"
+    },
+    {
+     "name": "пять пряностей (пхорон)",
+     "nameEn": "five-spice phoron",
+     "q": 1,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "куркума",
+     "nameEn": "turmeric",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "note": "по вкусу",
+     "noteEn": "to taste"
+    },
+    {
+     "name": "паста имбиря",
+     "nameEn": "ginger paste",
+     "q": 1,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "гур",
+     "nameEn": "gur",
+     "q": 1,
+     "u": "tsp",
+     "scale": "lin"
+    },
+    {
+     "name": "гхи",
+     "nameEn": "ghee",
+     "q": 1,
+     "u": "tsp",
+     "scale": "lin"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Тыкву нарежь кубиками с частью кожуры — так не разварится.",
+     "tEn": "Cut the pumpkin into cubes with some of the rind — it will not fall apart."
+    },
+    {
+     "t": "Обжарь бади в масле и отложи.",
+     "tEn": "Fry the bari in the oil and set aside."
+    },
+    {
+     "t": "В масло брось пхорон, затем тыкву, куркуму и соль; жарь, пока края не зарумянятся.",
+     "tEn": "Drop phoron into the oil, then the pumpkin, turmeric and salt; fry till the edges brown."
+    },
+    {
+     "t": "Добавь имбирь и немного воды, накрой и томи, пока тыква не станет мягкой.",
+     "tEn": "Add the ginger and a little water, cover and cook until soft."
+    },
+    {
+     "t": "Положи бади и гур, дай им пропитаться; в конце — ложка гхи.",
+     "tEn": "Add the bari and gur and let them soak; finish with a spoon of ghee."
+    }
+   ],
+   "tips": [
+    "Как подносить: В чашечку из банановой коры; бади — сверху, чтобы были видны. Лист туласи.",
+    "Перевод ЧЧ Мадхья 15.212 даёт «кусочки горохового теста» — это и есть бади. Анахронизмов нет."
+   ],
+   "tipsEn": [
+    "Offering: Into a banana-bark cup, bari on top so that they show. A tulasi leaf.",
+    "The Russian rendering of CC Madhya 15.212 calls bari ‘bits of pea dough’. No anachronisms."
+   ],
+   "story": "Спелую (вр̣ддха) тыкву-кушманду готовят с бади. Других подробностей нет.\n\nГде и кому подавали: ЧЧ Мадхья 3.45 — Шантипур: куш̣ма̄н̣д̣а-бад̣и; ЧЧ Мадхья 15.212 — Пури, Сарвабхаума: вр̣ддха куш̣ма̄н̣д̣а-бад̣ӣра вйан̃джана апа̄ра — без счёта блюд из спелой тыквы с бади",
+   "storyEn": "Ripe (vriddha) kushmanda pumpkin is cooked with bari. No other detail.\n\nWhere and to whom it was served: CC Madhya 3.45 — Shantipur: kushmanda-badi; CC Madhya 15.212 — Puri, Sarvabhauma: vriddha kushmanda-badira vyanjana apara — countless dishes of ripe pumpkin with bari",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Реконструкция по житию и общему правилу «чхечки/гханта» Пак-пранали (с. 59–63); Мукундарам, изд. 1868, с. 100 (тыква в доме Кхулланы) — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Reconstructed from the hagiography and Pak-pranali’s general ‘chhechki/ghanta’ rule (pp. 59–63); Mukundaram, 1868 ed., p. 100 (pumpkin in Khullana’s house) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "rice"
+  },
+  {
+   "id": "gl-mankachu",
+   "base": "gl-mankachu",
+   "title": "Манакачу — размятое таро с горчицей",
+   "titleEn": "Mankachu — mashed giant taro with mustard",
+   "kind": "main",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 250,
+   "prep": 20,
+   "cook": 30,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "клубень ман-качу (гигантского таро)",
+     "nameEn": "man-kachu (giant taro) corm",
+     "q": 250,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "паста горчицы",
+     "nameEn": "mustard paste",
+     "q": 1,
+     "u": "tbsp",
+     "scale": "spice",
+     "note": "1 ст. л. (≈ 12 г)",
+     "noteEn": "1 tbsp (≈ 12 g)"
+    },
+    {
+     "name": "сырое горчичное масло",
+     "nameEn": "raw mustard oil",
+     "q": 1,
+     "u": "tbsp",
+     "scale": "lin"
+    },
+    {
+     "name": "порошок сушёного зелёного манго (амчур) или ягод кул",
+     "nameEn": "dried green-mango (amchur) or kul-berry powder",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "lin"
+    },
+    {
+     "name": "либо сок лимона",
+     "nameEn": "or lemon juice",
+     "q": 1,
+     "u": "tbsp",
+     "scale": "lin"
+    },
+    {
+     "name": "тёртый имбирь (вместо чили)",
+     "nameEn": "grated ginger (instead of chilli)",
+     "q": 1,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "note": "по вкусу",
+     "noteEn": "to taste"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Ман-качу очисти, смазав руки маслом, и нарежь на 4–5 кусков.",
+     "tEn": "Peel the man-kachu with oiled hands and cut into 4–5 pieces."
+    },
+    {
+     "t": "Вари около 20 минут до мягкости, откинь и разомни.",
+     "tEn": "Boil about 20 minutes till soft, drain and mash.",
+     "timer": 1200
+    },
+    {
+     "t": "Смешай с пастой горчицы, маслом, солью, имбирём и кислым.",
+     "tEn": "Mix with the mustard paste, oil, salt, ginger and the sour element."
+    },
+    {
+     "t": "Для ломтиков-ча̄кӣ: отварные кружки обжарь в масле с солью и куркумой.",
+     "tEn": "For chaki slices: fry boiled rounds in oil with salt and turmeric."
+    }
+   ],
+   "tips": [
+    "Как подносить: Ставят рядом с простым рисом. Ман-качу «щиплет рот», если сварено мало, — поэтому кислое и гур кладут не скупясь; пробовать нельзя, вари дольше.",
+    "Едят в начале трапезы, с простым рисом, а не с рисом в гхи (Амиш). Зимой кубики ман-качу кладут в мунг-дал. ⚠ Чили в книге заменён имбирём."
+   ],
+   "tipsEn": [
+    "Offering: Set next to the plain rice. Under-cooked man-kachu ‘stings the mouth’, so be generous with the sour and the gur; you may not taste, so cook it longer.",
+    "Eaten at the start of the meal, with plain rice, not ghee-rice (Amish). In winter man-kachu cubes go into mung dal. ⚠ The book’s chilli is replaced by ginger."
+   ],
+   "story": "Гигантское таро (ма̄на-качу) подавали ломтиками (ча̄кӣ), с тыквой.\n\nГде и кому подавали: ЧЧ Мадхья 3.45, 3.47 — Шантипур: ма̄накачу, куш̣ма̄н̣д̣а-ма̄нача̄ки; ЧЧ Мадхья 15.213 — Пури, Сарвабхаума: куш̣ма̄н̣д̣а ма̄на-ча̄кӣ — ломтики тыквы и ман-кочу",
+   "storyEn": "Giant taro (mana-kachu) was served in slices (chaki), with pumpkin.\n\nWhere and to whom it was served: CC Madhya 3.45, 3.47 — Shantipur: manakachu, kushmanda-manachaki; CC Madhya 15.213 — Puri, Sarvabhauma: kushmanda mana-chaki — slices of pumpkin and man-kochu",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Амиш 1902, с. 176–177 («манкачу бхате») — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Amish 1902, pp. 176–177 (‘mankachu bhate’) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "rice"
+  },
+  {
+   "id": "gl-mudga-supa",
+   "base": "gl-mudga-supa",
+   "title": "Мудга-супа — дал из жареного мунга",
+   "titleEn": "Mudga-supa — roasted mung dal",
+   "kind": "soup",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 200,
+   "prep": 10,
+   "cook": 40,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "мунг-дал («сона-муг», золотистый)",
+     "nameEn": "mung dal (‘sona-mug’, golden)",
+     "q": 200,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "вода",
+     "nameEn": "water",
+     "q": 1.2,
+     "u": "l",
+     "scale": "lin"
+    },
+    {
+     "name": "паста куркумы",
+     "nameEn": "turmeric paste",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "паста имбиря",
+     "nameEn": "ginger paste",
+     "q": 1,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "паста тмина с чёрным перцем",
+     "nameEn": "cumin and black-pepper paste",
+     "q": 1,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "note": "по вкусу",
+     "noteEn": "to taste"
+    },
+    {
+     "name": "гур",
+     "nameEn": "gur",
+     "q": 1,
+     "u": "tsp",
+     "scale": "lin"
+    },
+    {
+     "name": "молоко",
+     "nameEn": "milk",
+     "q": 50,
+     "u": "ml",
+     "scale": "lin"
+    },
+    {
+     "name": "гхи",
+     "nameEn": "ghee",
+     "q": 1,
+     "u": "tbsp",
+     "scale": "lin"
+    },
+    {
+     "name": "лавровый лист",
+     "nameEn": "bay leaf",
+     "q": 2,
+     "u": "pcs",
+     "scale": "spice"
+    },
+    {
+     "name": "цельный тмин",
+     "nameEn": "whole cumin",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "spice"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Мунг обжарь на сухой сковороде, помешивая, до золотистого запаха; промой.",
+     "tEn": "Dry-roast the mung, stirring, until it smells golden; wash it."
+    },
+    {
+     "t": "Засыпь в уже кипящую воду; когда поднимется пена, сними её и добавь пасту куркумы.",
+     "tEn": "Tip it into water already boiling; when the foam rises, skim it and add the turmeric paste."
+    },
+    {
+     "t": "Когда зёрна разварятся, взбей дал мутовкой.",
+     "tEn": "When the grains are soft, whisk the dal with the churning stick."
+    },
+    {
+     "t": "Положи пасты тмина-перца и имбиря, соль, гур и молоко; дай вскипеть.",
+     "tEn": "Add the cumin-pepper and ginger pastes, salt, gur and milk; bring to the boil."
+    },
+    {
+     "t": "В гхи брось лавровый лист и тмин и влей в дал под крышку.",
+     "tEn": "Fry bay leaf and cumin in ghee and pour it into the dal under the lid."
+    }
+   ],
+   "tips": [
+    "Как подносить: Дал ставят в глиняной чашечке справа от риса. Камень, на котором растирали пасты, моют перед стряпнёй для Господа особо.",
+    "У Мукундарама Кхуллана варит мунг на соке сахарного тростника, а Шива — на воде молодого кокоса (изд. 1868, с. 18, 101) — так можно и для праздника. ⚠ Паста чили из книги опущена. Урад-дал (ма̄ш̣а) варят так же, но дольше, и с фенхелем и имбирём."
+   ],
+   "tipsEn": [
+    "Offering: The dal stands in a clay cup to the right of the rice. The stone for the pastes is washed specially before cooking for the Lord.",
+    "In Mukundaram Khullana cooks mung in sugar-cane juice and Shiva wants it in green-coconut water (ed. 1868, pp. 18, 101) — a festive option. ⚠ The book’s chilli paste is omitted. Urad (masha) is cooked the same way, longer, with fennel and ginger."
+   ],
+   "story": "Дал из мунга (и урада), зерно предварительно обжарено (бхр̣ш̣т̣а).\n\nГде и кому подавали: ЧЧ Мадхья 3.44 — Шантипур: мудга-сӯпа вокруг горы риса; ЧЧ Мадхья 15.214 — Пури, Сарвабхаума: бхр̣ш̣т̣а-ма̄ш̣а-мудга-сӯпа амр̣та ниндайа — суп из жареного урада и мунга «посрамляет нектар»; ЧЧ Антья 10.137 — Пури: мудга-д̣а̄ли-сӯпа — среди любимого Господом",
+   "storyEn": "A dal of mung (and urad), the grain roasted first (bhrishta).\n\nWhere and to whom it was served: CC Madhya 3.44 — Shantipur: mudga-supa around the rice mound; CC Madhya 15.214 — Puri, Sarvabhauma: bhrishta-masha-mudga-supa amrita nindaya — soup of roasted urad and mung ‘puts nectar to shame’; CC Antya 10.137 — Puri: mudga-dali-supa — among the Lord’s favourites",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Пак-пранали, с. 116 («сонамуг»: «немного сладкого и молока делают мунг-дал вкуснее») — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Pak-pranali, p. 116 (‘sonamug’: ‘a little sweet and milk make mung dal tastier’) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "turmeric"
+  },
+  {
+   "id": "gl-ada-lembu",
+   "base": "gl-ada-lembu",
+   "title": "Свежий имбирь с лимоном и солью",
+   "titleEn": "Fresh ginger with lemon and salt",
+   "kind": "side",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 10,
+   "cook": 0,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "молодой свежий имбирь",
+     "nameEn": "young fresh ginger",
+     "q": 60,
+     "u": "g",
+     "scale": "spice"
+    },
+    {
+     "name": "лимон-каламба или лайм",
+     "nameEn": "kalamba lemon or lime",
+     "q": 2,
+     "u": "pcs",
+     "scale": "lin"
+    },
+    {
+     "name": "соль (каменная или морская)",
+     "nameEn": "salt (rock or sea)",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "salt"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Имбирь поскобли краем раковины или ножом, нарежь тонкими пластинками или соломкой.",
+     "tEn": "Scrape the ginger with the edge of a shell or a knife; cut into thin slices or slivers."
+    },
+    {
+     "t": "Лимоны разрежь на четвертинки.",
+     "tEn": "Quarter the lemons."
+    },
+    {
+     "t": "Сбрызни имбирь лимонным соком, посоли; лимоны положи рядом — каждый выжмет сам.",
+     "tEn": "Squeeze a little lemon over the ginger and salt it; lay the lemons beside it — each will squeeze his own."
+    }
+   ],
+   "tips": [
+    "Как подносить: Горсточку имбиря и дольки лимона кладут на край листа, у риса; соль — щепотью отдельно. Лист туласи.",
+    "Имбирь с солью перед едой будит аппетит; с простоквашей и рисом это любимая трапеза Господа (см. rc-dadhi-bhat)."
+   ],
+   "tipsEn": [
+    "Offering: A little heap of ginger and the lemon wedges go at the edge of the leaf by the rice; salt in a separate pinch. A tulasi leaf.",
+    "Ginger with salt before a meal wakes the appetite; with curd and rice it is the Lord’s favourite meal (see rc-dadhi-bhat)."
+   ],
+   "story": "Свежий имбирь (а̄да̄) кусочками (кхан̣д̣а) с лимоном (лембу) и солью — простая закуска, которую Господь любил больше дорогих яств.\n\nГде и кому подавали: ЧЧ Мадхья 15.55 — Навадвипа: Шачи подносит Шалаграме лембу-а̄да̄-кхан̣д̣а — кусочки имбиря с лимоном; ЧЧ Мадхья 3.45 — Шантипур: са̄рдрака — «с имбирём» (в переводе — «имбирный салат»); ЧЧ Антья 10.135, 10.149 — Пури: а̄да̄, лаван̣а, лембу на обедах у преданных; Чайтанья Дас приносит имбирь, лимон и соль — и Господь доволен",
+   "storyEn": "Fresh ginger (ada) in pieces (khanda) with lemon (lembu) and salt — a simple relish the Lord loved more than costly fare.\n\nWhere and to whom it was served: CC Madhya 15.55 — Navadvipa: Shachi offers Shalagrama lembu-ada-khanda — ginger pieces with lemon; CC Madhya 3.45 — Shantipur: sardraka — ‘with ginger’ (rendered as ‘ginger salad’); CC Antya 10.135, 10.149 — Puri: ada, lavana, lembu at the devotees’ dinners; Chaitanya Das brings ginger, lemon and salt — and the Lord is pleased",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (состав дан полностью) — по житию",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (full list of ingredients) — from the hagiography",
+   "tone": "tulasi"
+  },
+  {
+   "id": "gl-phula-bara",
+   "base": "gl-phula-bara",
+   "title": "Пхула-бада — пышные лепёшки из мунга и урада",
+   "titleEn": "Phula-bada — puffy mung and urad fritters",
+   "kind": "savory",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 60,
+   "prep": 20,
+   "cook": 30,
+   "lead": 4,
+   "ingredients": [
+    {
+     "name": "мунг-дал или урад-дал без шелухи",
+     "nameEn": "skinned mung or urad dal",
+     "q": 200,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "тёртый имбирь",
+     "nameEn": "grated ginger",
+     "q": 1,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "хинг",
+     "nameEn": "hing",
+     "q": 1,
+     "u": "pinch",
+     "scale": "spice"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "salt"
+    },
+    {
+     "name": "горчичное масло или гхи для жарки",
+     "nameEn": "mustard oil or ghee for frying",
+     "q": 300,
+     "u": "ml",
+     "scale": "lin"
+    },
+    {
+     "name": "спелые бананы",
+     "nameEn": "ripe bananas",
+     "group": "для кала-бады",
+     "groupEn": "for kala-bada",
+     "q": 3,
+     "u": "pcs",
+     "scale": "lin"
+    },
+    {
+     "name": "рисовая мука",
+     "nameEn": "rice flour",
+     "group": "для кала-бады",
+     "groupEn": "for kala-bada",
+     "q": 100,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "гур",
+     "nameEn": "gur",
+     "group": "для кала-бады",
+     "groupEn": "for kala-bada",
+     "q": 1,
+     "u": "tbsp",
+     "scale": "lin"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Дал замочи на 4–6 часов, сними шелуху, разотри на камне в густую пасту.",
+     "tEn": "Soak the dal 4–6 hours, rub off the skins, grind on the stone to a thick paste."
+    },
+    {
+     "t": "Взбивай пасту рукой, пока не посветлеет и не станет воздушной.",
+     "tEn": "Whip the paste by hand until pale and airy."
+    },
+    {
+     "t": "Вмешай имбирь и хинг; соль клади перед самой жаркой — посоленная заранее паста даёт жёсткие бады.",
+     "tEn": "Work in the ginger and hing; salt only just before frying — paste salted early gives hard badas."
+    },
+    {
+     "t": "Опускай пасту в горячее масло небольшими оладьями, жарь до золотистого, переворачивая.",
+     "tEn": "Drop small fritters into hot oil and fry golden, turning."
+    },
+    {
+     "t": "Кала-бада: размятые бананы смешай с рисовой мукой и гуром до густоты и жарь так же.",
+     "tEn": "Kala-bada: mash ripe bananas with rice flour and gur to a thick batter and fry the same way."
+    }
+   ],
+   "tips": [
+    "Как подносить: Бады подносят тёплыми, горкой в чашечке из листа; масло, в котором жарили для Господа, ни для чего другого прежде не употребляют.",
+    "Анахронизмов нет."
+   ],
+   "tipsEn": [
+    "Offering: Badas are offered warm, heaped in a leaf cup; the oil used for the Lord’s frying is not used for anything else beforehand.",
+    "No anachronisms."
+   ],
+   "story": "Бады из мунга (мудга) и урада (ма̄ш̣а); есть и сладкие банановые (кала̄-бад̣а̄). Пышные бады (пхула-бад̣а̄) Господь ел с простоквашей и рисом.\n\nГде и кому подавали: ЧЧ Мадхья 3.50 — Шантипур: мудгабад̣а̄, ма̄ш̣абад̣а̄, кала̄бад̣а̄ миш̣т̣а; ЧЧ Мадхья 15.215 — Пури, Сарвабхаума: мудга-бад̣а̄, ма̄ш̣а-бад̣а̄, кала̄-бад̣а̄ миш̣т̣а; ЧЧ Антья 10.149 — Пури: Чайтанья Дас приносит пхула-бад̣а̄ к простокваше и рису",
+   "storyEn": "Badas of mung (mudga) and urad (masha); there are sweet banana ones too (kala-bada). Puffy badas (phula-bada) the Lord ate with curd and rice.\n\nWhere and to whom it was served: CC Madhya 3.50 — Shantipur: mudgabada, mashabada, kalabada mishta; CC Madhya 15.215 — Puri, Sarvabhauma: the same three badas; CC Antya 10.149 — Puri: Chaitanya Das brings phula-bada with the curd and rice",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Пак-пранали, с. 415–416; Амиш 1902, с. 330 (о соли) — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Pak-pranali, pp. 415–416; Amish 1902, p. 330 (on salt) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "turmeric"
+  },
+  {
+   "id": "gl-kanji-bara",
+   "base": "gl-kanji-bara",
+   "title": "Канджи-бада — бады в кислой рисовой воде",
+   "titleEn": "Kanji-bada — badas in sour rice water",
+   "kind": "savory",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 60,
+   "prep": 20,
+   "cook": 30,
+   "lead": 24,
+   "ingredients": [
+    {
+     "name": "урад-дал",
+     "nameEn": "urad dal",
+     "q": 150,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "амани (канджи) — кислая вода из-под варёного риса",
+     "nameEn": "amani (kanji) — the sour water of soaked cooked rice",
+     "q": 600,
+     "u": "ml",
+     "scale": "lin"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "note": "по вкусу",
+     "noteEn": "to taste"
+    },
+    {
+     "name": "куркума",
+     "nameEn": "turmeric",
+     "q": 1,
+     "u": "pinch",
+     "scale": "spice"
+    },
+    {
+     "name": "горчичное масло для жарки",
+     "nameEn": "mustard oil for frying",
+     "q": 200,
+     "u": "ml",
+     "scale": "lin"
+    },
+    {
+     "name": "горчица (семя)",
+     "nameEn": "mustard seed",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "листья лимона (для аромата)",
+     "nameEn": "lemon leaves (for scent)",
+     "q": 2,
+     "u": "pcs",
+     "scale": "lin",
+     "note": "2–3",
+     "noteEn": "2–3"
+    }
+   ],
+   "steps": [
+    {
+     "t": "За сутки до стряпни: остывший утренний рис залей водой на палец выше в глубоком горшке; к следующему дню вода (амани) закиснет. Для кислоты брось стручок тамаринда, для запаха — листья лимона.",
+     "tEn": "A day ahead: cover the cooled morning rice in a deep pot with water a finger above it; by the next day the water (amani) is sour. Add a tamarind pod for tartness, lemon leaves for scent."
+    },
+    {
+     "t": "Сделай урадовые бады (как rc-phula-bara) и обжарь.",
+     "tEn": "Make urad badas (as rc-phula-bara) and fry them."
+    },
+    {
+     "t": "Слей амани, посоли, подкрась куркумой; в ложке масла раскали горчицу и влей в амани.",
+     "tEn": "Pour off the amani, salt it, colour with turmeric; crackle mustard seed in a spoon of oil and pour it in."
+    },
+    {
+     "t": "Опусти горячие бады в амани и дай им напитаться час-другой.",
+     "tEn": "Drop the hot badas into the amani and let them soak an hour or two."
+    }
+   ],
+   "tips": [
+    "Как подносить: Горячий рис в воду не кладут — испортится. Для подношения Господу амани ставят из чистого риса, сваренного для этого, а не из остатков трапезы. Подавать в глиняной чашке.",
+    "Кислое охлаждает в жару. В Ориссе тот же рис в воде — пакхал (см. mc-pakhala). ⚠ Зелёный чили «к пханта-бхату» в книге — опущен."
+   ],
+   "tipsEn": [
+    "Offering: Hot rice is never put in water — it spoils. For an offering, the amani is set from clean rice cooked for the purpose, not from leftovers. Serve in a clay cup.",
+    "Sourness cools in the heat. In Orissa the same rice-in-water is pakhal (see mc-pakhala). ⚠ The book’s green chilli is omitted."
+   ],
+   "story": "Бады в ка̄̐джи — кислой воде из-под риса. Способ не описан.\n\nГде и кому подавали: ЧЧ Мадхья 15.216 — Пури, Сарвабхаума: ка̄̐джи-бад̣а̄",
+   "storyEn": "Badas in kanji — sour rice water. The method is not described.\n\nWhere and to whom it was served: CC Madhya 15.216 — Puri, Sarvabhauma: kanji-bada",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Амиш 1902, с. 45–47 (амани и канджи-бада) — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Amish 1902, pp. 45–47 (amani and kanji-bada) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "turmeric"
+  },
+  {
+   "id": "gl-madhuramla",
+   "base": "gl-madhuramla",
+   "title": "Мадхурамла — кисло-сладкое из зелёного манго",
+   "titleEn": "Madhuramla — sweet-and-sour green mango",
+   "kind": "side",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 15,
+   "cook": 30,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "зелёные манго (или ягоды кул, сырой тамаринд)",
+     "nameEn": "green mangoes (or kul berries, raw tamarind)",
+     "q": 2,
+     "u": "pcs",
+     "scale": "lin",
+     "note": "2 шт. (≈ 300 г)",
+     "noteEn": "2 pcs (≈ 300 g)"
+    },
+    {
+     "name": "горчичное масло или гхи",
+     "nameEn": "mustard oil or ghee",
+     "q": 1,
+     "u": "tbsp",
+     "scale": "lin"
+    },
+    {
+     "name": "семена горчицы",
+     "nameEn": "mustard",
+     "q": 0.25,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "пажитника",
+     "nameEn": "fenugreek seed",
+     "q": 0.25,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "куркума",
+     "nameEn": "turmeric",
+     "q": 1,
+     "u": "pinch",
+     "scale": "spice"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "note": "по вкусу",
+     "noteEn": "to taste"
+    },
+    {
+     "name": "гур (финиковый или тростниковый)",
+     "nameEn": "gur (date or cane)",
+     "q": 70,
+     "u": "g",
+     "scale": "lin",
+     "note": "60–80 г",
+     "noteEn": "60–80 g"
+    },
+    {
+     "name": "вода",
+     "nameEn": "water",
+     "q": 500,
+     "u": "ml",
+     "scale": "lin"
+    },
+    {
+     "name": "обжаренные бады или бади (по желанию)",
+     "nameEn": "fried badas or bari (optional)",
+     "q": 8,
+     "u": "pcs",
+     "scale": "lin"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Манго очисти и нарежь дольками вместе с мягкой косточкой.",
+     "tEn": "Peel the mangoes and cut into slices along with the soft stone."
+    },
+    {
+     "t": "В масле, накрыв крышкой, дай отщёлкать горчице и пажитнику.",
+     "tEn": "Crackle the mustard and fenugreek seed in the oil under a lid."
+    },
+    {
+     "t": "Положи манго, обжарь, добавь куркуму, соль и воду; вари, пока дольки не станут мягкими.",
+     "tEn": "Add the mango, fry, then turmeric, salt and water; cook until the slices are soft."
+    },
+    {
+     "t": "Всыпь гур и уваривай до густоты сиропа; в конце опусти бады.",
+     "tEn": "Add the gur and reduce to a syrup; drop in the badas at the end."
+    },
+    {
+     "t": "Подавай остывшим.",
+     "tEn": "Serve cooled."
+    }
+   ],
+   "tips": [
+    "Как подносить: Кислое ставят последним в ряду овощных чашечек, рядом со сладким. Лист туласи.",
+    "Без гура — это просто амбал (кислое). Можно опустить бады в кисло-сладкое — так и выходит «мадхурамла-бада» Шантипура."
+   ],
+   "tipsEn": [
+    "Offering: The sour dish stands last in the row of vegetable cups, next to the sweets. A tulasi leaf.",
+    "Without gur it is plain ambal (sour). Put badas into the sweet-sour and you have the ‘madhuramla-bada’ of Shantipur."
+   ],
+   "story": "Кислых блюд в трапезе пять-шесть; одно из них — кисло-сладкое (мадхура̄мла), иногда с бадами. Кислое подают в конце, перед сладким.\n\nГде и кому подавали: ЧЧ Мадхья 3.49 — Шантипур: мадхура̄мла-бад̣а̄, амла̄ди па̄̐ча-чхайа — бады в кисло-сладком и пять-шесть кислых; ЧЧ Мадхья 15.214 — Пури, Сарвабхаума: мадхура̄мла, бад̣а̄мла̄ди амла па̄̐ча чхайа; ЧЧ Антья 10.135 — Пури: мадхура̄мла на обедах у преданных",
+   "storyEn": "There are five or six sour dishes in the meal, one of them sweet-and-sour (madhuramla), sometimes with badas. The sour comes at the end, before the sweets.\n\nWhere and to whom it was served: CC Madhya 3.49 — Shantipur: madhuramla-bada, amladi pancha-chhaya — badas in sweet-sour and five or six sour dishes; CC Madhya 15.214 — Puri, Sarvabhauma: madhuramla, badamladi amla pancha chhaya; CC Antya 10.135 — Puri: madhuramla at the devotees’ dinners",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Пак-пранали, с. 452 (амбал: «сырой тамаринд лучше, спелый чернит»), с. 453 (вариант на финиковом соке) — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Pak-pranali, p. 452 (ambal: ‘raw tamarind is better, ripe darkens’), p. 453 (a version with date-palm juice) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "tulasi"
+  },
+  {
+   "id": "gl-dadhi-bhat",
+   "base": "gl-dadhi-bhat",
+   "title": "Дадхи-бхат — рис с простоквашей, имбирём и лимоном",
+   "titleEn": "Dadhi-bhat — rice with curd, ginger and lemon",
+   "kind": "main",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "servings": 4,
+   "portion": 250,
+   "prep": 5,
+   "cook": 0,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "рис шали, сваренный с отливом отвара",
+     "nameEn": "shali rice, boiled and drained",
+     "q": 300,
+     "u": "g",
+     "scale": "lin",
+     "note": "300 г сухого",
+     "noteEn": "300 g dry"
+    },
+    {
+     "name": "густая простокваша (дадхи) из цельного молока",
+     "nameEn": "thick whole-milk curd (dadhi)",
+     "q": 500,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "q": 1,
+     "u": "tsp",
+     "scale": "salt"
+    },
+    {
+     "name": "лимоны",
+     "nameEn": "lemons",
+     "q": 2,
+     "u": "pcs",
+     "scale": "lin"
+    },
+    {
+     "name": "свежий имбирь",
+     "nameEn": "fresh ginger",
+     "q": 40,
+     "u": "g",
+     "scale": "spice"
+    },
+    {
+     "name": "пхула-бады (rc-phula-bara)",
+     "nameEn": "phula-badas (rc-phula-bara)",
+     "q": 12,
+     "u": "pcs",
+     "scale": "lin"
+    },
+    {
+     "name": "гхи (по желанию)",
+     "nameEn": "ghee (optional)",
+     "q": 1,
+     "u": "tbsp",
+     "scale": "lin"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Простоквашу заквась с вечера в глиняном горшке — к полудню она плотная и прохладная.",
+     "tEn": "Set the curd the evening before in a clay pot — by noon it is firm and cool."
+    },
+    {
+     "t": "Рис свари и дай чуть остыть: горячий рис простоквашу «варит».",
+     "tEn": "Boil the rice and let it cool a little: hot rice ‘cooks’ the curd."
+    },
+    {
+     "t": "Имбирь нарежь кусочками, лимоны — четвертинками; бады обжарь.",
+     "tEn": "Cut the ginger into pieces and the lemons into quarters; fry the badas."
+    },
+    {
+     "t": "Рис помни с солью (и, если хочешь, с ложкой гхи), натри коркой лимона о камень — «чем больше трёшь, тем сильнее аромат».",
+     "tEn": "Mash the rice with salt (and a spoon of ghee if you like) and rub it with lemon peel against the stone — ‘the more you rub, the stronger the scent’."
+    },
+    {
+     "t": "Подай рис, а рядом — простоквашу, имбирь, лимон, бады; смешивают на листе.",
+     "tEn": "Serve the rice with the curd, ginger, lemon and badas beside it; they are mixed on the leaf."
+    }
+   ],
+   "tips": [
+    "Как подносить: Подношение простое, но чистое: простоквашу ставят в новом глиняном горшочке, на рис — лист туласи. Господь ценит не цену, а понимание Его желания.",
+    "Перед этим Господь «переел» у Шивананды (Антья 10.147) — простокваша с имбирём легка для желудка. Хорошее блюдо для жаркого дня."
+   ],
+   "tipsEn": [
+    "Offering: A simple offering, but pure: the curd goes in a new clay pot, a tulasi leaf on the rice. The Lord values not the price but the understanding of His wish.",
+    "Before this the Lord had over-eaten at Shivananda’s (Antya 10.147) — curd with ginger is light on the stomach. A good dish for a hot day."
+   ],
+   "story": "Варёный рис, простокваша (дадхи), соль; к ним лимон, свежий имбирь и пышные бады. Это вся трапеза — и Господь был ей рад больше, чем дорогому прасаду.\n\nГде и кому подавали: ЧЧ Антья 10.146–151 — Пури: после слишком обильного угощения Шивананды его сын Чайтанья Дас приносит простоквашу, лимон, имбирь, пхула-бады и соль; Господь говорит: «Этот мальчик знает Моё сердце» — и ест дадхи-бхат, а остатки отдаёт ему; ЧЧ Мадхья 15.55 — Навадвипа: в подношении Шачи — лембу-а̄да̄-кхан̣д̣а, дадхи",
+   "storyEn": "Boiled rice, curd (dadhi), salt; with them lemon, fresh ginger and puffy badas. That is the whole meal — and the Lord was happier with it than with costly prasad.\n\nWhere and to whom it was served: CC Antya 10.146–151 — Puri: after Shivananda’s over-rich feast his son Chaitanya Das brings curd, lemon, ginger, phula-badas and salt; the Lord says, ‘This boy knows My mind’ — eats dadhi-bhat and gives him the remnants; CC Madhya 15.55 — Navadvipa: in Shachi’s offering — lembu-ada-khanda, dadhi",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (состав); «бхат макха» — Амиш 1902, с. 45 — по житию",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (ingredients); ‘bhat makha’ — Amish 1902, p. 45 — from the hagiography",
+   "tone": "rice"
+  },
+  {
+   "id": "gl-mudga-ankura",
+   "base": "gl-mudga-ankura",
+   "title": "Пророщенный мунг с солью и имбирём",
+   "titleEn": "Sprouted mung with salt and ginger",
+   "kind": "side",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 10,
+   "cook": 0,
+   "lead": 36,
+   "ingredients": [
+    {
+     "name": "цельный зелёный мунг",
+     "nameEn": "whole green mung",
+     "q": 150,
+     "u": "g",
+     "scale": "lin",
+     "note": "150 г (≈ 400 г ростков)",
+     "noteEn": "150 g (≈ 400 g sprouts)"
+    },
+    {
+     "name": "свежий имбирь",
+     "nameEn": "fresh ginger",
+     "q": 30,
+     "u": "g",
+     "scale": "spice"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "salt"
+    },
+    {
+     "name": "сок лимона (по желанию)",
+     "nameEn": "lemon juice (optional)",
+     "q": 1,
+     "u": "tbsp",
+     "scale": "lin"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Мунг перебери и замочи на ночь.",
+     "tEn": "Pick over the mung and soak overnight."
+    },
+    {
+     "t": "Утром откинь, заверни во влажную чистую ткань и держи в тени день-два, сбрызгивая, пока не проклюнутся белые ростки в полногтя.",
+     "tEn": "In the morning drain, wrap in a damp clean cloth and keep in the shade for a day or two, sprinkling, until white sprouts half a fingernail long appear."
+    },
+    {
+     "t": "Промой, посоли, перемешай с тонко нарезанным имбирём.",
+     "tEn": "Rinse, salt and toss with finely cut ginger."
+    }
+   ],
+   "tips": [
+    "Как подносить: Сырое (ни-сакри) подношение: его можно подносить и тогда, когда нет времени на варку. На глиняной тарелочке или в чашечке из листа; лист туласи.",
+    "Лёгкое, «прохладное» угощение для жаркого дня; часто подносится вместе с плодами."
+   ],
+   "tipsEn": [
+    "Offering: An uncooked (ni-sakri) offering: it can be offered even when there is no time to cook. On a clay saucer or in a leaf cup; a tulasi leaf.",
+    "A light, ‘cooling’ dish for a hot day; often offered together with fruit."
+   ],
+   "story": "Ростки мунга (мудга̄н̇кура) с солью и имбирь кусочками — без варки.\n\nГде и кому подавали: ЧЧ Мадхья 14.33 — Пури, сад у Балаганди: среди прасада Джаганнатхи — са-лаван̣а мудга̄н̇кура, а̄да̄ кха̄ни кха̄ни; ЧБ Антья 4.467 — Шантипур, дом Адвайты: ростки мунга среди запасов к приезду Господа",
+   "storyEn": "Mung sprouts (mudgankura) with salt, and ginger in pieces — uncooked.\n\nWhere and to whom it was served: CC Madhya 14.33 — Puri, the garden at Balagandi: among Jagannatha’s prasad — sa-lavana mudgankura, ada khani khani; CB Antya 4.467 — Shantipur, Advaita’s house: mung sprouts among the stores for the Lord’s visit",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (состав); проращивание — общее домашнее правило — по житию",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (ingredients); sprouting — common household practice — from the hagiography",
+   "tone": "tulasi"
+  },
+  {
+   "id": "gl-marichera-jhal",
+   "base": "gl-marichera-jhal",
+   "title": "Маричера джхал — овощи, острые от чёрного перца",
+   "titleEn": "Maricera jhal — vegetables hot with black pepper",
+   "kind": "main",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 250,
+   "prep": 20,
+   "cook": 30,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "овощи по сезону: зелёный банан, баклажан, тыква, стебли моринги",
+     "nameEn": "seasonal vegetables: green banana, aubergine, pumpkin, drumsticks",
+     "q": 600,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "свежемолотый чёрный перец (паста на шил-норе)",
+     "nameEn": "freshly ground black pepper (paste on the shil-nora)",
+     "q": 1.25,
+     "u": "tsp",
+     "scale": "spice",
+     "note": "1–1½ ч. л.",
+     "noteEn": "1–1½ tsp"
+    },
+    {
+     "name": "паста тмина",
+     "nameEn": "cumin paste",
+     "q": 1,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "паста имбиря",
+     "nameEn": "ginger paste",
+     "q": 1,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "куркума",
+     "nameEn": "turmeric",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "note": "по вкусу",
+     "noteEn": "to taste"
+    },
+    {
+     "name": "горчичное масло",
+     "nameEn": "mustard oil",
+     "q": 2,
+     "u": "tbsp",
+     "scale": "lin"
+    },
+    {
+     "name": "гхи",
+     "nameEn": "ghee",
+     "q": 1,
+     "u": "tsp",
+     "scale": "lin"
+    },
+    {
+     "name": "тмин цельный",
+     "nameEn": "whole cumin",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "лавровый лист",
+     "nameEn": "bay leaf",
+     "q": 2,
+     "u": "pcs",
+     "scale": "spice"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Овощи нарежь крупно; обжарь в горчичном масле с куркумой и солью.",
+     "tEn": "Cut the vegetables large; fry them in mustard oil with turmeric and salt."
+    },
+    {
+     "t": "Влей пасты перца, тмина и имбиря, разведённые в чашке воды; накрой и туши, пока овощи не станут мягкими, а подлива — густой.",
+     "tEn": "Pour in the pepper, cumin and ginger pastes loosened in a cup of water; cover and stew until the vegetables are soft and the gravy thick."
+    },
+    {
+     "t": "В гхи обжарь тмин и лавровый лист и влей сверху.",
+     "tEn": "Fry cumin and bay leaf in ghee and pour over."
+    }
+   ],
+   "tips": [
+    "Как подносить: Острое — в отдельной чашечке, не рядом со сладким. Лист туласи.",
+    "Сегодня «джхал» значит «острое от чили», но во времена Господа жгучесть давал только чёрный перец (и длинный перец, имбирь, горчица): чили привезли из Америки позже."
+   ],
+   "tipsEn": [
+    "Offering: The hot dish in its own cup, not next to the sweets. A tulasi leaf.",
+    "Today ‘jhal’ means ‘hot with chilli’, but in the Lord’s time the heat came only from black pepper (and long pepper, ginger, mustard): chilli came from America later."
+   ],
+   "story": "Блюдо, острое от чёрного перца (марича). Какие в нём овощи — не сказано.\n\nГде и кому подавали: ЧЧ Мадхья 15.210 — Пури, Сарвабхаума: маричера джха̄ла; ЧЧ Антья 10.135 — Пури: маричера джха̄ла на обедах у Адвайты и других преданных",
+   "storyEn": "A dish made hot with black pepper (maricha). The vegetables are not named.\n\nWhere and to whom it was served: CC Madhya 15.210 — Puri, Sarvabhauma: maricera jhala; CC Antya 10.135 — Puri: maricera jhala at the dinners of Advaita and other devotees",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Реконструкция по житию; приём «джхол» — Пак-пранали, с. 59–63; перец и имбирь вместо чили — Мукундарам, изд. 1868, с. 101 (марич и сок имбиря) — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Reconstructed from the hagiography; the ‘jhol’ method — Pak-pranali, pp. 59–63; pepper and ginger instead of chilli — Mukundaram, 1868 ed., p. 101 (marich and ginger juice) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "rice"
+  },
+  {
+   "id": "gl-shukta-churna",
+   "base": "gl-shukta-churna",
+   "title": "Сушёная горькая зелень Дамаянти (шукта-чурна)",
+   "titleEn": "Damayanti’s dried bitter greens (shukta powder)",
+   "kind": "side",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 20,
+   "cook": 15,
+   "lead": 48,
+   "ingredients": [
+    {
+     "name": "свежие листья джута (налите-пат) или иной горькой зелени",
+     "nameEn": "fresh jute leaves (nalite-pat) or other bitter greens",
+     "q": 500,
+     "u": "g",
+     "scale": "lin",
+     "note": "500 г (≈ 50 г сухих)",
+     "noteEn": "500 g (≈ 50 g dry)"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "q": 1,
+     "u": "pinch",
+     "scale": "salt"
+    },
+    {
+     "name": "при подаче — горчичное масло и горячий рис",
+     "nameEn": "to serve — mustard oil and hot rice",
+     "q": 1,
+     "u": "tsp",
+     "scale": "lin"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Листья оборви с черешков, разложи на чистой циновке тонким слоем и суши в тени, потом на солнце, пока не станут ломкими.",
+     "tEn": "Strip the leaves from the stalks, spread them thinly on a clean mat and dry in the shade, then in the sun, until brittle."
+    },
+    {
+     "t": "Сложи в горшок и выдержи — старая шукта ценится больше.",
+     "tEn": "Store in a pot and let it age — old shukta is prized more."
+    },
+    {
+     "t": "Перед отправкой истолки в ступке в порошок и зашей в тканевые мешочки.",
+     "tEn": "Before sending, pound it to powder in a mortar and sew it into cloth bags."
+    },
+    {
+     "t": "К столу: щепоть порошка с каплей горчичного масла и солью размешай с горячим рисом — или брось в кипящую воду на минуту, как жидкую шукту.",
+     "tEn": "At table: mix a pinch with a drop of mustard oil and salt into hot rice — or drop it into boiling water for a minute as a thin shukta."
+    }
+   ],
+   "tips": [
+    "Как подносить: Как и все запасы Дамаянти, порошок готовят с мыслью о Господе, хранят в чистом сухом месте и подносят с рисом в начале трапезы. Мешочки помечают, чтобы Говинда знал, что в каком.",
+    "Пример «взгляда изнутри эпохи»: Дамаянти относилась к Господу как к близкому человеку (мануш̣йа-буддхи) и боялась, что от жирной пищи у Него будет а̄ма — непереваренная слизь; горькое её «сжигает» (10.19–20)."
+   ],
+   "tipsEn": [
+    "Offering: Like all Damayanti’s stores, the powder is made with the Lord in mind, kept dry and clean, and offered with rice at the start of the meal. The bags are marked so that Govinda knows what is in each.",
+    "A view from within the era: Damayanti cared for the Lord as for one of her own (manushya-buddhi) and feared that rich food would give Him ama — undigested mucus; bitterness ‘burns’ it (10.19–20)."
+   ],
+   "story": "Ш́укта̄ — сушёные листья (по «Амрита-праваха-бхашье» — листья джута), выдержанные (пура̄н̣а) и истолчённые (гун̣д̣а̄). Их едят с рисом в начале трапезы против несварения. «Никогда не пренебрегайте шуктой: в ней радость, которой нет даже в панчамрите» (10.17).\n\nГде и кому подавали: ЧЧ Антья 10.16–20 — Навадвипа → Пури, «мешки Рагхавы»: Дамаянти тщательно растирает в порошок пура̄н̣а ш́укта̄ — старую сушёную горькую зелень, чтобы от тяжёлой пищи у Господа не было а̄ма; Господь принимает это с великой радостью",
+   "storyEn": "Shukta is dried leaves (per Amrita-pravaha-bhashya, jute leaves), aged (purana) and pounded (gunda). It is eaten with rice at the start of the meal against indigestion. ‘Never despise shukta: there is joy in it not found even in panchamrita’ (10.17).\n\nWhere and to whom it was served: CC Antya 10.16–20 — Navadvipa → Puri, ‘Raghava’s bags’: Damayanti carefully powders purana shukta — old dried bitter greens — so that heavy food should not cause ama in the Lord; He receives it with great joy",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (что и зачем); сушка — реконструкция; сушёные листья джута в горьких блюдах — Пак-пранали, с. 59–63 — по житию",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (what and why); drying — reconstruction; dried jute leaves in bitter dishes — Pak-pranali, pp. 59–63 — from the hagiography",
+   "tone": "tulasi"
+  },
+  {
+   "id": "gl-amra-kasundi",
+   "base": "gl-amra-kasundi",
+   "title": "Амра-кашанди — горчичный соус с зелёным манго",
+   "titleEn": "Amra-kasundi — mustard relish with green mango",
+   "kind": "side",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 20,
+   "cook": 20,
+   "lead": 72,
+   "ingredients": [
+    {
+     "name": "жёлтая горчица (семя) с примесью мелкой рай-горчицы",
+     "nameEn": "yellow mustard seed with a little small rai mustard",
+     "q": 200,
+     "u": "g",
+     "scale": "spice"
+    },
+    {
+     "name": "зелёное манго, очищенное",
+     "nameEn": "green mango, peeled",
+     "q": 150,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "q": 60,
+     "u": "g",
+     "scale": "salt"
+    },
+    {
+     "name": "горячая вода",
+     "nameEn": "hot water",
+     "q": 200,
+     "u": "ml",
+     "scale": "lin",
+     "note": "≈ 200 мл",
+     "noteEn": "≈ 200 ml"
+    },
+    {
+     "name": "чистое горчичное масло",
+     "nameEn": "pure mustard oil",
+     "q": 100,
+     "u": "ml",
+     "scale": "lin"
+    },
+    {
+     "name": "для ада-кашанди — свежий имбирь",
+     "nameEn": "for ada-kasundi — fresh ginger",
+     "q": 60,
+     "u": "g",
+     "scale": "spice"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Горчицу перебери, промой 4–5 раз, высуши на солнце и смели на жернове.",
+     "tEn": "Pick over the mustard, wash it 4–5 times, sun-dry and grind on the quern."
+    },
+    {
+     "t": "Заливай горячей водой понемногу, мешая палкой полчаса, пока не выйдет «глина».",
+     "tEn": "Add hot water little by little, stirring with a stick for half an hour, until it is like ‘clay’."
+    },
+    {
+     "t": "Суши на солнце 8–10 дней под тканью.",
+     "tEn": "Sun-dry 8–10 days under a cloth."
+    },
+    {
+     "t": "Добавь натёртое манго (или имбирь) и толки в ступке-дхенки; повтори 3–4 раза через два дня, суша между толчением, пока масса не станет «как воск».",
+     "tEn": "Add grated mango (or ginger) and pound in the dhenki; repeat 3–4 times at two-day intervals, drying in between, until it is ‘like wax’."
+    },
+    {
+     "t": "Смешай с солью и маслом, сложи в каменный или глиняный кувшин; время от времени выставляй на солнце.",
+     "tEn": "Mix with the salt and oil and put in a stone or clay jar; sun it from time to time."
+    }
+   ],
+   "tips": [
+    "Как подносить: Кашанди ставят по ложке, на край листа, у риса и шака. Готовят в начале жаркого сезона (байшакх), когда созревает зелёное манго; к горшку прикасаются только омывшись.",
+    "Кашанди с давних пор делали с особым благочестием — в доме это почти обряд. Анахронизмов нет."
+   ],
+   "tipsEn": [
+    "Offering: Kasundi is set out a spoonful at a time at the edge of the leaf, by the rice and the greens. It is made at the start of the hot season (Baishakh), when green mangoes come; the jar is touched only after bathing.",
+    "Kasundi has long been made with special care — in the home it is almost a rite. No anachronisms."
+   ],
+   "story": "Кашанди с манго и с имбирём — долго хранящиеся соусы, которые везли в Пури в мешках Рагхавы.\n\nГде и кому подавали: ЧЧ Антья 10.15–16 — Мешки Рагхавы: Дамаянти готовит а̄мра-ка̄ш́анди, а̄да̄-джха̄ла-ка̄ш́анди — кашанди с манго и острое с имбирём; ЧЧ Мадхья 15.90 — Панихати: Рагхава подносит Кришне соленья, такие как кашанди",
+   "storyEn": "Kasundi with mango and with ginger — long-keeping relishes carried to Puri in Raghava’s bags.\n\nWhere and to whom it was served: CC Antya 10.15–16 — Raghava’s bags: Damayanti makes amra-kasandi, ada-jhala-kasandi — kasundi with mango and hot with ginger; CC Madhya 15.90 — Panihati: Raghava offers Krishna relishes such as kasundi",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Пак-пранали, с. 442–443 («джхал-кашанди»), меры уменьшены — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Pak-pranali, pp. 442–443 (‘jhal-kasundi’), quantities reduced — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "tulasi"
+  },
+  {
+   "id": "gl-ama-satta",
+   "base": "gl-ama-satta",
+   "title": "Ама-сатта — манговая пастила",
+   "titleEn": "Am-satta — sun-dried mango leather",
+   "kind": "sweet",
+   "tags": [
+    "feast",
+    "gaura-purnima",
+    "sweet"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 30,
+   "cook": 15,
+   "lead": 72,
+   "ingredients": [
+    {
+     "name": "спелые сладкие манго",
+     "nameEn": "ripe sweet mangoes",
+     "q": 7,
+     "u": "pcs",
+     "scale": "lin",
+     "note": "6–8 шт. (≈ 1 л сока)",
+     "noteEn": "6–8 pcs (≈ 1 l juice)"
+    },
+    {
+     "name": "гур или кханда (если манго кисловато)",
+     "nameEn": "gur or khanda (if the mangoes are tart)",
+     "q": 100,
+     "u": "g",
+     "scale": "lin",
+     "note": "до 100 г",
+     "noteEn": "up to 100 g"
+    },
+    {
+     "name": "гхи или горчичное масло для подноса",
+     "nameEn": "ghee or mustard oil for the tray",
+     "q": 1,
+     "u": "tsp",
+     "scale": "lin"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Мякоть спелого манго протри через ткань; при нужде размешай с гуром.",
+     "tEn": "Press ripe mango pulp through a cloth; stir in gur if needed."
+    },
+    {
+     "t": "Смажь плоский поднос или кулу, налей сок тонким слоем и выставь на солнце, накрыв тонкой тканью от мух.",
+     "tEn": "Grease a flat tray or kula, pour a thin layer and set in the sun, covered with fine cloth against flies."
+    },
+    {
+     "t": "Когда слой подсохнет, налей сверху новый — и так день за днём, пока пласт не станет толщиной в палец.",
+     "tEn": "When the layer has dried, pour another on top — day after day, until the sheet is a finger thick."
+    },
+    {
+     "t": "Сними пласт, нарежь плитками, храни в горшке с сухими листьями.",
+     "tEn": "Lift the sheet, cut into tablets, keep in a pot with dry leaves."
+    }
+   ],
+   "tips": [
+    "Как подносить: Плитку кладут на поднос со сладким или с плодами. Манго для Господа выбирают самые лучшие — как Рагхава, который возил плоды из дальних сёл (ЧЧ Мадхья 15.86).",
+    "Делают в джьяйштху, в разгар манго. Анахронизмов нет."
+   ],
+   "tipsEn": [
+    "Offering: A tablet goes on the tray with sweets or fruit. Only the best mangoes are chosen for the Lord — like Raghava, who brought fruit from distant villages (CC Madhya 15.86).",
+    "Made in Jyaishtha, at the height of the mango season. No anachronisms."
+   ],
+   "story": "Ама-сатта — одна из манговых заготовок Дамаянти, которые Господь ел в Пури весь год.\n\nГде и кому подавали: ЧЧ Антья 10.16 — Мешки Рагхавы: а̄мси, а̄ма-кхан̣д̣а, таила̄мра, а̄ма-сатта̄ — сушёное манго, манго в сахаре, в масле и манговая пастила",
+   "storyEn": "Am-satta is one of Damayanti’s mango preserves which the Lord ate in Puri all the year round.\n\nWhere and to whom it was served: CC Antya 10.16 — Raghava’s bags: amsi, ama-khanda, tailamra, ama-satta — dried mango, mango in sugar, in oil, and mango leather",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Пак-пранали (ама-сатта: сок спелого манго сушат слой за слоем) — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Pak-pranali (am-satta: ripe mango juice dried layer upon layer) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "saffron"
+  },
+  {
+   "id": "gl-ghol",
+   "base": "gl-ghol",
+   "title": "Гхол — пахта с солью и жареным тмином",
+   "titleEn": "Ghol — salted buttermilk with roasted cumin",
+   "kind": "drink",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 250,
+   "prep": 10,
+   "cook": 0,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "простокваша",
+     "nameEn": "curd",
+     "q": 400,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "холодная вода",
+     "nameEn": "cold water",
+     "q": 600,
+     "u": "ml",
+     "scale": "lin"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "salt"
+    },
+    {
+     "name": "тмин, обжаренный и смолотый",
+     "nameEn": "cumin, roasted and ground",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "тёртый имбирь",
+     "nameEn": "grated ginger",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "лист лимона (по желанию)",
+     "nameEn": "a lemon leaf (optional)",
+     "q": 1,
+     "u": "pcs",
+     "scale": "lin"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Простоквашу с водой взбивай мутовкой в глиняном горшке, пока не всплывёт масло.",
+     "tEn": "Churn the curd with the water in a clay pot with the churning stick until the butter rises."
+    },
+    {
+     "t": "Сними масло (из него будет гхи).",
+     "tEn": "Lift off the butter (it will become ghee)."
+    },
+    {
+     "t": "Посоли, всыпь жареный тмин и имбирь, опусти лист лимона; держи в прохладе.",
+     "tEn": "Salt, add the roasted cumin and ginger, drop in a lemon leaf; keep cool."
+    }
+   ],
+   "tips": [
+    "Как подносить: Подносят в глиняной чашке в конце трапезы. Масло, снятое для Господа, перетапливают в гхи для Его же кухни.",
+    "По аюрведе пахту не пьют вечером и в холод (Амиш 1902, с. 40); днём в жару она лучшее питьё. С бадами — гхол-бада (rc-phula-bara)."
+   ],
+   "tipsEn": [
+    "Offering: Offered in a clay cup at the end of the meal. The butter lifted for the Lord is rendered into ghee for His own kitchen.",
+    "By Ayurveda buttermilk is not drunk in the evening or in the cold (Amish 1902, p. 40); in the heat of the day it is the best drink. With badas it is ghol-bada (rc-phula-bara)."
+   ],
+   "story": "Пахта (гхола) стоит в трапезе Сарвабхаумы среди блюд к рису.\n\nГде и кому подавали: ЧЧ Мадхья 15.210 — Пури, Сарвабхаума: гхола — пахта; ЧЧ Мадхья 14.33 — Пури, сад: простокваша, масло, пахта, соки среди прасада Джаганнатхи",
+   "storyEn": "Buttermilk (ghola) stands in Sarvabhauma’s meal among the dishes for rice.\n\nWhere and to whom it was served: CC Madhya 15.210 — Puri, Sarvabhauma: ghola — buttermilk; CC Madhya 14.33 — Puri, the garden: curd, butter, buttermilk, juices among Jagannatha’s prasad",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Реконструкция (общее домашнее правило); Амиш 1902, с. 40 (о пахте) — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Reconstruction (common household practice); Amish 1902, p. 40 (on buttermilk) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "fresh"
+  },
+  {
+   "id": "gl-paramanna",
+   "base": "gl-paramanna",
+   "title": "Параманна — сладкий рис в молоке с гхи",
+   "titleEn": "Paramanna — sweet rice in milk with ghee",
+   "kind": "sweet",
+   "tags": [
+    "feast",
+    "gaura-purnima",
+    "sweet"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 10,
+   "cook": 60,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "ароматный рис камини или гобиндобхог (новый, непропаренный)",
+     "nameEn": "fragrant kamini or gobindobhog rice (new, unparboiled)",
+     "q": 80,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "цельное коровье молоко",
+     "nameEn": "whole cow’s milk",
+     "q": 1.5,
+     "u": "l",
+     "scale": "lin"
+    },
+    {
+     "name": "батаса или кханда (либо нолен-гур — зимой)",
+     "nameEn": "batasa or khanda (or nolen gur — in winter)",
+     "q": 120,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "гхи",
+     "nameEn": "ghee",
+     "q": 1,
+     "u": "tbsp",
+     "scale": "lin"
+    },
+    {
+     "name": "мелкий кардамон, молотый",
+     "nameEn": "small cardamom, ground",
+     "q": 4,
+     "u": "pcs",
+     "scale": "spice",
+     "note": "4 коробочки",
+     "noteEn": "4 pods"
+    },
+    {
+     "name": "крупинка камфоры",
+     "nameEn": "a grain of camphor",
+     "q": 1,
+     "u": "pinch",
+     "scale": "spice"
+    },
+    {
+     "name": "бананы чампа",
+     "nameEn": "champa bananas",
+     "q": 2,
+     "u": "pcs",
+     "scale": "lin"
+    },
+    {
+     "name": "спелое манго (по сезону)",
+     "nameEn": "ripe mango (in season)",
+     "q": 1,
+     "u": "pcs",
+     "scale": "lin"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Рис промой и обсуши; смажь зёрна каплей гхи.",
+     "tEn": "Wash and dry the rice; coat the grains with a drop of ghee."
+    },
+    {
+     "t": "Молоко вскипяти в широком горшке, всыпь рис и вари прямо в молоке, без воды, всё время мешая со дна.",
+     "tEn": "Boil the milk in a wide pot, add the rice and cook it straight in the milk, without water, stirring from the bottom all the time."
+    },
+    {
+     "t": "Когда рис почти готов и молоко загустело наполовину, клади батасу — с ней молоко не створожится.",
+     "tEn": "When the rice is nearly done and the milk reduced by half, add the batasa — with it the milk does not split."
+    },
+    {
+     "t": "Как только пайас стал густым, сними с огня: перестоявший невкусен.",
+     "tEn": "As soon as the payasa is thick, take it off: an over-cooked one is dull."
+    },
+    {
+     "t": "Вмешай кардамон и растёртую камфору; разлей по новым горшочкам, полей гхи, сверху — ломтики бананов и манго.",
+     "tEn": "Stir in cardamom and crushed camphor; pour into new clay pots, sprinkle with ghee, top with slices of banana and mango."
+    }
+   ],
+   "tips": [
+    "Как подносить: Пайас подносят в новом глиняном горшочке, накрытом листом; на поверхность — лист туласи. Пока варишь — не пробуй и не нюхай; помешивай чистой лопаткой, не касаясь ею ничего другого.",
+    "⚠ Изюм, фисташки, розовую воду поздних книг опускаем — аромат даёт камфора, как в ЧЧ Антья 6.58. Сахар-рафинад заменён батасой/кхандой."
+   ],
+   "tipsEn": [
+    "Offering: Payasa is offered in a new clay pot covered with a leaf; a tulasi leaf on the surface. While cooking, neither taste nor sniff it; stir with a clean paddle that touches nothing else.",
+    "⚠ The raisins, pistachios and rose water of later books are omitted — camphor gives the scent, as in CC Antya 6.58. Refined sugar replaced by batasa/khanda."
+   ],
+   "story": "Рис, сваренный в молоке, политый гхи (гхр̣та-сикта), в новых глиняных горшочках; у Сарвабхаумы сверху — бананы чампа, гхана-дугдха (уваренное молоко) и манго.\n\nГде и кому подавали: ЧЧ Мадхья 3.53 — Шантипур: са-гхр̣та-па̄йаса в новых глиняных горшочках; ЧЧ Мадхья 15.217 — Пури, Сарвабхаума: гхр̣та-сикта парама̄нна в глиняных горшочках, сверху — бананы чампа, уваренное молоко и манго; ЧЧ Мадхья 15.89 — Панихати: Рагхава готовит Кришне сладкий рис",
+   "storyEn": "Rice cooked in milk, sprinkled with ghee (ghrita-sikta), in new clay pots; at Sarvabhauma’s topped with champa bananas, ghana-dugdha (thickened milk) and mango.\n\nWhere and to whom it was served: CC Madhya 3.53 — Shantipur: sa-ghrita-payasa in new clay pots; CC Madhya 15.217 — Puri, Sarvabhauma: ghrita-sikta paramanna in clay pots, topped with champa bananas, thickened milk and mango; CC Madhya 15.89 — Panihati: Raghava cooks sweet rice for Krishna",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Пак-пранали, с. 455–456 («камини чалер паес»: «прежде вместо розовой воды клали камфору и кардамон») — по житию",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Pak-pranali, pp. 455–456 (‘kamini chaler payes’: ‘formerly camphor and cardamom were used instead of rose water’) — from the hagiography",
+   "tone": "saffron"
+  },
+  {
+   "id": "gl-gopinatha-kshira",
+   "base": "gl-gopinatha-kshira",
+   "title": "Кхир Гопинатхи — «амрита-кели»",
+   "titleEn": "Gopinatha’s kshira — ‘amrita-keli’",
+   "kind": "sweet",
+   "tags": [
+    "feast",
+    "gaura-purnima",
+    "sweet"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 10,
+   "cook": 75,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "цельное молоко (лучше от коров, пасущихся на траве)",
+     "nameEn": "whole milk (best from grass-fed cows)",
+     "q": 2,
+     "u": "l",
+     "scale": "lin"
+    },
+    {
+     "name": "ароматный мелкий рис",
+     "nameEn": "small fragrant rice",
+     "q": 50,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "кханда или мисри",
+     "nameEn": "khanda or misri",
+     "q": 120,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "гхи",
+     "nameEn": "ghee",
+     "q": 1,
+     "u": "tsp",
+     "scale": "lin"
+    },
+    {
+     "name": "камфора (крупинка)",
+     "nameEn": "camphor (a grain)",
+     "q": 1,
+     "u": "pinch",
+     "scale": "spice"
+    },
+    {
+     "name": "мелкий кардамон",
+     "nameEn": "small cardamom",
+     "q": 3,
+     "u": "pcs",
+     "scale": "spice",
+     "note": "3 коробочки",
+     "noteEn": "3 pods"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Молоко вари в широком горшке на тихом огне, непрерывно помешивая и соскребая пенки со стенок обратно, пока не уварится на треть.",
+     "tEn": "Cook the milk in a wide pot over a gentle fire, stirring without pause and scraping the skin from the sides back in, until reduced by a third."
+    },
+    {
+     "t": "Всыпь промытый и смазанный гхи рис и вари, пока зёрна не разойдутся и кхир не станет густым и кремовым.",
+     "tEn": "Add the washed, ghee-coated rice and cook until the grains break down and the kshira is thick and creamy."
+    },
+    {
+     "t": "Добавь кханду, дай раствориться; уваривай ещё немного.",
+     "tEn": "Add the khanda, let it melt, reduce a little more."
+    },
+    {
+     "t": "Сними, вмешай кардамон и камфору; разлей по двенадцати маленьким глиняным горшочкам.",
+     "tEn": "Take off, stir in cardamom and camphor; pour into twelve small clay pots."
+    }
+   ],
+   "tips": [
+    "Как подносить: Главный урок этого блюда — в житии: Мадхавендра Пури устыдился даже желания узнать вкус кхира прежде, чем его поднесут (ЧЧ Мадхья 4.119–121). Варя кхир для Господа, не пробуй и не думай о вкусе для себя; горшочки ставь в ряд, накрыв листьями, на каждый — лист туласи.",
+    "Двенадцать горшочков — число из жития. Пустой горшок Мадхавендра Пури разбил и каждый день съедал по черепку."
+   ],
+   "tipsEn": [
+    "Offering: The real lesson of this dish is in the hagiography: Madhavendra Puri was ashamed even of wishing to know the kshira’s taste before it was offered (CC Madhya 4.119–121). Cooking kshira for the Lord, do not taste it or think of its taste for yourself; set the pots in a row covered with leaves, a tulasi leaf on each.",
+    "Twelve pots is the number in the text. Madhavendra Puri broke the empty pot and ate one shard a day."
+   ],
+   "story": "Вечерний кш̣ӣра в двенадцати глиняных горшочках; «такого нигде больше не готовят». Состав в житии не назван: в переводе — «сладкий рис».\n\nГде и кому подавали: ЧЧ Мадхья 4.117–118 — Ремуна: каждый вечер Гопинатхе подносят кхир в двенадцати глиняных горшочках; за нектарный вкус его зовут «амрита-кели», а по всей земле — «Гопинатха-кхир»; ЧЧ Мадхья 4.127–139 — Гопинатх прячет горшочек для Мадхавендры Пури — Он «Кширачора»; ЧЧ Мадхья 4.205–207 — Махапрабху в Ремуне: из двенадцати горшочков Он берёт пять, семь отдаёт пуджари",
+   "storyEn": "An evening kshira in twelve clay pots; ‘nowhere else is it made’. The composition is not given: the Russian translation says ‘sweet rice’.\n\nWhere and to whom it was served: CC Madhya 4.117–118 — Remuna: every evening Gopinatha is offered kshira in twelve clay pots; for its nectarean taste it is called ‘amrita-keli’, and all over the world ‘Gopinatha-kshira’; CC Madhya 4.127–139 — Gopinatha hides a pot for Madhavendra Puri — He is ‘Kshira-chora’; CC Madhya 4.205–207 — Mahaprabhu at Remuna: of the twelve pots He takes five and gives seven to the pujari",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Реконструкция: кшира «три части выпарить, одна остаётся» — Миштанна-пак 1898, гл. 1; рис в молоке — Пак-пранали, с. 455–456. Подлинный рецепт храма Ремуны не опубликован — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Reconstruction: kshira ‘boil off three parts, one remains’ — Mishtanna-pak 1898, ch. 1; rice in milk — Pak-pranali, pp. 455–456. The Remuna temple’s own recipe is unpublished — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "saffron"
+  },
+  {
+   "id": "gl-ghana-dugdha",
+   "base": "gl-ghana-dugdha",
+   "title": "Гхана-дугдха — уваренное молоко (кшира)",
+   "titleEn": "Ghana-dugdha — reduced milk (kshira)",
+   "kind": "sweet",
+   "tags": [
+    "feast",
+    "gaura-purnima",
+    "sweet"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 5,
+   "cook": 90,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "цельное молоко, без воды",
+     "nameEn": "whole milk, unwatered",
+     "q": 2,
+     "u": "l",
+     "scale": "lin",
+     "note": "2 л (выход ≈ 500–600 мл)",
+     "noteEn": "2 l (yield ≈ 500–600 ml)"
+    },
+    {
+     "name": "кханда или мисри (по желанию)",
+     "nameEn": "khanda or misri (optional)",
+     "q": 60,
+     "u": "g",
+     "scale": "lin"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Молоко лей в широкую неглубокую сковороду-караи и вари на ровном огне.",
+     "tEn": "Pour the milk into a wide shallow karai and boil over an even fire."
+    },
+    {
+     "t": "Мешай не переставая, соскребая пенки со стенок и дна обратно в молоко.",
+     "tEn": "Stir without stopping, scraping the skin from the sides and bottom back into the milk."
+    },
+    {
+     "t": "Для густого кширa выпари три части из четырёх; для твёрдого (кхоа) — почти всё.",
+     "tEn": "For thick kshira boil away three parts in four; for firm khoa, nearly all."
+    },
+    {
+     "t": "Сладкое — в самом конце; остуди в глиняном горшке.",
+     "tEn": "Sweeten only at the very end; cool in a clay pot."
+    }
+   ],
+   "tips": [
+    "Как подносить: Молоко для Господа не разбавляют и не покупают у того, кто разбавляет. Горшок кширы ставят рядом с пайасом; лист туласи.",
+    "Из такого кширa делают долгохранящиеся сладости кш̣ӣраса̄ра (ЧЧ Антья 10.26). Анахронизмов нет."
+   ],
+   "tipsEn": [
+    "Offering: Milk for the Lord is never watered and never bought from one who waters it. The pot of kshira stands beside the payasa; a tulasi leaf.",
+    "Such kshira is the base of the long-keeping kshirasara sweets (CC Antya 10.26). No anachronisms."
+   ],
+   "story": "Молоко, уваренное до густоты (гхана-а̄варта — «многократно увариваемое»), подают отдельным горшком и кладут в другие сладости.\n\nГде и кому подавали: ЧЧ Мадхья 3.53 — Шантипур: в каждом из трёх подношений — горшок гхана̄варта-дугдха; ЧЧ Мадхья 15.217 — Пури, Сарвабхаума: гханадугдха поверх параманны; ЧЧ Антья 6.58 — Панихати: гхана̄вр̣та-дугдха для дугдха-чиды",
+   "storyEn": "Milk boiled down until thick (ghana-avarta — ‘reduced again and again’) is served in its own pot and added to other sweets.\n\nWhere and to whom it was served: CC Madhya 3.53 — Shantipur: in each of the three offerings a pot of ghanavarta-dugdha; CC Madhya 15.217 — Puri, Sarvabhauma: ghanadugdha over the paramanna; CC Antya 6.58 — Panihati: ghanavrita-dugdha for the dugdha-chida",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Миштанна-пак 1898, гл. 1 («три части молока выпарив, одну оставить — густой кшир; почти всё — кхоа»; «молоко без воды даёт белый кшир, разбавленное — тёмный») — по житию",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Mishtanna-pak 1898, ch. 1 (‘boil off three parts of the milk and keep one — thick kshir; nearly all — khoa’; ‘milk without water gives white kshir, watered milk dark’) — from the hagiography",
+   "tone": "saffron"
+  },
+  {
+   "id": "gl-dadhi-chida",
+   "base": "gl-dadhi-chida",
+   "title": "Дадхи-чида Панихати",
+   "titleEn": "Dadhi-chida of Panihati",
+   "kind": "main",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "servings": 4,
+   "portion": 250,
+   "prep": 10,
+   "cook": 0,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "чида (плющеный рис)",
+     "nameEn": "chida (flattened rice)",
+     "q": 250,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "горячее молоко",
+     "nameEn": "hot milk",
+     "q": 500,
+     "u": "ml",
+     "scale": "lin"
+    },
+    {
+     "name": "густая простокваша",
+     "nameEn": "thick curd",
+     "q": 400,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "чини/кханда",
+     "nameEn": "chini/khanda",
+     "q": 80,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "спелые бананы",
+     "nameEn": "ripe bananas",
+     "q": 3,
+     "u": "pcs",
+     "scale": "lin"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Чиду перебери и один раз ополосни водой.",
+     "tEn": "Pick over the chida and rinse it once in water."
+    },
+    {
+     "t": "Залей горячим молоком и дай набухнуть 10–15 минут.",
+     "tEn": "Pour hot milk over it and let it swell 10–15 minutes.",
+     "timer": 900
+    },
+    {
+     "t": "Отожми лишнее молоко (оно пригодится для дугдха-чиды), смешай чиду с простоквашей и сахаром.",
+     "tEn": "Press out the extra milk (keep it for the dugdha-chida), mix the chida with the curd and sugar."
+    },
+    {
+     "t": "Вмешай бананы, размятые или ломтиками, и разложи по глиняным горшочкам.",
+     "tEn": "Fold in the bananas, mashed or sliced, and spoon into clay pots."
+    }
+   ],
+   "tips": [
+    "Как подносить: В Панихати, когда всем раздали угощение, Нитьянанда в медитации призвал Махапрабху и брал пригоршню из каждого горшка, чтобы положить Ему в рот (Антья 6.77–80). Дома прежде трапезы подноси Господу: подавай в двух горшках, накрыв листом; лист туласи.",
+    "Праздник чида-дадхи в Панихати празднуют и сейчас — в светлую тринадцатую лунного месяца джьяйштха. Чида — «чистая» пища: её может есть и строгий брахман, даже купленную."
+   ],
+   "tipsEn": [
+    "Offering: At Panihati, once all were served, Nityananda called Mahaprabhu in meditation and took a handful from each pot to put into His mouth (Antya 6.77–80). At home offer it to the Lord before the meal: in two pots covered with a leaf; a tulasi leaf.",
+    "The chida-dadhi festival at Panihati is still kept — on the bright thirteenth of Jyaishtha. Chida is a ‘pure’ food: even a strict brahmin may eat it, even bought."
+   ],
+   "story": "Чиду замачивают в горячем молоке (тапта-дугдхе); половину смешивают с простоквашей (дадхи), сахаром (чини) и бананами (кала̄). Каждому гостю — по два глиняных горшка (кун̣д̣ӣ): в одном дадхи-чида, в другом дугдха-чида.\n\nГде и кому подавали: ЧЧ Антья 6.51–57 — Панихати, берег Ганги: Нитьянанда «наказывает» Рагхунатху Даса — накормить всех спутников простоквашей с чидой; сотни горшков, тысячи гостей",
+   "storyEn": "Chida is soaked in hot milk (tapta-dugdhe); half is mixed with curd (dadhi), sugar (chini) and bananas (kala). Each guest gets two clay pots (kundi): dadhi-chida in one, dugdha-chida in the other.\n\nWhere and to whom it was served: CC Antya 6.51–57 — Panihati, the Ganga bank: Nityananda ‘punishes’ Raghunatha Dasa — he must feed all the associates curd and chida; hundreds of pots, thousands of guests",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (состав и способ); ополаскивание чиды — Пак-пранали, с. 456 — по житию",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (ingredients and method); rinsing the chida — Pak-pranali, p. 456 — from the hagiography",
+   "tone": "rice"
+  },
+  {
+   "id": "gl-dugdha-chida",
+   "base": "gl-dugdha-chida",
+   "title": "Дугдха-чида с бананами чампа, гхи и камфорой",
+   "titleEn": "Dugdha-chida with champa bananas, ghee and camphor",
+   "kind": "main",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "servings": 4,
+   "portion": 250,
+   "prep": 10,
+   "cook": 15,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "чида",
+     "nameEn": "chida",
+     "q": 250,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "горячее молоко",
+     "nameEn": "hot milk",
+     "q": 500,
+     "u": "ml",
+     "scale": "lin"
+    },
+    {
+     "name": "уваренное молоко (rc-ghana-dugdha)",
+     "nameEn": "reduced milk (rc-ghana-dugdha)",
+     "q": 300,
+     "u": "ml",
+     "scale": "lin"
+    },
+    {
+     "name": "бананы чампа (мелкие ароматные)",
+     "nameEn": "champa bananas (small fragrant)",
+     "q": 4,
+     "u": "pcs",
+     "scale": "lin"
+    },
+    {
+     "name": "чини/кханда",
+     "nameEn": "chini/khanda",
+     "q": 80,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "гхи",
+     "nameEn": "ghee",
+     "q": 2,
+     "u": "tbsp",
+     "scale": "lin"
+    },
+    {
+     "name": "камфора съедобная (бхимсени)",
+     "nameEn": "edible camphor (bhimseni)",
+     "note": "крупинка с рисовое зерно",
+     "noteEn": "a grain the size of a rice grain"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Чиду ополосни и замочи в горячем молоке на 10 минут.",
+     "tEn": "Rinse the chida and soak it in hot milk for 10 minutes.",
+     "timer": 600
+    },
+    {
+     "t": "Вмешай уваренное молоко и сахар.",
+     "tEn": "Stir in the reduced milk and the sugar."
+    },
+    {
+     "t": "Добавь бананы ломтиками и растопленное гхи.",
+     "tEn": "Add the bananas in slices and the melted ghee."
+    },
+    {
+     "t": "Камфору разотри с щепотью сахара и вмешай в самом конце.",
+     "tEn": "Crush the camphor with a pinch of sugar and fold it in at the very end."
+    }
+   ],
+   "tips": [
+    "Как подносить: Камфоры — едва-едва: её аромат для Господа, а не для повара. Подавай в глиняном горшке рядом с дадхи-чидой; лист туласи.",
+    "Камфора — съедобная (карпӯра), не та, что для светильников."
+   ],
+   "tipsEn": [
+    "Offering: Only the least pinch of camphor: its fragrance is for the Lord, not the cook. Serve in a clay pot beside the dadhi-chida; a tulasi leaf.",
+    "The camphor is the edible kind (karpura), not lamp camphor."
+   ],
+   "story": "Рецепт дан почти полностью: чида, замоченная в горячем молоке, + гхана̄вр̣та-дугдха (уваренное молоко) + бананы ча̄̐па̄ + чини + гхр̣та + карпӯра.\n\nГде и кому подавали: ЧЧ Антья 6.58 — Панихати: другую половину чиды смешали с уваренным молоком, бананами чампа, сахаром, гхи и камфорой; ЧЧ Мадхья 3.54 — Шантипур: дугдха-чид̣а̄-кала̄; ЧЧ Мадхья 15.216 — Пури, Сарвабхаума: дугдха-чид̣а̄",
+   "storyEn": "The recipe is given almost in full: chida soaked in hot milk + ghanavrita-dugdha (reduced milk) + champa bananas + chini + ghrita + karpura.\n\nWhere and to whom it was served: CC Antya 6.58 — Panihati: the other half of the chida was mixed with thickened milk, champa bananas, sugar, ghee and camphor; CC Madhya 3.54 — Shantipur: dugdha-chida-kala; CC Madhya 15.216 — Puri, Sarvabhauma: dugdha-chida",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (состав) — по житию",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (ingredients) — from the hagiography",
+   "tone": "rice"
+  },
+  {
+   "id": "gl-kshira-puli",
+   "base": "gl-kshira-puli",
+   "title": "Кшира-пули — рисовые пирожки, сваренные в молоке",
+   "titleEn": "Kshira-puli — rice dumplings simmered in milk",
+   "kind": "sweet",
+   "tags": [
+    "feast",
+    "gaura-purnima",
+    "sweet"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 40,
+   "cook": 50,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "рисовая мука (свежемолотая на дхенки)",
+     "nameEn": "rice flour (freshly pounded in the dhenki)",
+     "q": 200,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "кипяток",
+     "nameEn": "boiling water",
+     "q": 220,
+     "u": "ml",
+     "scale": "lin",
+     "note": "≈ 220 мл",
+     "noteEn": "≈ 220 ml"
+    },
+    {
+     "name": "тёртый кокос",
+     "nameEn": "grated coconut",
+     "q": 1,
+     "u": "pcs",
+     "scale": "lin",
+     "note": "1 кокос (≈ 200 г)",
+     "noteEn": "1 coconut (≈ 200 g)"
+    },
+    {
+     "name": "гур (финиковый нолен-гур — зимой)",
+     "nameEn": "gur (date nolen gur in winter)",
+     "q": 150,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "молоко",
+     "nameEn": "milk",
+     "q": 1,
+     "u": "l",
+     "scale": "lin"
+    },
+    {
+     "name": "мелкий кардамон",
+     "nameEn": "small cardamom",
+     "q": 3,
+     "u": "pcs",
+     "scale": "spice",
+     "note": "3 коробочки",
+     "noteEn": "3 pods"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Начинка: кокос с половиной гура уваривай на сковороде, помешивая, пока масса не станет липкой; остуди.",
+     "tEn": "Filling: cook the coconut with half the gur in a pan, stirring, till sticky; cool."
+    },
+    {
+     "t": "Рисовую муку замеси на кипятке, накрой, дай постоять и вымеси мягко, смочив руки.",
+     "tEn": "Knead the rice flour with boiling water, cover, let it rest, then knead soft with wet hands."
+    },
+    {
+     "t": "Отщипывай шарики, расплющивай в ладони, клади начинку, складывай полумесяцем и защипывай край.",
+     "tEn": "Pinch off balls, flatten in the palm, fill, fold into a crescent and crimp."
+    },
+    {
+     "t": "Молоко вскипяти и уварь на треть; опусти пули и вари на тихом огне, пока не всплывут и не станут прозрачными по краю.",
+     "tEn": "Boil the milk and reduce by a third; drop in the puli and simmer until they float and look clear at the edge."
+    },
+    {
+     "t": "Добавь оставшийся гур, когда молоко чуть остынет (горячее с гуром створаживается), и кардамон.",
+     "tEn": "Add the rest of the gur when the milk has cooled a little (hot milk curdles with gur), and the cardamom."
+    }
+   ],
+   "tips": [
+    "Как подносить: Пули лепят в чистой одежде, после омовения; горшок с пули подносят целиком. Лист туласи.",
+    "Пули и питха — зимняя радость, на праздник урожая в пауше. Анахронизмов нет."
+   ],
+   "tipsEn": [
+    "Offering: Puli are shaped in clean clothes after bathing; the pot of puli is offered whole. A tulasi leaf.",
+    "Puli and pitha are a winter joy, for the harvest festival in Paush. No anachronisms."
+   ],
+   "story": "Пули — пирожки-полумесяцы; кш̣ӣра-пули — в молоке, на̄рикела-пулӣ — с кокосом. Подробностей нет.\n\nГде и кому подавали: ЧЧ Мадхья 3.50 — Шантипур: кш̣ӣрапулӣ, на̄рикела, йата пӣт̣ха̄ иш̣т̣а; ЧЧ Мадхья 15.215 — Пури, Сарвабхаума: кш̣ӣра-пули, на̄рикела-пулӣ",
+   "storyEn": "Puli are crescent dumplings; kshira-puli are in milk, narikela-puli with coconut. No details.\n\nWhere and to whom it was served: CC Madhya 3.50 — Shantipur: kshirapuli, narikela, yata pitha ishta; CC Madhya 15.215 — Puri, Sarvabhauma: kshira-puli, narikela-puli",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Миштанна-пак 1898, с. 260–263 («бхапа-пули», «дудхе аотано пули»); Мукундарам, изд. 1868, с. 101 (кшира-пули у Кхулланы) — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Mishtanna-pak 1898, pp. 260–263 (‘bhapa-puli’, ‘dudhe aotano puli’); Mukundaram, 1868 ed., p. 101 (kshira-puli at Khullana’s) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "saffron"
+  },
+  {
+   "id": "gl-narikela-puli",
+   "base": "gl-narikela-puli",
+   "title": "Нарикела-пули — пирожки с кокосом, на пару",
+   "titleEn": "Narikela-puli — steamed coconut dumplings",
+   "kind": "sweet",
+   "tags": [
+    "feast",
+    "gaura-purnima",
+    "sweet"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 40,
+   "cook": 40,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "рисовая мука",
+     "nameEn": "rice flour",
+     "q": 200,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "кипяток",
+     "nameEn": "boiling water",
+     "q": 220,
+     "u": "ml",
+     "scale": "lin",
+     "note": "≈ 220 мл",
+     "noteEn": "≈ 220 ml"
+    },
+    {
+     "name": "тёртый кокос",
+     "nameEn": "grated coconut",
+     "q": 200,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "гур или кханда",
+     "nameEn": "gur or khanda",
+     "q": 100,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "кардамон, щепоть камфоры",
+     "nameEn": "cardamom, a pinch of camphor",
+     "note": "по вкусу",
+     "noteEn": "to taste"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Начинку из кокоса и гура уварь до липкости, вмешай кардамон.",
+     "tEn": "Cook the coconut and gur filling until sticky; add cardamom."
+    },
+    {
+     "t": "Тесто — как для кшира-пули; слепи полумесяцы с начинкой.",
+     "tEn": "Dough as for kshira-puli; shape filled crescents."
+    },
+    {
+     "t": "Сварить: опусти в кипящую воду и вынь, когда всплывут, — или поставь на пар над горшком, накрыв тканью (бхапа-пули).",
+     "tEn": "Cook: drop into boiling water and lift out when they float — or steam over a pot under a cloth (bhapa-puli)."
+    },
+    {
+     "t": "Остуди в холодной воде, чтобы не слиплись.",
+     "tEn": "Cool in cold water so they do not stick."
+    }
+   ],
+   "tips": [
+    "Как подносить: На банановом листе, в ряд; лист туласи.",
+    "Анахронизмов нет."
+   ],
+   "tipsEn": [
+    "Offering: On a banana leaf, in a row; a tulasi leaf.",
+    "No anachronisms."
+   ],
+   "story": "Пули с кокосом. Способ не описан.\n\nГде и кому подавали: ЧЧ Мадхья 15.215 — Пури, Сарвабхаума: на̄рикела-пулӣ; ЧЧ Мадхья 3.50 — Шантипур: на̄рикела среди питх",
+   "storyEn": "Coconut puli. The method is not described.\n\nWhere and to whom it was served: CC Madhya 15.215 — Puri, Sarvabhauma: narikela-puli; CC Madhya 3.50 — Shantipur: narikela among the pithas",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Миштанна-пак 1898, с. 260–263 («бхапа-пули») — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Mishtanna-pak 1898, pp. 260–263 (‘bhapa-puli’) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "saffron"
+  },
+  {
+   "id": "gl-shali-ladu",
+   "base": "gl-shali-ladu",
+   "title": "Наду из жареного риса шали с камфорой, перцем, гвоздикой и кардамоном",
+   "titleEn": "Nadu of roasted shali rice with camphor, pepper, clove and cardamom",
+   "kind": "sweet",
+   "tags": [
+    "feast",
+    "gaura-purnima",
+    "sweet"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 20,
+   "cook": 30,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "рис шали (непропаренный)",
+     "nameEn": "shali rice (unparboiled)",
+     "q": 200,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "гхи",
+     "nameEn": "ghee",
+     "q": 60,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "чини/кханда",
+     "nameEn": "chini/khanda",
+     "q": 150,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "вода для сиропа",
+     "nameEn": "water for the syrup",
+     "q": 80,
+     "u": "ml",
+     "scale": "lin"
+    },
+    {
+     "name": "чёрный перец молотый",
+     "nameEn": "ground black pepper",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "гвоздика молотая",
+     "nameEn": "ground clove",
+     "q": 2,
+     "u": "pcs",
+     "scale": "spice",
+     "note": "2–3 бутона",
+     "noteEn": "2–3 buds"
+    },
+    {
+     "name": "мелкий кардамон молотый",
+     "nameEn": "ground small cardamom",
+     "q": 5,
+     "u": "pcs",
+     "scale": "spice",
+     "note": "5 коробочек",
+     "noteEn": "5 pods"
+    },
+    {
+     "name": "камфора съедобная",
+     "nameEn": "edible camphor",
+     "note": "крупинка",
+     "noteEn": "a grain"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Рис обжарь на сухой сковороде, помешивая, до золотистого цвета и запаха.",
+     "tEn": "Dry-roast the rice, stirring, until golden and fragrant."
+    },
+    {
+     "t": "Остуди и смели на жернове в муку.",
+     "tEn": "Cool and grind on the quern to flour."
+    },
+    {
+     "t": "Муку разотри с растопленным гхи.",
+     "tEn": "Rub the flour with melted ghee."
+    },
+    {
+     "t": "Свари сироп до «нити»; всыпь рисовую муку и, мешая, держи на огне минуту-две, пока масса не отстанет от стенок.",
+     "tEn": "Boil the syrup to the ‘thread’; add the rice flour and keep stirring on the fire a minute or two until it leaves the sides."
+    },
+    {
+     "t": "Сними, вмешай перец, гвоздику, кардамон и растёртую камфору; пока тёплая — скатай шарики с грецкий орех.",
+     "tEn": "Take off, stir in pepper, clove, cardamom and crushed camphor; while warm, roll walnut-sized balls."
+    },
+    {
+     "t": "Остуди на банановом листе и сложи в новый тканевый мешочек.",
+     "tEn": "Cool on a banana leaf and pack into a new cloth bag."
+    }
+   ],
+   "tips": [
+    "Как подносить: Сладости Дамаянти были «на год вперёд»: их готовили с любовью, упаковывали в мешочки с надписями и везли в Пури, где Говинда подносил их Господу. Шарики скатывай вымытыми и смазанными гхи ладонями, не облизывая пальцев.",
+    "Чёрный перец в сладком — знак эпохи: он давал «жар» пищеварению. Анахронизмов нет."
+   ],
+   "tipsEn": [
+    "Offering: Damayanti’s sweets were made ‘a year ahead’: cooked with love, packed in labelled bags and carried to Puri, where Govinda offered them to the Lord. Roll the balls with washed, ghee-greased palms, never licking your fingers.",
+    "Black pepper in a sweet is a mark of the age: it gave ‘heat’ to digestion. No anachronisms."
+   ],
+   "story": "Рецепт дан самим житием: ш́а̄ли-дха̄нйера тан̣д̣ула-бха̄джа̄ чӯрн̣а + гхр̣та + чини-па̄ка + карпӯра, марича, лаван̇га, эла̄чи, расава̄са → на̄д̣у… парама сува̄са.\n\nГде и кому подавали: ЧЧ Антья 10.29–30 — Мешки Рагхавы: Дамаянти смолола жареный рис шали, смешала с гхи, сварила в сахарном сиропе, добавила камфору, чёрный перец, гвоздику, кардамон и другие пряности — и скатала благоуханные шарики",
+   "storyEn": "The hagiography gives the recipe itself: shali-dhanyera tandula-bhaja churna + ghrita + chini-paka + karpura, maricha, lavanga, elachi, rasavasa → nadu… parama suvasa.\n\nWhere and to whom it was served: CC Antya 10.29–30 — Raghava’s bags: Damayanti ground roasted shali rice, mixed it with ghee, cooked it in sugar syrup, added camphor, black pepper, clove, cardamom and other spices — and rolled fragrant balls",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (состав и порядок); меры — реконструкция; ср. «ананда-ладу», Миштанна-пак 1898, с. 70–71 — по житию",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (ingredients and order); quantities — reconstruction; cf. ‘ananda-ladu’, Mishtanna-pak 1898, pp. 70–71 — from the hagiography",
+   "tone": "saffron"
+  },
+  {
+   "id": "gl-chida-ladu",
+   "base": "gl-chida-ladu",
+   "title": "Наду из воздушной чиды (и воздушного гороха) в сиропе с камфорой",
+   "titleEn": "Nadu of puffed chida (and puffed peas) in syrup with camphor",
+   "kind": "sweet",
+   "tags": [
+    "feast",
+    "gaura-purnima",
+    "sweet"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 15,
+   "cook": 30,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "чида (лучше тонкая, из ароматного риса)",
+     "nameEn": "chida (thin, of fragrant rice)",
+     "q": 150,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "гхи",
+     "nameEn": "ghee",
+     "q": 50,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "чини/кханда",
+     "nameEn": "chini/khanda",
+     "q": 150,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "вода",
+     "nameEn": "water",
+     "q": 80,
+     "u": "ml",
+     "scale": "lin"
+    },
+    {
+     "name": "камфора",
+     "nameEn": "camphor",
+     "note": "крупинка",
+     "noteEn": "a grain"
+    },
+    {
+     "name": "мелкий кардамон",
+     "nameEn": "small cardamom",
+     "q": 3,
+     "u": "pcs",
+     "scale": "spice",
+     "note": "3 коробочки",
+     "noteEn": "3 pods"
+    },
+    {
+     "name": "вариант: воздушный горох (пхуткалаи), смолотый",
+     "nameEn": "variant: puffed peas (phutkalai), ground",
+     "q": 150,
+     "u": "g",
+     "scale": "lin"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Чиду вздуй: сыпь горстями на раскалённый песок в глиняной сковороде, быстро мешай веничком и отсеивай, как только раскроется (или жарь в горячем гхи, пока не вспухнет).",
+     "tEn": "Puff the chida: toss handfuls onto hot sand in a clay pan, stir fast with a whisk of twigs and sift out as soon as it opens (or fry in hot ghee until it swells)."
+    },
+    {
+     "t": "Обжарь вздутую чиду в гхи до хруста.",
+     "tEn": "Fry the puffed chida crisp in ghee."
+    },
+    {
+     "t": "Свари сироп до густой «нити», всыпь чиду, быстро перемешай, чтобы каждая хлопья покрылась.",
+     "tEn": "Boil the syrup to a thick ‘thread’, tip in the chida and toss quickly so every flake is coated."
+    },
+    {
+     "t": "Сними, вмешай камфору и кардамон и, смочив ладони, скатай шарики.",
+     "tEn": "Off the fire add camphor and cardamom, wet your palms and roll balls."
+    },
+    {
+     "t": "Для пхуткалаи-наду: муку из воздушного гороха обжарь в гхи и проделай то же.",
+     "tEn": "For phutkalai nadu: fry the puffed-pea flour in ghee and do the same."
+    }
+   ],
+   "tips": [
+    "Как подносить: Как и все запасы для Пури, наду хранят в сухом новом мешке; при подношении — на тарелке-патре, на верхний шарик лист туласи.",
+    "Худ̣ум — «вздутая» чида. Анахронизмов нет."
+   ],
+   "tipsEn": [
+    "Offering: Like all the Puri stores, nadu are kept in a new dry bag; when offered — on a plate, a tulasi leaf on the top ball.",
+    "Hudum is ‘puffed’ chida. No anachronisms."
+   ],
+   "story": "Чида → вздутие → жарка в гхи → сироп (чини-па̄ка) → камфора → шарики. Второй вариант — из жареного гороха.\n\nГде и кому подавали: ЧЧ Антья 10.27–28 — Мешки Рагхавы: Дамаянти сделала чиду из риса шали, высушенного на солнце (а̄тапа), часть чиды вздула (худ̣ум), обжарила в гхи, сварила в сиропе с камфорой и скатала наду; ЧЧ Антья 10.32 — Так же — из воздушного гороха (пхут̣кала̄и): смолоть, обжарить в гхи, сварить в сиропе с камфорой, скатать",
+   "storyEn": "Chida → puffing → frying in ghee → syrup (chini-paka) → camphor → balls. A second version — of roasted peas.\n\nWhere and to whom it was served: CC Antya 10.27–28 — Raghava’s bags: Damayanti made chida of sun-dried (atapa) shali rice, puffed some of it (hudum), fried it in ghee, cooked it in syrup with camphor and rolled nadu; CC Antya 10.32 — The same with puffed peas (phutkalai): ground, fried in ghee, cooked in syrup with camphor, rolled",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (порядок); вздувание на песке и «чирар чакти» — Миштанна-пак 1898, гл. 2 — по житию",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (order); puffing on sand and ‘chirar chakti’ — Mishtanna-pak 1898, ch. 2 — from the hagiography",
+   "tone": "saffron"
+  },
+  {
+   "id": "gl-ukhda",
+   "base": "gl-ukhda",
+   "title": "Укхда — воздушный рис в сиропе с камфорой",
+   "titleEn": "Ukhda — popped rice in syrup with camphor",
+   "kind": "sweet",
+   "tags": [
+    "feast",
+    "gaura-purnima",
+    "sweet"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 15,
+   "cook": 30,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "свежий кхаи (воздушный рис из зерна в шелухе)",
+     "nameEn": "fresh khai (rice popped in the husk)",
+     "q": 120,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "гхи",
+     "nameEn": "ghee",
+     "q": 40,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "чини/кханда",
+     "nameEn": "chini/khanda",
+     "q": 150,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "вода",
+     "nameEn": "water",
+     "q": 80,
+     "u": "ml",
+     "scale": "lin"
+    },
+    {
+     "name": "мелкий кардамон",
+     "nameEn": "small cardamom",
+     "q": 0.25,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "корица",
+     "nameEn": "cinnamon",
+     "q": 0.25,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "сушёный имбирь (шунтхи) — в порошке",
+     "nameEn": "dry ginger (shunthi) — powdered",
+     "q": 0.25,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "камфора съедобная",
+     "nameEn": "edible camphor",
+     "note": "крупинка",
+     "noteEn": "a grain"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Кхаи провей на куле от шелухи и нераскрывшихся зёрен.",
+     "tEn": "Winnow the khai on the kula from husks and unpopped grains."
+    },
+    {
+     "t": "Обжарь в гхи, помешивая, пока не станет хрустким и золотистым.",
+     "tEn": "Fry it in ghee, stirring, until crisp and golden."
+    },
+    {
+     "t": "Свари сироп и всыпь кхаи; мешай лопаткой не переставая, пока часть зёрен не раскрошится и всё не начнёт склеиваться.",
+     "tEn": "Boil the syrup and tip in the khai; stir without pause until some grains crumble and it all begins to bind."
+    },
+    {
+     "t": "Сними, всыпь порошки пряностей и камфору, рассыпь на банановом листе.",
+     "tEn": "Take off, add the spice powders and camphor, spread on a banana leaf."
+    },
+    {
+     "t": "Если хочешь кхаичур — скатай шарики и обваляй в сахаре.",
+     "tEn": "For khaichur — roll balls and coat them in sugar."
+    }
+   ],
+   "tips": [
+    "Как подносить: Подносят в чашечке из листа; рассыпчатую укхду не трогают руками, а кладут ложкой. Лист туласи.",
+    "Кхаи — благой дар: им Шачи одаривала женщин после обрядов (ЧБ Ади 4.21). Анахронизмов нет."
+   ],
+   "tipsEn": [
+    "Offering: Offered in a leaf cup; the loose ukhda is not handled but spooned. A tulasi leaf.",
+    "Khai is an auspicious gift: Shachi gave it to the women after rites (CB Adi 4.21). No anachronisms."
+   ],
+   "story": "Ш́а̄ли-дха̄нйера кхаи (воздушный рис из нешелушёного шали) → жарка в гхи → чини-па̄ка → карпӯра̄ди. Укхда — рассыпчатая, не катается в шарики.\n\nГде и кому подавали: ЧЧ Антья 10.31 — Мешки Рагхавы: кхаи из риса шали ещё раз обжарила в гхи, сварила в сахарном сиропе, добавила камфору и пряности — укхда",
+   "storyEn": "Shali-dhanyera khai (rice popped from unhusked shali) → fried in ghee → chini-paka → karpuradi. Ukhda is loose, not rolled into balls.\n\nWhere and to whom it was served: CC Antya 10.31 — Raghava’s bags: khai of shali rice fried again in ghee, cooked in sugar syrup, with camphor and spices — ukhda",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (состав); меры и пряности — Миштанна-пак 1898, с. 62–63 («кхаичур»: кардамон, корица, сушёный имбирь, камфора — почти слово в слово с житием) — по житию",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (ingredients); quantities and spices — Mishtanna-pak 1898, pp. 62–63 (‘khaichur’: cardamom, cinnamon, dry ginger, camphor — almost word for word as in the hagiography) — from the hagiography",
+   "tone": "saffron"
+  },
+  {
+   "id": "gl-dhaniya-mauri-nadu",
+   "base": "gl-dhaniya-mauri-nadu",
+   "title": "Наду из кориандра и фенхеля",
+   "titleEn": "Coriander-and-fennel nadu",
+   "kind": "sweet",
+   "tags": [
+    "feast",
+    "gaura-purnima",
+    "sweet"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 15,
+   "cook": 30,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "зёрна кориандра",
+     "nameEn": "coriander seed",
+     "q": 60,
+     "u": "g",
+     "scale": "spice"
+    },
+    {
+     "name": "фенхель (маури)",
+     "nameEn": "fennel (mauri)",
+     "q": 60,
+     "u": "g",
+     "scale": "spice"
+    },
+    {
+     "name": "чини/кханда",
+     "nameEn": "chini/khanda",
+     "q": 150,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "вода",
+     "nameEn": "water",
+     "q": 70,
+     "u": "ml",
+     "scale": "lin"
+    },
+    {
+     "name": "гхи для ладоней",
+     "nameEn": "ghee for the palms",
+     "q": 1,
+     "u": "tsp",
+     "scale": "lin"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Кориандр и фенхель слегка подсуши на сковороде, провей от шелухи и истолки не слишком мелко.",
+     "tEn": "Lightly dry the coriander and fennel in a pan, winnow off the husk and pound not too fine."
+    },
+    {
+     "t": "Свари сироп до густой «нити».",
+     "tEn": "Boil the syrup to a thick ‘thread’."
+    },
+    {
+     "t": "Всыпь порошок, перемешай и прогрей минуту.",
+     "tEn": "Tip in the powder, stir and heat a minute."
+    },
+    {
+     "t": "Снятую массу, пока тёплая, скатай смазанными гхи ладонями в маленькие шарики.",
+     "tEn": "Take off and, while warm, roll small balls with ghee-greased palms."
+    }
+   ],
+   "tips": [
+    "Как подносить: Подносят после трапезы, вместе с паном и мукхавасой — освежить рот (ЧЧ Антья 12.140). Лист туласи.",
+    "В переводе стоит «анис», но маухарӣ — фенхель (см. food-notes)."
+   ],
+   "tipsEn": [
+    "Offering: Offered after the meal with pan and mukhavasa — to refresh the mouth (CC Antya 12.140). A tulasi leaf.",
+    "The Russian translation has ‘anise’, but mauhari is fennel."
+   ],
+   "story": "Дханийа̄-маухарӣра тан̣д̣ула гун̣д̣а̄ карийа̄ / на̄д̣у ба̄ндхийа̄чхе чини-па̄ка карийа̄ — зёрна кориандра и фенхеля в порошке, сироп, шарики. Это «пищеварительное» лакомство.\n\nГде и кому подавали: ЧЧ Антья 10.22 — Мешки Рагхавы: Дамаянти растолкла зёрна кориандра и фенхеля (дханийа̄-маухарӣ), сварила с сахарным сиропом и скатала наду",
+   "storyEn": "Dhaniya-mauhari tandula gunda kariya / nadu bandhiyachhe chini-paka kariya — coriander and fennel seed powdered, syrup, balls. A ‘digestive’ sweet.\n\nWhere and to whom it was served: CC Antya 10.22 — Raghava’s bags: Damayanti pounded coriander and fennel seed (dhaniya-mauri), cooked them with sugar syrup and rolled nadu",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (состав и способ) — по житию",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (ingredients and method) — from the hagiography",
+   "tone": "saffron"
+  },
+  {
+   "id": "gl-shunthi-nadu",
+   "base": "gl-shunthi-nadu",
+   "title": "Имбирные горошины — шунтхи-кханда наду",
+   "titleEn": "Ginger pellets — shunthi-khanda nadu",
+   "kind": "sweet",
+   "tags": [
+    "feast",
+    "gaura-purnima",
+    "sweet"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 20,
+   "cook": 30,
+   "lead": 4,
+   "ingredients": [
+    {
+     "name": "сушёный имбирь (шунтхи), молотый",
+     "nameEn": "dry ginger (shunthi), ground",
+     "q": 30,
+     "u": "g",
+     "scale": "spice"
+    },
+    {
+     "name": "кханда",
+     "nameEn": "khanda",
+     "q": 120,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "гхи",
+     "nameEn": "ghee",
+     "q": 1,
+     "u": "tbsp",
+     "scale": "lin"
+    },
+    {
+     "name": "вода",
+     "nameEn": "water",
+     "q": 50,
+     "u": "ml",
+     "scale": "lin"
+    },
+    {
+     "name": "сушёные ягоды кул без косточек",
+     "nameEn": "dried kul berries",
+     "group": "для коли-чурны",
+     "groupEn": "for koli-churna",
+     "q": 100,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "соль",
+     "nameEn": "pitted; salt",
+     "group": "для коли-чурны",
+     "groupEn": "for koli-churna",
+     "q": 1,
+     "u": "pinch",
+     "scale": "salt"
+    },
+    {
+     "name": "чёрный перец",
+     "nameEn": "black pepper",
+     "group": "для коли-чурны",
+     "groupEn": "for koli-churna",
+     "q": 1,
+     "u": "pinch",
+     "scale": "spice"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Шунтхи слегка прогрей в гхи — запах станет мягче.",
+     "tEn": "Warm the shunthi briefly in ghee — its smell softens."
+    },
+    {
+     "t": "Свари густой сироп из кханды, всыпь имбирь, перемешай.",
+     "tEn": "Boil a thick khanda syrup, add the ginger and stir."
+    },
+    {
+     "t": "Скатай горошины с ноготь; подсуши на солнце.",
+     "tEn": "Roll pellets the size of a fingernail; dry in the sun."
+    },
+    {
+     "t": "Коли-чурна: сушёный кул истолки с шунтхи, солью и перцем; коли-кханда — то же с кхандой.",
+     "tEn": "Koli-churna: pound dried kul with shunthi, salt and pepper; koli-khanda — the same with khanda."
+    }
+   ],
+   "tips": [
+    "Как подносить: Горошины подносят после тяжёлой трапезы. Дамаянти думала о здоровье Господа, как мать о сыне, — с этим чувством их и готовят.",
+    "А̄ма — непереваренная пища, питта — желчь; имбирь, по аюрведе, «зажигает» пищеварение."
+   ],
+   "tipsEn": [
+    "Offering: The pellets are offered after a heavy meal. Damayanti thought of the Lord’s health as a mother of her son — that is the mood in which they are made.",
+    "Ama is undigested food, pitta bile; by Ayurveda ginger ‘kindles’ digestion."
+   ],
+   "story": "Сушёный имбирь (ш́ун̣т̣хӣ) с сахаром (кхан̣д̣а), скатанный в шарики; лекарство-лакомство для пищеварения. Коли — сушёные ягоды кул (зизифус) с имбирём, в порошке и с сахаром.\n\nГде и кому подавали: ЧЧ Антья 10.23–24 — Мешки Рагхавы: горошины из сушёного имбиря с сахаром (ш́ун̣т̣хӣ-кхан̣д̣а на̄д̣у), «уничтожающие а̄ма и питту», каждая — в своём тканевом мешочке; а ещё коли-ш́ун̣т̣хи, коли-чӯрн̣а, коли-кхан̣д̣а",
+   "storyEn": "Dry ginger (shunthi) with sugar (khanda) rolled into balls; a sweet medicine for digestion. Koli — dried kul (jujube) berries with ginger, powdered and with sugar.\n\nWhere and to whom it was served: CC Antya 10.23–24 — Raghava’s bags: pellets of dry ginger with sugar (shunthi-khanda nadu) that ‘destroy ama and pitta’, each in its own cloth bag; and koli-shunthi, koli-churna, koli-khanda",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (состав и назначение); коли — по «Амрита-праваха-бхашье» к Антья 10.24 (сушёные ягоды кул); меры — реконструкция — по житию",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (ingredients and purpose); koli — after the Amrita-pravaha-bhashya on Antya 10.24 (dried kul berries); quantities — reconstruction — from the hagiography",
+   "tone": "saffron"
+  },
+  {
+   "id": "gl-narikela-khanda",
+   "base": "gl-narikela-khanda",
+   "title": "Нарикела-кханда и наду «Ганга-джали» — кокосовые сладости",
+   "titleEn": "Narikela-khanda and ‘Ganga-jali’ nadu — coconut sweets",
+   "kind": "sweet",
+   "tags": [
+    "feast",
+    "gaura-purnima",
+    "sweet"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 30,
+   "cook": 40,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "зрелый кокос, тёртый (без бурой кожицы — для белых наду)",
+     "nameEn": "mature coconut, grated (without the brown skin — for white nadu)",
+     "q": 2,
+     "u": "pcs",
+     "scale": "lin",
+     "note": "2 кокоса (≈ 400 г)",
+     "noteEn": "2 coconuts (≈ 400 g)"
+    },
+    {
+     "name": "белая кханда / мисри (для Ганга-джали) или гур «кхар» (для бурых)",
+     "nameEn": "white khanda / misri (for Ganga-jali) or drained gur, ‘khar’ (for brown)",
+     "q": 200,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "мелкий кардамон",
+     "nameEn": "small cardamom",
+     "q": 4,
+     "u": "pcs",
+     "scale": "spice",
+     "note": "4 коробочки",
+     "noteEn": "4 pods"
+    },
+    {
+     "name": "камфора",
+     "nameEn": "camphor",
+     "note": "крупинка",
+     "noteEn": "a grain"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Кокос расколи, слей воду, выскобли мякоть и натри; для белых наду срежь бурую кожицу.",
+     "tEn": "Crack the coconut, drain the water, scrape out and grate the flesh; for white nadu pare off the brown skin."
+    },
+    {
+     "t": "Смешай с сахаром в толстостенной сковороде и уваривай на тихом огне, часто мешая.",
+     "tEn": "Mix with the sugar in a heavy pan and cook over a low fire, stirring often."
+    },
+    {
+     "t": "Когда масса станет липкой и «закусит» дно и стенки, сними.",
+     "tEn": "When it turns sticky and ‘bites’ the bottom and sides, take it off."
+    },
+    {
+     "t": "Немного перемешай, пока остывает; вмешай кардамон и камфору и, пока тёплая, скатай шарики или нарежь плитками.",
+     "tEn": "Stir a little as it cools; add cardamom and camphor and, while warm, roll balls or cut tablets."
+    }
+   ],
+   "tips": [
+    "Как подносить: Кокос для Господа раскалывают чистым ножом, воду из него сначала подносят отдельно (см. rc-coconut-water). Наду — на тарелочке, лист туласи.",
+    "Наду с кокосом — то, что держит в ручке младенец Кришна на бенгальских изображениях. Анахронизмов нет."
+   ],
+   "tipsEn": [
+    "Offering: The Lord’s coconut is split with a clean knife and its water is offered separately first (see rc-coconut-water). The nadu go on a saucer with a tulasi leaf.",
+    "A coconut nadu is what baby Krishna holds in His hand in Bengali images. No anachronisms."
+   ],
+   "story": "Тёртый кокос с сахаром; «Ганга-джали» — белые кокосовые наду, уваренные на светлом сахаре, чтобы не потемнели.\n\nГде и кому подавали: ЧЧ Антья 10.25 — Мешки Рагхавы: на̄рикела-кхан̣д̣а а̄ра на̄д̣у ган̇га̄-джали — кокос с сахаром и белые, «как воды Ганги», шарики; всё — долго хранящееся; ЧБ Мадхья 9.80 — Навадвипа, Маха-пракаша: кто-то клал Господу прямо в руки мякоть кокоса, смешанную с сахаром; ЧЧ Мадхья 3.48 — Шантипур: на̄рикела-ш́асйа — мякоть кокоса",
+   "storyEn": "Grated coconut with sugar; ‘Ganga-jali’ — white coconut nadu cooked on pale sugar so they stay white.\n\nWhere and to whom it was served: CC Antya 10.25 — Raghava’s bags: narikela-khanda ara nadu ganga-jali — coconut with sugar and balls white ‘like Ganga water’; all long-keeping; CB Madhya 9.80 — Navadvipa, the Maha-prakasha: someone put coconut flesh mixed with sugar straight into the Lord’s hands; CC Madhya 3.48 — Shantipur: narikela-shasya — coconut flesh",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Миштанна-пак 1898, гл. 2, с. ~60–61 («нарикули»: кокос с «кхаром» — гуром, отжатым от патоки; лучший — нолен-гур); гл. 10 (кокосовый сандеш = «расакара») — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Mishtanna-pak 1898, ch. 2, pp. ~60–61 (‘narikuli’: coconut with ‘khar’ — gur pressed from its molasses; best is nolen-gur); ch. 10 (coconut sandesh = ‘rasakara’) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "saffron"
+  },
+  {
+   "id": "gl-chhana-sharkara",
+   "base": "gl-chhana-sharkara",
+   "title": "Чхана с сахаром",
+   "titleEn": "Chhana with sugar",
+   "kind": "sweet",
+   "tags": [
+    "feast",
+    "gaura-purnima",
+    "sweet"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 10,
+   "cook": 60,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "цельное молоко",
+     "nameEn": "whole milk",
+     "q": 2,
+     "u": "l",
+     "scale": "lin",
+     "note": "2 л (≈ 350 г чханы)",
+     "noteEn": "2 l (≈ 350 g chhana)"
+    },
+    {
+     "name": "старая кислая сыворотка (дамбал) или сок лимона",
+     "nameEn": "old sour whey (dambal) or lemon juice",
+     "note": "200 мл / 4 ст. л.",
+     "noteEn": "200 ml / 4 tbsp"
+    },
+    {
+     "name": "кханда или мисри, толчёная",
+     "nameEn": "khanda or misri, pounded",
+     "q": 80,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "кардамон (по желанию)",
+     "nameEn": "cardamom (optional)",
+     "q": 3,
+     "u": "pcs",
+     "scale": "spice",
+     "note": "3 коробочки",
+     "noteEn": "3 pods"
+    },
+    {
+     "name": "для чхана-бады — гхи",
+     "nameEn": "for chhana-bada — ghee",
+     "q": 100,
+     "u": "g",
+     "scale": "lin"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Молоко вскипяти. На дно чистого сосуда брызни сыворотки, влей часть горячего молока, снова сыворотку — и так понемногу, пока хлопья не соберутся «пышным пластом».",
+     "tEn": "Boil the milk. Sprinkle whey on the bottom of a clean vessel, pour in some hot milk, then whey again — little by little, until the curds gather ‘in a fluffy cake’."
+    },
+    {
+     "t": "Откинь на чистую ткань, промой холодной водой и подвесь на полчаса.",
+     "tEn": "Drain on a clean cloth, rinse with cold water and hang for half an hour."
+    },
+    {
+     "t": "Вымеси чхану ладонью до гладкости и смешай с толчёной кхандой (и кардамоном).",
+     "tEn": "Knead the chhana smooth with your palm and mix with the pounded khanda (and cardamom)."
+    },
+    {
+     "t": "Чхана-бада: из вымешанной чханы слепи лепёшки и обжарь в гхи до золотистого; по желанию — опусти в сироп.",
+     "tEn": "Chhana-bada: shape cakes of kneaded chhana and fry golden in ghee; dip in syrup if you like."
+    }
+   ],
+   "tips": [
+    "Как подносить: Чхану для Господа делают в тот же день, свежей; подносят в глиняной чашке. Лист туласи.",
+    "Чхана в житиях есть (ЧЧ, Джаянанда); поздним считают лишь прессованный сандеш из чханы — его здесь нет (см. mc-chhana, mc-sandesh)."
+   ],
+   "tipsEn": [
+    "Offering: Chhana for the Lord is made the same day, fresh; offered in a clay cup. A tulasi leaf.",
+    "Chhana is in the hagiographies (CC, Jayananda); only the pressed chhana-sandesh is thought later — it is not given here (see mc-chhana, mc-sandesh)."
+   ],
+   "story": "Чхана (свежий творог из свёрнутого молока) с сахаром; чха̄на̄-бад̣а̄ — жареные лепёшки из чханы.\n\nГде и кому подавали: ЧЧ Мадхья 3.48 — Шантипур: чха̄на̄, ш́аркара̄ мадхура (в переводе — «простокваша»); ЧЧ Мадхья 14.26 — Пури, сад: чха̄на̄ среди прасада Джаганнатхи; ЧЧ Мадхья 15.210 — Пури, Сарвабхаума: чха̄на̄-бад̣а̄ — жареные творожные лепёшки",
+   "storyEn": "Chhana (fresh cheese from split milk) with sugar; chhana-bada — fried chhana cakes.\n\nWhere and to whom it was served: CC Madhya 3.48 — Shantipur: chhana, sharkara madhura (rendered as ‘curd’); CC Madhya 14.26 — Puri, the garden: chhana among Jagannatha’s prasad; CC Madhya 15.210 — Puri, Sarvabhauma: chhana-bada — fried curd-cheese cakes",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Миштанна-пак 1898, с. 48–50 (чхана, «чхана бхаджа») — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Mishtanna-pak 1898, pp. 48–50 (chhana, ‘chhana bhaja’) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "saffron"
+  },
+  {
+   "id": "gl-shikharini",
+   "base": "gl-shikharini",
+   "title": "Шикхарини (расала) — взбитая простокваша с сахаром, камфорой и перцем",
+   "titleEn": "Shikharini (rasala) — whipped curd with sugar, camphor and pepper",
+   "kind": "drink",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 250,
+   "prep": 15,
+   "cook": 0,
+   "lead": 3,
+   "ingredients": [
+    {
+     "name": "густая простокваша из цельного молока",
+     "nameEn": "thick whole-milk curd",
+     "q": 800,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "мисри или кханда, толчёная",
+     "nameEn": "misri or khanda, pounded",
+     "q": 120,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "мелкий кардамон молотый",
+     "nameEn": "ground small cardamom",
+     "q": 5,
+     "u": "pcs",
+     "scale": "spice",
+     "note": "5 коробочек",
+     "noteEn": "5 pods"
+    },
+    {
+     "name": "чёрный перец свежемолотый",
+     "nameEn": "freshly ground black pepper",
+     "q": 0.25,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "камфора съедобная",
+     "nameEn": "edible camphor",
+     "note": "крупинка",
+     "noteEn": "a grain"
+    },
+    {
+     "name": "гхи или мёд (по желанию)",
+     "nameEn": "ghee or honey (optional)",
+     "q": 1,
+     "u": "tsp",
+     "scale": "lin"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Простоквашу откинь на чистую ткань и подвесь на 2–3 часа, чтобы стекла сыворотка.",
+     "tEn": "Hang the curd in a clean cloth for 2–3 hours to drain the whey.",
+     "timer": 10800
+    },
+    {
+     "t": "Протри густую массу через ткань — она станет шелковистой.",
+     "tEn": "Press the thick mass through the cloth — it turns silky."
+    },
+    {
+     "t": "Взбей мутовкой с мисри до пышности.",
+     "tEn": "Whip with the misri with the churning stick until light."
+    },
+    {
+     "t": "Вмешай кардамон, перец и растёртую с сахаром камфору; держи в прохладе в глиняном горшке.",
+     "tEn": "Fold in cardamom, pepper and the camphor crushed with sugar; keep cool in a clay pot."
+    }
+   ],
+   "tips": [
+    "Как подносить: Подносят в глиняной чашке, накрытой листом, в конце трапезы. Лист туласи.",
+    "В книгах XIX в. в шикхарини кладут шафран и розовую воду — поздние, опущены. Расала и шикхарини часто считаются одним блюдом."
+   ],
+   "tipsEn": [
+    "Offering: Offered in a clay cup covered with a leaf at the end of the meal. A tulasi leaf.",
+    "19th-c. books add saffron and rose water — later, omitted. Rasala and shikharini are often taken as one dish."
+   ],
+   "story": "Расала и шикхарини названы рядом с простоквашей, сливочным маслом (нанӣ) и пахтой (такра); расалу «взбивают» (матхита). Состав не дан.\n\nГде и кому подавали: ЧЧ Мадхья 15.218 — Пури, Сарвабхаума: раса̄ла̄-матхита дадхи — взбитая простокваша-расала; ЧЧ Мадхья 14.33 — Пури, сад: дадхи-дугдха, нанӣ, такра, раса̄ла̄, ш́икхарин̣ӣ среди прасада Джаганнатхи",
+   "storyEn": "Rasala and shikharini are named beside curd, butter (nani) and buttermilk (takra); rasala is ‘churned’ (mathita). The composition is not given.\n\nWhere and to whom it was served: CC Madhya 15.218 — Puri, Sarvabhauma: rasala-mathita dadhi — whipped curd, rasala; CC Madhya 14.33 — Puri, the garden: dadhi-dugdha, nani, takra, rasala, shikharini among Jagannatha’s prasad",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Реконструкция по традиционному составу «Бхава-пракаши» (простокваша, сахар, перец, кардамон, камфора); отдельного рецепта в PD-книгах XIX в. не найдено — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Reconstructed from the traditional composition in the Bhava-prakasha (curd, sugar, pepper, cardamom, camphor); no separate recipe found in the 19th-c. public-domain books — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "fresh"
+  },
+  {
+   "id": "gl-pana",
+   "base": "gl-pana",
+   "title": "Пана из спелого беля (или манго) с перцем и камфорой",
+   "titleEn": "Pana of ripe bel (or mango) with pepper and camphor",
+   "kind": "drink",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 250,
+   "prep": 20,
+   "cook": 0,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "спелый плод беля (или 2 спелых манго)",
+     "nameEn": "a ripe bel fruit (or 2 ripe mangoes)",
+     "q": 1,
+     "u": "pcs",
+     "scale": "lin",
+     "note": "1 шт. (≈ 300 г мякоти)",
+     "noteEn": "1 (≈ 300 g pulp)"
+    },
+    {
+     "name": "холодная вода из глиняного кувшина",
+     "nameEn": "cold water from a clay jar",
+     "q": 1,
+     "u": "l",
+     "scale": "lin"
+    },
+    {
+     "name": "гур или мисри",
+     "nameEn": "gur or misri",
+     "q": 90,
+     "u": "g",
+     "scale": "lin",
+     "note": "80–100 г",
+     "noteEn": "80–100 g"
+    },
+    {
+     "name": "чёрный перец молотый",
+     "nameEn": "ground black pepper",
+     "q": 1,
+     "u": "pinch",
+     "scale": "spice"
+    },
+    {
+     "name": "камфора",
+     "nameEn": "camphor",
+     "note": "крупинка",
+     "noteEn": "a grain"
+    },
+    {
+     "name": "мелкий кардамон",
+     "nameEn": "small cardamom",
+     "q": 2,
+     "u": "pcs",
+     "scale": "spice",
+     "note": "2 коробочки",
+     "noteEn": "2 pods"
+    },
+    {
+     "name": "листья туласи (для подношения)",
+     "nameEn": "tulasi leaves (for the offering)",
+     "note": "несколько",
+     "noteEn": "a few"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Бель расколи о камень, выбери мякоть ложкой и размочи в части холодной воды полчаса.",
+     "tEn": "Crack the bel on a stone, scoop out the pulp and soak it in part of the cold water for half an hour."
+    },
+    {
+     "t": "Разомни руками, протри через чистую ткань, отделяя семена и волокна.",
+     "tEn": "Mash by hand and press through a clean cloth, leaving the seeds and fibres."
+    },
+    {
+     "t": "Разведи остальной водой, растворив гур или мисри.",
+     "tEn": "Thin with the rest of the water, dissolving the gur or misri."
+    },
+    {
+     "t": "Вмешай перец, кардамон и камфору; поставь охлаждаться в глиняном кувшине.",
+     "tEn": "Stir in pepper, cardamom and camphor; set to cool in a clay jar."
+    }
+   ],
+   "tips": [
+    "Как подносить: Пану подносят в медном или глиняном сосуде, бросив в неё листья туласи; так же поступают с благоуханной водой, которую ставили рядом с трапезой (ЧЧ Мадхья 3.56, 15.220).",
+    "⚠ В книгах XIX в. место паны заняли «шарбаты» с розовой водой и льдом — для эпохи не годятся. «Благоуханную воду» ароматизируют камфорой, кардамоном, цветами."
+   ],
+   "tipsEn": [
+    "Offering: Pana is offered in a copper or clay vessel with tulasi leaves dropped in; so too the scented water set beside the meal (CC Madhya 3.56, 15.220).",
+    "⚠ In 19th-c. books pana gave way to ‘sherbets’ with rose water and ice — not for the period. ‘Scented water’ is perfumed with camphor, cardamom, flowers."
+   ],
+   "story": "Па̄на̄ — сладкий прохладный напиток, часть прасада Джаганнатхи («питха-пана» — пирожки и напитки). Состав в житии не назван.\n\nГде и кому подавали: ЧЧ Мадхья 15.221 — Пури, Сарвабхаума: амр̣та-гут̣ика̄, пит̣ха̄-па̄на̄ — прасад Джаганнатхи поставили отдельно; ЧЧ Антья 10.109 — Пури: преданные передают Господу пед̣а̄, на̄д̣у, пит̣ха̄-па̄на̄; ЧЧ Антья 12.126 — Пури, Джагадананда: пирожки и па̄на̄ из храма Джаганнатхи",
+   "storyEn": "Pana is a sweet cool drink, part of Jagannatha’s prasad (‘pitha-pana’ — cakes and drinks). The composition is not named.\n\nWhere and to whom it was served: CC Madhya 15.221 — Puri, Sarvabhauma: amrita-gutika, pitha-pana — Jagannatha’s prasad set apart; CC Antya 10.109 — Puri: devotees send the Lord peda, nadu, pitha-pana; CC Antya 12.126 — Puri, Jagadananda: pithas and pana from Jagannatha’s temple",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Реконструкция (состав паны по традиции Пури); мисри-шарбат — Миштанна-пак 1898, с. 273 — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Reconstruction (pana as made in the Puri tradition); misri sherbet — Mishtanna-pak 1898, p. 273 — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "fresh"
+  },
+  {
+   "id": "gl-coconut-water",
+   "base": "gl-coconut-water",
+   "title": "Кокосовая вода и мякоть — служение Рагхавы Пандита",
+   "titleEn": "Coconut water and flesh — Raghava Pandita’s service",
+   "kind": "drink",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "servings": 4,
+   "portion": 250,
+   "prep": 5,
+   "cook": 0,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "молодые зелёные кокосы (даб)",
+     "nameEn": "young green coconuts (dab)",
+     "q": 4,
+     "u": "pcs",
+     "scale": "lin",
+     "note": "4–5 шт.",
+     "noteEn": "4–5 pcs"
+    },
+    {
+     "name": "холодная вода (пруд, колодец, глиняный чан)",
+     "nameEn": "cold water (pond, well, clay vat)",
+     "note": "сколько нужно",
+     "noteEn": "as needed"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Кокосы выбирай тяжёлые, со звонким плеском внутри.",
+     "tEn": "Choose heavy coconuts with a ringing slosh inside."
+    },
+    {
+     "t": "Утром погрузи их в чан с холодной водой на несколько часов.",
+     "tEn": "In the morning sink them in a vat of cold water for several hours."
+    },
+    {
+     "t": "Срежь зелёную оболочку, не касаясь ничего нечистого; ножом открой верх.",
+     "tEn": "Pare the green husk without touching anything unclean; open the top with the knife."
+    },
+    {
+     "t": "Подноси кокос целым, с открытым верхом.",
+     "tEn": "Offer the coconut whole, with its top open."
+    },
+    {
+     "t": "Потом расколи, выскобли нежную мякоть и подноси на отдельном подносе.",
+     "tEn": "Then split it, scrape out the soft flesh and offer it on a separate tray."
+    }
+   ],
+   "tips": [
+    "Как подносить: Главное в этом рецепте — чистота: Рагхава выбросил десять готовых кокосов, потому что слуга коснулся притолоки, на которую оседает пыль со стоп прохожих. Слуга, несущий подношение, ничего не трогает по пути.",
+    "Цена: на рынке кокос — 5 ганда (20 каури), Рагхава платил по 4 паны (320 каури). Иногда Кришна выпивал всё до капли и вновь наполнял поднос мякотью (15.75–78)."
+   ],
+   "tipsEn": [
+    "Offering: The heart of this recipe is purity: Raghava threw away ten prepared coconuts because his servant had touched the lintel where the dust of passers-by’s feet settles. The servant carrying an offering touches nothing on the way.",
+    "Price: at market a coconut was 5 gandas (20 cowries); Raghava paid 4 panas (320 cowries). Sometimes Krishna drank every drop and filled the tray with flesh again (15.75–78)."
+   ],
+   "story": "Способ дан житием целиком: молодые кокосы охлаждают, погрузив в холодную воду (суш́ӣтала… джале д̣уба̄н̃а̄), очищают, срезают верх и подносят; затем раскалывают и подносят мякоть на отдельном подносе.\n\nГде и кому подавали: ЧЧ Мадхья 15.70–85 — Панихати: Рагхава ищет самые сладкие кокосы за десять крош, платит в шестнадцать раз дороже рыночной цены; каждый день охлаждает 5–7 кокосов в воде, срезает верх и подносит Кришне, потом раскалывает и подносит мякоть; кокосы, к которым слуга прикоснулся после притолоки, выбрасывает; ЧБ Мадхья 8.293 — Навадвипа: Господь пьёт сок зелёного кокоса и ест его мякоть",
+   "storyEn": "The hagiography gives the whole method: young coconuts are cooled by sinking them in cold water (sushitala… jale dubana), trimmed, their tops cut off, and offered; then split and the flesh offered on a separate tray.\n\nWhere and to whom it was served: CC Madhya 15.70–85 — Panihati: Raghava seeks the sweetest coconuts ten kroshas away and pays sixteen times the market price; every day he cools 5–7 coconuts in water, cuts off the top and offers them to Krishna, then splits them and offers the flesh; coconuts the servant touched after touching the lintel he throws away; CB Madhya 8.293 — Navadvipa: the Lord drinks green-coconut water and eats the flesh",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие; охлаждение в воде — так же Миштанна-пак 1898, с. 278 — по житию",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography; cooling in water — likewise Mishtanna-pak 1898, p. 278 — from the hagiography",
+   "tone": "fresh"
+  },
+  {
+   "id": "gl-khaja",
+   "base": "gl-khaja",
+   "title": "Кхаджа и тила-кхаджа — слоёная сладость и кунжутная плитка",
+   "titleEn": "Khaja and tila-khaja — the layered sweet and the sesame brittle",
+   "kind": "sweet",
+   "tags": [
+    "feast",
+    "gaura-purnima",
+    "sweet"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 100,
+   "prep": 40,
+   "cook": 60,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "пшеничная мука (тонкого помола)",
+     "nameEn": "wheat flour (fine)",
+     "q": 250,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "гхи — в тесто и для жарки",
+     "nameEn": "ghee — for the dough and for frying",
+     "q": 460,
+     "u": "g",
+     "scale": "lin",
+     "note": "60 г + 400 г",
+     "noteEn": "60 g + 400 g"
+    },
+    {
+     "name": "кханда для сиропа",
+     "nameEn": "khanda for the syrup",
+     "q": 300,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "вода",
+     "nameEn": "water",
+     "q": 250,
+     "u": "ml",
+     "scale": "lin",
+     "note": "≈ 100 мл в тесто + 150 мл в сироп",
+     "noteEn": "≈ 100 ml in the dough + 150 ml in the syrup"
+    },
+    {
+     "name": "очищенный кунжут",
+     "nameEn": "husked sesame",
+     "group": "для тила-кхаджи",
+     "groupEn": "for tila-khaja",
+     "q": 100,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "гур",
+     "nameEn": "gur",
+     "group": "для тила-кхаджи",
+     "groupEn": "for tila-khaja",
+     "q": 150,
+     "u": "g",
+     "scale": "lin"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Вотри гхи в муку («моян»), замеси очень крутое тесто и хорошо отбей.",
+     "tEn": "Rub ghee into the flour (‘moyan’), knead a very stiff dough and beat it well."
+    },
+    {
+     "t": "Раскатай тонко, «как лист», смажь гхи, сверни рулетом, расплющи, снова раскатай — повтори много раз.",
+     "tEn": "Roll it ‘thin as a leaf’, brush with ghee, roll up, flatten, roll out again — many times."
+    },
+    {
+     "t": "Нарежь, раскатай каждую дольку кружком и жарь в гхи на умеренном огне, пока слои не раскроются.",
+     "tEn": "Cut, roll each piece into a round and fry in ghee over a moderate fire until the layers open."
+    },
+    {
+     "t": "Дай стечь гхи и опусти в сироп крутой варки; вынь, пусть застынет.",
+     "tEn": "Drain the ghee and dip into hard-boiled syrup; lift out and let it set."
+    },
+    {
+     "t": "Тила-кхаджа: гур уварить до твёрдого, вылить на смазанную доску, густо посыпать кунжутом, раскатать и нарезать плитками.",
+     "tEn": "Tila-khaja: boil gur until hard, pour onto a greased board, strew thickly with sesame, roll and cut into slabs."
+    }
+   ],
+   "tips": [
+    "Как подносить: Пури — город храмовых сладостей: кхаджу и поныне подносят Джаганнатхе и продают у Львиных ворот как махапрасад. Дома — подносить на тарелке, лист туласи.",
+    "Пшеничная мука в Бенгалии и Ориссе шла больше на жаренные в гхи сладости, чем на лепёшки (mc-ruti-wheat). Анахронизмов нет."
+   ],
+   "tipsEn": [
+    "Offering: Puri is a city of temple sweets: khaja is still offered to Jagannatha and sold at the Lion Gate as mahaprasad. At home — offer on a plate with a tulasi leaf.",
+    "In Bengal and Orissa wheat flour went more into ghee-fried sweets than into flatbreads (mc-ruti-wheat). No anachronisms."
+   ],
+   "story": "Кхаджа и разные кунжутные кхаджи — сладости из прасада Джаганнатхи, которые Господь Сам раздавал преданным в саду. Способ не описан.\n\nГде и кому подавали: ЧЧ Мадхья 14.31 — Пури, сад у Балаганди: среди прасада Джаганнатхи — кха̄джа̄, кхан̣д̣аса̄ра… тила̄кха̄джа̄ра прака̄ра",
+   "storyEn": "Khaja and various sesame khajas — sweets of Jagannatha’s prasad which the Lord Himself handed out to the devotees in the garden. The method is not described.\n\nWhere and to whom it was served: CC Madhya 14.31 — Puri, the garden at Balagandi: among Jagannatha’s prasad — khaja, khandasara… tilakhajara prakara",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Миштанна-пак 1898, с. 143–145 (кхаджа), с. ~66–67 (тиле-кхаджа) — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Mishtanna-pak 1898, pp. 143–145 (khaja), pp. ~66–67 (tile-khaja) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "saffron"
+  },
+  {
+   "id": "gl-laphra",
+   "base": "gl-laphra",
+   "title": "Лапхра — простые овощи, которые просил Господь",
+   "titleEn": "Laphra — the plain vegetables the Lord asked for",
+   "kind": "main",
+   "tags": [
+    "feast",
+    "gaura-purnima"
+   ],
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "city": "Навадвипа · Пури",
+   "cityEn": "Navadvipa · Puri",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
+   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "servings": 4,
+   "portion": 250,
+   "prep": 25,
+   "cook": 40,
+   "lead": 0,
+   "ingredients": [
+    {
+     "name": "тыква-лау (горлянка), очищенная",
+     "nameEn": "lau (bottle gourd), peeled",
+     "q": 250,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "баклажан",
+     "nameEn": "eggplant",
+     "q": 1,
+     "u": "pcs",
+     "scale": "lin",
+     "note": "1 средний (≈ 200 г)",
+     "noteEn": "1 medium (≈ 200 g)"
+    },
+    {
+     "name": "зелёный банан (кача-кола)",
+     "nameEn": "green plantain (kacha-kola)",
+     "q": 1,
+     "u": "pcs",
+     "scale": "lin"
+    },
+    {
+     "name": "редька (мула) или клубень колоказии (каччу)",
+     "nameEn": "radish (mula) or taro corm (kachu)",
+     "q": 150,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "сердцевина стебля банана (тхор) или стебли зелени",
+     "nameEn": "banana-stem pith (thor) or greens stalks",
+     "q": 100,
+     "u": "g",
+     "scale": "lin"
+    },
+    {
+     "name": "бари — сушёные шарики из бобовой пасты",
+     "nameEn": "bari — dried bean-paste dumplings",
+     "q": 11,
+     "u": "pcs",
+     "scale": "lin",
+     "note": "10–12 шт.",
+     "noteEn": "10–12 pcs"
+    },
+    {
+     "name": "паста из горчичных зёрен",
+     "nameEn": "mustard-seed paste",
+     "q": 1,
+     "u": "tbsp",
+     "scale": "lin"
+    },
+    {
+     "name": "куркума",
+     "nameEn": "turmeric",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "соль",
+     "nameEn": "salt",
+     "note": "по вкусу",
+     "noteEn": "to taste"
+    },
+    {
+     "name": "немного гура",
+     "nameEn": "a little gur",
+     "q": 1,
+     "u": "tsp",
+     "scale": "lin"
+    },
+    {
+     "name": "тёртый имбирь",
+     "nameEn": "grated ginger",
+     "q": 1,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "молотый чёрный (или длинный) перец — вместо чили",
+     "nameEn": "ground black (or long) pepper — instead of chilli",
+     "q": 0.5,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "панч-пхорон (фенхель, тмин, пажитник, черный тмин, радхуни)",
+     "nameEn": "panch-phoron (fennel, cumin, fenugreek, nigella, radhuni)",
+     "q": 1,
+     "u": "tsp",
+     "scale": "spice"
+    },
+    {
+     "name": "лавровый лист",
+     "nameEn": "bay leaf",
+     "q": 2,
+     "u": "pcs",
+     "scale": "spice"
+    },
+    {
+     "name": "гхи (для подношения; в будни — горчичное масло)",
+     "nameEn": "ghee (for the offering; on ordinary days mustard oil)",
+     "q": 3,
+     "u": "tbsp",
+     "scale": "lin"
+    }
+   ],
+   "steps": [
+    {
+     "t": "Нарежь все овощи кусками примерно одного размера; банан и баклажан держи в воде, чтобы не потемнели.",
+     "tEn": "Cut all the vegetables in pieces of about one size; keep the plantain and eggplant in water so they do not darken."
+    },
+    {
+     "t": "Обжарь бари в части гхи до золотистого цвета, отложи.",
+     "tEn": "Fry the bari in part of the ghee until golden; set aside."
+    },
+    {
+     "t": "В оставшемся гхи прогрей лавровый лист и панч-пхорон, пока не затрещат.",
+     "tEn": "In the remaining ghee warm the bay leaves and panch-phoron until they crackle."
+    },
+    {
+     "t": "Выложи сначала твёрдые овощи (редьку или каччу, стебель банана), через несколько минут — остальные; посоли, добавь куркуму, накрой.",
+     "tEn": "Put in the hard vegetables first (radish or kachu, banana stem), the rest a few minutes later; salt, add turmeric, cover."
+    },
+    {
+     "t": "Когда овощи пустят сок и сок начнёт уходить, добавь горчичную пасту, имбирь, перец, гур и немного воды; верни бари.",
+     "tEn": "When the vegetables give up their juice and it begins to dry, add the mustard paste, ginger, pepper, gur and a little water; return the bari."
+    },
+    {
+     "t": "Туши под крышкой, помешивая, пока вода не уйдёт и всё не станет мягким и густым, но куски сохранят форму.",
+     "tEn": "Simmer covered, stirring, until the water is gone and all is soft and thick but the pieces keep their shape."
+    }
+   ],
+   "tips": [
+    "Как подносить: Подаётся горкой на банановом листе рядом с рисом; лист туласи. Самое простое блюдо — и то, что Господь выбирал Себе.",
+    "⚠ В книге XIX в. — чили, картофель и «заморская» тыква (бил̣а̄ти кумр̣а̄): все они пришли в Бенгалию после Махапрабху; чили заменён имбирём и перцем, картофель и тыква — редькой, каччу и лау. Название «лабра/лапхра» живо и сегодня — так в Бенгалии зовут овощное ассорти к кхичури."
+   ],
+   "tipsEn": [
+    "Offering: Served in a mound on a banana leaf beside the rice; a tulasi leaf. The plainest dish — and the one the Lord chose for Himself.",
+    "⚠ The 19th-c. book has chilli, potato and 'foreign' pumpkin (bilati kumra): all reached Bengal after Mahaprabhu; chilli is replaced by ginger and pepper, potato and pumpkin by radish, kachu and lau. The name 'labra/laphra' is still alive — it is what Bengal calls the mixed vegetables served with khichuri."
+   ],
+   "story": "Названо только блюдо — «лапхра-вьянджана», простые смешанные овощи, которые едят с рисом. Способ не описан.\n\nГде и кому подавали: ЧЧ Мадхья 6.43 — Пури, дом Сарвабхаумы: «Мне — лапхру, а пирожки и сладкое — им»; ЧЧ Мадхья 12.167 — Пури, сад после омовения Гундичи: Себе — лапхру, спутникам — лепёшки и сладкое; ЧЧ Мадхья 15.211 — Пури, угощение Сарвабхаумы; Джаянанда, фр. 10, дв. 20 — Навадвипа: Лакшмиприя подаёт вайшнавам лапхру",
+   "storyEn": "Only the name is given — 'laphra-vyanjana', plain mixed vegetables eaten with rice. The method is not described.\n\nWhere and to whom it was served: CC Madhya 6.43 — Puri, Sarvabhauma's house: 'Laphra for Me; cakes and sweets for them'; CC Madhya 12.167 — Puri, the garden after the Gundicha cleansing: laphra for Himself, cakes and sweets for His associates; CC Madhya 15.211 — Puri, Sarvabhauma's feast; Jayananda, fr. 10, v. 20 — Navadvipa: Lakshmipriya serves laphra to the Vaishnavas",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Пак-пранали (изд. 1906), ч. II — «дата-чаччари» (смешанные овощи со стеблями и бари, панч-пхорон, горчица, лавровый лист) — житие называет блюдо, способ восстановлен по книге XIX в.",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Pak-pranali (1906 ed.), pt. II — ‘data-chachchari’ (mixed vegetables with stalks and bari, panch-phoron, mustard, bay leaf) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "tone": "rice"
+  }
+ ],
+ "menus": [
+  {
+   "id": "gl-menu-cc-madhya-15",
+   "title": "Трапеза Махапрабху · Пури, Сарвабхаума",
+   "titleEn": "Mahaprabhu’s meal · Puri, Sarvabhauma",
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "about": "Блюда, которые подавали Господу (ЧЧ Мадхья 15).",
+   "aboutEn": "Dishes served to the Lord (CC Madhya 15).",
+   "items": [
+    "gl-shali-anna",
+    "gl-shukta",
+    "gl-nimba-begun",
+    "gl-patol-bhaja",
+    "gl-shak",
+    "gl-mocha-ghanta",
+    "gl-dugdha-lau",
+    "gl-bari",
+    "gl-kushmanda-bari",
+    "gl-mankachu",
+    "gl-mudga-supa",
+    "gl-ada-lembu",
+    "gl-phula-bara",
+    "gl-kanji-bara",
+    "gl-madhuramla",
+    "gl-dadhi-bhat",
+    "gl-marichera-jhal",
+    "gl-amra-kasundi",
+    "gl-ghol",
+    "gl-paramanna",
+    "gl-ghana-dugdha",
+    "gl-dugdha-chida",
+    "gl-kshira-puli",
+    "gl-narikela-puli",
+    "gl-chhana-sharkara",
+    "gl-shikharini",
+    "gl-pana",
+    "gl-coconut-water",
+    "gl-laphra"
+   ],
+   "people": 4
+  },
+  {
+   "id": "gl-menu-cc-madhya-3",
+   "title": "Трапеза Махапрабху · Шантипур, дом Адвайты",
+   "titleEn": "Mahaprabhu’s meal · Shantipur, Advaita’s house",
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "about": "Блюда, которые подавали Господу (ЧЧ Мадхья 3).",
+   "aboutEn": "Dishes served to the Lord (CC Madhya 3).",
+   "items": [
+    "gl-shali-anna",
+    "gl-shukta",
+    "gl-nimba-begun",
+    "gl-patol-bhaja",
+    "gl-shak",
+    "gl-mocha-ghanta",
+    "gl-dugdha-lau",
+    "gl-bari",
+    "gl-kushmanda-bari",
+    "gl-mankachu",
+    "gl-mudga-supa",
+    "gl-ada-lembu",
+    "gl-phula-bara",
+    "gl-madhuramla",
+    "gl-paramanna",
+    "gl-ghana-dugdha",
+    "gl-dugdha-chida",
+    "gl-kshira-puli",
+    "gl-narikela-puli",
+    "gl-narikela-khanda",
+    "gl-chhana-sharkara"
+   ],
+   "people": 4
+  },
+  {
+   "id": "gl-menu-cc-antya-10",
+   "title": "Трапеза Махапрабху · Пури, обеды у Адвайты и других",
+   "titleEn": "Mahaprabhu’s meal · Puri, dinners at Advaita’s and others’",
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "about": "Блюда, которые подавали Господу (ЧЧ Антья 10).",
+   "aboutEn": "Dishes served to the Lord (CC Antya 10).",
+   "items": [
+    "gl-shukta",
+    "gl-nimba-begun",
+    "gl-patol-bhaja",
+    "gl-bari",
+    "gl-mudga-supa",
+    "gl-ada-lembu",
+    "gl-phula-bara",
+    "gl-madhuramla",
+    "gl-dadhi-bhat",
+    "gl-marichera-jhal",
+    "gl-shukta-churna",
+    "gl-amra-kasundi",
+    "gl-ama-satta",
+    "gl-shali-ladu",
+    "gl-chida-ladu",
+    "gl-ukhda",
+    "gl-dhaniya-mauri-nadu",
+    "gl-shunthi-nadu",
+    "gl-narikela-khanda",
+    "gl-pana"
+   ],
+   "people": 4
+  },
+  {
+   "id": "gl-menu-cc-madhya-14",
+   "title": "Трапеза Махапрабху · Пури, сад у Балаганди",
+   "titleEn": "Mahaprabhu’s meal · Puri, the garden at Balagandi",
+   "temple": "Кухня Махапрабху",
+   "templeEn": "Mahaprabhu’s kitchen",
+   "about": "Блюда, которые подавали Господу (ЧЧ Мадхья 14).",
+   "aboutEn": "Dishes served to the Lord (CC Madhya 14).",
+   "items": [
+    "gl-mudga-ankura",
+    "gl-ghol",
+    "gl-chhana-sharkara",
+    "gl-shikharini",
+    "gl-khaja"
+   ],
+   "people": 4
+  }
+ ]
+}
