@@ -41,3 +41,36 @@
   license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
   url: "https://clevelandart.org/art/2003.159"
   card: mc-dairy
+
+- file: shukto-commons.jpg
+  recipe: rc-shukta
+  caption: {ru: "Шукто в наши дни: стебли моринги, баклажан и другие овощи",
+            en: "Shukto today: drumsticks, aubergine and other vegetables"}
+  warn: {ru: "в современном шукто бывает картофель — в нашем рецепте его место занимает зелёный банан",
+         en: "today’s shukto may contain potato — in our recipe green banana takes its place"}
+  author: "শক্তিশেল (Shaktishel) / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  url: "https://commons.wikimedia.org/wiki/File:Shukto_(তেতো_শুক্তো).jpg"
+
+- file: mocha-ghanta-commons.jpg
+  recipe: rc-mocha-ghanta
+  caption: {ru: "Мочар гханто — тушёное банановое соцветие, как его готовят сегодня",
+            en: "Mochar ghonto — stewed banana flower as it is made today"}
+  warn: {ru: "на фото с картофелем — во времена Махапрабху его не было; наш рецепт обходится без него",
+         en: "the photo shows potato — unknown in Mahaprabhu’s time; our recipe does without it"}
+  author: "Rajeeb Dutta / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  url: "https://commons.wikimedia.org/wiki/File:Mochar_ghonto-MB04.jpg"
+
+- file: kheer-commons.jpg
+  recipe: rc-paramanna
+  position: "center 40%"
+  caption: {ru: "Рисовый кхир (пайас) — рис, сваренный в молоке; рядом — сырой рис",
+            en: "Rice kheer (payasa) — rice cooked in milk, with raw rice beside it"}
+  warn: {ru: "миндаль сверху в нашем рецепте не нужен", en: "the almonds on top are not part of our recipe"}
+  author: "Mdsmds0 / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  url: "https://commons.wikimedia.org/wiki/File:Rice_Kheer_or_Rice_Pudding.JPG"
