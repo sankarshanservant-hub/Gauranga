@@ -274,3 +274,21 @@ figcaption .credit a { text-decoration: underline; text-decoration-color: var(--
 .sources ul.credits b { color: var(--saffron); margin-right: 1.5mm; }
 .sources ul.credits a { text-decoration: underline; text-decoration-color: var(--rule); }
 .colophon { text-align: center; margin-top: 12mm; font-family: var(--display); font-style: italic; font-size: 13pt; color: var(--muted); }
+
+/* ужатые рецепты (класс ставит render.js при печати) */
+.recipe.tight .r-orn { display: none; }
+.recipe.tight .r-head { margin-bottom: 2mm; }
+.recipe.tight .r-top { margin-bottom: 3mm; }
+.recipe.tight .served { font-size: 8.6pt; }
+.recipe.tight .hag { font-size: 9.6pt; }
+.recipe.tight .ingr li { font-size: 10.8pt; padding: .6mm 0 .7mm; }
+.recipe.tight .method li { font-size: 10.5pt; margin-bottom: 1.3mm; }
+.recipe.tight .offering, .recipe.tight .notes { font-size: 8.8pt; }
+.recipe.tight .r-photos img { height: 50mm; }
+.recipe.tighter .r-photos img { height: 40mm; }
+.recipe.tighter .r-title { font-size: 23pt; }
+.recipe.tighter .served { font-size: 8.2pt; }
+.recipe.tighter .hag { font-size: 9.2pt; }
+.recipe.tighter .ingr li { font-size: 10.3pt; }
+.recipe.tighter .method li { font-size: 10.1pt; line-height: 1.36; }
+.recipe.tighter .offering, .recipe.tighter .notes { font-size: 8.4pt; }
