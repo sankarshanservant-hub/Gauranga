@@ -33,7 +33,7 @@ The very name "Navadvipa" means "nine islands". Later, in the 18th century, Nara
 
 ## A river that moved
 
-By the time of the "Bhakti-ratnakara" the map had already become confused. Narahari writes that just as in Vraja some villages vanished over time and people mixed up the names of others, so it was in Navadvipa[^24]. The Ganga at Navadvipa changed its course more than once, eating away its banks; places where houses of Mahaprabhu's time had stood later ended up under water or on the other bank[^25]. So the map of the lila rests not on today's streets but on the biographies' telling: ghat, courtyard, the road along the Ganga, the outskirts, the crossing.
+By the time of the "Bhakti-ratnakara" the map had already become confused. Narahari writes that just as in Vraja some villages vanished over time and people mixed up the names of others, so it was in Navadvipa[^24]. In Mahaprabhu's day the main channel of the Ganga still ran past Navadvipa along the present Bhagirathi, but already in the sixteenth century the river began turning east into the Padma[^25]. The Ganga at Navadvipa changed its course more than once, eating away its banks; places where houses of Mahaprabhu's time had stood later ended up under water or on the other bank[^26]. So the map of the lila rests not on today's streets but on the biographies' telling: ghat, courtyard, the road along the Ganga, the outskirts, the crossing.
 
 ## Did you know?
 
@@ -70,4 +70,5 @@ Cards for the article: mc-navadvipa-city, mc-navadvipa-crafts, mc-ganga-flood, m
 [^22]: "Bhakti-ratnakara" 12.83–84.
 [^23]: "Bhakti-ratnakara" 12.54.
 [^24]: "Bhakti-ratnakara" 12.45–48.
-[^25]: Card mc-ganga-flood — from maps and descriptions of the 18th–19th centuries (later evidence).
+[^25]: `hv-1550-ganga-shifts-east` (after Eaton 1993 and Bhaduri 2001; the timing of the shift is debated).
+[^26]: Card mc-ganga-flood — from maps and descriptions of the 18th–19th centuries (later evidence).
