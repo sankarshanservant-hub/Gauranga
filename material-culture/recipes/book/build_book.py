@@ -776,6 +776,24 @@ def pdf_pages(pdf_path):
     return res, len(r.pages)
 
 
+def write_credits(photos):
+    """img/CREDITS.md — из img/photos.yaml (атрибуция для CC BY / BY-SA)."""
+    L = ["# Иллюстрации книги «Кухня Махапрабху» — авторы и лицензии", "",
+         "Файл создаётся `build_book.py` из `img/photos.yaml`. Изображения из `material-culture/img/` "
+         "используются по лицензиям, указанным в карточках картотеки.", "",
+         "| Файл | Где в книге | Что изображено | Автор | Лицензия | Источник |", "|---|---|---|---|---|---|"]
+    for p in photos:
+        where = p.get("recipe") or ("глава " + p["chapter"] if p.get("chapter") else p.get("place", ""))
+        cap = p.get("caption", {}).get("ru", "")
+        if p.get("warn"):
+            cap += " (⚠ " + p["warn"]["ru"] + ")"
+        lic = p.get("license", "")
+        if p.get("license_url"):
+            lic = f"[{lic}]({p['license_url']})"
+        L.append(f"| `{p['file']}` | {where} | {cap} | {p.get('author', '')} | {lic} | <{p.get('url', '')}> |")
+    open(os.path.join(BOOK, "img", "CREDITS.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--lang", choices=["ru", "en"], action="append")
@@ -792,6 +810,7 @@ def main():
         f = os.path.join(REPO, p["file"]) if p["file"].startswith("material-culture/") else os.path.join(BOOK, "img", p["file"])
         if not os.path.exists(f):
             sys.exit(f"нет файла фото: {f}")
+    write_credits(photos)
     for L in langs:
         out = os.path.join(BOOK, f"kuhnya-mahaprabhu.{L}.html")
         open(out, "w", encoding="utf-8").write(build_html(L, recipes, cards, photos, {}))

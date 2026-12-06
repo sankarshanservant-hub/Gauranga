@@ -121,3 +121,11 @@
   license: "CC BY-SA 3.0"
   license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
   url: "https://commons.wikimedia.org/wiki/File:Neem_Tree_(Azadirachta_indica).jpg"
+
+- file: patol-bhaja-commons.jpg
+  recipe: rc-patol-bhaja
+  caption: {ru: "Патол-бхаджа — жареные половинки патола", en: "Patol bhaja — fried halves of pointed gourd"}
+  author: "Atudu / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  url: "https://commons.wikimedia.org/wiki/File:Potol_Bhaja_DSCN2867(1).jpg"
