@@ -129,3 +129,21 @@
   license: "CC BY-SA 4.0"
   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
   url: "https://commons.wikimedia.org/wiki/File:Potol_Bhaja_DSCN2867(1).jpg"
+
+- file: bel-pana-commons.jpg
+  recipe: rc-pana
+  caption: {ru: "Бела-пана (Орисса): напиток из мякоти спелого беля; рядом — расколотый плод и горошины перца",
+            en: "Bela pana (Odisha): a drink of ripe bel pulp, with the split fruit and peppercorns beside it"}
+  author: "Subhransuphotography / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  url: "https://commons.wikimedia.org/wiki/File:Bel_sarbat.jpg"
+
+- file: am-satta-commons.jpg
+  recipe: rc-ama-satta
+  caption: {ru: "Ам-сатта — высушенная на солнце манговая пастила (Калькутта)",
+            en: "Am-satta — sun-dried mango leather (Kolkata)"}
+  author: "Tapas Kumar Halder / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  url: "https://commons.wikimedia.org/wiki/File:Aamsotto_or_Aam_papad,_Kolkata_-_West_Bengal_-_DSC_0033.jpg"

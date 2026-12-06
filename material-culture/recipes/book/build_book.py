@@ -472,6 +472,7 @@ def qty(q, L):
     s = re.sub(r"(?<=[\d½])\s*г\b", " g", s)
     s = re.sub(r"(?<=[\d½])\s*л\b", " l", s)
     s = re.sub(r"^each (.*?)( tsp| tbsp)$", r"\1\2 each", s)
+    s = re.sub(r"(?<![\d.,])1 pcs", "1", s)
     if re.search("[а-яё]", s, re.I):
         print("  ! qty not translated:", q, "→", s, file=sys.stderr)
     return s
