@@ -272,6 +272,7 @@ SRC_EN = {
     "Житие (состав); меры и пряности — Миштанна-пак 1898, с. 62–63 («кхаичур»: кардамон, корица, сушёный имбирь, камфора — почти слово в слово с житием)":
         "Hagiography (ingredients); quantities and spices — Mishtanna-pak 1898, pp. 62–63 (‘khaichur’: cardamom, cinnamon, dry ginger, camphor — almost word for word as in the hagiography)",
     "Житие (состав дан полностью)": "Hagiography (full list of ingredients)",
+    "Житие (состав)": "Hagiography (ingredients)",
     "Житие (состав и назначение); коли — по «Амрита-праваха-бхашье» к Антья 10.24 (сушёные ягоды кул); меры — реконструкция":
         "Hagiography (ingredients and purpose); koli — after the Amrita-pravaha-bhashya on Antya 10.24 (dried kul berries); quantities — reconstruction",
     "Миштанна-пак 1898, гл. 2, с. ~60–61 («нарикули»: кокос с «кхаром» — гуром, отжатым от патоки; лучший — нолен-гур); гл. 10 (кокосовый сандеш = «расакара»)":

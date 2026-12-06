@@ -1,0 +1,43 @@
+# Иллюстрации книги. file — имя в book/img/ или путь от корня репозитория (material-culture/img/...).
+# Привязка: recipe: rc-… (фото именно этого блюда/продукта), chapter: <key главы>, place: cover|preface.
+# Лицензии — только PD / CC0 / CC-BY / CC-BY-SA; журнал поиска — book/LOG.md, список — img/CREDITS.md.
+
+- file: material-culture/img/devis-1797-bengal-potter-and-wares.jpg
+  place: cover
+  caption: {ru: "Бенгальский гончар с горшками-ханди и кувшинами (гравюра по рисунку А. У. Дэвиса, ок. 1797)",
+            en: "A Bengali potter with handis and jars (engraving after A. W. Devis, c. 1797)"}
+  author: "Arthur William Devis, engr. John Wright"
+  license: "Public Domain"
+  url: "https://wellcomecollection.org/works/ck4y7dp4"
+  card: mc-handi
+
+- file: material-culture/img/dhenki-rice-husker-assam-photo.jpg
+  chapter: rice
+  caption: {ru: "Дхенки — ножная рисовая толчея, которой обрушивают рис", en: "A dhenki, the foot-operated rice husker"}
+  author: "PranjalBorah / Wikimedia Commons"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+  url: "https://commons.wikimedia.org/wiki/File:Dhenki_(Side_view).jpg"
+  card: mc-dhenki
+
+- file: material-culture/img/shil-nora-grinding-stone-bengal-photo.jpg
+  chapter: veg
+  position: "center 60%"
+  caption: {ru: "Шил-нора — камень, на котором растирают пасты куркумы, горчицы, имбиря",
+            en: "A shil-nora, the stone on which turmeric, mustard and ginger pastes are ground"}
+  author: "Anusandhani Pabna Folk / Wikimedia Commons"
+  license: "CC0 1.0"
+  license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+  url: "https://commons.wikimedia.org/wiki/File:Heritage_Shil_Nora.jpg"
+  card: mc-shil-nora
+
+- file: material-culture/img/kalighat-1890-yashoda-and-krishna-cma.jpg
+  chapter: milk
+  position: "center 35%"
+  caption: {ru: "Яшода и малыш Кришна у маслобойки (Калигхат, ок. 1890)",
+            en: "Yashoda and child Krishna at the butter churn (Kalighat, c. 1890)"}
+  author: "Kalighat painter; The Cleveland Museum of Art 2003.159"
+  license: "CC0 1.0"
+  license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+  url: "https://clevelandart.org/art/2003.159"
+  card: mc-dairy
