@@ -69,3 +69,9 @@
   закрыты. Новых карточек не понадобилось. Добавлены 10 новых тем (№ 28–37, ⬜), полезных для игры и проживания лил:
   ratha-yatra-pilgrim, orissa-travel, navadvipa-monsoon, vrindavan-gosvamis-after, jagannatha-temple-day, kashi-prayaga,
   names-titles-address, gambhira-last-years, navadvipa-map, letters-and-books.
+- 2026-12-06 — написаны все 10 новых тем № 28–37 (RU+EN, ок. 840–1065 слов RU / 1030–1310 EN): ratha-yatra-pilgrim,
+  orissa-travel, navadvipa-monsoon, vrindavan-gosvamis-after, jagannatha-temple-day, kashi-prayaga, names-titles-address,
+  gambhira-last-years, navadvipa-map, letters-and-books — план закрыт полностью (38 тем). Поздние источники
+  («Бхакти-ратнакара», XVIII в.; исследования) помечены в сносках. Поправлены карточки в `life.yaml`: mc-dacoits (порядок
+  по ЧБ Антья 5: сон и обвинение Чанди, затем вино и мясо перед вторым набегом), mc-weapons-pathans (рога в ЧЧ Мадхья
+  18.174 нет — *пхукари*, «крикнув»). Новых карточек не понадобилось.

@@ -21,7 +21,7 @@ Not every leaf did the Lord keep. Sarvabhauma wrote two shlokas on a palm leaf, 
 
 Letters in the biographies concern the most important things. Rupa, a minister of the sultan, sent two men to Puri to learn when Mahaprabhu would set out for Vrindavana, and when the news came he wrote to his brother in prison: "Sri Chaitanya has already set out for Vrindavana… I have left ten thousand coins in safekeeping with a merchant you know. You may use all this money to gain your release"[^12]. With this letter Sanatana's escape began[^13]. Earlier still the brothers had written the Lord "humble letters", and He answered them with a single shloka[^14].
 
-Kings wrote too. Prataparudra sent message after message from his capital, Cuttack, to Sarvabhauma, begging him to arrange a meeting with the Lord[^15]. Raghunatha Dasa's father sent a letter with the pilgrims and a messenger to Shivananda Sena to find out where his son was[^16]: the yearly caravan of pilgrims was the chief "post" between Bengal and Puri[^17].
+Kings wrote too. Prataparudra sent message after message from his capital, Cuttack, to Sarvabhauma, begging him to arrange a meeting with the Lord[^15]. Raghunatha Dasa's father sent a letter with the pilgrims and a messenger to Shivananda Sena to find out where his son was[^16]. The yearly caravan of pilgrims was the chief "post" between Bengal and Puri[^17].
 
 And the most famous message of all was spoken. Advaita Acharya sent the Lord a riddle through Jagadananda: "Tell the madman that all the people have gone mad. Tell the madman that rice no longer sells in the market… Tell the madman that a madman has said this." The Lord "smiled slightly and said, 'Such is his command,' and then fell silent"[^18].
 
