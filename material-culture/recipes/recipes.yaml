@@ -363,6 +363,9 @@
       - "Add the bari and gur and let them soak; finish with a spoon of ghee."
   source_of_method: "Реконструкция по житию и общему правилу «чхечки/гханта» Пак-пранали (с. 59–63); Мукундарам, изд. 1868, с. 100 (тыква в доме Кхулланы)"
   evidence: later-reconstruction
+  method_ours:
+    ru: "Способ собран нами по общему правилу «чхечки/гханта» из «Пак-пранали»."
+    en: "The method is assembled by us on the general chhechki/ghanta rule of Pak-pranali."
   offering:
     ru: "В чашечку из банановой коры; бади — сверху, чтобы были видны. Лист туласи."
     en: "Into a banana-bark cup, bari on top so that they show. A tulasi leaf."
@@ -692,6 +695,9 @@
       - "Fry cumin and bay leaf in ghee and pour over."
   source_of_method: "Реконструкция по житию; приём «джхол» — Пак-пранали, с. 59–63; перец и имбирь вместо чили — Мукундарам, изд. 1868, с. 101 (*марич* и сок имбиря)"
   evidence: later-reconstruction
+  method_ours:
+    ru: "Способ собран нами по общему правилу «джхола»; количество перца — наша прикидка, начните с меньшего."
+    en: "The method is assembled by us on the general rule for jhol; the amount of pepper is our estimate — start with less."
   offering:
     ru: "Острое — в отдельной чашечке, не рядом со сладким. Лист туласи."
     en: "The hot dish in its own cup, not next to the sweets. A tulasi leaf."
@@ -724,6 +730,9 @@
       - "At table: mix a pinch with a drop of mustard oil and salt into hot rice — or drop it into boiling water for a minute as a thin shukta."
   source_of_method: "Житие (что и зачем); сушка — реконструкция; сушёные листья джута в горьких блюдах — Пак-пранали, с. 59–63"
   evidence: hagiography
+  method_ours:
+    ru: "Сушка и хранение описаны нами по общему домашнему правилу."
+    en: "Drying and storing are described by us on the general household rule."
   offering:
     ru: "Как и все запасы Дамаянти, порошок готовят с мыслью о Господе, хранят в чистом сухом месте и подносят с рисом в начале трапезы. Мешочки помечают, чтобы Говинда знал, что в каком."
     en: "Like all Damayanti’s stores, the powder is made with the Lord in mind, kept dry and clean, and offered with rice at the start of the meal. The bags are marked so that Govinda knows what is in each."
@@ -904,6 +913,9 @@
       - "Take off, stir in cardamom and camphor; pour into twelve small clay pots."
   source_of_method: "Реконструкция: кшира «три части выпарить, одна остаётся» — Миштанна-пак 1898, гл. 1; рис в молоке — Пак-пранали, с. 455–456. Подлинный рецепт храма Ремуны не опубликован."
   evidence: later-reconstruction
+  method_ours:
+    ru: "Храмовый рецепт Ремуны не опубликован; способ собран нами из двух приёмов старых книг (уваривание молока и рис в молоке)."
+    en: "The Remuna temple recipe is unpublished; the method is assembled by us from two techniques of the old books (reducing milk and rice in milk)."
   offering:
     ru: "Главный урок этого блюда — в житии: Мадхавендра Пури устыдился даже желания узнать вкус кхира прежде, чем его поднесут (ЧЧ Мадхья 4.119–121). Варя кхир для Господа, не пробуй и не думай о вкусе для себя; горшочки ставь в ряд, накрыв листьями, на каждый — лист туласи."
     en: "The real lesson of this dish is in the hagiography: Madhavendra Puri was ashamed even of wishing to know the kshira’s taste before it was offered (CC Madhya 4.119–121). Cooking kshira for the Lord, do not taste it or think of its taste for yourself; set the pots in a row covered with leaves, a tulasi leaf on each."
@@ -1125,6 +1137,9 @@
       - "Cool on a banana leaf and pack into a new cloth bag."
   source_of_method: "Житие (состав и порядок); меры — реконструкция; ср. «ананда-ладу», Миштанна-пак 1898, с. 70–71"
   evidence: hagiography
+  method_ours:
+    ru: "Состав и порядок — по житию, пропорции муки, гхи и сиропа подобраны нами. Масса может выйти сухой и рассыпаться — тогда добавьте гхи или каплю горячего сиропа."
+    en: "Ingredients and order follow the hagiography; the proportions of flour, ghee and syrup are ours. The mixture may come out dry and crumble — then add ghee or a little hot syrup."
   offering:
     ru: "Сладости Дамаянти были «на год вперёд»: их готовили с любовью, упаковывали в мешочки с надписями и везли в Пури, где Говинда подносил их Господу. Шарики скатывай вымытыми и смазанными гхи ладонями, не облизывая пальцев."
     en: "Damayanti’s sweets were made ‘a year ahead’: cooked with love, packed in labelled bags and carried to Puri, where Govinda offered them to the Lord. Roll the balls with washed, ghee-greased palms, never licking your fingers."
@@ -1163,6 +1178,9 @@
       - "For phutkalai nadu: fry the puffed-pea flour in ghee and do the same."
   source_of_method: "Житие (порядок); вздувание на песке и «чирар чакти» — Миштанна-пак 1898, гл. 2"
   evidence: hagiography
+  method_ours:
+    ru: "Приём вздувания — из «Миштанна-пак», меры подобраны нами."
+    en: "The puffing technique is from Mishtanna-pak; the quantities are ours."
   offering:
     ru: "Как и все запасы для Пури, наду хранят в сухом новом мешке; при подношении — на тарелке-патре, на верхний шарик лист туласи."
     en: "Like all the Puri stores, nadu are kept in a new dry bag; when offered — on a plate, a tulasi leaf on the top ball."
@@ -1234,6 +1252,9 @@
       - "Take off and, while warm, roll small balls with ghee-greased palms."
   source_of_method: "Житие (состав и способ)"
   evidence: hagiography
+  method_ours:
+    ru: "Способ и пропорции подобраны нами: житие даёт только состав. Главный риск — семена в сиропе могут не схватиться в шарики; если рассыпаются, уварите сироп до двух нитей или добавьте ложку рисовой муки."
+    en: "The method and proportions are ours: the hagiography gives only the ingredients. The main risk is that the seeds may not bind in the syrup; if the balls crumble, boil the syrup to two threads or add a spoon of rice flour."
   offering:
     ru: "Подносят после трапезы, вместе с паном и мукхавасой — освежить рот (ЧЧ Антья 12.140). Лист туласи."
     en: "Offered after the meal with pan and mukhavasa — to refresh the mouth (CC Antya 12.140). A tulasi leaf."
@@ -1268,6 +1289,9 @@
       - "Koli-churna: pound dried kul with shunthi, salt and pepper; koli-khanda — the same with khanda."
   source_of_method: "Житие (состав и назначение); коли — по «Амрита-праваха-бхашье» к Антья 10.24 (сушёные ягоды кул); меры — реконструкция"
   evidence: hagiography
+  method_ours:
+    ru: "Пропорции подобраны нами. Сушёный имбирь очень жгуч — сначала попробуйте половину нормы."
+    en: "The proportions are ours. Dry ginger is very hot — try half the amount first."
   offering:
     ru: "Горошины подносят после тяжёлой трапезы. Дамаянти думала о здоровье Господа, как мать о сыне, — с этим чувством их и готовят."
     en: "The pellets are offered after a heavy meal. Damayanti thought of the Lord’s health as a mother of her son — that is the mood in which they are made."
@@ -1376,6 +1400,9 @@
       - "Fold in cardamom, pepper and the camphor crushed with sugar; keep cool in a clay pot."
   source_of_method: "Реконструкция по традиционному составу «Бхава-пракаши» (простокваша, сахар, перец, кардамон, камфора); отдельного рецепта в PD-книгах XIX в. не найдено"
   evidence: later-reconstruction
+  method_ours:
+    ru: "Состав — традиционный («Бхава-пракаша»), способ описан нами: отдельного рецепта в старых бенгальских книгах не нашлось."
+    en: "The ingredients are traditional (Bhava-prakasha); the method is ours — no separate recipe was found in the old Bengali books."
   offering:
     ru: "Подносят в глиняной чашке, накрытой листом, в конце трапезы. Лист туласи."
     en: "Offered in a clay cup covered with a leaf at the end of the meal. A tulasi leaf."
@@ -1413,6 +1440,9 @@
       - "Stir in pepper, cardamom and camphor; set to cool in a clay jar."
   source_of_method: "Реконструкция (состав паны по традиции Пури); мисри-шарбат — Миштанна-пак 1898, с. 273"
   evidence: later-reconstruction
+  method_ours:
+    ru: "Способ описан нами по нынешней пуринской традиции."
+    en: "The method is written by us after the present-day Puri tradition."
   offering:
     ru: "Пану подносят в медном или глиняном сосуде, бросив в неё листья туласи; так же поступают с благоуханной водой, которую ставили рядом с трапезой (ЧЧ Мадхья 3.56, 15.220)."
     en: "Pana is offered in a copper or clay vessel with tulasi leaves dropped in; so too the scented water set beside the meal (CC Madhya 3.56, 15.220)."

@@ -304,7 +304,7 @@ UI = {
         ingredients="Что нужно", for4="на 4 порции", method="Как готовить", offering="Как подносить",
         notes="Примечания", src="Способ", ev_hag="состав и подача — по житию",
         ev_rec="житие называет блюдо, способ восстановлен по книге XIX в.",
-        badge_hag="По житию", badge_rec="Реконструкция", page="с.", recipes_in="Рецепты главы",
+        badge_hag="По житию", badge_rec="Реконструкция", badge_ours="Способ наш · не проверен", ours_h="Способ восстановлен нами", page="с.", recipes_in="Рецепты главы",
         no_photo="", card="карточка", photo="Фото", see="см. с.",
     ),
     "en": dict(
@@ -317,7 +317,7 @@ UI = {
         hag="What the hagiography says", ingredients="You will need", for4="serves 4", method="Method",
         offering="Offering", notes="Notes", src="Method after", ev_hag="ingredients and serving from the hagiography",
         ev_rec="the hagiography names the dish; the method is reconstructed from a 19th-c. book",
-        badge_hag="From the hagiography", badge_rec="Reconstruction", page="p.", recipes_in="In this chapter",
+        badge_hag="From the hagiography", badge_rec="Reconstruction", badge_ours="Our method · untested", ours_h="Method reconstructed by us", page="p.", recipes_in="In this chapter",
         no_photo="", card="card", photo="Photo", see="see p.",
     ),
 }
@@ -345,7 +345,9 @@ def preface_html(L):
   самому житию, если оно описывает приготовление. Источник способа указан мелко внизу.</div></div>
   <div class="howto-item"><span class="howto-mark mark-badge">◆</span><div>Пометка <b>«По житию»</b> значит: состав
   или способ даны житием, книга лишь уточняет меры. <b>«Реконструкция»</b>: житие называет блюдо, а способ
-  восстановлен по книге XIX в.</div></div>
+  восстановлен по книге XIX в. <b>«Способ наш · не проверен»</b>: ни в житии, ни в старых книгах способа не нашлось
+  (или нашлись только отдельные приёмы), и мы собрали его сами по общим правилам бенгальской кухни. Такие рецепты
+  сначала приготовьте на пробу; в рамке над шагами сказано, что именно подобрано нами и на что смотреть.</div></div>
   <div class="howto-item"><span class="howto-mark mark-warn">!</span><div>Значок <b>⚠</b> в примечаниях отмечает
   замены: где старая книга требует продукт, которого во времена Господа не было.</div></div>
 </div>
@@ -393,7 +395,10 @@ has two parts.</p>
   </div></div>
   <div class="howto-item"><span class="howto-mark mark-badge">◆</span><div><b>“From the hagiography”</b> means the
   ingredients or method are given by the hagiography and the book only fixes the quantities. <b>“Reconstruction”</b>:
-  the hagiography names the dish, and the method is restored from a 19th-c. book.</div></div>
+  the hagiography names the dish, and the method is restored from a 19th-c. book. <b>“Our method · untested”</b>:
+  neither the hagiography nor the old books give the method (or only single techniques), and we put it together
+  ourselves on the general rules of Bengali cooking. Cook these as a trial first; the box above the steps says what
+  exactly is ours and what to watch for.</div></div>
   <div class="howto-item"><span class="howto-mark mark-warn">!</span><div>The sign <b>⚠</b> in the notes marks a
   substitution — where the old book calls for something unknown in the Lord’s time.</div></div>
 </div>
@@ -563,6 +568,8 @@ def recipe_html(r, n, ch, L, U, photos, pages):
     ev = r.get("evidence")
     badge = (f'<span class="badge badge-hag">{U["badge_hag"]}</span>' if ev == "hagiography"
              else f'<span class="badge badge-rec">{U["badge_rec"]}</span>')
+    if r.get("method_ours"):
+        badge += f'<span class="badge badge-ours">{U["badge_ours"]}</span>'
     out = [f'<section class="recipe" id="{r["id"]}">']
     out.append(f'<header class="r-head"><div class="r-kicker"><span class="r-num">№ {n}</span>'
                f'<span class="r-ch">{U["chapter"]} {ROMAN[ch[0]]} · {esc(ch[1][L])}</span>{badge}</div>')
@@ -593,7 +600,10 @@ def recipe_html(r, n, ch, L, U, photos, pages):
         out.append(f'<li><span class="q">{md(qty(i.get("qty", ""), L))}</span><span class="n">{md(i[L])}</span></li>')
     out.append("</ul></div>")
     # шаги
-    out.append(f'<div class="method"><h3>{U["method"]}</h3><ol>')
+    out.append(f'<div class="method"><h3>{U["method"]}</h3>')
+    if r.get("method_ours"):
+        out.append(f'<div class="ours"><b>{U["ours_h"]}.</b> {md(r["method_ours"][L])}</div>')
+    out.append('<ol>')
     for st in r["method"][L]:
         out.append(f"<li>{md(st)}</li>")
     out.append("</ol></div>")

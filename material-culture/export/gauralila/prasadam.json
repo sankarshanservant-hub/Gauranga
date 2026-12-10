@@ -976,8 +976,8 @@
    "templeEn": "Mahaprabhu’s kitchen",
    "city": "Навадвипа · Пури",
    "cityEn": "Navadvipa · Puri",
-   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
-   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен нами и ещё не проверен на кухне — сначала приготовьте на пробу.",
+   "aboutEn": "A dish served to Sri Chaitanya. The method is reconstructed by us and not yet kitchen-tested — cook it as a trial first.",
    "servings": 4,
    "portion": 250,
    "prep": 15,
@@ -1070,17 +1070,19 @@
     }
    ],
    "tips": [
+    "⚠ Способ наш, не проверен на кухне: Способ собран нами по общему правилу «чхечки/гханта» из «Пак-пранали». Сначала приготовьте на пробу.",
     "Как подносить: В чашечку из банановой коры; бади — сверху, чтобы были видны. Лист туласи.",
     "Перевод ЧЧ Мадхья 15.212 даёт «кусочки горохового теста» — это и есть бади. Анахронизмов нет."
    ],
    "tipsEn": [
+    "⚠ Our method, untested in the kitchen: The method is assembled by us on the general chhechki/ghanta rule of Pak-pranali. Cook it as a trial first.",
     "Offering: Into a banana-bark cup, bari on top so that they show. A tulasi leaf.",
     "The Russian rendering of CC Madhya 15.212 calls bari ‘bits of pea dough’. No anachronisms."
    ],
    "story": "Спелую (вр̣ддха) тыкву-кушманду готовят с бади. Других подробностей нет.\n\nГде и кому подавали: ЧЧ Мадхья 3.45 — Шантипур: куш̣ма̄н̣д̣а-бад̣и; ЧЧ Мадхья 15.212 — Пури, Сарвабхаума: вр̣ддха куш̣ма̄н̣д̣а-бад̣ӣра вйан̃джана апа̄ра — без счёта блюд из спелой тыквы с бади",
    "storyEn": "Ripe (vriddha) kushmanda pumpkin is cooked with bari. No other detail.\n\nWhere and to whom it was served: CC Madhya 3.45 — Shantipur: kushmanda-badi; CC Madhya 15.212 — Puri, Sarvabhauma: vriddha kushmanda-badira vyanjana apara — countless dishes of ripe pumpkin with bari",
-   "source": "«Кухня Махапрабху» (проект «Гауранга»): Реконструкция по житию и общему правилу «чхечки/гханта» Пак-пранали (с. 59–63); Мукундарам, изд. 1868, с. 100 (тыква в доме Кхулланы) — житие называет блюдо, способ восстановлен по книге XIX в.",
-   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Reconstructed from the hagiography and Pak-pranali’s general ‘chhechki/ghanta’ rule (pp. 59–63); Mukundaram, 1868 ed., p. 100 (pumpkin in Khullana’s house) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Реконструкция по житию и общему правилу «чхечки/гханта» Пак-пранали (с. 59–63); Мукундарам, изд. 1868, с. 100 (тыква в доме Кхулланы) — способ восстановлен нами, не проверен",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Reconstructed from the hagiography and Pak-pranali’s general ‘chhechki/ghanta’ rule (pp. 59–63); Mukundaram, 1868 ed., p. 100 (pumpkin in Khullana’s house) — method reconstructed by us, untested",
    "tone": "rice"
   },
   {
@@ -1952,8 +1954,8 @@
    "templeEn": "Mahaprabhu’s kitchen",
    "city": "Навадвипа · Пури",
    "cityEn": "Navadvipa · Puri",
-   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
-   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен нами и ещё не проверен на кухне — сначала приготовьте на пробу.",
+   "aboutEn": "A dish served to Sri Chaitanya. The method is reconstructed by us and not yet kitchen-tested — cook it as a trial first.",
    "servings": 4,
    "portion": 250,
    "prep": 20,
@@ -2047,17 +2049,19 @@
     }
    ],
    "tips": [
+    "⚠ Способ наш, не проверен на кухне: Способ собран нами по общему правилу «джхола»; количество перца — наша прикидка, начните с меньшего. Сначала приготовьте на пробу.",
     "Как подносить: Острое — в отдельной чашечке, не рядом со сладким. Лист туласи.",
     "Сегодня «джхал» значит «острое от чили», но во времена Господа жгучесть давал только чёрный перец (и длинный перец, имбирь, горчица): чили привезли из Америки позже."
    ],
    "tipsEn": [
+    "⚠ Our method, untested in the kitchen: The method is assembled by us on the general rule for jhol; the amount of pepper is our estimate — start with less. Cook it as a trial first.",
     "Offering: The hot dish in its own cup, not next to the sweets. A tulasi leaf.",
     "Today ‘jhal’ means ‘hot with chilli’, but in the Lord’s time the heat came only from black pepper (and long pepper, ginger, mustard): chilli came from America later."
    ],
    "story": "Блюдо, острое от чёрного перца (марича). Какие в нём овощи — не сказано.\n\nГде и кому подавали: ЧЧ Мадхья 15.210 — Пури, Сарвабхаума: маричера джха̄ла; ЧЧ Антья 10.135 — Пури: маричера джха̄ла на обедах у Адвайты и других преданных",
    "storyEn": "A dish made hot with black pepper (maricha). The vegetables are not named.\n\nWhere and to whom it was served: CC Madhya 15.210 — Puri, Sarvabhauma: maricera jhala; CC Antya 10.135 — Puri: maricera jhala at the dinners of Advaita and other devotees",
-   "source": "«Кухня Махапрабху» (проект «Гауранга»): Реконструкция по житию; приём «джхол» — Пак-пранали, с. 59–63; перец и имбирь вместо чили — Мукундарам, изд. 1868, с. 101 (марич и сок имбиря) — житие называет блюдо, способ восстановлен по книге XIX в.",
-   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Reconstructed from the hagiography; the ‘jhol’ method — Pak-pranali, pp. 59–63; pepper and ginger instead of chilli — Mukundaram, 1868 ed., p. 101 (marich and ginger juice) — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Реконструкция по житию; приём «джхол» — Пак-пранали, с. 59–63; перец и имбирь вместо чили — Мукундарам, изд. 1868, с. 101 (марич и сок имбиря) — способ восстановлен нами, не проверен",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Reconstructed from the hagiography; the ‘jhol’ method — Pak-pranali, pp. 59–63; pepper and ginger instead of chilli — Mukundaram, 1868 ed., p. 101 (marich and ginger juice) — method reconstructed by us, untested",
    "tone": "rice"
   },
   {
@@ -2074,8 +2078,8 @@
    "templeEn": "Mahaprabhu’s kitchen",
    "city": "Навадвипа · Пури",
    "cityEn": "Navadvipa · Puri",
-   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
-   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен нами и ещё не проверен на кухне — сначала приготовьте на пробу.",
+   "aboutEn": "A dish served to Sri Chaitanya. The method is reconstructed by us and not yet kitchen-tested — cook it as a trial first.",
    "servings": 4,
    "portion": 100,
    "prep": 20,
@@ -2125,17 +2129,19 @@
     }
    ],
    "tips": [
+    "⚠ Способ наш, не проверен на кухне: Сушка и хранение описаны нами по общему домашнему правилу. Сначала приготовьте на пробу.",
     "Как подносить: Как и все запасы Дамаянти, порошок готовят с мыслью о Господе, хранят в чистом сухом месте и подносят с рисом в начале трапезы. Мешочки помечают, чтобы Говинда знал, что в каком.",
     "Пример «взгляда изнутри эпохи»: Дамаянти относилась к Господу как к близкому человеку (мануш̣йа-буддхи) и боялась, что от жирной пищи у Него будет а̄ма — непереваренная слизь; горькое её «сжигает» (10.19–20)."
    ],
    "tipsEn": [
+    "⚠ Our method, untested in the kitchen: Drying and storing are described by us on the general household rule. Cook it as a trial first.",
     "Offering: Like all Damayanti’s stores, the powder is made with the Lord in mind, kept dry and clean, and offered with rice at the start of the meal. The bags are marked so that Govinda knows what is in each.",
     "A view from within the era: Damayanti cared for the Lord as for one of her own (manushya-buddhi) and feared that rich food would give Him ama — undigested mucus; bitterness ‘burns’ it (10.19–20)."
    ],
    "story": "Ш́укта̄ — сушёные листья (по «Амрита-праваха-бхашье» — листья джута), выдержанные (пура̄н̣а) и истолчённые (гун̣д̣а̄). Их едят с рисом в начале трапезы против несварения. «Никогда не пренебрегайте шуктой: в ней радость, которой нет даже в панчамрите» (10.17).\n\nГде и кому подавали: ЧЧ Антья 10.16–20 — Навадвипа → Пури, «мешки Рагхавы»: Дамаянти тщательно растирает в порошок пура̄н̣а ш́укта̄ — старую сушёную горькую зелень, чтобы от тяжёлой пищи у Господа не было а̄ма; Господь принимает это с великой радостью",
    "storyEn": "Shukta is dried leaves (per Amrita-pravaha-bhashya, jute leaves), aged (purana) and pounded (gunda). It is eaten with rice at the start of the meal against indigestion. ‘Never despise shukta: there is joy in it not found even in panchamrita’ (10.17).\n\nWhere and to whom it was served: CC Antya 10.16–20 — Navadvipa → Puri, ‘Raghava’s bags’: Damayanti carefully powders purana shukta — old dried bitter greens — so that heavy food should not cause ama in the Lord; He receives it with great joy",
-   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (что и зачем); сушка — реконструкция; сушёные листья джута в горьких блюдах — Пак-пранали, с. 59–63 — по житию",
-   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (what and why); drying — reconstruction; dried jute leaves in bitter dishes — Pak-pranali, pp. 59–63 — from the hagiography",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (что и зачем); сушка — реконструкция; сушёные листья джута в горьких блюдах — Пак-пранали, с. 59–63 — способ восстановлен нами, не проверен",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (what and why); drying — reconstruction; dried jute leaves in bitter dishes — Pak-pranali, pp. 59–63 — method reconstructed by us, untested",
    "tone": "tulasi"
   },
   {
@@ -2548,8 +2554,8 @@
    "templeEn": "Mahaprabhu’s kitchen",
    "city": "Навадвипа · Пури",
    "cityEn": "Navadvipa · Puri",
-   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
-   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен нами и ещё не проверен на кухне — сначала приготовьте на пробу.",
+   "aboutEn": "A dish served to Sri Chaitanya. The method is reconstructed by us and not yet kitchen-tested — cook it as a trial first.",
    "servings": 4,
    "portion": 100,
    "prep": 10,
@@ -2620,17 +2626,19 @@
     }
    ],
    "tips": [
+    "⚠ Способ наш, не проверен на кухне: Храмовый рецепт Ремуны не опубликован; способ собран нами из двух приёмов старых книг (уваривание молока и рис в молоке). Сначала приготовьте на пробу.",
     "Как подносить: Главный урок этого блюда — в житии: Мадхавендра Пури устыдился даже желания узнать вкус кхира прежде, чем его поднесут (ЧЧ Мадхья 4.119–121). Варя кхир для Господа, не пробуй и не думай о вкусе для себя; горшочки ставь в ряд, накрыв листьями, на каждый — лист туласи.",
     "Двенадцать горшочков — число из жития. Пустой горшок Мадхавендра Пури разбил и каждый день съедал по черепку."
    ],
    "tipsEn": [
+    "⚠ Our method, untested in the kitchen: The Remuna temple recipe is unpublished; the method is assembled by us from two techniques of the old books (reducing milk and rice in milk). Cook it as a trial first.",
     "Offering: The real lesson of this dish is in the hagiography: Madhavendra Puri was ashamed even of wishing to know the kshira’s taste before it was offered (CC Madhya 4.119–121). Cooking kshira for the Lord, do not taste it or think of its taste for yourself; set the pots in a row covered with leaves, a tulasi leaf on each.",
     "Twelve pots is the number in the text. Madhavendra Puri broke the empty pot and ate one shard a day."
    ],
    "story": "Вечерний кш̣ӣра в двенадцати глиняных горшочках; «такого нигде больше не готовят». Состав в житии не назван: в переводе — «сладкий рис».\n\nГде и кому подавали: ЧЧ Мадхья 4.117–118 — Ремуна: каждый вечер Гопинатхе подносят кхир в двенадцати глиняных горшочках; за нектарный вкус его зовут «амрита-кели», а по всей земле — «Гопинатха-кхир»; ЧЧ Мадхья 4.127–139 — Гопинатх прячет горшочек для Мадхавендры Пури — Он «Кширачора»; ЧЧ Мадхья 4.205–207 — Махапрабху в Ремуне: из двенадцати горшочков Он берёт пять, семь отдаёт пуджари",
    "storyEn": "An evening kshira in twelve clay pots; ‘nowhere else is it made’. The composition is not given: the Russian translation says ‘sweet rice’.\n\nWhere and to whom it was served: CC Madhya 4.117–118 — Remuna: every evening Gopinatha is offered kshira in twelve clay pots; for its nectarean taste it is called ‘amrita-keli’, and all over the world ‘Gopinatha-kshira’; CC Madhya 4.127–139 — Gopinatha hides a pot for Madhavendra Puri — He is ‘Kshira-chora’; CC Madhya 4.205–207 — Mahaprabhu at Remuna: of the twelve pots He takes five and gives seven to the pujari",
-   "source": "«Кухня Махапрабху» (проект «Гауранга»): Реконструкция: кшира «три части выпарить, одна остаётся» — Миштанна-пак 1898, гл. 1; рис в молоке — Пак-пранали, с. 455–456. Подлинный рецепт храма Ремуны не опубликован — житие называет блюдо, способ восстановлен по книге XIX в.",
-   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Reconstruction: kshira ‘boil off three parts, one remains’ — Mishtanna-pak 1898, ch. 1; rice in milk — Pak-pranali, pp. 455–456. The Remuna temple’s own recipe is unpublished — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Реконструкция: кшира «три части выпарить, одна остаётся» — Миштанна-пак 1898, гл. 1; рис в молоке — Пак-пранали, с. 455–456. Подлинный рецепт храма Ремуны не опубликован — способ восстановлен нами, не проверен",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Reconstruction: kshira ‘boil off three parts, one remains’ — Mishtanna-pak 1898, ch. 1; rice in milk — Pak-pranali, pp. 455–456. The Remuna temple’s own recipe is unpublished — method reconstructed by us, untested",
    "tone": "saffron"
   },
   {
@@ -3115,8 +3123,8 @@
    "templeEn": "Mahaprabhu’s kitchen",
    "city": "Навадвипа · Пури",
    "cityEn": "Navadvipa · Puri",
-   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
-   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен нами и ещё не проверен на кухне — сначала приготовьте на пробу.",
+   "aboutEn": "A dish served to Sri Chaitanya. The method is reconstructed by us and not yet kitchen-tested — cook it as a trial first.",
    "servings": 4,
    "portion": 100,
    "prep": 20,
@@ -3210,17 +3218,19 @@
     }
    ],
    "tips": [
+    "⚠ Способ наш, не проверен на кухне: Состав и порядок — по житию, пропорции муки, гхи и сиропа подобраны нами. Масса может выйти сухой и рассыпаться — тогда добавьте гхи или каплю горячего сиропа. Сначала приготовьте на пробу.",
     "Как подносить: Сладости Дамаянти были «на год вперёд»: их готовили с любовью, упаковывали в мешочки с надписями и везли в Пури, где Говинда подносил их Господу. Шарики скатывай вымытыми и смазанными гхи ладонями, не облизывая пальцев.",
     "Чёрный перец в сладком — знак эпохи: он давал «жар» пищеварению. Анахронизмов нет."
    ],
    "tipsEn": [
+    "⚠ Our method, untested in the kitchen: Ingredients and order follow the hagiography; the proportions of flour, ghee and syrup are ours. The mixture may come out dry and crumble — then add ghee or a little hot syrup. Cook it as a trial first.",
     "Offering: Damayanti’s sweets were made ‘a year ahead’: cooked with love, packed in labelled bags and carried to Puri, where Govinda offered them to the Lord. Roll the balls with washed, ghee-greased palms, never licking your fingers.",
     "Black pepper in a sweet is a mark of the age: it gave ‘heat’ to digestion. No anachronisms."
    ],
    "story": "Рецепт дан самим житием: ш́а̄ли-дха̄нйера тан̣д̣ула-бха̄джа̄ чӯрн̣а + гхр̣та + чини-па̄ка + карпӯра, марича, лаван̇га, эла̄чи, расава̄са → на̄д̣у… парама сува̄са.\n\nГде и кому подавали: ЧЧ Антья 10.29–30 — Мешки Рагхавы: Дамаянти смолола жареный рис шали, смешала с гхи, сварила в сахарном сиропе, добавила камфору, чёрный перец, гвоздику, кардамон и другие пряности — и скатала благоуханные шарики",
    "storyEn": "The hagiography gives the recipe itself: shali-dhanyera tandula-bhaja churna + ghrita + chini-paka + karpura, maricha, lavanga, elachi, rasavasa → nadu… parama suvasa.\n\nWhere and to whom it was served: CC Antya 10.29–30 — Raghava’s bags: Damayanti ground roasted shali rice, mixed it with ghee, cooked it in sugar syrup, added camphor, black pepper, clove, cardamom and other spices — and rolled fragrant balls",
-   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (состав и порядок); меры — реконструкция; ср. «ананда-ладу», Миштанна-пак 1898, с. 70–71 — по житию",
-   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (ingredients and order); quantities — reconstruction; cf. ‘ananda-ladu’, Mishtanna-pak 1898, pp. 70–71 — from the hagiography",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (состав и порядок); меры — реконструкция; ср. «ананда-ладу», Миштанна-пак 1898, с. 70–71 — способ восстановлен нами, не проверен",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (ingredients and order); quantities — reconstruction; cf. ‘ananda-ladu’, Mishtanna-pak 1898, pp. 70–71 — method reconstructed by us, untested",
    "tone": "saffron"
   },
   {
@@ -3238,8 +3248,8 @@
    "templeEn": "Mahaprabhu’s kitchen",
    "city": "Навадвипа · Пури",
    "cityEn": "Navadvipa · Puri",
-   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
-   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен нами и ещё не проверен на кухне — сначала приготовьте на пробу.",
+   "aboutEn": "A dish served to Sri Chaitanya. The method is reconstructed by us and not yet kitchen-tested — cook it as a trial first.",
    "servings": 4,
    "portion": 100,
    "prep": 15,
@@ -3320,17 +3330,19 @@
     }
    ],
    "tips": [
+    "⚠ Способ наш, не проверен на кухне: Приём вздувания — из «Миштанна-пак», меры подобраны нами. Сначала приготовьте на пробу.",
     "Как подносить: Как и все запасы для Пури, наду хранят в сухом новом мешке; при подношении — на тарелке-патре, на верхний шарик лист туласи.",
     "Худ̣ум — «вздутая» чида. Анахронизмов нет."
    ],
    "tipsEn": [
+    "⚠ Our method, untested in the kitchen: The puffing technique is from Mishtanna-pak; the quantities are ours. Cook it as a trial first.",
     "Offering: Like all the Puri stores, nadu are kept in a new dry bag; when offered — on a plate, a tulasi leaf on the top ball.",
     "Hudum is ‘puffed’ chida. No anachronisms."
    ],
    "story": "Чида → вздутие → жарка в гхи → сироп (чини-па̄ка) → камфора → шарики. Второй вариант — из жареного гороха.\n\nГде и кому подавали: ЧЧ Антья 10.27–28 — Мешки Рагхавы: Дамаянти сделала чиду из риса шали, высушенного на солнце (а̄тапа), часть чиды вздула (худ̣ум), обжарила в гхи, сварила в сиропе с камфорой и скатала наду; ЧЧ Антья 10.32 — Так же — из воздушного гороха (пхут̣кала̄и): смолоть, обжарить в гхи, сварить в сиропе с камфорой, скатать",
    "storyEn": "Chida → puffing → frying in ghee → syrup (chini-paka) → camphor → balls. A second version — of roasted peas.\n\nWhere and to whom it was served: CC Antya 10.27–28 — Raghava’s bags: Damayanti made chida of sun-dried (atapa) shali rice, puffed some of it (hudum), fried it in ghee, cooked it in syrup with camphor and rolled nadu; CC Antya 10.32 — The same with puffed peas (phutkalai): ground, fried in ghee, cooked in syrup with camphor, rolled",
-   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (порядок); вздувание на песке и «чирар чакти» — Миштанна-пак 1898, гл. 2 — по житию",
-   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (order); puffing on sand and ‘chirar chakti’ — Mishtanna-pak 1898, ch. 2 — from the hagiography",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (порядок); вздувание на песке и «чирар чакти» — Миштанна-пак 1898, гл. 2 — способ восстановлен нами, не проверен",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (order); puffing on sand and ‘chirar chakti’ — Mishtanna-pak 1898, ch. 2 — method reconstructed by us, untested",
    "tone": "saffron"
   },
   {
@@ -3463,8 +3475,8 @@
    "templeEn": "Mahaprabhu’s kitchen",
    "city": "Навадвипа · Пури",
    "cityEn": "Navadvipa · Puri",
-   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
-   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен нами и ещё не проверен на кухне — сначала приготовьте на пробу.",
+   "aboutEn": "A dish served to Sri Chaitanya. The method is reconstructed by us and not yet kitchen-tested — cook it as a trial first.",
    "servings": 4,
    "portion": 100,
    "prep": 15,
@@ -3526,17 +3538,19 @@
     }
    ],
    "tips": [
+    "⚠ Способ наш, не проверен на кухне: Способ и пропорции подобраны нами: житие даёт только состав. Главный риск — семена в сиропе могут не схватиться в шарики; если рассыпаются, уварите сироп до двух нитей или добавьте ложку рисовой муки. Сначала приготовьте на пробу.",
     "Как подносить: Подносят после трапезы, вместе с паном и мукхавасой — освежить рот (ЧЧ Антья 12.140). Лист туласи.",
     "В переводе стоит «анис», но маухарӣ — фенхель (см. food-notes)."
    ],
    "tipsEn": [
+    "⚠ Our method, untested in the kitchen: The method and proportions are ours: the hagiography gives only the ingredients. The main risk is that the seeds may not bind in the syrup; if the balls crumble, boil the syrup to two threads or add a spoon of rice flour. Cook it as a trial first.",
     "Offering: Offered after the meal with pan and mukhavasa — to refresh the mouth (CC Antya 12.140). A tulasi leaf.",
     "The Russian translation has ‘anise’, but mauhari is fennel."
    ],
    "story": "Дханийа̄-маухарӣра тан̣д̣ула гун̣д̣а̄ карийа̄ / на̄д̣у ба̄ндхийа̄чхе чини-па̄ка карийа̄ — зёрна кориандра и фенхеля в порошке, сироп, шарики. Это «пищеварительное» лакомство.\n\nГде и кому подавали: ЧЧ Антья 10.22 — Мешки Рагхавы: Дамаянти растолкла зёрна кориандра и фенхеля (дханийа̄-маухарӣ), сварила с сахарным сиропом и скатала наду",
    "storyEn": "Dhaniya-mauhari tandula gunda kariya / nadu bandhiyachhe chini-paka kariya — coriander and fennel seed powdered, syrup, balls. A ‘digestive’ sweet.\n\nWhere and to whom it was served: CC Antya 10.22 — Raghava’s bags: Damayanti pounded coriander and fennel seed (dhaniya-mauri), cooked them with sugar syrup and rolled nadu",
-   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (состав и способ) — по житию",
-   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (ingredients and method) — from the hagiography",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (состав и способ) — способ восстановлен нами, не проверен",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (ingredients and method) — method reconstructed by us, untested",
    "tone": "saffron"
   },
   {
@@ -3554,8 +3568,8 @@
    "templeEn": "Mahaprabhu’s kitchen",
    "city": "Навадвипа · Пури",
    "cityEn": "Navadvipa · Puri",
-   "about": "Блюдо, которое подавали Шри Чайтанье. Способ — по житию.",
-   "aboutEn": "A dish served to Sri Chaitanya. Method from the hagiography.",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен нами и ещё не проверен на кухне — сначала приготовьте на пробу.",
+   "aboutEn": "A dish served to Sri Chaitanya. The method is reconstructed by us and not yet kitchen-tested — cook it as a trial first.",
    "servings": 4,
    "portion": 100,
    "prep": 20,
@@ -3637,17 +3651,19 @@
     }
    ],
    "tips": [
+    "⚠ Способ наш, не проверен на кухне: Пропорции подобраны нами. Сушёный имбирь очень жгуч — сначала попробуйте половину нормы. Сначала приготовьте на пробу.",
     "Как подносить: Горошины подносят после тяжёлой трапезы. Дамаянти думала о здоровье Господа, как мать о сыне, — с этим чувством их и готовят.",
     "А̄ма — непереваренная пища, питта — желчь; имбирь, по аюрведе, «зажигает» пищеварение."
    ],
    "tipsEn": [
+    "⚠ Our method, untested in the kitchen: The proportions are ours. Dry ginger is very hot — try half the amount first. Cook it as a trial first.",
     "Offering: The pellets are offered after a heavy meal. Damayanti thought of the Lord’s health as a mother of her son — that is the mood in which they are made.",
     "Ama is undigested food, pitta bile; by Ayurveda ginger ‘kindles’ digestion."
    ],
    "story": "Сушёный имбирь (ш́ун̣т̣хӣ) с сахаром (кхан̣д̣а), скатанный в шарики; лекарство-лакомство для пищеварения. Коли — сушёные ягоды кул (зизифус) с имбирём, в порошке и с сахаром.\n\nГде и кому подавали: ЧЧ Антья 10.23–24 — Мешки Рагхавы: горошины из сушёного имбиря с сахаром (ш́ун̣т̣хӣ-кхан̣д̣а на̄д̣у), «уничтожающие а̄ма и питту», каждая — в своём тканевом мешочке; а ещё коли-ш́ун̣т̣хи, коли-чӯрн̣а, коли-кхан̣д̣а",
    "storyEn": "Dry ginger (shunthi) with sugar (khanda) rolled into balls; a sweet medicine for digestion. Koli — dried kul (jujube) berries with ginger, powdered and with sugar.\n\nWhere and to whom it was served: CC Antya 10.23–24 — Raghava’s bags: pellets of dry ginger with sugar (shunthi-khanda nadu) that ‘destroy ama and pitta’, each in its own cloth bag; and koli-shunthi, koli-churna, koli-khanda",
-   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (состав и назначение); коли — по «Амрита-праваха-бхашье» к Антья 10.24 (сушёные ягоды кул); меры — реконструкция — по житию",
-   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (ingredients and purpose); koli — after the Amrita-pravaha-bhashya on Antya 10.24 (dried kul berries); quantities — reconstruction — from the hagiography",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Житие (состав и назначение); коли — по «Амрита-праваха-бхашье» к Антья 10.24 (сушёные ягоды кул); меры — реконструкция — способ восстановлен нами, не проверен",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Hagiography (ingredients and purpose); koli — after the Amrita-pravaha-bhashya on Antya 10.24 (dried kul berries); quantities — reconstruction — method reconstructed by us, untested",
    "tone": "saffron"
   },
   {
@@ -3845,8 +3861,8 @@
    "templeEn": "Mahaprabhu’s kitchen",
    "city": "Навадвипа · Пури",
    "cityEn": "Navadvipa · Puri",
-   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
-   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен нами и ещё не проверен на кухне — сначала приготовьте на пробу.",
+   "aboutEn": "A dish served to Sri Chaitanya. The method is reconstructed by us and not yet kitchen-tested — cook it as a trial first.",
    "servings": 4,
    "portion": 250,
    "prep": 15,
@@ -3917,17 +3933,19 @@
     }
    ],
    "tips": [
+    "⚠ Способ наш, не проверен на кухне: Состав — традиционный («Бхава-пракаша»), способ описан нами: отдельного рецепта в старых бенгальских книгах не нашлось. Сначала приготовьте на пробу.",
     "Как подносить: Подносят в глиняной чашке, накрытой листом, в конце трапезы. Лист туласи.",
     "В книгах XIX в. в шикхарини кладут шафран и розовую воду — поздние, опущены. Расала и шикхарини часто считаются одним блюдом."
    ],
    "tipsEn": [
+    "⚠ Our method, untested in the kitchen: The ingredients are traditional (Bhava-prakasha); the method is ours — no separate recipe was found in the old Bengali books. Cook it as a trial first.",
     "Offering: Offered in a clay cup covered with a leaf at the end of the meal. A tulasi leaf.",
     "19th-c. books add saffron and rose water — later, omitted. Rasala and shikharini are often taken as one dish."
    ],
    "story": "Расала и шикхарини названы рядом с простоквашей, сливочным маслом (нанӣ) и пахтой (такра); расалу «взбивают» (матхита). Состав не дан.\n\nГде и кому подавали: ЧЧ Мадхья 15.218 — Пури, Сарвабхаума: раса̄ла̄-матхита дадхи — взбитая простокваша-расала; ЧЧ Мадхья 14.33 — Пури, сад: дадхи-дугдха, нанӣ, такра, раса̄ла̄, ш́икхарин̣ӣ среди прасада Джаганнатхи",
    "storyEn": "Rasala and shikharini are named beside curd, butter (nani) and buttermilk (takra); rasala is ‘churned’ (mathita). The composition is not given.\n\nWhere and to whom it was served: CC Madhya 15.218 — Puri, Sarvabhauma: rasala-mathita dadhi — whipped curd, rasala; CC Madhya 14.33 — Puri, the garden: dadhi-dugdha, nani, takra, rasala, shikharini among Jagannatha’s prasad",
-   "source": "«Кухня Махапрабху» (проект «Гауранга»): Реконструкция по традиционному составу «Бхава-пракаши» (простокваша, сахар, перец, кардамон, камфора); отдельного рецепта в PD-книгах XIX в. не найдено — житие называет блюдо, способ восстановлен по книге XIX в.",
-   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Reconstructed from the traditional composition in the Bhava-prakasha (curd, sugar, pepper, cardamom, camphor); no separate recipe found in the 19th-c. public-domain books — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Реконструкция по традиционному составу «Бхава-пракаши» (простокваша, сахар, перец, кардамон, камфора); отдельного рецепта в PD-книгах XIX в. не найдено — способ восстановлен нами, не проверен",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Reconstructed from the traditional composition in the Bhava-prakasha (curd, sugar, pepper, cardamom, camphor); no separate recipe found in the 19th-c. public-domain books — method reconstructed by us, untested",
    "tone": "fresh"
   },
   {
@@ -3944,8 +3962,8 @@
    "templeEn": "Mahaprabhu’s kitchen",
    "city": "Навадвипа · Пури",
    "cityEn": "Navadvipa · Puri",
-   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен по бенгальской кулинарной книге XIX в.",
-   "aboutEn": "A dish served to Sri Chaitanya. Method rebuilt from a 19th-century Bengali cookbook.",
+   "about": "Блюдо, которое подавали Шри Чайтанье. Способ восстановлен нами и ещё не проверен на кухне — сначала приготовьте на пробу.",
+   "aboutEn": "A dish served to Sri Chaitanya. The method is reconstructed by us and not yet kitchen-tested — cook it as a trial first.",
    "servings": 4,
    "portion": 250,
    "prep": 20,
@@ -4025,17 +4043,19 @@
     }
    ],
    "tips": [
+    "⚠ Способ наш, не проверен на кухне: Способ описан нами по нынешней пуринской традиции. Сначала приготовьте на пробу.",
     "Как подносить: Пану подносят в медном или глиняном сосуде, бросив в неё листья туласи; так же поступают с благоуханной водой, которую ставили рядом с трапезой (ЧЧ Мадхья 3.56, 15.220).",
     "⚠ В книгах XIX в. место паны заняли «шарбаты» с розовой водой и льдом — для эпохи не годятся. «Благоуханную воду» ароматизируют камфорой, кардамоном, цветами."
    ],
    "tipsEn": [
+    "⚠ Our method, untested in the kitchen: The method is written by us after the present-day Puri tradition. Cook it as a trial first.",
     "Offering: Pana is offered in a copper or clay vessel with tulasi leaves dropped in; so too the scented water set beside the meal (CC Madhya 3.56, 15.220).",
     "⚠ In 19th-c. books pana gave way to ‘sherbets’ with rose water and ice — not for the period. ‘Scented water’ is perfumed with camphor, cardamom, flowers."
    ],
    "story": "Па̄на̄ — сладкий прохладный напиток, часть прасада Джаганнатхи («питха-пана» — пирожки и напитки). Состав в житии не назван.\n\nГде и кому подавали: ЧЧ Мадхья 15.221 — Пури, Сарвабхаума: амр̣та-гут̣ика̄, пит̣ха̄-па̄на̄ — прасад Джаганнатхи поставили отдельно; ЧЧ Антья 10.109 — Пури: преданные передают Господу пед̣а̄, на̄д̣у, пит̣ха̄-па̄на̄; ЧЧ Антья 12.126 — Пури, Джагадананда: пирожки и па̄на̄ из храма Джаганнатхи",
    "storyEn": "Pana is a sweet cool drink, part of Jagannatha’s prasad (‘pitha-pana’ — cakes and drinks). The composition is not named.\n\nWhere and to whom it was served: CC Madhya 15.221 — Puri, Sarvabhauma: amrita-gutika, pitha-pana — Jagannatha’s prasad set apart; CC Antya 10.109 — Puri: devotees send the Lord peda, nadu, pitha-pana; CC Antya 12.126 — Puri, Jagadananda: pithas and pana from Jagannatha’s temple",
-   "source": "«Кухня Махапрабху» (проект «Гауранга»): Реконструкция (состав паны по традиции Пури); мисри-шарбат — Миштанна-пак 1898, с. 273 — житие называет блюдо, способ восстановлен по книге XIX в.",
-   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Reconstruction (pana as made in the Puri tradition); misri sherbet — Mishtanna-pak 1898, p. 273 — the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook",
+   "source": "«Кухня Махапрабху» (проект «Гауранга»): Реконструкция (состав паны по традиции Пури); мисри-шарбат — Миштанна-пак 1898, с. 273 — способ восстановлен нами, не проверен",
+   "sourceEn": "“Mahaprabhu’s Kitchen” (Gauranga project): Reconstruction (pana as made in the Puri tradition); misri sherbet — Mishtanna-pak 1898, p. 273 — method reconstructed by us, untested",
    "tone": "fresh"
   },
   {

@@ -226,6 +226,9 @@ def convert():
         story = (plain(hag.get("ru")) + ("\n\nГде и кому подавали: " + served_ru if served_ru else "")).strip()
         storyEn = (plain(hag.get("en")) + ("\n\nWhere and to whom it was served: " + served_en if served_en else "")).strip()
         tips, tipsEn = [], []
+        if r.get("method_ours"):
+            tips.append("⚠ Способ наш, не проверен на кухне: " + plain(r["method_ours"]["ru"]) + " Сначала приготовьте на пробу.")
+            tipsEn.append("⚠ Our method, untested in the kitchen: " + plain(r["method_ours"]["en"]) + " Cook it as a trial first.")
         if r.get("offering"):
             tips.append("Как подносить: " + plain(r["offering"]["ru"]))
             tipsEn.append("Offering: " + plain(r["offering"]["en"]))
@@ -235,8 +238,8 @@ def convert():
         ev = r.get("evidence")
         src = plain(r.get("source_of_method", "")).rstrip(".")
         srcEn = plain(B.SRC_EN.get(r.get("source_of_method", ""), src)).rstrip(".")
-        evr = "по житию" if ev == "hagiography" else "житие называет блюдо, способ восстановлен по книге XIX в."
-        eve = "from the hagiography" if ev == "hagiography" else "the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook"
+        evr = "способ восстановлен нами, не проверен" if r.get("method_ours") else "по житию" if ev == "hagiography" else "житие называет блюдо, способ восстановлен по книге XIX в."
+        eve = "method reconstructed by us, untested" if r.get("method_ours") else "from the hagiography" if ev == "hagiography" else "the hagiography names the dish; the method is rebuilt from a 19th-c. cookbook"
         tags = ["feast", "gaura-purnima"]
         if kind == "sweet":
             tags.append("sweet")
@@ -248,8 +251,8 @@ def convert():
             "kind": kind, "tags": tags,
             "temple": "Кухня Махапрабху", "templeEn": "Mahaprabhu’s kitchen",
             "city": "Навадвипа · Пури", "cityEn": "Navadvipa · Puri",
-            "about": "Блюдо, которое подавали Шри Чайтанье. " + ("Способ — по житию." if ev == "hagiography" else "Способ восстановлен по бенгальской кулинарной книге XIX в."),
-            "aboutEn": "A dish served to Sri Chaitanya. " + ("Method from the hagiography." if ev == "hagiography" else "Method rebuilt from a 19th-century Bengali cookbook."),
+            "about": "Блюдо, которое подавали Шри Чайтанье. " + ("Способ восстановлен нами и ещё не проверен на кухне — сначала приготовьте на пробу." if r.get("method_ours") else "Способ — по житию." if ev == "hagiography" else "Способ восстановлен по бенгальской кулинарной книге XIX в."),
+            "aboutEn": "A dish served to Sri Chaitanya. " + ("The method is reconstructed by us and not yet kitchen-tested — cook it as a trial first." if r.get("method_ours") else "Method from the hagiography." if ev == "hagiography" else "Method rebuilt from a 19th-century Bengali cookbook."),
             "servings": 4, "portion": PORTION[kind],
             "prep": TIMES.get(r["id"], (20, 0, 0))[0],
             "cook": TIMES[r["id"]][1] if r["id"] in TIMES else (max(15, int(round(tsum / 5.0)) * 5) if tsum else 30),

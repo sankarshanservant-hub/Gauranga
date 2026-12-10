@@ -165,6 +165,10 @@ table.subst tr:nth-child(even) td { background: rgba(236, 217, 178, .35); }
 .badge { font-family: var(--serif); font-size: 7.8pt; letter-spacing: .04em; padding: .6mm 2.4mm; border-radius: 3mm; white-space: nowrap; }
 .badge-hag { background: var(--saffron); color: #fff; }
 .badge-rec { border: .8pt solid var(--saffron); color: var(--saffron); }
+.badge-ours { background: var(--kumkum); color: #fff; margin-left: 1.5mm; }
+.ours { background: #f6e3d6; border: .6pt solid #dfb29a; border-left: 2pt solid var(--kumkum); border-radius: 1.5mm;
+        padding: 1.8mm 3mm; margin: 0 0 2.5mm; font-size: 9pt; line-height: 1.38; break-inside: avoid; }
+.ours b { color: var(--kumkum); }
 .r-title { font-family: var(--display); font-size: 27pt; line-height: 1.05; font-weight: 600; color: var(--kumkum); }
 .r-sub { font-family: var(--display); font-style: italic; font-size: 13pt; color: var(--muted); margin-top: .8mm; }
 .r-head { margin-bottom: 3mm; break-after: avoid; }
