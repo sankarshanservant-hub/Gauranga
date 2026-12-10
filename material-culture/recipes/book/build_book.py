@@ -303,6 +303,12 @@ SRC_EN = {
         "Mishtanna-pak 1898, pp. 23–24 (‘vraja-makhan’: drained curd), pp. 24–25 (curd of milk boiled down by half), p. 27 (‘amrita-dadhi’: sieved with sugar and cardamom); pepper and camphor — after the Bhava-prakasha",
     "Миштанна-пак 1898, с. 275 («белер шарбат», два способа) и с. 281 («чинир шарбат, или чинир пана»); мисри-шарбат — с. 273; перец, кардамон и камфора — по пуринскому обычаю":
         "Mishtanna-pak 1898, p. 275 (‘beler sharbat’, two ways) and p. 281 (‘chinir sharbat, or chinir pana’); misri sherbet — p. 273; pepper, cardamom and camphor — after the Puri custom",
+    "Амиш 1902, с. 339–340 («шада кумрар гханта», № 307: меры и время); Пак-пранали, с. 89 («кумрар гханта» — из деши, т. е. белой тыквы), с. 112 (старая тыква «пяти-шести месяцев»), с. 59–61 (бади жарят первыми и кладут под конец)":
+        "Amish 1902, pp. 339–340 (‘shada kumrar ghanta’, no. 307: quantities and timing); Pak-pranali, p. 89 (‘kumrar ghanta’ — of deshi, i.e. white, pumpkin), p. 112 (an old gourd ‘of five or six months’), pp. 59–61 (bari are fried first and added at the end)",
+    "Житие (название); приём — общее правило «далны», Пак-пранали, с. 64–65; перечная паста в конце — там же, с. 64 («саджина-пхул с налте-пата»); перец и имбирь вместо чили — Мукундарам, изд. 1868, с. 101 (*марич* и сок имбиря)":
+        "Hagiography (the name); technique — the general rule for ‘dalna’, Pak-pranali, pp. 64–65; pepper paste at the end — ibid., p. 64 (‘sajina-phul with nalte-pata’); pepper and ginger instead of chilli — Mukundaram, 1868 ed., p. 101 (*marich* and ginger juice)",
+    "Житие (что и зачем); «налте бхаджа» — Амиш 1902, с. 270 (сушёный джутовый лист прокалить на сухой сковороде, растереть руками; две щепоти на первый комок риса с гхи — от застарелого несварения); вариант — «налте чхечки», с. 281; налте в горьких блюдах — Пак-пранали, с. 59–60":
+        "Hagiography (what and why); ‘nalte bhaja’ — Amish 1902, p. 270 (dried jute leaf tossed on a dry pan and crumbled by hand; two pinches on the first mouthful of rice with ghee — for long-standing indigestion); a variant — ‘nalte chhechki’, p. 281; nalte in bitter dishes — Pak-pranali, pp. 59–60",
 }
 
 # ───────────────────────── словарь интерфейса ─────────────────────────

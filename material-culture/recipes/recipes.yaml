@@ -331,7 +331,7 @@
     en: "Bari are made at the start of the cool season, on clear days. No anachronisms."
 
 - id: rc-kushmanda-bari
-  title: {ru: "Спелая тыква с бади", en: "Ripe pumpkin with bari"}
+  title: {ru: "Спелая восковая тыква с бади", en: "Ripe ash gourd with bari"}
   card: mc-bari
   served:
     - {ref: "ЧЧ Мадхья 3.45", ru: "Шантипур: *куш̣ма̄н̣д̣а-бад̣и*", en: "Shantipur: *kushmanda-badi*"}
@@ -340,38 +340,37 @@
     ru: "Спелую (*вр̣ддха*) тыкву-кушманду готовят с бади. Других подробностей нет."
     en: "Ripe (*vriddha*) kushmanda pumpkin is cooked with bari. No other detail."
   ingredients:
-    - {ru: "спелая тыква (кушманда, «мишти кумро»)", en: "ripe pumpkin (kushmanda, ‘mishti kumro’)", qty: "600 г"}
-    - {ru: "бади", en: "bari", qty: "12 шт."}
+    - {ru: "спелая «белая» тыква — восковая (чал-кумра, «деши кумра»), пролежавшая 5–6 месяцев, без кожуры", en: "ripe ‘white’ pumpkin — ash gourd (chal-kumra, ‘deshi kumra’), kept 5–6 months, peeled", qty: "600 г"}
+    - {ru: "кумра-бади (крепкие, см. рецепт «Бади»)", en: "kumra-bari (hard ones, see the ‘Bari’ recipe)", qty: "12 шт."}
     - {ru: "горчичное масло", en: "mustard oil", qty: "2 ст. л."}
-    - {ru: "пять пряностей (пхорон)", en: "five-spice phoron", qty: "1 ч. л."}
-    - {ru: "куркума, соль", en: "turmeric, salt", qty: "1/2 ч. л. / по вкусу"}
-    - {ru: "паста имбиря", en: "ginger paste", qty: "1 ч. л."}
-    - {ru: "гур", en: "gur", qty: "1 ч. л."}
-    - {ru: "гхи", en: "ghee", qty: "1 ч. л."}
+    - {ru: "соль", en: "salt", qty: "по вкусу"}
+    - {ru: "паста тмина с чёрным перцем (джира-марич)", en: "cumin-and-black-pepper paste (jira-marich)", qty: "1½ ч. л."}
+    - {ru: "молоко; вода", en: "milk; water", qty: "100 мл / 200 мл"}
+    - {ru: "сахар или гур; мука", en: "sugar or gur; flour", qty: "2 ч. л. / 1 ч. л."}
+    - {ru: "гхи", en: "ghee", qty: "2 ст. л."}
+    - {ru: "тмин цельный, лавровый лист, хинг (по желанию)", en: "whole cumin, bay leaf, hing (optional)", qty: "1/2 ч. л. / 2 / щепоть"}
+    - {ru: "свежий тёртый кокос", en: "freshly grated coconut", qty: "3 ст. л."}
   method:
     ru:
-      - "Тыкву нарежь кубиками с частью кожуры — так не разварится."
-      - "Обжарь бади в масле и отложи."
-      - "В масло брось пхорон, затем тыкву, куркуму и соль; жарь, пока края не зарумянятся."
-      - "Добавь имбирь и немного воды, накрой и томи, пока тыква не станет мягкой."
-      - "Положи бади и гур, дай им пропитаться; в конце — ложка гхи."
+      - "Тыкву очисти, нарежь мелко и промой. Хинг, если берёшь, замочи в ложке воды."
+      - "В горшке разогрей масло, обжарь в нём бади до румяности и отложи."
+      - "В то же масло положи тыкву, посоли, перемешай и накрой: она пустит сок и в нём почти сварится (5–6 минут)."
+      - "Когда сок выкипит, влей разведённые в молоке и воде пасту тмина с перцем, сахар и муку и мешай, пока не загустеет (1–2 минуты); положи бади."
+      - "В другой посуде разогрей гхи с лавровым листом, брось тмин, а когда он перестанет трещать — хинговую воду, и сразу вылей туда тыкву; через минуту-две посыпь кокосом и сними."
     en:
-      - "Cut the pumpkin into cubes with some of the rind — it will not fall apart."
-      - "Fry the bari in the oil and set aside."
-      - "Drop phoron into the oil, then the pumpkin, turmeric and salt; fry till the edges brown."
-      - "Add the ginger and a little water, cover and cook until soft."
-      - "Add the bari and gur and let them soak; finish with a spoon of ghee."
-  source_of_method: "Реконструкция по житию и общему правилу «чхечки/гханта» Пак-пранали (с. 59–63); Мукундарам, изд. 1868, с. 100 (тыква в доме Кхулланы)"
+      - "Peel the pumpkin, cut it small and rinse it. If using hing, soak it in a spoon of water."
+      - "Heat the oil in the pot, fry the bari in it until browned and set aside."
+      - "Put the pumpkin into the same oil, salt it, stir and cover: it gives out its juice and nearly cooks in it (5–6 minutes)."
+      - "When the juice has boiled away, pour in the cumin-pepper paste, sugar and flour mixed with the milk and water and stir until thick (1–2 minutes); add the bari."
+      - "In another pan heat the ghee with the bay leaf, drop in the cumin and, when it stops crackling, the hing water, then pour the pumpkin straight in; after a minute or two scatter the coconut and take it off."
+  source_of_method: "Амиш 1902, с. 339–340 («шада кумрар гханта», № 307: меры и время); Пак-пранали, с. 89 («кумрар гханта» — из деши, т. е. белой тыквы), с. 112 (старая тыква «пяти-шести месяцев»), с. 59–61 (бади жарят первыми и кладут под конец)"
   evidence: later-reconstruction
-  method_ours:
-    ru: "Способ собран нами по общему правилу «чхечки/гханта» из «Пак-пранали»."
-    en: "The method is assembled by us on the general chhechki/ghanta rule of Pak-pranali."
   offering:
     ru: "В чашечку из банановой коры; бади — сверху, чтобы были видны. Лист туласи."
     en: "Into a banana-bark cup, bari on top so that they show. A tulasi leaf."
   notes:
-    ru: "Перевод ЧЧ Мадхья 15.212 даёт «кусочки горохового теста» — это и есть бади. Анахронизмов нет."
-    en: "The Russian rendering of CC Madhya 15.212 calls bari ‘bits of pea dough’. No anachronisms."
+    ru: "⚠ Кушманда в старых книгах — «деши», или «чал-кумра», белая восковая тыква (*Benincasa*); привычная сладкая оранжевая «мишти/билати кумра» — американская, для эпохи не годится, мы её заменили. *Вр̣ддха куш̣ма̄н̣д̣а* — «старая» тыква: Пак-пранали берёт для таких блюд тыкву, пролежавшую пять-шесть месяцев, а из спелой кушманды, по той же книге, делают бади. Поэтому берём и восковую тыкву, и кумра-бади. Перевод ЧЧ Мадхья 15.212 даёт «кусочки горохового теста» — это и есть бади. По «Бхава-пракаше» (цит. в Амиш 1902, с. 340) спелая кушманда легка и разжигает пищеварение."
+    en: "⚠ Kushmanda in the old books is the ‘deshi’ or ‘chal-kumra’, the white ash gourd (*Benincasa*); the familiar sweet orange ‘mishti/bilati kumra’ is American and does not fit the period, so we have replaced it. *Vriddha kushmanda* is an ‘old’ gourd: Pak-pranali takes one kept five or six months for such dishes, and by the same book bari are made from ripe kushmanda. So we use both the ash gourd and kumra-bari. The Russian rendering of CC Madhya 15.212 calls bari ‘bits of pea dough’. By the Bhava-prakasha (quoted in Amish 1902, p. 340) ripe kushmanda is light and kindles digestion."
 
 - id: rc-mankachu
   title: {ru: "Манакачу — размятое таро с горчицей", en: "Mankachu — mashed giant taro with mustard"}
@@ -677,27 +676,31 @@
     ru: "Блюдо, острое от чёрного перца (*марича*). Какие в нём овощи — не сказано."
     en: "A dish made hot with black pepper (*maricha*). The vegetables are not named."
   ingredients:
-    - {ru: "овощи по сезону: зелёный банан, баклажан, тыква, стебли моринги", en: "seasonal vegetables: green banana, aubergine, pumpkin, drumsticks", qty: "600 г"}
+    - {ru: "овощи по сезону: зелёный банан, баклажан, восковая тыква, патол, стебли моринги", en: "seasonal vegetables: green banana, aubergine, ash gourd, patol, drumsticks", qty: "600 г"}
     - {ru: "свежемолотый чёрный перец (паста на шил-норе)", en: "freshly ground black pepper (paste on the shil-nora)", qty: "1–1½ ч. л."}
     - {ru: "паста тмина", en: "cumin paste", qty: "1 ч. л."}
-    - {ru: "паста имбиря", en: "ginger paste", qty: "1 ч. л."}
+    - {ru: "паста имбиря; паста кориандра", en: "ginger paste; coriander paste", qty: "1 ч. л. / 1 ч. л."}
     - {ru: "куркума, соль", en: "turmeric, salt", qty: "1/2 ч. л. / по вкусу"}
+    - {ru: "сахар или гур", en: "sugar or gur", qty: "1/2 ч. л."}
+    - {ru: "молоко с ложкой рисовой пасты (питхали) — если подлива жидка", en: "milk with a spoon of rice paste (pithali) — if the gravy is thin", qty: "2 ст. л."}
     - {ru: "горчичное масло; гхи", en: "mustard oil; ghee", qty: "2 ст. л. / 1 ч. л."}
     - {ru: "тмин цельный, лавровый лист", en: "whole cumin, bay leaf", qty: "1/2 ч. л. / 2"}
   method:
     ru:
-      - "Овощи нарежь крупно; обжарь в горчичном масле с куркумой и солью."
-      - "Влей пасты перца, тмина и имбиря, разведённые в чашке воды; накрой и туши, пока овощи не станут мягкими, а подлива — густой."
-      - "В гхи обжарь тмин и лавровый лист и влей сверху."
+      - "Овощи нарежь кубиками и обжарь в горчичном масле до румяности."
+      - "Влей чашку горячей воды с куркумой, солью, пастами тмина и имбиря, сахаром и половиной перечной пасты; накрой и туши, пока овощи не станут мягкими."
+      - "Положи пасту кориандра (если подлива жидка — молоко с рисовой пастой); когда загустеет, вмешай оставшийся перец и через минуту сними: перец, положенный в конце, сохраняет и жар, и запах."
+      - "В гхи обжарь лавровый лист и тмин и влей сверху."
     en:
-      - "Cut the vegetables large; fry them in mustard oil with turmeric and salt."
-      - "Pour in the pepper, cumin and ginger pastes loosened in a cup of water; cover and stew until the vegetables are soft and the gravy thick."
-      - "Fry cumin and bay leaf in ghee and pour over."
-  source_of_method: "Реконструкция по житию; приём «джхол» — Пак-пранали, с. 59–63; перец и имбирь вместо чили — Мукундарам, изд. 1868, с. 101 (*марич* и сок имбиря)"
+      - "Cut the vegetables into cubes and fry them in mustard oil until browned."
+      - "Pour in a cup of hot water with the turmeric, salt, cumin and ginger pastes, sugar and half the pepper paste; cover and stew until the vegetables are soft."
+      - "Add the coriander paste (if the gravy is thin, the milk with rice paste); when it thickens, stir in the rest of the pepper and take off after a minute: pepper added at the end keeps both its heat and its scent."
+      - "Fry the bay leaf and cumin in ghee and pour over."
+  source_of_method: "Житие (название); приём — общее правило «далны», Пак-пранали, с. 64–65; перечная паста в конце — там же, с. 64 («саджина-пхул с налте-пата»); перец и имбирь вместо чили — Мукундарам, изд. 1868, с. 101 (*марич* и сок имбиря)"
   evidence: later-reconstruction
   method_ours:
-    ru: "Способ собран нами по общему правилу «джхола»; количество перца — наша прикидка, начните с меньшего."
-    en: "The method is assembled by us on the general rule for jhol; the amount of pepper is our estimate — start with less."
+    ru: "Приём — по общему правилу «далны» в «Пак-пранали» (с. 64–65): овощи обжарить, тушить с джира-маричем, куркумой, солью и каплей сладкого в немного горячей воды, загустить кориандром, закалить на гхи; перечную пасту класть в конце, когда блюдо густеет, — как в «саджина-пхул с налте», с. 64. Блюда «маричер джхал» в книгах нет: доля перца — наша. В книгах джира-марича кладут около полутола на сер овощей, здесь нарочно вдвое больше — блюдо должно быть острым. Начните с 1 ч. л."
+    en: "The technique follows Pak-pranali’s general rule for dalna (pp. 64–65): fry the vegetables, stew with jira-marich, turmeric, salt and a touch of sweet in a little hot water, thicken with coriander, temper in ghee; the pepper paste goes in at the end, as the dish thickens, as in ‘sajina-phul with nalte’, p. 64. There is no dish called ‘maricher jhal’ in the books: the amount of pepper is ours. The books use about half a tola of jira-marich per ser of vegetables; here deliberately twice as much — the dish should be hot. Start with 1 tsp."
   offering:
     ru: "Острое — в отдельной чашечке, не рядом со сладким. Лист туласи."
     en: "The hot dish in its own cup, not next to the sweets. A tulasi leaf."
@@ -714,25 +717,21 @@
     ru: "*Ш́укта̄* — сушёные листья (по «Амрита-праваха-бхашье» — листья джута), выдержанные (*пура̄н̣а*) и истолчённые (*гун̣д̣а̄*). Их едят с рисом в начале трапезы против несварения. «Никогда не пренебрегайте шуктой: в ней радость, которой нет даже в панчамрите» (10.17)."
     en: "*Shukta* is dried leaves (per Amrita-pravaha-bhashya, jute leaves), aged (*purana*) and pounded (*gunda*). It is eaten with rice at the start of the meal against indigestion. ‘Never despise shukta: there is joy in it not found even in panchamrita’ (10.17)."
   ingredients:
-    - {ru: "свежие листья джута (налите-пат) или иной горькой зелени", en: "fresh jute leaves (nalite-pat) or other bitter greens", qty: "500 г (≈ 50 г сухих)"}
-    - {ru: "соль", en: "salt", qty: "щепоть"}
-    - {ru: "при подаче — горчичное масло и горячий рис", en: "to serve — mustard oil and hot rice", qty: "1 ч. л."}
+    - {ru: "сушёные листья джута (налте) — или свежие листья джута, высушенные дома", en: "dried jute leaves (nalte) — or fresh jute leaves dried at home", qty: "50 г (≈ 500 г свежих)"}
+    - {ru: "при подаче — коровье гхи и горячий рис", en: "to serve — cow’s ghee and hot rice", qty: "3–4 капли на комок"}
   method:
     ru:
-      - "Листья оборви с черешков, разложи на чистой циновке тонким слоем и суши в тени, потом на солнце, пока не станут ломкими."
+      - "Свежие листья оборви с черешков, разложи на чистой циновке тонким слоем и суши в тени, потом на солнце, пока не станут ломкими (на базаре налте продают уже сушёным)."
       - "Сложи в горшок и выдержи — старая шукта ценится больше."
-      - "Перед отправкой истолки в ступке в порошок и зашей в тканевые мешочки."
-      - "К столу: щепоть порошка с каплей горчичного масла и солью размешай с горячим рисом — или брось в кипящую воду на минуту, как жидкую шукту."
+      - "Перед отправкой прокали листья на горячей сухой сковороде, помешивая, с минуту, не давая потемнеть; растирай руками или в ступке в порошок и зашей в тканевые мешочки."
+      - "К столу: первый комок горячего риса смажь тремя-четырьмя каплями коровьего гхи, посыпь двумя щепотями порошка и съешь прежде всего остального. Иначе: листья замочи на ночь, отожми, порежь и смешай с горчичной пастой и солью."
     en:
-      - "Strip the leaves from the stalks, spread them thinly on a clean mat and dry in the shade, then in the sun, until brittle."
+      - "Strip fresh leaves from the stalks, spread them thinly on a clean mat and dry in the shade, then in the sun, until brittle (in the bazaar nalte is sold already dried)."
       - "Store in a pot and let it age — old shukta is prized more."
-      - "Before sending, pound it to powder in a mortar and sew it into cloth bags."
-      - "At table: mix a pinch with a drop of mustard oil and salt into hot rice — or drop it into boiling water for a minute as a thin shukta."
-  source_of_method: "Житие (что и зачем); сушка — реконструкция; сушёные листья джута в горьких блюдах — Пак-пранали, с. 59–63"
+      - "Before sending, toss the leaves on a hot dry pan for a minute, without letting them darken; crumble them by hand or in a mortar to a powder and sew it into cloth bags."
+      - "At table: smear the first mouthful of hot rice with three or four drops of cow’s ghee, sprinkle it with two pinches of the powder and eat it before everything else. Or else: soak the leaves overnight, squeeze, chop and mix with mustard paste and salt."
+  source_of_method: "Житие (что и зачем); «налте бхаджа» — Амиш 1902, с. 270 (сушёный джутовый лист прокалить на сухой сковороде, растереть руками; две щепоти на первый комок риса с гхи — от застарелого несварения); вариант — «налте чхечки», с. 281; налте в горьких блюдах — Пак-пранали, с. 59–60"
   evidence: hagiography
-  method_ours:
-    ru: "Сушка и хранение описаны нами по общему домашнему правилу."
-    en: "Drying and storing are described by us on the general household rule."
   offering:
     ru: "Как и все запасы Дамаянти, порошок готовят с мыслью о Господе, хранят в чистом сухом месте и подносят с рисом в начале трапезы. Мешочки помечают, чтобы Говинда знал, что в каком."
     en: "Like all Damayanti’s stores, the powder is made with the Lord in mind, kept dry and clean, and offered with rice at the start of the meal. The bags are marked so that Govinda knows what is in each."
