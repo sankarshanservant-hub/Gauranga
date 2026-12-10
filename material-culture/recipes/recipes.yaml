@@ -1235,26 +1235,29 @@
     en: "*Dhaniya-mauhari tandula gunda kariya / nadu bandhiyachhe chini-paka kariya* — coriander and fennel seed powdered, syrup, balls. A ‘digestive’ sweet."
   ingredients:
     - {ru: "зёрна кориандра", en: "coriander seed", qty: "60 г"}
-    - {ru: "фенхель (маури)", en: "fennel (mauri)", qty: "60 г"}
-    - {ru: "чини/кханда", en: "chini/khanda", qty: "150 г"}
-    - {ru: "вода", en: "water", qty: "70 мл"}
+    - {ru: "фенхель (маури)", en: "fennel (mauri)", qty: "40 г"}
+    - {ru: "чини/кханда", en: "chini/khanda", qty: "200 г"}
+    - {ru: "вода (треть от веса сахара)", en: "water (a third of the sugar’s weight)", qty: "70 мл"}
+    - {ru: "несколько капель молока — снять пену", en: "a few drops of milk — to lift the scum", qty: "1 ч. л."}
     - {ru: "гхи для ладоней", en: "ghee for the palms", qty: "1 ч. л."}
   method:
     ru:
-      - "Кориандр и фенхель слегка подсуши на сковороде, провей от шелухи и истолки не слишком мелко."
-      - "Свари сироп до густой «нити»."
-      - "Всыпь порошок, перемешай и прогрей минуту."
-      - "Снятую массу, пока тёплая, скатай смазанными гхи ладонями в маленькие шарики."
+      - "Кориандр и фенхель порознь подсуши на тихом огне до запаха (фенхель готов раньше), остуди, кориандр потри в ладонях и провей от шелухи. Истолки всё в ступке в порошок вроде крупной манки: цельные семена в сиропе не схватятся, а только покроются сахаром."
+      - "Сахар залей водой (воды — треть веса сахара) и вскипяти; поднявшуюся пену сбрызни водой с каплей молока и сними. Затем на слабом огне уваривай до «чит»: капля, зажатая между пальцами, липнет и тянет крепкую нить."
+      - "Сними горшок с огня и потри о его стенку лопаткой щепоть сахара («бич мара»): сироп помутнеет и начнёт белеть."
+      - "Сразу всыпь порошок и быстро мешай. Как только масса начнёт схватываться и отставать от стенок, бери её по чайной ложке и, пока тёплая, скатывай смазанными гхи ладонями шарики с лесной орех."
+      - "Если масса затвердела раньше, чем ты всё скатал, — подогрей с ложкой воды; если липнет и не застывает — ещё минуту на огне и снова «бич мара». Шарики подсуши на листе и храни в сухом мешочке."
     en:
-      - "Lightly dry the coriander and fennel in a pan, winnow off the husk and pound not too fine."
-      - "Boil the syrup to a thick ‘thread’."
-      - "Tip in the powder, stir and heat a minute."
-      - "Take off and, while warm, roll small balls with ghee-greased palms."
-  source_of_method: "Житие (состав и способ)"
+      - "Dry the coriander and fennel separately over a low fire until fragrant (the fennel is ready sooner), cool, rub the coriander between the palms and winnow off the husk. Pound everything in a mortar to a powder like coarse semolina: whole seeds will not bind in syrup, they only get coated with sugar."
+      - "Pour the water over the sugar (a third of the sugar’s weight) and bring to the boil; sprinkle the rising scum with water and a drop of milk and lift it off. Then boil gently to ‘chit’: a drop pressed between the fingers is sticky and pulls a firm thread."
+      - "Take the pot off the fire and rub a pinch of sugar against its side with the spatula (‘bich mara’): the syrup clouds and begins to whiten."
+      - "Tip in the powder at once and stir fast. As soon as the mass starts to set and leave the sides, take it a teaspoon at a time and, while warm, roll hazelnut-sized balls with ghee-greased palms."
+      - "If the mass hardens before you have rolled it all, warm it with a spoon of water; if it stays sticky and will not set, give it another minute on the fire and ‘bich mara’ again. Dry the balls on a leaf and keep them in a dry bag."
+  source_of_method: "Житие (состав и способ); сироп — Миштанна-пак 1898, с. 53–54; «бич мара» — с. 55–58 (батаса, «чинир мурки»); ср. «элачдана», с. 67, и мунговые ладу, с. 132"
   evidence: hagiography
   method_ours:
-    ru: "Способ и пропорции подобраны нами: житие даёт только состав. Главный риск — семена в сиропе могут не схватиться в шарики; если рассыпаются, уварите сироп до двух нитей или добавьте ложку рисовой муки."
-    en: "The method and proportions are ours: the hagiography gives only the ingredients. The main risk is that the seeds may not bind in the syrup; if the balls crumble, boil the syrup to two threads or add a spoon of rice flour."
+    ru: "Сироп и приём «бич мара», от которого сахарная масса схватывается, — по «Миштанна-пак» (с. 53–58). Готового рецепта наду из кориандра и фенхеля в книгах нет: доли семян и сахара (1 : 2) и размер шариков — наши. Главное — толочь семена: по той же книге цельные зёрна в крепком сиропе лишь обволакиваются («элачдана», с. 67), а не связываются."
+    en: "The syrup and the ‘bich mara’ technique that makes the sugar mass set follow Mishtanna-pak (pp. 53–58). The books have no ready recipe for coriander-and-fennel nadu: the ratio of seed to sugar (1 : 2) and the size of the balls are ours. The key is to pound the seeds: by the same book whole grains in a strong syrup are only coated (‘elachdana’, p. 67), they do not bind."
   offering:
     ru: "Подносят после трапезы, вместе с паном и мукхавасой — освежить рот (ЧЧ Антья 12.140). Лист туласи."
     en: "Offered after the meal with pan and mukhavasa — to refresh the mouth (CC Antya 12.140). A tulasi leaf."
@@ -1271,27 +1274,29 @@
     ru: "Сушёный имбирь (*ш́ун̣т̣хӣ*) с сахаром (*кхан̣д̣а*), скатанный в шарики; лекарство-лакомство для пищеварения. *Коли* — сушёные ягоды кул (зизифус) с имбирём, в порошке и с сахаром."
     en: "Dry ginger (*shunthi*) with sugar (*khanda*) rolled into balls; a sweet medicine for digestion. *Koli* — dried kul (jujube) berries with ginger, powdered and with sugar."
   ingredients:
-    - {ru: "сушёный имбирь (шунтхи), молотый", en: "dry ginger (shunthi), ground", qty: "30 г"}
-    - {ru: "кханда", en: "khanda", qty: "120 г"}
-    - {ru: "гхи", en: "ghee", qty: "1 ст. л."}
-    - {ru: "вода", en: "water", qty: "50 мл"}
+    - {ru: "сушёный имбирь (шунтхи), молотый", en: "dry ginger (shunthi), ground", qty: "15–20 г"}
+    - {ru: "кханда", en: "khanda", qty: "150 г"}
+    - {ru: "вода (треть от веса сахара)", en: "water (a third of the sugar’s weight)", qty: "50 мл"}
+    - {ru: "гхи", en: "ghee", qty: "1 ч. л."}
     - {ru: "для коли-чурны: сушёные ягоды кул без косточек, соль, чёрный перец", en: "for koli-churna: dried kul berries, pitted; salt, black pepper", qty: "100 г / щепоть / щепоть"}
   method:
     ru:
-      - "Шунтхи слегка прогрей в гхи — запах станет мягче."
-      - "Свари густой сироп из кханды, всыпь имбирь, перемешай."
-      - "Скатай горошины с ноготь; подсуши на солнце."
-      - "Коли-чурна: сушёный кул истолки с шунтхи, солью и перцем; коли-кханда — то же с кхандой."
+      - "Шунтхи прогрей полминуты в ложке гхи на слабом огне, пока не запахнет, — не дай потемнеть."
+      - "Из кханды и воды свари сироп, сними пену и уваривай на слабом огне до «чит»: капля между пальцами липнет и тянет крепкую нить."
+      - "Сними с огня, потри о стенку горшка щепоть сахара («бич мара»), пока сироп не помутнеет и не вспенится, и сразу вмешай имбирь."
+      - "Быстро, пока масса не застыла, роняй её с ложки маленькими каплями на смазанный гхи банановый лист — как батасу; или, когда можно взять в руки, скатай горошины с ноготь. Подсуши на воздухе и разложи по мешочкам."
+      - "Коли-чурна: сушёный кул истолки со щепотью шунтхи, солью и перцем; коли-кханда — то же с кхандой вместо соли."
     en:
-      - "Warm the shunthi briefly in ghee — its smell softens."
-      - "Boil a thick khanda syrup, add the ginger and stir."
-      - "Roll pellets the size of a fingernail; dry in the sun."
-      - "Koli-churna: pound dried kul with shunthi, salt and pepper; koli-khanda — the same with khanda."
-  source_of_method: "Житие (состав и назначение); коли — по «Амрита-праваха-бхашье» к Антья 10.24 (сушёные ягоды кул); меры — реконструкция"
+      - "Warm the shunthi for half a minute in a spoon of ghee over a low fire until fragrant — do not let it darken."
+      - "Boil the khanda and water to a syrup, skim it, and cook gently to ‘chit’: a drop between the fingers is sticky and pulls a firm thread."
+      - "Take it off the fire, rub a pinch of sugar against the side of the pot (‘bich mara’) until the syrup clouds and froths, and stir in the ginger at once."
+      - "Quickly, before it sets, drop the mass from a spoon in small drops onto a ghee-smeared banana leaf — like batasa; or, once it can be handled, roll fingernail-sized pellets. Dry them in the air and pack them into bags."
+      - "Koli-churna: pound the dried kul with a pinch of shunthi, salt and pepper; koli-khanda — the same with khanda instead of salt."
+  source_of_method: "Житие (состав и назначение); коли — по «Амрита-праваха-бхашье» к Антья 10.24 (сушёные ягоды кул); сироп, «бич мара» и капли батасы — Миштанна-пак 1898, с. 53–58; шунтхи в сладостях — с. 62–63, 121; кориандр с шунтхи для пищеварения — с. 285–286 («хаджми джал»)"
   evidence: hagiography
   method_ours:
-    ru: "Пропорции подобраны нами. Сушёный имбирь очень жгуч — сначала попробуйте половину нормы."
-    en: "The proportions are ours. Dry ginger is very hot — try half the amount first."
+    ru: "Как варить сироп и как заставить его схватиться («бич мара», капли батасы) — по «Миштанна-пак» (с. 53–58). Готового рецепта имбирных горошин там нет: доля шунтхи (около десятой части сахара) — наша. В сладостях книга кладёт шунтхи скупо, около тола на сер (с. 121), а здесь он — лекарство, поэтому его больше. Он очень жгуч: начните с меньшей нормы."
+    en: "How to boil the syrup and make it set (‘bich mara’, batasa drops) follows Mishtanna-pak (pp. 53–58). There is no ready recipe for ginger pellets there: the share of shunthi (about a tenth of the sugar) is ours. In sweets the book uses shunthi sparingly, about a tola per ser (p. 121), but here it is a medicine, so there is more of it. It is very hot: start with the smaller amount."
   offering:
     ru: "Горошины подносят после тяжёлой трапезы. Дамаянти думала о здоровье Господа, как мать о сыне, — с этим чувством их и готовят."
     en: "The pellets are offered after a heavy meal. Damayanti thought of the Lord’s health as a mother of her son — that is the mood in which they are made."

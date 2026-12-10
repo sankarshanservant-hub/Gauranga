@@ -289,6 +289,10 @@ SRC_EN = {
     "Реконструкция по житию и общему правилу «чхечки/гханта» Пак-пранали (с. 59–63); Мукундарам, изд. 1868, с. 100 (тыква в доме Кхулланы)":
         "Reconstructed from the hagiography and Pak-pranali’s general ‘chhechki/ghanta’ rule (pp. 59–63); Mukundaram, 1868 ed., p. 100 (pumpkin in Khullana’s house)",
     "Пак-пранали, с. 415–416; Амиш 1902, с. 330 (о соли)": "Pak-pranali, pp. 415–416; Amish 1902, p. 330 (on salt)",
+    "Житие (состав и способ); сироп — Миштанна-пак 1898, с. 53–54; «бич мара» — с. 55–58 (батаса, «чинир мурки»); ср. «элачдана», с. 67, и мунговые ладу, с. 132":
+        "Hagiography (ingredients and method); syrup — Mishtanna-pak 1898, pp. 53–54; ‘bich mara’ — pp. 55–58 (batasa, ‘chinir murki’); cf. ‘elachdana’, p. 67, and mung ladu, p. 132",
+    "Житие (состав и назначение); коли — по «Амрита-праваха-бхашье» к Антья 10.24 (сушёные ягоды кул); сироп, «бич мара» и капли батасы — Миштанна-пак 1898, с. 53–58; шунтхи в сладостях — с. 62–63, 121; кориандр с шунтхи для пищеварения — с. 285–286 («хаджми джал»)":
+        "Hagiography (ingredients and purpose); koli — after the Amrita-pravaha-bhashya on Antya 10.24 (dried kul berries); syrup, ‘bich mara’ and batasa drops — Mishtanna-pak 1898, pp. 53–58; shunthi in sweets — pp. 62–63, 121; coriander with shunthi for digestion — pp. 285–286 (‘hajmi jal’)",
 }
 
 # ───────────────────────── словарь интерфейса ─────────────────────────
