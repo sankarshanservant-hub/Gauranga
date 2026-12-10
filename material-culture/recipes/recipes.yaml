@@ -1113,33 +1113,34 @@
     en: "The hagiography gives the recipe itself: *shali-dhanyera tandula-bhaja churna* + *ghrita* + *chini-paka* + *karpura, maricha, lavanga, elachi, rasavasa* → *nadu… parama suvasa*."
   ingredients:
     - {ru: "рис шали (непропаренный)", en: "shali rice (unparboiled)", qty: "200 г"}
-    - {ru: "гхи", en: "ghee", qty: "60 г"}
-    - {ru: "чини/кханда", en: "chini/khanda", qty: "150 г"}
-    - {ru: "вода для сиропа", en: "water for the syrup", qty: "80 мл"}
-    - {ru: "чёрный перец молотый", en: "ground black pepper", qty: "1/2 ч. л."}
+    - {ru: "гхи", en: "ghee", qty: "100 г"}
+    - {ru: "чини/кханда", en: "chini/khanda", qty: "180 г"}
+    - {ru: "вода для сиропа (треть от веса сахара)", en: "water for the syrup (a third of the sugar’s weight)", qty: "60 мл"}
+    - {ru: "чёрный перец молотый", en: "ground black pepper", qty: "1/2–1 ч. л."}
     - {ru: "гвоздика молотая", en: "ground clove", qty: "2–3 бутона"}
     - {ru: "мелкий кардамон молотый", en: "ground small cardamom", qty: "5 коробочек"}
     - {ru: "камфора съедобная", en: "edible camphor", qty: "крупинка"}
+    - {ru: "горячее молоко — про запас, если масса суха", en: "hot milk — in reserve, if the mixture is dry", qty: "1–2 ст. л."}
   method:
     ru:
-      - "Рис обжарь на сухой сковороде, помешивая, до золотистого цвета и запаха."
-      - "Остуди и смели на жернове в муку."
-      - "Муку разотри с растопленным гхи."
-      - "Свари сироп до «нити»; всыпь рисовую муку и, мешая, держи на огне минуту-две, пока масса не отстанет от стенок."
-      - "Сними, вмешай перец, гвоздику, кардамон и растёртую камфору; пока тёплая — скатай шарики с грецкий орех."
-      - "Остуди на банановом листе и сложи в новый тканевый мешочек."
+      - "Рис перебери, обжарь на сухой сковороде, помешивая, до золотистого цвета и запаха."
+      - "Остуди, смели на жернове в мелкую муку и просей."
+      - "Растопи гхи, всыпь муку и на слабом огне, не переставая мешать, обжаривай 8–10 минут, пока не запахнет орехом и не потемнеет на тон. Рисовая мука легко пригорает — книга жарит бобовую «докрасна», рисовую держи золотистой."
+      - "Свари сироп из сахара и воды, сними пену, уварь до липкой нити; сними с огня и бей лопаткой, пока чуть не загустеет."
+      - "Всыпь муку с гхи, перец, гвоздику и кардамон, верни на слабый огонь на минуту-две, мешая, пока масса не отстанет от стенок; сними и вмешай растёртую с сахаром камфору."
+      - "Пока тёплая, скатай смазанными гхи ладонями шарики с грецкий орех. Если рассыпается — сбрызни ложкой горячего молока. Остуди на банановом листе и сложи в новый тканевый мешочек."
     en:
-      - "Dry-roast the rice, stirring, until golden and fragrant."
-      - "Cool and grind on the quern to flour."
-      - "Rub the flour with melted ghee."
-      - "Boil the syrup to the ‘thread’; add the rice flour and keep stirring on the fire a minute or two until it leaves the sides."
-      - "Take off, stir in pepper, clove, cardamom and crushed camphor; while warm, roll walnut-sized balls."
-      - "Cool on a banana leaf and pack into a new cloth bag."
-  source_of_method: "Житие (состав и порядок); меры — реконструкция; ср. «ананда-ладу», Миштанна-пак 1898, с. 70–71"
+      - "Pick over the rice and dry-roast it, stirring, until golden and fragrant."
+      - "Cool, grind on the quern to a fine flour and sift."
+      - "Melt the ghee, add the flour and roast over a low fire, stirring without pause, for 8–10 minutes, until it smells nutty and darkens by a shade. Rice flour scorches easily — the book roasts pulse flour ‘till red’; keep the rice flour golden."
+      - "Boil the sugar and water to a syrup, skim it and reduce to a sticky thread; take off the fire and beat with the spatula until it thickens a little."
+      - "Add the ghee-roasted flour, the pepper, clove and cardamom, return to a low fire for a minute or two, stirring, until the mass leaves the sides; take off and stir in the camphor crushed with a little sugar."
+      - "While warm, roll walnut-sized balls with ghee-greased palms. If it crumbles, sprinkle it with a spoon of hot milk. Cool on a banana leaf and pack into a new cloth bag."
+  source_of_method: "Житие (состав и порядок); приёмы и доли — Миштанна-пак 1898, с. 120–121 («бесани», «теути») и с. 132 («мунговые ладу»); сироп — с. 53–54"
   evidence: hagiography
   method_ours:
-    ru: "Состав и порядок — по житию, пропорции муки, гхи и сиропа подобраны нами. Масса может выйти сухой и рассыпаться — тогда добавьте гхи или каплю горячего сиропа."
-    en: "Ingredients and order follow the hagiography; the proportions of flour, ghee and syrup are ours. The mixture may come out dry and crumble — then add ghee or a little hot syrup."
+    ru: "Состав и порядок — по житию; приёмы и доли — по ладу из бобовой муки в «Миштанна-пак»: мука, обжаренная в гхи, сахара столько же, сколько муки, перца — около тола на сер, камфоры — рати (с. 120–121); сироп снимают с огня и бьют до загустения (с. 132). Ладу из рисовой муки в книгах нет, поэтому гхи (половина веса муки) — наша мера: рисовая мука берёт масла меньше бобовой. Если шарики рассыпаются, книга советует добавить молока (с. 121)."
+    en: "Ingredients and order follow the hagiography; techniques and ratios follow the pulse-flour ladu of Mishtanna-pak: flour roasted in ghee, as much sugar as flour, about a tola of pepper per ser, a rati of camphor (pp. 120–121); the syrup is taken off the fire and beaten until it thickens (p. 132). The books have no rice-flour ladu, so the ghee (half the flour’s weight) is our measure: rice flour takes less fat than pulse flour. If the balls crumble, the book advises adding milk (p. 121)."
   offering:
     ru: "Сладости Дамаянти были «на год вперёд»: их готовили с любовью, упаковывали в мешочки с надписями и везли в Пури, где Говинда подносил их Господу. Шарики скатывай вымытыми и смазанными гхи ладонями, не облизывая пальцев."
     en: "Damayanti’s sweets were made ‘a year ahead’: cooked with love, packed in labelled bags and carried to Puri, where Govinda offered them to the Lord. Roll the balls with washed, ghee-greased palms, never licking your fingers."
@@ -1159,28 +1160,31 @@
   ingredients:
     - {ru: "чида (лучше тонкая, из ароматного риса)", en: "chida (thin, of fragrant rice)", qty: "150 г"}
     - {ru: "гхи", en: "ghee", qty: "50 г"}
-    - {ru: "чини/кханда", en: "chini/khanda", qty: "150 г"}
-    - {ru: "вода", en: "water", qty: "80 мл"}
-    - {ru: "камфора, мелкий кардамон", en: "camphor, small cardamom", qty: "крупинка / 3 коробочки"}
+    - {ru: "чини/кханда", en: "chini/khanda", qty: "200 г"}
+    - {ru: "вода (треть от веса сахара)", en: "water (a third of the sugar’s weight)", qty: "70 мл"}
+    - {ru: "сахар для «бич мары»", en: "sugar for the ‘bich mara’", qty: "1 ч. л."}
+    - {ru: "камфора, мелкий кардамон (по вкусу — щепоть чёрного перца)", en: "camphor, small cardamom (to taste, a pinch of black pepper)", qty: "крупинка / 3 коробочки"}
     - {ru: "вариант: воздушный горох (пхуткалаи), смолотый", en: "variant: puffed peas (phutkalai), ground", qty: "150 г"}
   method:
     ru:
       - "Чиду вздуй: сыпь горстями на раскалённый песок в глиняной сковороде, быстро мешай веничком и отсеивай, как только раскроется (или жарь в горячем гхи, пока не вспухнет)."
-      - "Обжарь вздутую чиду в гхи до хруста."
-      - "Свари сироп до густой «нити», всыпь чиду, быстро перемешай, чтобы каждая хлопья покрылась."
-      - "Сними, вмешай камфору и кардамон и, смочив ладони, скатай шарики."
-      - "Для пхуткалаи-наду: муку из воздушного гороха обжарь в гхи и проделай то же."
+      - "Обжарь вздутую чиду в гхи до хруста, не давая потемнеть: жареная чида, по книге, связывается лучше сырой и вкуснее."
+      - "Свари сироп, сними пену и, пока он кипит, всыпь чиду; мешай не переставая, пока сироп не начнёт липнуть между пальцами («чит»)."
+      - "Сними горшок с огня, поставь на кольцо-бинду, всыпь ложку сахара и потри им о стенку («бич мара»), перемешивая."
+      - "Когда масса остынет настолько, что её можно взять в руку, вмешай камфору и кардамон, бери по горсти и плотно сжимай смоченными ладонями в шарики, как мою."
+      - "Для пхуткалаи-наду: муку из воздушного гороха обжарь в гхи, сироп сними с огня и побей до загустения, всыпь муку и скатай шарики."
     en:
       - "Puff the chida: toss handfuls onto hot sand in a clay pan, stir fast with a whisk of twigs and sift out as soon as it opens (or fry in hot ghee until it swells)."
-      - "Fry the puffed chida crisp in ghee."
-      - "Boil the syrup to a thick ‘thread’, tip in the chida and toss quickly so every flake is coated."
-      - "Off the fire add camphor and cardamom, wet your palms and roll balls."
-      - "For phutkalai nadu: fry the puffed-pea flour in ghee and do the same."
-  source_of_method: "Житие (порядок); вздувание на песке и «чирар чакти» — Миштанна-пак 1898, гл. 2"
+      - "Fry the puffed chida crisp in ghee without letting it darken: fried chida, says the book, binds better than raw and tastes better."
+      - "Boil the syrup, skim it and, while it boils, tip in the chida; stir without pause until the syrup turns sticky between the fingers (‘chit’)."
+      - "Take the pot off the fire, set it on a ring, add a spoon of sugar and rub it against the side (‘bich mara’), stirring."
+      - "When the mass has cooled enough to hold, add camphor and cardamom, take it a handful at a time and press it firmly with wet palms into balls, as for moa."
+      - "For phutkalai nadu: fry the puffed-pea flour in ghee, take the syrup off the fire and beat it until it thickens, add the flour and roll balls."
+  source_of_method: "Житие (порядок); «чирар чакти» — Миштанна-пак 1898, с. 61–62 (жареная чида в уваренном гуре, «бич мара», по вкусу кардамон или перец с камфорой); жарка на песке — Пак-пранали, с. 121; пхуткалаи — как мунговые ладу, Миштанна-пак, с. 132"
   evidence: hagiography
   method_ours:
-    ru: "Приём вздувания — из «Миштанна-пак», меры подобраны нами."
-    en: "The puffing technique is from Mishtanna-pak; the quantities are ours."
+    ru: "Способ — по «чирар чакти» «Миштанна-пак» (с. 61–62): жареную чиду варят в сиропе до «чит», с огня делают «бич мару» и, остудив, сжимают в шарики, как мою; кардамон или перец с камфорой книга тоже допускает. Книга варит на гуре и даёт только его меру (сер), чиду не отмеряет: 150 г чиды на 200 г сахара — наша доля. Не пережарьте чиду — горелые хлопья горчат."
+    en: "The method follows ‘chirar chakti’ in Mishtanna-pak (pp. 61–62): fried chida is cooked in syrup to ‘chit’, ‘bich mara’ is done off the fire, and when cooler it is pressed into balls like moa; the book also allows cardamom, or pepper with camphor. The book uses gur and gives only its measure (a ser), not the chida’s: 150 g of chida to 200 g of sugar is our ratio. Do not over-fry the chida — scorched flakes turn bitter."
   offering:
     ru: "Как и все запасы для Пури, наду хранят в сухом новом мешке; при подношении — на тарелке-патре, на верхний шарик лист туласи."
     en: "Like all the Puri stores, nadu are kept in a new dry bag; when offered — on a plate, a tulasi leaf on the top ball."

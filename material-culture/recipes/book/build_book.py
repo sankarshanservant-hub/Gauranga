@@ -293,6 +293,10 @@ SRC_EN = {
         "Hagiography (ingredients and method); syrup — Mishtanna-pak 1898, pp. 53–54; ‘bich mara’ — pp. 55–58 (batasa, ‘chinir murki’); cf. ‘elachdana’, p. 67, and mung ladu, p. 132",
     "Житие (состав и назначение); коли — по «Амрита-праваха-бхашье» к Антья 10.24 (сушёные ягоды кул); сироп, «бич мара» и капли батасы — Миштанна-пак 1898, с. 53–58; шунтхи в сладостях — с. 62–63, 121; кориандр с шунтхи для пищеварения — с. 285–286 («хаджми джал»)":
         "Hagiography (ingredients and purpose); koli — after the Amrita-pravaha-bhashya on Antya 10.24 (dried kul berries); syrup, ‘bich mara’ and batasa drops — Mishtanna-pak 1898, pp. 53–58; shunthi in sweets — pp. 62–63, 121; coriander with shunthi for digestion — pp. 285–286 (‘hajmi jal’)",
+    "Житие (состав и порядок); приёмы и доли — Миштанна-пак 1898, с. 120–121 («бесани», «теути») и с. 132 («мунговые ладу»); сироп — с. 53–54":
+        "Hagiography (ingredients and order); techniques and ratios — Mishtanna-pak 1898, pp. 120–121 (‘besani’, ‘teuti’) and p. 132 (‘mung ladu’); syrup — pp. 53–54",
+    "Житие (порядок); «чирар чакти» — Миштанна-пак 1898, с. 61–62 (жареная чида в уваренном гуре, «бич мара», по вкусу кардамон или перец с камфорой); жарка на песке — Пак-пранали, с. 121; пхуткалаи — как мунговые ладу, Миштанна-пак, с. 132":
+        "Hagiography (order); ‘chirar chakti’ — Mishtanna-pak 1898, pp. 61–62 (fried chida in boiled-down gur, ‘bich mara’, cardamom or pepper with camphor to taste); roasting in sand — Pak-pranali, p. 121; phutkalai — like mung ladu, Mishtanna-pak, p. 132",
 }
 
 # ───────────────────────── словарь интерфейса ─────────────────────────
