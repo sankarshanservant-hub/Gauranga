@@ -895,27 +895,29 @@
     ru: "Вечерний *кш̣ӣра* в двенадцати глиняных горшочках; «такого нигде больше не готовят». Состав в житии не назван: в переводе — «сладкий рис»."
     en: "An evening *kshira* in twelve clay pots; ‘nowhere else is it made’. The composition is not given: the Russian translation says ‘sweet rice’."
   ingredients:
-    - {ru: "цельное молоко (лучше от коров, пасущихся на траве)", en: "whole milk (best from grass-fed cows)", qty: "2 л"}
-    - {ru: "ароматный мелкий рис", en: "small fragrant rice", qty: "50 г"}
-    - {ru: "кханда или мисри", en: "khanda or misri", qty: "120 г"}
-    - {ru: "гхи", en: "ghee", qty: "1 ч. л."}
-    - {ru: "камфора (крупинка), мелкий кардамон", en: "camphor (a grain), small cardamom", qty: "щепоть / 3 коробочки"}
+    - {ru: "цельное молоко без воды (лучше от коров, пасущихся на траве)", en: "whole milk, unwatered (best from grass-fed cows)", qty: "2 л"}
+    - {ru: "мелкий ароматный рис атап, цельные зёрна", en: "small fragrant atap rice, whole grains", qty: "100–120 г"}
+    - {ru: "кханда или мисри", en: "khanda or misri", qty: "250 г"}
+    - {ru: "гхи", en: "ghee", qty: "2 ст. л."}
+    - {ru: "мелкий кардамон; лавровый лист", en: "small cardamom; bay leaf", qty: "4 коробочки / 1"}
+    - {ru: "камфора съедобная", en: "edible camphor", qty: "крупинка"}
   method:
     ru:
-      - "Молоко вари в широком горшке на тихом огне, непрерывно помешивая и соскребая пенки со стенок обратно, пока не уварится на треть."
-      - "Всыпь промытый и смазанный гхи рис и вари, пока зёрна не разойдутся и кхир не станет густым и кремовым."
-      - "Добавь кханду, дай раствориться; уваривай ещё немного."
-      - "Сними, вмешай кардамон и камфору; разлей по двенадцати маленьким глиняным горшочкам."
+      - "Рис перебери, отбрось битые зёрна — из колотого риса паеса не выйдет; слегка обжарь цельные зёрна в части гхи."
+      - "Молоко влей в широкий чистый горшок и поставь на сильный огонь; при первом вскипании всыпь рис (можно и наоборот — залить молоком обжаренный рис)."
+      - "Мешай не переставая; когда молоко уварится, убавь огонь и мешай ещё чаще, соскребая дно, — теперь кхир легче всего пригорает."
+      - "Когда рис совсем разварится, всыпь кханду, распущенную в ковше того же молока и процеженную через ткань; мешай тихо."
+      - "Как только кхир загустеет и станет обволакивать половник, сними с огня — комками он невкусен."
+      - "В оставшемся гхи обжарь лавровый лист и раскрошенный кардамон и влей в кхир; вмешай крупинку камфоры и разлей по двенадцати маленьким глиняным горшочкам."
     en:
-      - "Cook the milk in a wide pot over a gentle fire, stirring without pause and scraping the skin from the sides back in, until reduced by a third."
-      - "Add the washed, ghee-coated rice and cook until the grains break down and the kshira is thick and creamy."
-      - "Add the khanda, let it melt, reduce a little more."
-      - "Take off, stir in cardamom and camphor; pour into twelve small clay pots."
-  source_of_method: "Реконструкция: кшира «три части выпарить, одна остаётся» — Миштанна-пак 1898, гл. 1; рис в молоке — Пак-пранали, с. 455–456. Подлинный рецепт храма Ремуны не опубликован."
+      - "Pick over the rice and discard broken grains — broken rice will not make payes; fry the whole grains lightly in part of the ghee."
+      - "Pour the milk into a wide clean pot over a strong fire; at the first boil add the rice (or pour the milk over the fried rice — either way)."
+      - "Stir without pause; once the milk has reduced, lower the fire and stir still more often, scraping the bottom — this is when kshira catches most easily."
+      - "When the rice is quite soft, add the khanda dissolved in a ladle of the same milk and strained through a cloth; stir gently."
+      - "As soon as the kshira thickens and coats the ladle, take it off the fire — lumpy, it is not good."
+      - "Fry the bay leaf and the crushed cardamom in the remaining ghee and pour into the kshira; stir in a grain of camphor and pour into twelve small clay pots."
+  source_of_method: "Миштанна-пак 1898, с. 231–235 (правила паеса и «нолен-гурер паес»: молоко без воды; тонкий цельный атап, обжаренный в гхи; на сер молока чхатак риса, сладкого до трёх чхатак; закалка гхи с кардамоном и лавровым листом; в конце кардамон и немного камфоры). Подлинный рецепт храма Ремуны не опубликован."
   evidence: later-reconstruction
-  method_ours:
-    ru: "Храмовый рецепт Ремуны не опубликован; способ собран нами из двух приёмов старых книг (уваривание молока и рис в молоке)."
-    en: "The Remuna temple recipe is unpublished; the method is assembled by us from two techniques of the old books (reducing milk and rice in milk)."
   offering:
     ru: "Главный урок этого блюда — в житии: Мадхавендра Пури устыдился даже желания узнать вкус кхира прежде, чем его поднесут (ЧЧ Мадхья 4.119–121). Варя кхир для Господа, не пробуй и не думай о вкусе для себя; горшочки ставь в ряд, накрыв листьями, на каждый — лист туласи."
     en: "The real lesson of this dish is in the hagiography: Madhavendra Puri was ashamed even of wishing to know the kshira’s taste before it was offered (CC Madhya 4.119–121). Cooking kshira for the Lord, do not taste it or think of its taste for yourself; set the pots in a row covered with leaves, a tulasi leaf on each."
@@ -1390,28 +1392,29 @@
     ru: "Расала и шикхарини названы рядом с простоквашей, сливочным маслом (*нанӣ*) и пахтой (*такра*); расалу «взбивают» (*матхита*). Состав не дан."
     en: "Rasala and shikharini are named beside curd, butter (*nani*) and buttermilk (*takra*); rasala is ‘churned’ (*mathita*). The composition is not given."
   ingredients:
-    - {ru: "густая простокваша из цельного молока", en: "thick whole-milk curd", qty: "800 г"}
-    - {ru: "мисри или кханда, толчёная", en: "misri or khanda, pounded", qty: "120 г"}
+    - {ru: "густая простокваша из цельного молока, уваренного вдвое", en: "thick curd of whole milk boiled down by half", qty: "800 г"}
+    - {ru: "мисри или кханда, толчёная", en: "misri or khanda, pounded", qty: "100–120 г"}
+    - {ru: "молоко — довести густоту", en: "milk — to adjust the thickness", qty: "2–4 ст. л."}
     - {ru: "мелкий кардамон молотый", en: "ground small cardamom", qty: "5 коробочек"}
     - {ru: "чёрный перец свежемолотый", en: "freshly ground black pepper", qty: "1/4 ч. л."}
     - {ru: "камфора съедобная", en: "edible camphor", qty: "крупинка"}
     - {ru: "гхи или мёд (по желанию)", en: "ghee or honey (optional)", qty: "1 ч. л."}
   method:
     ru:
-      - "Простоквашу откинь на чистую ткань и подвесь на 2–3 часа, чтобы стекла сыворотка."
-      - "Протри густую массу через ткань — она станет шелковистой."
-      - "Взбей мутовкой с мисри до пышности."
-      - "Вмешай кардамон, перец и растёртую с сахаром камфору; держи в прохладе в глиняном горшке."
+      - "Простоквашу заквась из молока, уваренного вдвое: такая плотно застывает и вкуснее; слишком кислая не годится."
+      - "Туго подвяжи её в чистой ткани, как чхану, и подвесь; когда узел ослабнет, перевяжи туже и подвесь снова — пока не перестанет капать (4–6 часов, в жару — в прохладе). Масса станет похожа на масло."
+      - "Протри её через тонкую ткань вместе с мисри и кардамоном, подливая по ложке молока, — не слишком жидко и не приторно."
+      - "Взбей мутовкой до пышности, вмешай перец и растёртую с сахаром камфору; держи в прохладе в глиняном горшке."
     en:
-      - "Hang the curd in a clean cloth for 2–3 hours to drain the whey."
-      - "Press the thick mass through the cloth — it turns silky."
-      - "Whip with the misri with the churning stick until light."
-      - "Fold in cardamom, pepper and the camphor crushed with sugar; keep cool in a clay pot."
-  source_of_method: "Реконструкция по традиционному составу «Бхава-пракаши» (простокваша, сахар, перец, кардамон, камфора); отдельного рецепта в PD-книгах XIX в. не найдено"
+      - "Set the curd from milk boiled down by half: it sets firm and tastes better; very sour curd will not do."
+      - "Tie it tightly in a clean cloth, like chhana, and hang it; when the bundle slackens, tie it tighter and hang it again — until it stops dripping (4–6 hours, in hot weather somewhere cool). It will look like butter."
+      - "Press it through a fine cloth with the misri and cardamom, adding milk a spoonful at a time — not too thin and not cloying."
+      - "Whip with the churning stick until light, fold in the pepper and the camphor crushed with sugar; keep cool in a clay pot."
+  source_of_method: "Миштанна-пак 1898, с. 23–24 («враджа-макхан»: отцеженная простокваша), с. 24–25 (простокваша из молока, уваренного вдвое), с. 27 («амрита-дадхи»: протереть с сахаром и кардамоном); перец и камфора — по составу «Бхава-пракаши»"
   evidence: later-reconstruction
   method_ours:
-    ru: "Состав — традиционный («Бхава-пракаша»), способ описан нами: отдельного рецепта в старых бенгальских книгах не нашлось."
-    en: "The ingredients are traditional (Bhava-prakasha); the method is ours — no separate recipe was found in the old Bengali books."
+    ru: "Как отцедить и протереть простоквашу — по «Миштанна-пак»: «враджа-макхан» (с. 23–24; его подносят Божествам во Вриндаване) и «амрита-дадхи» (с. 27). Отдельного рецепта шикхарини в старых бенгальских книгах нет: перец и камфора — по «Бхава-пракаше», доля сахара — наша."
+    en: "How to drain and sieve the curd follows Mishtanna-pak: ‘vraja-makhan’ (pp. 23–24; it is offered to the Deities in Vrindavan) and ‘amrita-dadhi’ (p. 27). The old Bengali books have no separate recipe for shikharini: pepper and camphor follow the Bhava-prakasha, the amount of sugar is ours."
   offering:
     ru: "Подносят в глиняной чашке, накрытой листом, в конце трапезы. Лист туласи."
     en: "Offered in a clay cup covered with a leaf at the end of the meal. A tulasi leaf."
@@ -1430,34 +1433,33 @@
     ru: "*Па̄на̄* — сладкий прохладный напиток, часть прасада Джаганнатхи («питха-пана» — пирожки и напитки). Состав в житии не назван."
     en: "*Pana* is a sweet cool drink, part of Jagannatha’s prasad (‘pitha-pana’ — cakes and drinks). The composition is not named."
   ingredients:
-    - {ru: "спелый плод беля (или 2 спелых манго)", en: "a ripe bel fruit (or 2 ripe mangoes)", qty: "1 шт. (≈ 300 г мякоти)"}
-    - {ru: "холодная вода из глиняного кувшина", en: "cold water from a clay jar", qty: "1 л"}
+    - {ru: "спелый плод беля — мягкая, «мучнистая» мякоть, без клея и семян (или 2 спелых манго)", en: "a ripe bel fruit — soft, ‘floury’ pulp without gum or seeds (or 2 ripe mangoes)", qty: "1 шт. (≈ 300 г мякоти)"}
+    - {ru: "холодная вода из глиняного кувшина", en: "cold water from a clay jar", qty: "1–1,2 л"}
     - {ru: "гур или мисри", en: "gur or misri", qty: "80–100 г"}
+    - {ru: "мякоть тамаринда (или 2 ст. л. простокваши)", en: "tamarind pulp (or 2 tbsp curd)", qty: "1 ч. л."}
+    - {ru: "соль", en: "salt", qty: "щепоть"}
     - {ru: "чёрный перец молотый", en: "ground black pepper", qty: "щепоть"}
     - {ru: "камфора, мелкий кардамон", en: "camphor, small cardamom", qty: "крупинка / 2 коробочки"}
     - {ru: "листья туласи (для подношения)", en: "tulasi leaves (for the offering)", qty: "несколько"}
   method:
     ru:
-      - "Бель расколи о камень, выбери мякоть ложкой и размочи в части холодной воды полчаса."
-      - "Разомни руками, протри через чистую ткань, отделяя семена и волокна."
-      - "Разведи остальной водой, растворив гур или мисри."
+      - "Возьми совсем спелый бель с мягкой, как мука, мякотью — из полуспелого паны не выйдет. Расколи о камень и выбери мякоть ложкой."
+      - "Разомни мякоть руками с водой, гуром или мисри и тамариндом (или простоквашей) и процеди через тонкую ткань, чтобы волокна не попадали в рот. Второй способ: утром залей очищенную мякоть водой с тамариндом и солью в глиняном или каменном горшке, накрой, а после полудня разомни и процеди — за долгое замачивание она расходится сама."
+      - "Пану делай жидкой: густая хуже."
       - "Вмешай перец, кардамон и камфору; поставь охлаждаться в глиняном кувшине."
     en:
-      - "Crack the bel on a stone, scoop out the pulp and soak it in part of the cold water for half an hour."
-      - "Mash by hand and press through a clean cloth, leaving the seeds and fibres."
-      - "Thin with the rest of the water, dissolving the gur or misri."
+      - "Take a fully ripe bel whose pulp is soft as flour — half-ripe fruit will not make pana. Crack it on a stone and scoop out the pulp."
+      - "Mash the pulp by hand with the water, gur or misri and tamarind (or curd) and strain through a thin cloth, so no fibres get into the mouth. Another way: in the morning cover the peeled pulp with water, tamarind and salt in a clay or stone pot, put on the lid, and in the afternoon mash and strain — the long soak dissolves it by itself."
+      - "Make the pana thin: thick is worse."
       - "Stir in pepper, cardamom and camphor; set to cool in a clay jar."
-  source_of_method: "Реконструкция (состав паны по традиции Пури); мисри-шарбат — Миштанна-пак 1898, с. 273"
+  source_of_method: "Миштанна-пак 1898, с. 275 («белер шарбат», два способа) и с. 281 («чинир шарбат, или чинир пана»); мисри-шарбат — с. 273; перец, кардамон и камфора — по пуринскому обычаю"
   evidence: later-reconstruction
-  method_ours:
-    ru: "Способ описан нами по нынешней пуринской традиции."
-    en: "The method is written by us after the present-day Puri tradition."
   offering:
     ru: "Пану подносят в медном или глиняном сосуде, бросив в неё листья туласи; так же поступают с благоуханной водой, которую ставили рядом с трапезой (ЧЧ Мадхья 3.56, 15.220)."
     en: "Pana is offered in a copper or clay vessel with tulasi leaves dropped in; so too the scented water set beside the meal (CC Madhya 3.56, 15.220)."
   notes:
-    ru: "⚠ В книгах XIX в. место паны заняли «шарбаты» с розовой водой и льдом — для эпохи не годятся. «Благоуханную воду» ароматизируют камфорой, кардамоном, цветами."
-    en: "⚠ In 19th-c. books pana gave way to ‘sherbets’ with rose water and ice — not for the period. ‘Scented water’ is perfumed with camphor, cardamom, flowers."
+    ru: "⚠ «Миштанна-пак» советует «для изысканности» добавить в белер шарбат розовую воду, кеуру, порошок калинджи и кусок льда — розовую воду и лёд мы опускаем как поздние. «Благоуханную воду» ароматизируют камфорой, кардамоном, цветами. Книга замечает, что бель-пана очищает кишечник."
+    en: "⚠ Mishtanna-pak suggests ‘for refinement’ adding rose water, kewra, ground nigella and a lump of ice to bel sherbet — we leave out the rose water and ice as later. ‘Scented water’ is perfumed with camphor, cardamom, flowers. The book notes that bel pana clears the bowels."
 
 - id: rc-coconut-water
   title: {ru: "Кокосовая вода и мякоть — служение Рагхавы Пандита", en: "Coconut water and flesh — Raghava Pandita’s service"}

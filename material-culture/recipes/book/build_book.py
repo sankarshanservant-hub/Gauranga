@@ -297,6 +297,12 @@ SRC_EN = {
         "Hagiography (ingredients and order); techniques and ratios — Mishtanna-pak 1898, pp. 120–121 (‘besani’, ‘teuti’) and p. 132 (‘mung ladu’); syrup — pp. 53–54",
     "Житие (порядок); «чирар чакти» — Миштанна-пак 1898, с. 61–62 (жареная чида в уваренном гуре, «бич мара», по вкусу кардамон или перец с камфорой); жарка на песке — Пак-пранали, с. 121; пхуткалаи — как мунговые ладу, Миштанна-пак, с. 132":
         "Hagiography (order); ‘chirar chakti’ — Mishtanna-pak 1898, pp. 61–62 (fried chida in boiled-down gur, ‘bich mara’, cardamom or pepper with camphor to taste); roasting in sand — Pak-pranali, p. 121; phutkalai — like mung ladu, Mishtanna-pak, p. 132",
+    "Миштанна-пак 1898, с. 231–235 (правила паеса и «нолен-гурер паес»: молоко без воды; тонкий цельный атап, обжаренный в гхи; на сер молока чхатак риса, сладкого до трёх чхатак; закалка гхи с кардамоном и лавровым листом; в конце кардамон и немного камфоры). Подлинный рецепт храма Ремуны не опубликован.":
+        "Mishtanna-pak 1898, pp. 231–235 (rules for payes and ‘nolen-gurer payes’: unwatered milk; thin whole atap rice fried in ghee; a chhatak of rice to a ser of milk, up to three chhataks of sweetening; a ghee tempering with cardamom and bay leaf; cardamom and a little camphor at the end). The Remuna temple’s own recipe is unpublished.",
+    "Миштанна-пак 1898, с. 23–24 («враджа-макхан»: отцеженная простокваша), с. 24–25 (простокваша из молока, уваренного вдвое), с. 27 («амрита-дадхи»: протереть с сахаром и кардамоном); перец и камфора — по составу «Бхава-пракаши»":
+        "Mishtanna-pak 1898, pp. 23–24 (‘vraja-makhan’: drained curd), pp. 24–25 (curd of milk boiled down by half), p. 27 (‘amrita-dadhi’: sieved with sugar and cardamom); pepper and camphor — after the Bhava-prakasha",
+    "Миштанна-пак 1898, с. 275 («белер шарбат», два способа) и с. 281 («чинир шарбат, или чинир пана»); мисри-шарбат — с. 273; перец, кардамон и камфора — по пуринскому обычаю":
+        "Mishtanna-pak 1898, p. 275 (‘beler sharbat’, two ways) and p. 281 (‘chinir sharbat, or chinir pana’); misri sherbet — p. 273; pepper, cardamom and camphor — after the Puri custom",
 }
 
 # ───────────────────────── словарь интерфейса ─────────────────────────
