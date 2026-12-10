@@ -340,7 +340,7 @@
     ru: "Спелую (*вр̣ддха*) тыкву-кушманду готовят с бади. Других подробностей нет."
     en: "Ripe (*vriddha*) kushmanda pumpkin is cooked with bari. No other detail."
   ingredients:
-    - {ru: "спелая «белая» тыква — восковая (чал-кумра, «деши кумра»), пролежавшая 5–6 месяцев, без кожуры", en: "ripe ‘white’ pumpkin — ash gourd (chal-kumra, ‘deshi kumra’), kept 5–6 months, peeled", qty: "600 г"}
+    - {ru: "спелая восковая тыква (чал-кумра), пролежавшая 5–6 месяцев", en: "ripe ash gourd (chal-kumra), kept 5–6 months", qty: "600 г"}
     - {ru: "кумра-бади (крепкие, см. рецепт «Бади»)", en: "kumra-bari (hard ones, see the ‘Bari’ recipe)", qty: "12 шт."}
     - {ru: "горчичное масло", en: "mustard oil", qty: "2 ст. л."}
     - {ru: "соль", en: "salt", qty: "по вкусу"}
@@ -352,13 +352,13 @@
     - {ru: "свежий тёртый кокос", en: "freshly grated coconut", qty: "3 ст. л."}
   method:
     ru:
-      - "Тыкву очисти, нарежь мелко и промой. Хинг, если берёшь, замочи в ложке воды."
+      - "Тыкву очисти, нарежь мелко, промой; хинг замочи в ложке воды."
       - "В горшке разогрей масло, обжарь в нём бади до румяности и отложи."
       - "В то же масло положи тыкву, посоли, перемешай и накрой: она пустит сок и в нём почти сварится (5–6 минут)."
       - "Когда сок выкипит, влей разведённые в молоке и воде пасту тмина с перцем, сахар и муку и мешай, пока не загустеет (1–2 минуты); положи бади."
       - "В другой посуде разогрей гхи с лавровым листом, брось тмин, а когда он перестанет трещать — хинговую воду, и сразу вылей туда тыкву; через минуту-две посыпь кокосом и сними."
     en:
-      - "Peel the pumpkin, cut it small and rinse it. If using hing, soak it in a spoon of water."
+      - "Peel the gourd, cut it small, rinse; soak the hing in a spoon of water."
       - "Heat the oil in the pot, fry the bari in it until browned and set aside."
       - "Put the pumpkin into the same oil, salt it, stir and cover: it gives out its juice and nearly cooks in it (5–6 minutes)."
       - "When the juice has boiled away, pour in the cumin-pepper paste, sugar and flour mixed with the milk and water and stir until thick (1–2 minutes); add the bari."
@@ -369,8 +369,8 @@
     ru: "В чашечку из банановой коры; бади — сверху, чтобы были видны. Лист туласи."
     en: "Into a banana-bark cup, bari on top so that they show. A tulasi leaf."
   notes:
-    ru: "⚠ Кушманда в старых книгах — «деши», или «чал-кумра», белая восковая тыква (*Benincasa*); привычная сладкая оранжевая «мишти/билати кумра» — американская, для эпохи не годится, мы её заменили. *Вр̣ддха куш̣ма̄н̣д̣а* — «старая» тыква: Пак-пранали берёт для таких блюд тыкву, пролежавшую пять-шесть месяцев, а из спелой кушманды, по той же книге, делают бади. Поэтому берём и восковую тыкву, и кумра-бади. Перевод ЧЧ Мадхья 15.212 даёт «кусочки горохового теста» — это и есть бади. По «Бхава-пракаше» (цит. в Амиш 1902, с. 340) спелая кушманда легка и разжигает пищеварение."
-    en: "⚠ Kushmanda in the old books is the ‘deshi’ or ‘chal-kumra’, the white ash gourd (*Benincasa*); the familiar sweet orange ‘mishti/bilati kumra’ is American and does not fit the period, so we have replaced it. *Vriddha kushmanda* is an ‘old’ gourd: Pak-pranali takes one kept five or six months for such dishes, and by the same book bari are made from ripe kushmanda. So we use both the ash gourd and kumra-bari. The Russian rendering of CC Madhya 15.212 calls bari ‘bits of pea dough’. By the Bhava-prakasha (quoted in Amish 1902, p. 340) ripe kushmanda is light and kindles digestion."
+    ru: "⚠ Кушманда старых книг — «деши», или «чал-кумра», белая восковая тыква; сладкая оранжевая «билати кумра» — американская, мы её заменили. *Вр̣ддха* — «старая»: Пак-пранали берёт тыкву, пролежавшую пять-шесть месяцев, а из спелой кушманды делает и бади — поэтому здесь и тыква, и кумра-бади. «Кусочки горохового теста» в переводе ЧЧ Мадхья 15.212 — это бади."
+    en: "⚠ The kushmanda of the old books is the ‘deshi’ or ‘chal-kumra’, the white ash gourd; the sweet orange ‘bilati kumra’ is American, so we have replaced it. *Vriddha* means ‘old’: Pak-pranali takes a gourd kept five or six months, and makes bari from ripe kushmanda too — so here are both the gourd and kumra-bari. The Russian rendering of CC Madhya 15.212 calls bari ‘bits of pea dough’."
 
 - id: rc-mankachu
   title: {ru: "Манакачу — размятое таро с горчицей", en: "Mankachu — mashed giant taro with mustard"}
@@ -1243,7 +1243,7 @@
     - {ru: "фенхель (маури)", en: "fennel (mauri)", qty: "40 г"}
     - {ru: "чини/кханда", en: "chini/khanda", qty: "200 г"}
     - {ru: "вода (треть от веса сахара)", en: "water (a third of the sugar’s weight)", qty: "70 мл"}
-    - {ru: "несколько капель молока — снять пену", en: "a few drops of milk — to lift the scum", qty: "1 ч. л."}
+    - {ru: "молоко — снять пену с сиропа", en: "milk — to lift the scum off the syrup", qty: "1 ч. л."}
     - {ru: "гхи для ладоней", en: "ghee for the palms", qty: "1 ч. л."}
   method:
     ru:

@@ -748,8 +748,8 @@
  {
   "id": "rc-kushmanda-bari",
   "title": {
-   "ru": "Спелая тыква с бади",
-   "en": "Ripe pumpkin with bari"
+   "ru": "Спелая восковая тыква с бади",
+   "en": "Ripe ash gourd with bari"
   },
   "card": "mc-bari",
   "served": [
@@ -770,13 +770,13 @@
   },
   "ingredients": [
    {
-    "ru": "спелая тыква (кушманда, «мишти кумро»)",
-    "en": "ripe pumpkin (kushmanda, ‘mishti kumro’)",
+    "ru": "спелая восковая тыква (чал-кумра), пролежавшая 5–6 месяцев",
+    "en": "ripe ash gourd (chal-kumra), kept 5–6 months",
     "qty": "600 г"
    },
    {
-    "ru": "бади",
-    "en": "bari",
+    "ru": "кумра-бади (крепкие, см. рецепт «Бади»)",
+    "en": "kumra-bari (hard ones, see the ‘Bari’ recipe)",
     "qty": "12 шт."
    },
    {
@@ -785,56 +785,66 @@
     "qty": "2 ст. л."
    },
    {
-    "ru": "пять пряностей (пхорон)",
-    "en": "five-spice phoron",
-    "qty": "1 ч. л."
+    "ru": "соль",
+    "en": "salt",
+    "qty": "по вкусу"
    },
    {
-    "ru": "куркума, соль",
-    "en": "turmeric, salt",
-    "qty": "1/2 ч. л. / по вкусу"
+    "ru": "паста тмина с чёрным перцем (джира-марич)",
+    "en": "cumin-and-black-pepper paste (jira-marich)",
+    "qty": "1½ ч. л."
    },
    {
-    "ru": "паста имбиря",
-    "en": "ginger paste",
-    "qty": "1 ч. л."
+    "ru": "молоко; вода",
+    "en": "milk; water",
+    "qty": "100 мл / 200 мл"
    },
    {
-    "ru": "гур",
-    "en": "gur",
-    "qty": "1 ч. л."
+    "ru": "сахар или гур; мука",
+    "en": "sugar or gur; flour",
+    "qty": "2 ч. л. / 1 ч. л."
    },
    {
     "ru": "гхи",
     "en": "ghee",
-    "qty": "1 ч. л."
+    "qty": "2 ст. л."
+   },
+   {
+    "ru": "тмин цельный, лавровый лист, хинг (по желанию)",
+    "en": "whole cumin, bay leaf, hing (optional)",
+    "qty": "1/2 ч. л. / 2 / щепоть"
+   },
+   {
+    "ru": "свежий тёртый кокос",
+    "en": "freshly grated coconut",
+    "qty": "3 ст. л."
    }
   ],
   "method": {
    "ru": [
-    "Тыкву нарежь кубиками с частью кожуры — так не разварится.",
-    "Обжарь бади в масле и отложи.",
-    "В масло брось пхорон, затем тыкву, куркуму и соль; жарь, пока края не зарумянятся.",
-    "Добавь имбирь и немного воды, накрой и томи, пока тыква не станет мягкой.",
-    "Положи бади и гур, дай им пропитаться; в конце — ложка гхи."
+    "Тыкву очисти, нарежь мелко, промой; хинг замочи в ложке воды.",
+    "В горшке разогрей масло, обжарь в нём бади до румяности и отложи.",
+    "В то же масло положи тыкву, посоли, перемешай и накрой: она пустит сок и в нём почти сварится (5–6 минут).",
+    "Когда сок выкипит, влей разведённые в молоке и воде пасту тмина с перцем, сахар и муку и мешай, пока не загустеет (1–2 минуты); положи бади.",
+    "В другой посуде разогрей гхи с лавровым листом, брось тмин, а когда он перестанет трещать — хинговую воду, и сразу вылей туда тыкву; через минуту-две посыпь кокосом и сними."
    ],
    "en": [
-    "Cut the pumpkin into cubes with some of the rind — it will not fall apart.",
-    "Fry the bari in the oil and set aside.",
-    "Drop phoron into the oil, then the pumpkin, turmeric and salt; fry till the edges brown.",
-    "Add the ginger and a little water, cover and cook until soft.",
-    "Add the bari and gur and let them soak; finish with a spoon of ghee."
+    "Peel the gourd, cut it small, rinse; soak the hing in a spoon of water.",
+    "Heat the oil in the pot, fry the bari in it until browned and set aside.",
+    "Put the pumpkin into the same oil, salt it, stir and cover: it gives out its juice and nearly cooks in it (5–6 minutes).",
+    "When the juice has boiled away, pour in the cumin-pepper paste, sugar and flour mixed with the milk and water and stir until thick (1–2 minutes); add the bari.",
+    "In another pan heat the ghee with the bay leaf, drop in the cumin and, when it stops crackling, the hing water, then pour the pumpkin straight in; after a minute or two scatter the coconut and take it off."
    ]
   },
-  "source_of_method": "Реконструкция по житию и общему правилу «чхечки/гханта» Пак-пранали (с. 59–63); Мукундарам, изд. 1868, с. 100 (тыква в доме Кхулланы)",
+  "source_of_method": "Амиш 1902, с. 339–340 («шада кумрар гханта», № 307: меры и время); Пак-пранали, с. 89 («кумрар гханта» — из деши, т. е. белой тыквы), с. 112 (старая тыква «пяти-шести месяцев»), с. 59–61 (бади жарят первыми и кладут под конец)",
   "evidence": "later-reconstruction",
   "offering": {
    "ru": "В чашечку из банановой коры; бади — сверху, чтобы были видны. Лист туласи.",
    "en": "Into a banana-bark cup, bari on top so that they show. A tulasi leaf."
   },
   "notes": {
-   "ru": "Перевод ЧЧ Мадхья 15.212 даёт «кусочки горохового теста» — это и есть бади. Анахронизмов нет.",
-   "en": "The Russian rendering of CC Madhya 15.212 calls bari ‘bits of pea dough’. No anachronisms."
+   "ru": "⚠ Кушманда старых книг — «деши», или «чал-кумра», белая восковая тыква; сладкая оранжевая «билати кумра» — американская, мы её заменили. *Вр̣ддха* — «старая»: Пак-пранали берёт тыкву, пролежавшую пять-шесть месяцев, а из спелой кушманды делает и бади — поэтому здесь и тыква, и кумра-бади. «Кусочки горохового теста» в переводе ЧЧ Мадхья 15.212 — это бади.",
+   "en": "⚠ The kushmanda of the old books is the ‘deshi’ or ‘chal-kumra’, the white ash gourd; the sweet orange ‘bilati kumra’ is American, so we have replaced it. *Vriddha* means ‘old’: Pak-pranali takes a gourd kept five or six months, and makes bari from ripe kushmanda too — so here are both the gourd and kumra-bari. The Russian rendering of CC Madhya 15.212 calls bari ‘bits of pea dough’."
   }
  },
  {
@@ -1506,8 +1516,8 @@
   },
   "ingredients": [
    {
-    "ru": "овощи по сезону: зелёный банан, баклажан, тыква, стебли моринги",
-    "en": "seasonal vegetables: green banana, aubergine, pumpkin, drumsticks",
+    "ru": "овощи по сезону: зелёный банан, баклажан, восковая тыква, патол, стебли моринги",
+    "en": "seasonal vegetables: green banana, aubergine, ash gourd, patol, drumsticks",
     "qty": "600 г"
    },
    {
@@ -1521,14 +1531,24 @@
     "qty": "1 ч. л."
    },
    {
-    "ru": "паста имбиря",
-    "en": "ginger paste",
-    "qty": "1 ч. л."
+    "ru": "паста имбиря; паста кориандра",
+    "en": "ginger paste; coriander paste",
+    "qty": "1 ч. л. / 1 ч. л."
    },
    {
     "ru": "куркума, соль",
     "en": "turmeric, salt",
     "qty": "1/2 ч. л. / по вкусу"
+   },
+   {
+    "ru": "сахар или гур",
+    "en": "sugar or gur",
+    "qty": "1/2 ч. л."
+   },
+   {
+    "ru": "молоко с ложкой рисовой пасты (питхали) — если подлива жидка",
+    "en": "milk with a spoon of rice paste (pithali) — if the gravy is thin",
+    "qty": "2 ст. л."
    },
    {
     "ru": "горчичное масло; гхи",
@@ -1543,18 +1563,24 @@
   ],
   "method": {
    "ru": [
-    "Овощи нарежь крупно; обжарь в горчичном масле с куркумой и солью.",
-    "Влей пасты перца, тмина и имбиря, разведённые в чашке воды; накрой и туши, пока овощи не станут мягкими, а подлива — густой.",
-    "В гхи обжарь тмин и лавровый лист и влей сверху."
+    "Овощи нарежь кубиками и обжарь в горчичном масле до румяности.",
+    "Влей чашку горячей воды с куркумой, солью, пастами тмина и имбиря, сахаром и половиной перечной пасты; накрой и туши, пока овощи не станут мягкими.",
+    "Положи пасту кориандра (если подлива жидка — молоко с рисовой пастой); когда загустеет, вмешай оставшийся перец и через минуту сними: перец, положенный в конце, сохраняет и жар, и запах.",
+    "В гхи обжарь лавровый лист и тмин и влей сверху."
    ],
    "en": [
-    "Cut the vegetables large; fry them in mustard oil with turmeric and salt.",
-    "Pour in the pepper, cumin and ginger pastes loosened in a cup of water; cover and stew until the vegetables are soft and the gravy thick.",
-    "Fry cumin and bay leaf in ghee and pour over."
+    "Cut the vegetables into cubes and fry them in mustard oil until browned.",
+    "Pour in a cup of hot water with the turmeric, salt, cumin and ginger pastes, sugar and half the pepper paste; cover and stew until the vegetables are soft.",
+    "Add the coriander paste (if the gravy is thin, the milk with rice paste); when it thickens, stir in the rest of the pepper and take off after a minute: pepper added at the end keeps both its heat and its scent.",
+    "Fry the bay leaf and cumin in ghee and pour over."
    ]
   },
-  "source_of_method": "Реконструкция по житию; приём «джхол» — Пак-пранали, с. 59–63; перец и имбирь вместо чили — Мукундарам, изд. 1868, с. 101 (*марич* и сок имбиря)",
+  "source_of_method": "Житие (название); приём — общее правило «далны», Пак-пранали, с. 64–65; перечная паста в конце — там же, с. 64 («саджина-пхул с налте-пата»); перец и имбирь вместо чили — Мукундарам, изд. 1868, с. 101 (*марич* и сок имбиря)",
   "evidence": "later-reconstruction",
+  "method_ours": {
+   "ru": "Приём — по общему правилу «далны» в «Пак-пранали» (с. 64–65): овощи обжарить, тушить с джира-маричем, куркумой, солью и каплей сладкого в немного горячей воды, загустить кориандром, закалить на гхи; перечную пасту класть в конце, когда блюдо густеет, — как в «саджина-пхул с налте», с. 64. Блюда «маричер джхал» в книгах нет: доля перца — наша. В книгах джира-марича кладут около полутола на сер овощей, здесь нарочно вдвое больше — блюдо должно быть острым. Начните с 1 ч. л.",
+   "en": "The technique follows Pak-pranali’s general rule for dalna (pp. 64–65): fry the vegetables, stew with jira-marich, turmeric, salt and a touch of sweet in a little hot water, thicken with coriander, temper in ghee; the pepper paste goes in at the end, as the dish thickens, as in ‘sajina-phul with nalte’, p. 64. There is no dish called ‘maricher jhal’ in the books: the amount of pepper is ours. The books use about half a tola of jira-marich per ser of vegetables; here deliberately twice as much — the dish should be hot. Start with 1 tsp."
+  },
   "offering": {
    "ru": "Острое — в отдельной чашечке, не рядом со сладким. Лист туласи.",
    "en": "The hot dish in its own cup, not next to the sweets. A tulasi leaf."
@@ -1584,36 +1610,31 @@
   },
   "ingredients": [
    {
-    "ru": "свежие листья джута (налите-пат) или иной горькой зелени",
-    "en": "fresh jute leaves (nalite-pat) or other bitter greens",
-    "qty": "500 г (≈ 50 г сухих)"
+    "ru": "сушёные листья джута (налте) — или свежие листья джута, высушенные дома",
+    "en": "dried jute leaves (nalte) — or fresh jute leaves dried at home",
+    "qty": "50 г (≈ 500 г свежих)"
    },
    {
-    "ru": "соль",
-    "en": "salt",
-    "qty": "щепоть"
-   },
-   {
-    "ru": "при подаче — горчичное масло и горячий рис",
-    "en": "to serve — mustard oil and hot rice",
-    "qty": "1 ч. л."
+    "ru": "при подаче — коровье гхи и горячий рис",
+    "en": "to serve — cow’s ghee and hot rice",
+    "qty": "3–4 капли на комок"
    }
   ],
   "method": {
    "ru": [
-    "Листья оборви с черешков, разложи на чистой циновке тонким слоем и суши в тени, потом на солнце, пока не станут ломкими.",
+    "Свежие листья оборви с черешков, разложи на чистой циновке тонким слоем и суши в тени, потом на солнце, пока не станут ломкими (на базаре налте продают уже сушёным).",
     "Сложи в горшок и выдержи — старая шукта ценится больше.",
-    "Перед отправкой истолки в ступке в порошок и зашей в тканевые мешочки.",
-    "К столу: щепоть порошка с каплей горчичного масла и солью размешай с горячим рисом — или брось в кипящую воду на минуту, как жидкую шукту."
+    "Перед отправкой прокали листья на горячей сухой сковороде, помешивая, с минуту, не давая потемнеть; растирай руками или в ступке в порошок и зашей в тканевые мешочки.",
+    "К столу: первый комок горячего риса смажь тремя-четырьмя каплями коровьего гхи, посыпь двумя щепотями порошка и съешь прежде всего остального. Иначе: листья замочи на ночь, отожми, порежь и смешай с горчичной пастой и солью."
    ],
    "en": [
-    "Strip the leaves from the stalks, spread them thinly on a clean mat and dry in the shade, then in the sun, until brittle.",
+    "Strip fresh leaves from the stalks, spread them thinly on a clean mat and dry in the shade, then in the sun, until brittle (in the bazaar nalte is sold already dried).",
     "Store in a pot and let it age — old shukta is prized more.",
-    "Before sending, pound it to powder in a mortar and sew it into cloth bags.",
-    "At table: mix a pinch with a drop of mustard oil and salt into hot rice — or drop it into boiling water for a minute as a thin shukta."
+    "Before sending, toss the leaves on a hot dry pan for a minute, without letting them darken; crumble them by hand or in a mortar to a powder and sew it into cloth bags.",
+    "At table: smear the first mouthful of hot rice with three or four drops of cow’s ghee, sprinkle it with two pinches of the powder and eat it before everything else. Or else: soak the leaves overnight, squeeze, chop and mix with mustard paste and salt."
    ]
   },
-  "source_of_method": "Житие (что и зачем); сушка — реконструкция; сушёные листья джута в горьких блюдах — Пак-пранали, с. 59–63",
+  "source_of_method": "Житие (что и зачем); «налте бхаджа» — Амиш 1902, с. 270 (сушёный джутовый лист прокалить на сухой сковороде, растереть руками; две щепоти на первый комок риса с гхи — от застарелого несварения); вариант — «налте чхечки», с. 281; налте в горьких блюдах — Пак-пранали, с. 59–60",
   "evidence": "hagiography",
   "offering": {
    "ru": "Как и все запасы Дамаянти, порошок готовят с мыслью о Господе, хранят в чистом сухом месте и подносят с рисом в начале трапезы. Мешочки помечают, чтобы Говинда знал, что в каком.",
@@ -1956,46 +1977,55 @@
   },
   "ingredients": [
    {
-    "ru": "цельное молоко (лучше от коров, пасущихся на траве)",
-    "en": "whole milk (best from grass-fed cows)",
+    "ru": "цельное молоко без воды (лучше от коров, пасущихся на траве)",
+    "en": "whole milk, unwatered (best from grass-fed cows)",
     "qty": "2 л"
    },
    {
-    "ru": "ароматный мелкий рис",
-    "en": "small fragrant rice",
-    "qty": "50 г"
+    "ru": "мелкий ароматный рис атап, цельные зёрна",
+    "en": "small fragrant atap rice, whole grains",
+    "qty": "100–120 г"
    },
    {
     "ru": "кханда или мисри",
     "en": "khanda or misri",
-    "qty": "120 г"
+    "qty": "250 г"
    },
    {
     "ru": "гхи",
     "en": "ghee",
-    "qty": "1 ч. л."
+    "qty": "2 ст. л."
    },
    {
-    "ru": "камфора (крупинка), мелкий кардамон",
-    "en": "camphor (a grain), small cardamom",
-    "qty": "щепоть / 3 коробочки"
+    "ru": "мелкий кардамон; лавровый лист",
+    "en": "small cardamom; bay leaf",
+    "qty": "4 коробочки / 1"
+   },
+   {
+    "ru": "камфора съедобная",
+    "en": "edible camphor",
+    "qty": "крупинка"
    }
   ],
   "method": {
    "ru": [
-    "Молоко вари в широком горшке на тихом огне, непрерывно помешивая и соскребая пенки со стенок обратно, пока не уварится на треть.",
-    "Всыпь промытый и смазанный гхи рис и вари, пока зёрна не разойдутся и кхир не станет густым и кремовым.",
-    "Добавь кханду, дай раствориться; уваривай ещё немного.",
-    "Сними, вмешай кардамон и камфору; разлей по двенадцати маленьким глиняным горшочкам."
+    "Рис перебери, отбрось битые зёрна — из колотого риса паеса не выйдет; слегка обжарь цельные зёрна в части гхи.",
+    "Молоко влей в широкий чистый горшок и поставь на сильный огонь; при первом вскипании всыпь рис (можно и наоборот — залить молоком обжаренный рис).",
+    "Мешай не переставая; когда молоко уварится, убавь огонь и мешай ещё чаще, соскребая дно, — теперь кхир легче всего пригорает.",
+    "Когда рис совсем разварится, всыпь кханду, распущенную в ковше того же молока и процеженную через ткань; мешай тихо.",
+    "Как только кхир загустеет и станет обволакивать половник, сними с огня — комками он невкусен.",
+    "В оставшемся гхи обжарь лавровый лист и раскрошенный кардамон и влей в кхир; вмешай крупинку камфоры и разлей по двенадцати маленьким глиняным горшочкам."
    ],
    "en": [
-    "Cook the milk in a wide pot over a gentle fire, stirring without pause and scraping the skin from the sides back in, until reduced by a third.",
-    "Add the washed, ghee-coated rice and cook until the grains break down and the kshira is thick and creamy.",
-    "Add the khanda, let it melt, reduce a little more.",
-    "Take off, stir in cardamom and camphor; pour into twelve small clay pots."
+    "Pick over the rice and discard broken grains — broken rice will not make payes; fry the whole grains lightly in part of the ghee.",
+    "Pour the milk into a wide clean pot over a strong fire; at the first boil add the rice (or pour the milk over the fried rice — either way).",
+    "Stir without pause; once the milk has reduced, lower the fire and stir still more often, scraping the bottom — this is when kshira catches most easily.",
+    "When the rice is quite soft, add the khanda dissolved in a ladle of the same milk and strained through a cloth; stir gently.",
+    "As soon as the kshira thickens and coats the ladle, take it off the fire — lumpy, it is not good.",
+    "Fry the bay leaf and the crushed cardamom in the remaining ghee and pour into the kshira; stir in a grain of camphor and pour into twelve small clay pots."
    ]
   },
-  "source_of_method": "Реконструкция: кшира «три части выпарить, одна остаётся» — Миштанна-пак 1898, гл. 1; рис в молоке — Пак-пранали, с. 455–456. Подлинный рецепт храма Ремуны не опубликован.",
+  "source_of_method": "Миштанна-пак 1898, с. 231–235 (правила паеса и «нолен-гурер паес»: молоко без воды; тонкий цельный атап, обжаренный в гхи; на сер молока чхатак риса, сладкого до трёх чхатак; закалка гхи с кардамоном и лавровым листом; в конце кардамон и немного камфоры). Подлинный рецепт храма Ремуны не опубликован.",
   "evidence": "later-reconstruction",
   "offering": {
    "ru": "Главный урок этого блюда — в житии: Мадхавендра Пури устыдился даже желания узнать вкус кхира прежде, чем его поднесут (ЧЧ Мадхья 4.119–121). Варя кхир для Господа, не пробуй и не думай о вкусе для себя; горшочки ставь в ряд, накрыв листьями, на каждый — лист туласи.",
@@ -2415,22 +2445,22 @@
    {
     "ru": "гхи",
     "en": "ghee",
-    "qty": "60 г"
+    "qty": "100 г"
    },
    {
     "ru": "чини/кханда",
     "en": "chini/khanda",
-    "qty": "150 г"
+    "qty": "180 г"
    },
    {
-    "ru": "вода для сиропа",
-    "en": "water for the syrup",
-    "qty": "80 мл"
+    "ru": "вода для сиропа (треть от веса сахара)",
+    "en": "water for the syrup (a third of the sugar’s weight)",
+    "qty": "60 мл"
    },
    {
     "ru": "чёрный перец молотый",
     "en": "ground black pepper",
-    "qty": "1/2 ч. л."
+    "qty": "1/2–1 ч. л."
    },
    {
     "ru": "гвоздика молотая",
@@ -2446,28 +2476,37 @@
     "ru": "камфора съедобная",
     "en": "edible camphor",
     "qty": "крупинка"
+   },
+   {
+    "ru": "горячее молоко — про запас, если масса суха",
+    "en": "hot milk — in reserve, if the mixture is dry",
+    "qty": "1–2 ст. л."
    }
   ],
   "method": {
    "ru": [
-    "Рис обжарь на сухой сковороде, помешивая, до золотистого цвета и запаха.",
-    "Остуди и смели на жернове в муку.",
-    "Муку разотри с растопленным гхи.",
-    "Свари сироп до «нити»; всыпь рисовую муку и, мешая, держи на огне минуту-две, пока масса не отстанет от стенок.",
-    "Сними, вмешай перец, гвоздику, кардамон и растёртую камфору; пока тёплая — скатай шарики с грецкий орех.",
-    "Остуди на банановом листе и сложи в новый тканевый мешочек."
+    "Рис перебери, обжарь на сухой сковороде, помешивая, до золотистого цвета и запаха.",
+    "Остуди, смели на жернове в мелкую муку и просей.",
+    "Растопи гхи, всыпь муку и на слабом огне, не переставая мешать, обжаривай 8–10 минут, пока не запахнет орехом и не потемнеет на тон. Рисовая мука легко пригорает — книга жарит бобовую «докрасна», рисовую держи золотистой.",
+    "Свари сироп из сахара и воды, сними пену, уварь до липкой нити; сними с огня и бей лопаткой, пока чуть не загустеет.",
+    "Всыпь муку с гхи, перец, гвоздику и кардамон, верни на слабый огонь на минуту-две, мешая, пока масса не отстанет от стенок; сними и вмешай растёртую с сахаром камфору.",
+    "Пока тёплая, скатай смазанными гхи ладонями шарики с грецкий орех. Если рассыпается — сбрызни ложкой горячего молока. Остуди на банановом листе и сложи в новый тканевый мешочек."
    ],
    "en": [
-    "Dry-roast the rice, stirring, until golden and fragrant.",
-    "Cool and grind on the quern to flour.",
-    "Rub the flour with melted ghee.",
-    "Boil the syrup to the ‘thread’; add the rice flour and keep stirring on the fire a minute or two until it leaves the sides.",
-    "Take off, stir in pepper, clove, cardamom and crushed camphor; while warm, roll walnut-sized balls.",
-    "Cool on a banana leaf and pack into a new cloth bag."
+    "Pick over the rice and dry-roast it, stirring, until golden and fragrant.",
+    "Cool, grind on the quern to a fine flour and sift.",
+    "Melt the ghee, add the flour and roast over a low fire, stirring without pause, for 8–10 minutes, until it smells nutty and darkens by a shade. Rice flour scorches easily — the book roasts pulse flour ‘till red’; keep the rice flour golden.",
+    "Boil the sugar and water to a syrup, skim it and reduce to a sticky thread; take off the fire and beat with the spatula until it thickens a little.",
+    "Add the ghee-roasted flour, the pepper, clove and cardamom, return to a low fire for a minute or two, stirring, until the mass leaves the sides; take off and stir in the camphor crushed with a little sugar.",
+    "While warm, roll walnut-sized balls with ghee-greased palms. If it crumbles, sprinkle it with a spoon of hot milk. Cool on a banana leaf and pack into a new cloth bag."
    ]
   },
-  "source_of_method": "Житие (состав и порядок); меры — реконструкция; ср. «ананда-ладу», Миштанна-пак 1898, с. 70–71",
+  "source_of_method": "Житие (состав и порядок); приёмы и доли — Миштанна-пак 1898, с. 120–121 («бесани», «теути») и с. 132 («мунговые ладу»); сироп — с. 53–54",
   "evidence": "hagiography",
+  "method_ours": {
+   "ru": "Состав и порядок — по житию; приёмы и доли — по ладу из бобовой муки в «Миштанна-пак»: мука, обжаренная в гхи, сахара столько же, сколько муки, перца — около тола на сер, камфоры — рати (с. 120–121); сироп снимают с огня и бьют до загустения (с. 132). Ладу из рисовой муки в книгах нет, поэтому гхи (половина веса муки) — наша мера: рисовая мука берёт масла меньше бобовой. Если шарики рассыпаются, книга советует добавить молока (с. 121).",
+   "en": "Ingredients and order follow the hagiography; techniques and ratios follow the pulse-flour ladu of Mishtanna-pak: flour roasted in ghee, as much sugar as flour, about a tola of pepper per ser, a rati of camphor (pp. 120–121); the syrup is taken off the fire and beaten until it thickens (p. 132). The books have no rice-flour ladu, so the ghee (half the flour’s weight) is our measure: rice flour takes less fat than pulse flour. If the balls crumble, the book advises adding milk (p. 121)."
+  },
   "offering": {
    "ru": "Сладости Дамаянти были «на год вперёд»: их готовили с любовью, упаковывали в мешочки с надписями и везли в Пури, где Говинда подносил их Господу. Шарики скатывай вымытыми и смазанными гхи ладонями, не облизывая пальцев.",
    "en": "Damayanti’s sweets were made ‘a year ahead’: cooked with love, packed in labelled bags and carried to Puri, where Govinda offered them to the Lord. Roll the balls with washed, ghee-greased palms, never licking your fingers."
@@ -2514,16 +2553,21 @@
    {
     "ru": "чини/кханда",
     "en": "chini/khanda",
-    "qty": "150 г"
+    "qty": "200 г"
    },
    {
-    "ru": "вода",
-    "en": "water",
-    "qty": "80 мл"
+    "ru": "вода (треть от веса сахара)",
+    "en": "water (a third of the sugar’s weight)",
+    "qty": "70 мл"
    },
    {
-    "ru": "камфора, мелкий кардамон",
-    "en": "camphor, small cardamom",
+    "ru": "сахар для «бич мары»",
+    "en": "sugar for the ‘bich mara’",
+    "qty": "1 ч. л."
+   },
+   {
+    "ru": "камфора, мелкий кардамон (по вкусу — щепоть чёрного перца)",
+    "en": "camphor, small cardamom (to taste, a pinch of black pepper)",
     "qty": "крупинка / 3 коробочки"
    },
    {
@@ -2535,21 +2579,27 @@
   "method": {
    "ru": [
     "Чиду вздуй: сыпь горстями на раскалённый песок в глиняной сковороде, быстро мешай веничком и отсеивай, как только раскроется (или жарь в горячем гхи, пока не вспухнет).",
-    "Обжарь вздутую чиду в гхи до хруста.",
-    "Свари сироп до густой «нити», всыпь чиду, быстро перемешай, чтобы каждая хлопья покрылась.",
-    "Сними, вмешай камфору и кардамон и, смочив ладони, скатай шарики.",
-    "Для пхуткалаи-наду: муку из воздушного гороха обжарь в гхи и проделай то же."
+    "Обжарь вздутую чиду в гхи до хруста, не давая потемнеть: жареная чида, по книге, связывается лучше сырой и вкуснее.",
+    "Свари сироп, сними пену и, пока он кипит, всыпь чиду; мешай не переставая, пока сироп не начнёт липнуть между пальцами («чит»).",
+    "Сними горшок с огня, поставь на кольцо-бинду, всыпь ложку сахара и потри им о стенку («бич мара»), перемешивая.",
+    "Когда масса остынет настолько, что её можно взять в руку, вмешай камфору и кардамон, бери по горсти и плотно сжимай смоченными ладонями в шарики, как мою.",
+    "Для пхуткалаи-наду: муку из воздушного гороха обжарь в гхи, сироп сними с огня и побей до загустения, всыпь муку и скатай шарики."
    ],
    "en": [
     "Puff the chida: toss handfuls onto hot sand in a clay pan, stir fast with a whisk of twigs and sift out as soon as it opens (or fry in hot ghee until it swells).",
-    "Fry the puffed chida crisp in ghee.",
-    "Boil the syrup to a thick ‘thread’, tip in the chida and toss quickly so every flake is coated.",
-    "Off the fire add camphor and cardamom, wet your palms and roll balls.",
-    "For phutkalai nadu: fry the puffed-pea flour in ghee and do the same."
+    "Fry the puffed chida crisp in ghee without letting it darken: fried chida, says the book, binds better than raw and tastes better.",
+    "Boil the syrup, skim it and, while it boils, tip in the chida; stir without pause until the syrup turns sticky between the fingers (‘chit’).",
+    "Take the pot off the fire, set it on a ring, add a spoon of sugar and rub it against the side (‘bich mara’), stirring.",
+    "When the mass has cooled enough to hold, add camphor and cardamom, take it a handful at a time and press it firmly with wet palms into balls, as for moa.",
+    "For phutkalai nadu: fry the puffed-pea flour in ghee, take the syrup off the fire and beat it until it thickens, add the flour and roll balls."
    ]
   },
-  "source_of_method": "Житие (порядок); вздувание на песке и «чирар чакти» — Миштанна-пак 1898, гл. 2",
+  "source_of_method": "Житие (порядок); «чирар чакти» — Миштанна-пак 1898, с. 61–62 (жареная чида в уваренном гуре, «бич мара», по вкусу кардамон или перец с камфорой); жарка на песке — Пак-пранали, с. 121; пхуткалаи — как мунговые ладу, Миштанна-пак, с. 132",
   "evidence": "hagiography",
+  "method_ours": {
+   "ru": "Способ — по «чирар чакти» «Миштанна-пак» (с. 61–62): жареную чиду варят в сиропе до «чит», с огня делают «бич мару» и, остудив, сжимают в шарики, как мою; кардамон или перец с камфорой книга тоже допускает. Книга варит на гуре и даёт только его меру (сер), чиду не отмеряет: 150 г чиды на 200 г сахара — наша доля. Не пережарьте чиду — горелые хлопья горчат.",
+   "en": "The method follows ‘chirar chakti’ in Mishtanna-pak (pp. 61–62): fried chida is cooked in syrup to ‘chit’, ‘bich mara’ is done off the fire, and when cooler it is pressed into balls like moa; the book also allows cardamom, or pepper with camphor. The book uses gur and gives only its measure (a ser), not the chida’s: 150 g of chida to 200 g of sugar is our ratio. Do not over-fry the chida — scorched flakes turn bitter."
+  },
   "offering": {
    "ru": "Как и все запасы для Пури, наду хранят в сухом новом мешке; при подношении — на тарелке-патре, на верхний шарик лист туласи.",
    "en": "Like all the Puri stores, nadu are kept in a new dry bag; when offered — on a plate, a tulasi leaf on the top ball."
@@ -2663,17 +2713,22 @@
    {
     "ru": "фенхель (маури)",
     "en": "fennel (mauri)",
-    "qty": "60 г"
+    "qty": "40 г"
    },
    {
     "ru": "чини/кханда",
     "en": "chini/khanda",
-    "qty": "150 г"
+    "qty": "200 г"
    },
    {
-    "ru": "вода",
-    "en": "water",
+    "ru": "вода (треть от веса сахара)",
+    "en": "water (a third of the sugar’s weight)",
     "qty": "70 мл"
+   },
+   {
+    "ru": "молоко — снять пену с сиропа",
+    "en": "milk — to lift the scum off the syrup",
+    "qty": "1 ч. л."
    },
    {
     "ru": "гхи для ладоней",
@@ -2683,20 +2738,26 @@
   ],
   "method": {
    "ru": [
-    "Кориандр и фенхель слегка подсуши на сковороде, провей от шелухи и истолки не слишком мелко.",
-    "Свари сироп до густой «нити».",
-    "Всыпь порошок, перемешай и прогрей минуту.",
-    "Снятую массу, пока тёплая, скатай смазанными гхи ладонями в маленькие шарики."
+    "Кориандр и фенхель порознь подсуши на тихом огне до запаха (фенхель готов раньше), остуди, кориандр потри в ладонях и провей от шелухи. Истолки всё в ступке в порошок вроде крупной манки: цельные семена в сиропе не схватятся, а только покроются сахаром.",
+    "Сахар залей водой (воды — треть веса сахара) и вскипяти; поднявшуюся пену сбрызни водой с каплей молока и сними. Затем на слабом огне уваривай до «чит»: капля, зажатая между пальцами, липнет и тянет крепкую нить.",
+    "Сними горшок с огня и потри о его стенку лопаткой щепоть сахара («бич мара»): сироп помутнеет и начнёт белеть.",
+    "Сразу всыпь порошок и быстро мешай. Как только масса начнёт схватываться и отставать от стенок, бери её по чайной ложке и, пока тёплая, скатывай смазанными гхи ладонями шарики с лесной орех.",
+    "Если масса затвердела раньше, чем ты всё скатал, — подогрей с ложкой воды; если липнет и не застывает — ещё минуту на огне и снова «бич мара». Шарики подсуши на листе и храни в сухом мешочке."
    ],
    "en": [
-    "Lightly dry the coriander and fennel in a pan, winnow off the husk and pound not too fine.",
-    "Boil the syrup to a thick ‘thread’.",
-    "Tip in the powder, stir and heat a minute.",
-    "Take off and, while warm, roll small balls with ghee-greased palms."
+    "Dry the coriander and fennel separately over a low fire until fragrant (the fennel is ready sooner), cool, rub the coriander between the palms and winnow off the husk. Pound everything in a mortar to a powder like coarse semolina: whole seeds will not bind in syrup, they only get coated with sugar.",
+    "Pour the water over the sugar (a third of the sugar’s weight) and bring to the boil; sprinkle the rising scum with water and a drop of milk and lift it off. Then boil gently to ‘chit’: a drop pressed between the fingers is sticky and pulls a firm thread.",
+    "Take the pot off the fire and rub a pinch of sugar against its side with the spatula (‘bich mara’): the syrup clouds and begins to whiten.",
+    "Tip in the powder at once and stir fast. As soon as the mass starts to set and leave the sides, take it a teaspoon at a time and, while warm, roll hazelnut-sized balls with ghee-greased palms.",
+    "If the mass hardens before you have rolled it all, warm it with a spoon of water; if it stays sticky and will not set, give it another minute on the fire and ‘bich mara’ again. Dry the balls on a leaf and keep them in a dry bag."
    ]
   },
-  "source_of_method": "Житие (состав и способ)",
+  "source_of_method": "Житие (состав и способ); сироп — Миштанна-пак 1898, с. 53–54; «бич мара» — с. 55–58 (батаса, «чинир мурки»); ср. «элачдана», с. 67, и мунговые ладу, с. 132",
   "evidence": "hagiography",
+  "method_ours": {
+   "ru": "Сироп и приём «бич мара», от которого сахарная масса схватывается, — по «Миштанна-пак» (с. 53–58). Готового рецепта наду из кориандра и фенхеля в книгах нет: доли семян и сахара (1 : 2) и размер шариков — наши. Главное — толочь семена: по той же книге цельные зёрна в крепком сиропе лишь обволакиваются («элачдана», с. 67), а не связываются.",
+   "en": "The syrup and the ‘bich mara’ technique that makes the sugar mass set follow Mishtanna-pak (pp. 53–58). The books have no ready recipe for coriander-and-fennel nadu: the ratio of seed to sugar (1 : 2) and the size of the balls are ours. The key is to pound the seeds: by the same book whole grains in a strong syrup are only coated (‘elachdana’, p. 67), they do not bind."
+  },
   "offering": {
    "ru": "Подносят после трапезы, вместе с паном и мукхавасой — освежить рот (ЧЧ Антья 12.140). Лист туласи.",
    "en": "Offered after the meal with pan and mukhavasa — to refresh the mouth (CC Antya 12.140). A tulasi leaf."
@@ -2728,22 +2789,22 @@
    {
     "ru": "сушёный имбирь (шунтхи), молотый",
     "en": "dry ginger (shunthi), ground",
-    "qty": "30 г"
+    "qty": "15–20 г"
    },
    {
     "ru": "кханда",
     "en": "khanda",
-    "qty": "120 г"
+    "qty": "150 г"
+   },
+   {
+    "ru": "вода (треть от веса сахара)",
+    "en": "water (a third of the sugar’s weight)",
+    "qty": "50 мл"
    },
    {
     "ru": "гхи",
     "en": "ghee",
-    "qty": "1 ст. л."
-   },
-   {
-    "ru": "вода",
-    "en": "water",
-    "qty": "50 мл"
+    "qty": "1 ч. л."
    },
    {
     "ru": "для коли-чурны: сушёные ягоды кул без косточек, соль, чёрный перец",
@@ -2753,20 +2814,26 @@
   ],
   "method": {
    "ru": [
-    "Шунтхи слегка прогрей в гхи — запах станет мягче.",
-    "Свари густой сироп из кханды, всыпь имбирь, перемешай.",
-    "Скатай горошины с ноготь; подсуши на солнце.",
-    "Коли-чурна: сушёный кул истолки с шунтхи, солью и перцем; коли-кханда — то же с кхандой."
+    "Шунтхи прогрей полминуты в ложке гхи на слабом огне, пока не запахнет, — не дай потемнеть.",
+    "Из кханды и воды свари сироп, сними пену и уваривай на слабом огне до «чит»: капля между пальцами липнет и тянет крепкую нить.",
+    "Сними с огня, потри о стенку горшка щепоть сахара («бич мара»), пока сироп не помутнеет и не вспенится, и сразу вмешай имбирь.",
+    "Быстро, пока масса не застыла, роняй её с ложки маленькими каплями на смазанный гхи банановый лист — как батасу; или, когда можно взять в руки, скатай горошины с ноготь. Подсуши на воздухе и разложи по мешочкам.",
+    "Коли-чурна: сушёный кул истолки со щепотью шунтхи, солью и перцем; коли-кханда — то же с кхандой вместо соли."
    ],
    "en": [
-    "Warm the shunthi briefly in ghee — its smell softens.",
-    "Boil a thick khanda syrup, add the ginger and stir.",
-    "Roll pellets the size of a fingernail; dry in the sun.",
-    "Koli-churna: pound dried kul with shunthi, salt and pepper; koli-khanda — the same with khanda."
+    "Warm the shunthi for half a minute in a spoon of ghee over a low fire until fragrant — do not let it darken.",
+    "Boil the khanda and water to a syrup, skim it, and cook gently to ‘chit’: a drop between the fingers is sticky and pulls a firm thread.",
+    "Take it off the fire, rub a pinch of sugar against the side of the pot (‘bich mara’) until the syrup clouds and froths, and stir in the ginger at once.",
+    "Quickly, before it sets, drop the mass from a spoon in small drops onto a ghee-smeared banana leaf — like batasa; or, once it can be handled, roll fingernail-sized pellets. Dry them in the air and pack them into bags.",
+    "Koli-churna: pound the dried kul with a pinch of shunthi, salt and pepper; koli-khanda — the same with khanda instead of salt."
    ]
   },
-  "source_of_method": "Житие (состав и назначение); коли — по «Амрита-праваха-бхашье» к Антья 10.24 (сушёные ягоды кул); меры — реконструкция",
+  "source_of_method": "Житие (состав и назначение); коли — по «Амрита-праваха-бхашье» к Антья 10.24 (сушёные ягоды кул); сироп, «бич мара» и капли батасы — Миштанна-пак 1898, с. 53–58; шунтхи в сладостях — с. 62–63, 121; кориандр с шунтхи для пищеварения — с. 285–286 («хаджми джал»)",
   "evidence": "hagiography",
+  "method_ours": {
+   "ru": "Как варить сироп и как заставить его схватиться («бич мара», капли батасы) — по «Миштанна-пак» (с. 53–58). Готового рецепта имбирных горошин там нет: доля шунтхи (около десятой части сахара) — наша. В сладостях книга кладёт шунтхи скупо, около тола на сер (с. 121), а здесь он — лекарство, поэтому его больше. Он очень жгуч: начните с меньшей нормы.",
+   "en": "How to boil the syrup and make it set (‘bich mara’, batasa drops) follows Mishtanna-pak (pp. 53–58). There is no ready recipe for ginger pellets there: the share of shunthi (about a tenth of the sugar) is ours. In sweets the book uses shunthi sparingly, about a tola per ser (p. 121), but here it is a medicine, so there is more of it. It is very hot: start with the smaller amount."
+  },
   "offering": {
    "ru": "Горошины подносят после тяжёлой трапезы. Дамаянти думала о здоровье Господа, как мать о сыне, — с этим чувством их и готовят.",
    "en": "The pellets are offered after a heavy meal. Damayanti thought of the Lord’s health as a mother of her son — that is the mood in which they are made."
@@ -2951,14 +3018,19 @@
   },
   "ingredients": [
    {
-    "ru": "густая простокваша из цельного молока",
-    "en": "thick whole-milk curd",
+    "ru": "густая простокваша из цельного молока, уваренного вдвое",
+    "en": "thick curd of whole milk boiled down by half",
     "qty": "800 г"
    },
    {
     "ru": "мисри или кханда, толчёная",
     "en": "misri or khanda, pounded",
-    "qty": "120 г"
+    "qty": "100–120 г"
+   },
+   {
+    "ru": "молоко — довести густоту",
+    "en": "milk — to adjust the thickness",
+    "qty": "2–4 ст. л."
    },
    {
     "ru": "мелкий кардамон молотый",
@@ -2983,20 +3055,24 @@
   ],
   "method": {
    "ru": [
-    "Простоквашу откинь на чистую ткань и подвесь на 2–3 часа, чтобы стекла сыворотка.",
-    "Протри густую массу через ткань — она станет шелковистой.",
-    "Взбей мутовкой с мисри до пышности.",
-    "Вмешай кардамон, перец и растёртую с сахаром камфору; держи в прохладе в глиняном горшке."
+    "Простоквашу заквась из молока, уваренного вдвое: такая плотно застывает и вкуснее; слишком кислая не годится.",
+    "Туго подвяжи её в чистой ткани, как чхану, и подвесь; когда узел ослабнет, перевяжи туже и подвесь снова — пока не перестанет капать (4–6 часов, в жару — в прохладе). Масса станет похожа на масло.",
+    "Протри её через тонкую ткань вместе с мисри и кардамоном, подливая по ложке молока, — не слишком жидко и не приторно.",
+    "Взбей мутовкой до пышности, вмешай перец и растёртую с сахаром камфору; держи в прохладе в глиняном горшке."
    ],
    "en": [
-    "Hang the curd in a clean cloth for 2–3 hours to drain the whey.",
-    "Press the thick mass through the cloth — it turns silky.",
-    "Whip with the misri with the churning stick until light.",
-    "Fold in cardamom, pepper and the camphor crushed with sugar; keep cool in a clay pot."
+    "Set the curd from milk boiled down by half: it sets firm and tastes better; very sour curd will not do.",
+    "Tie it tightly in a clean cloth, like chhana, and hang it; when the bundle slackens, tie it tighter and hang it again — until it stops dripping (4–6 hours, in hot weather somewhere cool). It will look like butter.",
+    "Press it through a fine cloth with the misri and cardamom, adding milk a spoonful at a time — not too thin and not cloying.",
+    "Whip with the churning stick until light, fold in the pepper and the camphor crushed with sugar; keep cool in a clay pot."
    ]
   },
-  "source_of_method": "Реконструкция по традиционному составу «Бхава-пракаши» (простокваша, сахар, перец, кардамон, камфора); отдельного рецепта в PD-книгах XIX в. не найдено",
+  "source_of_method": "Миштанна-пак 1898, с. 23–24 («враджа-макхан»: отцеженная простокваша), с. 24–25 (простокваша из молока, уваренного вдвое), с. 27 («амрита-дадхи»: протереть с сахаром и кардамоном); перец и камфора — по составу «Бхава-пракаши»",
   "evidence": "later-reconstruction",
+  "method_ours": {
+   "ru": "Как отцедить и протереть простоквашу — по «Миштанна-пак»: «враджа-макхан» (с. 23–24; его подносят Божествам во Вриндаване) и «амрита-дадхи» (с. 27). Отдельного рецепта шикхарини в старых бенгальских книгах нет: перец и камфора — по «Бхава-пракаше», доля сахара — наша.",
+   "en": "How to drain and sieve the curd follows Mishtanna-pak: ‘vraja-makhan’ (pp. 23–24; it is offered to the Deities in Vrindavan) and ‘amrita-dadhi’ (p. 27). The old Bengali books have no separate recipe for shikharini: pepper and camphor follow the Bhava-prakasha, the amount of sugar is ours."
+  },
   "offering": {
    "ru": "Подносят в глиняной чашке, накрытой листом, в конце трапезы. Лист туласи.",
    "en": "Offered in a clay cup covered with a leaf at the end of the meal. A tulasi leaf."
@@ -3036,19 +3112,29 @@
   },
   "ingredients": [
    {
-    "ru": "спелый плод беля (или 2 спелых манго)",
-    "en": "a ripe bel fruit (or 2 ripe mangoes)",
+    "ru": "спелый плод беля — мягкая, «мучнистая» мякоть, без клея и семян (или 2 спелых манго)",
+    "en": "a ripe bel fruit — soft, ‘floury’ pulp without gum or seeds (or 2 ripe mangoes)",
     "qty": "1 шт. (≈ 300 г мякоти)"
    },
    {
     "ru": "холодная вода из глиняного кувшина",
     "en": "cold water from a clay jar",
-    "qty": "1 л"
+    "qty": "1–1,2 л"
    },
    {
     "ru": "гур или мисри",
     "en": "gur or misri",
     "qty": "80–100 г"
+   },
+   {
+    "ru": "мякоть тамаринда (или 2 ст. л. простокваши)",
+    "en": "tamarind pulp (or 2 tbsp curd)",
+    "qty": "1 ч. л."
+   },
+   {
+    "ru": "соль",
+    "en": "salt",
+    "qty": "щепоть"
    },
    {
     "ru": "чёрный перец молотый",
@@ -3068,27 +3154,27 @@
   ],
   "method": {
    "ru": [
-    "Бель расколи о камень, выбери мякоть ложкой и размочи в части холодной воды полчаса.",
-    "Разомни руками, протри через чистую ткань, отделяя семена и волокна.",
-    "Разведи остальной водой, растворив гур или мисри.",
+    "Возьми совсем спелый бель с мягкой, как мука, мякотью — из полуспелого паны не выйдет. Расколи о камень и выбери мякоть ложкой.",
+    "Разомни мякоть руками с водой, гуром или мисри и тамариндом (или простоквашей) и процеди через тонкую ткань, чтобы волокна не попадали в рот. Второй способ: утром залей очищенную мякоть водой с тамариндом и солью в глиняном или каменном горшке, накрой, а после полудня разомни и процеди — за долгое замачивание она расходится сама.",
+    "Пану делай жидкой: густая хуже.",
     "Вмешай перец, кардамон и камфору; поставь охлаждаться в глиняном кувшине."
    ],
    "en": [
-    "Crack the bel on a stone, scoop out the pulp and soak it in part of the cold water for half an hour.",
-    "Mash by hand and press through a clean cloth, leaving the seeds and fibres.",
-    "Thin with the rest of the water, dissolving the gur or misri.",
+    "Take a fully ripe bel whose pulp is soft as flour — half-ripe fruit will not make pana. Crack it on a stone and scoop out the pulp.",
+    "Mash the pulp by hand with the water, gur or misri and tamarind (or curd) and strain through a thin cloth, so no fibres get into the mouth. Another way: in the morning cover the peeled pulp with water, tamarind and salt in a clay or stone pot, put on the lid, and in the afternoon mash and strain — the long soak dissolves it by itself.",
+    "Make the pana thin: thick is worse.",
     "Stir in pepper, cardamom and camphor; set to cool in a clay jar."
    ]
   },
-  "source_of_method": "Реконструкция (состав паны по традиции Пури); мисри-шарбат — Миштанна-пак 1898, с. 273",
+  "source_of_method": "Миштанна-пак 1898, с. 275 («белер шарбат», два способа) и с. 281 («чинир шарбат, или чинир пана»); мисри-шарбат — с. 273; перец, кардамон и камфора — по пуринскому обычаю",
   "evidence": "later-reconstruction",
   "offering": {
    "ru": "Пану подносят в медном или глиняном сосуде, бросив в неё листья туласи; так же поступают с благоуханной водой, которую ставили рядом с трапезой (ЧЧ Мадхья 3.56, 15.220).",
    "en": "Pana is offered in a copper or clay vessel with tulasi leaves dropped in; so too the scented water set beside the meal (CC Madhya 3.56, 15.220)."
   },
   "notes": {
-   "ru": "⚠ В книгах XIX в. место паны заняли «шарбаты» с розовой водой и льдом — для эпохи не годятся. «Благоуханную воду» ароматизируют камфорой, кардамоном, цветами.",
-   "en": "⚠ In 19th-c. books pana gave way to ‘sherbets’ with rose water and ice — not for the period. ‘Scented water’ is perfumed with camphor, cardamom, flowers."
+   "ru": "⚠ «Миштанна-пак» советует «для изысканности» добавить в белер шарбат розовую воду, кеуру, порошок калинджи и кусок льда — розовую воду и лёд мы опускаем как поздние. «Благоуханную воду» ароматизируют камфорой, кардамоном, цветами. Книга замечает, что бель-пана очищает кишечник.",
+   "en": "⚠ Mishtanna-pak suggests ‘for refinement’ adding rose water, kewra, ground nigella and a lump of ice to bel sherbet — we leave out the rose water and ice as later. ‘Scented water’ is perfumed with camphor, cardamom, flowers. The book notes that bel pana clears the bowels."
   }
  },
  {
