@@ -6,8 +6,8 @@
 
 | Файл | Что это |
 |---|---|
-| `kuhnya-mahaprabhu.ru.html`, `.en.html` | книга одной страницей; открывается офлайн (стили `book.css`, шрифты `fonts/`, картинки `img/` и `../../img/` — относительными путями) |
-| `kuhnya-mahaprabhu.ru.pdf`, `.en.pdf` | печатное издание, A4 (крупный шрифт ингредиентов — удобно держать на кухне) |
+| `kuhnya-mahaprabhu.ru.html`, `mahaprabhus-kitchen.html` (EN) | книга одной страницей; открывается офлайн (стили `book.css`, шрифты `fonts/`, картинки `img/` и `../../img/` — относительными путями) |
+| `kuhnya-mahaprabhu.ru.pdf`, `mahaprabhus-kitchen.pdf` (EN) | печатное издание, A4 (крупный шрифт ингредиентов — удобно держать на кухне) |
 | `build_book.py` | генератор: YAML → HTML → PDF (два прохода: номера страниц в оглавлении и указателе берутся из якорей PDF) |
 | `render.js` | печать HTML в PDF через Playwright/Chromium |
 | `book.css` | стили (кремовая бумага, шафрановый акцент, орнаменты SVG) |

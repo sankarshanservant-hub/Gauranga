@@ -2,7 +2,7 @@
 """«Кухня Махапрабху» — сборка кулинарной книги из recipes.yaml.
 
 Читает material-culture/recipes/recipes.yaml, карточки material-culture/items/*.yaml и манифест фотографий
-book/img/photos.yaml; пишет book/kuhnya-mahaprabhu.ru.html и .en.html, затем печатает PDF через Playwright
+book/img/photos.yaml; пишет book/kuhnya-mahaprabhu.ru.html и book/mahaprabhus-kitchen.html (EN), затем печатает PDF через Playwright
 (node, book/render.js) в два прохода: первый — чтобы узнать страницы рецептов (по именованным якорям PDF),
 второй — с номерами страниц в оглавлении и указателе.
 
@@ -18,6 +18,9 @@ BOOK = os.path.dirname(os.path.abspath(__file__))
 RECIPES = os.path.dirname(BOOK)
 MC = os.path.dirname(RECIPES)
 REPO = os.path.dirname(MC)
+
+# Имена файлов: английское издание — английским названием, не транслитом
+BOOK_NAME = {"ru": "kuhnya-mahaprabhu.ru", "en": "mahaprabhus-kitchen"}
 
 # ───────────────────────── главы ─────────────────────────
 
@@ -846,12 +849,12 @@ def main():
             sys.exit(f"нет файла фото: {f}")
     write_credits(photos)
     for L in langs:
-        out = os.path.join(BOOK, f"kuhnya-mahaprabhu.{L}.html")
+        out = os.path.join(BOOK, BOOK_NAME[L] + ".html")
         open(out, "w", encoding="utf-8").write(build_html(L, recipes, cards, photos, {}))
         print("HTML:", os.path.relpath(out, REPO))
         if a.no_pdf:
             continue
-        pdf = os.path.join(BOOK, f"kuhnya-mahaprabhu.{L}.pdf")
+        pdf = os.path.join(BOOK, BOOK_NAME[L] + ".pdf")
         # проход 1 — узнаём страницы; проход 2 — с номерами страниц
         tmp = tempfile.mkdtemp()
         tmp_pdf = os.path.join(tmp, "pass1.pdf")
