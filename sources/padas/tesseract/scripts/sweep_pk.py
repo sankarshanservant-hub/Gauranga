@@ -2,8 +2,8 @@
 # python3 -I sweep_pk.py [vol ...]  — печатает места, где в строке есть имя поэта-современника (с вариантами OCR),
 # а в окне пады (≈20 строк до подписи) — слова гаура-лилы; номер ПК — по ближайшим надёжным меткам «॥N॥M॥» (≈, интервал),
 # PDF-страница — по разделителям «=== vN pNNNN»; пометка NEW — номер(а) интервала не упомянуты ни в CATALOG.md, ни в padas/ru/*.md.
-import re, sys, glob
-R = '/home/user/Gauranga/'
+import re, sys, glob, os
+R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..', '..')) + '/'  # корень репозитория
 T = R + 'sources/padas/tesseract/'
 BD = str.maketrans('০১২৩৪৫৬৭৮৯', '0123456789')
 START = {1: 0, 2: 612, 3: 1578, 4: 2385}

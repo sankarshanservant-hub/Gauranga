@@ -8,7 +8,7 @@
 - `en/01.md`–`en/03.md` — английский перевод по частям; `skt-en/s01–s04.md` — пословный перевод на английский; `review/en-pass.md` — сверка EN/RU.
 - `build.py` — сборка итоговых файлов (использует `../govinda-kadacha/build.py`).
 
-Источник: `../gaura-ganoddesha-dipika_hindi.pdf` (Gaudiya Vedanta Publications, 2008). Переведён
+Источник: `../sources/gaura-ganoddesha/gaura-ganoddesha-dipika_hindi.pdf` (Gaudiya Vedanta Publications, 2008). Переведён
 только санскритский текст Кави Карнапуры (1576 г.); хинди-перевод издания не использовался.
 Английские переводы этой книги существуют; наш английский (2026-10-11, п. 10 `PLAN.md`) сделан с санскрита
 независимо от них, в согласии с русским. Сборка: `python3 build.py [ru|en]`.
