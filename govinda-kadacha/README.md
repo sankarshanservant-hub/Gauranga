@@ -21,7 +21,8 @@
 
 ## Источники / Sources
 
-- Основной текст: `../govindadas_kadacha.pdf` (224 с.), распознанный текст `../govindadas_kadacha_tesseract.txt`;
+- Основной текст: `../sources/govinda-kadacha/govindadas_kadacha.pdf` (224 с.), распознанный текст
+  `../sources/govinda-kadacha/govindadas_kadacha_tesseract.txt`;
   недостающие строки дополнены по второму экземпляру того же издания (archive.org, `dli.bengal.10689.6391`).
 - Издание 1926 г. (Calcutta University): `../sources/gobinda_daser_karcha_1926_CU.pdf` и его OCR —
   по нему восполнены с. 116–117 и окончание (после с. 224), переведено предисловие.

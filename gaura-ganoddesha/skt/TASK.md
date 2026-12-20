@@ -1,7 +1,7 @@
 # Задание: санскритский текст, пословный перевод и сверка перевода «Гаура-ганоддеша-дипики»
 
 Источник: издание Gaudiya Vedanta Publications (2008), санскрит + хинди-перевод.
-- PDF: `/home/user/Gauranga/gaura-ganoddesha-dipika_hindi.pdf` (текстовый слой в шрифтовой кодировке Kruti Dev).
+- PDF: `sources/gaura-ganoddesha/gaura-ganoddesha-dipika_hindi.pdf` (от корня репозитория) (текстовый слой в шрифтовой кодировке Kruti Dev).
 - Его перекодировка в Юникод (автоматическая, с ошибками конвертера):
   `/home/user/Gauranga/sources/gaura_ganoddesha_gvp2008_unicode.txt` (санскрит и хинди вперемешку). Удобная выборка
   с номерами строк: `/tmp/claude-0/-home-user-Gauranga/7b2c56d5-8710-5f94-af24-6c5c741d0e9d/scratchpad/ggd/sk_view.txt`.
