@@ -4,16 +4,17 @@
 # Порция 15: окно подписи — 5 последних строк (часть пад кончается сносками), больше вариантов OCR в заголовках «N পদ».
 # Печатает пады ГПТ1, у которых подпись (в двух последних строках) совпала с шаблоном, а первой строки нет ни в padas/bn/*.md, ни в CATALOG.md.
 # Нужен bnorm.py из этой же папки (sim).
-import re,sys,glob
-sys.path.insert(0,'/home/user/Gauranga/sources/padas/tesseract/scripts')
+import re,sys,glob,os
+R=os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..', '..')) + '/'  # корень репозитория
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from bnorm import sim
-L=open('/home/user/Gauranga/sources/padas/tesseract/gpt1.txt',encoding='utf-8').read().split('\n')
+L=open(R+'sources/padas/tesseract/gpt1.txt',encoding='utf-8').read().split('\n')
 hdr=re.compile(r'^\s*[\S]{1,6}\s*(প[দব]্?্?|পন্দ|পঙ্দ|পদ্দ|পদ্র|গদর|গ্দ|প্র)\s*[\s।|.,!]')
 tr=[]
-for f in sorted(glob.glob("/home/user/Gauranga/padas/bn/*.md")):
+for f in sorted(glob.glob(R+"padas/bn/*.md")):
     T=open(f,encoding="utf-8").read()
     for m in re.finditer(r"^### (\d+)\.1\nBN:\n(.+)$",T,re.M): tr.append((f.split('/')[-1][:2]+"."+m.group(1),m.group(2)))
-cat=open('/home/user/Gauranga/padas/CATALOG.md',encoding='utf-8').read().split('\n')
+cat=open(R+'padas/CATALOG.md',encoding='utf-8').read().split('\n')
 firsts=[(r.split('|')[1].strip(),r.split('|')[2].strip()) for r in cat if r.startswith('| ') and len(r.split('|'))>3]
 padas=[];cur=None;pg=0
 for i,l in enumerate(L):

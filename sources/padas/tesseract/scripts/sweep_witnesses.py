@@ -1,10 +1,10 @@
 # Порция 19: поиск пад ГПТ1 (диапазон строк gpt1.txt) по свидетелям — БР (1912, 1913, 1960), «Гаура-чарита-чинтамани», «Гита-чандродая», ПК, КГЧ, ПС,
 # «Нароттама-виласа», «Навадвипа-парикрама»; для каждой пады — сколько строк совпало (3-граммы скелета, порог 0.62) и номера строк в свидетеле.
 # python3 -I sweep_witnesses.py 12403 13104   (медленно: ~2–3 мин на раздел)
-import re,sys
-sys.path.insert(0,'/home/user/Gauranga/sources/padas/tesseract/scripts')
+import re,sys,os
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from bnorm import grams
-S='/home/user/Gauranga/sources/'
+S=os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..')) + '/'  # sources/
 W={'BR12':S+'narahari-chakravarti/bhakti-ratnakara/bhakti-ratnakara_bengali_DLI-356273_ed2_1912_ocr.txt',
 'BR60':S+'narahari-chakravarti/bhakti-ratnakara/bhakti-ratnakara_bengali_Gaudiya-Mission_ed2_1960_ocr.txt',
 'BR13':S+'narahari-chakravarti/bhakti-ratnakara/bhakti-ratnakara_bengali_Rasabihari-Sankhyatirtha_Murshidabad_ed2_1913_ocr.txt',

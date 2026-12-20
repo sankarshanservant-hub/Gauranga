@@ -1,7 +1,8 @@
-import re, json, sys
+import re, json, sys, os
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..', '..')) + '/'  # корень репозитория
 rows = []
 sec = None
-for l in open('/home/user/Gauranga/padas/CATALOG.md', encoding='utf-8'):
+for l in open(ROOT + 'padas/CATALOG.md', encoding='utf-8'):
     if l.startswith('## ') or l.startswith('### '):
         sec = l.strip('# \n')
     m = re.match(r'^\| ([А-ЯЁ]{2}-\d{3}) \|', l)

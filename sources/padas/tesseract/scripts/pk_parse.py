@@ -1,6 +1,6 @@
-import re, json, sys
+import re, json, sys, os
 BD = str.maketrans('০১২৩৪৫৬৭৮৯', '0123456789')
-R = '/home/user/Gauranga/sources/'
+R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..')) + '/'  # sources/
 VOLS = [
     (1, R+'padas/Padakalpataru_vol1_BSP_1915_DLI-337379_djvu.txt', 0),
     (2, R+'padas/Padakalpataru_vol2_BSP_1918_DLI-336618_djvu.txt', 600),

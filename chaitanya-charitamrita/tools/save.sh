@@ -1,6 +1,6 @@
 #!/bin/bash
 # commit+push own files only: save.sh "message"
-cd /home/user/Gauranga
+cd "$(dirname "$0")/../.." || exit 1
 F="chaitanya-charitamrita/vcd/new chaitanya-charitamrita/tools chaitanya-charitamrita/PLAN.md chaitanya-charitamrita/GLOSSARY-vcd.md"
 git add $F
 git commit -q -m "$1

@@ -1,6 +1,6 @@
-import re, json, sys
+import re, json, sys, os
 BD = str.maketrans('০১২৩৪৫৬৭৮৯', '0123456789')
-R = '/home/user/Gauranga/sources/'
+R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..')) + '/'  # sources/
 S = '/tmp/claude-0/-home-user-Gauranga/7b2c56d5-8710-5f94-af24-6c5c741d0e9d/scratchpad/out/'
 VOLS = [
     (1, S+'pk_v1.txt', 0),
