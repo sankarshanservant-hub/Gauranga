@@ -58,3 +58,6 @@
 | সম্বন্ধজ্ঞান | знание о своём отношении к Господу (самбандха-гьяна) | knowledge of one's relationship with the Lord (sambandha-jnana) | (2.03) |
 | নামভজন | нама-бхаджан | nama-bhajan | (2.03) |
 | হরিকথা | хари-катха | hari-katha | (2.03) |
+| জয় জয় গৌরঃ | «Слава, слава Гауре!» | "Glory, glory to Gaura!" | мангала (2.04) |
+| বিপ্রলম্ভ / সম্ভোগ | разлука / соединение (випраламбха / самбхога) | separation / union (vipralambha / sambhoga) | (2.04) |
+| ঔদার্য্য / মাধুর্য্য | щедрость / сладость (аударья / мадхурья) | magnanimity / sweetness (audarya / madhurya) | Гаура / Кришна (2.04) |
