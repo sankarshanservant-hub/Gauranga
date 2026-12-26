@@ -111,3 +111,9 @@
 | বিপুল-আচার্য্যসম্মান-পুরঃসর-নিবেদনম্ | С глубоким почтением, подобающим ачарье, — смиренное послание. | With the profound respect due to an acharya, this humble submission. | обращение к старшему (1.16) |
 | বিদ্ধ বৈষ্ণবতা | искажённый вайшнавизм | adulterated Vaishnavism | Pseudo-Vaisnavism (1.16) |
 | ভূতাকাশ | материальное пространство | the material sky | (1.17) |
+| শুদ্ধবৈষ্ণবদাসানুদাস | слуга слуг чистых вайшнавов | servant of the servants of the pure Vaishnavas | подпись (2.13) |
+| দীক্ষা | дикша (посвящение) | diksha (initiation) | ХБВ 2.9 (2.13) |
+| হরিদাস্য | служение Хари | the service of Hari | (2.13) |
+| বৈকুণ্ঠবস্তু | вайкунтхская реальность | Vaikuntha reality | (2.13) |
+| অদ্বয়জ্ঞান | недвойственная Истина | the non-dual Truth | Бхаг. 1.2.11 (2.13) |
+| প্রাপঞ্চিক | мирской, плотской | mundane | (2.13) |
