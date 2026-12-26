@@ -104,11 +104,11 @@
 
 [^2]: *Dvau bhūta-sargau loke ’smin daiva āsura eva ca.* «Бхагавад-гита» 16.6, первая половина стиха.
 
-[^3]: *Dvau bhūta-sargau loke ’smin daiva āsura eva ca / viṣṇu-bhakto bhaved daiva āsuras tad-viparyayaḥ.* Атрибуция дана самим автором.
+[^3]: *Dvau bhūta-sargau loke ’smin daiva āsura eva ca / viṣṇu-bhakto bhaved daiva āsuras tad-viparyayaḥ.* Автор относит стих к «Падма-пуране». Ср. «Шри Чайтанья-чаритамриту», Ади 3.91, где та же цитата приведена с чтением *viṣṇu-bhaktaḥ smṛto daiva* вместо *viṣṇu-bhakto bhaved daiva*. Родственный стих приводит Шри Джива Госвами в «Бхакти-сандарбхе» со ссылкой на «Агни-пурану» и «Вишну-дхарму».
 
 [^4]: *Yasya yal lakṣaṇaṁ proktaṁ puṁso varṇābhivyañjakam / yad anyatrāpi dṛśyeta tat tenaiva vinirdiśet.* «Шримад-Бхагаватам» 7.11.35. Далее автор цитирует комментарий Шридхары Свами к этому стиху.
 
-[^5]: Ачамана — обряд очищения водой. Здесь цитируется «Ригведа» 1.22.20. *Oṁ tad viṣṇoḥ paramaṁ padaṁ sadā paśyanti sūrayaḥ / divīva cakṣur ātatam / oṁ viṣṇoḥ paramaṁ padam.*
+[^5]: Ачамана — обряд очищения водой. Здесь цитируется «Ригведа» 1.22.20. *Oṁ tad viṣṇoḥ paramaṁ padaṁ sadā paśyanti sūrayaḥ / divīva cakṣur ātatam / oṁ viṣṇor yat paramaṁ padam.* Последняя формула приведена так, как напечатана в лекции.
 
 ## Источник
 
