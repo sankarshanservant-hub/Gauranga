@@ -34,7 +34,7 @@
 | «Шрила Прабхупадер патравали», ч. 1 | `SrilaPrabupaderaPatravaliPart1` | ≈13 тыс. | возможно пересекается с предыдущим |
 | «Патравали», 3-я часть | `zcTq_108-shrila-bhaktisiddhanta-sarasbati-gosbami-prabhupadera-patrabali-bengali-trit` | 0 | только скан |
 | «Прабхупадер вактритавали», т. 1 и т. 2 (лекции, 1330 Б. С.) | `in.ernet.dli.2015.510580`, `…510591` | 0 | только скан; т. 1 — вероятно, то же, что PDF 1930 г. на Диске (≈100 тыс.) |
-| «Шри Шри Сарасвати-самлапа» (беседы, 2-е изд.) | `EAZW_shri-shri-saraswati-samlapa-bengali-shrila-bhaktisiddhanta-sarasvati-gosvami` | ≈30 тыс. | записи бесед учениками |
+| «Шри Шри Сарасвати-самлапа» (беседы, 2-е изд.) | `EAZW_shri-shri-saraswati-samlapa-bengali-shrila-bhaktisiddhanta-sarasvati-gosvami` | ≈30 тыс. | 8 бесед 1926–1928 гг., 170 стр.; задание отдельному исполнителю — `saraswati-samlapa/TASK.md` |
 | «Шримад-Бхагавата-татпарья» | `yBTB_shrimad-bhagavata-tatparya-bengali-shrila-bhaktisiddhanta-sarasvati-thakura` | ≈33 тыс. | Шри Чайтанья Матх (Маяпур) |
 | «Садхарана бхрама о сат-сиддханта» | `AHhy_sadharana-bhrama-o-sat-siddhanta-bengali-shrila-bhaktisiddhanta-sarasvati` | ≈9 тыс. | статьи-разборы заблуждений |
 | «Гаудия-даршана» (1929) | `aalf-gaudiya-darshana-by-bhaktisiddhanta-saraswati-gosw` | ≈52 тыс. | «Гаудия-гаурава-грантхавали» 3; авторство — проверить по скану |
