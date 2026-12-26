@@ -1,31 +1,32 @@
 #!/usr/bin/env python3
 """Скачать изображения страниц «Прабхупадер патравали» (archive.org) для чтения.
-  python3 tools/pages.py <папка> <печ. стр. от> [<до>]   — по печатным номерам страниц
-  python3 tools/pages.py <папка> --leaf <лист от> [<до>] — по листам скана (n-номер archive.org = лист − 1)
-Файлы: <папка>/p<печ.стр>.jpg или <папка>/n<лист>.jpg (ширина 1400)."""
-import json, os, sys, urllib.request
+  python3 tools/pages.py <папка> --vol <1|2|3> <стр. от> [<до>] — по печатным страницам тома
+  python3 tools/pages.py <папка> --leaf <лист от> [<до>]         — по листам скана
+Соответствие (проверено по колонтитулам): том 1 — лист = стр. + 12; том 2 — лист = стр. + 92;
+том 3 — лист = стр. + 246. n-номер archive.org = лист − 1. Файлы: <папка>/n<лист>.jpg (ширина 1400)."""
+import os, sys, urllib.request
 ID = 'YQBK_prabhupadera-patravali-bengali-shrila-bhaktisiddhanta-sarasvati-gosvami'
-HERE = os.path.dirname(os.path.abspath(__file__))
-P = json.load(open(os.path.join(HERE, 'page_numbers.json')))['pages']
+OFFSET = {1: 12, 2: 92, 3: 246}
 
 
-def get(n, out):
+def get(leaf, d):
+    out = os.path.join(d, f'n{leaf}.jpg')
     if os.path.exists(out): return
-    url = f'https://archive.org/download/{ID}/page/n{n}_w1400.jpg'
+    url = f'https://archive.org/download/{ID}/page/n{leaf - 1}_w1400.jpg'
     with urllib.request.urlopen(url, timeout=120) as r, open(out, 'wb') as f: f.write(r.read())
     print(out)
 
 
 def main():
-    d = sys.argv[1]; os.makedirs(d, exist_ok=True)
-    if sys.argv[2] == '--leaf':
+    d, mode = sys.argv[1], sys.argv[2]; os.makedirs(d, exist_ok=True)
+    if mode == '--vol':
+        off = OFFSET[int(sys.argv[3])]; a = int(sys.argv[4]); b = int(sys.argv[5]) if len(sys.argv) > 5 else a
+        a, b = a + off, b + off
+    elif mode == '--leaf':
         a = int(sys.argv[3]); b = int(sys.argv[4]) if len(sys.argv) > 4 else a
-        for leaf in range(a, b + 1): get(leaf - 1, os.path.join(d, f'n{leaf}.jpg'))
-        return
-    a = int(sys.argv[2]); b = int(sys.argv[3]) if len(sys.argv) > 3 else a
-    for x in P:
-        if str(x.get('pageNumber', '')).isdigit() and a <= int(x['pageNumber']) <= b:
-            get(x['leafNum'] - 1, os.path.join(d, f"p{int(x['pageNumber']):03d}.jpg"))
+    else:
+        sys.exit(__doc__)
+    for leaf in range(a, b + 1): get(leaf, d)
 
 
 if __name__ == '__main__':
