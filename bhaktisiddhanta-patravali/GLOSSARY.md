@@ -72,3 +72,5 @@
 | আমিষ | «мясное» (амиша) | flesh-like (amisha) | (2.05) |
 | বিজয়ার আশীর্ব্বাদ | благословения по случаю Виджаи | blessings on the occasion of Vijaya | (2.06) |
 | সাধন | садхана | sadhana | (2.06) |
+| জন্মোৎসব | праздник явления (Гаура-пурнима) | the appearance festival (Gaura-purnima) | (2.07) |
+| প্রকটকাল | время явного пребывания (Господа) | the time of (the Lord's) manifest presence | (2.07) |
