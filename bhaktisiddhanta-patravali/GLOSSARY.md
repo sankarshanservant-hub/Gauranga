@@ -74,3 +74,9 @@
 | সাধন | садхана | sadhana | (2.06) |
 | জন্মোৎসব | праздник явления (Гаура-пурнима) | the appearance festival (Gaura-purnima) | (2.07) |
 | প্রকটকাল | время явного пребывания (Господа) | the time of (the Lord's) manifest presence | (2.07) |
+| পঞ্চোপাসনা | поклонение пяти божествам (панча-упасана) | worship of five deities (pancopasana) | (2.08) |
+| অবৈষ্ণব | невайшнав | non-Vaishnava | (2.08) |
+| মায়াবাদী | майявади | Mayavadi | (2.08) |
+| ঐকান্তিকতা, অনন্যতা | безраздельность, исключительная преданность | single-mindedness, exclusive devotion | (2.08) |
+| দুঃসঙ্গ | дурное общество | bad company | (2.08) |
+| পাঁচমিশালী ধর্ম্ম | «религия-смесь» | "religion of mixtures" | (2.08) |
