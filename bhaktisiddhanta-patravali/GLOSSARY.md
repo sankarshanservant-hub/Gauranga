@@ -163,3 +163,14 @@
 | বিষয়বিগ্রহ | вишая-виграха | vishaya-vigraha | Господь как объект служения (2.46, 2.47) |
 | অচিন্ত্যভেদাভেদ | непостижимое единство и различие (ачинтья-бхедабхеда) | inconceivable oneness and difference (acintya-bhedabheda) | (2.46) |
 | মর্য্যাদা-পথ | путь марьяды | the path of maryada | (2.40) |
+| শ্রদ্ধাস্পদেষু | Уважаемому… | To one worthy of reverence… | обращение к почитаемому адресату (2.69) |
+| বৈষ্ণবোচিত সম্ভাষণ-পূর্ব্বিকেয়ম্ | С приветствием, подобающим вайшнаву, — это послание. | With the greeting befitting a Vaishnava, this letter. | (2.67) |
+| শ্রীহরিজনসেবক / শ্রীবার্ষভানবীদয়িতদাস | Слуга людей Хари / Шри Варшабханави-дайита дас | The servant of Hari's people / Sri Varshabhanavi-dayita das | подпись (2.65) |
+| চিৎকর্ণবেধ-সংস্কার | обряд прокалывания духовного уха | the rite of piercing the spiritual ear | (2.66) |
+| অষ্টকাল-লীলা-স্মরণ | памятование игр восьми периодов суток | remembrance of the pastimes of the eight periods of the day | не при анартхах (2.66) |
+| অপর-তোষণ / পর-তোষণ | удовлетворение других / удовлетворение Всевышнего | satisfying others / satisfying the Supreme | Altruism vs хари-бхакти (2.69) |
+| ধর্ম্মধ্বজী | лицемер, выставляющий религию напоказ | pseudo-religionist who flaunts religion | (2.68) |
+| প্রাকৃত-সাহজিক | в духе пракрита-сахаджии | prakrita-sahajiya | (2.68) |
+| অকিঞ্চন ত্রিদণ্ডী | смиренные тридандины | humble tridandis | (2.68) |
+| বিগ্রহ (Entity / Confliction) | Виграха (облик) / распря | Vigraha (form) / conflict | игра слов (2.69) |
+| অপ্রাকৃত কামদেব | неземной Камадева (Кришна) | the transcendental Kamadeva (Krishna) | (2.69) |
