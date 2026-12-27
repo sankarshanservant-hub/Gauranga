@@ -15,35 +15,38 @@
 - [Санньяса Шрилы Б. Р. Шридхара Махараджа, 24.09.1930](1930-09-24-sannyasa.md)
 
 ## Тома
-Годы и части — по каталогу archive.org и номерам выпусков, приблизительно. Не хватает: том 1 (1926), том 11 (1936), том 18 (1943), вторые половины томов 13, 14, 17 и первая тома 15.
+Газетный год идёт с марта (фалгун) по февраль: том 1 — 1926–27. Годы сверены по датам на страницах выборочно (тома 3, 4, 8, 16, 17, 19, 20), остальные посчитаны
+по номеру тома; годы в каталоге archive.org местами сдвинуты. Всего 26 файлов, около 26 800 листов. Внутренних пропусков выпусков не проверяли.
+
+Не хватает: тома 1 и 2 (1926–28, до ежедневного выхода), 11 (март 1936 — февраль 1937, в нём уход Шрилы Бхактисиддханты), 18 (1943–44), вторые половины томов 13 и 14, первая половина тома 15.
 
 | Том | Запись | МБ |
 |---|---|---|
-| 1927–28 том 2 | [in.ernet.dli.2015.514568](https://archive.org/details/in.ernet.dli.2015.514568) | 158 |
-| 1928–29 том 3 | [in.ernet.dli.2015.514579](https://archive.org/details/in.ernet.dli.2015.514579) | 72 |
-| 1929 том 4, часть 1 | [in.ernet.dli.2015.352336](https://archive.org/details/in.ernet.dli.2015.352336) | 222 |
-| 1929 том 4, часть 2 (с №154) | [in.ernet.dli.2015.357027](https://archive.org/details/in.ernet.dli.2015.357027) | 116 |
-| 1930 том 5, часть 1 (с №1) | [in.ernet.dli.2015.357111](https://archive.org/details/in.ernet.dli.2015.357111) | 93 |
-| 1930 том 5, часть 2 (с №151) | [in.ernet.dli.2015.352373](https://archive.org/details/in.ernet.dli.2015.352373) | 244 |
-| 1931 том 6, часть 1 (с №1) | [in.ernet.dli.2015.357013](https://archive.org/details/in.ernet.dli.2015.357013) | 251 |
-| 1931 том 6, часть 2 | [in.ernet.dli.2015.324245](https://archive.org/details/in.ernet.dli.2015.324245) | 133 |
-| 1932 том 7, часть 1 | [in.ernet.dli.2015.324247](https://archive.org/details/in.ernet.dli.2015.324247) | 254 |
-| 1932 том 7, часть 2 | [in.ernet.dli.2015.324246](https://archive.org/details/in.ernet.dli.2015.324246) | 242 |
-| 1933 том 8, часть 1 | [dli.bengal.10689.19649](https://archive.org/details/dli.bengal.10689.19649) | 252 |
-| 1933 том 8, часть 2 (с №152) | [in.ernet.dli.2015.324244](https://archive.org/details/in.ernet.dli.2015.324244) | 252 |
-| 1934 том 9, часть 1 (с №1) | [in.ernet.dli.2015.357115](https://archive.org/details/in.ernet.dli.2015.357115) | 101 |
-| 1934 том 9, часть 2 (с №152) | [in.ernet.dli.2015.357113](https://archive.org/details/in.ernet.dli.2015.357113) | 225 |
-| 1935 том 10, часть 1 (с №1) | [in.ernet.dli.2015.357039](https://archive.org/details/in.ernet.dli.2015.357039) | 98 |
-| 1935 том 10, часть 2 (с №153) | [in.ernet.dli.2015.357051](https://archive.org/details/in.ernet.dli.2015.357051) | 218 |
-| 1937 том 12, часть 1 (с №3) | [in.ernet.dli.2015.357063](https://archive.org/details/in.ernet.dli.2015.357063) | 216 |
-| 1937 том 12, часть 2 (с №151) | [in.ernet.dli.2015.357076](https://archive.org/details/in.ernet.dli.2015.357076) | 99 |
-| 1938 том 13, часть 1 (с №1) | [in.ernet.dli.2015.357088](https://archive.org/details/in.ernet.dli.2015.357088) | 181 |
-| 1939 том 14, часть 1 (с №1) | [in.ernet.dli.2015.357100](https://archive.org/details/in.ernet.dli.2015.357100) | 82 |
-| 1940 том 15, часть 2 (с №152) | [in.ernet.dli.2015.357109](https://archive.org/details/in.ernet.dli.2015.357109) | 76 |
-| 1941 том 16, часть 1 (с №1) | [in.ernet.dli.2015.352724](https://archive.org/details/in.ernet.dli.2015.352724) | 79 |
-| 1941 том 16, часть 2 (с №151) | [in.ernet.dli.2015.352726](https://archive.org/details/in.ernet.dli.2015.352726) | 48 |
-| 1941–42 том 17, часть 1 (с №1) | [in.ernet.dli.2015.357110](https://archive.org/details/in.ernet.dli.2015.357110) | 85 |
-| 1944 том 19 | [in.ernet.dli.2015.352349](https://archive.org/details/in.ernet.dli.2015.352349) | 42 |
-| 1945 том 20 | [in.ernet.dli.2015.352361](https://archive.org/details/in.ernet.dli.2015.352361) | 65 |
+| 1928-29 том 3 | [in.ernet.dli.2015.514568](https://archive.org/details/in.ernet.dli.2015.514568) | 158 |
+| 1929-30 том 4, часть 1 (второй экземпляр) | [in.ernet.dli.2015.357027](https://archive.org/details/in.ernet.dli.2015.357027) | 116 |
+| 1929-30 том 4, часть 1 | [in.ernet.dli.2015.514579](https://archive.org/details/in.ernet.dli.2015.514579) | 72 |
+| 1929-30 том 4, часть 2 | [in.ernet.dli.2015.352336](https://archive.org/details/in.ernet.dli.2015.352336) | 222 |
+| 1930-31 том 5, часть 1 | [in.ernet.dli.2015.357111](https://archive.org/details/in.ernet.dli.2015.357111) | 93 |
+| 1930-31 том 5, часть 2 | [in.ernet.dli.2015.352373](https://archive.org/details/in.ernet.dli.2015.352373) | 244 |
+| 1931-32 том 6, часть 1 | [in.ernet.dli.2015.357013](https://archive.org/details/in.ernet.dli.2015.357013) | 251 |
+| 1931-32 том 6, часть 2 | [in.ernet.dli.2015.324245](https://archive.org/details/in.ernet.dli.2015.324245) | 133 |
+| 1932-33 том 7, часть А | [in.ernet.dli.2015.324247](https://archive.org/details/in.ernet.dli.2015.324247) | 254 |
+| 1932-33 том 7, часть Б | [in.ernet.dli.2015.324246](https://archive.org/details/in.ernet.dli.2015.324246) | 242 |
+| 1933-34 том 8, часть 1 | [dli.bengal.10689.19649](https://archive.org/details/dli.bengal.10689.19649) | 252 |
+| 1933-34 том 8, часть 2 | [in.ernet.dli.2015.324244](https://archive.org/details/in.ernet.dli.2015.324244) | 252 |
+| 1934-35 том 9, часть 1 | [in.ernet.dli.2015.357115](https://archive.org/details/in.ernet.dli.2015.357115) | 101 |
+| 1934-35 том 9, часть 2 | [in.ernet.dli.2015.357113](https://archive.org/details/in.ernet.dli.2015.357113) | 225 |
+| 1935-36 том 10, часть 1 | [in.ernet.dli.2015.357039](https://archive.org/details/in.ernet.dli.2015.357039) | 98 |
+| 1935-36 том 10, часть 2 | [in.ernet.dli.2015.357051](https://archive.org/details/in.ernet.dli.2015.357051) | 218 |
+| 1937-38 том 12, часть 1 | [in.ernet.dli.2015.357063](https://archive.org/details/in.ernet.dli.2015.357063) | 216 |
+| 1937-38 том 12, часть 2 | [in.ernet.dli.2015.357076](https://archive.org/details/in.ernet.dli.2015.357076) | 99 |
+| 1938-39 том 13, часть 1 | [in.ernet.dli.2015.357088](https://archive.org/details/in.ernet.dli.2015.357088) | 181 |
+| 1939-40 том 14, часть 1 | [in.ernet.dli.2015.357100](https://archive.org/details/in.ernet.dli.2015.357100) | 82 |
+| 1940-41 том 15, часть 2 | [in.ernet.dli.2015.357109](https://archive.org/details/in.ernet.dli.2015.357109) | 76 |
+| 1941-42 том 16, часть 1 | [in.ernet.dli.2015.352724](https://archive.org/details/in.ernet.dli.2015.352724) | 79 |
+| 1941-42 том 16, часть 2 | [in.ernet.dli.2015.352726](https://archive.org/details/in.ernet.dli.2015.352726) | 48 |
+| 1942-43 том 17 | [in.ernet.dli.2015.357110](https://archive.org/details/in.ernet.dli.2015.357110) | 85 |
+| 1944-45 том 19 | [in.ernet.dli.2015.352349](https://archive.org/details/in.ernet.dli.2015.352349) | 42 |
+| 1945-46 том 20 | [in.ernet.dli.2015.352361](https://archive.org/details/in.ernet.dli.2015.352361) | 65 |
 
 Дубли (те же сканы под другими номерами): `dli.bengal.10689.16555` = `in.ernet.dli.2015.514568`, `dli.bengal.10689.16574` = `in.ernet.dli.2015.514579`, `dli.bengal.10689.23122` = `in.ernet.dli.2015.357013`, `dli.bengal.10689.18428` = `in.ernet.dli.2015.352724`, `dli.bengal.10689.18425` = `in.ernet.dli.2015.352726`.
