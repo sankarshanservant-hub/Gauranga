@@ -33,4 +33,4 @@
 
 [^1]: Ср. «Шримад-Бхагаватам» 1.2.6. *Sa vai puṁsāṁ paro dharmo yato bhaktir adhokṣaje / ahaituky apratihatā yayātmā suprasīdati.*
 
-[^2]: «Падма-пурана», также цитируется в «Шри Чайтанья-чаритамрите», Мадхья 11.31. *Ārādhanānāṁ sarveṣāṁ viṣṇor ārādhanaṁ param / tasmāt parataraṁ devi tadīyānāṁ samarcanam.*
+[^2]: «Падма-пурана», «Уттара-кханда» 6.253.176. Стих также цитируется в «Шри Чайтанья-чаритамрите», Мадхья 11.31. *Ārādhanānāṁ sarveṣāṁ viṣṇor ārādhanaṁ param / tasmāt parataraṁ devi tadīyānāṁ samarcanam.*
