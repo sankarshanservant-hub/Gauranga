@@ -118,7 +118,7 @@ but possesses distinctive features, then He too will turn out to be limited”: 
 
 [^2]: *Sri Chaitanya-charitamrita*, Madhya 22.87. *Asat-saṅga-tyāga,—ei vaiṣṇava-ācāra.*
 
-[^3]: *Srimad-Bhagavatam* 11.26.26. *Tato duḥsaṅgam utsṛjya satsu sajjeta buddhimān / santa evāsya chindanti mano-vyāsaṅgam uktibhiḥ.*
+[^3]: *Srimad-Bhagavatam* 11.26.26. *Tato duḥsaṅgam utsṛjya satsu sajjeta buddhimān / santa evāsya chindanti mano-vyāsaṅgam uktibhiḥ.* Below, in the words about “the one weapon,” the original has a play of sound: *astra* (“weapon”) and *śāstra* (shastra).
 
 [^4]: Shanda and Amarka were sons of Shukracharya and the teachers of Prahlada (*Srimad-Bhagavatam* 7.5.1).
 

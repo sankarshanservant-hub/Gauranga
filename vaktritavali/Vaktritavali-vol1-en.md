@@ -656,7 +656,7 @@ but possesses distinctive features, then He too will turn out to be limited”: 
 
 [^45]: *Sri Chaitanya-charitamrita*, Madhya 22.87. *Asat-saṅga-tyāga,—ei vaiṣṇava-ācāra.*
 
-[^46]: *Srimad-Bhagavatam* 11.26.26. *Tato duḥsaṅgam utsṛjya satsu sajjeta buddhimān / santa evāsya chindanti mano-vyāsaṅgam uktibhiḥ.*
+[^46]: *Srimad-Bhagavatam* 11.26.26. *Tato duḥsaṅgam utsṛjya satsu sajjeta buddhimān / santa evāsya chindanti mano-vyāsaṅgam uktibhiḥ.* Below, in the words about “the one weapon,” the original has a play of sound: *astra* (“weapon”) and *śāstra* (shastra).
 
 [^47]: Shanda and Amarka were sons of Shukracharya and the teachers of Prahlada (*Srimad-Bhagavatam* 7.5.1).
 
@@ -1517,7 +1517,7 @@ Sri Gaurahari, the son of Shachi, is the son of Nanda Himself, and Sri Gurudeva 
 
 Secondly, Sripada Ishvara Puri did not remain manifest in this world for long, so there can be no image of him in old age. Sripada Puri Gosvami was an ekadandi sannyasi in the succession of Madhva. Sri Gaurasundara’s pastime of accepting initiation from Sri Ishvara Puri took place after Puri Gosvami had taken sannyasa. An image (?) of Sri Ishvara Puri dressed as a householder in dhoti and chadar, with Sri Gaurasundara before him begging for the initiation mantra, therefore goes against the historical evidence as well, even if we leave aside the question of the underlying truth.[^129] It is when Mayavada and the craving for karma grow strong because of offenses to Vaishnavas that conditioned jivas do such things contrary to the truth. The installation of Tripurasundari on the same throne as Sri Shyamasundara at Khardaha, in the time of Sri Ramakrishna Batabyal, likewise arose from thinking opposed to the Vaishnavas.[^130]
 
-From Sri Gaurasundara’s orders and conduct we see that “without impartiality, dharma cannot be protected.”[^131] Smarta doctrine, karmavada, the doctrine of undifferentiated knowledge, the doctrine of harmony between spirit and matter, prakrita-sahajiya doctrine and other false opinions are all opposed to Bhagavan. Pure Vaishnava dharma has become covered over in our day precisely because people defer to them.
+From Sri Gaurasundara’s orders and conduct we see that “without independence, dharma cannot be protected.”[^131] Smarta doctrine, karmavada, the doctrine of undifferentiated knowledge, the doctrine of harmony between spirit and matter, prakrita-sahajiya doctrine and other false opinions are all opposed to Bhagavan. Pure Vaishnava dharma has become covered over in our day precisely because people defer to them.
 
 ### The Ignorance of So-Called Vaishnava Society
 
@@ -1581,7 +1581,7 @@ After receiving the initiation mantra, Sri Gaurasundara said:[^135]
 
 [^130]: At Khardaha, where Sri Nityananda lived, the Deity Shyamasundara is worshiped. Tripurasundari is a form of the goddess Shakti. Who Ramakrishna Batabyal was has not been established.
 
-[^131]: Compare *Sri Chaitanya-charitamrita*, Antya 3.23, second line. The lecture quotes Mahaprabhu’s words in shortened form.
+[^131]: Compare *Sri Chaitanya-charitamrita*, Antya 3.23, second line. The lecture quotes Mahaprabhu’s words in shortened form. *Nirapekṣa* means independent, impartial: one who defers to no one. The next sentences turn on the opposite word, *apekṣā*, dependence or deference.
 
 [^132]: The scan clearly reads 1866. In his autobiography *Svalikhita-jivani*, in the account of Dinajpur, Bhaktivinoda dates the start of his post there to March 17, 1868. The lecture speaks of his gathering information, and its own date is kept here.
 
@@ -2375,7 +2375,7 @@ The history of the Gaudiya Vaishnava world over the last two and a half or three
 
 [^197]: *Sri Chaitanya-charitamrita*, Madhya 19.151–154.
 
-[^198]: The first letter of this heading is damaged in the scan. It reads as কারণ, *kāraṇa*, “cause”: the Viraja of the next paragraph is the Causal Ocean.
+[^198]: The first letter of this heading is damaged in the scan. It reads as কারণ, *kāraṇa*, “cause”: the Viraja of the next paragraph is the Causal Ocean. “The three times” in that paragraph is what is printed (*trikāla*). But in his *Anubhashya* on this same verse (Madhya 19.153) Srila Bhaktisiddhanta writes that the three gunas are in equilibrium in the Viraja. There may be a slip in the record of the lecture or in the printing.
 
 [^199]: *Srimad-Bhagavatam* 10.29.4–8. After the verses the edition gives a Bengali retelling of them in square brackets. Verse 10.29.5 has *saṁyāva*, a dish made of flour. The Bengali retelling speaks separately of food made of wheat grains.
 

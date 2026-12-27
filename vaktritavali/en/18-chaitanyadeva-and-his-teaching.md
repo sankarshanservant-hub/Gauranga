@@ -205,7 +205,7 @@ The history of the Gaudiya Vaishnava world over the last two and a half or three
 
 [^12]: *Sri Chaitanya-charitamrita*, Madhya 19.151–154.
 
-[^13]: The first letter of this heading is damaged in the scan. It reads as কারণ, *kāraṇa*, “cause”: the Viraja of the next paragraph is the Causal Ocean.
+[^13]: The first letter of this heading is damaged in the scan. It reads as কারণ, *kāraṇa*, “cause”: the Viraja of the next paragraph is the Causal Ocean. “The three times” in that paragraph is what is printed (*trikāla*). But in his *Anubhashya* on this same verse (Madhya 19.153) Srila Bhaktisiddhanta writes that the three gunas are in equilibrium in the Viraja. There may be a slip in the record of the lecture or in the printing.
 
 [^14]: *Srimad-Bhagavatam* 10.29.4–8. After the verses the edition gives a Bengali retelling of them in square brackets. Verse 10.29.5 has *saṁyāva*, a dish made of flour. The Bengali retelling speaks separately of food made of wheat grains.
 

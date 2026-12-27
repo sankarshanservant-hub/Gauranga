@@ -45,7 +45,7 @@ Sri Gaurahari, the son of Shachi, is the son of Nanda Himself, and Sri Gurudeva 
 
 Secondly, Sripada Ishvara Puri did not remain manifest in this world for long, so there can be no image of him in old age. Sripada Puri Gosvami was an ekadandi sannyasi in the succession of Madhva. Sri Gaurasundara’s pastime of accepting initiation from Sri Ishvara Puri took place after Puri Gosvami had taken sannyasa. An image (?) of Sri Ishvara Puri dressed as a householder in dhoti and chadar, with Sri Gaurasundara before him begging for the initiation mantra, therefore goes against the historical evidence as well, even if we leave aside the question of the underlying truth.[^7] It is when Mayavada and the craving for karma grow strong because of offenses to Vaishnavas that conditioned jivas do such things contrary to the truth. The installation of Tripurasundari on the same throne as Sri Shyamasundara at Khardaha, in the time of Sri Ramakrishna Batabyal, likewise arose from thinking opposed to the Vaishnavas.[^8]
 
-From Sri Gaurasundara’s orders and conduct we see that “without impartiality, dharma cannot be protected.”[^9] Smarta doctrine, karmavada, the doctrine of undifferentiated knowledge, the doctrine of harmony between spirit and matter, prakrita-sahajiya doctrine and other false opinions are all opposed to Bhagavan. Pure Vaishnava dharma has become covered over in our day precisely because people defer to them.
+From Sri Gaurasundara’s orders and conduct we see that “without independence, dharma cannot be protected.”[^9] Smarta doctrine, karmavada, the doctrine of undifferentiated knowledge, the doctrine of harmony between spirit and matter, prakrita-sahajiya doctrine and other false opinions are all opposed to Bhagavan. Pure Vaishnava dharma has become covered over in our day precisely because people defer to them.
 
 ## The Ignorance of So-Called Vaishnava Society
 
@@ -109,7 +109,7 @@ After receiving the initiation mantra, Sri Gaurasundara said:[^13]
 
 [^8]: At Khardaha, where Sri Nityananda lived, the Deity Shyamasundara is worshiped. Tripurasundari is a form of the goddess Shakti. Who Ramakrishna Batabyal was has not been established.
 
-[^9]: Compare *Sri Chaitanya-charitamrita*, Antya 3.23, second line. The lecture quotes Mahaprabhu’s words in shortened form.
+[^9]: Compare *Sri Chaitanya-charitamrita*, Antya 3.23, second line. The lecture quotes Mahaprabhu’s words in shortened form. *Nirapekṣa* means independent, impartial: one who defers to no one. The next sentences turn on the opposite word, *apekṣā*, dependence or deference.
 
 [^10]: The scan clearly reads 1866. In his autobiography *Svalikhita-jivani*, in the account of Dinajpur, Bhaktivinoda dates the start of his post there to March 17, 1868. The lecture speaks of his gathering information, and its own date is kept here.
 
