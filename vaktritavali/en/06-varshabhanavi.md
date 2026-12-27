@@ -32,7 +32,7 @@ Yet it is not the case either that in *Srimad-Bhagavatam* he made no mention at 
 
 ## Why Is Srimati “the Crest Jewel of All the Beloveds”?
 
-Sixteen thousand gopis are present at the place of Sri Krishna’s rasa dance, engaged in His service. Sri Krishna, the master of yoga, by His inconceivable energy manifests one form of Himself between every two gopis and, adorned by the circle of gopis, enters into the festival of rasa. The wounded pride of love rose in Srimati: “So am I not Sri Krishna’s very best servant? Can Sri Krishna do even without Me? The sixteen thousand gopis can serve Him completely, can they not? Those sixteen
+Sixteen thousand gopis are present at the place of Sri Krishna’s rasa dance, engaged in His service. Sri Krishna, the master of yoga, by His inconceivable energy manifests one form of Himself between every two gopis and, adorned by the circle of gopis, enters into the festival of rasa. The wounded pride of love rose in Srimati: “So am I not Sri Krishna’s very best servant? Can Sri Krishna manage even without Me? The sixteen thousand gopis can serve Him completely, can they not? Those sixteen
 
 *[p. 44]*
 
@@ -116,7 +116,7 @@ This is why the pure devotee is better than every kind of jnani. The position of
 
 ## The Worthlessness of the Renouncer’s Outlook
 
-The jnani supposes that the devotee, just like himself, worships something impermanent, and does so out of blind faith: something that will afterward be no more, in which the existence of the seen, the seer and the seeing will vanish, whose threefold division will be destroyed. Bhagavan possesses inconceivable energy. The jnanis cut away all His spiritual hands, feet, face, eyes, nose and lips. They put handcuffs on His hands and fetters on His feet. In the end they sever every one of His limbs, in their effort to make Him formless and undifferentiated. Bhagavan, the enjoyer without a second, will not be able to enjoy. He will be a thing without hands and feet! And hands and feet will be left to the enjoyers, for all their perishable material enjoyments! They will sit in the free air of the Himalayas, amid the solitary beauty of the forests, on the lovely bank of the Bhagirathi,
+The jnani supposes that the devotee, just like himself, worships out of blind faith something impermanent, something that will afterward be no more, in which the existence of the seen, the seer and the seeing will vanish and the threefold division will be destroyed. Bhagavan possesses inconceivable energy. The jnanis cut away all His spiritual hands, feet, face, eyes, nose and lips. They put handcuffs on His hands and fetters on His feet. In the end they sever every one of His limbs, in their effort to make Him formless and undifferentiated. Bhagavan, the enjoyer without a second, will not be able to enjoy. He will be a thing without hands and feet! And hands and feet will be left to the enjoyers, for all their perishable material enjoyments! They will sit in the free air of the Himalayas, amid the solitary beauty of the forests, on the lovely bank of the Bhagirathi,
 
 *[p. 49]*
 

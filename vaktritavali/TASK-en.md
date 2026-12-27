@@ -119,3 +119,6 @@ Shukadeva, Prahlada, Navadvipa, Mayapur, Vrindavana, Vraja, Radha-kunda, Gaudiya
 - Месяц и год по нашему календарю в шапке давать всегда: *7 Bhadra 1332 of the Bengali calendar (August 1925)*; не уверен — не давать.
 - В русском чаще всего сглажены: «только, лишь» (-ই, হইলেই), «но» (কিন্তু), «ведь» (কেননা), усилители (অতীব, অসংখ্য), «один-два». В английском передавать.
 - Готовый файл один раз перечитать целиком, без оригинала.
+- rasa — прямым шрифтом. Pancharatrika — с прописной. আস্তিকতা — theism. তৃণাদপি সুনীচ — humbler than a blade of grass. ধর্ম্ম, অর্থ, কাম, মোক্ষ — dharma, wealth, enjoyment and liberation. প্রতিষ্ঠা — prestige.
+- Пранама вайшнавам: “I bow again and again to the Vaishnavas. They are wish-fulfilling trees and oceans of mercy, and they purify the fallen.”
+- যোষিৎসঙ্গী — one who associates with women as objects of enjoyment, а не «keeps company with women».

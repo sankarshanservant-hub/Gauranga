@@ -24,7 +24,7 @@ Those human beings who are devotees of that best of human beings are Vaishnavas,
 
 *[p. 18]*
 
-I am thinking that it is only together with them that I am able to join in kirtana of the message I have heard from Sri Gurudeva. I do not have the audacity to teach the world anything, for Vishnu and the Vaishnava, though eternally distinct in Their features and eternally different, are inconceivably nondifferent.
+I think that it is only together with them that I am able to join in kirtana of the message I have heard from Sri Gurudeva. I do not have the audacity to teach the world anything, for Vishnu and the Vaishnava, though eternally distinct in Their features and eternally different, are inconceivably nondifferent.
 
 ## The True Nature of the Jiva as Disciple, Turned Toward the Lord and Turned Away
 
@@ -67,11 +67,11 @@ All of you are Vaishnavas, forms of the play (*vilasa-vigraha*) and manifestatio
 
 All of you in this outer world are Vaishnavas, paramahamsas. Be merciful, so that I may carry the staff you have left behind, accept punishment, be rescued from the hands of reasoning hostile to bhakti, and become ready for hari-bhajana. You fulfill the endless desires of endless jivas. I am a jiva turned away from Hari. Sentence me for my aversion to Hari, and help me engage body, mind and words in Sri Vyasa-puja.
 
-I am a tiny creature. May I therefore never forget to follow Anandatirtha, whom I eternally worship. Despise me, if you will, as a preacher of mundane difference. Even so, may I never, through endless time, give up that servitude to Vasudeva and fall into some other perverse idea. My great hope is this. Sri Rupa is the inseparable friend of Sri Damodara, who is Sri Gaurasundara’s second self and the preacher of His eternal dharma. May the two who embody the following of Sri Rupa look on me as a servant in Rupa’s line and give me a place at their feet for all time.[^11]
+I am a tiny creature. May I therefore never forget to follow Anandatirtha, whom I eternally worship. Despise me, if you will, as a preacher of mundane difference. Even so, may I never, through endless time, give up that servitude to Vasudeva and fall into some other perverse idea. My great hope is this: may the two who embody the following of Sri Rupa, the inseparable friend of Sri Damodara, who is Sri Gaurasundara’s second self and the preacher of His eternal dharma, look on me as a servant in Rupa’s line and give me a place at their feet for all time.[^11]
 
-> Again and again I bow to the Vaishnavas,  
-> wish-fulfilling trees, oceans of mercy,  
-> purifiers of the fallen.[^12]
+> I bow again and again to the Vaishnavas.  
+> They are wish-fulfilling trees and oceans of mercy,  
+> and they purify the fallen.[^12]
 
 *Sri Varshabhanavi-dayita Dasa, whose only refuge is Sri Guru and Gauranga.*
 

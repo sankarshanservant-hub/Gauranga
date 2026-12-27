@@ -77,7 +77,7 @@ Among the Vedic scriptures the *Rig Veda* is the oldest. A person who opposes th
 > Om. The wise behold always that supreme abode of Vishnu, like an eye spread wide across the sky.  
 > Om. That supreme abode which is Vishnu’s.
 
-This Vishnu alone is the true reality, the eternal reality. The wise see the supreme abode of that true reality, the highest of all, as one sees the sun in broad daylight, and it is this abode that they worship for all time.
+This Vishnu alone is the true Reality, the eternal Reality. The wise see the supreme abode of that true Reality, the highest of all, as one sees the sun in broad daylight, and it is this abode that they worship for all time.
 
 You have come across the names of many devas in the *Rig Veda*. But Vishnu’s abode alone is the supreme and eternal abode, the one the wise eternally worship and behold. All the rest are abodes of Vaishnavas, of the wise. The three hundred and thirty million devas all belong to the community of Vishnu’s servants. The supreme Deity of all the devas is Bhagavan Vishnu. Those who see or know Bhagavan Vishnu are the ones who are devas.[^7] Only by becoming a deva, a Vaishnava, can one understand whose worship is the eternal duty of every jiva, whose abode is the supreme one, and whose supreme abode must always be beheld and worshiped.
 
@@ -95,7 +95,7 @@ Ordinary people do not know what shastra really says, what the actual truth is, 
 
 *[p. 28]*
 
-It is just these ideas, foreign to shastra, that have won their affection. Steeped in talk of impermanent dharma, enchanted by talk of piety, wealth and pleasure, or at times playing the part of seekers of liberation who have renounced the fruits of action, they have abandoned all talk of the dharma of eternal service! We have been coming to this place for three years in succession. Some among us have given up everything they had and come forward to speak the truth, and still people are in the same old darkness!
+It is just these ideas, foreign to shastra, that have won their affection. Steeped in talk of impermanent dharma, enchanted by talk of dharma, wealth and enjoyment, or at times playing the part of seekers of liberation who have renounced the fruits of action, they have abandoned all talk of the dharma of eternal service! We have been coming to this place for three years in succession. Some among us have given up everything they had and come forward to speak the truth, and still people are in the same old darkness!
 
 It is precisely to our own true and highest advancement that we are completely indifferent! We have leisure for every task and a taste for every subject, but no leisure to hear the truth. The reason is that in the service of truth there is no talk of satisfying one’s own senses, no talk of enjoyment or liberation. There is only the desire for the happiness of the One without a second, the longing to please Him who is nondual knowledge, the wish to give joy to Krishna’s senses.[^9]
 

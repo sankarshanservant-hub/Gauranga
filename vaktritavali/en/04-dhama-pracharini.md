@@ -56,7 +56,7 @@ Srila Bhaktivinoda Thakura wrote in *Kalyana-kalpataru*:[^8]
 >
 > If I start to think, “But I am a Vaishnava,”  
 > I shall never be free of the wish for honor.  
-> The hunger for reputation will come and foul my heart,  
+> The hunger for prestige will come and foul my heart,  
 > and I shall be on the road to hell.
 >
 > Let me know myself to be your servant  
@@ -78,7 +78,7 @@ Srila Bhaktivinoda Thakura wrote in *Kalyana-kalpataru*:[^8]
 
 ## Offense to the Guru and the Vaishnavas Is the Root of the Famine of Kirtana
 
-It is because our gurus have been dishonored that there is a famine of kirtana today. The kirtana of today is kirtana of matter. It is kirtana for the sake of business, kirtana to collect gold, women and reputation, kirtana to satisfy material senses. It is not for the desire to please Krishna’s senses, not for the satisfaction of Hari. Mahaprabhu called *tauryatrika*, that is, dancing, singing and the playing of instruments, a vice.[^9] Yet when these same things assist the service of Hari, they are the highest bhajana. The kirtana of today has come to be counted among the vices.
+It is because our gurus have been dishonored that there is a famine of kirtana today. The kirtana of today is kirtana of matter. It is kirtana for the sake of business, kirtana to collect gold, women and prestige, kirtana to satisfy material senses. It is not for the desire to please Krishna’s senses, not for the satisfaction of Hari. Mahaprabhu called *tauryatrika*, that is, dancing, singing and the playing of instruments, a vice.[^9] Yet when these same things assist the service of Hari, they are the highest bhajana. The kirtana of today has come to be counted among the vices.
 
 ## The Mercy of Bhaktivinoda Thakura
 
@@ -104,7 +104,7 @@ That is, Bhagavan says, “When I show someone My favor, I very soon take away h
 
 ## Three Ways of Turning Away from the Lord
 
-There are three ways of turning away from the Lord: the pursuit of gold, the pursuit of women and the pursuit of reputation. Engage everything you do with body, mind and words in the Lord’s service. Then the conceit of being the enjoyer will be driven far away, and the pure realization will come that Krishna alone is the enjoyer, and that all of us and everything in the world are for His enjoyment alone. Once we see things this way, we shall give up association with *yoshit*. The root *yuṣ* means to worship or to serve. Krishna is nondual knowledge. Whenever we use something, not to serve His spiritual senses, but to make it serve our own senses, diseased with material enjoyment, that thing is *yoshit*, “woman,” an object of enjoyment. So do not keep company with women as objects of enjoyment. Give up the mentality ruled by that attachment. The moment worship of the conscious reality is missing, we begin to ascribe consciousness to what is unconscious.
+There are three ways of turning away from the Lord: the pursuit of gold, the pursuit of women and the pursuit of prestige. Engage everything you do with body, mind and words in the Lord’s service. Then the conceit of being the enjoyer will be driven far away, and the pure realization will come that Krishna alone is the enjoyer, and that all of us and everything in the world are for His enjoyment alone. Once we see things this way, we shall give up association with *yoshit*. The root *yuṣ* means to worship or to serve. Krishna is nondual knowledge. Whenever we use something, not to serve His spiritual senses, but to make it serve our own senses, diseased with material enjoyment, that thing is *yoshit*, “woman,” an object of enjoyment. So do not keep company with women as objects of enjoyment. Give up the mentality ruled by that attachment. The moment worship of the conscious reality is missing, we begin to ascribe consciousness to what is unconscious.
 
 ## Two Kinds of People Who Reconcile Spirit with Matter
 

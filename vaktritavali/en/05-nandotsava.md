@@ -14,7 +14,7 @@ Sri Krishna is bliss complete and embodied. He is rasa itself, as the shruti tea
 
 ## The Abode of Shanta-rasa
 
-In His eternal abode Sri Krishna is served as the embodied object of the five rasas. When He is the object of shanta-rasa, its abode, those who hold that love, are the cows, the herding stick, the buffalo horn, the flute, the bank of the Yamuna and others. They serve Sri Krishna unknowingly. They do not know whom they are serving. Sri Krishna grazes the cows, takes milk from them, drives the herd with His stick, sometimes plays His flute and sometimes walks across the sands of the Yamuna. All of these help to please Sri Krishna’s senses, but they are unable to understand it.
+In His eternal abode Sri Krishna is served as the embodied object of the five rasas. When He is the object of shanta-rasa, its abodes, those in whom that love dwells, are the cows, the herding stick, the buffalo horn, the flute, the bank of the Yamuna and others. They serve Sri Krishna unknowingly. They do not know whom they are serving. Sri Krishna grazes the cows, takes milk from them, drives the herd with His stick, sometimes plays His flute and sometimes walks across the sands of the Yamuna. All of these help to please Sri Krishna’s senses, but they are unable to understand it.
 
 “Firm devotion to Krishna and the giving up of thirst: these are the two qualities of shanta.”[^2] When a jiva gives up mundane thirst and has only this much awareness, “Krishna is,” that is shanta-rasa. The munis worship in shanta-rasa. They study the Upanishads and similar texts, and they become *brahma-bhūtaḥ prasannātmā*, established in Brahman and serene in themselves.[^3] But at the point when their mundane absorption has gone and they are about to gain firm footing in consciousness, when they come to experience the pure jiva, they realize that the jiva is of the same kind as Bhagavan,
 
@@ -24,7 +24,7 @@ and to some extent they come to think of themselves as Bhagavan’s equals. *Mam
 
 ## The Abode of Dasya-rasa
 
-The second rasa is dasya-rasa. Here mamata is present. “I am a servant, and Bhagavan is my eternal master”: this, together with the jiva soul’s natural inclination to serve for the pleasure of the master’s senses, is the mark of dasya-rasa. Its abode is Raktaka, Patraka, Chitraka, Bakula and others.
+The second rasa is dasya-rasa. Here mamata is present. “I am a servant, and Bhagavan is my eternal master”: this, together with the jiva soul’s natural inclination to serve for the pleasure of the master’s senses, is the mark of dasya-rasa. Its abodes are Raktaka, Patraka, Chitraka, Bakula and others.
 
 ## The Abode of Sakhya-rasa
 
@@ -77,7 +77,7 @@ has to gain is enjoyment in this life and the next, and what the jnani of the un
 
 “O lotus-eyed Krishna, there are those who, as they go on with their practice, come to think, ‘We are liberated, so there is no more need to serve the feet of Bhagavan. There is no need for the one who is served, the servant and the service to remain eternally distinct.’ With this idea they disregard Your holy feet. They may reach many exalted positions by yoga and various other arduous practices, but because of their offense to the feet of Bhagavan they fall from those heights. But, O Madhava, the devotees who pray for Your eternal service have their minds firmly fixed in You and are wholly bound to You in intimate love. So You always protect them. Obstacles are out of the question for them. They move about without fear, setting their feet on the heads of those who destroy obstacles.”
 
-There is no destruction for the devotee. The devotee is full of the highest bliss, and so at no time is there destruction for the devotee. “My devotee does not perish”: these are the words of the *Gita*.[^8] Today is the day when Nanda, that king of devotees, showed his joy. Sri Bhagavan, the complete embodiment of eternity, consciousness and bliss, rests always in his heart. Therefore he too is full of bliss, and that is why his name is Nanda.
+There is no destruction for the devotee. The devotee is full of the highest bliss, and so the devotee can at no time be destroyed. “My devotee does not perish”: these are the words of the *Gita*.[^8] Today is the day when Nanda, that king of devotees, showed his joy. Sri Bhagavan, the complete embodiment of eternity, consciousness and bliss, rests always in his heart. Therefore he too is full of bliss, and that is why his name is Nanda.
 
 [^1]: *Taittiriya Upanishad* 2.7.1. *Raso vai saḥ.*
 

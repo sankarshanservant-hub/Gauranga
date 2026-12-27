@@ -21,7 +21,7 @@ That is, other people follow the conduct of the best of people.
 
 ## Though He Enacted a Householder’s Pastimes, Sri Jagadisha Is beyond Varnashrama
 
-Sri Jagadisha Acharya did indeed enact a householder’s pastimes, but he was not for that reason subject to any varna or ashrama. Nor was he a karmi, desiring dharma, wealth and pleasure, or a jnani, desiring liberation.
+Sri Jagadisha Acharya did indeed enact a householder’s pastimes, but he was not for that reason subject to any varna or ashrama. Nor was he a karmi, desiring dharma, wealth and enjoyment, or a jnani, desiring liberation.
 
 *[p. 86]*
 

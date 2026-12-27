@@ -16,7 +16,7 @@ Forgetful of service and turned away from the Lord, the conditioned jiva sometim
 
 *[p. 127]*
 
-In this way, fallen from the dharma of fulfilling the desires of the transcendental Kamadeva, we enter our names in the ledgers of those who seek enjoyment and those who seek liberation, and engage in all these improper pursuits. And sometimes, to cheat people, we proclaim, “I am not one of those who seek enjoyment or liberation. I am a supreme devotee.” In the costume of a hypocritical devotee we want to pass ourselves off as Bhagavan and collect gold, women or the excrement of fame in this world.
+In this way, fallen from the dharma of fulfilling the desires of the transcendental Kamadeva, we enter our names in the ledgers of those who seek enjoyment and those who seek liberation, and engage in all these improper pursuits. And sometimes, to cheat people, we proclaim, “I am not one of those who seek enjoyment or liberation. I am a supreme devotee.” In the costume of a hypocritical devotee we want to pass ourselves off as Bhagavan and collect gold, women or the excrement of prestige in this world.
 
 ## The Sweet Glory of Pure Service to Krishna, Not Covered by Karma, Jnana and the Rest
 
@@ -61,13 +61,13 @@ Each of us should take to heart the meaning of Chintamani’s priceless advice t
 
 ## Krishna Should Be Served with Gold and with Everything We Have
 
-Just as a woman should be engaged in the service of Krishna, so gold too should be used only to serve Krishna. We should not enjoy the world with gold. Nor, from a craving to win worldly fame, should we attempt worthless renunciation of it. Do not regard gold as a material means of enjoyment, a “woman,” or as something mundane. With spiritual understanding, make it an instrument of service to Krishna.
+Just as a woman should be engaged in the service of Krishna, so gold too should be used only to serve Krishna. We should not enjoy the world with gold. Nor, from a craving to win worldly prestige, should we attempt worthless renunciation of it. Do not regard gold as a material means of enjoyment, a “woman,” or as something mundane. With spiritual understanding, make it an instrument of service to Krishna.
 
 “Truly, all this is Brahman.”[^9] The gold with which hari-bhajana is performed is transcendental gold, of the nature of Brahman. It is that spiritual gold that assists hari-bhajana and supports the service of Hari’s people.
 
 *[p. 130]*
 
-To give up things favorable to the service of Hari because we think them worldly: what is this but worthless renunciation or a craving for worldly fame? Engage everything that everyone has in the service of Krishna. But beware! Do not, in the name of “serving Hari,” harbor hopes of gold, women and fame, or resort to forbidden conduct, to the pursuit of profit, honor and crooked dealing. Such an endeavor is nothing but aversion to Hari. A person turned toward the service of Hari, liberated even in this life, serves Hari ceaselessly with all he has. One whose every effort is for Krishna’s sake is truly “liberated.”
+To give up things favorable to the service of Hari because we think them worldly: what is this but worthless renunciation or a craving for worldly prestige? Engage everything that everyone has in the service of Krishna. But beware! Do not, in the name of “serving Hari,” harbor hopes of gold, women and prestige, or resort to forbidden conduct, to the pursuit of profit, honor and crooked dealing. Such an endeavor is nothing but aversion to Hari. A person turned toward the service of Hari, liberated even in this life, serves Hari ceaselessly with all he has. One whose every effort is for Krishna’s sake is truly “liberated.”
 
 ## Serving Sri Radha-Govinda in the Care of the Gopis on the Path of Raga
 

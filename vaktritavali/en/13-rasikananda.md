@@ -10,7 +10,7 @@
 
 ## About Sri Baladeva Vidyabhushana Prabhu
 
-Of the seven celebrated Deity services of Sri Vrindavana-dhama, the fourth in renown, directly after those of Sri Govinda, Sri Gopinatha and Sri Madana-mohana, is the service of Sri Shyamasundara Jiu. Srila Baladeva Vidyabhushana Prabhu, the Gaudiya acharya of Vedanta, spent the last part of his manifest life in Sri Vrindavana-dhama in the service of Sri Shyamasundara. Sripada Baladeva Vidyabhushana was fourth in descent in the line of the Gosvamis of Sri Gopivallabhapur. Sri Rasikananda Prabhu’s son and disciple was Sri Radhananda Deva. Sri Radhananda’s son and disciple was Sri Nayanananda Deva. A Vaishnava brahmana from Kanyakubja named Sri Radha-Damodara Dasa took diksha from Sri Nayanananda. It was this Sri Radha-Damodara who was Sripada Baladeva Vidyabhushana Prabhu’s pancharatrika diksha-guru.[^1]
+Of the seven celebrated Deity services of Sri Vrindavana-dhama, the fourth in renown, directly after those of Sri Govinda, Sri Gopinatha and Sri Madana-mohana, is the service of Sri Shyamasundara Jiu. Srila Baladeva Vidyabhushana Prabhu, the Gaudiya acharya of Vedanta, spent the last part of his manifest life in Sri Vrindavana-dhama in the service of Sri Shyamasundara. Sripada Baladeva Vidyabhushana was fourth in descent in the line of the Gosvamis of Sri Gopivallabhapur. Sri Rasikananda Prabhu’s son and disciple was Sri Radhananda Deva. Sri Radhananda’s son and disciple was Sri Nayanananda Deva. A Vaishnava brahmana from Kanyakubja named Sri Radha-Damodara Dasa took diksha from Sri Nayanananda. It was this Sri Radha-Damodara who was Sripada Baladeva Vidyabhushana Prabhu’s Pancharatrika diksha-guru.[^1]
 
 ## Vidyabhushana Prabhu’s Commentaries on the Upanishads
 

@@ -40,7 +40,7 @@ In the teaching of Sri Lakshmana Deshikacharya we find only the shanta- and dasy
 
 *[p. 134]*
 
-In ancient times atheism (*nastikya-vada*) spread through India under various names: the Buddhist doctrine, the Jain doctrine and undifferentiated Mayavada. To refute it, Sri Ramanujacharya preached to the world the eternal worship of Bhagavan in the mood of a servant. For this the entire Vaishnava world will be forever grateful to him. But raganuga bhajana is the highest of all. In later times Sri Madhva Muni, Sri Nimbarka and other acharyas also discussed this matter to some extent, well and then better still.
+In ancient times atheism (*nastikya-vada*) spread through India under various names: the Buddhist doctrine, the Jain doctrine and undifferentiated Mayavada. To refute it, Sri Ramanujacharya preached to the world the eternal worship of Bhagavan in the mood of a servant. For this the entire Vaishnava world will be forever grateful to him. But raganuga bhajana is the highest of all. In later times Sri Madhva Muni, Sri Nimbarka and other acharyas also discussed this matter to some extent, and did so well and ever better.
 
 ## The Longing for a Meeting between the Gaudiyas and the Followers of Sri Vallabha
 
