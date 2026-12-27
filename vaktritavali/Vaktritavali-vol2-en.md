@@ -97,7 +97,7 @@ Words of truth about the highest goal are revealed only in the heart of one whos
 
 *[p. 4]*
 
-only those qualified for a subject have the capacity to grasp it. *Srimad-Bhagavatam* says that the jiva has no path to its own good but service to Adhokshaja [He who is beyond the reach of the senses]. “No one but my Gurudeva is able to serve the One who is supremely worthy of service.” Wherever this realization is missing, precisely there human knowledge takes a different form.[^8] What chance of good is there for those intoxicated with talk of other things?
+only those qualified for a subject have the capacity to grasp it. *Srimad-Bhagavatam* says that the jiva has no path to its own good but service to Adhokshaja [He who is beyond the reach of the senses]. “No one but my Gurudeva is able to serve the One who is supremely worthy of service.” Wherever this realization is missing, precisely there human knowledge is of a different kind.[^8] What chance of good is there for those intoxicated with talk of other things?
 
 ### Service to Adhokshaja Is Unobstructed and Without Motive
 
@@ -1231,7 +1231,7 @@ And then there is another group. Instead of becoming “gaura-bhajas” they hav
 
 ### Where the Karta-bhajas Are Headed
 
-These people have the audacity and the impiety to make disciples like themselves offer even “the Lord’s own tulasi” (?) at the feet of their lump of matter, that future meal of jackals and dogs. In this way they clear their road to an endless Raurava hell. Many people bring us reports of these impious men. But they are so set on going to hell that no good advice or counsel, no injunction or prohibition of shastra, ever enters their ears! What they are actually performing is the worship of the Goddess of the three gunas at the mouth of the sacrificial stake. Once this head of theirs, their impious mentality, has been cut off by it, hostility to Vishnu bent on enjoyment can no longer be charged against them. This guru-bhaja doctrine
+These people have the audacity and the impiety to make disciples like themselves offer even “the Lord’s own tulasi” (?) at the feet of their lump of matter, that future meal of jackals and dogs. In this way they clear their road to an endless Raurava hell. Many people bring us reports of these impious men. But they are so set on going to hell that no good advice or counsel, no injunction or prohibition of shastra, ever enters their ears! What they are actually performing is the worship of the Goddess of the three gunas at the mouth of the sacrificial stake. Once this head of theirs, their impious mentality, has been cut off by it, their hostility, bent on enjoyment, will no longer be turned upon Vishnu. This guru-bhaja doctrine
 
 *[p. 71]*
 
@@ -1800,7 +1800,7 @@ is no reason to be frightened. They come only to restore our health and bring ab
 [^122]: The printed reference is 1.2.3. The quotation *sa vai puṁsāṁ paro dharmo* is from 1.2.6. Adhokshaja is He who is beyond the reach of the senses.
 [^123]: “As many opinions, so many paths” (*yata mata, tata patha*) is a saying known as the words of Ramakrishna Paramahamsa.
 [^124]: *Nāyam ātmā pravacanena labhyo na medhayā na bahunā śrutena / yam evaiṣa vṛṇute tena labhyas tasyaiṣa ātmā vivṛṇute tanūṁ svām.*
-[^125]: The Sanskrit formula is printed without naming its source. Compare *Bhakti-sandarbha*, section 269. *Bahubhir militvā yat kīrtanaṁ tad eva saṅkīrtanam.*
+[^125]: The Sanskrit formula is printed without naming its source. Compare *Bhakti-sandarbha*, section 269. *Bahubhir militvā yat kīrtanaṁ tad eva saṅkīrtanam.* The “kirtana of shrews” (*chuṅchor kīrtana*) in the next sentence is a Bengali expression for empty squealing, din and squabbling.
 [^126]: Adherents of Advaita. To Sayana-Madhava is ascribed the *Sarva-darshana-sangraha*, a survey of philosophical doctrines. Sadananda is probably the same Sadananda Yogindra as on p. 91. Appaya Dikshita (sixteenth century) is the author of *Siddhanta-lesha-sangraha*, a digest of the views of various Advaita schools.
 [^127]: In the printed edition the quotation mark after Sri Chaitanyadeva’s words is never closed. It has been placed here according to the sense: from this point on He is spoken of in the third person.
 [^128]: Lord Nrisimha appeared from the pillar and killed Hiranyakashipu. Lord Vamana took everything from King Bali in three steps, although Bali’s guru, Shukracharya, tried to dissuade him.
