@@ -1,0 +1,81 @@
+# «Вактритавали» по-английски — задание
+
+Русский перевод обоих томов сверен со сканом (27.12.2026). Английский переводится **с бенгальского**; сверенный русский — проводник по смыслу.
+Файлы: `en/` (том 1, имена как в `ru/`), `vol2/en/NN.md`. Журналы: `review-en/NN.md`, `vol2/review-en/NN.md`.
+Правила: `sources/bhaktisiddhanta/TRANSLATION-RULES.md` (раздел «Английский язык») и раздел «Переводы» в `CLAUDE.md`.
+
+## Как переводить
+1. Прочесть страницу скана, понять бенгальскую фразу, посмотреть русский, написать английский. Русский строй фразы не копировать.
+2. Структура — как в русском файле: те же заголовки, абзацы, стихи (`>`), курсив, сноски с теми же номерами. Метки страниц: `*[p. 52]*`; четыре буквенные страницы — `*[p. 16(ka)]*`, `(kha)`, `(ga)`, `(gha)`.
+3. Шапка: название, `*Srila Bhaktisiddhanta Sarasvati Gosvami Prabhupada*`, место и дата, `*Translated from the Bengali of Srila Prabhupadera Vaktritavali, vol. 1, pp. 52–61.*`
+4. Ничего не терять: «только», «лишь», «не А, а Б», «хотя», «если», ирония, -ব্রুব («so-called»). Ничего не добавлять; вставка ради ясности — в квадратных скобках или сноске.
+5. Слова, напечатанные в оригинале по-английски, — дословно и курсивом.
+6. Стихи переводить самому с санскрита и бенгали. Не воспроизводить vedabase.io, BBT и других переводчиков, даже по памяти.
+7. Сноски перевести все. Пояснение, нужное только русскому, заменить полезным английскому; номер сохранить. Источники названы по-английски: *Sri Chaitanya-charitamrita*, Adi 4.165.
+8. **Русский не безошибочен.** Расходится со сканом — перевести по скану и записать в журнал: страница, бенгальский, русский, как должно быть. Файлы `ru/` не править.
+9. Запись после каждых 5–8 страниц. В конце сравнить с русским: число абзацев, сносок, меток страниц, отрицания, имена, числа.
+
+## Имена и термины
+Без диакритики в тексте, IAST курсивом — в сносках. Местоимения о Господе, Радхике и Нитьянанде — с прописной. Британское или американское — американское (honor, center).
+
+| Бенгальский | Английский |
+|---|---|
+| ভগবান্ | Bhagavan (не «God», «the Lord» допустимо как замена при повторе) |
+| ভক্ত / ভক্তি | devotee / bhakti |
+| জীব | jiva |
+| শ্রীনাম | the holy Name |
+| অধোক্ষজ | Adhokshaja; при первом появлении в лекции — сноска или пояснение: He who is beyond the reach of the senses |
+| অক্ষজ | sense-born, gained through the senses |
+| প্রাকৃত / অপ্রাকৃত | material (mundane) / transcendental |
+| নির্ব্বিশেষ | undifferentiated; নির্ব্বিশেষবাদ — impersonalism |
+| মায়াবাদ | Mayavada; মায়াবাদী — Mayavadi |
+| কেবলাদ্বৈত | exclusive nondualism (*kevaladvaita*) |
+| অচিন্ত্যভেদাভেদ | inconceivable difference and nondifference |
+| বিবর্ত্তবাদ | vivartavada, the doctrine of illusory appearance |
+| পঞ্চোপাসনা | panchopasana, worship of the five deities |
+| অহংগ্রহোপাসনা | ahangrahopasana, worship of oneself as the Supreme |
+| আরোহ / অবরোহ | the ascending path / the descending path |
+| শ্রৌতপন্থা | the path of revealed hearing (*shrauta-pantha*) |
+| বিষয় / আশ্রয় | vishaya, the object of love / ashraya, its abode |
+| সেবোন্মুখ | turned toward service |
+| হরিবিমুখ | turned away from Hari |
+| ইন্দ্রিয়তর্পণ | sense gratification; о Кришне — pleasing Krishna’s senses |
+| অন্যাভিলাষ | extraneous desires |
+| কর্ম্মী / জ্ঞানী | karmi / jnani |
+| ভোগ / ত্যাগ | enjoyment / renunciation |
+| ফল্গু-বৈরাগ্য / যুক্ত-বৈরাগ্য | phalgu-vairagya, worthless renunciation / yukta-vairagya, renunciation joined to service |
+| অনর্থ | anartha |
+| নামাপরাধ / নামাভাস | offense to the Name / namabhasa, a glimmer of the Name |
+| দৈব-বর্ণাশ্রম | daiva-varnashrama, divine varnashrama |
+| শৌক্র / সাবিত্র্য / দৈক্ষ | by seminal birth / by the sacred thread / by initiation |
+| দীক্ষা | diksha, initiation |
+| শ্রীবিগ্রহ, অর্চা | the Deity (никогда idol, statue о Господе; পৌত্তলিকতা — idolatry) |
+| লীলা | pastimes, lila |
+| কাম / প্রেম | kama, lust / prema |
+| মহান্তগুরু / চৈত্ত্যগুরু | mahanta-guru, the guru who appears as a great soul / chaitya-guru, the guru within the heart |
+| পরমহংস, ত্রিদণ্ডী | paramahamsa, tridandi |
+| শাস্ত্র | shastra |
+| তদীয় | those who belong to Him |
+| সম্বন্ধ / অভিধেয় / প্রয়োজন | sambandha, relationship / abhidheya, the practice / prayojana, the goal |
+| চিৎ / অচিৎ | consciousness, spiritual / the nonconscious, inert matter |
+| চিদ্বিলাস | the spiritual play of the Lord (*chid-vilasa*) |
+| স্মার্ত্ত | smarta |
+| অপসম্প্রদায় | apasampradaya, deviant sect |
+
+Имена: Srila Bhaktivinoda Thakura, Srila Gaurakishora Dasa Babaji, Srila Jagannatha Dasa Babaji, Sriman Mahaprabhu, Sri Gaurasundara, Sri Chaitanyadeva,
+Srimati Radhika, Varshabhanavi, Vrishabhanu, Nityananda, Advaita, Haridasa Thakura, Rupa, Sanatana, Raghunatha Dasa Gosvami, Jiva, Krishnadasa Kaviraja Gosvami,
+Narottama Thakura, Vishvanatha Chakravarti Thakura, Baladeva Vidyabhushana, Shankaracharya, Ramanuja, Madhva, Nimbarka, Vishnusvami, Shridhara Svami, Vyasadeva,
+Shukadeva, Prahlada, Navadvipa, Mayapur, Vrindavana, Vraja, Radha-kunda, Gaudiya Math, *Srimad-Bhagavatam*, *Bhagavad-gita*, *Sri Chaitanya-bhagavata*,
+*Bhakti-rasamrita-sindhu*, *Upadeshamrita*, *Hari-bhakti-vilasa*. Sri/Srila/Srimati — без h; ш/ṣ/ś — sh; ч/c — ch; ṛ — ri.
+
+## Названия лекций
+Том 1: 01 Vaishnava-darshana · 02 A Reply on Sri Vyasa-puja · 03 Kala-dharma · 04 The Purpose of the Sri Dhama-pracharini Sabha · 05 Sri Nandotsava ·
+06 Sri Varshabhanavi · 07 The Appearance of Sri Madhva · 08 The Place of Vaishnava-darshana in the World of Religion · 09 Srila Uddharana Thakura ·
+10 Sripada Ishvara Puri · 11 Srila Jagadisha Pandita · 12 The Dharma of the Present Age · 13 On Srila Rasikananda · 14 A Reply on Sri Vyasa-puja ·
+15 On Sri Rupa and Sanatana · 16 Pancharatrika Diksha and the Question of Varna · 17 The Dharma of the Self and the Dharma of the Mind ·
+18 Sri Chaitanyadeva and His Teaching · 19 Aprakrita-sahaja-dharma and Prakrita-sahaja-dharma · 20 Pushtimarga
+
+Том 2: 01 Pure Bhakti and Mixed Bhakti · 02 The Eternal Occupation of the Soul · 03 What Makes Human Beings Superior? · 04 Srimati Vrishabhanunandini ·
+05 Sri Shridhara Svami and Mayavada · 06 On Sri Gaura and Nityananda · 07 The Mercy of Sri Chaitanya · 08 The Mercy of Gaura and Krishna-sankirtana ·
+09 The Dharma of Three Ages and the Kirtana of Krishna’s Name · 10 In Praise of *Srimad-Bhagavatam* on Vyasa-puja · 11 The Glory of Sri Gaura-dhama ·
+12 Maha-prasada · 13 Sri Govinda · 14 The Path of Bhajana of the Followers of Sri Rupa
