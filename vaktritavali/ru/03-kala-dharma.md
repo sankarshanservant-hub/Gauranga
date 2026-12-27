@@ -104,7 +104,7 @@
 
 [^2]: *Dvau bhūta-sargau loke ’smin daiva āsura eva ca.* «Бхагавад-гита» 16.6, первая половина стиха.
 
-[^3]: *Dvau bhūta-sargau loke ’smin daiva āsura eva ca / viṣṇu-bhakto bhaved daiva āsuras tad-viparyayaḥ.* Автор относит стих к «Падма-пуране». Ср. «Шри Чайтанья-чаритамриту», Ади 3.91, где та же цитата приведена с чтением *viṣṇu-bhaktaḥ smṛto daiva* вместо *viṣṇu-bhakto bhaved daiva*. Родственный стих приводит Шри Джива Госвами в «Бхакти-сандарбхе» со ссылкой на «Агни-пурану» и «Вишну-дхарму».
+[^3]: *Dvau bhūta-sargau loke ’smin daiva āsura eva ca / viṣṇu-bhakto bhaved daiva āsuras tad-viparyayaḥ.* Автор относит стих к «Падма-пуране». В [«Шри Чайтанья-чаритамрите», Ади 3.91](https://vedabase.io/en/library/cc/adi/3/91/), тот же стих дан с чтением *viṣṇu-bhaktaḥ smṛto daiva* вместо *viṣṇu-bhakto bhaved daiva*. В [«Агни-пуране» 383.12](https://www.dharmasutra.org/chapter/agni-purana-chapter-383) есть родственный стих. Шри Джива Госвами в «Бхакти-сандарбхе» указывает на «Агни-пурану» и «Вишну-дхарму».
 
 [^4]: *Yasya yal lakṣaṇaṁ proktaṁ puṁso varṇābhivyañjakam / yad anyatrāpi dṛśyeta tat tenaiva vinirdiśet.* «Шримад-Бхагаватам» 7.11.35. Далее автор цитирует комментарий Шридхары Свами к этому стиху.
 
