@@ -68,7 +68,17 @@
 | কনক, কামিনী, প্রতিষ্ঠা | gold, women and prestige |
 | যুগল | the Divine Couple |
 | নিত্যসিদ্ধ / সাধনসিদ্ধ | eternally perfect / perfected through practice |
-| চিদচিৎসমন্বয়বাদ | the doctrine that reconciles spirit with matter |
+| সমন্বয়বাদ / চিদচিৎসমন্বয় | the doctrine of harmony / harmony between spirit and matter |
+| অন্বয় / ব্যতিরেক | direct / indirect |
+| প্রচ্ছন্ন বৌদ্ধবাদ | covert Buddhism |
+| সৎ / অসৎ সম্প্রদায় | the true / false sampradaya |
+| শক্তিপরিণামবাদ | shakti-parinama-vada, the transformation of energy |
+| চিন্মাত্রবাদ | the doctrine of consciousness alone |
+| তুরীয় | the fourth, turiya |
+| প্রবৃত্তি / নিবৃত্তি | worldly pursuit / withdrawal |
+| কনিষ্ঠ / মধ্যম / উত্তম অধিকার | the beginner’s / middle / highest level |
+| তদ্রূপবৈভব | *tad-rupa-vaibhava*, the majesty that is one in nature with the Lord Himself |
+| বাস্তব সত্যবস্তু | the true Reality |
 | মহাবদান্য | most munificent |
 
 Имена: Srila Bhaktivinoda Thakura, Srila Gaurakishora Dasa Babaji, Srila Jagannatha Dasa Babaji, Sriman Mahaprabhu, Sri Gaurasundara, Sri Chaitanyadeva,
