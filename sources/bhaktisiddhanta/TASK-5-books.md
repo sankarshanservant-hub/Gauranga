@@ -6,8 +6,8 @@
 ## Книги, по порядку
 | № | Книга | archive.org | Новое | Папка |
 |---|---|---|---|---|
-| 1 | «Садхарана бхрама о сат-сиддханта» | `AHhy_sadharana-bhrama-o-sat-siddhanta-bengali-shrila-bhaktisiddhanta-sarasvati` | ≈9 тыс. слов, почти всё | `sadharana-bhrama/` |
-| 2 | «Шримад-Бхагавата-татпарья» | `yBTB_shrimad-bhagavata-tatparya-bengali-shrila-bhaktisiddhanta-sarasvati-thakura` | ≈13 тыс. из 33 | `bhagavata-tatparya/` |
+| 1 | «Садхарана бхрама о сат-сиддханта» | `AHhy_sadharana-bhrama-o-sat-siddhanta-bengali-shrila-bhaktisiddhanta-sarasvati` | на паузе: авторство не подтвердилось | `sadharana-bhrama/` |
+| 2 | «Шримад-Бхагавата-татпарья» | `yBTB_shrimad-bhagavata-tatparya-bengali-shrila-bhaktisiddhanta-sarasvati-thakura` | **целиком, 33 тыс.**: куски бесед, стоящие в антологии, переводить здесь (27.12.2026) | `bhagavata-tatparya/` |
 | 3 | «Гаудия-даршана» (1929) | `aalf-gaudiya-darshana-by-bhaktisiddhanta-saraswati-gosw` | ≈39 тыс. из 52 | `gaudiya-darshana/` |
 | 4 | «Упадеша-вайджаянти» | `ECTI_shrila-prabhupadera-upadesha-vaijayanti-bengali-mayapur-shri-chaitanya-matha` | ≈14 тыс. из 32 | `upadesha-vaijayanti/` |
 | 5 | «Шрила Прабхупадер упадешамрита» (675 вопросов) | `20191114_20191114_2143` | ≈31 тыс. из 85 | `upadeshamrita/` |
