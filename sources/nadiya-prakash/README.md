@@ -1,12 +1,12 @@
 # «Дайника Надия-пракаш» (দৈনিক নদীয়া-প্রকাশ)
 
-Ежедневная газета Гаудия Матха, Майяпур, с 1926 г. В репозитории самих томов нет: сканы лежат на archive.org, ниже найденные 27.12.2026 записи (31, среди них
-дубли; годы — по каталогу, по самим страницам не проверены). Большинство томов — примерно по 1200 страниц большого формата в несколько колонок.
+Ежедневная газета Гаудия Матха, Майяпур, с 1926 г. В репозитории самих томов нет: сканы лежат на archive.org, ниже 26 разных записей (найдена 31, пять — дубли). Большинство томов — примерно по 1200 страниц большого формата в несколько колонок.
 
 - Распознанный текст (`_djvu.txt`) есть, но очень грязный: поиск находит лишь малую часть. В записях 514568 и 514579 (1927–1929) он негоден совсем.
 - Страница картинкой: `https://archive.org/download/<id>/page/n<N>_w2400.jpg`; лист по месту в тексте — через `_hocr_searchtext.txt.gz` и `_hocr_pageindex.json.gz`.
 
 - Всё сразу (31 PDF, 4,5 ГБ, и распознанный текст): `python3 fetch.py <папка>`; размеры и md5 — `manifest.tsv`.
+- Сразу на Google Диск: [блокнот Colab](https://colab.research.google.com/github/sankarshanservant-hub/Gauranga/blob/claude/book-translation-tesseract-bengali-yaygag/sources/nadiya-prakash/nadiya_prakash_to_drive.ipynb).
 - Избранные статьи газеты двумя книгами издала Гаудия Миссия (том 2 — 2001 г.): [том 1](https://archive.org/details/YxTa_nadiya-prakashera-prabandhavali-prathama-khanda-bengali-gaudiya-mission),
   [том 2](https://archive.org/details/ukgm_nadiya-prakashera-prabandhavali-dvitiya-khanda-bengali-gaudiya-mission). По предисловию: газета выходит с марта 1926 г. дважды в неделю,
   ежедневно — с 28 февраля 1928 г. Набор современный, распознан чисто: удобный указатель к статьям (предисловия и примечания издателей не воспроизводить).
@@ -15,36 +15,35 @@
 - [Санньяса Шрилы Б. Р. Шридхара Махараджа, 24.09.1930](1930-09-24-sannyasa.md)
 
 ## Тома
-| Запись | Название в каталоге |
-|---|---|
-| [dli.bengal.10689.16555](https://archive.org/details/dli.bengal.10689.16555) | DAINIK NADIA PRAKASH 17 FALGUN 1927-15 FALGUN 1928 নদীয়া দৈনিক প্রকাশ,১৭ ফাল্গুণ,১৯২৭-১৫ ফাল্গুণ,১৯২৮ |
-| [dli.bengal.10689.16574](https://archive.org/details/dli.bengal.10689.16574) | DAINIK NADIA PRAKASH 20 FALGUN,1928 - 07 BHADRA,1929 নদীয়া দৈনিক প্রকাশ ২০ শে ফাল্গু্১৯২৮ -০৭ ভাদ্র,১৯২৯ |
-| [dli.bengal.10689.18425](https://archive.org/details/dli.bengal.10689.18425) | DAINIK NADIA PRAKASH, VOL. 16, BARSHO 16, SANKHYA 151, 1941 দৈনিক নদীয়া প্রকাশ, ১৬ষ খন্ড, ১৬ষ বর্ষ, ১৫১ সংখ্যা, ১৯৪১ |
-| [dli.bengal.10689.18428](https://archive.org/details/dli.bengal.10689.18428) | DAINIK NADIA PRAKASH, VOL. 16, BARSHO 16, SANKHYA 1 নদীয়া দৈনিক প্রকাশ, ১৬ খন্ড, ১৬ বর্ষ, ১ম সংখ্যা |
-| [dli.bengal.10689.19649](https://archive.org/details/dli.bengal.10689.19649) | DAINIK NADIA PRAKASH VOL. 8 দৈনিক নদীয়া প্রকাশ, খন্ড ৮ |
-| [dli.bengal.10689.23122](https://archive.org/details/dli.bengal.10689.23122) | DAINIK NADIA-PRAKASH VOL. 6, SANKHYA. 1 দৈনিক নদীয়া-প্রকাশ খন্ড ৬, সংখ্যা ১ |
-| [in.ernet.dli.2015.324244](https://archive.org/details/in.ernet.dli.2015.324244) | Dainik Nadia Prakash Sankha. 152 |
-| [in.ernet.dli.2015.324245](https://archive.org/details/in.ernet.dli.2015.324245) | Dainik Nadia Prakash Vol. 6 |
-| [in.ernet.dli.2015.324246](https://archive.org/details/in.ernet.dli.2015.324246) | Dainik Nadia Prakash Vol. 7 |
-| [in.ernet.dli.2015.324247](https://archive.org/details/in.ernet.dli.2015.324247) | Dainik Nadia Prakash Vol. 7(1932) |
-| [in.ernet.dli.2015.352336](https://archive.org/details/in.ernet.dli.2015.352336) | Dainik Nadia-prakash Vol. 4 (1929) |
-| [in.ernet.dli.2015.352349](https://archive.org/details/in.ernet.dli.2015.352349) | Dainik Nadia Prakash Barsho. 19,(1944) |
-| [in.ernet.dli.2015.352361](https://archive.org/details/in.ernet.dli.2015.352361) | Dainik Nadia Prakash Barsho. 20,(1945) |
-| [in.ernet.dli.2015.352373](https://archive.org/details/in.ernet.dli.2015.352373) | Dainik Nadia Prakash Vol. 5, Sankhya. 151 (1930) |
-| [in.ernet.dli.2015.352724](https://archive.org/details/in.ernet.dli.2015.352724) | Dainik Nadia Prakash Vol. 16, Barsho. 16, Sankhya. 1 |
-| [in.ernet.dli.2015.352726](https://archive.org/details/in.ernet.dli.2015.352726) | Dainik Nadia Prakash Vol. 16, Barsho. 16, Sankhya. 151 (1941) |
-| [in.ernet.dli.2015.357013](https://archive.org/details/in.ernet.dli.2015.357013) | Dainik Nadia-prakash Vol. 6, Sankhya. 1 |
-| [in.ernet.dli.2015.357027](https://archive.org/details/in.ernet.dli.2015.357027) | Dainik Nadia-prakash, Sankhya. 154 (1929) |
-| [in.ernet.dli.2015.357039](https://archive.org/details/in.ernet.dli.2015.357039) | Dainik Nadia Prakash Vol. 10, Sankhya. 1 (1935) |
-| [in.ernet.dli.2015.357051](https://archive.org/details/in.ernet.dli.2015.357051) | Dainik Nadia Prakash Vol. 10, Sankha. 153 (1935) |
-| [in.ernet.dli.2015.357063](https://archive.org/details/in.ernet.dli.2015.357063) | Dainik Nadia Prakash Vol. 12, Sankha. 3 (1937) |
-| [in.ernet.dli.2015.357076](https://archive.org/details/in.ernet.dli.2015.357076) | Dainik Nadia Prakash Vol. 12,sankhya. 151 (1937) |
-| [in.ernet.dli.2015.357088](https://archive.org/details/in.ernet.dli.2015.357088) | Dainik Nadia Prakash Vol. 13,sankhya. 1 (1938) |
-| [in.ernet.dli.2015.357100](https://archive.org/details/in.ernet.dli.2015.357100) | Dainik Nadia Prakash Vol. 14,sankhya. 1 (1939) |
-| [in.ernet.dli.2015.357109](https://archive.org/details/in.ernet.dli.2015.357109) | Dainik Nadia Prakash Vol. 15,sankhya. 152 (1940) |
-| [in.ernet.dli.2015.357110](https://archive.org/details/in.ernet.dli.2015.357110) | Dainik Nadia Prakash Vol. 17,sankhya. 1 (1941) |
-| [in.ernet.dli.2015.357111](https://archive.org/details/in.ernet.dli.2015.357111) | Dainik Nadia Prakash Vol. 5,sankhya. 1 (1929) |
-| [in.ernet.dli.2015.357113](https://archive.org/details/in.ernet.dli.2015.357113) | Dainik Nadia Prakash Vol. 9, Sankha.152 (1934) |
-| [in.ernet.dli.2015.357115](https://archive.org/details/in.ernet.dli.2015.357115) | Dainik Nadia Prakash Vol. 9, Sankhya. 1 (1934) |
-| [in.ernet.dli.2015.514568](https://archive.org/details/in.ernet.dli.2015.514568) | Dainik Nadia Prakash 17 Falgun 1927-15 Falgun 1928 |
-| [in.ernet.dli.2015.514579](https://archive.org/details/in.ernet.dli.2015.514579) | Dainik Nadia Prakash 20 Falgun 1928 - 07 Bhadra 1929 |
+Годы и части — по каталогу archive.org и номерам выпусков, приблизительно. Не хватает: том 1 (1926), том 11 (1936), том 18 (1943), вторые половины томов 13, 14, 17 и первая тома 15.
+
+| Том | Запись | МБ |
+|---|---|---|
+| 1927–28 том 2 | [in.ernet.dli.2015.514568](https://archive.org/details/in.ernet.dli.2015.514568) | 158 |
+| 1928–29 том 3 | [in.ernet.dli.2015.514579](https://archive.org/details/in.ernet.dli.2015.514579) | 72 |
+| 1929 том 4, часть 1 | [in.ernet.dli.2015.352336](https://archive.org/details/in.ernet.dli.2015.352336) | 222 |
+| 1929 том 4, часть 2 (с №154) | [in.ernet.dli.2015.357027](https://archive.org/details/in.ernet.dli.2015.357027) | 116 |
+| 1930 том 5, часть 1 (с №1) | [in.ernet.dli.2015.357111](https://archive.org/details/in.ernet.dli.2015.357111) | 93 |
+| 1930 том 5, часть 2 (с №151) | [in.ernet.dli.2015.352373](https://archive.org/details/in.ernet.dli.2015.352373) | 244 |
+| 1931 том 6, часть 1 (с №1) | [in.ernet.dli.2015.357013](https://archive.org/details/in.ernet.dli.2015.357013) | 251 |
+| 1931 том 6, часть 2 | [in.ernet.dli.2015.324245](https://archive.org/details/in.ernet.dli.2015.324245) | 133 |
+| 1932 том 7, часть 1 | [in.ernet.dli.2015.324247](https://archive.org/details/in.ernet.dli.2015.324247) | 254 |
+| 1932 том 7, часть 2 | [in.ernet.dli.2015.324246](https://archive.org/details/in.ernet.dli.2015.324246) | 242 |
+| 1933 том 8, часть 1 | [dli.bengal.10689.19649](https://archive.org/details/dli.bengal.10689.19649) | 252 |
+| 1933 том 8, часть 2 (с №152) | [in.ernet.dli.2015.324244](https://archive.org/details/in.ernet.dli.2015.324244) | 252 |
+| 1934 том 9, часть 1 (с №1) | [in.ernet.dli.2015.357115](https://archive.org/details/in.ernet.dli.2015.357115) | 101 |
+| 1934 том 9, часть 2 (с №152) | [in.ernet.dli.2015.357113](https://archive.org/details/in.ernet.dli.2015.357113) | 225 |
+| 1935 том 10, часть 1 (с №1) | [in.ernet.dli.2015.357039](https://archive.org/details/in.ernet.dli.2015.357039) | 98 |
+| 1935 том 10, часть 2 (с №153) | [in.ernet.dli.2015.357051](https://archive.org/details/in.ernet.dli.2015.357051) | 218 |
+| 1937 том 12, часть 1 (с №3) | [in.ernet.dli.2015.357063](https://archive.org/details/in.ernet.dli.2015.357063) | 216 |
+| 1937 том 12, часть 2 (с №151) | [in.ernet.dli.2015.357076](https://archive.org/details/in.ernet.dli.2015.357076) | 99 |
+| 1938 том 13, часть 1 (с №1) | [in.ernet.dli.2015.357088](https://archive.org/details/in.ernet.dli.2015.357088) | 181 |
+| 1939 том 14, часть 1 (с №1) | [in.ernet.dli.2015.357100](https://archive.org/details/in.ernet.dli.2015.357100) | 82 |
+| 1940 том 15, часть 2 (с №152) | [in.ernet.dli.2015.357109](https://archive.org/details/in.ernet.dli.2015.357109) | 76 |
+| 1941 том 16, часть 1 (с №1) | [in.ernet.dli.2015.352724](https://archive.org/details/in.ernet.dli.2015.352724) | 79 |
+| 1941 том 16, часть 2 (с №151) | [in.ernet.dli.2015.352726](https://archive.org/details/in.ernet.dli.2015.352726) | 48 |
+| 1941–42 том 17, часть 1 (с №1) | [in.ernet.dli.2015.357110](https://archive.org/details/in.ernet.dli.2015.357110) | 85 |
+| 1944 том 19 | [in.ernet.dli.2015.352349](https://archive.org/details/in.ernet.dli.2015.352349) | 42 |
+| 1945 том 20 | [in.ernet.dli.2015.352361](https://archive.org/details/in.ernet.dli.2015.352361) | 65 |
+
+Дубли (те же сканы под другими номерами): `dli.bengal.10689.16555` = `in.ernet.dli.2015.514568`, `dli.bengal.10689.16574` = `in.ernet.dli.2015.514579`, `dli.bengal.10689.23122` = `in.ernet.dli.2015.357013`, `dli.bengal.10689.18428` = `in.ernet.dli.2015.352724`, `dli.bengal.10689.18425` = `in.ernet.dli.2015.352726`.
