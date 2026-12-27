@@ -6,6 +6,11 @@
 - Распознанный текст (`_djvu.txt`) есть, но очень грязный: поиск находит лишь малую часть. В записях 514568 и 514579 (1927–1929) он негоден совсем.
 - Страница картинкой: `https://archive.org/download/<id>/page/n<N>_w2400.jpg`; лист по месту в тексте — через `_hocr_searchtext.txt.gz` и `_hocr_pageindex.json.gz`.
 
+- Всё сразу (31 PDF, 4,5 ГБ, и распознанный текст): `python3 fetch.py <папка>`; размеры и md5 — `manifest.tsv`.
+- Избранные статьи газеты двумя книгами издала Гаудия Миссия (том 2 — 2001 г.): [том 1](https://archive.org/details/YxTa_nadiya-prakashera-prabandhavali-prathama-khanda-bengali-gaudiya-mission),
+  [том 2](https://archive.org/details/ukgm_nadiya-prakashera-prabandhavali-dvitiya-khanda-bengali-gaudiya-mission). По предисловию: газета выходит с марта 1926 г. дважды в неделю,
+  ежедневно — с 28 февраля 1928 г. Набор современный, распознан чисто: удобный указатель к статьям (предисловия и примечания издателей не воспроизводить).
+
 ## Найдено
 - [Санньяса Шрилы Б. Р. Шридхара Махараджа, 24.09.1930](1930-09-24-sannyasa.md)
 
