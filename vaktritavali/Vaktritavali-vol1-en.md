@@ -1866,7 +1866,7 @@ Sri Rupa Prabhu bowed to Sri Chaitanyachandra, whose pastimes are full of the gr
 
 ### The Truth and Glory of Krishna-kirtana
 
-Here the term “krishna-prema” means Krishna’s satisfaction, that is, what Krishna wants from His servant. In Gaya-dhama the lotus feet of Gadadhara pressed down demonic karma-kanda and the jnana-kanda of the Buddhist age.[^160] After Sri Gaurasundara had seen that seat of the Lord’s feet and returned, He no longer spoke of anything else to anyone. Calling out to all jivas, He said only this:
+Here the term “Krishna-prema” means Krishna’s satisfaction, that is, what Krishna wants from His servant. In Gaya-dhama the lotus feet of Gadadhara pressed down demonic karma-kanda and the jnana-kanda of the Buddhist age.[^160] After Sri Gaurasundara had seen that seat of the Lord’s feet and returned, He no longer spoke of anything else to anyone. Calling out to all jivas, He said only this:
 
 *[p. 99]*
 
@@ -1875,7 +1875,7 @@ Here the term “krishna-prema” means Krishna’s satisfaction, that is, what 
 
 He told every person to become a preacher. Selfish people cannot say such a thing. No one but the most munificent desires to raise the jiva to the very highest position. The people of the world are selfish. They are always crushing other jivas and striving to keep them under their control. Some of them make a small show of generosity and tempt a person of low standing with the shadow of a somewhat higher rank, while they are busy gathering private gain and prestige for themselves.
 
-The *Gita* and other shastras speak of equal vision, but Gaurasundara’s great munificence is millions upon millions of times greater even than that.[^162] He “turned the crow into Garuda.”[^163] To fallen jivas engrossed in sense objects He gave the supreme, eternal beauty and wealth of Goloka. He gave all jivas the right to krishna-kirtana.
+The *Gita* and other shastras speak of equal vision, but Gaurasundara’s great munificence is millions upon millions of times greater even than that.[^162] He “turned the crow into Garuda.”[^163] To fallen jivas engrossed in sense objects He gave the supreme, eternal beauty and wealth of Goloka. He gave all jivas the right to Krishna-kirtana.
 
 ### The Characteristics of One Who Performs Krishna-kirtana
 
@@ -1887,7 +1887,7 @@ The one who always performs hari-kirtana is Sri Gurudeva. Sri Guru has no other 
 
 *[p. 100]*
 
-Hari-kirtana and the kirtana of maya cannot exist together. There are people who perform the kirtana of maya, that is, kirtana for sense gratification, and who from time to time also make a pretense of krishna-kirtana. That krishna-kirtana of theirs, put on for people to see, is likewise nothing but sense gratification, the kirtana of maya. One who hankers after gold, women and prestige is not “humbler than a blade of grass.” One who regards the world as something to be enjoyed, and does not know the art of engaging every object in the world in Krishna’s service, has no tolerance and is impatient. One who cannot think of every jiva in the world as a Vaishnava or a guru, who has not learned to see every object as a guru, and who hesitates to give every jiva the right to krishna-kirtana, that is, to give everyone the fitness for the position of acharya, does not “seek no honor” and does not “give honor to others.” Therefore the one who always performs pure hari-kirtana, free from every kind of obstruction, is Sri Gurudeva.
+Hari-kirtana and the kirtana of maya cannot exist together. There are people who perform the kirtana of maya, that is, kirtana for sense gratification, and who from time to time also make a pretense of Krishna-kirtana. That Krishna-kirtana of theirs, put on for people to see, is likewise nothing but sense gratification, the kirtana of maya. One who hankers after gold, women and prestige is not “humbler than a blade of grass.” One who regards the world as something to be enjoyed, and does not know the art of engaging every object in the world in Krishna’s service, has no tolerance and is impatient. One who cannot think of every jiva in the world as a Vaishnava or a guru, who has not learned to see every object as a guru, and who hesitates to give every jiva the right to Krishna-kirtana, that is, to give everyone the fitness for the position of acharya, does not “seek no honor” and does not “give honor to others.” Therefore the one who always performs pure hari-kirtana, free from every kind of obstruction, is Sri Gurudeva.
 
 ### The Teaching of the Acharyas
 

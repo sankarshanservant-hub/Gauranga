@@ -4,6 +4,7 @@
 
 - [Общий PDF обоих томов (321 лист)](https://drive.google.com/file/d/1v75IjWDrDYFLKkCR5cDoCnWQipqNsgTB/view)
 - [Первый том на Archive.org](https://archive.org/details/in.ernet.dli.2015.510580)
+- Второй том одним файлом: [русский перевод](Vaktritavali-vol2-ru.md), [английский перевод](Vaktritavali-vol2-en.md) (отдельные лекции — [`vol2/en/`](vol2/en/))
 - [Второй том на Archive.org](https://archive.org/details/in.ernet.dli.2015.510591) и [задание для отдельного чата](TASK-vol2.md). Перевод: [таблица 14 лекций](vol2/STATUS.md), [итог повторной сверки](vol2/TASK-recheck.md): том сверен целиком
 - [Глоссарий «Патравали»](../bhaktisiddhanta-patravali/GLOSSARY.md)
 
