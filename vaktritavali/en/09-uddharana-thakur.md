@@ -2,7 +2,7 @@
 
 *Srila Bhaktisiddhanta Sarasvati Gosvami Prabhupada*
 
-*The Sripat of Srila Uddharana Thakura, Saptagram, at noon on 18 Magha 1331 of the Bengali calendar, during Gauda-mandala-parikrama.*
+*The Sripat of Srila Uddharana Thakura, Saptagram, at noon on 18 Magha 1331 of the Bengali calendar (1925), during Gauda-mandala-parikrama.*
 
 *Translated from the Bengali of Srila Prabhupadera Vaktritavali, vol. 1, pp. 76–79.*
 

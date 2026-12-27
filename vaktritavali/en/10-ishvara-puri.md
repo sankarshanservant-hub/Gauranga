@@ -2,7 +2,7 @@
 
 *Srila Bhaktisiddhanta Sarasvati Gosvami Prabhupada*
 
-*Sripata of Srila Ishvara Puri, Kumarahatta (Halisahar), 19 Magha 1331 of the Bengali era, during Gauda-mandala-parikrama.*
+*Sripat of Srila Ishvara Puri, Kumarahatta (Halisahar), 19 Magha 1331 of the Bengali calendar (February 1925), during Gauda-mandala-parikrama.*
 
 *Translated from the Bengali of Srila Prabhupadera Vaktritavali, vol. 1, pp. 80–84.*
 

@@ -2,7 +2,7 @@
 
 *Srila Bhaktisiddhanta Sarasvati Gosvami Prabhupada*
 
-*Sripata of Srila Jagadisha Pandita, Yashada, afternoon of 20 Magha 1331 of the Bengali era, during Gauda-mandala-parikrama.*
+*Sripat of Srila Jagadisha Pandita, Yashada, afternoon of 20 Magha 1331 of the Bengali calendar (February 1925), during Gauda-mandala-parikrama.*
 
 *Translated from the Bengali of Srila Prabhupadera Vaktritavali, vol. 1, pp. 85–87.*
 
@@ -49,7 +49,7 @@ Next, from a notion of the superiority of heat in the material world, the worshi
 
 Sri Jagadisha Pandita was not carried away by the petty thinking of mundane worshipers of the five deities. His was the understanding of Adhokshaja, that is, an understanding in which the eternal service of Bhagavan, who possesses inconceivable energy, is ever present. He did not think of Vishnu as one god among others, like Shakti, Surya, Ganesha or Shiva. He knew: “One who regards Vishnu, Lord of all lords, as equal to any other is a dweller in hell.”[^4] He knew that Sri Krishna alone, the son of the king of Vraja, is Bhagavan Himself in His own original form. We prostrate ourselves full length before the Deity of Sri Jagannathadeva who stands here before us, the manifestation of the majesty of that same son of the king of Vraja.[^5] May all of you, too, bow at His feet.
 
-[^1]: “The eight kavirajas” and “the six chakravartis” are the traditional names of two groups of Shrinivasa Acharya’s disciples. Their names are listed in *Karnananda*, niryasa 6.
+[^1]: “The eight kavirajas” and “the six chakravartis” are the traditional names of two groups of Srinivasa Acharya’s disciples. Their names are listed in *Karnananda*, niryasa 6.
 
 [^2]: *Mukunda-mala-stotra* 25 in the numbering given in the lecture. The Bhaktivedanta VedaBase edition has the same numbering. The Sanskrit verse, in which servitude is named seven times, is followed by an explanation in Bengali.
 

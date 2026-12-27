@@ -2,7 +2,7 @@
 
 *Srila Bhaktisiddhanta Sarasvati Gosvami Prabhupada*
 
-*Sri Madhva Gaudiya Math, Nawabpur, Dhaka. 21 Ashvina 1331 of the Bengali calendar, the festival of Sri Madhva’s appearance.*
+*Sri Madhva Gaudiya Math, Nawabpur, Dhaka. 21 Ashvina 1331 of the Bengali calendar (October 1924), the festival of Sri Madhva’s appearance.*
 
 *Translated from the Bengali of Srila Prabhupadera Vaktritavali, vol. 1, pp. 52–61.*
 

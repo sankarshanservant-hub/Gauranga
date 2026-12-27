@@ -2,7 +2,7 @@
 
 *Srila Bhaktisiddhanta Sarasvati Gosvami Prabhupada*
 
-*A dharmashala under construction near the Mahananda River, Malda. Wednesday, 6 Phalguna 1331 of the Bengali era, during Sri Gauda-mandala-parikrama.*
+*A dharmashala under construction near the Mahananda River, Malda. Wednesday, 6 Phalguna 1331 of the Bengali calendar (February 1925), during Sri Gauda-mandala-parikrama.*
 
 *Translated from the Bengali of Srila Prabhupadera Vaktritavali, vol. 1, pp. 94–102.*
 
@@ -36,7 +36,7 @@ When Sri Chaitanyadeva arose in the world, worldly men gave up talk of wives, so
 
 ## Srila Narottama Thakura’s Servitude to Sri Rupa
 
-After Sri Gaura, Nityananda, Advaita, Gadadhara, Shrivasa and the others had withdrawn from the world’s sight, three Prabhus, Shrinivasa Acharya, Srila Narottama Thakura and Sri Shyamananda, preached pure bhakti and brought good to a great many jivas of the world. The circulation of Srila Narottama Thakura Mahashaya’s *Prema-bhakti-chandrika* and *Prarthana* is scarcely less than that of Christian books. Every year from five to ten lakhs of copies of these two books, *Prarthana* and *Prema-bhakti-chandrika*, go out among the people.[^4] Sri Narottama gained such power only because he was Sri Rupa’s exclusive servant. And so he sang:
+After Sri Gaura, Nityananda, Advaita, Gadadhara, Srivasa and the others had withdrawn from the world’s sight, three Prabhus, Srinivasa Acharya, Srila Narottama Thakura and Sri Shyamananda, preached pure bhakti and brought good to a great many jivas of the world. The circulation of Srila Narottama Thakura Mahashaya’s *Prema-bhakti-chandrika* and *Prarthana* is scarcely less than that of Christian books. Every year from five to ten lakhs of copies of these two books, *Prarthana* and *Prema-bhakti-chandrika*, go out among the people.[^4] Sri Narottama gained such power only because he was Sri Rupa’s exclusive servant. And so he sang:
 
 > When will my heart yearn for the feet of Rupa and Raghunatha?  
 > When shall I understand the love of the Divine Couple?[^5]

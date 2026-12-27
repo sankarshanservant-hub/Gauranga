@@ -2,7 +2,7 @@
 
 *Srila Bhaktisiddhanta Sarasvati Gosvami Prabhupada*
 
-*Bailey Hall, Midnapore, 27 Magha 1331 of the Bengali era, during Gauda-mandala-parikrama.*
+*Bailey Hall, Midnapore, 27 Magha 1331 of the Bengali calendar (February 1925), during Gauda-mandala-parikrama.*
 
 *Translated from the Bengali of Srila Prabhupadera Vaktritavali, vol. 1, pp. 88–89.*
 
@@ -29,7 +29,7 @@ The *Padma Purana* says:[^2]
 > Of all forms of worship, the worship of Vishnu is supreme.  
 > Yet higher than that, O Devi, is the worship of those who belong to Him.
 
-The worship of a Vaishnava is higher than the worship of Vishnu. Higher than the worship of Krishna is the worship of Vrishabhanu’s daughter, the worship of Nanda and Yashoda, the worship of Shridama, Sudama, Dama and Vasudama, the worship of Raktaka, Patraka and Chitraka, and the worship of the cows, the herding stick, the flute and the horn.
+The worship of a Vaishnava is higher than the worship of Vishnu. Higher than the worship of Krishna is the worship of Vrishabhanu’s daughter, the worship of Nanda and Yashoda, the worship of Sridama, Sudama, Dama and Vasudama, the worship of Raktaka, Patraka and Chitraka, and the worship of the cows, the herding stick, the flute and the horn.
 
 [^1]: Compare *Srimad-Bhagavatam* 1.2.6. *Sa vai puṁsāṁ paro dharmo yato bhaktir adhokṣaje / ahaituky apratihatā yayātmā suprasīdati.*
 

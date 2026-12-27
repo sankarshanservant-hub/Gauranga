@@ -2,7 +2,7 @@
 
 *Srila Bhaktisiddhanta Sarasvati Gosvami Prabhupada*
 
-*Sri Gaudiya Math, Ultadingi, Calcutta. 1 Phalguna 1331 of the Bengali era.*
+*Sri Gaudiya Math, Ultadingi, Calcutta. 1 Phalguna 1331 of the Bengali calendar (February 1925).*
 
 *A reply to the words of those who have received Srila Prabhupada’s mercy, on the fifty-first anniversary of his appearance.*
 

@@ -2,7 +2,7 @@
 
 *Srila Bhaktisiddhanta Sarasvati Gosvami Prabhupada*
 
-*Sripata Gopivallabhapur, 29 Magha 1331 of the Bengali era, during Gauda-mandala-parikrama.*
+*Sripat Gopivallabhapur, 29 Magha 1331 of the Bengali calendar (February 1925), during Gauda-mandala-parikrama.*
 
 *Translated from the Bengali of Srila Prabhupadera Vaktritavali, vol. 1, pp. 90–91.*
 
@@ -24,7 +24,7 @@ Srila Vishvanatha Chakravarti Thakura, fourth in descent from Srila Narottama Th
 
 ## How the Three Acharyas Preached
 
-Three acharyas, Srila Shrinivasa Acharya, Srila Shyamananda and Srila Narottama Thakura, preached the highest teachings of hari-bhakti through song to ordinary people of little education. Different melodies came into use and took their various names from the places where the acharyas lived. For example, the “ranihati” melody comes from Reneti Pargana, where Sri Hridaya Chaitanya, the guru of the Shyamananda sampradaya, lived. The melody introduced by Shrinivasa Acharya’s sampradaya is called “manohara-sahi,” and the one introduced by Srila Thakura Mahashaya’s sampradaya is known as “garerhati.”[^5]
+Three acharyas, Srila Srinivasa Acharya, Srila Shyamananda and Srila Narottama Thakura, preached the highest teachings of hari-bhakti through song to ordinary people of little education. Different melodies came into use and took their various names from the places where the acharyas lived. For example, the “ranihati” melody comes from Reneti Pargana, where Sri Hridaya Chaitanya, the guru of the Shyamananda sampradaya, lived. The melody introduced by Srinivasa Acharya’s sampradaya is called “manohara-sahi,” and the one introduced by Srila Thakura Mahashaya’s sampradaya is known as “garerhati.”[^5]
 
 ## The Truth about Rasikananda
 

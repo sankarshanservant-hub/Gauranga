@@ -80,12 +80,27 @@
 | তদ্রূপবৈভব | *tad-rupa-vaibhava*, the majesty that is one in nature with the Lord Himself |
 | বাস্তব সত্যবস্তু | the true Reality |
 | মহাবদান্য | most munificent |
+| মমতা | mamata, the feeling “He is mine” |
+| গৌরব-সখ্য / বিশ্রম্ভ-সখ্য | reverential / intimate friendship |
+| গৃহব্রত | vowed to household life |
+| যোষিৎসঙ্গ | association with women as objects of enjoyment |
+| বৃত্তব্রাহ্মণতা | brahmanahood by conduct |
+| কর্ম্মবীর | hero of karma |
+| অমন্দোদয়া দয়া | mercy from which nothing but good arises |
+| মনোঽভীষ্ট | the heart’s desire |
+| কুটিনাটী | crooked dealing |
+| বহির্ম্মুখ | outward-looking |
+| স্বগত / সজাতীয় / বিজাতীয় ভেদ | internal difference / difference within a kind / difference between kinds |
+| সবিশেষ | with distinguishing qualities |
+| জাতি-বৈষ্ণব / জাতি-গোস্বামী | caste Vaishnava / caste gosvami |
+| তটস্থশক্তি | marginal energy |
+| রূপানুগ | in Rupa’s line |
 
 Имена: Srila Bhaktivinoda Thakura, Srila Gaurakishora Dasa Babaji, Srila Jagannatha Dasa Babaji, Sriman Mahaprabhu, Sri Gaurasundara, Sri Chaitanyadeva,
 Srimati Radhika, Varshabhanavi, Vrishabhanu, Nityananda, Advaita, Haridasa Thakura, Rupa, Sanatana, Raghunatha Dasa Gosvami, Jiva, Krishnadasa Kaviraja Gosvami,
-Narottama Thakura, Vishvanatha Chakravarti Thakura, Baladeva Vidyabhushana, Shankaracharya, Ramanuja, Madhva, Nimbarka, Vishnusvami, Shridhara Svami, Vyasadeva,
+Narottama Thakura, Vishvanatha Chakravarti Thakura, Baladeva Vidyabhushana, Shankaracharya, Ramanuja, Madhva, Nimbarka, Vishnusvami, Sridhara Svami, Vyasadeva,
 Shukadeva, Prahlada, Navadvipa, Mayapur, Vrindavana, Vraja, Radha-kunda, Gaudiya Math, *Srimad-Bhagavatam*, *Bhagavad-gita*, *Sri Chaitanya-bhagavata*,
-*Bhakti-rasamrita-sindhu*, *Upadeshamrita*, *Hari-bhakti-vilasa*. Sri/Srila/Srimati — без h; ш/ṣ/ś — sh; ч/c — ch; ṛ — ri.
+*Bhakti-rasamrita-sindhu*, *Upadeshamrita*, *Hari-bhakti-vilasa*. শ্রী везде Sri (Sridhara, Sridama, Srivasa, Srinivasa); ш/ṣ/ś — sh; ч/c — ch; ṛ — ri.
 
 ## Названия лекций
 Том 1: 01 Vaishnava-darshana · 02 A Reply on Sri Vyasa-puja · 03 Kala-dharma · 04 The Purpose of the Sri Dhama-pracharini Sabha · 05 Sri Nandotsava ·
@@ -95,6 +110,12 @@ Shukadeva, Prahlada, Navadvipa, Mayapur, Vrindavana, Vraja, Radha-kunda, Gaudiya
 18 Sri Chaitanyadeva and His Teaching · 19 Aprakrita-sahaja-dharma and Prakrita-sahaja-dharma · 20 Pushtimarga
 
 Том 2: 01 Pure Bhakti and Mixed Bhakti · 02 The Eternal Occupation of the Soul · 03 What Makes Human Beings Superior? · 04 Srimati Vrishabhanunandini ·
-05 Sri Shridhara Svami and Mayavada · 06 On Sri Gaura and Nityananda · 07 The Mercy of Sri Chaitanya · 08 The Mercy of Gaura and Krishna-sankirtana ·
+05 Sri Sridhara Svami and Mayavada · 06 On Sri Gaura and Nityananda · 07 The Mercy of Sri Chaitanya · 08 The Mercy of Gaura and Krishna-sankirtana ·
 09 The Dharma of Three Ages and the Kirtana of Krishna’s Name · 10 In Praise of *Srimad-Bhagavatam* on Vyasa-puja · 11 The Glory of Sri Gaura-dhama ·
 12 Maha-prasada · 13 Sri Govinda · 14 The Path of Bhajana of the Followers of Sri Rupa
+
+## Уроки первого тома
+- Апостроф и кавычки — типографские (’ “ ”).
+- Месяц и год по нашему календарю в шапке давать всегда: *7 Bhadra 1332 of the Bengali calendar (August 1925)*; не уверен — не давать.
+- В русском чаще всего сглажены: «только, лишь» (-ই, হইলেই), «но» (কিন্তু), «ведь» (কেননা), усилители (অতীব, অসংখ্য), «один-два». В английском передавать.
+- Готовый файл один раз перечитать целиком, без оригинала.
