@@ -122,3 +122,9 @@ Shukadeva, Prahlada, Navadvipa, Mayapur, Vrindavana, Vraja, Radha-kunda, Gaudiya
 - rasa — прямым шрифтом. Pancharatrika — с прописной. আস্তিকতা — theism. তৃণাদপি সুনীচ — humbler than a blade of grass. ধর্ম্ম, অর্থ, কাম, মোক্ষ — dharma, wealth, enjoyment and liberation. প্রতিষ্ঠা — prestige.
 - Пранама вайшнавам: “I bow again and again to the Vaishnavas. They are wish-fulfilling trees and oceans of mercy, and they purify the fallen.”
 - যোষিৎসঙ্গী — one who associates with women as objects of enjoyment, а не «keeps company with women».
+
+## Термины второго тома
+
+- আত্মার নিত্যবৃত্তি — the eternal occupation of the soul; অনুশীলন — active service, cultivation; আশ্রয়বিগ্রহ — the embodiment of the ashraya; শক্তিমান্ — the possessor of energy; অংশী / অংশিনী — the source; অবতারী — the avatari; স্বয়ংরূপ — original; লৌল্য — eager longing; ব্যভিচার — unfaithfulness; মর্য্যাদা-মার্গ — maryada-marga, the path of regulated reverence.
+- মুখ্য / গৌণ নাম — primary / secondary Names; গুরুব্রুব — so-called guru; দেবল — devala, a temple priest who lives off the Deity; অভিজ্ঞতাবাদী — empiricist; বিপ্রলিপ্সা — vipralipsa, the tendency to cheat; ভারবাহী / সারগ্রাহী — one who carries a load / one who takes the essence; পরমার্থ — the highest goal; হরিজন — hari-jana, a person who belongs to Hari.
+- বিভিন্নাংশ, বিভেদাংশ — separated portion; বিভুচৈতন্য / অণুচৈতন্য — infinite consciousness / an atom of consciousness; জৈবজ্ঞান — jiva-knowledge; নিরস্তকুহক — free from all deceit; স্বরাট্ — sovereign; সম্বিৎ — samvit; বস্তুসিদ্ধি / স্বরূপসিদ্ধি — vastu-siddhi / svarupa-siddhi; শ্রেয়ঃ / প্রেয়ঃ — what is good / what is pleasant; স্বক / পরক — *svaka* / *paraka*, wedded and unwedded love; পাষণ্ড — impious.
