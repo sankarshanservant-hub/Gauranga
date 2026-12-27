@@ -61,6 +61,15 @@
 | চিদ্বিলাস | the spiritual play of the Lord (*chid-vilasa*) |
 | স্মার্ত্ত | smarta |
 | অপসম্প্রদায় | apasampradaya, deviant sect |
+| আত্মধর্ম্ম / মনোধর্ম্ম | the dharma of the soul / the dharma of the mind |
+| বৈষ্ণবব্রুব | so-called Vaishnava |
+| কৈতব | deceit |
+| কার্ষ্ণ | those who belong to Krishna |
+| কনক, কামিনী, প্রতিষ্ঠা | gold, women and prestige |
+| যুগল | the Divine Couple |
+| নিত্যসিদ্ধ / সাধনসিদ্ধ | eternally perfect / perfected through practice |
+| চিদচিৎসমন্বয়বাদ | the doctrine that reconciles spirit with matter |
+| মহাবদান্য | most munificent |
 
 Имена: Srila Bhaktivinoda Thakura, Srila Gaurakishora Dasa Babaji, Srila Jagannatha Dasa Babaji, Sriman Mahaprabhu, Sri Gaurasundara, Sri Chaitanyadeva,
 Srimati Radhika, Varshabhanavi, Vrishabhanu, Nityananda, Advaita, Haridasa Thakura, Rupa, Sanatana, Raghunatha Dasa Gosvami, Jiva, Krishnadasa Kaviraja Gosvami,
@@ -72,7 +81,7 @@ Shukadeva, Prahlada, Navadvipa, Mayapur, Vrindavana, Vraja, Radha-kunda, Gaudiya
 Том 1: 01 Vaishnava-darshana · 02 A Reply on Sri Vyasa-puja · 03 Kala-dharma · 04 The Purpose of the Sri Dhama-pracharini Sabha · 05 Sri Nandotsava ·
 06 Sri Varshabhanavi · 07 The Appearance of Sri Madhva · 08 The Place of Vaishnava-darshana in the World of Religion · 09 Srila Uddharana Thakura ·
 10 Sripada Ishvara Puri · 11 Srila Jagadisha Pandita · 12 The Dharma of the Present Age · 13 On Srila Rasikananda · 14 A Reply on Sri Vyasa-puja ·
-15 On Sri Rupa and Sanatana · 16 Pancharatrika Diksha and the Question of Varna · 17 The Dharma of the Self and the Dharma of the Mind ·
+15 On Sri Rupa and Sanatana · 16 Pancharatrika Diksha and the Question of Varna · 17 The Dharma of the Soul and the Dharma of the Mind ·
 18 Sri Chaitanyadeva and His Teaching · 19 Aprakrita-sahaja-dharma and Prakrita-sahaja-dharma · 20 Pushtimarga
 
 Том 2: 01 Pure Bhakti and Mixed Bhakti · 02 The Eternal Occupation of the Soul · 03 What Makes Human Beings Superior? · 04 Srimati Vrishabhanunandini ·
