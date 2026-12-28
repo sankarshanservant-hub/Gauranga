@@ -96,3 +96,5 @@
 | শ্রৌতব্রুব | лишь зовущие себя следующими шрути | followers of shruti in name only | |
 | নির্বিশেষ / সবিশেষ | без различий, безличный / с различиями | undifferentiated, impersonal / with distinctions | |
 | বিবর্তবাদ / শক্তি-পরিণামবাদ | учение об иллюзии / учение о превращении энергии | doctrine of illusion / doctrine of the transformation of energy | |
+| অবাস্তব বস্তু | нереальное | unreal thing | |
+| বিভিন্নাংশ / স্বাংশ | отделённая доля / собственная доля | separated portion / own portion | |
