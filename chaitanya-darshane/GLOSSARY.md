@@ -91,3 +91,8 @@
 | রূপানুগ | следующий Шри Рупе, рупануга | follower of Rupa | |
 | স্বরূপের রঘু | Рагху Сварупы | Svarupa's Raghu | Рагхунатха Даса Госвами |
 | অনুকূল / প্রতিকূল কৃষ্ণানুশীলন | благоприятное служение Кришне / враждебное отношение к Кришне | favorable service of / unfavorable dealing with Krishna | |
+| আম্নায় | (священное) предание | the (sacred) tradition | |
+| একায়ন-স্কন্ধী | принадлежащие единому стволу, экаяна | those of the single trunk, ekayana | |
+| শ্রৌতব্রুব | лишь зовущие себя следующими шрути | followers of shruti in name only | |
+| নির্বিশেষ / সবিশেষ | без различий, безличный / с различиями | undifferentiated, impersonal / with distinctions | |
+| বিবর্তবাদ / শক্তি-পরিণামবাদ | учение об иллюзии / учение о превращении энергии | doctrine of illusion / doctrine of the transformation of energy | |
