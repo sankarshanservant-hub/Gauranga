@@ -22,3 +22,8 @@
 | ভোগা দেওয়া | морочить, надувательство | to fool, a hoax | |
 | শ্রেয়ঃ / প্রেয়ঃ পথ | путь блага / путь приятного | the path of the good / of the pleasant | |
 | চিজ্জড়সমন্বয়বাদী | примирители сознания с материей | reconcilers of consciousness with matter | |
+| প্রপত্তি | прапатти (предание себя) | prapatti (surrender) | глагол «предаться» / surrender |
+| adjustment | согласование | adjustment | англ. слово автора |
+| মাপিয়া লওয়া | измерять, желание всё измерить | to measure, the measuring mentality | |
+| অন্বয় ও ব্যতিরেক | прямо и косвенно | directly and indirectly | |
+| আরোহ / অবরোহ পন্থা | путь восхождения / нисхождения | the path of ascent / of descent | |
