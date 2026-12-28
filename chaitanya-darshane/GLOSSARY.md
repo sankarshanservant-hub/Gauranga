@@ -41,3 +41,9 @@
 | সবিশেষ / নির্বিশেষ | обладающий отличиями / неразличимый | possessing distinctions / undifferentiated | |
 | অন্তরঙ্গা / বহিরঙ্গা / তটস্থা শক্তি | внутренняя / внешняя / пограничная энергия | internal / external / marginal energy | |
 | বিষয় / আশ্রয় (раса) | предмет / вместилище любви | object / abode of love | |
+| বিশ্রম্ভ / গৌরব সখ্য | доверительная / почтительная дружба | confiding / reverential friendship | |
+| মর্য্যাদা-পথ, বিধি-মার্গ | путь почтения, путь правил | the path of reverence, the path of rules | |
+| পূর্ণ, পূর্ণতর, পূর্ণতম | полный, более полный, полнейший | full, fuller, fullest | Дварака, Матхура, Гокула |
+| স্বার্থপরতা | верность своей (подлинной) выгоде | self-interest | в хорошем смысле |
+| শ্রবণ-দশা, বরণ-দশা, স্মরণ-দশা | ступени слушания, принятия, памятования | the stages of hearing, acceptance, remembrance | |
+| স্বরূপ-সিদ্ধি, বস্তু-সিদ্ধি | совершенство собственной природы, совершенство бытия | the perfection of one's own nature, the perfection of being | |
