@@ -111,3 +111,8 @@
 | শক্তিপরিণামবাদ | учение о превращении энергии | doctrine of the transformation of energy | |
 | বিবর্তবাদ | учение об иллюзии | doctrine of illusion | |
 | সগুণ / নির্গুণ উপাসনা | поклонение «с гунами» / «без гун» | worship of the “with gunas” / “without gunas” | |
+| নামাভাস | нама-абхаса, отблеск Имени | namabhasa, a glimmer of the name | |
+| নামাপরাধ | оскорбление Имени | offense to the name | |
+| আমদানী-রপ্তানী | ввоз и вывоз | import and export | о корыстной вере |
+| সর্ব্বাত্মস্নপন | омовение всей души | bathing of the whole self | |
+| পরব্যোম / ইতর ব্যোম | высшее небо / здешнее небо | the supreme sky / the other sky | |
