@@ -82,3 +82,6 @@
 | পরতত্ত্ব | высшая Истина | the highest Truth | |
 | অহংগ্রহোপাসনা | поклонение себе как Богу | worship of oneself as God | |
 | বিজ্ঞান | постижение (в паре с জ্ঞান, знание) | realization | |
+| উন্নত-উজ্জ্বল রস | возвышенная, сияющая раса | exalted, radiant rasa | |
+| বিশ্রম্ভ-সেবা | доверительное служение | intimate service | |
+| চৈত্ত্যগুরু / মহান্তগুরু | гуру в сердце / великий гуру-наставник | the guru in the heart / the great guru who instructs | |
