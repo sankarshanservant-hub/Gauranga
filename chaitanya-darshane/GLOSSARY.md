@@ -69,3 +69,10 @@
 | অহংগ্রহোপাসক | поклоняющийся собственному «я» | worshiper of his own self | |
 | নিরানন্দ | безрадостность | blisslessness | |
 | দরিদ্র-নারায়ণ | «бедняк-Нараяна» | “Poor-Narayana” | автор отвергает |
+| শ্রৌতপথ | путь слушания | the path of hearing | |
+| অভিজ্ঞতাবাদ | учение об опыте | the doctrine of experience | |
+| গৃহব্রত | давший обет дому, домашний обет | vowed to the house, household vow | |
+| শব্দাবতার | нисхождение-Слово | Sound-avatara | |
+| মিছাভক্ত | мнимый преданный | false devotee | |
+| অমন্দোদয়-দয়া | милосердие, от которого не бывает зла | mercy from which no ill arises | |
+| মেপে নেওয়ার ধর্ম্ম | дхарма измерения | the dharma of measuring | |
