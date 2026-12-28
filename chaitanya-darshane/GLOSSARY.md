@@ -125,3 +125,6 @@
 | স্বরূপসিদ্ধি / বস্তুসিদ্ধি | сварупа-сиддхи / васту-сиддхи | svarupa-siddhi / vastu-siddhi | |
 | হরিজন | хариджан, человек Хари | harijan, Hari's person | |
 | কনিষ্ঠ / মধ্যম অধিকার | младшая / средняя ступень | the junior right / the middle rank | |
+| অর্চ্চাবতার | нисхождение в Божестве | descent as (the) Deity | |
+| পৌত্তলিকতা | идолопоклонство | idolatry | পুতুল — кукла / doll |
+| পঞ্চোপাসক | почитатель пяти божеств | worshiper of the five deities | |
