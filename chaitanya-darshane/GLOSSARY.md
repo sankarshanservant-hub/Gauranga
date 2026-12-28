@@ -106,3 +106,8 @@
 | শোক / করুণ | скорбь / раса сострадания | sorrow / rasa of compassion | |
 | হাস্য | смех | laughter | |
 | বৈধী ভক্তি | бхакти по предписаниям | bhakti by rule | |
+| অপরোক্ষ | непосредственно ощутимое | the directly perceived | опыт безличного Брахмана |
+| ফল্গুত্যাগী | показной отрешённый | false renouncer | |
+| শক্তিপরিণামবাদ | учение о превращении энергии | doctrine of the transformation of energy | |
+| বিবর্তবাদ | учение об иллюзии | doctrine of illusion | |
+| সগুণ / নির্গুণ উপাসনা | поклонение «с гунами» / «без гун» | worship of the “with gunas” / “without gunas” | |
