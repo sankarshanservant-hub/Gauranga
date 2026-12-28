@@ -98,3 +98,11 @@
 | বিবর্তবাদ / শক্তি-পরিণামবাদ | учение об иллюзии / учение о превращении энергии | doctrine of illusion / doctrine of the transformation of energy | |
 | অবাস্তব বস্তু | нереальное | unreal thing | |
 | বিভিন্নাংশ / স্বাংশ | отделённая доля / собственная доля | separated portion / own portion | |
+| জুগুপ্সা / বীভৎস | отвращение / раса омерзения | aversion / rasa of the loathsome | |
+| বিস্ময় / অদ্ভুত | изумление / раса дивного | wonder / rasa of the marvelous | |
+| ভয় / ভয়ানক | страх / раса страшного | fear / rasa of the fearful | |
+| ক্রোধ / রৌদ্র | гнев / раса ярости | anger / rasa of fury | |
+| উৎসাহ / বীর | решимость / раса героизма | resolve / rasa of heroism | |
+| শোক / করুণ | скорбь / раса сострадания | sorrow / rasa of compassion | |
+| হাস্য | смех | laughter | |
+| বৈধী ভক্তি | бхакти по предписаниям | bhakti by rule | |
