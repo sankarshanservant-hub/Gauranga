@@ -27,3 +27,10 @@
 | মাপিয়া লওয়া | измерять, желание всё измерить | to measure, the measuring mentality | |
 | অন্বয় ও ব্যতিরেক | прямо и косвенно | directly and indirectly | |
 | আরোহ / অবরোহ পন্থা | путь восхождения / нисхождения | the path of ascent / of descent | |
+| অমন্দোদয়া দয়া | милость, от которой восходит (одно лишь) благо | the mercy from which only good arises | |
+| অহংগ্রহোপাসনা | почитание себя как Бога | worshiping oneself as God | |
+| অব্যভিচারিণী ভক্তি | неуклонная бхакти | unswerving bhakti | |
+| কৈবল্য (сева-) | безраздельность, безраздельное служение | exclusiveness, exclusive service | не «освобождение»; сноска |
+| উদ্দীপন | побуждение | stimulus | |
+| পুরুষকার | усилие собственной воли | the effort of one's own will | |
+| জাড্য | косность | inertia | |
