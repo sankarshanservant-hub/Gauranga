@@ -1,122 +1,154 @@
 <!-- GauraLila · article · id: art-ratha-yatra-pilgrim · language: en · pair: ratha-yatra-pilgrim.ru.md
      Cards for the article — at the end (ids mc-…). Sources — in the footnotes. -->
 
-# Ratha-yatra through a pilgrim's eyes
+# Harichandana Gets a Slap
 
-*The Snana-yatra and two weeks of separation, the Bengalis' arrival, the cleaning of Gundicha, the king with a broom,
-seven kirtans before the chariot, the feast at Balagandi, nine days in the gardens, Hera-panchami and the return. The
-festival of chariots as a pilgrim from Bengal saw it at Mahaprabhu's side.*
+*The festival of the chariots in Puri day by day, from Jagannatha's bathing to His return to the temple, as the
+Bengalis who came to Mahaprabhu saw it.*
 
-For a Bengali Vaishnava of Mahaprabhu's age the Ratha-yatra was the goal of the year. For its sake the devotees set out
-every spring, walked a month to Puri and lived there through the four months of the rains[^1]. The biographies describe
-the festival most fully for 1512, the first after the Lord's return from the South; by our calculation the chariots
-rolled on 15 June[^2]. Below is a pilgrim's path through those days, from Jagannatha's first bath to His return to the
-temple.
+Mahaprabhu was dancing before the chariot and the people were pressing in. The devotees made three rings round Him.
+Nityananda was in the first; Kashishvara, Mukunda and the rest made the second, hands linked; and on the outside King
+Prataparudra and his courtiers held back the crowd. The king was watching the dance with his hand on the shoulder of
+his minister Harichandana. And just then Shrivasa turned up right in front of the king. He was watching too, and saw
+nothing else. Harichandana touched him: move aside. Then he began to push. Shrivasa had no idea who was pushing him or
+why. He lost his temper and gave Harichandana a slap. Harichandana flared up and was about to say something, but the
+king stopped him[^1]:
 
-## The Snana-yatra and separation
+> You are a lucky man, you have had the touch of his hand. I have no such luck. Your life is fulfilled.
 
-The festival begins two weeks before the chariots. On the full moon Jagannatha is carried out onto a platform and bathed
-with ceremony — the *Snana-yatra*. After the bath the Lord "retires to rest", and for two weeks the temple is closed to
-darshan. Mahaprabhu, who had watched the bathing in great joy, longed in those days as the gopis long in separation from
-Krishna, and left everyone and went to Alalanatha[^3]. For the pilgrim this is a time of waiting.
+Shrivasa had come from Navadvipa. Every year the devotees of Bengal walked to Puri for this festival, and every year,
+saying goodbye, the Lord asked them to come again[^2]. It is their first visit, in 1512, that is described most fully.
+The chariots set out that year, by our reckoning, on 15 June[^3].
 
-## The Bengalis arrive
+## The bathing and the closed doors
 
-In the same weeks the Bengalis reach Puri — Advaita, Srivasa, Mukunda, the people of Kulina-grama and Khanda, and with
-them Shivananda Sena, who pays everyone's tolls and finds lodgings[^4]. Outside the town Svarupa Damodara and Govinda
-meet them with prasada and garlands. King Prataparudra himself watched their arrival from the palace roof and asked who
-was who[^5]. The Lord with His own hand adorned the devotees with garlands and sandal paste, and Gopinatha Acharya led
-them to the houses prepared for them: "Bathe in the ocean looking at the top of Jagannatha's temple, and come back —
-there will be prasada"[^6]. The Bengalis brought gifts for the Lord, sometimes for a whole year, like Raghava Pandita's
-famous bags[^7].
+Two weeks before the chariots, on the full moon, Jagannatha is carried out and bathed. After that He goes to rest and
+the doors are shut. Mahaprabhu was beside Himself with joy at the bathing, and then He pined as the gopis did without
+Krishna, left everyone and went away to Alalanatha. It was Sarvabhauma who brought Him back, when word came that the
+Bengalis were on their way[^4].
 
-## Cleaning Gundicha
+There were about two hundred of them. They walked past the Lion Gate and went straight to Kashi Mishra's house, where
+the Lord was living. The king wondered why they had not gone to the temple. They want to see Him first, Sarvabhauma
+explained, and they will go to Jagannatha with Him. The Lord came out to meet them, embraced each one and seated them
+all, until there was no room left in the house, and put the garlands on them Himself. Then He told them to bathe in
+the sea, looking up at the top of the temple, and to come back and eat[^5]. How they travelled, where they slept and
+what Raghava Pandita had in his bags is told in another article (`road-to-puri`).
 
-On the eve of the festival Mahaprabhu asked the superintendent for a hundred new clay pots and brooms and with the
-devotees washed the Gundicha temple, to which Jagannatha would ride on His chariot. They swept the dust even from the
-ceiling, threw water onto the walls and vault, hundreds of people carried water from the tank, and the Lord polished
-the altar with His own cloth[^8]. So the heart is cleansed for the Lord to sit in it — and the pilgrim begins the
-festival not with a spectacle but with service.
+Another year they arrived on the very day when Govinda was being taken out in a boat on Lake Narendra. Mahaprabhu was
+there as well. They wept, they sang, and then He played in the water with them[^6].
 
-## The morning of the chariots
+## Cleaning the Gundicha
 
-On the morning of the festival the Lord and His devotees came to the temple before dawn. The *pandu-vijaya* begins:
-mighty *dayita* servants, "as strong as maddened elephants", tie a thick silk rope round Jagannatha and carry Him from
-the throne to the chariot over large cotton cushions, *tuli*; the cushions burst under His step and cotton flies into
-the air[^9]. The three huge chariots are covered in silk and paintings, hung with mirrors, gongs and bells, a banner
-flies above the canopy; the road has been strewn with white sand[^9].
+Two days before the chariots they washed the Gundicha temple, where Jagannatha was to go. Mahaprabhu had begged this
+job for Himself, and we have told about it already (`puri-prataparudra`). In the morning He put sandal paste on each
+of them with His own hand and gave each a broom. While the water was being carried no other word was heard: "Krishna!"
+said the man who needed a pot, and "Krishna!" said the man who handed it to him. To anyone who worked well the Lord
+would say, now teach the others. That embarrassed them all, and they scrubbed harder than ever[^7].
 
-Before the chariot the king of Orissa himself sweeps the road with a gold-handled broom and sprinkles it with sandalwood
-water — the service of the lowest servant. Mahaprabhu was happy to see such humility[^10]. Then hundreds of people haul
-the chariot on ropes[^9].
+One Bengali, a sensible, simple man, poured water over His feet and drank it. The Lord was pleased with him, writes
+Krishnadasa Kaviraja, but in front of the others He was angry: washing His feet, in God's temple! He called Svarupa
+Damodara. Look what your Bengali is doing. Svarupa took the man by the scruff of the neck and put him out of the
+temple, and then came back and asked pardon for him. They all sat down in two rows with the Lord in the middle and
+began picking straws off the floor. Whoever has the least, He warned them, will pay for it in sweets[^8].
 
-## Seven kirtans
+The next day the doors opened. None of them had seen Jagannatha for two weeks, and they forgot the rules and went
+right into the hall where His food is offered. They stood there until noon. While the food was being offered and there
+was no looking, Mahaprabhu sang[^9].
 
-Mahaprabhu Himself arranged the devotees: seven kirtan parties, each with a lead singer, five responders, a dancer and
-two mridangas; four went before the chariot, two at the sides and one behind, and fourteen mridangas thundered at once.
-The Lord adorned everyone with garlands and sandal paste[^11]. Then He moved among the parties, and each party saw Him
-singing with it alone[^12]. And Jagannatha, delighted with the kirtan, stopped His chariot to watch the dance[^12].
+## The day of the chariots
 
-There was a moment at the festival that everyone remembered. When the chariot stopped and would not move, Mahaprabhu
-pushed it from behind with His head — and it rolled on with a roar, and the crowd shouted "Hari! Hari!"[^13].
+On the third day He was up before dawn. The *daitas* brought Jagannatha out step by step, from cushion to cushion. The
+cushions burst and the cotton flew about in the air[^10]. The king swept the road with a golden broom. Mahaprabhu made
+up seven parties of singers, and each of the seven saw Him in its midst and thought how unlucky the others were, for
+here He was, singing with us[^11]. Who sang where and who danced is in the article on kirtan (`kirtan-music`).
 
-## The feast at Balagandi
+When He wished to dance Himself, the seven were joined into one. He whirled so fast that He looked like the ring of
+fire you get by swinging a burning stick. He fell so hard that the devotees' hearts stopped. Then He told Svarupa to
+sing, and Svarupa, who knew what was in His heart, began:
 
-Halfway, at the brahmana village of Balagandi, Jagannatha's chariot stops by custom: gardens on one side, coconut groves
-on the other, and here everyone — the king with his queens, ministers, the people of Puri and pilgrims from afar — offers
-the Lord food cooked with their own hands[^14]. After the dance Mahaprabhu went into a garden to rest. There the king
-came — in the plain dress of a Vaishnava, without a retinue — and began to massage the Lord's feet and recite the
-*Bhagavatam*'s verses of the gopis in separation; at the verse "tava kathamritam" the Lord rose and embraced him[^15]. So
-much prasada was brought from Balagandi that it filled half the garden; the Lord Himself served it out, and Govinda gave
-the remains to the poor[^16].
+> At last I have found Him, the very Lord of my life!
 
-## Nine days in the gardens
+It is Radha who sings this, at Kurukshetra. She sees Krishna again after many years, but all round them are elephants,
+horses, chariots and kings, and He Himself is dressed as a king. She asks Him to come home to Vrindavana. Mahaprabhu
+felt the same as He looked at Jagannatha, and the road led from the temple to the gardens. When He walked ahead, the
+chariot came slowly after Him. When He dropped behind, it stopped. Sometimes He would sit down on the road and write
+on it with His finger, and Svarupa would hold His hand so that He should not hurt Himself[^12].
 
-Jagannatha stays nine days at the Gundicha temple. For the pilgrim these are the brightest days: kirtan morning, noon
-and evening in the Gundicha courtyard, walks in the gardens where the Lord and His devotees relived the pastimes of
-Vrindavana, and bathing in Lake Indradyumna — water contests in pairs: Advaita against Nityananda, Srivasa against
-Gadadhara; even Sarvabhauma and Ramananda "frolicked like children"[^17].
+As He whirled He began to fall, close by the king, and the king caught Him. The Lord came to Himself. "Shame, shame, a
+worldly man has touched Me!" Prataparudra was frightened, and Sarvabhauma reassured him: He is pleased with you, the
+lesson is for His own people[^13].
 
-On the fifth day comes *Hera-panchami*: Lakshmi, left behind in the temple, rides in anger to Jagannatha in a golden
-palanquin with umbrellas, whisks and hundreds of maidservants, and they "capture" Jagannatha's servants, bind them and
-throw them at her feet. The king ordered the festival held with double prasada; the Lord's companions laughed behind
-their hands, and Svarupa Damodara explained how Lakshmi's pride differs from the pride of the gopis of Vrindavana[^18].
+At Balagandi Jagannatha stops. On the left there is a brahmana village and coconut palms, on the right gardens, and
+everyone, from the king and his queens to a pilgrim from some distant place, offers Him what he has cooked himself.
+There are no rules about it. People set it down wherever they happen to be, on the road or under the trees[^14].
+Mahaprabhu was tired and went into a garden. How the king came to Him there, how much prasada was sent, and how
+elephants could not shift the chariot afterwards, is told in that same article on Puri. By evening Jagannatha was in
+the Gundicha. The Lord watched the arati and went to spend the night in the garden of Aitota[^15].
 
-## The way back
+## Nine days at the Gundicha
 
-When the nine days were over, Jagannatha returned by chariot to His abode. In 1512 the silk ropes broke during the
-carrying, and Mahaprabhu charged the people of Kulina-grama to bring new ones every year for the cleaning of
-Gundicha[^19]. Jagannatha returned to His throne — and the pilgrims went back to their lodgings: four more months of the
-rains with the Lord lay ahead of them[^1][^19].
+For the nine days that Jagannatha is at the Gundicha, Mahaprabhu dined with the nine chief devotees, once with each.
+The others shared out the four months of the rains, and even so there were not enough days, so that two or three would
+invite Him together. In those days His separation left Him. Krishna has come back to Vrindavana, He felt. Morning,
+noon and evening they sang in the temple courtyard. In the garden Vasudeva Datta struck up a new song at every tree,
+and under every tree the Lord danced[^16].
 
-## Did you know?
+After that they went to bathe in the Indradyumna. They stood round Him and clapped the water so that it sounded like
+frogs. They fought with water, man against man. Advaita lost to Nityananda and began to scold. Sarvabhauma took on
+Ramananda Raya, the city's first scholar against the king's former governor, and the two of them went wild like
+children. The Lord laughed. Such respectable, learned men; do tell them to stop. He was speaking to Gopinatha Acharya,
+and Gopinatha was Sarvabhauma's brother-in-law. One drop of Your mercy, he answered, will drown Mount Meru, so what
+can you expect of these two hillocks? All his life Sarvabhauma chewed the oil-cake of dry logic, and now You have
+given him nectar[^17]. At the end Advaita lay down on the water and Mahaprabhu lay down on Him, like Vishnu on
+Shesha[^18].
 
-- For two weeks after the Snana-yatra the temple is closed, and in those days Mahaprabhu went away to Alalanatha[^3].
-- The cotton cushions over which Jagannatha is carried burst under His step[^9].
-- The king of Orissa sweeps the road before the chariot with a golden broom[^10].
-- Fourteen mridangas thundered in the kirtan before the chariot[^11].
-- The king came to the Lord in the garden dressed as a plain Vaishnava[^15].
-- At the Lord's request the silk ropes for Jagannatha were brought from Kulina-grama[^19].
+## Hera-panchami
+
+On the fifth day of the moon, Hera-panchami, Lakshmi rides out of the temple in a golden palanquin, angry at having
+been left behind. Her maids tie up Jagannatha's servants, throw them down at her feet and beat His chariot with
+sticks, and the servants promise: tomorrow we will bring Him to you. Mahaprabhu's companions laughed and hid their
+faces[^19].
+
+Shrivasa was on Lakshmi's side. Look at the wealth of my goddess, he said to Svarupa Damodara, and what have they got
+in Vrindavana? Flowers, twigs, peacock feathers and gunja berries. Your gopis boil milk and churn butter, and my lady
+sits on a throne of jewels. Svarupa answered him in earnest that there the very ground is precious stone and any tree
+will grant any wish, only nobody asks the trees for anything but fruit and flowers. At that Shrivasa roared with
+laughter, clapped his armpits and began to dance[^20].
+
+## The broken rope
+
+After nine days Jagannatha goes back. That year, as He was being carried to the chariot, a silk rope snapped.
+Ramananda Vasu and Satyaraja Khan of Kulina-grama were standing by. The Lord gave them the torn piece and said:
+
+> Look at this, and make the ropes very strong.
+
+In this rope, He added, lives Ananta Shesha. From then on they brought new ones every year[^21].
+
+Nobody was in a hurry to go home. The Bengalis stayed all the four months of the rains and kept Krishna's birthday and
+Dipavali together, and the Lord let them go only after the day in the month of Karttika when Vishnu wakes[^22].
 
 Cards for the article: mc-jagannatha-six-baths, mc-gundicha-cleaning, mc-rathayatra-chariots, mc-king-sweeper,
 mc-hl-king-sweeper, mc-kirtan-groups, mc-mahaprasad, mc-raghava-jhali, mc-ferries-tolls
 
-[^1]: CC Antya 10.12, 10.106; Madhya 15.16; card `mc-ferries-tolls`.
-[^2]: Calendar calculation (Ratha-yatras in the Lord's presence: 1512 — 15 June); Mukherjee, in *The Cult of Jagannath* (1978), p. 311; card `mc-gundicha-cleaning`.
-[^3]: CC Madhya 11.60–63; calendar calculation (Snana-yatra).
-[^4]: CC Antya 1.18–20, 10.12; card `mc-ferries-tolls`.
-[^5]: CC Madhya 11.70–82.
-[^6]: CC Madhya 11.132, 11.180–184.
-[^7]: CC Antya 10.13–40; card `mc-raghava-jhali`.
-[^8]: CC Madhya 12.77–108; card `mc-gundicha-cleaning`.
-[^9]: CC Madhya 13.4–28; card `mc-rathayatra-chariots`.
-[^10]: CC Madhya 13.15–18, 13.60; cards `mc-king-sweeper`, `mc-hl-king-sweeper`.
-[^11]: CC Madhya 13.29–49; card `mc-kirtan-groups`.
-[^12]: CC Madhya 13.50–55.
-[^13]: CC Madhya 13.189–190; cf. Madhya 14.47–58.
-[^14]: CC Madhya 13.193–200.
-[^15]: CC Madhya 13.202–204, 14.4–18.
-[^16]: CC Madhya 14.23–44; card `mc-mahaprasad`.
-[^17]: CC Madhya 14.61–91.
-[^18]: CC Madhya 14.106–139.
-[^19]: CC Madhya 14.244–254.
+[^1]: CC Madhya 13.88–97; the verse quoted is 13.97. *Chapada* is a blow with the open hand.
+[^2]: CC Madhya 1.46–50, 15.40; CC Antya 10.12; card `mc-ferries-tolls`.
+[^3]: Calendar calculation for Puri: full moon of the Snana-yatra on 30 May, chariots on 15 June 1512; P. Mukherjee, *The Cult of Jagannath* (1978), p. 311, assigns the description to the same year; card `mc-gundicha-cleaning`.
+[^4]: CC Madhya 11.60–65; card `mc-jagannatha-six-baths`.
+[^5]: CC Madhya 11.67, 11.105–107, 11.125–132, 11.180–184. How the king watched them from the roof is in the article `puri-prataparudra`.
+[^6]: CC Antya 10.41–49.
+[^7]: CC Madhya 12.79–80, 12.111–118. The temple opened the day after the cleaning (12.204) and the chariots set out the day after that (12.220); card `mc-gundicha-cleaning`.
+[^8]: CC Madhya 12.122–132.
+[^9]: CC Madhya 12.204–219.
+[^10]: CC Madhya 13.4–13; card `mc-rathayatra-chariots`.
+[^11]: CC Madhya 13.15–18, 13.29–53; cards `mc-king-sweeper`, `mc-hl-king-sweeper`, `mc-kirtan-groups`. The verse has *suvarna-marjani*, "a golden broom".
+[^12]: CC Madhya 13.72–86, 13.108, 13.112–131, 13.165–166; the verse quoted is 13.113.
+[^13]: CC Madhya 13.180–187.
+[^14]: CC Madhya 13.193–200; card `mc-mahaprasad`.
+[^15]: CC Madhya 13.201–204, 14.58–65.
+[^16]: CC Madhya 14.66–74, 14.97–99.
+[^17]: CC Madhya 14.75–87.
+[^18]: CC Madhya 14.88–90.
+[^19]: CC Madhya 14.106–107, 14.128–135, 14.209–212.
+[^20]: CC Madhya 14.203–229.
+[^21]: CC Madhya 14.244–253; the verse quoted is 14.250. The verse speaks of one rope (*eka-guti patta-dori*). On the bags and presents the Bengalis carried — card `mc-raghava-jhali`.
+[^22]: CC Madhya 15.16–17, 15.36–39; CC Antya 10.106.
