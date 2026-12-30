@@ -88,9 +88,9 @@ Ramakeli lies right by the capital. When the Lord came there the crowd behind Hi
 Husain Shah questioned his people and gave orders that no one was to touch Him. Then he sent for his private secretary, the
 Dabir-i-khas, and asked what he thought. The secretary told him to ask his own heart[^14].
 
-The secretary was Rupa. His elder brother Sanatana carried the whole administration. They were the eyes and hands of the man whose
-army broke temples in Jagannatha's land. That night the brothers came to the Lord in disguise. They said terrible things about
-themselves, and as they took their leave they advised Him to go soon: the king is respectful, but he is not to be trusted, and one does
+The secretary was Rupa. His elder brother Sanatana carried the whole administration. Both served the man whose
+army broke the temples of Orissa. That night the brothers came to the Lord in disguise. They spoke to Him of their service with
+despair, as of a fall, and as they took their leave they advised Him to go soon: the king is respectful, but he is not to be trusted, and one does
 not go to Vrindavana with a crowd like that[^15]. They, of all people, knew their sultan.
 
 After that Rupa left the service. Sanatana gave out that he was ill and sat at home with pandits over the *Bhagavata*. The
