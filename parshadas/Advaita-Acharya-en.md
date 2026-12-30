@@ -1160,8 +1160,7 @@ Chaitanya.
     Nagadevi, and the late “Advaita-prakasha” calls her Labha Devi.
 [^7]: This is the view of one of the biographies, which its author considers the more probable; Navagrama near Sylhet is
     also named as the birthplace by the “Bhakti-ratnakara.” The “Gaudiya-vaishnava-abhidhana” names the village Laura
-    (Lauda), from which Advaita supposedly moved to Sylhet and then to Shantipura. According to the “Prema-vilasa” and some
-    other lives, He was born in Shantipura itself.
+    (Lauda), from which Advaita supposedly moved to Sylhet and then to Shantipura. According to the “Prema-vilasa” (24.53–79), His parents were living in Shantipura when Nabha-devi conceived, and His childhood was spent in Navagrama, where Raja Divyasimha ruled. Some other lives say He was born in Shantipura itself.
 [^8]: Only these late works give the years of His appearance and departure; the other biographies do not name them. Our
     calendar has no day of His departure.
 [^9]: The late “Advaita-prakasha” names Advaita's teacher as Shanta Vedantavagisha of Purnavati; whether he is the same
