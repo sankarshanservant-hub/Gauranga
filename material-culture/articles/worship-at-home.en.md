@@ -1,165 +1,174 @@
 <!-- GauraLila · article · id: art-worship-at-home · language: en · pair: worship-at-home.ru.md
      Cards for the article — at the end (ids mc-…). Sources — in the footnotes. -->
 
-# How they worshipped at home and in the temple
+# A Jug of Water and Tulasi
 
-*The shalagrama in the Deity's room, tulasi in the middle of the courtyard, the sixteen offerings, copper vessels,
-bhoga behind a curtain, a lamp of five wicks and the ekadashi fast. What service to the Lord looked like in a
-Vaishnava's house — and in the temple.*
+*How the Lord was served at home and in the temple in Mahaprabhu's time: the shalagrama, tulasi, the morning duties,
+the sixteen offerings, bhoga, arati, the great bathing, ekadashi. From the biographies and the* Hari-bhakti-vilasa.
 
-In the biographies the Lord comes into a world where almost every house has worship — but not every worship is of Him.
-Vrindavana dasa writes bitterly that Navadvipa spent its nights singing praises to Mangala-Chandi for the sake of
-wealth, that some proud people honoured the snake goddess, and that huge sums went on lavish pujas and weddings. "Only
-the Vaishnavas" served Krishna, bathed in the Ganga and spoke of Him[^1]. This article is about how that service looked:
-what stood in the Deity's room, what was set on the tray, what the Lord was fed and how He was woken.
+Mahaprabhu was brought a stone from Govardhana Hill. For three years He would not part with it. He held it to His eyes
+and to His heart, He put it on His head, and it was always wet with His tears. Then He gave it to Raghunatha Dasa, who
+lived in Puri on alms[^1].
 
-## The shalagrama in Mishra's house
+> This śilā is Kṛṣṇa’s own Deity form. Serve Him eagerly.
 
-Jagannatha Mishra's house had its own Deity — Sri Damodara, a shalagrama-shila. When one night the jingling of ankle
-bells was heard in the house, and in the morning prints of a child's feet with Vishnu's marks were found on the floor,
-Mishra said: "In our shalagrama Krishna Himself is always present as a child — it is He who walks about the house." He
-told Shachi to prepare rice fried in ghee for the Deity, and next morning meant to bathe Him with *panchagavya*[^2]. The
-prints, of course, were little Nimai's.
+What has a beggar got to serve with? The Lord said that a jug of water would do, and tulasi, eight buds a day, each
+between two leaves. Svarupa Damodara gave him two cloths a span long, a little wooden seat and a jug. Later he added
+sweets, eight cowries' worth a day. Krishnadasa Kaviraja writes that the happiness Raghunatha had from his water and
+tulasi is not found even where all sixteen articles are offered[^2].
 
-A shalagrama is a smooth black stone from the Gandaki river in the Himalayan foothills, with spiral "chakra" marks; the
-best is dark, glossy and about the size of an amalaki fruit. For a Vaishnava it is the Lord Himself, not a sign of the
-Lord: a shalagrama needs no rite of installation, service begins at once, and selling it or setting a price on it is
-forbidden. It is bathed from a conch in a copper vessel, tulasi leaves are placed on it, and the bathing water is
-drunk[^3]. Such a Lord suits a poor brahmana and a wanderer: in the biography a pilgrim who stayed with Mishra carried
-Bala-Gopala and a shalagrama on his neck[^4].
+In temples, and in houses that could afford it, they did offer all sixteen. Water and tulasi were needed there too.
 
-For the Deity a clean room was set apart — the *deva-griha*, "God's house", in Bengali *thakur-ghar*. Lakshmipriya,
-rising at dawn, decorated its floor with patterns — svastikas, conches and discs — and prepared sandal paste, flowers,
-incense, lamps and scented water for Vishnu's service[^5].
+## The shalagrama
 
-## Tulasi in the middle of the courtyard
+In Jagannatha Mishra's house there was a shalagrama-shila, Sri Damodara. When a child's footprints were found on the
+floor, the father decided that it was Krishna coming out of it for a walk. He told Shachi to cook something for Him,
+and meant to bathe Him in *panchagavya* in the morning[^3].
 
-In the middle of a Vaishnava courtyard tulasi grows on a clay pedestal. Young Nimai, back from the Ganga, worshipped
-Vishnu, watered tulasi, walked around her and only then sat down to eat, chanting Hari's name[^6]. Lakshmipriya
-"constantly served tulasi"[^7]. Where a Vaishnava lives, tulasi grows as a whole little grove; a house without tulasi
-and Vaishnavas the *Hari-bhakti-vilasa* compares to a cremation ground[^8].
+A shalagrama is a smooth black stone from the river Gandaki, with coils inside it. A good one is dark and shiny, the
+size of an amalaki fruit. It is the Lord Himself, so no rite is needed to call Him into the stone. A shalagrama must
+not be sold or have a price put on it. It is bathed from a conch over a copper vessel, tulasi is laid on it, and
+afterwards the water is drunk[^4]. One can travel with it. The pilgrim who once dined at Mishra's wore a
+shalagrama and a little Gopala round his neck[^5].
 
-Without tulasi an offering to Vishnu is not complete. "Krishna gives Himself to one who offers Him even a tulasi leaf
-and a palmful of water" — Advaita Acharya understood this verse to mean that Krishna does not know how to repay such a
-gift and so gives Himself. With this thought Advaita daily offered Krishna tulasi buds with Ganga water and called to
-Him loudly — and the Lord came[^9]. As a sannyasi in Puri, Mahaprabhu planted tulasi in a small clay pot and said:
-"Without tulasi I cannot live, like a fish without water." When He walked chanting japa, someone carried tulasi before
-Him, and when He sat down the pot was placed beside Him[^10].
+There are Deities of wood, of metal and of clay, painted ones, and ones made of sand. A painted Deity, says the
+*Hari-bhakti-vilasa*, is not bathed with water but wiped with care[^6].
 
-## A Vaishnava's morning
+A separate clean room was kept in the house for the Deity. There every morning Lakshmipriya drew swastikas, conches
+and discs on the floor, ground sandal, and got ready the flowers, the lamps and the scented water[^7].
 
-The day begins before light. A Vaishnava rises in the "hour of Brahma", about an hour and a half before dawn, and his
-first word is "Krishna, Krishna". He washes hands and feet, chews a tooth twig, rinses his mouth, changes his night
-cloth for a clean one. Then he rings a bell at the Deity's room, wakes the Lord with prayers, removes yesterday's
-flowers — except tulasi — and offers the morning arati. At daybreak he goes to the river chanting the names, and
-returns with flowers and a jar of water[^11]. For worship one wears two clean white cloths and sits on a special seat,
-and marks forehead and body with tilaka of clay — *gopi-chandana*[^12].
+## Tulasi
 
-All these rules are gathered in the *Hari-bhakti-vilasa*, the book Mahaprabhu entrusted to Sanatana Gosvami: how to
-clean the teeth and bathe, how to gather tulasi, how to serve the Deity "with five, sixteen or sixty-four offerings",
-the marks of a shalagrama, how to keep ekadashi[^13].
+Tulasi grows in the yard, on a clay pedestal. When He came back from the Ganga, Nimai worshipped Vishnu, watered her,
+walked round her, and after that sat down to eat[^8]. Where a Vaishnava lives there is a whole little grove of
+her. A house with neither tulasi nor Vaishnavas in it the *Hari-bhakti-vilasa* compares to a place where the dead are
+burned[^9].
 
-## The sixteen offerings
+Advaita Acharya once read a verse which says that Krishna gives Himself to anyone who brings Him a leaf of tulasi and
+a palmful of water. He took it to mean what it says. Krishna is in debt, He has nothing to pay with, and He will give
+Himself. From then on Advaita offered Him tulasi with Ganga water every day, and called out loud. That, says
+Krishnadasa Kaviraja, is why the Lord came[^10].
 
-The Deity is served as the dearest Guest — in the same order in which an honoured guest was received at home. First He
-is offered a seat, then water for washing the feet (*padya*), water with flowers and rice in cupped hands (*arghya*),
-water for sipping (*achamaniya*); then the bath, clothing and sacred thread, sandal paste, flowers and tulasi, incense,
-a lamp, food, water again and betel, and finally obeisances and circumambulation[^14].
+In Puri Mahaprabhu planted a tulasi in a small clay pot. When He walked along repeating the names somebody carried her
+in front of Him, and when He sat down she was put beside Him, and He looked at her. He said that without her He could
+not live, like a fish without water[^11].
 
-The biographies have a scene where this order is seen whole — only in it the one served is Mahaprabhu Himself. On the
-day of the great revelation in Srivasa's house the Lord sat on Vishnu's altar throne, Nityananda raised an umbrella
-over Him, and the devotees offered Him water for feet, hands and mouth, sandal, flowers, incense, lamps, clothing, food
-— each what he could — "with the sixteen offerings", again and again placing on His feet tulasi buds dipped in sandal
-paste[^15].
+## Morning
 
-Worship vessels were of copper: bell bronze, *kansa*, was held not pure enough for the rite. On the left in front of
-oneself stood the conch on its stand and the little cups for water, on the right the saucers with tulasi, sandal and
-flowers; on the left a full water jar, on the right a ghee lamp; behind one's back a bowl for washing hands[^16]. Fresh
-flowers were taken from one's own garden, the market or the forest; they were not smelled — the Lord is the first to
-enjoy their fragrance[^17].
+A Vaishnava gets up an hour and a half or so before dawn, and the first thing he says is "Krishna, Krishna". He
+washes, cleans his teeth with a twig and changes his clothes. He rings a bell at the door of the Deity's room, wakes
+the Lord with prayers, and takes away yesterday's flowers but leaves the tulasi. He shows the lamp. Then he goes to
+the river, and comes back with water and flowers[^12].
 
-## Bhoga and prasada
+One serves in two clean white cloths, a lower and an upper. The forehead and body are marked with *tilaka* of
+*gopi-chandana*, a pale clay brought from Dvaraka[^13]. Flowers for the Lord are not smelled, because He is the
+first to breathe their scent[^14].
 
-The Lord is offered the best the house has: white rice with ghee, payasa, dal, stewed greens, flatbreads, sweets,
-fruit. Meat, fish, onion, garlic and mushrooms a Vaishnava neither offers nor eats. Having set out the bhoga with a
-tulasi leaf, one draws the curtain and leaves, so that the Lord may eat unwatched[^18]. Then water for rinsing the mouth
-is offered three times, and *tambula* — a rolled betel leaf with areca, clove, cardamom and a grain of camphor[^19].
+Mahaprabhu told Sanatana Gosvami to write all this down. In Varanasi He listed for him what was to be in the book: how
+to clean the teeth and bathe, how to gather tulasi and wash the cloth for worship, how to serve the Deity "with five,
+sixteen or fifty articles of offering", how to keep ekadashi[^15]. So the *Hari-bhakti-vilasa* came about, and
+nearly all the rules given here are from it[^16].
 
-What this looked like in practice is shown by the meal at Shantipur. Advaita's wife prepared the offerings and Advaita
-offered them to Vishnu; everything was divided into three portions — one on a metal tray for Krishna, two on huge
-banana leaves for Mahaprabhu and Nityananda. Tulasi flowers were placed on the rice and all the vegetables, and beside
-each portion stood a jug of rose water; the three seats were covered with soft cloth. Then Advaita called everyone to
-arati, after which Krishna was laid to rest[^20]. Only then did the offering become *prasada* — mercy that the guests
-partake of.
+## Sixteen offerings
+
+The Lord is received as a dear guest used to be received in a good house. He is offered a seat, His feet are washed,
+He is given water for His hands and His mouth. He is bathed, dressed, given a sacred thread, anointed with sandal.
+Then come flowers and tulasi, incense, a lamp, food, water again, and betel, and at the end one bows and walks round
+Him[^17].
+
+Once all this was offered to Mahaprabhu Himself. At Shrivasa's He sat down on Vishnu's throne. Nityananda held an
+umbrella over Him, others fanned Him with a chamara, a whisk of yak's tail. The maids carried water. One person gave
+clothes, another an ornament, another a thread, and they laid tulasi dipped in sandal paste on His feet again and
+again[^18].
+
+The vessels for puja are of copper, since bell metal was not thought clean enough for it. On the left stand a conch on
+its stand and little cups of water, on the right the tulasi, sandal, flowers and a burning ghee lamp, and behind, a
+vessel for washing the hands[^19].
+
+## Bhoga
+
+For the Lord they cook the best there is in the house: rice with ghee, dal, greens, flat cakes, sweets, fruit. Meat,
+fish, onion, garlic and mushrooms are not offered. When the food has been set down they go out and draw the curtain,
+so that He may eat undisturbed[^20]. Then He is given water three times to rinse His mouth, a toothpick, a towel,
+and betel with cloves, cardamom and camphor[^21].
+
+In Shantipura Advaita's wife cooked a dinner, and it was divided into three. One part, on a metal tray, was set before
+Krishna, and two on enormous banana leaves waited for Mahaprabhu and Nityananda. There were tulasi buds on everything,
+and a pot of scented water at each place. Advaita offered the food to Krishna and called everyone to the arati, and
+then Krishna was laid down to rest. Only after that did the guests sit down[^22].
 
 ## Arati
 
-After the food offering a bell rings and the conch sounds — arati begins. The priest slowly circles before the Lord a
-ghee lamp of one, five or many wicks, then a conch with water, a cloth, flowers and a chamara whisk; all stand with
-joined palms and then fall prostrate crying "Jaya! Jaya!"[^21]. The bell, according to the *Hari-bhakti-vilasa*,
-"contains all instruments": if there is no music, one rings it[^22]. A yak-tail chamara and an umbrella are held over
-the Deity as over a king[^23].
+A bell is rung, a conch is blown, and the servitor slowly circles a lamp before the Lord, with one wick, or five, or
+more. After the lamp come a conch of water, a cloth, flowers and a fan. Everybody stands with palms joined, and at the
+end they shout "Jaya!" and fall flat on the ground[^23]. If there are no musicians the bell is enough. It has all
+the instruments in it, says the *Hari-bhakti-vilasa*[^24].
 
-## The festival of bathing
+## Nine hundred jars
 
-The great bathing of a Deity is a festival for the whole neighbourhood. When Madhavendra Puri installed Gopala on
-Govardhana, the local brahmanas carried water from the kunda, strained it and filled nine hundred pots; drums and horns
-never ceased and the village women sang. The Deity was cleansed, rubbed with fragrant oil, bathed with *panchagavya*
-and *panchamrita* — milk, yogurt, ghee, honey and sugar — then with water from a hundred vessels and finally with
-scented water from a conch. Then He was dressed, adorned with sandal, tulasi and garlands, incense and lamps were
-offered, food was offered, and after arati everyone bowed down[^24].
+In a thicket by Govardhana Madhavendra Puri found Gopala, Who had been standing a long time in grass and earth. The
+village cut a road to Him. The strongest men lifted Him to the top of the hill. The brahmanas strained nine hundred
+jars of water from Govinda-kunda, drums were beaten, the women sang. Gopala was cleaned, rubbed with oil, and bathed
+in *panchagavya* and then in *panchamrita*, which is milk, yogurt, ghee, honey and sugar. Water from a hundred vessels
+was poured over Him, and last of all scented water from a conch. He was dressed, adorned and fed[^25].
+
+Next day all the rice and dal there was came in from the villages, and a hill of rice was heaped before Him. He ate
+everything, but only Madhavendra saw it. To the others nothing seemed to have gone. Madhavendra himself took a little
+milk in the evening, and that was all he had had that day[^26].
 
 ## Ekadashi
 
-Twice a month, on the eleventh day after the new and the full moon, Vaishnavas fast: they eat no rice, dal or other
-grain, and many eat nothing at all and spend the night singing the names. The Deity is offered full bhoga on that day
-too, but the devotees themselves do not take it[^25]. Little Nimai, pretending to be ill, demanded exactly such a meal,
-prepared for Vishnu by the fasting brahmanas Jagadisha and Hiranya — and they, astonished, gave Him all of it: "How did
-the child know that today is ekadashi?"[^26] Later, as a youth, He asked His mother for a gift: "Do not eat grain on
-ekadashi," — and Shachi promised[^27]. It was on the holy day of Hari-vasara that the night kirtan at Srivasa's
-began[^28].
+Twice a month, on the eleventh day of the moon, Vaishnavas eat no grain or beans, and those who can eat nothing at
+all, and sing the names at night. On this day too the Lord's food is cooked as usual, only they do not eat it
+themselves[^27].
 
-## Did you know?
+Little Nimai burst into tears and said that they could save His life only by bringing Him what Jagadisha and Hiranya
+had cooked that day for Vishnu. These were two brahmanas, friends of His father. Shachi was horrified: that is not
+done. The brahmanas were surprised at something else. How did the child know that today was ekadashi, and that they
+had all that food ready? And they brought Him the lot[^28]. Later He asked Shachi not to eat grain on this day,
+and she promised[^29]. One ekadashi Vishvambhara danced at Shrivasa's from the very break of dawn while the
+devotees sang[^30].
 
-- Jagannatha Mishra took the prints of a child's feet with Vishnu's marks for the play of Krishna from the household
-  shalagrama[^2].
-- Selling a shalagrama or setting a price on it is forbidden[^3].
-- Lakshmipriya drew svastikas, conches and discs on the floor of the Deity's room[^5].
-- In Puri Mahaprabhu kept tulasi with Him in a clay pot: "Without tulasi I cannot live, like a fish without
-  water"[^10].
-- Copper, not bell bronze, was used for the Deity's service[^16].
-- Flowers for the Lord must not be smelled: He enjoys their fragrance first[^17].
+## What the others worshipped
+
+Few people lived like this. Vrindavana Dasa writes bitterly that Navadvipa spent whole nights singing songs of
+Mangala-Chandi, who is asked for wealth, that some worshipped the goddess of snakes, that others set out meat and wine
+for yakshas, and that the money went on weddings. It was only the Vaishnavas, he writes, who served Krishna and talked
+about Him[^31].
 
 Cards for the article: mc-thakur-ghar, mc-hbv-shalagrama, mc-hbv-murti-kinds, mc-tulasi-mancha, mc-tulasi-in-worship,
 mc-hbv-tulasi-grove, mc-hbv-morning-routine, mc-hbv-worship-cloth, mc-hbv-gopichandana, mc-hbv-book,
 mc-shodasha-upachara, mc-puja-copperware, mc-hbv-puja-layout, mc-hbv-flowers-allowed, mc-hbv-bhoga-rules,
 mc-hbv-after-meal, mc-arati, mc-conch-and-bells, mc-chamara-chhatra, mc-abhisheka, mc-ekadashi, mc-chandi-worship
 
-[^1]: CB Adi 2.62–66, 2.76; card `mc-chandi-worship`.
-[^2]: CB Adi 5.10–14; CC Adi 14.8–9; card `mc-thakur-ghar`.
-[^3]: *Hari-bhakti-vilasa* 5.296–308, 5.436–437; card `mc-hbv-shalagrama`.
-[^4]: CB Adi 5.18–20.
-[^5]: CB Adi 14.40–42; card `mc-thakur-ghar`.
-[^6]: CB Adi 8.165–166, 12.100–101; card `mc-tulasi-mancha`.
-[^7]: CB Adi 14.43.
-[^8]: *Hari-bhakti-vilasa* 9.115–124; card `mc-hbv-tulasi-grove`.
-[^9]: CC Adi 3.103–107; CB Adi 2.81–82.
-[^10]: CB Antya 8.154–161; card `mc-tulasi-in-worship`.
-[^11]: *Hari-bhakti-vilasa* 3.20–22, 3.130–156; card `mc-hbv-morning-routine`.
-[^12]: Cards `mc-hbv-worship-cloth`, `mc-hbv-gopichandana` (after the *Hari-bhakti-vilasa*).
-[^13]: CC Madhya 24.327–337; card `mc-hbv-book`.
-[^14]: Card `mc-shodasha-upachara` (order after *Hari-bhakti-vilasa* 11.120–128 and Ward 1863, pp. xliv–xlv).
-[^15]: CB Madhya 9.44–50.
-[^16]: Mukharji, *Art-Manufactures of India* (1888), pp. 157, 186–187; *Hari-bhakti-vilasa* 5.29–31; cards `mc-puja-copperware`, `mc-hbv-puja-layout`.
-[^17]: *Hari-bhakti-vilasa* 7.2–4; card `mc-hbv-flowers-allowed`.
-[^18]: *Hari-bhakti-vilasa* 8.113–151; card `mc-hbv-bhoga-rules`.
-[^19]: *Hari-bhakti-vilasa* 8.220–226; CC Madhya 4.65; card `mc-hbv-after-meal`.
-[^20]: CC Madhya 3.41–59.
-[^21]: CC Madhya 3.58–59, 4.66, 4.80; CB Madhya 6.109; card `mc-arati`.
-[^22]: *Hari-bhakti-vilasa* 6.155–175; card `mc-conch-and-bells`.
-[^23]: CB Madhya 9.45; card `mc-chamara-chhatra`.
-[^24]: CC Madhya 4.55–66; card `mc-abhisheka`.
-[^25]: CB Adi 16.261; *Hari-bhakti-vilasa* 12–13; card `mc-ekadashi`.
-[^26]: CB Adi 6.20–30; CC Adi 14.39.
-[^27]: CC Adi 15.8–10.
-[^28]: CB Madhya 8.138.
+[^1]: CC Antya 6.287–294; the words quoted are from 6.294.
+[^2]: CC Antya 6.296–305.
+[^3]: CB Adi 5.9–15; CC Adi 14.8–9; card `mc-thakur-ghar`.
+[^4]: *Hari-bhakti-vilasa* 5.296–308, 5.436–439; card `mc-hbv-shalagrama`.
+[^5]: CB Adi 5.17–20.
+[^6]: *Hari-bhakti-vilasa* 5.257–259 (after *Bhagavatam* 11.27.12–14); card `mc-hbv-murti-kinds`.
+[^7]: CB Adi 14.40–42; card `mc-thakur-ghar`.
+[^8]: CB Adi 8.165–166, 12.100–101; card `mc-tulasi-mancha` (the look of the pedestal is from later custom).
+[^9]: *Hari-bhakti-vilasa* 9.115–124; card `mc-hbv-tulasi-grove`.
+[^10]: CC Adi 3.103–109; CB Adi 2.81–83.
+[^11]: CB Antya 8.154–161; card `mc-tulasi-in-worship`.
+[^12]: *Hari-bhakti-vilasa* 3.20–22, 3.130–156; card `mc-hbv-morning-routine`.
+[^13]: Cards `mc-hbv-worship-cloth`, `mc-hbv-gopichandana` (after the *Hari-bhakti-vilasa*).
+[^14]: *Hari-bhakti-vilasa* 7.2–4; card `mc-hbv-flowers-allowed`.
+[^15]: CC Madhya 24.327–340.
+[^16]: The compendium was put together by Gopala Bhatta Gosvami, with the commentary *Dig-darshini* by Sanatana Gosvami; sometimes the whole work is ascribed to Sanatana. Card `mc-hbv-book`.
+[^17]: Card `mc-shodasha-upachara` (the order follows *Hari-bhakti-vilasa* 11.120–128 and Ward 1863, pp. xliv–xlv).
+[^18]: CB Madhya 9.39–50; card `mc-chamara-chhatra`.
+[^19]: Mukharji, *Art-Manufactures of India* (1888), pp. 157, 186–187; *Hari-bhakti-vilasa* 5.29–31; cards `mc-puja-copperware`, `mc-hbv-puja-layout`.
+[^20]: *Hari-bhakti-vilasa* 8.113–151; card `mc-hbv-bhoga-rules`.
+[^21]: *Hari-bhakti-vilasa* 8.220–226; CC Madhya 4.65; card `mc-hbv-after-meal`.
+[^22]: CC Madhya 3.41–60.
+[^23]: CC Madhya 3.58–59, 4.66, 4.80; CB Madhya 6.109; card `mc-arati`.
+[^24]: *Hari-bhakti-vilasa* 6.155–175; card `mc-conch-and-bells`.
+[^25]: CC Madhya 4.50–65; card `mc-abhisheka`.
+[^26]: CC Madhya 4.67–80, 4.91.
+[^27]: CB Adi 16.261; *Hari-bhakti-vilasa* 12–13; card `mc-ekadashi`.
+[^28]: CB Adi 6.17–40; CC Adi 14.39.
+[^29]: CC Adi 15.8–10.
+[^30]: CB Madhya 8.138–140.
+[^31]: CB Adi 2.62–76, 2.86–89; card `mc-chandi-worship`.
