@@ -158,7 +158,7 @@ mc-sultan-gauda
 [^18]: «Рияз», p. 112–117; Фиришта — в примечании переводчика там же, p. 113, и у H. Blochmann, *Contributions to the Geography and History of Bengal* (1873). «Рияз» написан в 1788 г., Фиришта — в начале XVII в.
 [^19]: «Рияз», p. 114–118; событие `hv-1418-jalaluddin-jadu`.
 [^20]: «Према-виласа» 24.848–852, 24.1535–1548. О датах — примечание к нашему переводу этой главы.
-[^21]: «Рияз», p. 118–120; Stewart 1813, p. 100–103; события `hv-1437-ilyas-shahi-restored`, `hv-1459-barbak-shah`, `hv-1493-husain-shah-accession`. Подробнее — «Бенгалия Хусейн-шаха и вайшнавы» (`hussain-shah-bengal`).
+[^21]: «Рияз», p. 118–120; Stewart 1813, p. 100–103; события `hv-1437-ilyas-shahi-restored`, `hv-1459-barbak-shah`, `hv-1493-husain-shah-accession`. Подробнее — «Полгода без жалованья» (`hussain-shah-bengal`).
 [^22]: Джаянанда, «Чайтанья-мангала», Надия-кханда, разд. 4, 17–50 (наш перевод); приведены двустишия 25–26 и 45.
 [^23]: Догадка историков (Bhaduri, *Social Formation in Medieval Bengal*, 2001, p. 236–237); событие `hv-1481-fath-shah`.
 [^24]: ЧБ Ади 3.9–13.

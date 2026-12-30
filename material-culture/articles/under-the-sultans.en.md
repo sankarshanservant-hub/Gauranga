@@ -174,7 +174,7 @@ mc-revenue-collector, mc-royal-ministers, mc-pirs-fakirs, mc-prison-sanatana, mc
 [^12]: *Anubhashya* on CC Adi 17.124 (our translation).
 [^13]: CC Antya 6.17–34.
 [^14]: Ibn Battuta, *Travels in Asia and Africa*, tr. H. A. R. Gibb (1929), pp. 267–271.
-[^15]: Event `hv-1500-hindu-officials-court`; article "Husain Shah's Bengal and the Vaishnavas" (`hussain-shah-bengal`).
+[^15]: Event `hv-1500-hindu-officials-court`; article "Six Months without Pay" (`hussain-shah-bengal`).
 [^16]: CC Madhya 15.120–127.
 [^17]: CC Madhya 1.189–198; *Anubhashya* on CC Madhya 1.189 (our translation).
 [^18]: CB Antya 4.67, 4.78.

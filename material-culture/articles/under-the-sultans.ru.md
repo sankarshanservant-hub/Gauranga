@@ -167,7 +167,7 @@ mc-revenue-collector, mc-royal-ministers, mc-pirs-fakirs, mc-prison-sanatana, mc
 [^12]: «Анубхашья» к ЧЧ Ади 17.124 (наш перевод).
 [^13]: ЧЧ Антья 6.17–34.
 [^14]: Ibn Battuta, *Travels in Asia and Africa*, tr. H. A. R. Gibb (1929), p. 267–271.
-[^15]: Событие `hv-1500-hindu-officials-court`; статья «Бенгалия Хусейн-шаха и вайшнавы» (`hussain-shah-bengal`).
+[^15]: Событие `hv-1500-hindu-officials-court`; статья «Полгода без жалованья» (`hussain-shah-bengal`).
 [^16]: ЧЧ Мадхья 15.120–127.
 [^17]: ЧЧ Мадхья 1.189–198; «Анубхашья» к ЧЧ Мадхья 1.189 (наш перевод).
 [^18]: ЧБ Антья 4.67, 4.78.
