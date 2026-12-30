@@ -64,7 +64,7 @@ of both brothers are still there at Ramakeli[^9].
 
 What was worn at court can be pictured from Barbosa. The Portuguese saw the great Muslims of Bengal about 1516: a fine
 white shirt to the ankles, a cloth round the hips under it, a silk sash over it with a dagger mounted in silver, rings
-on the fingers, a cotton cap on the head[^10]. The king's house was of brick, and nearly the whole city, as Pires
+on the fingers, a cotton cap on the head[^10]. The king's house was of sun-dried brick, and nearly the whole city, as Pires
 heard, was made of palm leaves[^11]. There is an article on the capital itself, `gauda-capital`.
 
 ## "Ask your own heart"
