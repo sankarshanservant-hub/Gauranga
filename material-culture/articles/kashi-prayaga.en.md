@@ -1,103 +1,151 @@
 <!-- GauraLila · article · id: art-kashi-prayaga · language: en · pair: kashi-prayaga.ru.md
      Cards for the article — at the end (ids mc-…). Sources — in the footnotes. -->
 
-# Varanasi and Prayaga around 1515
+# No Buyers in Kashi
 
-*Manikarnika ghat and Vishveshvara, Tapana Mishra and the scribe Chandrashekhara, a city of Mayavadi sannyasis and
-"goods no one wants", Triveni in the month of Magha, Vallabha Bhatta across the Yamuna, a dervish at the gate and the
-conversion of Prakashananda. Two cities on the Ganga through which Mahaprabhu passed on His way to Vrindavana and back.*
+*Kashi and Prayaga, the two cities on the Ganga where Mahaprabhu stopped on His way to Vrindavana and back: whose
+guest He was, who laughed at Him, and whom He met there.*
 
-In 1515 Mahaprabhu went through Varanasi to Vrindavana and came back through Prayaga and through Varanasi again[^1].
-These are the two great cities of the middle Ganga, yet quite unlike each other. Kashi is the city of Shiva and of
-philosophers, where people speak of nothing but the six doctrines and where the sannyasis met the Lord with mockery.
-Prayaga is the meeting of the rivers, where hundreds of thousands of pilgrims gather in the month of Magha. The road
-there from Bengal ran through the lands of the Afghan Lodi sultans[^2].
+In Kashi there lived a brahmana from Maharashtra who came every day to look at Mahaprabhu. Once he arrived upset.
+He had been praising the Lord to Prakashananda Sarasvati, the leading sannyasi of the place, and Prakashananda had
+burst out laughing. He had heard of that sentimental Bengali, he said, a pretender and a conjurer who had driven
+even Sarvabhauma out of his mind. In Kashi there would be no buyers for such wares. Three times he called You
+"Chaitanya", the brahmana complained, and not once did he say "Krishna"[^1].
 
-## The city of Shiva
+The Lord smiled. Mayavadis offend Krishna, He answered, and so the name will not come to their tongues, for
+Krishna's name and Krishna Himself are one and the same. As for the wares, He agreed: yes, He had brought them to
+Kashi to sell, nobody was buying, and He would have to take them home. But the load was heavy. If He were given
+even a small price He would let them go right here[^2].
 
-Kashi is India's oldest city; by tradition those who die here are granted liberation. Long flights of ghats descend to
-the Ganga; at Manikarnika people bathe and the dead are burned[^3]. Mahaprabhu came here with Balabhadra Bhattacharya and
-bathed at Manikarnika ghat. Tapana Mishra was bathing there too — a Bengali whom Nimai had known in East Bengal. In tears
-he fell at the Lord's feet, took Him for darshan of Vishveshvara and Bindu-Madhava and then home, where he washed His
-feet and drank that water with his family. While the Lord rested after the meal, Tapana's son Raghu massaged His feet[^4].
+This was in the autumn of 1515. The next morning He left for Mathura, and in the winter He came back.
 
-Tapana's friend came as well, the scribe Chandrashekhara, a Bengali by birth. "My past deeds have made me a resident of
-Varanasi," he said, "but here I hear nothing but the words 'maya' and 'Brahman', and no one talks of anything but the six
-philosophical doctrines"[^5]. The Lord stayed ten days, ate only at Tapana Mishra's, and declined all invitations from
-other brahmanas so as not to associate with the Mayavadi sannyasis[^6].
+## Whose guest He was in Kashi
 
-## "Goods no one wants"
+On reaching the city the Lord went first of all to bathe at Manikarnika ghat. Tapana Mishra was standing in the
+water there and could not believe his eyes. They had known each other a long time. Before He took sannyasa Nimai
+had travelled in East Bengal, and Tapana Mishra had come to ask Him what the goal of life was. He begged to live
+with Him in Navadvipa, but Nimai told him to go to Varanasi and promised that they would meet there[^3].
 
-The best-known sannyasi of the city was Prakashananda Sarasvati, a teacher of Vedanta. A brahmana from Maharashtra, having
-seen the Lord, told Prakashananda about Him, and he laughed: "I have heard of this sentimental Bengali sannyasi. He only
-dances and sings; here in Kashi His sentimentality will have no success"[^7]. The brahmana returned to the Lord and said
-in pain: "He said Your name 'Chaitanya' three times, but not once 'Krishna'." The Lord answered that Mayavadis cannot
-pronounce Krishna's name, for the name of Krishna is non-different from Krishna Himself, and added with a smile: "I
-brought to Kashi the rarest goods — ecstatic love, but here I found no buyers"[^8]. For a Gaudiya Vaishnava this scene
-is the key to the Kashi of the age: its learning is great, but the denial of God's personhood closes the heart to the
-holy name.
+Tapana Mishra took Him to Vishveshvara, Lord Shiva, the master of Kashi, then to Bindu-Madhava, and then home. He
+washed His feet and danced for joy, waving his chadar. The cooking was done by Balabhadra, who had walked with the
+Lord from Puri. After the meal the Lord lay down, and Raghu, the son of the house, massaged His feet. Raghu grew up
+and came to Him in Puri, and he is now known as Raghunatha Bhatta Gosvami[^4].
 
-## Prayaga in the month of Magha
+Chandrashekhara came running. He was a Bengali too, of a physician family, and made his living by copying
+manuscripts. He wept, and then he began to complain. Here you hear nothing but "maya" and "Brahman", and they talk
+of nothing except the six philosophies. It was a good thing that Tapana Mishra told him about Krishna[^5]. The two
+of them persuaded the Lord to stay on, and He was there ten days. He ate only at Tapana Mishra's. Other brahmanas
+were told each time that He had already been invited, because He did not want to eat with the Mayavadi
+sannyasis[^6].
 
-From Vrindavana the companions hurried the Lord to Prayaga to be in time for the bathing of the month of Magha, when the
-sun enters Capricorn[^9]. Prayaga, "the king of holy places", is where the bright Ganga meets the dark-blue Yamuna. The
-Lord stayed right by the Triveni, bathed at the confluence for ten days and danced before Bindu-Madhava in front of
-crowds; Kaviraja says that the Ganga and the Yamuna cannot flood Prayaga, but the Lord flooded it with love[^10].
+Kashi is held to be the city of Shiva. People believe that whoever dies here is liberated, and at Manikarnika they
+both bathe and burn the dead. The Englishman Fitch saw Kashi some seventy years after the Lord. At dawn men and
+women went into the Ganga, while old men on platforms of earth handed them three or four blades of kusha grass each
+and put a mark on their foreheads. Nobody was let into a temple with shoes on, and lamps burned before the Deities
+all the time[^7]. Most of the stone ghats one sees there now are later, and we do not really know what the bank
+looked like in 1515.
 
-Here, in the house of a South Indian brahmana, Rupa and his brother Anupama found Him: holding tufts of grass between
-their teeth as a sign of humility, they fell at His feet[^11]. Across the Yamuna, in the village of Adaila, lived the
-learned Vallabha Bhatta. He came for the Lord and took Him home by boat; in the middle of the Yamuna Mahaprabhu leapt into
-the water in ecstasy, and the devotees pulled Him back with difficulty[^12]. When Vallabha wanted to approach Rupa and
-Anupama, they drew back: "We are of low birth, do not touch us" — and Vallabha, hearing them chant Krishna's names
-without cease, replied that one on whose tongue His name dwells is worthy of worship even if born among dog-eaters[^13].
+## Prayaga
+
+It was Balabhadra who took the Lord away from Vrindavana. He was afraid that the Lord would jump into the Yamuna
+again, and he was worn out by the people who came from morning till night to invite Him. The month of Magha was
+beginning, and Balabhadra said that if they left at once they would be in Prayaga for Makara-sankranti. The Lord
+did not want to go. You brought Me to Vrindavana, He answered, so now take Me where you like[^8]. They walked along
+the Ganga through the lands of Sultan Sikandar Lodi. Krishnadasa and the brahmana from Mathura saw Him all the way
+to Prayaga, because Balabhadra did not know the Muslims' language and anything can happen on the road[^9].
+
+At Prayaga the Yamuna runs into the Ganga. The place where they meet is called Triveni, and in Magha huge crowds
+bathe there. The Lord went there for ten days, and lodged close by. Prayaga has a Bindu-Madhava too. He sang and
+danced before Him, and all who had come sang with Him, wept, and rolled on the ground. Krishnadasa Kaviraja says
+that the Ganga and Yamuna never managed to flood Prayaga, but He did[^10].
+
+Rupa and his younger brother Anupama got there too, both not long out of the service of the sultan of Bengal. They
+kept clear of the crowd, waited until a brahmana from the South had invited Him to dinner, and came in with grass
+between their teeth. The first thing the Lord asked about was Sanatana. In prison, said Rupa. Not any more, He
+replied, he and I shall be meeting soon. Then for ten days He taught Rupa at Dashashvamedha ghat, where it was
+quieter[^11].
+
+## Vallabha Bhatta's boat
+
+Across the Yamuna, in the village of Adaila, lived Vallabha Bhatta, a learned brahmana. He came to pay his respects
+and wanted to embrace Rupa and Anupama, but the brothers drew back: we must not be touched. The Lord began to test
+him. Quite right, He said, do not touch them, you are of a noble family and they are low. Bhatta saw what He was
+driving at. The name of Krishna is on their lips, he said, so how can they be low? They are better than
+anyone[^12].
+
+He took them all home to dinner. In the middle of the river the Lord saw the dark water, cried out, and jumped.
+They pulled Him back in, and He started dancing, and the boat rocked and began to fill. They only just made it
+across. Bhatta went to the ghat with Him himself, to be on the safe side, and afterwards massaged His feet himself.
+The whole village wanted to invite the Lord. Bhatta would not have it: He will jump into the Yamuna again. Anyone
+who likes may invite Him in Prayaga. And he took Him back[^13].
+
+When they parted Rupa asked to be taken along. The Lord sent him to Vrindavana, which is not far from there, and
+told him to come to Puri later. He got into the boat, and Rupa fell unconscious[^14].
 
 ## A dervish at the gate
 
-On the way back the Lord stayed in Varanasi at Chandrashekhara's house. One day He said: "There is a Vaishnava at your
-gate, call him in." Chandrashekhara went out and came back: "There is no Vaishnava there, only some dervish." It was
-Sanatana, escaped from the sultan's prison, in the dress of a Muslim beggar. The Lord ran out into the courtyard and
-embraced him[^14]. At His request Chandrashekhara shaved Sanatana, took him to the Ganga and gave him new cloth, but
-Sanatana would not accept it; Tapana Mishra gave him an old dhoti, and on the bank of the Ganga Sanatana traded his
-costly woollen blanket with a Bengali pilgrim for a worn-out wrap[^15]. For two months the Lord instructed Sanatana in
-Varanasi, revealing to him all the conclusions of bhakti[^16].
+Chandrashekhara dreamed that the Lord was coming, and early in the morning he went out of the city to meet Him.
+This time the Lord lodged with him, and ate, as before, at Tapana Mishra's[^15].
 
-## Kashi sings Krishna's name
+One day He said to His host: there is a Vaishnava at your gate, call him in. Chandrashekhara went and came back.
+There was no Vaishnava, only some dervish sitting there. That was Sanatana. The Lord ran out into the courtyard and
+embraced him, Sanatana begged Him not to touch him, and both of them wept. Chandrashekhara took him to be shaved
+and to bathe[^16]. For two months the Lord taught him here[^17]. How He kept glancing at Sanatana's expensive
+blanket is told in `sannyasi-life`.
 
-The brahmana from Maharashtra invited all the sannyasis of Varanasi to his house and begged the Lord to come. Mahaprabhu
-washed His feet and sat right on the ground by the washing place — and showed such effulgence that the sannyasis rose
-from their seats, and Prakashananda himself took Him by the hand and seated Him in the middle of the assembly[^17]. Later,
-when the Lord was dancing before Bindu-Madhava after bathing at Panchanada, Prakashananda came there with all his
-disciples, began to sing the holy name and confessed: "I criticised You many times before, but now, touching Your feet,
-I am purified"[^18]. The sannyasis of Kashi began to study the *Bhagavatam*, the whole city sang Krishna's name, and
-crowds streamed to the Lord's house. After five days He left for Puri alone, through the jungle[^19].
+## Prakashananda
 
-## Did you know?
+The sannyasis, meanwhile, went on laughing: He knows no Vedanta, He sings and dances with other sentimental people
+like Himself. Tapana Mishra and Chandrashekhara said that they could not listen to it any longer and would sooner
+die. Just then a brahmana came who had invited all the sannyasis of Varanasi to his house. He knew that the Lord
+did not go among them, and he asked all the same. The Lord smiled and agreed[^18].
 
-- Tapana Mishra met the Lord by chance — both were bathing at Manikarnika ghat[^4].
-- Chandrashekhara complained that in Kashi one heard nothing but the words "maya" and "Brahman"[^5].
-- The Lord said He had brought to Kashi goods no one wanted — love for Krishna[^8].
-- In a boat in the middle of the Yamuna Mahaprabhu leapt into the water in ecstasy[^12].
-- In Varanasi Sanatana was first taken for a Muslim dervish[^14].
-- Prakashananda, who had laughed at the Lord, himself sang Krishna's name before Bindu-Madhava[^18].
+He came in, bowed to everyone, washed His feet, and sat down on the ground right there, at the washing place. Such
+a radiance came from Him that the sannyasis stood up. Prakashananda went to Him: why are You sitting in an unclean
+place? I am of a lower sampradaya, the Lord replied, it is not fitting for Me to sit with you. Prakashananda took
+Him by the hand and seated Him in the middle. Then he asked why He, a sannyasi, sang instead of studying Vedanta.
+The Lord said that His guru had thought Him a fool and told Him to repeat the name of Krishna. After that they
+talked about Vedanta for a long time. At the end the sannyasis asked His forgiveness and sat down to dinner, with
+Him in their midst[^19].
+
+On another day He was coming from His bath at Panchanada and began to dance in the courtyard of Bindu-Madhava's
+temple. Sanatana, Tapana Mishra, Chandrashekhara and Paramananda Kirtaniya sang. Prakashananda heard it, came with
+his pupils, and sang too: "Hari! Hari!" The Lord stopped and bowed to him, and he took hold of His feet. The
+blasphemy he had spoken before, he said, had all been destroyed by the touch of those feet[^20]. From then on the
+sannyasis there took up the *Bhagavatam*.
+
+At home the Lord remembered His wares. He told His friends that they had not sold here, and that they could not be
+carried back home either[^21]:
+
+> I would have carried the load back, but you were all grieved; so, by your wish, I have given it away free of
+> charge.
+
+People poured into Varanasi from all around. When He walked to the Ganga or to Vishveshvara they stood along both
+sides of the road. On the sixth day He set out before it was light. Five of them followed and begged to go with Him
+to Puri. Come later, He said, but now I shall go alone, through Jharikhanda. Sanatana He sent to Vrindavana[^22].
+Vrindavana itself has its own article, `vrindavan-1515`.
 
 Cards for the article: mc-varanasi, mc-prayaga, mc-prison-sanatana
 
-[^1]: CC Madhya 17.82–146, 18.143–158, 19.38–97, 20.45–80, 25.1–175; table of rulers.
-[^2]: Event `hv-1476-jaunpur-bahlul`; table of rulers (1515: Sikandar Lodi).
-[^3]: Fitch (1586), in Ryley, *Ralph Fitch* (1899), pp. 104–109; card `mc-varanasi`.
-[^4]: CC Madhya 17.82–91.
-[^5]: CC Madhya 17.92–96.
-[^6]: CC Madhya 17.99–103; Adi 7.45–46.
-[^7]: CC Madhya 17.101–121.
-[^8]: CC Madhya 17.122–145.
-[^9]: CC Madhya 18.143–158; card `mc-prayaga`.
+[^1]: CC Madhya 17.101–127.
+[^2]: CC Madhya 17.129–132, 17.143–146.
+[^3]: CC Madhya 17.82–85; CB Adi 14.116–155.
+[^4]: CC Madhya 17.86–90; CC Antya 13.89–101.
+[^5]: CC Madhya 17.91–97. In CC Adi 7.45 he is called a shudra.
+[^6]: CC Madhya 17.98–103, 19.251.
+[^7]: Fitch (1586), in Ryley, *Ralph Fitch* (1899), pp. 104–109; card `mc-varanasi`.
+[^8]: CC Madhya 18.139–154.
+[^9]: CC Madhya 18.215–218; event `hv-1476-jaunpur-bahlul`; table of rulers.
 [^10]: CC Madhya 18.222, 19.38–43, 19.60; card `mc-prayaga`.
-[^11]: CC Madhya 19.44–57.
-[^12]: CC Madhya 19.61–80.
-[^13]: CC Madhya 19.65–72.
-[^14]: CC Madhya 20.45–54; card `mc-prison-sanatana`.
-[^15]: CC Madhya 20.67–89.
-[^16]: CC Madhya 25.3.
-[^17]: CC Adi 7.54–65.
-[^18]: CC Madhya 25.59–73.
-[^19]: CC Madhya 25.159–174.
+[^11]: CC Madhya 19.36–37, 19.41–60, 19.114–135.
+[^12]: CC Madhya 19.61–73.
+[^13]: CC Madhya 19.77–91, 19.109–113.
+[^14]: CC Madhya 19.238–243.
+[^15]: CC Madhya 19.244–245; CC Adi 7.45–46.
+[^16]: CC Madhya 20.45–54, 20.70; card `mc-prison-sanatana`.
+[^17]: CC Madhya 25.3; CC Adi 7.47–48.
+[^18]: CC Adi 7.40–57; CC Madhya 25.5–15.
+[^19]: CC Adi 7.58–74, 7.144–151.
+[^20]: CC Madhya 25.59–73, 25.159.
+[^21]: CC Madhya 25.160–163; the verse quoted is 25.163.
+[^22]: CC Madhya 25.166–177.
