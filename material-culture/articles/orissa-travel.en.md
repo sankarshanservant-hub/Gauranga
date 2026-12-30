@@ -1,115 +1,117 @@
 <!-- GauraLila · article · id: art-orissa-travel · language: en · pair: orissa-travel.ru.md
      Cards for the article — at the end (ids mc-…). Sources — in the footnotes. -->
 
-# How people travelled in Orissa
+# The New Boat
 
-*The Gajapati's land and its roads, send-offs and prasada sent after the traveller, the royal order for huts in every
-village, a new boat on the Chitrotpala, the border post and the by-paths through the jungle. How Mahaprabhu travelled
-through Orissa — and how His companions did.*
+*How Mahaprabhu went through Orissa from Puri to Bengal: the farewells, the lodgings, the prasada sent after Him, the
+river crossings. And how such a journey differed from an ordinary one.*
 
-The road from Bengal to Puri has its own article (`road-to-puri`). This one is about Orissa itself: how people moved
-through it, who saw whom off, who fed and ferried the traveller, and how a sannyasi's journey differed from a
-dignitary's. The biographies have three detailed accounts of such journeys: the Lord's departure for the South in 1510,
-His journey to Bengal in 1514, and His secret departure for Vrindavana through the forests of Jharikhanda[^1].
+Gadadhara Pandita had taken a vow never to leave Puri, and he served Gopinatha there. But Mahaprabhu was leaving for
+Bengal, and Gadadhara made ready to go with Him. The Lord forbade it. "Wherever You are, that is Nilachala," said
+Gadadhara, "and my vow can go to hell." You will give up your service, the Lord answered, and the fault will be Mine.
+No, all the fault is mine, said Gadadhara. And I'm not going with You, I shall go by myself, to see Mother Shachi.
 
-## A land of temples
+And by himself he went. At Katak the Lord sent for him. He was pleased, writes Krishnadasa Kaviraja, but He spoke
+angrily, holding Gadadhara by the hand. You want to be with Me because it makes you happy, and it gives Me pain. If
+you want Me to be happy, go back, and swear by Me that you won't say another word. He got into the boat and was gone,
+and Gadadhara fell senseless on the bank. Sarvabhauma got him to his feet, and the two of them went back to Puri
+grieving[^1].
 
-Crossing the border, a Bengali entered a country where temples were built of stone, not of clay and bamboo, and where
-people spoke Oriya. The road north from Puri is a chain of shrines and towns: Bhuvaneshvara, the city of Shiva, with the
-Bindu-sarovara lake; Cuttack on the broad Mahanadi, the king's capital, with the temple of Sakshi-Gopala; Yajapura on
-the Vaitarani, "the city of brahmanas", where every building is a temple; Remuna with its Gopinatha; then Bhadrak and the
-border rivers[^2]. South of Puri the road ran along the sea: Alalanatha, Kurma-kshetra, Jiyada-Nrisimha and at last the
-Godavari, where the king's governor Ramananda Raya ruled at Vidyanagara[^3].
+This was in the autumn of 1514, or by another reckoning 1513. The Lord meant to go to Vrindavana by way of Bengal, so
+as to see His mother and the Ganga. For two years they had talked Him into waiting, and then they begged Him at least
+to wait out the rains. He set off on Vijaya-dashami[^2].
 
-Distance was measured in *kroshas* — originally the distance a shout carries, about three or four kilometres; four
-kroshas make a *yojana*[^4]. A walker covered several kroshas a day.
+## Seeing off
 
-## Send-offs
+In Orissa a man who was leaving was not let go at the door. All Puri went after the Lord, and He had trouble sending
+people home. At Bhavanipura Ramananda Raya caught up with Him, in a palanquin, which is how high officials travel. At
+the Godavari, too, he had once come to the river in a palanquin, with musicians. The Lord Himself went on foot.
+Vaninatha sent prasada after Him, and from then on messengers with Jagannatha's prasada overtook Him every day, by the
+king's order. In the morning He would bathe, eat with His companions, get up, call out "Hari! Hari!" and on they
+went[^3].
 
-In Orissa a traveller was not let go alone. When the Lord left for the South, all the devotees went with Him as far as
-Alalanatha, and Gopinatha Acharya caught up with them bringing cloth and Jagannatha's prasada. Sarvabhauma had prepared
-four sets of cloth for Him and begged Him to meet Ramananda on the Godavari[^5]. When in 1514 the Lord set out for
-Bengal, He sent the Puri devotees home only with difficulty at Bhavanipura; there Ramananda Raya arrived by palanquin,
-and Vaninatha sent prasada[^6]. The difference is plain at once: the dignitary rides in a palanquin on the bearers'
-shoulders, a mark of rank (on the Godavari too Ramananda came to the river by palanquin, with musicians and brahmanas),
-while the sannyasi walks with staff and water pot[^7].
+Ramananda Raya went with Him all the way to Remuna, which is almost at the border. Day and night they talked of
+Krishna. When the time came to part Ramananda collapsed, and the Lord laid his head in His lap and wept[^4].
 
-## The royal order
+## A house in every village
 
-At Cuttack, where the Lord rested in a garden under a bakula tree, Prataparudra himself came to Him and fell weeping at
-His feet. Leaving the garden, the king sent an order to all his governors: "In every village build five or seven new
-houses, fill them with food and all that is needed, and serve Sri Chaitanya day and night." He charged two ministers,
-Harichandana and Mangaraja, with carrying it out[^8]. Every day messengers from Jagannatha's temple brought prasada after
-the Lord; He took it with His companions and at once moved on, crying "Hari! Hari!"[^9].
+There were no inns in Orissa, any more than in Bengal. People slept at a temple, in a garden or under the awning by a
+pond, and a sannyasi would usually be met and asked home by one of the brahmanas[^5]. This time the king took a hand.
+At Katak the Lord had dined with a brahmana and fallen asleep in a garden, under a bakula tree. Ramananda Raya went to
+fetch Prataparudra. They had met already at the Ratha-yatra, and now the Lord got up and embraced him. When he came
+out of the garden the king wrote an order and sent it to his governors:
 
-This is what travel looked like when the royal will stood behind it: new huts in every village, stores, an escort of
-dignitaries. The king's men accompanied the Lord as far as Yajapura, Ramananda as far as Remuna, where at parting he fell
-unconscious[^10].
+> In every village build new lodgings, five or seven houses, and fill them with everything needful.
 
-## Crossings
+They were to serve the Lord day and night, and to see that it was done the king sent two ministers, Harichandana and
+Mangaraja. They went with Him as far as Yajapura. And in every village the house really was there[^6].
 
-The rivers of Orissa are wide, and there were no bridges over them. Prataparudra ordered: "Wait with a new boat on the
-bank of every river where Sri Chaitanya will bathe or cross, and at each such place set up a memorial pillar — let it
-become a place of pilgrimage"[^11]. In the evening the noblewomen of Cuttack rode out on elephants to the Chitrotpala and
-bowed to the Lord from afar as He bathed; then He crossed on the new boat and on a bright full-moon night reached
-Chaturdvara[^12].
+## Across the river
 
-Here too came the scene with Gadadhara Pandita. He had vowed never to leave Puri, but followed the Lord "not for Your
-sake, but to see mother Shachi". At Cuttack the Lord told him to go back: "If you want Me to be happy, return" — and
-sailed off, while Gadadhara fell unconscious on the bank[^13].
+There are many rivers on this road, wide ones, without bridges. The king ordered a new boat to be kept ready at each,
+and a pillar to be set up wherever the Lord should bathe or cross. Let it be a great tirtha, he said, and I shall
+bathe there every day, and there may I die[^7].
+
+The Lord left Katak in the evening. So that the queens could see Him, the king put them on elephants, in covered
+tents, and the elephants stood in a line along the road. The Lord bathed in the river Chitrotpala, as the Mahanadi is
+called at Katak. The women bowed to Him from a distance, repeating "Krishna" and weeping. Then He got into the new
+boat and crossed by moonlight to Chaturdvara, where new houses were waiting for Him too[^8].
+
+## The toll post
+
+More than four years earlier, when the Lord was on His way to Puri for the first time, no king had given any orders
+about Him. One day at dawn He was stopped by a toll-collector, a *dani*. How many of you are there, he asked. I am
+alone, said the Lord, I have nobody in this world and I am nobody's. And He wept. The toll-collector told Him He might
+pass, but the others must pay. The Lord said "Govinda!", went on a little way and sat down.
+
+His companions were frightened at first that He would leave them, and then they began to look at each other and smile.
+Nityananda calmed them: He isn't going anywhere without us. You are no sannyasis, the toll-collector told them, so
+there is something owing from you. But the Lord sat there at a distance with His head bowed, weeping so hard that the
+man fell to thinking. People don't weep like that. He bowed and asked again in another tone: who are you, and whose
+people are you? Tell me truly. They said His name and wept themselves. Then the toll-collector wept as well, and let
+them all through[^9].
+
+On an ordinary journey you paid. For the Bengalis who came to Puri every year this was done by Shivananda Sena, and
+once he was held at the toll post himself[^10].
+
+## The country
+
+To a Bengali everything in Orissa was strange. The houses are thatched here too, but the temples are of stone, and so
+tall that they were known about at Akbar's court. The same court recorded a hundred and twenty-nine stone forts in
+Orissa[^11]. The language is Oriya. At Bhubaneswar there is a temple of Shiva with rows of lamps burning all round it,
+and the linga is bathed with water without a pause. The towns and holy places along the road are listed in the article
+on the way to Puri (`road-to-puri`), and the Lord's journey south, through Alalanatha and Kurma-kshetra to the
+Godavari, is in the article `south-india-1510`.
+
+Roads were measured by shouting. A *krosha* is as far as a shout will carry, some three or four kilometres, and there
+are four kroshas in a *yojana*[^12].
 
 ## The border
 
-At the northern border of Orissa the king's governor met the Lord and warned Him: beyond lay the lands of a Muslim ruler
-as far as Pichhalda; no one dared even to cross the river. But the ruler's spy, who had slipped into the post in
-disguise, returned to his master singing Krishna's name — and the ruler himself came to the Lord unarmed with seven
-servants, made friends with the Oriya governor and next morning sent decorated boats. The Lord was seated in a boat with
-a cabin in the middle, and ten guard boats went alongside for fear of robbers, past the dangerous Mantreshvara river and
-beyond[^14]. That this border saw war for years is told in the card on the Gauda–Orissa war[^15].
+Beyond Remuna Prataparudra's land came to an end. The governor received the Lord with honour and asked Him to wait.
+The country ahead belonged to a Muslim ruler who drank, and nobody went across the river. How that ruler came to the
+Lord of his own accord, unarmed, and took Him on in his own ship is told in the article on the war
+(`war-gauda-orissa`). To the boatman who brought Him all the way to Panihati the Lord gave His own wrap[^13].
 
-## By-paths
-
-The Lord left for Vrindavana quite differently. He wanted no large retinue and took only Balabhadra Bhattacharya with
-a servant: "Balabhadra will beg alms and cook, and the servant will carry Your cloth and water pot," Svarupa said.
-Rising at the end of the night, the Lord slipped out of Puri secretly, avoiding the main road, left Cuttack on His
-right and went straight through the jungle[^16]. So the biographies show two roads through Orissa: along the highway,
-with royal huts, boats and runners bringing prasada, and by secret paths, with one companion, alms and the forest all
-round.
-
-## Villages on the way
-
-On the road south the Lord, walking alone with Krishnadasa, asked everyone He met to say "Hari", and they, going back to
-their village, began themselves to sing Krishna's names, so that whole villages became Vaishnava[^17]. Travellers spent
-the night at a temple, in a grove, by a tank or in the house of a brahmana who came out himself to invite the
-sannyasi[^18].
-
-## Did you know?
-
-- King Prataparudra had new houses built for the Lord in every village on His way[^8].
-- Jagannatha's prasada caught up with Mahaprabhu by runner every day of the journey[^9].
-- Where the Lord bathed or crossed, the king had memorial pillars set up[^11].
-- The noblewomen of Cuttack watched the Lord from afar, seated on elephants[^12].
-- A Muslim ruler ferried the Lord across the border river in a cabin boat guarded by ten vessels[^14].
-- The Lord left for Vrindavana secretly at the end of the night, leaving Cuttack on His right[^16].
+The next autumn He set out for Vrindavana again, and this time He told nobody but two friends. He left at the end of
+the night and turned off the main road at once. In the morning they looked for Him all over Puri, until Svarupa
+Damodara asked them to stop. He left Katak on His right. Nobody had built houses with provisions there. He went
+through the forest with two brahmanas, and was happy[^14]. That journey is in the article `vrindavan-1515`.
 
 Cards for the article: mc-orissa-towns, mc-length-distance, mc-pilgrim-on-foot, mc-palanquin, mc-lodging-on-road,
 mc-gauda-orissa-war, mc-ferries-tolls, mc-chaturmasya
 
-[^1]: CC Madhya 7, 16, 17; table of rulers (1510 — the South; 1514 — Puri → Gauda (Ramakeli) → Puri).
-[^2]: CB Antya 2.280–302; CC Madhya 5.3–5, 16.99–100, 16.150–156; card `mc-orissa-towns`.
-[^3]: CC Madhya 7.76, 7.113; 8.2, 8.11–15.
-[^4]: CC Madhya 5.146; card `mc-length-distance`.
-[^5]: CC Madhya 7.60–86.
-[^6]: CC Madhya 16.96–98.
-[^7]: CC Madhya 8.14–15, 16.98, 17.19; cards `mc-palanquin`, `mc-pilgrim-on-foot`.
-[^8]: CC Madhya 16.100–113.
-[^9]: CC Madhya 16.123–126.
-[^10]: CC Madhya 16.150–154.
-[^11]: CC Madhya 16.114–116.
-[^12]: CC Madhya 16.117–122.
-[^13]: CC Madhya 16.130–147.
-[^14]: CC Madhya 16.156–200.
-[^15]: Card `mc-gauda-orissa-war`; CB Antya 2.11–13, 2.95–102.
-[^16]: CC Madhya 17.15–25.
-[^17]: CC Madhya 7.39, 7.97–100.
-[^18]: CC Madhya 8.8, 16.152; card `mc-lodging-on-road`.
+[^1]: CC Madhya 16.130–147; the verse quoted is 16.131. *Amara shapatha* in 16.141 is an adjuration by the speaker.
+[^2]: CC Madhya 16.86–96; the year is disputed, see the article `war-gauda-orissa`. The rains — card `mc-chaturmasya`.
+[^3]: CC Madhya 16.96–99, 16.123–125, 8.14; cards `mc-palanquin`, `mc-pilgrim-on-foot`.
+[^4]: CC Madhya 16.151–155.
+[^5]: CC Madhya 8.8, 8.48; card `mc-lodging-on-road`.
+[^6]: CC Madhya 16.100–113, 16.126, 16.150–152; the verse quoted is 16.111.
+[^7]: CC Madhya 16.114–115.
+[^8]: CC Madhya 16.116–122. On the Chitrotpala — Shrila Bhaktivinoda Thakura, *Amrita-pravaha-bhashya* on verse 119. The night in the verse is moonlit (*jyotsnavati*); a full moon is not mentioned.
+[^9]: CB Antya 2.164–185; card `mc-ferries-tolls`.
+[^10]: CC Antya 1.20, 10.12; card `mc-ferries-tolls`. How he was held up while Nityananda waited hungry is in the article `road-to-puri`.
+[^11]: *Ain-i Akbari* (1590s); CB Antya 2.307–311; card `mc-orissa-towns`.
+[^12]: CC Madhya 5.146; card `mc-length-distance`.
+[^13]: CC Madhya 16.156–202; card `mc-gauda-orissa-war`.
+[^14]: CC Madhya 17.3–24.
