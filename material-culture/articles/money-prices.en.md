@@ -38,7 +38,7 @@ her mistress threatens to cut off her nose over such accounts[^5].
 ## Silver, gold and the "coins" of the biographies
 
 Above the small change stood the silver **tanka**, ancestor of the rupee; Bengalis still call the rupee "taka". The
-sultans of Gauda struck it with Arabic legends and no images; Husain Shah's tanka weighed about eleven grams[^6]. Only
+sultans of Gauda struck it with Arabic legends and no images; Husain Shah's tanka weighed a little over ten grams[^6]. Only
 a lawful ruler could strike coin: a new sultan's first act was to have his name struck on silver and recited in the
 Friday prayer. It is said that the old coins were then gathered from the markets, melted down and restruck — so when
 Nimai was a boy the purses held Husain Shah's coins, and by the end of His earthly pastimes those of his son Nusrat

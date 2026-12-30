@@ -1597,6 +1597,7 @@
    "ev-lord-ancestors-jajpur"
   ],
   "events": [
+   "hv-1434-kapilendra-accession",
    "hv-1450-kapilendra-gita-govinda-order",
    "hv-1466-kapilendra-ornaments",
    "hv-1467-purushottama-accession"
@@ -2602,6 +2603,530 @@
   ],
   "events": [
    "hv-1765-holwell-bishnupur"
+  ]
+ },
+ {
+  "id": "hp-vallala-sena",
+  "layer": "context",
+  "ru": "Валлала Сена (Баллал Сен)",
+  "en": "Vallala Sena (Ballal Sen)",
+  "life": "правил ок. 1159–1179",
+  "role": {
+   "ru": "царь Бенгалии из дома Сенов",
+   "en": "king of Bengal of the Sena house"
+  },
+  "summary": {
+   "ru": "Отец Лакшманы Сены, царь-книжник, под чьим именем дошли «Дана-сагара» и «Адбхута-сагара». Поздние родословные книги приписывают ему кулинизм — деление брахманов и каястхов по чинам знатности; грамоты Сенов об этом молчат.",
+   "en": "Father of Lakshmana Sena and a man of books, under whose name the Danasagara and Adbhutasagara survive. Late genealogical books credit him with kulinism, the ranking of brahmanas and kayasthas; the Sena charters are silent about it."
+  },
+  "sources": [
+   "Banerji, The Palas of Bengal (1915), p. 105–107"
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1160-vallala-sena-kulinism"
+  ]
+ },
+ {
+  "id": "hp-lakshmana-sena-hist",
+  "layer": "context",
+  "ru": "Лакшмана Сена",
+  "en": "Lakshmana Sena",
+  "life": "правил ок. 1179–1206",
+  "role": {
+   "ru": "царь Бенгалии; последний, кто держал двор в Навадвипе",
+   "en": "king of Bengal, the last to keep court at Navadvipa"
+  },
+  "summary": {
+   "ru": "Историческая справка. Сын Валлалы Сены; при нём писали Умапатидхара, Говардхана, Дхойи и Джаядева. Даже летописец победителей называет его очень великим раем: он никого не притеснял, а наименьшим его даром был лакх каури. Около 1204 г. бежал из Нудии от Бахтияра на восток; потомки его правили в Банге ещё полвека и дольше.",
+   "en": "Historical note. Son of Vallala Sena; under him Umapatidhara, Govardhana, Dhoyi and Jayadeva wrote. Even the victors' chronicler calls him a very great Rae who oppressed no one and whose smallest gift was a lakh of cowries. About 1204 he fled eastward from Nudiah before Bakhtiyar; his descendants still ruled in Banga half a century later and more."
+  },
+  "sources": [
+   "Tabaqat-i-Nasiri, tr. Raverty I (1881), p. 554–558"
+  ],
+  "same_as": "@lakshmana-sena",
+  "lila_links": [],
+  "events": [
+   "hv-1185-jayadeva-sena-court",
+   "hv-1190-halayudha-brahmana-sarvasva",
+   "hv-1204-nadia-taken"
+  ]
+ },
+ {
+  "id": "hp-halayudha-sena",
+  "layer": "context",
+  "ru": "Халаюдха, министр Лакшманы Сены",
+  "en": "Halayudha, minister of Lakshmana Sena",
+  "life": "кон. XII в.",
+  "role": {
+   "ru": "министр и главный судья, знаток Вед",
+   "en": "minister and chief judge, a Vedic scholar"
+  },
+  "summary": {
+   "ru": "Автор «Брахмана-сарвасвы» — объяснения ведических мантр для бенгальских брахманов. Не путать со спутником Нитьянанды Халаюдхой Тхакуром.",
+   "en": "Author of the Brahmana-sarvasva, an explanation of the Vedic mantras for the brahmanas of Bengal. Not to be confused with Halayudha Thakura, the companion of Nityananda."
+  },
+  "sources": [
+   "Inscriptions of Bengal III, ed. N. G. Majumdar (1929), p. 31"
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1190-halayudha-brahmana-sarvasva"
+  ]
+ },
+ {
+  "id": "hp-bakhtiyar-khalji",
+  "layer": "context",
+  "ru": "Мухаммад Бахтияр Халджи",
+  "en": "Muhammad Bakhtiyar Khalji",
+  "life": "ум. 1206",
+  "role": {
+   "ru": "тюркский военачальник, завоеватель Бихара и Гауды",
+   "en": "Turkish captain, conqueror of Bihar and Gauda"
+  },
+  "summary": {
+   "ru": "Невзрачный с виду воин с длинными, ниже колен, руками, которому дважды отказали в службе. С горсткой конницы взял монастырь-крепость Бихар и около 1204 г. Нудию, сделал столицей Лакхнаути. Погубил войско в походе на Тибет и вскоре умер.",
+   "en": "A plain-looking soldier with arms reaching below his knees, twice refused service. With a handful of horse he took the monastery-fortress of Bihar and, about 1204, Nudiah, and made Lakhnauti his capital. He lost his army marching on Tibet and died soon after."
+  },
+  "sources": [
+   "Tabaqat-i-Nasiri, tr. Raverty I (1881), p. 548–573"
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1199-bihar-monasteries-fall",
+   "hv-1204-nadia-taken",
+   "hv-1206-bakhtiyar-tibet"
+  ]
+ },
+ {
+  "id": "hp-chodaganga",
+  "layer": "context",
+  "ru": "Анантаварман Чодаганга",
+  "en": "Anantavarman Chodaganga",
+  "life": "правил 1078 – ок. 1147",
+  "role": {
+   "ru": "царь из дома Восточных Гангов, строитель храма Джаганнатхи",
+   "en": "king of the Eastern Ganga house, builder of Jagannatha's temple"
+  },
+  "summary": {
+   "ru": "Правил около семидесяти лет, соединил Калингу и Уткалу от Годавари до Ганги. Грамоты потомков называют его строителем великого храма Господа Пурушоттамы в Пури.",
+   "en": "He reigned some seventy years and joined Kalinga and Utkala from the Godavari to the Ganga. His descendants' charters name him as builder of the great temple of Lord Purushottama at Puri."
+  },
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 248–253"
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1112-chodaganga-puri-temple"
+  ]
+ },
+ {
+  "id": "hp-narasimha-i-ganga",
+  "layer": "context",
+  "ru": "Нарасимха I (Лангула Нарасимха)",
+  "en": "Narasimha I (Langula Narasimha)",
+  "life": "правил ок. 1238–1264",
+  "role": {
+   "ru": "царь Ориссы, строитель Конарка",
+   "en": "king of Orissa, builder of Konarka"
+  },
+  "summary": {
+   "ru": "Первым из царей Ориссы пошёл войной на мусульманскую Гауду и дошёл до её стен. Построил у моря храм Солнца в Конарке.",
+   "en": "The first king of Orissa to carry war into Muslim Gauda, up to its very walls. He built the temple of the Sun by the sea at Konarka."
+  },
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 263–270"
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1243-narasimha-besieges-gauda"
+  ]
+ },
+ {
+  "id": "hp-yuzbak",
+  "layer": "context",
+  "ru": "Мугис-ад-дин Юзбак",
+  "en": "Mughis-ud-din Yuzbak",
+  "life": "ум. 1257",
+  "role": {
+   "ru": "наместник Гауды, объявивший себя султаном",
+   "en": "governor of Gauda who declared himself sultan"
+  },
+  "summary": {
+   "ru": "Воевал с Ориссой, взял Нудию и чеканил монету с её именем. Пошёл на Камарупу и погиб в плену.",
+   "en": "He fought Orissa, took Nudiah and struck coins with its name. He marched on Kamarupa and died a captive."
+  },
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 263–267"
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1255-yuzbak-nadia"
+  ]
+ },
+ {
+  "id": "hp-tughril",
+  "layer": "context",
+  "ru": "Тугрил (султан Мугис-ад-дин)",
+  "en": "Tughril (Sultan Mughis-ud-din)",
+  "life": "убит ок. 1281",
+  "role": {
+   "ru": "наместник Бенгалии, восставший против Дели",
+   "en": "governor of Bengal who rose against Delhi"
+  },
+  "summary": {
+   "ru": "Разграбив Ориссу, не поделился добычей с Дели и назвал себя султаном. Разбил две посланные армии, но от самого Балбана бежал и был настигнут у реки.",
+   "en": "After plundering Orissa he kept the spoils from Delhi and called himself sultan. He beat two armies sent against him, but fled from Balban himself and was run down at a river."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 70–74"
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1281-tughril-balban"
+  ]
+ },
+ {
+  "id": "hp-balban",
+  "layer": "context",
+  "ru": "Гияс-ад-дин Балбан",
+  "en": "Ghiyas-ud-din Balban",
+  "life": "правил 1266–1287",
+  "role": {
+   "ru": "султан Дели",
+   "en": "sultan of Delhi"
+  },
+  "summary": {
+   "ru": "Стариком сам пошёл в Бенгалию усмирять Тугрила. Оставил править сына Бугра-хана, чьи потомки держали страну ещё несколько десятков лет.",
+   "en": "In old age he marched to Bengal himself to put down Tughril. He left his son Bughra Khan to rule, whose line held the country for some decades more."
+  },
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 70–78"
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1281-tughril-balban"
+  ]
+ },
+ {
+  "id": "hp-shah-jalal",
+  "layer": "context",
+  "ru": "Шах Джалал",
+  "en": "Shah Jalal",
+  "life": "ум. ок. 1346",
+  "role": {
+   "ru": "дервиш, чтимый как святой Силхета",
+   "en": "dervish honoured as the saint of Sylhet"
+  },
+  "summary": {
+   "ru": "Предание связывает с ним взятие Силхета. Ибн Баттута застал его глубоким старцем: он жил в пещере, постился и питался молоком своей коровы; приходили к нему и мусульмане, и индусы.",
+   "en": "Tradition ties him to the taking of Sylhet. Ibn Battuta found him a very old man, living in a cave, fasting and drinking the milk of his cow; both Muslims and Hindus came to him."
+  },
+  "sources": [
+   "Ibn Battuta, tr. Gibb (1929), p. 268–270",
+   "Blochmann 1873, p. 71–73"
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1303-sylhet-shah-jalal",
+   "hv-1346-ibn-battuta-bengal"
+  ]
+ },
+ {
+  "id": "hp-ibn-battuta",
+  "layer": "context",
+  "ru": "Ибн Баттута",
+  "en": "Ibn Battuta",
+  "life": "1304 – ок. 1369",
+  "role": {
+   "ru": "марокканский путешественник",
+   "en": "Moroccan traveller"
+  },
+  "summary": {
+   "ru": "Побывал в Бенгалии около 1346 г. и оставил о ней короткий, но живой рассказ — о ценах, реках, шейхах и податях.",
+   "en": "He was in Bengal about 1346 and left a short but lively account of its prices, rivers, shaikhs and taxes."
+  },
+  "sources": [
+   "Ibn Battuta, tr. Gibb (1929), p. 267–271"
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1346-ibn-battuta-bengal"
+  ]
+ },
+ {
+  "id": "hp-ma-huan",
+  "layer": "context",
+  "ru": "Ма Хуань",
+  "en": "Ma Huan",
+  "life": "ок. 1380 – ок. 1460",
+  "role": {
+   "ru": "китайский толмач-мусульманин в плаваниях Чжэн Хэ",
+   "en": "Chinese Muslim interpreter on Zheng He's voyages"
+  },
+  "summary": {
+   "ru": "Описал страну Бангала: города, деньги, ткани, еду, праздники и ремёсла начала XV в.",
+   "en": "He described the country of Bangala: its towns, money, cloth, food, feasts and crafts in the early 15th century."
+  },
+  "sources": [
+   "G. Phillips, JRAS 1895, p. 523–535"
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1415-ma-huan-bengal"
+  ]
+ },
+ {
+  "id": "hp-ilyas-shah",
+  "layer": "context",
+  "ru": "Шамс-ад-дин Илйас-шах",
+  "en": "Shams-ud-din Ilyas Shah",
+  "life": "правил ок. 1342–1358",
+  "role": {
+   "ru": "первый султан всей Бенгалии",
+   "en": "first sultan of all Bengal"
+  },
+  "summary": {
+   "ru": "Соединил Лакхнаути, Саптаграму и Сонаргаон и отстоял страну от Дели в Экдале. Его дом правил, с перерывом, до 1487 г.",
+   "en": "He joined Lakhnauti, Satgaon and Sonargaon and held the country against Delhi at Ekdala. His house ruled, with a break, until 1487."
+  },
+  "sources": [
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 98–103"
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1352-ilyas-shah-unites-bengal",
+   "hv-1353-ekdala-siege"
+  ]
+ },
+ {
+  "id": "hp-firuz-tughluq",
+  "layer": "context",
+  "ru": "Фируз-шах Туглук",
+  "en": "Firuz Shah Tughluq",
+  "life": "правил 1351–1388",
+  "role": {
+   "ru": "султан Дели",
+   "en": "sultan of Delhi"
+  },
+  "summary": {
+   "ru": "Дважды ходил на Бенгалию и дважды отступил от Экдалы; в 1360–1361 гг. вторгся в Ориссу и дошёл до Пури.",
+   "en": "He marched on Bengal twice and twice drew back from Ekdala; in 1360–1361 he invaded Orissa as far as Puri."
+  },
+  "sources": [
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 100–105",
+   "Banerji, History of Orissa I (1930), p. 284–285"
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1353-ekdala-siege",
+   "hv-1360-firuz-raids-orissa"
+  ]
+ },
+ {
+  "id": "hp-sikandar-shah-bengal",
+  "layer": "context",
+  "ru": "Сикандар-шах",
+  "en": "Sikandar Shah",
+  "life": "правил ок. 1358–1390",
+  "role": {
+   "ru": "султан Бенгалии, строитель Адины",
+   "en": "sultan of Bengal, builder of the Adina"
+  },
+  "summary": {
+   "ru": "Сын Илйас-шаха; выдержал вторую осаду Экдалы и построил в Пандуа Адину. Погиб в битве с войском сына.",
+   "en": "Son of Ilyas Shah; he withstood the second siege of Ekdala and built the Adina at Pandua. He died in battle against his son's army."
+  },
+  "sources": [
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 104–108"
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1364-adina-mosque"
+  ]
+ },
+ {
+  "id": "hp-ghiyasuddin-azam",
+  "layer": "context",
+  "ru": "Гияс-ад-дин Азам-шах",
+  "en": "Ghiyas-ud-din Azam Shah",
+  "life": "правил ок. 1390–1410",
+  "role": {
+   "ru": "султан Бенгалии",
+   "en": "sultan of Bengal"
+  },
+  "summary": {
+   "ru": "Друг юности шейха Нур Кутб-и-Алама, писал Хафизу, слал посольства в Китай. О его явке на суд кази рассказывают до сих пор.",
+   "en": "A friend from youth of Shaikh Nur Qutb-i-Alam, he wrote to Hafiz and sent embassies to China. The story of his answering the qazi's summons is still told."
+  },
+  "sources": [
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 108–111"
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1364-adina-mosque",
+   "hv-1400-ghiyasuddin-azam"
+  ]
+ },
+ {
+  "id": "hp-timur",
+  "layer": "context",
+  "ru": "Тимур (Тамерлан)",
+  "en": "Timur (Tamerlane)",
+  "life": "1336–1405",
+  "role": {
+   "ru": "эмир Самарканда, предок Бабура",
+   "en": "amir of Samarkand, ancestor of Babur"
+  },
+  "summary": {
+   "ru": "В декабре 1398 г. разорил Дели; после этого султанат распался на части.",
+   "en": "In December 1398 he sacked Delhi, after which the sultanate broke into pieces."
+  },
+  "sources": [
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 99 n."
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1398-timur-delhi"
+  ]
+ },
+ {
+  "id": "hp-harihara-bukka",
+  "layer": "context",
+  "ru": "Харихара I и Букка I",
+  "en": "Harihara I and Bukka I",
+  "life": "XIV в.",
+  "role": {
+   "ru": "братья, основатели Виджаянагары",
+   "en": "brothers, founders of Vijayanagara"
+  },
+  "summary": {
+   "ru": "Подняли на Тунгабхадре державу, два века державшую Юг. Предание называет их наставником мудреца Видьяранью.",
+   "en": "On the Tungabhadra they raised the power that held the South for two centuries. Tradition names the sage Vidyaranya as their guide."
+  },
+  "sources": [
+   "Sewell, A Forgotten Empire (1900), гл. II–III"
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1336-vijayanagara-founded"
+  ]
+ },
+ {
+  "id": "hp-raja-ganesha",
+  "layer": "context",
+  "ru": "Раджа Ганеша (Канс)",
+  "en": "Raja Ganesha (Kans)",
+  "life": "ум. ок. 1418",
+  "role": {
+   "ru": "заминдар Северной Бенгалии, хозяин трона Гауды",
+   "en": "landholder of north Bengal, master of the throne of Gauda"
+  },
+  "summary": {
+   "ru": "Единственный индус, при султанах получивший власть над Бенгалией. Персидские авторы рисуют его то гонителем мусульман, то их другом. По поздним вайшнавским и родословным книгам, его министром был Нарасимха Надиял, предок Адвайты.",
+   "en": "The one Hindu to gain power over Bengal in the sultans' time. Persian writers paint him now as a persecutor of Muslims, now as their friend. Late Vaishnava and genealogical books say that Narasimha Nadiyal, an ancestor of Advaita, was his minister."
+  },
+  "sources": [
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 112–117",
+   "Abid Ali, Memoirs of Gaur and Pandua, ed. Stapleton (1931), p. 27–30"
+  ],
+  "same_as": "@raja-ganesha",
+  "lila_links": [],
+  "events": [
+   "hv-1415-raja-ganesha",
+   "hv-1418-jalaluddin-jadu"
+  ]
+ },
+ {
+  "id": "hp-jalaluddin-jadu",
+  "layer": "context",
+  "ru": "Джалал-ад-дин Мухаммад-шах (Джаду)",
+  "en": "Jalal-ud-din Muhammad Shah (Jadu)",
+  "life": "правил ок. 1415–1431",
+  "role": {
+   "ru": "султан Бенгалии, сын раджи Ганеши",
+   "en": "sultan of Bengal, son of Raja Ganesha"
+  },
+  "summary": {
+   "ru": "Мальчиком обращён в ислам, чтобы остановить войну; брахманы не приняли его обратно, и он остался мусульманином. По преданию, похоронен в мавзолее Эклакхи в Пандуа.",
+   "en": "Converted to Islam as a boy to stop a war; the brahmanas would not take him back, and he remained a Muslim. By tradition he lies in the Eklakhi mausoleum at Pandua."
+  },
+  "sources": [
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 114–118",
+   "Abid Ali, Memoirs of Gaur and Pandua, ed. Stapleton (1931), p. 28–30, 125–126"
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1415-raja-ganesha",
+   "hv-1418-jalaluddin-jadu"
+  ]
+ },
+ {
+  "id": "hp-nur-qutb-alam",
+  "layer": "context",
+  "ru": "Шейх Нур Кутб-и-Алам",
+  "en": "Shaikh Nur Qutb-i-Alam",
+  "life": "ум. ок. 1415",
+  "role": {
+   "ru": "суфийский шейх Пандуа",
+   "en": "Sufi shaikh of Pandua"
+  },
+  "summary": {
+   "ru": "Самый чтимый святой Пандуа; по «Риязу», звал султана Джаунпура против раджи Ганеши и сам же просил его уйти, когда Джаду принял ислам.",
+   "en": "The most honoured saint of Pandua; the Riyaz says he called in the sultan of Jaunpur against Raja Ganesha, and himself asked him to withdraw once Jadu had accepted Islam."
+  },
+  "sources": [
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 111–117"
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1400-ghiyasuddin-azam",
+   "hv-1415-raja-ganesha"
+  ]
+ },
+ {
+  "id": "hp-krittivasa",
+  "layer": "context",
+  "ru": "Криттиваса Оджха",
+  "en": "Krittivasa Ojha",
+  "life": "XV в.",
+  "role": {
+   "ru": "поэт, автор бенгальской «Рамаяны»",
+   "en": "poet, author of the Bengali Ramayana"
+  },
+  "summary": {
+   "ru": "Брахман из Пхулии. Его «Рамаяну» пели и читали по всей Бенгалии; рассказ о себе он оставил в стихах.",
+   "en": "A brahmana of Phulia. His Ramayana was sung and read all over Bengal; he left an account of himself in verse."
+  },
+  "sources": [
+   "D. C. Sen, History of Bengali Language and Literature (1911), p. 171–178"
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1420-krittivasa-ramayana"
+  ]
+ },
+ {
+  "id": "hp-nasiruddin-mahmud",
+  "layer": "context",
+  "ru": "Насир-ад-дин Махмуд-шах I",
+  "en": "Nasir-ud-din Mahmud Shah I",
+  "life": "правил ок. 1437–1459",
+  "role": {
+   "ru": "султан Бенгалии, восстановивший дом Илйаса",
+   "en": "sultan of Bengal who restored the house of Ilyas"
+  },
+  "summary": {
+   "ru": "Мирный правитель, отстраивавший Гауду. Отец Барбак-шаха и Фатх-шаха.",
+   "en": "A peaceful ruler who rebuilt Gauda. Father of Barbak Shah and Fath Shah."
+  },
+  "sources": [
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 119–120",
+   "Abid Ali, Memoirs of Gaur and Pandua, ed. Stapleton (1931), p. 27–30"
+  ],
+  "lila_links": [],
+  "events": [
+   "hv-1437-ilyas-shahi-restored"
   ]
  }
 ]

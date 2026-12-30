@@ -50,7 +50,7 @@ the court of Gauda mercy, pride and caste were intertwined.
 Only a lawful sovereign could strike coin: a new sultan's first act was to stamp his name on silver and have it recited
 in the Friday prayer. In Gauda, beside the palace, stood the chief mint and the treasury: revenues were brought there
 from the whole country, and there the revenue farmers of Saptagram had to deliver their twelve lakhs[^9]. Husain Shah's
-silver *tanka* weighed about eleven grams; the coins bore no images, only Arabic script with the sultan's name and
+silver *tanka* weighed a little over ten grams; the coins bore no images, only Arabic script with the sultan's name and
 titles. It is said that when a new sultan came to the throne the old tankas were gathered from the markets, melted down
 and restruck[^10].
 

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-30",
  "items": 605,
  "highlights": 60,
  "recipes": 41,
@@ -55,16 +55,16 @@
   }
  },
  "attribution": "Изображения и звуки CC BY / CC BY-SA — показывать автора и лицензию (media.json); курсы валют — ExchangeRate-API (open.er-api.com).",
- "history_events": 160,
- "history_persons": 110,
+ "history_events": 187,
+ "history_persons": 133,
  "history_layers": {
   "events": {
    "lila": 36,
-   "context": 124
+   "context": 151
   },
   "persons": {
    "lila": 16,
-   "context": 94
+   "context": 117
   }
  },
  "eclipses": 550,

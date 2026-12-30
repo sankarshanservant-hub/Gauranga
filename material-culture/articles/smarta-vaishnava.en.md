@@ -348,7 +348,7 @@ by birth alone[^65].
 [^7]: CB Adi 2.64–66; cf. CB Adi 2.87.
 [^8]: The Mithila tradition and Sarvabhauma's school: *Sri Gaura-parshada o Gaudiya-acharyaganera charitavali*
     (Mayapur, 2019; hereafter *Charitavali*), p. 1018; B. B. Tirtha, *Sri Chaitanya: His Life and Associates* (2001),
-    p. 112 (following the *Anubhashya*). Some historians treat the Mithila story as legend (ibid.).
+    p. 112 (following the *Anubhashya*). Dineshchandra Bhattacharya held the Mithila story to be legend (cited by Tirtha, ibid.).
 [^9]: Tirtha 2001, p. 112 ("according to some," citing the *Anubhashya*); D. C. Sen, *Chaitanya and His Age*,
     Calcutta, 1922 (hereafter Sen 1922), p. 100: the school of logic founded by Sarvabhauma and developed by Raghunatha
     Shiromani.

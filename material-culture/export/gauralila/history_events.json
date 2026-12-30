@@ -1,5 +1,1081 @@
 [
  {
+  "id": "hv-1112-chodaganga-puri-temple",
+  "layer": "context",
+  "date": {
+   "year": 1112,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Чодаганга строит храм Джаганнатхи в Пури",
+   "en": "Chodaganga builds the temple of Jagannatha at Puri"
+  },
+  "text": {
+   "ru": "Анантаварман Чодаганга из рода Восточных Гангов, царь южной Калинги, к 1118 г. — владыка всей Уткалы. Его держава тянется от устья Годавари до Ганги; на гангском берегу он разбил раджу Мандары — того самого Мандарана, где через четыреста лет сойдутся войска Гауды и Пратапарудры. В Пури на морском берегу он воздвигает для Господа Пурушоттамы великий каменный храм. Грамоты потомков прямо называют строителем его. В этот храм через четыре столетия войдёт Махапрабху.",
+   "en": "Anantavarman Chodaganga of the Eastern Ganga house, king of southern Kalinga, is master of all Utkala by 1118. His realm stretches from the mouth of the Godavari to the Ganga; on the Ganga's bank he beat the raja of Mandara — the same Mandaran where, four hundred years later, the armies of Gauda and Prataparudra will meet. At Puri, by the sea, he raises the great stone temple for Lord Purushottama. His descendants' charters name him outright as the builder. Four centuries later Mahaprabhu will walk into this temple."
+  },
+  "kind": "building",
+  "region": "orissa",
+  "persons": [
+   "hp-chodaganga"
+  ],
+  "places": [
+   "#puri"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 248–253, 268"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P01",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Год закладки неизвестен: М. Чакраварти относил постройку к концу XI в., другие — ко времени после 1112 г. Предание «Мадала-панджи» отдаёт храм Анангабхиме; историки обычно считают, что при нём стройку завершили или освятили.",
+   "en": "The founding year is unknown: M. Chakravarti put the building at the end of the 11th century, others after 1112. The Madala Panji tradition gives the temple to Anangabhima; historians usually hold that it was finished or consecrated under him."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1160-vallala-sena-kulinism",
+  "layer": "context",
+  "date": {
+   "year": 1160,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Валлала Сена и чины знатности — кулинизм",
+   "en": "Vallala Sena and the ranks of high birth — kulinism"
+  },
+  "text": {
+   "ru": "В Бенгалии правит дом Сенов, пришедший с юга, из Карнаты. Царь Валлала Сена — книжник: под его именем дошли своды о дарах и знамениях, «Дана-сагара» и «Адбхута-сагара». Бенгальская память приписывает ему и другое: он будто бы разделил брахманов и каястхов по чинам и назвал лучших, наделённых девятью достоинствами, кулинами. С кого брать невесту, кому отдать дочь — вокруг этого вся бенгальская знать будет спорить и во времена Махапрабху, и много позже.",
+   "en": "Bengal is ruled by the Senas, a house come from the south, from Karnata. King Vallala Sena is a man of books: digests on gifts and on omens, the Danasagara and the Adbhutasagara, survive under his name. Bengal remembers him for something else as well: he is said to have ranked the brahmanas and kayasthas and to have called the best, those with nine virtues, kulinas. Whose daughter to take, to whom to give one's own — the Bengali gentry will argue over this in Mahaprabhu's day and long after."
+  },
+  "kind": "cultural",
+  "region": "bengal",
+  "persons": [
+   "hp-vallala-sena"
+  ],
+  "places": [
+   "#radha-desha"
+  ],
+  "sources": [
+   "Banerji, The Palas of Bengal (1915), p. 105–107",
+   "D. C. Sen, History of Bengali Language and Literature (1911), p. 80–81"
+  ],
+  "hagiography": [
+   "«Према-виласа» 24.1423–1424 (Баллала разделил брахманов)"
+  ],
+  "lila_events": [],
+  "items": [],
+  "period": "P01",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Ни одна грамота Сенов о кулинизме не говорит; всё известно из поздних родословных книг, и Банерджи считал рассказ легендой. Годы Валлалы: по стихам его книг — вступление 1159/60 г.; Банерджи отодвигал его к началу XII в.",
+   "en": "No Sena charter mentions kulinism; all of it comes from late genealogical books, and Banerji took the story for legend. Vallala's dates: verses in his books give his accession as 1159/60; Banerji pushed him back to the early 12th century."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1185-jayadeva-sena-court",
+  "layer": "context",
+  "date": {
+   "year": 1185,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Джаядева и поэты Лакшманы Сены",
+   "en": "Jayadeva and the poets of Lakshmana Sena"
+  },
+  "text": {
+   "ru": "При Лакшмане Сене, сыне Валлалы, двор Бенгалии живёт санскритской поэзией. Умапатидхара, Говардхана, Дхойи — их имена называет сам Джаядева в начале «Гита-говинды». По преданию, он жил с Падмавати в Навадвипе, близ царского дворца, и там его нашёл царь. О любви Радхи и Мадхавы Джаядева написал так, что через три века эти песни станут ночной пищей Махапрабху в Гамбхире: их будет петь Ему Сварупа Дамодара.",
+   "en": "Under Lakshmana Sena, Vallala's son, the court of Bengal lives on Sanskrit poetry. Umapatidhara, Govardhana, Dhoyi — Jayadeva himself names them at the opening of the Gita-govinda. Tradition says he lived with Padmavati at Navadvipa near the king's palace, and that the king found him there. He wrote of the love of Radha and Madhava in such a way that three centuries later these songs became Mahaprabhu's nightly food in the Gambhira, where Svarupa Damodara sang them to Him."
+  },
+  "kind": "cultural",
+  "region": "bengal",
+  "persons": [
+   "@jayadeva",
+   "@padmavati-jayadeva",
+   "@lakshmana-sena"
+  ],
+  "places": [
+   "#navadvipa"
+  ],
+  "sources": [
+   "Inscriptions of Bengal III, ed. N. G. Majumdar (1929), p. 31 и о Дхойи и Умапатидхаре",
+   "Анубхашья Бхактисиддханты Сарасвати к ЧЧ Ади 13.42"
+  ],
+  "hagiography": [
+   "ЧЧ Ади 13.42",
+   "ЧЧ Мадхья 2.77",
+   "ЧЧ Мадхья 10.115"
+  ],
+  "lila_events": [],
+  "items": [],
+  "period": "P01",
+  "evidence": "hagiography",
+  "disputed": {
+   "ru": "Дом Джаядевы в Навадвипе и встреча с царём — предание. Родиной его считают Кендули в Бирбхуме, но есть голоса и за Ориссу. Время при дворе Сены поддерживает рукописная приписка и «Садукти-карнамрита» (1205).",
+   "en": "Jayadeva's home at Navadvipa and his meeting with the king are tradition. His birthplace is usually given as Kenduli in Birbhum, though some argue for Orissa. His time at the Sena court is supported by a manuscript note and the Sadukti-karnamrita (1205)."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1190-halayudha-brahmana-sarvasva",
+  "layer": "context",
+  "date": {
+   "year": 1190,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Халаюдха, министр-книжник, учит брахманов Ведам",
+   "en": "Halayudha, scholar and minister, teaches the brahmanas their Veda"
+  },
+  "text": {
+   "ru": "Министр и главный судья Лакшманы Сены Халаюдха составляет «Брахмана-сарвасву» — «Всё достояние брахмана»: ведические мантры для ежедневных обрядов с объяснением смысла. Книга нужна была не от хорошей жизни: бенгальские брахманы читали мантры, уже не понимая их. От Халаюдхи тянется долгая нить бенгальских сводов обряда, и на другом её конце — смарта Рагхунандана, младший современник Махапрабху.",
+   "en": "Lakshmana Sena's minister and chief judge, Halayudha, compiles the Brahmana-sarvasva, 'All that a brahmana owns': the Vedic mantras of the daily rites with their meaning explained. The book was needed because the brahmanas of Bengal were reciting mantras they no longer understood. From Halayudha runs a long thread of Bengali digests of ritual, and at its other end stands the smarta Raghunandana, a younger contemporary of Mahaprabhu."
+  },
+  "kind": "cultural",
+  "region": "bengal",
+  "persons": [
+   "hp-halayudha-sena",
+   "@lakshmana-sena"
+  ],
+  "places": [],
+  "sources": [
+   "Inscriptions of Bengal III, ed. N. G. Majumdar (1929), p. 31 (министр Лакшманы Сены, автор «Брахмана-сарвасвы»)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P01",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Точный год книги неизвестен. Этот Халаюдха — не спутник Господа Халаюдха Тхакур, живший на три века позже.",
+   "en": "The exact year of the book is unknown. This is not the Lord's companion Halayudha Thakura, who lived three centuries later."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1199-bihar-monasteries-fall",
+  "layer": "context",
+  "date": {
+   "year": 1199,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Гибель монастырей Бихара",
+   "en": "The fall of the monasteries of Bihar"
+  },
+  "text": {
+   "ru": "Мухаммад Бахтияр из тюркского племени халджи, мелкий военачальник на границе Бихара, с двумя сотнями конников берёт приступом «крепость Бихар». Почти все её обитатели — бритоголовые; их перебили. Потом нашли множество книг, но прочесть их было уже некому, и лишь тогда поняли, что крепость — это монастырь, вихара. Исчезает с лица земли и Викрамашила: говорили, её камни сбросили в Гангу. Наланда, разорённая, ещё тлела: в 1235 г. тибетский паломник застал там девяностолетнего учителя и семьдесят учеников.",
+   "en": "Muhammad Bakhtiyar, a Khalji Turk and a minor captain on the Bihar border, storms 'the fortress of Bihar' with two hundred horsemen. Almost all inside have shaven heads; they are killed. Then a great many books are found, and no one is left who can read them; only then is it understood that the fortress was a monastery, a vihara. Vikramashila too vanished: its stones, people said, were thrown into the Ganga. Nalanda, plundered, still smouldered: in 1235 a Tibetan pilgrim found a teacher of ninety there with seventy pupils."
+  },
+  "kind": "war",
+  "region": "north-india",
+  "persons": [
+   "hp-bakhtiyar-khalji"
+  ],
+  "places": [],
+  "sources": [
+   "Tabaqat-i-Nasiri, tr. Raverty I (1881), p. 551–552",
+   "Biography of Dharmasvamin, tr. G. Roerich (1959), p. 64 (Викрамашила), гл. X (Наланда)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P01",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Минхадж не называет монастырь; обычно в нём видят Одантапури. Наланду и Викрамашилу он не упоминает вовсе. Год — 1193–1203 по разным расчётам.",
+   "en": "Minhaj does not name the monastery; it is usually taken to be Odantapuri. He mentions neither Nalanda nor Vikramashila. The year is put anywhere from 1193 to 1203."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1204-nadia-taken",
+  "layer": "context",
+  "date": {
+   "year": 1204,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Восемнадцать всадников: падение Надии",
+   "en": "Eighteen horsemen: the fall of Nadia"
+  },
+  "text": {
+   "ru": "Астрологи предупредили старого Лакшману Сену, что придут тюрки, и богатые жители заранее разъехались из Нудии. Царь остался. Мухаммад Бахтияр мчался так быстро, что с ним поспели лишь восемнадцать всадников, и у ворот их приняли за торговцев лошадьми. Царь сидел за едой, когда во дворце поднялся крик. Он бежал босым через заднюю дверь, к реке, на восток. Город Бахтияр разорил и бросил, а столицей сделал Лакхнаути — Гауду. Так Навадвипа перестала быть царским городом.",
+   "en": "The astrologers had warned old Lakshmana Sena that the Turks would come, and the wealthy left Nudiah in good time. The king stayed. Muhammad Bakhtiyar rode so fast that only eighteen horsemen kept up with him, and at the gates they were taken for horse-dealers. The king was at his meal when the cry went up in the palace. He fled barefoot by the back door, to the river and the east. Bakhtiyar laid the town waste, left it, and made Lakhnauti — Gauda — his capital. So Navadvipa ceased to be a royal city."
+  },
+  "kind": "war",
+  "region": "bengal",
+  "persons": [
+   "hp-bakhtiyar-khalji",
+   "@lakshmana-sena"
+  ],
+  "places": [
+   "#navadvipa",
+   "#gauda"
+  ],
+  "sources": [
+   "Tabaqat-i-Nasiri, tr. Raverty I (1881), p. 554–560"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P01",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Год колеблется: обычно 1202–1205; Раверти выводил 1194. Минхадж писал лет через сорок-пятьдесят со слов стариков. Была ли Нудия постоянной столицей или местом житья у Ганги, спорят: «Павана-дута» называет столицей Виджаяпуру, грамоты — Викрампур. По хронике, прочно мусульманской Надия стала лишь после похода Юзбака (1255).",
+   "en": "The year varies: usually 1202–1205; Raverty argued for 1194. Minhaj wrote some forty or fifty years later from old men's accounts. Whether Nudiah was the settled capital or a residence by the Ganga is disputed: the Pavanaduta names Vijayapura as capital, the charters Vikramapura. Nadia came firmly under Muslim rule only after Yuzbak's campaign (1255)."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1206-bakhtiyar-tibet",
+  "layer": "context",
+  "date": {
+   "year": 1206,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Поход в Тибет и смерть Бахтияра",
+   "en": "The march on Tibet and Bakhtiyar's death"
+  },
+  "text": {
+   "ru": "Покорив Гауду, Бахтияр ведёт десять тысяч конницы в горы, на Тибет. Раджа Камарупы советует подождать год — он не слушает. Пятнадцать дней пути, упорный бой с лучниками в бамбуковых доспехах, и войско поворачивает назад. По дороге сожжена трава, воины едят собственных коней, а каменный мост разрушен. Переправляясь вплавь, армия тонет почти вся. В Девкоте вдовы погибших проклинают Бахтияра с крыш; он перестаёт выезжать и вскоре умирает. Горы и реки Востока победили того, кого не остановил царь.",
+   "en": "Master of Gauda, Bakhtiyar leads ten thousand horse into the mountains against Tibet. The raja of Kamarupa advises him to wait a year; he will not. Fifteen days' march, a stubborn fight with archers in bamboo armour, and the army turns back. The grass along the road has been burnt, the men eat their own horses, and the stone bridge is broken. Trying to swim the river, almost the whole army drowns. At Devkot the widows of the dead curse Bakhtiyar from the rooftops; he stops riding out and soon dies. The hills and rivers of the East beat the man whom no king had stopped."
+  },
+  "kind": "war",
+  "region": [
+   "bengal",
+   "other"
+  ],
+  "persons": [
+   "hp-bakhtiyar-khalji"
+  ],
+  "places": [
+   "#gauda"
+  ],
+  "sources": [
+   "Tabaqat-i-Nasiri, tr. Raverty I (1881), p. 560–573"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P01",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "По одним рассказам, он умер от болезни и горя, по другим — его зарезал эмир Али Мардан. Дорогу похода и место моста учёные определяют по-разному.",
+   "en": "Some said he died of sickness and grief, others that the amir Ali Mardan stabbed him. Scholars disagree about the route and the site of the bridge."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1243-narasimha-besieges-gauda",
+  "layer": "context",
+  "date": {
+   "year": 1243,
+   "precision": "range",
+   "to": 1255
+  },
+  "title": {
+   "ru": "Нарасимха Ганга у стен Гауды; храм Солнца в Конарке",
+   "en": "Narasimha Ganga at the walls of Gauda; the Sun temple of Konarka"
+  },
+  "text": {
+   "ru": "Орисса не ждёт, пока до неё дойдут. Царь Нарасимха I сам идёт на север: его войско берёт крепость Лакхнор в Рархе и подступает к стенам Гауды. Придворный поэт пишет, что белая Ганга почернела от слёз, смешанных с сурьмой, — плакали жёны яванов. Хугли, Хаора и Мединипур остаются за Ориссой надолго. Этот же царь поставил у моря в Конарке храм-колесницу Солнца. Война Гауды и Уткалы, которую застанет Махапрабху, началась за два с половиной века до Него.",
+   "en": "Orissa does not wait to be reached. King Narasimha I marches north himself: his army storms the fort of Lakhnor in Rarh and comes up to the walls of Gauda. A court poet writes that the white Ganga turned black with tears and collyrium — the yavanas' wives were weeping. Hooghly, Howrah and Midnapore stay with Orissa for a long time. The same king set the chariot-temple of the Sun by the sea at Konarka. The war of Gauda and Utkala that Mahaprabhu will find had begun two and a half centuries before Him."
+  },
+  "kind": "war",
+  "region": [
+   "orissa",
+   "bengal"
+  ],
+  "persons": [
+   "hp-narasimha-i-ganga"
+  ],
+  "places": [
+   "#gauda",
+   "#medinipur"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 263–270"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P01",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Минхадж, служивший тогда в Гауде, рассказывает о тех же боях иначе: виной поражения он считает оплошность своих. Точный год Конарка неизвестен (царь умер в 1264 г.).",
+   "en": "Minhaj, who was in Gauda at the time, tells of the same battles differently, blaming his own side's carelessness. The exact year of Konarka is unknown (the king died in 1264)."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1255-yuzbak-nadia",
+  "layer": "context",
+  "date": {
+   "year": 1255,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Монета с именем Надии: Юзбак закрепляет город",
+   "en": "A coin with Nadia's name: Yuzbak secures the town"
+  },
+  "text": {
+   "ru": "Наместник Гауды Мугис-ад-дин Юзбак объявляет себя султаном и чеканит монету «из подати Арзбадана и Нудии». Значит, полвека после налёта Бахтияра Навадвипа ещё не была прочно мусульманской и теперь впервые названа данницей. Самого Юзбака погубила та же жадность к востоку: он пошёл на Камарупу, застрял в половодье и умер в плену. А в Банге, за Падмой, ещё правили потомки Лакшманы Сены.",
+   "en": "Mughis-ud-din Yuzbak, governor of Gauda, declares himself sultan and strikes a coin 'from the revenue of Arzbadan and Nudiya'. So for half a century after Bakhtiyar's raid Navadvipa was not firmly in Muslim hands, and is now for the first time named as paying revenue. Yuzbak was ruined by the same hunger for the east: he marched on Kamarupa, was caught by the floods and died a captive. In Banga, beyond the Padma, Lakshmana Sena's descendants were still ruling."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "hp-yuzbak"
+  ],
+  "places": [
+   "#navadvipa",
+   "#gauda"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 263, 266–267 (монета 653 г. х.)",
+   "Tabaqat-i-Nasiri, tr. Raverty I (1881), p. 558 (потомки Лакшманы Сены в Банге)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-silver-taka"
+  ],
+  "period": "P01",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Чтение названия «Арзбадан» неясно (предлагали Бурдван и другие места).",
+   "en": "The reading 'Arzbadan' is uncertain (Burdwan and other places have been suggested)."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1281-tughril-balban",
+  "layer": "context",
+  "date": {
+   "year": 1281,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Мятеж Тугрила и месть Балбана",
+   "en": "Tughril's revolt and Balban's revenge"
+  },
+  "text": {
+   "ru": "От Дели до Гауды месяцы пути, и наместники то и дело забывают, кому служат. Тугрил, вернувшись с богатой добычей из Ориссы, провозглашает себя султаном Мугис-ад-дином и разбивает две делийские армии. Тогда старый Балбан едет сам, с флотом и в самые дожди. Беглеца нашёл разъезд в сорок всадников. В Гауде казнили и родню мятежника, с жёнами и детьми. Править Балбан оставил сына, Бугра-хана, наказав ему никогда не перечить Дели; не пройдёт и десяти лет, как Бенгалия снова будет жить сама по себе.",
+   "en": "From Delhi to Gauda is a journey of months, and governors keep forgetting whom they serve. Tughril, back from Orissa with rich plunder, proclaims himself Sultan Mughis-ud-din and beats two armies from Delhi. Then old Balban comes himself, with a fleet and through the rains. The fugitive was found by a patrol of forty horsemen. In Gauda the rebel's kin were put to death, wives and children among them. Balban left his son Bughra Khan to rule and charged him never to cross Delhi; within ten years Bengal would again be going its own way."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "hp-tughril",
+   "hp-balban"
+  ],
+  "places": [
+   "#gauda"
+  ],
+  "sources": [
+   "Stewart, History of Bengal (1813), p. 70–74"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P01",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Начало мятежа — 1277–1279 гг., конец — 1281–1282; хроники расходятся. Стюарт пересказывает персидских историков, подробности казней — из их книг.",
+   "en": "The revolt began in 1277–1279 and ended in 1281–1282; the chronicles differ. Stewart retells the Persian historians, and the details of the executions come from them."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1298-satgaon-triveni",
+  "layer": "context",
+  "date": {
+   "year": 1298,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Саптаграма и Тривени под властью мусульман",
+   "en": "Saptagrama and Triveni pass under Muslim rule"
+  },
+  "text": {
+   "ru": "К 1298 г., при султане Кайкаусе, полководец Улуг-и-Азам берёт Саптаграму — богатый порт на Сарасвати, у Тривени, где расходятся три рукава Ганги. Надписи на месте помнят об этом. Лишь теперь, почти через сто лет после Надии, у власти Гауды оказывается низовье Ганги с его торговлей. Сюда, в Саптаграму, будут сходиться корабли, налоги и купцы; здесь вырастет Рагхунатха Дас, и сюда Нитьянанда придёт к золотым дел людям Уддхараны Датты.",
+   "en": "By 1298, under Sultan Kaikaus, the commander Ulugh-i-Azam takes Saptagrama, the rich port on the Sarasvati by Triveni, where the three branches of the Ganga part. Inscriptions on the spot keep the memory. Only now, nearly a century after Nadia, does the power of Gauda reach the lower Ganga and its trade. Ships, taxes and merchants will gather at Saptagrama; Raghunatha Dasa will grow up here, and here Nityananda will come to Uddharana Datta's gold merchants."
+  },
+  "kind": "war",
+  "region": "bengal",
+  "persons": [],
+  "places": [
+   "#saptagrama"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 273–274 (надпись в Тривени, 698 г. х.)"
+  ],
+  "hagiography": [
+   "ЧБ Антья 5.443–459 (Нитьянанда в Саптаграме, на Тривени-гхате)"
+  ],
+  "lila_events": [],
+  "items": [
+   "mc-ports-chittagong-satgaon"
+  ],
+  "period": "P01",
+  "evidence": "epoch-source",
+  "lila_links": []
+ },
+ {
+  "id": "hv-1303-sylhet-shah-jalal",
+  "layer": "context",
+  "date": {
+   "year": 1303,
+   "precision": "year"
+  },
+  "title": {
+   "ru": "Шах Джалал и взятие Силхета",
+   "en": "Shah Jalal and the taking of Sylhet"
+  },
+  "text": {
+   "ru": "Войско Гауды под началом Сикандар-хана Гази берёт Силхет, Шрихатту, у раджи Гаур Говинды. Народная память отдаёт победу дервишу Шах Джалалу и его спутникам: он жил потом на холме, в пещере, и чтили его и мусульмане, и индусы. По легенде, всё началось с того, что раджа жестоко наказал мусульманина за убитую корову. Через полтора века из Шрихатты уедет в Навадвипу Джаганнатха Мишра; оттуда же родом Шривас и Мурари Гупта, а по преданию и Адвайта.",
+   "en": "An army of Gauda under Sikandar Khan Ghazi takes Sylhet, Shrihatta, from the raja Gaur Govinda. Popular memory gives the victory to the dervish Shah Jalal and his companions; he lived afterwards on a hill, in a cave, and both Muslims and Hindus honoured him. Legend says it began when the raja cruelly punished a Muslim for killing a cow. A century and a half later Jagannatha Mishra will leave Shrihatta for Navadvipa; Shrivasa and Murari Gupta come from there too, and by tradition Advaita."
+  },
+  "kind": "war",
+  "region": "bengal",
+  "persons": [
+   "hp-shah-jalal"
+  ],
+  "places": [
+   "#shrihatta"
+  ],
+  "sources": [
+   "Blochmann 1873, p. 71–73 (легенда; путаница дат)",
+   "Banglapedia, ст. «Shah Jalal» (надпись 918 г. х. о взятии в 703 г. х.)"
+  ],
+  "hagiography": [
+   "ЧБ Ади 2.31–35 (спутники из Шрихатты)"
+  ],
+  "lila_events": [],
+  "items": [
+   "mc-pirs-fakirs"
+  ],
+  "period": "P01",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Дата 703 г. х. (1303) стоит в надписи, сделанной через двести лет, при Хусейн-шахе. Легенда о корове и чудесах записана поздно.",
+   "en": "The date AH 703 (1303) comes from an inscription made two hundred years later, under Husain Shah. The legend of the cow and the miracles was written down late."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1336-vijayanagara-founded",
+  "layer": "context",
+  "date": {
+   "year": 1336,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Рождается Виджаянагара",
+   "en": "Vijayanagara is born"
+  },
+  "text": {
+   "ru": "Войска Дели дошли до южных морей, и старые царства Юга рухнули одно за другим. На скалистом берегу Тунгабхадры братья Харихара и Букка поднимают новую державу; предание ставит рядом с ними мудреца Видьяранью из монастыря Шрингери. Два века Виджаянагара будет держать юг. По её землям, от храма к храму, пройдёт Махапрабху в 1510–1511 годах, а её царь Кришнадева Рая отнимет у Пратапарудры крепости за Годавари.",
+   "en": "Delhi's armies had reached the southern seas, and the old kingdoms of the South fell one after another. On the rocky bank of the Tungabhadra the brothers Harihara and Bukka raise a new power; tradition sets beside them the sage Vidyaranya of the Shringeri monastery. For two centuries Vijayanagara will hold the South. Through its lands Mahaprabhu will walk from temple to temple in 1510–1511, and its king Krishnadeva Raya will take Prataparudra's fortresses beyond the Godavari."
+  },
+  "kind": "political",
+  "region": "south-india",
+  "persons": [
+   "hp-harihara-bukka"
+  ],
+  "places": [
+   "#vijayanagara"
+  ],
+  "sources": [
+   "Sewell, A Forgotten Empire (1900), гл. II (предания об основании, 1336)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P01",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Рассказов об основании много, и они противоречат друг другу; Сьюэлл сам приводит несколько. Год 1336 — традиционный, роль Видьяраньи историки оценивают по-разному.",
+   "en": "There are many founding stories, and they contradict one another; Sewell himself lists several. The year 1336 is traditional, and historians differ on Vidyaranya's part."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1352-ilyas-shah-unites-bengal",
+  "layer": "context",
+  "date": {
+   "year": 1342,
+   "precision": "range",
+   "to": 1352
+  },
+  "title": {
+   "ru": "Шамс-ад-дин Илйас собирает Бенгалию",
+   "en": "Shams-ud-din Ilyas gathers Bengal together"
+  },
+  "text": {
+   "ru": "Пока Дели занят своими бедами, Хаджи Илйас берёт Лакхнаути, затем Саптаграму, а в 1352 г. и Сонаргаон на востоке. Впервые запад, север и восток Бенгалии — под одной рукой, и владыка зовётся султаном всей Бангалы. Двести лет страна проживёт отдельно от Дели, со своими монетами, зодчеством и нравом. Оторванные от Индостана, султаны всё больше опираются на местных людей. Так складывается то государство, в котором явится Махапрабху.",
+   "en": "While Delhi is busy with its own troubles, Haji Ilyas takes Lakhnauti, then Satgaon, and in 1352 Sonargaon in the east. For the first time the west, north and east of Bengal are in one hand, and its lord is called sultan of all Bangala. For two hundred years the country will live apart from Delhi, with its own coins, its own building and its own temper. Cut off from Hindustan, the sultans lean more and more on local men. So the state takes shape in which Mahaprabhu will appear."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "hp-ilyas-shah"
+  ],
+  "places": [
+   "#gauda",
+   "#pandua",
+   "#saptagrama"
+  ],
+  "sources": [
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 98–103"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-silver-taka"
+  ],
+  "period": "P01",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Начало правления Илйаса в хрониках и по монетам — от 1339 до 1345 г.; взятие Сонаргаона обычно относят к 753 г. х. (1352).",
+   "en": "Chronicles and coins put the start of Ilyas's reign anywhere from 1339 to 1345; the taking of Sonargaon is usually dated AH 753 (1352)."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1346-ibn-battuta-bengal",
+  "layer": "context",
+  "date": {
+   "year": 1346,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Ибн Баттута в Бенгалии: «ад, полный благ»",
+   "en": "Ibn Battuta in Bengal: 'a hell full of good things'"
+  },
+  "text": {
+   "ru": "Марокканец Ибн Баттута, обошедший полмира, приплывает в Бенгалию. Нигде он не видел такой дешевизны: рис, куры, тонкая ткань почти даром — и сырость, от которой чужеземцы прозвали страну адом, полным всякого добра. В горах Камарупы он навещает старого шейха Джалала, что постится по десять дней и живёт молоком одной коровы. Замечает он и другое: индусы здесь под чужой властью отдают половину урожая и сверх того подати.",
+   "en": "Ibn Battuta of Morocco, who has walked half the world, sails into Bengal. He has never seen such cheapness: rice, fowls, fine cloth for next to nothing — and such damp that foreigners call the country a hell full of good things. In the hills of Kamarupa he visits old Shaikh Jalal, who fasts ten days at a stretch and lives on the milk of one cow. He notices something else too: the Hindus here, under foreign rule, give up half their crop and pay taxes besides."
+  },
+  "kind": "foreign",
+  "region": "bengal",
+  "persons": [
+   "hp-ibn-battuta",
+   "hp-shah-jalal"
+  ],
+  "places": [
+   "#shrihatta",
+   "#east-bengal"
+  ],
+  "sources": [
+   "Ibn Battuta, Travels in Asia and Africa, tr. H. A. R. Gibb (1929), p. 267–271"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-pirs-fakirs"
+  ],
+  "period": "P01",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Год поездки — 1345 или 1346. Порт «Судкаван» одни считают Читтагонгом, другие Саптаграмой. Шейха он зовёт Табризи, но речь, по общему мнению, о Шах Джалале из Силхета.",
+   "en": "The journey was in 1345 or 1346. The port 'Sudkawan' is taken by some for Chittagong, by others for Satgaon. He calls the shaikh Tabrizi, but it is generally agreed that he means Shah Jalal of Sylhet."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1353-ekdala-siege",
+  "layer": "context",
+  "date": {
+   "year": 1353,
+   "precision": "range",
+   "to": 1354
+  },
+  "title": {
+   "ru": "Осада Экдалы: Дели уходит ни с чем",
+   "en": "The siege of Ekdala: Delhi goes home empty-handed"
+  },
+  "text": {
+   "ru": "Султан Дели Фируз Туглук идет наказать Илйаса. Тот оставляет столицу Пандуа и запирается в Экдале, крепости среди воды и леса. Осада тянется двадцать два дня. Рассказывают, что в эти дни Илйас вышел из крепости в лохмотьях нищего, чтобы проводить тело любимого святого, и неузнанным вернулся; что женщины на стенах срывали покрывала и плакали, и Фируз не решился на приступ. А там пошли дожди, и делийцы заключили мир. Бенгалию снова спасла её вода.",
+   "en": "Firuz Tughluq, sultan of Delhi, marches to punish Ilyas. Ilyas abandons his capital Pandua and shuts himself up in Ekdala, a fort amid water and forest. The siege lasts twenty-two days. They tell that Ilyas slipped out in a beggar's rags to follow the body of a beloved saint to the grave and came back unrecognised; that women on the walls tore off their veils and wept, and Firuz had no heart to storm the place. Then the rains came, and the men of Delhi made peace. Once more Bengal was saved by its water."
+  },
+  "kind": "war",
+  "region": "bengal",
+  "persons": [
+   "hp-ilyas-shah",
+   "hp-firuz-tughluq"
+  ],
+  "places": [
+   "#pandua"
+  ],
+  "sources": [
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 100–103"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P01",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Делийские хроники говорят о победе Фируза, бенгальская память — о неудаче. Где была Экдала, спорят (Динаджпур или окрестности Дакки).",
+   "en": "The Delhi chronicles speak of Firuz's victory, Bengal's memory of his failure. The site of Ekdala is disputed (Dinajpur or near Dhaka)."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1360-firuz-raids-orissa",
+  "layer": "context",
+  "date": {
+   "year": 1360,
+   "precision": "range",
+   "to": 1361
+  },
+  "title": {
+   "ru": "Фируз Туглук в Ориссе: первый удар по храму Джаганнатхи",
+   "en": "Firuz Tughluq in Orissa: the first blow at Jagannatha's temple"
+  },
+  "text": {
+   "ru": "Не взяв Экдалу и во второй раз, Фируз Туглук сворачивает в Джаджнагар — Ориссу. Царь Бхану-дева III ушёл от него; султан прошёл до моря, охотился на слонов и, по словам его летописца, увёз с собой Божество Джаганнатхи. Потом царь откупился слонами. В самой Ориссе запомнили иное: служители умели вовремя укрыть Господа. Так они поступят и в 1509 году, когда к Пури подойдёт Исмаил Гази.",
+   "en": "Failing at Ekdala a second time, Firuz Tughluq turns aside into Jajnagar, that is, Orissa. King Bhanudeva III withdrew before him; the sultan went as far as the sea, hunted elephants and, so his chronicler says, carried off the Deity of Jagannatha. The king then bought peace with elephants. Orissa remembered it otherwise: the servitors knew how to hide the Lord in time. They will do the same in 1509, when Ismail Ghazi comes up to Puri."
+  },
+  "kind": "war",
+  "region": "orissa",
+  "persons": [
+   "hp-firuz-tughluq"
+  ],
+  "places": [
+   "#puri"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 284–285",
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 104 n. (по Афифу)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P01",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Увоз Божества известен только из придворной хроники победителя, писавшей во славу султана; орисские источники этого не подтверждают.",
+   "en": "The carrying-off of the Deity is known only from the victor's court chronicle, written to the sultan's glory; Orissan sources do not confirm it."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1364-adina-mosque",
+  "layer": "context",
+  "date": {
+   "year": 1364,
+   "precision": "range",
+   "to": 1374
+  },
+  "title": {
+   "ru": "Адина в Пандуа: мечеть из камней храмов",
+   "en": "The Adina at Pandua: a mosque built of temple stones"
+  },
+  "text": {
+   "ru": "Сикандар-шах, сын Илйаса, строит в Пандуа мечеть, какой Индия ещё не видела: больше ста пятидесяти метров в длину, триста с лишним куполов на лесе колонн. В стены пошли камни индусских храмов, и резные лотосы до сих пор видны в кладке. Это гордость султана, отстоявшего страну от Дели, и это же — рана для тех, чьи святыни стали щебнем. Конец самого Сикандара печален: он пал в битве с войском родного сына Гияс-ад-дина.",
+   "en": "At Pandua Sikandar Shah, son of Ilyas, builds a mosque such as India had not seen: over a hundred and fifty metres long, with more than three hundred domes on a forest of pillars. Stones from Hindu temples went into the walls, and carved lotuses can still be seen in the masonry. It is the pride of a sultan who had kept Delhi out, and it is a wound to those whose holy places became rubble. Sikandar's own end is sad: he fell in battle against the army of his son Ghiyas-ud-din."
+  },
+  "kind": "building",
+  "region": "bengal",
+  "persons": [
+   "hp-sikandar-shah-bengal",
+   "hp-ghiyasuddin-azam"
+  ],
+  "places": [
+   "#pandua"
+  ],
+  "sources": [
+   "Abid Ali, Memoirs of Gaur and Pandua, ed. Stapleton (1931), p. 127–131",
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 105–108"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P01",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Даты стройки разнятся: «Рияз» — начата в 766 г. х.; надпись — 770 или 776 г. х.",
+   "en": "The building dates vary: the Riyaz says begun in AH 766; the inscription is read as AH 770 or 776."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1400-ghiyasuddin-azam",
+  "layer": "context",
+  "date": {
+   "year": 1390,
+   "precision": "range",
+   "to": 1410
+  },
+  "title": {
+   "ru": "Гияс-ад-дин Азам: султан перед судьёй",
+   "en": "Ghiyas-ud-din Azam: a sultan before the judge"
+  },
+  "text": {
+   "ru": "Гияс-ад-дин Азам-шах переписывается с Хафизом Ширазским: поэт в Бенгалию не поехал, но прислал газель. О султане рассказывают притчу. Стреляя из лука, он нечаянно ранил сына вдовы, и та пошла к кази Сирадж-ад-дину. Судья вызвал государя; тот пришёл и заплатил вдове, а потом показал спрятанный меч: «Побоялся бы ты меня — голову бы снёс». Кази вынул из-под подушки плеть: «А ты не послушался бы — отведал бы вот этого». Таким народ хотел видеть кази.",
+   "en": "Ghiyas-ud-din Azam Shah corresponds with Hafiz of Shiraz: the poet did not come to Bengal but sent a ghazal. They tell a story of the sultan. At archery he wounded a widow's son by mischance, and she went to the qazi Siraj-ud-din. The judge summoned his king; the king came, paid the widow, and then showed a hidden sword: 'Had you been afraid of me, I would have had your head.' The qazi drew a scourge from under his cushion: 'And had you not obeyed, you would have tasted this.' That is how people wished a qazi to be."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "hp-ghiyasuddin-azam",
+   "hp-nur-qutb-alam"
+  ],
+  "places": [
+   "#pandua"
+  ],
+  "sources": [
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 108–111"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-kazi"
+  ],
+  "period": "P01",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Рассказ о кази известен из хроники 1788 г. Годы правления — ок. 1389–1410 по монетам; «Рияз» даёт иные.",
+   "en": "The story of the qazi is known from a chronicle of 1788. The reign, by coins, is c. 1389–1410; the Riyaz gives other years."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1398-timur-delhi",
+  "layer": "context",
+  "date": {
+   "year": 1398,
+   "precision": "year",
+   "month": 12
+  },
+  "title": {
+   "ru": "Тимур в Дели",
+   "en": "Timur at Delhi"
+  },
+  "text": {
+   "ru": "В декабре 1398 года войско Тимура из Самарканда берёт Дели и несколько дней режет и грабит город. Делийский султанат после этого уже не поднимется в прежней силе: окраины расходятся по рукам. В Джаунпуре, между Дели и Бенгалией, набирает силу свой султан; туда бегут учёные и знать. Бенгалии нашествие не коснулось, но отныне на сто с лишним лет она может не оглядываться на Дели. Потомок Тимура, Бабур, вернётся в 1526 году — при жизни Махапрабху.",
+   "en": "In December 1398 the army of Timur of Samarkand takes Delhi and for several days kills and plunders. The Delhi sultanate will never again have its old strength; the provinces fall away into separate hands. At Jaunpur, between Delhi and Bengal, a sultan of its own grows strong, and scholars and nobles flee there. The invasion did not touch Bengal, but for more than a century now it need not look over its shoulder at Delhi. Timur's descendant Babur will return in 1526, in Mahaprabhu's lifetime."
+  },
+  "kind": "war",
+  "region": "north-india",
+  "persons": [
+   "hp-timur"
+  ],
+  "places": [],
+  "sources": [
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), примечания переводчика (нашествие 1398 г., бегство в Джаунпур)"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [],
+  "period": "P01",
+  "evidence": "scholarship",
+  "lila_links": []
+ },
+ {
+  "id": "hv-1420-vidyapati-chandidasa",
+  "layer": "context",
+  "date": {
+   "year": 1400,
+   "precision": "range",
+   "to": 1450
+  },
+  "title": {
+   "ru": "Видьяпати и Чандидас поют о Радхе и Кришне",
+   "en": "Vidyapati and Chandidasa sing of Radha and Krishna"
+  },
+  "text": {
+   "ru": "В Митхиле брахман Видьяпати, пандит при дворе раджей, слагает песни о Радхе и Мадхаве на живом языке, майтхили. В Бенгалии поёт Чандидас — о нём знают мало, а песни знает каждая деревня. До санскрита «Гита-говинды» дотягивались пандиты; эти слова понимала любая женщина у пруда. Пройдёт век, и Сварупа Дамодара с Раманандой Раем будут петь их Махапрабху по ночам: «Видьяпати, Чандидас, „Шри Гита-говинда“…»",
+   "en": "In Mithila the brahmana Vidyapati, a pandit at the rajas' court, makes songs of Radha and Madhava in the living tongue, Maithili. In Bengal Chandidasa sings; little is known of him, but every village knows the songs. The Sanskrit of the Gita-govinda was for pandits; these words any woman at the pond could understand. A century on, Svarupa Damodara and Ramananda Raya will sing them to Mahaprabhu at night: Vidyapati, Chandidasa, the Gita-govinda."
+  },
+  "kind": "cultural",
+  "region": [
+   "north-india",
+   "bengal"
+  ],
+  "persons": [
+   "@vidyapati",
+   "@chandidasa"
+  ],
+  "places": [
+   "#mithila"
+  ],
+  "sources": [
+   "D. C. Sen, History of Bengali Language and Literature (1911), p. 137–141 и главы о Чандидасе"
+  ],
+  "hagiography": [
+   "ЧЧ Ади 13.42",
+   "ЧЧ Мадхья 2.77",
+   "ЧЧ Мадхья 10.115",
+   "ЧЧ Антья 17.6"
+  ],
+  "lila_events": [],
+  "items": [],
+  "period": "P01",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Чандидасов было несколько, их песни и годы (XIV–XVI вв.) давно спорны. Годы Видьяпати — примерно 1350/80–1450; подлинность грамоты на деревню Бисфи (1400) оспорена. Рассказ о его встрече с Адвайтой — из поздней «Адвайта-пракаши».",
+   "en": "There were several Chandidasas; their songs and dates (14th–16th c.) have long been disputed. Vidyapati's dates are roughly 1350/80–1450; the Bisfi village grant (1400) is of doubtful authenticity. The story of his meeting with Advaita is from the late Advaita-prakasha."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1415-raja-ganesha",
+  "layer": "context",
+  "date": {
+   "year": 1410,
+   "precision": "range",
+   "to": 1418
+  },
+  "title": {
+   "ru": "Раджа Ганеша: индус у трона Гауды",
+   "en": "Raja Ganesha: a Hindu at the throne of Gauda"
+  },
+  "text": {
+   "ru": "Заминдар с севера, раджа Ганеша (в персидских книгах — Канс), становится при слабых султанах хозяином страны. Одни хронисты пишут, что он теснил мусульман, и шейх Нур Кутб-и-Алам позвал на него войско из Джаунпура. Другие — что мусульмане любили его и хотели похоронить по-своему. Чтобы отвести войну, сын его Джаду, двенадцати лет, принял ислам. Бенгалия запомнила: индус может сесть на трон. Через семьдесят лет слух о царе-брахмане из Навадвипы ещё будет пугать султанов.",
+   "en": "A landholder from the north, Raja Ganesha (Kans in the Persian books), becomes master of the country under weak sultans. Some chroniclers write that he pressed the Muslims hard and that Shaikh Nur Qutb-i-Alam called in an army from Jaunpur. Others say the Muslims loved him and wanted to bury him by their own rite. To turn the war aside his son Jadu, twelve years old, accepted Islam. Bengal remembered: a Hindu can sit on the throne. Seventy years later a rumour of a brahmana king from Navadvipa will still frighten the sultans."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "@raja-ganesha",
+   "hp-jalaluddin-jadu",
+   "hp-nur-qutb-alam"
+  ],
+  "places": [
+   "#pandua",
+   "#gauda"
+  ],
+  "sources": [
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 112–117 и 113 n. (Фириштá)",
+   "Abid Ali, Memoirs of Gaur and Pandua, ed. Stapleton (1931), p. 27–30"
+  ],
+  "hagiography": [
+   "«Према-виласа» 24.848 (Нарасимха Надиял, предок Адвайты, — министр раджи Ганеши)"
+  ],
+  "lila_events": [],
+  "items": [],
+  "period": "P01",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Правил ли он сам или через ставленников, спорят. Многие видят его в царе Дануджамардане, чьи монеты 1339–1340 гг. шаки (1417–18) несут слова «преданный стопам Чанди»; доказательства этому нет.",
+   "en": "Whether he reigned himself or through others is disputed. Many identify him with King Danujamardana, whose coins of Shaka 1339–1340 (1417–18) carry the words 'devoted to the feet of Chandi'; there is no proof."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1415-ma-huan-bengal",
+  "layer": "context",
+  "date": {
+   "year": 1415,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Китайские корабли и глаза Ма Хуаня",
+   "en": "Chinese ships and the eyes of Ma Huan"
+  },
+  "text": {
+   "ru": "Между Бенгалией и Китаем ходят посольства; в 1415 году из Бенгалии везут императору живого жирафа и письмо на золотом листе. Толмач Ма Хуань записывает, что видел: города в стенах, серебряную таньгу и раковины-каури, два урожая риса в год, бетель вместо чая, бумагу из коры, гладкую как оленья кожа, кисею разных сортов. В четыре утра к домам богатых приходят музыканты с барабаном и дудкой. Говорят тут на бенгальском, знатные — и по-персидски.",
+   "en": "Embassies pass between Bengal and China; in 1415 Bengal sends the emperor a live giraffe and a letter on gold leaf. The interpreter Ma Huan writes down what he saw: walled cities, the silver tanka and cowrie shells, two rice crops a year, betel offered in place of tea, paper made of bark and smooth as deerskin, muslins of many kinds. At four in the morning musicians with drum and pipe come to the houses of the rich. The speech is Bengali; the great also use Persian."
+  },
+  "kind": "foreign",
+  "region": "bengal",
+  "persons": [
+   "hp-ma-huan"
+  ],
+  "places": [
+   "#gauda",
+   "#east-bengal"
+  ],
+  "sources": [
+   "G. Phillips, 'Mahuan's Account of the Kingdom of Bengala', JRAS 1895, p. 523–535"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-silver-taka"
+  ],
+  "period": "P01",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Ма Хуань служил в нескольких плаваниях, и год его собственного приезда в Бенгалию точно не установлен; книга сложилась к середине XV в.",
+   "en": "Ma Huan served on several voyages, and the year of his own visit to Bengal is not certain; his book took shape by the mid-15th century."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1418-jalaluddin-jadu",
+  "layer": "context",
+  "date": {
+   "year": 1418,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Джаду становится султаном Джалал-ад-дином",
+   "en": "Jadu becomes Sultan Jalal-ud-din"
+  },
+  "text": {
+   "ru": "Рассказывают, что раджа Ганеша вернул сына в прежнюю веру: Джаду провели сквозь золотых коров, а золото раздали брахманам. Но брахманское общество его не приняло. Заняв трон, он уже по своей воле стал мусульманином Джалал-ад-дином и заставил тех, кто взял золото, есть говядину. Так ревнивая чистота одних и месть другого сошлись в одной беде. Джалал-ад-дин перенёс двор из Пандуа в Гауду и правил около семнадцати лет; могила его, по преданию, — мавзолей Эклакхи.",
+   "en": "They tell that Raja Ganesha brought his son back to the old faith: Jadu was passed through golden cows, and the gold was given to brahmanas. But brahmana society would not have him. Once on the throne he became, now by his own will, the Muslim Jalal-ud-din, and forced those who had taken the gold to eat beef. So the jealous purity of some and the revenge of another met in one misfortune. Jalal-ud-din moved the court from Pandua to Gauda and reigned about seventeen years; the Eklakhi mausoleum is said to be his grave."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "hp-jalaluddin-jadu",
+   "@raja-ganesha"
+  ],
+  "places": [
+   "#pandua",
+   "#gauda"
+  ],
+  "sources": [
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 116–118",
+   "Abid Ali, Memoirs of Gaur and Pandua, ed. Stapleton (1931), p. 28–30, 125–126"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-cow-and-purity"
+  ],
+  "period": "P01",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "История о золотых коровах — из хроники 1788 г.; эпохой она не засвидетельствована. Султан умер ок. 1431–1433 г.",
+   "en": "The story of the golden cows comes from a chronicle of 1788 and has no witness from its own time. The sultan died c. 1431–1433."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1420-krittivasa-ramayana",
+  "layer": "context",
+  "date": {
+   "year": 1420,
+   "precision": "range",
+   "to": 1470
+  },
+  "title": {
+   "ru": "Криттиваса из Пхулии пересказывает «Рамаяну» по-бенгальски",
+   "en": "Krittivasa of Phulia tells the Ramayana in Bengali"
+  },
+  "text": {
+   "ru": "Мальчик-брахман из Пхулии на Ганге в одиннадцать лет уходит учиться за Падму. Вернувшись учёным, он идёт к царю Гауды, минует девять ворот и читает свои стихи. Царь велит дать ему всё, чего он попросит, а поэт отвечает, что даров не берёт, ему довольно славы. Потом он перекладывает «Рамаяну» на бенгальский — и Рама с Ситой приходят в каждую хижину. В той же Пхулии позже будет повторять святое имя Харидаса Тхакур.",
+   "en": "A brahmana boy from Phulia on the Ganga goes off beyond the Padma to study at eleven. He comes back a scholar, goes to the king of Gauda, passes nine gates and recites his verses. The king tells him to ask for anything he likes; the poet answers that he takes no gifts, glory is enough. Then he turns the Ramayana into Bengali, and Rama and Sita come into every hut. In that same Phulia Haridasa Thakura will later chant the holy name."
+  },
+  "kind": "cultural",
+  "region": "bengal",
+  "persons": [
+   "hp-krittivasa"
+  ],
+  "places": [
+   "#phulia",
+   "#gauda"
+  ],
+  "sources": [
+   "D. C. Sen, History of Bengali Language and Literature (1911), p. 171–178 (автобиография Криттивасы)"
+  ],
+  "hagiography": [
+   "ЧБ Ади 16 (Харидаса в Пхулии)"
+  ],
+  "lila_events": [],
+  "items": [],
+  "period": "P01",
+  "evidence": "scholarship",
+  "disputed": {
+   "ru": "Царь по имени не назван: в нём видели раджу Ганешу, Джалал-ад-дина, Барбак-шаха или раджу Тахирпура. Соответственно и время — от 1410-х до 1470-х гг. Подлинность автобиографии тоже обсуждают.",
+   "en": "The king is not named: he has been taken for Raja Ganesha, Jalal-ud-din, Barbak Shah or the raja of Tahirpur, so the date ranges from the 1410s to the 1470s. The autobiography's authenticity is also debated."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1434-kapilendra-accession",
+  "layer": "context",
+  "date": {
+   "year": 1434,
+   "precision": "range",
+   "to": 1435
+  },
+  "title": {
+   "ru": "Капилендра занимает трон Ориссы",
+   "en": "Kapilendra takes the throne of Orissa"
+  },
+  "text": {
+   "ru": "Последний царь дома Гангов слаб, и трон Уткалы берёт его сановник Капилендра. Воцаряется он не во дворце, а в лагере у Бхуванешвара: князья прежнего дома не покорились, и усмирять их приходится годами. За тридцать лет он раздвинет Ориссу от Ганги до Кавери, назовётся гаджапати и «владыкой Гауды», но править будет как слуга Джаганнатхи: указы его высечены на вратах Господнего храма. Это дед Пратапарудры.",
+   "en": "The last king of the Ganga house is weak, and his officer Kapilendra takes the throne of Utkala. He becomes king not in a palace but in a camp by Bhubaneshvara: the princes of the old house have not submitted, and it takes years to subdue them. In thirty years he will stretch Orissa from the Ganga to the Kaveri and call himself gajapati and 'lord of Gauda', yet rule as a servant of Jagannatha: his orders are cut on the gate of the Lord's own temple. He is Prataparudra's grandfather."
+  },
+  "kind": "political",
+  "region": "orissa",
+  "persons": [
+   "@kapilendra"
+  ],
+  "places": [
+   "#puri",
+   "#bhubaneshvara"
+  ],
+  "sources": [
+   "Banerji, History of Orissa I (1930), p. 287–304"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-jaya-vijaya-gate"
+  ],
+  "period": "P01",
+  "evidence": "epoch-source",
+  "disputed": {
+   "ru": "Воцарение относят к 1434/35 или 1435/36 г.; рукописи «Мадала-панджи» дают неверные годы (расчёт М. Чакраварти). Банерджи считает Капилендру министром, захватившим власть; предания о его юности разные.",
+   "en": "The accession is put in 1434/35 or 1435/36; the Madala Panji manuscripts give wrong years (M. Chakravarti's reckoning). Banerji sees a minister who seized power; traditions of his youth vary."
+  },
+  "lila_links": []
+ },
+ {
+  "id": "hv-1437-ilyas-shahi-restored",
+  "layer": "context",
+  "date": {
+   "year": 1437,
+   "precision": "circa"
+  },
+  "title": {
+   "ru": "Дом Илйаса возвращается на трон",
+   "en": "The house of Ilyas returns to the throne"
+  },
+  "text": {
+   "ru": "Внук раджи Ганеши, Ахмад-шах, убит собственными людьми, и знать отыскивает потомка Илйас-шаха. Насир-ад-дин Махмуд правит тихо: войны редки, строятся мечети, мосты и стены Гауды, в столицу возвращается народ. При его сыновьях и внуках в деревнях близ Ганги подрастает поколение, которое встретит Махапрабху: Адвайта, ученики Мадхавендры Пури, родители Господа.",
+   "en": "Raja Ganesha's grandson Ahmad Shah is killed by his own men, and the nobles seek out a descendant of Ilyas Shah. Nasir-ud-din Mahmud reigns quietly: wars are few, mosques, bridges and the walls of Gauda go up, people come back to the capital. Under his sons and grandsons the generation that will meet Mahaprabhu grows up in the villages by the Ganga: Advaita, Madhavendra Puri's disciples, the Lord's own parents."
+  },
+  "kind": "political",
+  "region": "bengal",
+  "persons": [
+   "hp-nasiruddin-mahmud"
+  ],
+  "places": [
+   "#gauda"
+  ],
+  "sources": [
+   "Riyazu-s-Salatin, tr. Abdus Salam (1902–04), p. 118–120",
+   "Abid Ali, Memoirs of Gaur and Pandua, ed. Stapleton (1931), p. 27–30"
+  ],
+  "hagiography": [],
+  "lila_events": [],
+  "items": [
+   "mc-gauda-citadel"
+  ],
+  "period": "P01",
+  "evidence": "later-chronicle",
+  "disputed": {
+   "ru": "Начало правления — от 1433 до 1442 г. по разным источникам; «Рияз» считает иначе. Правил примерно до 1459 г.",
+   "en": "The reign began between 1433 and 1442, depending on the source; the Riyaz reckons differently. He ruled until about 1459."
+  },
+  "lila_links": []
+ },
+ {
   "id": "hv-1450-kapilendra-gita-govinda-order",
   "layer": "context",
   "date": {

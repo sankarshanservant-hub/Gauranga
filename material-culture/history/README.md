@@ -1,13 +1,13 @@
-# GauraLila — история 1450–1570: события и лица
+# GauraLila — история ок. 1100–1570: события и лица
 
-Часть картотеки GauraLila (контекст вокруг Гаура-лилы). Историческая база — **события 1450–1570** (отдельные — до 1572) и **исторические лица**
+Часть картотеки GauraLila (контекст вокруг Гаура-лилы). Историческая база — **события 1450–1570** (отдельные — позже), с 2026-12-30 — и предыстория **ок. 1100–1450** и **исторические лица**
 Бенгалии, Ориссы и соседних земель (Северная и Южная Индия, португальцы) как фон жизни Шри Чайтаньи (1486–1533/34)
 и Его спутников. Исполнитель history, 2026-12-05 (этап 1, этап 2 — расширение, этап 3 — слои, затмения, календарь, теги lila-db). Журнал поиска, тупики и спорные даты — `LOG.md`.
 
 ## Файлы
-- `events.yaml` — события (`hv-…`), 160 записей (36 — слой `lila`, 124 — `context`); порядок — по ходу времени и
+- `events.yaml` — события (`hv-…`), 187 записей (36 — слой `lila`, 151 — `context`); порядок — по ходу времени и
   темам, сортировать по `date`.
-- `persons.yaml` — исторические лица (`hp-…`), 110 записи (16 — `lila`, 94 — `context`). Лица, которых нет в
+- `persons.yaml` — исторические лица (`hp-…`), 133 записи (16 — `lila`, 117 — `context`). Лица, которых нет в
   `lila-db/PERSONS.md`, — полные справки; лица с тегом — **исторические справки** со ссылкой `same_as: "@тег"` (житийная
   биография в них не повторяется: только должности, годы, надписи, хроники).
 - `rulers.md` — кто правил в каждой области пути Махапрабху по годам 1486–1534, прочие державы и места маршрута.
@@ -103,10 +103,37 @@
 
 ## Указатель
 
-### События (160, по датам)
+### События (187, по датам)
 
 | Дата | id | Событие | Слой | Тип | Регион | Свид. |
 |---|---|---|---|---|---|---|
+| ок. 1112 | `hv-1112-chodaganga-puri-temple` | Чодаганга строит храм Джаганнатхи в Пури | context | building | orissa | epoch-source |
+| ок. 1160 | `hv-1160-vallala-sena-kulinism` | Валлала Сена и чины знатности — кулинизм | context | cultural | bengal | later-chronicle |
+| ок. 1185 | `hv-1185-jayadeva-sena-court` | Джаядева и поэты Лакшманы Сены | context | cultural | bengal | hagiography |
+| ок. 1190 | `hv-1190-halayudha-brahmana-sarvasva` | Халаюдха, министр-книжник, учит брахманов Ведам | context | cultural | bengal | scholarship |
+| ок. 1199 | `hv-1199-bihar-monasteries-fall` | Гибель монастырей Бихара | context | war | north-india | epoch-source |
+| ок. 1204 | `hv-1204-nadia-taken` | Восемнадцать всадников: падение Надии | context | war | bengal | epoch-source |
+| ок. 1206 | `hv-1206-bakhtiyar-tibet` | Поход в Тибет и смерть Бахтияра | context | war | bengal, other | epoch-source |
+| 1243–1255 | `hv-1243-narasimha-besieges-gauda` | Нарасимха Ганга у стен Гауды; храм Солнца в Конарке | context | war | orissa, bengal | epoch-source |
+| 1255 | `hv-1255-yuzbak-nadia` | Монета с именем Надии: Юзбак закрепляет город | context | political | bengal | epoch-source |
+| ок. 1281 | `hv-1281-tughril-balban` | Мятеж Тугрила и месть Балбана | context | political | bengal | later-chronicle |
+| 1298 | `hv-1298-satgaon-triveni` | Саптаграма и Тривени под властью мусульман | context | war | bengal | epoch-source |
+| 1303 | `hv-1303-sylhet-shah-jalal` | Шах Джалал и взятие Силхета | context | war | bengal | later-chronicle |
+| ок. 1336 | `hv-1336-vijayanagara-founded` | Рождается Виджаянагара | context | political | south-india | scholarship |
+| ок. 1346 | `hv-1346-ibn-battuta-bengal` | Ибн Баттута в Бенгалии: «ад, полный благ» | context | foreign | bengal | epoch-source |
+| 1342–1352 | `hv-1352-ilyas-shah-unites-bengal` | Шамс-ад-дин Илйас собирает Бенгалию | context | political | bengal | later-chronicle |
+| 1353–1354 | `hv-1353-ekdala-siege` | Осада Экдалы: Дели уходит ни с чем | context | war | bengal | later-chronicle |
+| 1360–1361 | `hv-1360-firuz-raids-orissa` | Фируз Туглук в Ориссе: первый удар по храму Джаганнатхи | context | war | orissa | later-chronicle |
+| 1364–1374 | `hv-1364-adina-mosque` | Адина в Пандуа: мечеть из камней храмов | context | building | bengal | epoch-source |
+| 1398.12 | `hv-1398-timur-delhi` | Тимур в Дели | context | war | north-india | scholarship |
+| 1390–1410 | `hv-1400-ghiyasuddin-azam` | Гияс-ад-дин Азам: султан перед судьёй | context | political | bengal | later-chronicle |
+| ок. 1415 | `hv-1415-ma-huan-bengal` | Китайские корабли и глаза Ма Хуаня | context | foreign | bengal | epoch-source |
+| 1410–1418 | `hv-1415-raja-ganesha` | Раджа Ганеша: индус у трона Гауды | context | political | bengal | later-chronicle |
+| ок. 1418 | `hv-1418-jalaluddin-jadu` | Джаду становится султаном Джалал-ад-дином | context | political | bengal | later-chronicle |
+| 1400–1450 | `hv-1420-vidyapati-chandidasa` | Видьяпати и Чандидас поют о Радхе и Кришне | context | cultural | north-india, bengal | scholarship |
+| 1420–1470 | `hv-1420-krittivasa-ramayana` | Криттиваса из Пхулии пересказывает «Рамаяну» по-бенгальски | context | cultural | bengal | scholarship |
+| 1434–1435 | `hv-1434-kapilendra-accession` | Капилендра занимает трон Ориссы | context | political | orissa | epoch-source |
+| ок. 1437 | `hv-1437-ilyas-shahi-restored` | Дом Илйаса возвращается на трон | context | political | bengal | later-chronicle |
 | ок. 1450 | `hv-1450-sarala-mahabharata` | Сарала Дас слагает орийскую «Махабхарату» | context | cultural | orissa | scholarship |
 | 1450.04.12 | `hv-1450-kapilendra-gita-govinda-order` | Указ Капилендры о танцах и «Гита-говинде» в храме Джаганнатхи | context | religious | orissa | epoch-source |
 | 1459 | `hv-1459-barbak-shah` | Барбак-шах на престоле Гауды; абиссинцы при дворе | context | political | bengal | later-chronicle |
@@ -268,7 +295,7 @@
 | 1740–1749 | `hv-1740-maratha-raids-bishnupur` | Набеги маратхов-барги на Бишнупур; предание о Мадана-мохане | context | war | bengal | later-chronicle |
 | 1765 | `hv-1765-holwell-bishnupur` | Холвелл насчитывает 360 храмов Бишнупура | context | cultural | bengal | epoch-source |
 
-### Лица (110)
+### Лица (133)
 
 | id | Лицо | Годы | Роль | Слой | same_as |
 |---|---|---|---|---|---|
@@ -382,9 +409,32 @@
 | `hp-chaitanya-singh-malla` | Чайтанья Сингх | правил 1752/53–1802 | царь Малла, сочинитель киртанов | context |  |
 | `hp-man-singh` | Ман Сингх I Качхваха | 1550–1614 | раджа Амбера, военачальник Акбара | context |  |
 | `hp-holwell` | Джон Зефания Холвелл | 1711–1798 | чиновник Ост-Индской компании, автор сочинений об индусах | context |  |
+| `hp-vallala-sena` | Валлала Сена (Баллал Сен) | правил ок. 1159–1179 | царь Бенгалии из дома Сенов | context |  |
+| `hp-lakshmana-sena-hist` | Лакшмана Сена | правил ок. 1179–1206 | царь Бенгалии; последний, кто держал двор в Навадвипе | context | @lakshmana-sena |
+| `hp-halayudha-sena` | Халаюдха, министр Лакшманы Сены | кон. XII в. | министр и главный судья, знаток Вед | context |  |
+| `hp-bakhtiyar-khalji` | Мухаммад Бахтияр Халджи | ум. 1206 | тюркский военачальник, завоеватель Бихара и Гауды | context |  |
+| `hp-chodaganga` | Анантаварман Чодаганга | правил 1078 – ок. 1147 | царь из дома Восточных Гангов, строитель храма Джаганнатхи | context |  |
+| `hp-narasimha-i-ganga` | Нарасимха I (Лангула Нарасимха) | правил ок. 1238–1264 | царь Ориссы, строитель Конарка | context |  |
+| `hp-yuzbak` | Мугис-ад-дин Юзбак | ум. 1257 | наместник Гауды, объявивший себя султаном | context |  |
+| `hp-tughril` | Тугрил (султан Мугис-ад-дин) | убит ок. 1281 | наместник Бенгалии, восставший против Дели | context |  |
+| `hp-balban` | Гияс-ад-дин Балбан | правил 1266–1287 | султан Дели | context |  |
+| `hp-shah-jalal` | Шах Джалал | ум. ок. 1346 | дервиш, чтимый как святой Силхета | context |  |
+| `hp-ibn-battuta` | Ибн Баттута | 1304 – ок. 1369 | марокканский путешественник | context |  |
+| `hp-ma-huan` | Ма Хуань | ок. 1380 – ок. 1460 | китайский толмач-мусульманин в плаваниях Чжэн Хэ | context |  |
+| `hp-ilyas-shah` | Шамс-ад-дин Илйас-шах | правил ок. 1342–1358 | первый султан всей Бенгалии | context |  |
+| `hp-firuz-tughluq` | Фируз-шах Туглук | правил 1351–1388 | султан Дели | context |  |
+| `hp-sikandar-shah-bengal` | Сикандар-шах | правил ок. 1358–1390 | султан Бенгалии, строитель Адины | context |  |
+| `hp-ghiyasuddin-azam` | Гияс-ад-дин Азам-шах | правил ок. 1390–1410 | султан Бенгалии | context |  |
+| `hp-timur` | Тимур (Тамерлан) | 1336–1405 | эмир Самарканда, предок Бабура | context |  |
+| `hp-harihara-bukka` | Харихара I и Букка I | XIV в. | братья, основатели Виджаянагары | context |  |
+| `hp-raja-ganesha` | Раджа Ганеша (Канс) | ум. ок. 1418 | заминдар Северной Бенгалии, хозяин трона Гауды | context | @raja-ganesha |
+| `hp-jalaluddin-jadu` | Джалал-ад-дин Мухаммад-шах (Джаду) | правил ок. 1415–1431 | султан Бенгалии, сын раджи Ганеши | context |  |
+| `hp-nur-qutb-alam` | Шейх Нур Кутб-и-Алам | ум. ок. 1415 | суфийский шейх Пандуа | context |  |
+| `hp-krittivasa` | Криттиваса Оджха | XV в. | поэт, автор бенгальской «Рамаяны» | context |  |
+| `hp-nasiruddin-mahmud` | Насир-ад-дин Махмуд-шах I | правил ок. 1437–1459 | султан Бенгалии, восстановивший дом Илйаса | context |  |
 
-**Статистика:** слои — lila 36, context 124 (лица: lila 16, context 94); по типам — political 45, war 34, building 21, religious 21, cultural 14, foreign 13, natural 6, economic 6;
-по свидетельству — epoch-source 57, later-chronicle 46, scholarship 36, hagiography 20, computed 1;
-по регионам (событие может относиться к нескольким) — bengal 87, orissa 36, north-india 35, south-india 23, other 16, sea 14;
-по периодам — P01 14, P03 6, P04 8, P05 22, P07 3, P08 1, P09 2, P10 1, P11 3, P12 6, P13 8, P14 37, P15 46, PX 3;
-47 событий со ссылками на стихи житий, 46 — со связями `lila_events`; лиц со `same_as` (историческая справка к тегу lila-db) — 41; лиц фона с `lila_links` — 17.
+**Статистика:** слои — lila 36, context 151 (лица: lila 16, context 117); по типам — political 54, war 43, building 23, religious 21, cultural 19, foreign 15, natural 6, economic 6;
+по свидетельству — epoch-source 68, later-chronicle 56, scholarship 41, hagiography 21, computed 1;
+по регионам (событие может относиться к нескольким) — bengal 108, orissa 40, north-india 38, south-india 24, other 17, sea 14;
+по периодам — P01 41, P03 6, P04 8, P05 22, P07 3, P08 1, P09 2, P10 1, P11 3, P12 6, P13 8, P14 37, P15 46, PX 3;
+54 событий со ссылками на стихи житий, 46 — со связями `lila_events`; лиц со `same_as` (историческая справка к тегу lila-db) — 43; лиц фона с `lila_links` — 17.
