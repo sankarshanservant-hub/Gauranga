@@ -1,114 +1,109 @@
 <!-- GauraLila · article · id: art-no-chili · language: en · pair: no-chili.ru.md
      Cards for the article — at the end (ids mc-…). Sources — in the footnotes. -->
 
-# Without chili: what made food hot
+# The Gourd from Shridhara's Roof
 
-*Black pepper and chai, fresh and dried ginger, mustard and kasundi, bitterness as medicine — and a long list of what
-Shachi's kitchen did not yet have: chili, potatoes, tomatoes, tea, tobacco. What the taste of Mahaprabhu's age was
-like.*
+*What made food hot in Bengal in Mahaprabhu's time, before chili got there, and what else that kitchen did not
+have: potatoes, tomatoes, tea.*
 
-Today Bengali cooking is unthinkable without red pepper. But Mahaprabhu never tasted it: chili is an American plant,
-brought to India by the Portuguese, and it reached Bengali villages only after the age of the biographies[^1]. Step
-into a sixteenth-century kitchen and you will see no strings of red pods by the door, no red oil in the curry. And yet
-the food was hot — it simply burned differently.
+A bottle gourd, *lau*, used to grow on Shridhara's thatched roof, and when it was ripe Nimai took it away. At home
+it was cooked in milk with black pepper, *dugdha-maricher jhal*, and He ate it[^1].
+
+On the last evening before He left home He saw Shridhara with just such a gourd in his hand. The Lord laughed and
+asked where it had come from. To Himself He thought: I am going tomorrow and shall not have time to eat it, but
+nothing that Shridhara brings must go to waste. Just then somebody brought a pot of milk, and He asked His mother
+to cook the two together. Shachi went off gladly to do it[^2].
+
+*Jhal* is Bengali for "hot". In today's Bengali cooking a dish called that is red with chili. But chili comes from
+America. Garcia da Orta, a Portuguese physician in Goa, described the plants of India in 1563 and did not say a
+word about it. The *Ain-i Akbari*, which records Akbar's kitchen, has some fifty recipes, and this is already the
+1590s, and in all of them the heat comes from pepper. Chili turned up first in the south of India, around the
+middle of the sixteenth century[^3]. Mahaprabhu left this world in 1533, and most likely never saw a red pepper.
 
 ## What burned
 
-The main heat came from black pepper, *maricha* — the very spice for which Europeans sailed to India. Beside it was
-*chai*, the pungent stem of a forest relative of long pepper, and long pepper itself, *pippali*, hotter still. Fresh
-ginger (*ada*) and dried (*shunthi*), mustard — ground on a stone, in oil and in the fermented sauce *kasundi* — and
-also asafoetida and cumin[^2].
+Black pepper first of all, *maricha*, which is what the Europeans were sailing to India for. Long pepper,
+*pippali*, is hotter still, and a wild relative of it gave its stem, *chai*. There was ginger, fresh (*ada*) and
+dried (*shunthi*). There was asafoetida, and cumin[^4].
 
-All of this is in the biographies. At Advaita's meal in Shantipur there was a ginger salad and five kinds of spicy
-stewed vegetables; the original here has *cha-i-maricha*, "chai and pepper"[^3]. At Sarvabhauma's feast in Puri there
-was a "hot relish" — *maricher jhal*, literally "pepper-heat"[^4]. And the gourd from Shridhara's roof the Lord ate
-"cooked with milk and black pepper"[^5].
+At Advaita's house in Shantipur chai and pepper went into five bitter and pungent dishes at once. Sarvabhauma in
+Puri served a *maricher jhal*, a pepper-hot dish, by itself[^5].
 
-Mustard is a subject of its own. In winter the fields of Bengal turn bright yellow: the mustard is in flower. Its seeds
-are pressed into pungent mustard oil — the chief oil of Bengali cooking and the oil for rubbing the body before
-bathing[^6]. Mankachu — mashed taro — was dressed with mustard, and green mango was ground into the mustard sauce
-*amra-kasundi*[^7].
+And mustard, of course. It turns the fields yellow in winter. The seed was pressed for oil, and people fried in the
+oil and rubbed themselves with it before bathing[^6]. Mustard also went into *kasundi*, a fermented relish.
+Damayanti, Raghava's sister, made kasundi with green mango for the Lord, and kasundi with ginger, and all of it
+travelled in bags from Panihati to Puri[^7].
 
-## Bitter first
+## Bitter and sour
 
-But the heart of Bengali taste was not the hot but the bitter. A meal began with *shukta* and aubergines with young
-neem leaves; bitterness was held to guard health: it purifies the blood and drives out illnesses born of the heat[^8].
-At the meal in Shantipur there were aubergines fried with neem leaves[^3]; in Puri, "a bitter soup with neem
-leaves"[^4].
+Dinner did not begin with anything hot. It began with something bitter: *shukta*, or aubergines fried with young
+neem leaves. Bitter food was held to clean the blood and to keep off the illnesses that come with the heat[^8].
+Damayanti sent the Lord dried bitter greens too. She knew how much heavy festival food He ate in Puri and was
+afraid for His stomach. For the sake of these greens Krishnadasa Kaviraja breaks off his list of provisions[^9]:
 
-Kaviraja Gosvami defends bitterness with unexpected tenderness. Damayanti, the sister of Raghava Pandita, every year
-sent the Lord in Puri sacks of home-made preserves, among them dried bitter greens. "Never belittle the virtues of
-bitter vegetables," he writes. "The joy they bring is not found even in panchamrita." She knew the Lord ate much heavy
-temple food, and the bitter relishes helped Him digest it — and the Lord saw her love in them[^9]. There were also sweet
-pellets of ground ginger, "reducing phlegm", and balls of anise and coriander in sugar syrup[^10].
+> Do not look down on it because it is only *shukta*: the joy found in *shukta* is not found even in *panchamrita*.
 
-## Sour and salty
+Little sweet balls of dried ginger were for the stomach as well, and so were others made of coriander and
+fennel[^10].
 
-The sour — tamarind, lemon, fermented rice water *kanji*, green mango — refreshes in the heat. In Puri the Lord was
-treated to dishes "salty, hot or sweet-and-sour, with ginger, lemon, milk, yogurt"[^11]. Fresh ginger with lemon and salt
-was eaten before a meal to rouse the appetite; *kanji-bara* are lentil fritters in sour rice water; *madhuramla* is a
-sweet-and-sour dish of green mango[^12]. Salt was sea salt from the coastal pans of Orissa and Bengal, or rock salt,
-*saindhava* — pure for fasts and offerings[^13].
+For sourness there were tamarind, lemon, green mango and *kanji*, the fermented water off the rice. Badas were
+soaked in kanji, and green mango was made into a sweet-and-sour *madhuramla*[^11]. Fresh ginger with lemon and salt
+was eaten before dinner to wake up the appetite[^12]. Young Chaitanya Dasa, Shivananda's son, gave the Lord exactly
+that, along with rice and yoghurt, and He said the boy had understood what He wanted[^13].
+
+Salt came from the sea and was boiled down on the coasts of Orissa and Bengal. For fasts and offerings rock salt,
+*saindhava*, is better[^14]. Onion and garlic are not offered to the Lord, and Vaishnavas do not eat them. For
+scent and flavour there were turmeric, cumin, coriander, fennel, fenugreek and asafoetida, while camphor, cloves
+and cardamom went into sweets and the finest dishes[^15].
 
 ## What was not there yet
 
-Look into Shachi's kitchen and you will not find much of what is hard to imagine India without today. American plants
-came to Bengal through the Portuguese, most of them in the later sixteenth and the seventeenth century[^14]:
+Potatoes. In our Russian translation of the *Chaitanya-bhagavata* there are some, it is true, in Advaita Acharya's
+storerooms, next to the aubergines, before the feast in honour of Madhavendra Puri. The original has *alu*, and in
+those days the word meant tubers of the yam kind. Real potatoes were known in Calcutta around 1780, and a basket of
+them was thought a fit present for Warren Hastings, the Governor-General[^16]. What people put in their food was
+yam and taro, *mankachu*, which they mashed with mustard[^17].
 
-- **Chili.** Food was made hot with pepper, ginger and mustard.
-- **Potatoes.** The tubers of the age were taro (*mankachu*) and yam.
-- **Tomatoes, maize.** Sourness came from tamarind and mango, porridge from rice.
-- **Pineapple, papaya, guava, cashew, groundnut.** The fruits of the age were mango, bananas, jackfruit, coconut, bael,
-  dates.
-- **Tobacco.** Everyone chewed pan with areca and lime, but there was no tobacco in it: it was brought in only at the end
-  of the sixteenth century, and no one smoked[^15].
-- **Tea.** The Chinese envoy Ma Huan noted with surprise in 1433 that in Bengal a guest was offered betel instead of
-  tea[^15].
-- **Marigolds.** Garlands for the Lord were woven not of the orange marigolds familiar from temples today but of
-  jasmine, champaka, bakula, kadamba, lotuses and tulasi[^14].
+Tomatoes. As late as the 1880s they were grown in Bengal mainly for Europeans, and Bengalis were only beginning to
+try them in sour dishes. There were no pineapples, papayas, guavas, cashews or peanuts, all of them American.
+People argue over whether maize might have reached India before Columbus, but there is no trace of it in
+Bengal[^18]. The fruits were mangoes, bananas, jackfruit, coconuts, bel and dates.
 
-The list is worth remembering when we picture a meal at Shachi's: a single potato in the pot or a packet of tea on the shelf, and we are already three hundred years later.
+Tobacco. Everyone chewed pan with areca and lime, but without tobacco, and nobody smoked. Tobacco was brought to
+India in the sixteenth century, and at first to other coasts[^19].
 
-## Without onion and garlic
+Tea. The Chinese traveller Ma Huan noted in 1433 that in Bengal a guest is given betel instead of tea[^19].
 
-Another feature common to Vaishnava cooking: it has no onion or garlic. They are neither offered to the Lord nor
-eaten[^16]. Aroma came from turmeric, cumin, coriander, fennel, fenugreek, asafoetida; for sweets and the finest
-offerings, camphor, cloves, cardamom. After a meal a guest was offered *mukhavasa* — cardamom, cloves, bits of areca —
-to freshen the mouth[^2].
+And marigolds. The orange garlands that no temple now seems able to do without are also made of an American flower.
+In those days the Lord's garlands were of jasmine, champaka, bakula, kadamba, lotuses and tulasi[^20].
 
-## A taste that can be brought back
+## If you would like to cook it
 
-The heat of the age is "warm" rather than "fiery": pepper and ginger warm, mustard strikes the nose, while bitter and
-sour balance them. If you would like to cook a meal for the Lord as it was cooked in Shachi's kitchen, you will need
-the stone slab *shil-nora* for grinding spices, a pot of mustard oil, a ginger root, black pepper and neem leaves —
-and no red powder[^2][^17].
-
-## Did you know?
-
-- Mahaprabhu never tasted red pepper: chili came from America later[^1].
-- The "hot relish" at the Puri feast was called *maricher jhal* — "pepper-heat"[^4].
-- Kaviraja Gosvami wrote that the joy of bitter vegetables "is not found even in panchamrita"[^9].
-- Damayanti sent the Lord ginger pellets against phlegm[^10].
-- In 1433 a Chinese envoy was surprised that in Bengal a guest was served betel instead of tea[^15].
-- Garlands of the age were made without marigolds: they too came from America[^14].
+You need a stone slab with a stone roller, *shil-nora*, and mustard oil, ginger, black pepper and neem leaves[^21].
+Shridhara's gourd is made like this. Cut the lau into fine shreds, boil it, fry it in ghee with cumin, pour in milk
+and let it simmer until the milk thickens. The pepper goes in at the very end, and plenty of it[^1].
 
 Cards for the article: mc-hl-pungency-without-chili, mc-spices, mc-mustard-sesame, mc-ghee-oil-salt,
-mc-new-world-plants-absent, mc-hl-no-tea-no-tobacco, mc-hbv-bhoga-rules
+mc-new-world-plants-absent, mc-hl-no-tea-no-tobacco, mc-hbv-bhoga-rules, mc-dugdha-lau
 
-[^1]: Achaya, *A Historical Dictionary of Indian Food* (1998), pp. 42–43, s.v. chilli; card `mc-hl-pungency-without-chili`.
-[^2]: Achaya (1998), pp. 182 (long and round pepper), 80 (ginger), 56 (cumin), 10 (asafoetida); Bose (1881), p. 14; card `mc-spices`.
-[^3]: CC Madhya 3.45–47; the original of 3.46 has *cha-i-maricha* (our translation reads "bitter melon").
-[^4]: CC Madhya 15.210; card `mc-spices`.
-[^5]: CB Adi 12.205; recipe `rc-dugdha-lau`.
-[^6]: CB Adi 4.21; CC Madhya 25.199; Achaya (1998), pp. 167–168; card `mc-mustard-sesame`.
-[^7]: CC Madhya 3.45; recipes `rc-mankachu`, `rc-amra-kasundi`.
-[^8]: Sen (1911), p. 24 (*Dak-vachana*); recipes `rc-shukta`, `rc-nimba-begun`; card `mc-hl-pungency-without-chili`.
-[^9]: CC Antya 10.17–20; recipe `rc-shukta-churna`.
-[^10]: CC Antya 10.22–24; recipes `rc-shunthi-nadu`, `rc-dhaniya-mauri-nadu`.
-[^11]: CC Antya 10.135–136.
-[^12]: Recipes `rc-ada-lembu`, `rc-kanji-bara`, `rc-madhuramla`.
-[^13]: CC Madhya 3.44; card `mc-ghee-oil-salt`.
-[^14]: Achaya (1998), pp. 42–43, 194, 252–253, 188, 177, 95–96, 37–38, 138; Watt, *Dictionary of the Economic Products of India* (1889–96), s.v. Capsicum; card `mc-new-world-plants-absent`.
-[^15]: Ma Huan (1433), tr. Rockhill (1915), p. 439; Achaya (1998), p. 252, s.v. tobacco; card `mc-hl-no-tea-no-tobacco`.
-[^16]: Bose (1881), p. 14; *Hari-bhakti-vilasa* 8.113–151; card `mc-hbv-bhoga-rules`.
-[^17]: Recipes of the age, without chili: `rc-shukta`, `rc-nimba-begun`, `rc-amra-kasundi`, `rc-ada-lembu`.
+[^1]: CB Adi 12.205; recipe `rc-dugdha-lau` (the biography does not describe the method, which is taken from old Bengali cookery books).
+[^2]: CB Madhya 28.33–40.
+[^3]: K. T. Achaya, *A Historical Dictionary of Indian Food* (1998), pp. 42–43, s.v. chilli; G. Watt, *Dictionary of the Economic Products of India* (1889–96), s.v. Capsicum; card `mc-hl-pungency-without-chili`.
+[^4]: Achaya (1998), pp. 182 (long and black pepper), 80 (ginger), 56 (cumin), 10 (asafoetida); card `mc-spices`.
+[^5]: CC Madhya 3.46, 15.210. The original of 3.46 has *cha-i-maricha*, "chai and pepper"; our Russian translation names only the pepper.
+[^6]: CB Adi 4.21; Achaya (1998), pp. 167–168; card `mc-mustard-sesame`.
+[^7]: CC Antya 10.15–16; recipe `rc-amra-kasundi`.
+[^8]: CC Madhya 3.46–47, 15.210; D. C. Sen, *History of Bengali Language and Literature* (1911), p. 24 (*Dak-vachana*); recipes `rc-shukta`, `rc-nimba-begun`.
+[^9]: CC Antya 10.16–20; the verse quoted is 10.17; recipe `rc-shukta-churna`.
+[^10]: CC Antya 10.22–23; recipes `rc-shunthi-nadu`, `rc-dhaniya-mauri-nadu`. In 10.22 the original has fennel (*mauhari*); the translations say anise.
+[^11]: CC Madhya 3.49, 15.214, 15.216; CC Antya 10.135; recipes `rc-kanji-bara`, `rc-madhuramla`.
+[^12]: Recipe `rc-ada-lembu`.
+[^13]: CC Antya 10.148–151.
+[^14]: Card `mc-ghee-oil-salt`.
+[^15]: S. C. Bose, *The Hindoos as They Are* (1881), p. 14; *Hari-bhakti-vilasa* 8.113–151; cards `mc-spices`, `mc-hbv-bhoga-rules`.
+[^16]: CB Antya 4.466; Achaya (1998), p. 194, s.v. potato.
+[^17]: CC Madhya 3.45; recipe `rc-mankachu`.
+[^18]: Achaya (1998), pp. 252–253 (tomato), 188 (pineapple), 177 (papaya), 95–96 (guava, groundnut), 37–38 (cashew), 138 (maize), 19–20; card `mc-new-world-plants-absent`.
+[^19]: Ma Huan (1433), tr. Rockhill, *T'oung Pao* 16 (1915), p. 439; on tobacco, Achaya (1998), pp. 252–253; card `mc-hl-no-tea-no-tobacco`.
+[^20]: Card `mc-new-world-plants-absent`.
+[^21]: Bose (1881), p. 14; card `mc-spices`.
