@@ -7,7 +7,7 @@
 village, a new boat on the Chitrotpala, the border post and the by-paths through the jungle. How Mahaprabhu travelled
 through Orissa — and how His companions did.*
 
-The road from Bengal to Puri has its own article, "The road to Puri". This one is about Orissa itself: how people moved
+The road from Bengal to Puri has its own article (`road-to-puri`). This one is about Orissa itself: how people moved
 through it, who saw whom off, who fed and ferried the traveller, and how a sannyasi's journey differed from a
 dignitary's. The biographies have three detailed accounts of such journeys: the Lord's departure for the South in 1510,
 His journey to Bengal in 1514, and His secret departure for Vrindavana through the forests of Jharikhanda[^1].
