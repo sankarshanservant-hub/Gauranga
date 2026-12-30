@@ -1,163 +1,183 @@
 <!-- GauraLila · article · id: art-south-india-1510 · language: en · pair: south-india-1510.ru.md
      Cards for the article — at the end (ids mc-…). Sources — in the footnotes. -->
 
-# South India during Mahaprabhu's pilgrimage (1510–1512)
+# To Look for Vishvarupa
 
-*The Telugu country, the Godavari and Ramananda Raya, the temples of Tamil land, four months at Srirangam, Madurai and
-Setubandha, Malabar, Udupi, Pandharpur — and the great empire of Vijayanagara through whose lands the Lord walked. What
-the South was like when a sannyasi from Bengal passed through it.*
+*Mahaprabhu's journey through South India in 1510–1512: the road and the holy places, the people He met, four months
+at Srirangam, the manuscripts He found, and the kings who ruled the South at the time.*
 
-In the spring of 1510, at the beginning of the month of Vaishakha, Mahaprabhu set out from Puri for the South[^1]. He
-had one companion — the simple-hearted brahmana Krishnadasa, whom the devotees charged with carrying the Lord's water
-pot and cloth: "You are always counting the holy names on Your hands — how will You carry a water pot?"[^2] The
-journey took almost two years: the Lord went as far as Cape Comorin, went up the west coast to Udupi, crossed the
-Maratha country and returned to the Godavari and Puri[^3]. This is the longest journey in the biographies: other
-languages, other food, other temples — and other kings.
+Nimai's elder brother Vishvarupa left home at sixteen and became a sannyasi. In the spring of 1510 the Lord, by then a
+sannyasi Himself, told His friends in Puri:
 
-## Who ruled the South
+> I must certainly go in search of Viśvarūpa. I shall go alone and take no one with Me.
 
-The pilgrimage fell in years of high politics. The lands up to the Godavari and beyond it belonged to Prataparudra,
-King of Orissa; at Rajamahendri on the Godavari his governor was Ramananda Raya[^4]. Further south began Vijayanagara,
-the great Hindu empire of the South, with its capital on the Tungabhadra. Its king from 1509 was Krishnadeva Raya of
-the Tuluva dynasty: warrior and poet, patron of Vaishnavas and scholars, who at once set about winning back land from
-his neighbours[^5]. Kanchi, Srirangam, Madurai, Setubandha and Udupi lay in his domains or those of his vassals[^6]. The
-north-west of the Deccan was divided among Muslim sultanates — heirs of the broken Bahmani kingdom: Bijapur and
-Ahmadnagar; in 1511 Pandharpur lay somewhere on the border of Bijapur and Vijayanagara[^6]. And on the west coast, in
-that very year 1510, Albuquerque took Goa and sent embassies to Vijayanagara, promising horses in return for an
-alliance[^7].
+Krishnadasa Kaviraja writes that He knew His brother was no longer on this earth. The search was a pretext for going
+to deliver the South[^1]. All the same, they did not let Him go alone. Nityananda said that both His hands were
+taken up with counting the holy names, that He would be falling unconscious on the road, and who would look after the
+water pot and the cloth then? A simple brahmana, Krishnadasa, went with Him[^2].
 
-The biographies are almost silent about this: the wars of kings do not concern them. But a few years later Krishnadeva
-Raya would march on Orissa, take Udayagiri and Kondapalle, reach Simhachalam by the sea and set up a pillar of victory
-there; Prataparudra would cede the lands south of the Godavari[^8]. The Lord passed through these lands in the last
-peaceful years.
+The devotees came with the Lord as far as Alalanatha. In the morning He embraced each of them, they fell down
+senseless, and He did not look back[^3].
 
-## How the sannyasi travelled
+## The road
 
-The devotees accompanied the Lord as far as Alalanatha and returned to Puri in tears[^9]. From there He went on "like a
-maddened lion", singing one verse all the way: "O Krishna! Protect Me! O Krishna! Save Me! O Rama, descendant of
-Raghu! Protect Me! O Krishna, slayer of Keshi! Save Me!" Everyone He met He asked to repeat "Hari! Hari!"[^10].
-People who saw Him followed and did not want to let Him go; the Lord embraced them and sent them home, and they,
-returning to their villages, taught their neighbours the same: "Whomever you meet, ask him to chant Krishna's name."
-So, says Kaviraja Gosvami, the instruction passed from one to another, and soon "all the people of South India became
-Vaishnavas"[^11].
+He walked and sang one thing: O Krishna, protect Me, O Krishna, save Me, O Rama, descendant of Raghu, protect Me. He
+asked those He met to say "Hari". People came along behind Him, He embraced them and sent them home, and at home they
+taught the same to their neighbours, and those to theirs[^4].
 
-The journey has a rhythm of its own. The sannyasi walks, with one companion, without money; He sleeps where He is
-invited and eats what is given; in every village a crowd gathers round Him, and when He leaves He leaves singing
-people behind. The languages change — Oriya, Telugu, Tamil, Malayalam, Kannada, Marathi — but Krishna's name is the
-same everywhere.
+In almost every village some brahmana would invite Him home, wash His feet, drink that water with his whole family and
+give Him a meal. At Kurma-kshetra the brahmana's own name was Kurma. He asked to be taken along. The Lord told him to
+live at home, chant the name of Krishna and be a guru for his land, and He said the same wherever He ate[^5].
 
-## The Telugu country: Kurma and the Godavari
+In the night Vasudeva, a leper, heard about Kurma's guest. Worms used to fall from his sores, and he would put them
+back. In the morning he came and learned that he was too late. He fell down, then began to weep, and at that the Lord
+came back and embraced him. The leprosy was gone. Vasudeva said that he had been well off as the lowest of men, and
+now he was afraid of growing proud[^6].
 
-Having crossed Orissa, Mahaprabhu entered the Telugu country. The road ran from village to village, and in each the
-same thing happened: some brahmana invited the sannyasi home, washed His feet, drank that water with his household, fed
-Him and ate the remnants of His meal[^12]. At Kurma-kshetra a brahmana named Kurma wanted to leave home and follow the
-Lord; He told him to stay: "Chant Krishna's name and teach it to everyone you meet." There too came the leper brahmana
-Vasudeva, whom everyone shunned; the Lord embraced him, and the disease left him[^13].
+Krishnadasa Kaviraja gives long lists of the places where the Lord was, and warns that he does not know their order:
+the Lord went now to one side, now to the other[^7]. Here are the main ones in the sequence he has.
 
-On the bank of the Godavari, which reminded the Lord of the Yamuna, He saw the governor Ramananda Raya: he had come to
-bathe in a palanquin, with music, surrounded by brahmanas[^14]. So began one of the great conversations of the
-biographies — on the highest goal and on the love of the gopis; but let us also see how that meeting looked: the
-king's governor of southern Orissa, with palanquin, musicians and retinue, falls at the feet of a penniless
-sannyasi[^14].
+| Where | What happened there |
+|---|---|
+| Kurma-kshetra | the brahmana Kurma, the healing of Vasudeva |
+| Jiyada-Nrisimha | a night with a brahmana |
+| the Godavari, Vidyanagara | Ramananda Raya |
+| Siddhavata | the brahmana who chanted the name of Rama |
+| Tirupati, Tirumala | the four-armed Deity, the temple of Rama |
+| Shiva-kanchi, Vishnu-kanchi | two days with Lakshmi-Narayana |
+| Srirangam on the Kaveri | four months of the rains |
+| the hill Rishabha | three days with Paramananda Puri |
+| Southern Mathura (Madurai) | the brahmana who wept for Sita |
+| Setubandha, Rameshvara | the reading of the *Kurma Purana* |
+| Kanya-kumari | Cape Comorin, the south of India |
+| Malabar | the Bhattatharis |
+| the temple of Adi-Keshava on the Payasvini | the *Brahma-samhita* |
+| Udupi | the Dancing Gopala, the Tattvavadis |
+| Pandharpur on the Bhima | the news of Vishvarupa |
+| the bank of the Krishna-venva | the *Krishna-karnamrita* |
+| Nasik, the source of the Godavari | the way back to Ramananda |
 
-## Tamil land: temples and Rama
+On the Godavari Ramananda Raya, the king of Orissa's governor, came to the river to bathe, with a palanquin, musicians
+and brahmanas. He saw a sannyasi and prostrated himself before Him. The Lord asked if he was Ramananda. "Yes, I am
+Your servant, a lowly śūdra." They embraced and both fell. The brahmanas were at a loss: this sannyasi shines like
+Brahman, so why does He weep, embracing a shudra?[^8]
 
-Further south began another world. Kaviraja Gosvami notes: "All the Vaishnavas there worshipped Lord Rama — some of
-them were Tattvavadis, others Sri Vaishnavas"[^15]. The Sri Vaishnavas are followers of Ramanuja, the Tattvavadis
-disciples of Madhvacharya. One brahmana had chanted only Rama's name since childhood — and after meeting the Lord could
-not stop Krishna's name on his tongue[^16]. Here too lived scholars of other schools, Shaivas and even Buddhist
-preachers who challenged the Lord to debate[^17].
+## Whom He met
 
-The list of temples Kaviraja Gosvami gives is a whole map of pilgrimage: Tirupati and Tirumala with the four-armed
-Deity, Ahobala-Nrisimha, Shiva-kanchi and Vishnu-kanchi, Trikala-hasti, Vriddhakola with Shveta-Varaha, the Durga
-temple at Shiyali, the bank of the Kaveri…[^18] Many temples of the South with their huge gopura towers still stand on
-the same sites.
+The Vaishnavas in the South were of two schools, the Sri Vaishnavas, who follow Ramanuja, and the Tattvavadis,
+disciples of Madhva. Mostly they worshipped Rama[^9]. At Siddhavata there was a brahmana who had repeated the
+name of Rama since childhood and could not get through a sentence without it. The Lord ate at his house and went on,
+and on the way back found him repeating the name of Krishna. The brahmana explained: I saw You, I said "Krishna" once,
+and it stayed on my tongue[^10].
+
+Followers of Shankara, Kapila, Patanjali and others argued with the Lord. The Buddhists lost the argument and brought
+Him a dish of defiled food, calling it maha-prasada. A big bird carried the dish off and dropped it, edge down, on
+their teacher's head. The disciples begged for mercy, and the Lord told them to sing the names of Krishna into his
+ear. The teacher came round and said "Hari"[^11].
+
+A brahmana in Madurai invited the Lord to dinner, and at noon nothing was cooking. We are waiting for Lakshmana, he
+explained; Lakshmana will bring fruit and greens from the forest, and Sita will cook. Then he bestirred himself and
+fed his Guest in the third prahara, well after noon, but did not eat. He did not want to live, because he had heard
+that Ravana had touched Sita. The Lord answered that Ravana could not so much as see her; what he carried off was a
+likeness[^12].
+
+At Setubandha the same thing was being read aloud from the *Kurma Purana*: the fire god hid the real Sita. The leaves
+were old. The Lord asked for new ones to be made and put into the book, and took the old ones to Madurai so that the
+brahmana would believe. He wept and begged Him to dine there once more, because the last time, in his grief, he had
+received Him badly[^13].
+
+In Malabar Krishnadasa went missing. The Bhattatharis were camped there, nomads in the dress of renunciants. They
+showed him women and money, and in the morning he went off to them. The Lord came and asked why they were keeping His
+brahmana. They rushed at Him with weapons, but the weapons fell from their hands and cut them. The Lord led
+Krishnadasa out by the hair. Back in Puri He told Sarvabhauma about it and told Krishnadasa to go wherever he liked.
+He began to cry, and the friends sent him to Bengal to tell Mother Shachi that the Lord had returned[^14].
+
+At Udupi the Tattvavadis took the Lord for a Mayavadi and kept away. Then they saw how He danced before Gopala, whom
+Madhva had found in a boat under a load of yellow clay, *gopi-chandana*, and received Him with honour. Their teacher
+named liberation as the goal of life and varnashrama as the way to it. The Lord disagreed, and praised one thing: that
+they accept the form of the Lord as eternal[^15].
 
 ## Four months at Srirangam
 
-On an island in the Kaveri stands the vast temple of Ranganatha — the Lord reclining on the serpent Shesha. Here the
-rains overtook Mahaprabhu, and in the rainy season a sannyasi does not travel for four months — the *chaturmasya*. The
-Sri Vaishnava Venkata Bhatta begged Him to stay with him. Every day the Lord bathed in the Kaveri and danced before
-Ranganatha, and the local brahmanas vied so eagerly to invite Him to eat that in four months many never got a single
-day[^19]. When the Lord left, Venkata Bhatta followed Him a long way and fell unconscious from separation[^20].
+In the rains a sannyasi does not travel. Venkata Bhatta, a Sri Vaishnava, asked the Lord to stay those months with
+him. Every morning the Lord bathed in the Kaveri and went to dance before Ranganatha, who reclines there on the
+serpent Shesha. All the brahmanas of the town asked Him to dinner in turn, each for one day, and there were not enough
+days to go round[^16].
 
-In the same temple the Lord met a simple brahmana who daily read aloud the whole *Bhagavad-gita*, stumbling over the
-Sanskrit, and wept. "I see Krishna on Arjuna's chariot, giving him instruction," he explained. "Your reading is
-perfect," said the Lord[^19].
+In the temple a brahmana read the *Gita* aloud every day, all eighteen chapters, and people laughed at his mistakes.
+He read and wept. The Lord asked which passage gave him such happiness. I don't understand the meaning of the words,
+said the brahmana; my guru told me to read, so I read. And as long as I am reading I see Krishna sitting on the
+chariot with the reins in His hands and speaking to Arjuna.
 
-## Madurai, Setubandha, Comorin
+> You alone are truly qualified to read the Gītā; you know the essence of its meaning[^17].
 
-In Southern Mathura — Madurai — the Lord stayed with a brahmana, a great devotee of Rama. He fed his guest but would
-not eat himself: he was tormented by the thought that Sita, Mother of the universe, had been touched by the demon
-Ravana, and he wished to die. At Setubandha, by the temple of Rameshvara, the Lord heard the *Kurma Purana* read in an
-assembly of brahmanas: Ravana had carried off not Sita but an illusory image, *maya-Sita*, while the real Sita was
-sheltered by the fire god. The Lord copied the crumbling leaves of the manuscript and took them to the brahmana in
-Madurai — who, comforted, at last fed Him[^21]. Then came the Tamraparni river, the nine temples of Vishnu, the Malaya
-hills and Cape Comorin, Kanya-kumari, the southern tip of India[^22].
+He and Venkata became friends and used to joke. Why does your Lakshmi, the most faithful of wives, want so much to
+dance with My cowherd boy? the Lord would ask. Venkata gave up: the Lord's lilas are deeper than the ocean, and I am a
+small jiva[^18]. When the rains were over he followed the Lord a long way and fell down on the road[^19].
 
-## Malabar and Udupi
+## Who ruled these lands
 
-On the west coast, in Malabar, Krishnadasa was seduced by the *Bhattatharis* — nomads in the dress of renunciants;
-their women lured the simple servant. Mahaprabhu came for him; the Bhattatharis seized their weapons, but the weapons
-fell from their hands and wounded them, and the Lord pulled Krishnadasa away by the hair[^23]. This is one of the few
-truly dangerous hours of the journey.
+The coast as far as the Godavari and beyond belonged to Prataparudra, king of Orissa. South of that was Vijayanagara,
+a Hindu empire with its capital on the Tungabhadra. In the winter of 1509–1510 Krishnadeva Raya came to the throne
+there, a general and a poet, a worshipper of Vishnu. Kanchi, Srirangam, Madurai, Rameshvara and Udupi were under him
+or his vassals[^20]. In the north of the Deccan sat the sultans of Bijapur and Ahmadnagar, and Pandharpur
+stood somewhere near their border[^21]. In that same year 1510 the Portuguese took Goa (`portuguese-coast`).
 
-In the temple of Adi-Keshava on the Payasvini river the Lord found a chapter of the ancient *Brahma-samhita*, copied it
-and took it with Him[^24]. Then came Ananta-Padmanabha (Trivandrum), Janardana, and Sringeri, the monastery of
-Shankara's followers[^25]. At Udupi, "the chief seat of the Tattvavadis", the Lord saw the Dancing Gopala, who had come
-to Madhvacharya in a boat under a load of gopi-chandana, and danced before Him. The Tattvavadis at first took Him for a
-Mayavadi sannyasi and kept away from Him — until they saw how He was absorbed in prema; then the Lord began a
-conversation with their teacher on the highest goal[^26].
+Of the kings of the South the biographies say nothing. But just in these years Krishnadeva Raya was beginning a war
+with Orissa. In 1513 he took Udayagiri, and by the peace of 1517–1519 Prataparudra gave up to him everything south of
+the Godavari (`war-gauda-orissa`)[^22].
 
-## Pandharpur and the way back
+## Two books
 
-In the west of the Deccan, in the Maratha country, Mahaprabhu came to Pandharpur on the Bhima river, to Vitthala —
-Krishna standing on a brick. Here He learned from the old sannyasi Sri Ranga Puri that His elder brother Vishvarupa
-had taken sannyasa under the name Shankararanya and left this world at Pandharpur itself. And on the bank of the
-Krishna-venva the brahmanas to a man studied Bilvamangala's *Krishna-karnamrita* — the Lord copied this book too[^27].
-The way home went through Panchavati and Nasik to the Godavari and Ramananda; the Lord showed him both books He had
-found — the *Brahma-samhita* and the *Krishna-karnamrita* — and Ramananda made copies for himself. From there the Lord
-returned to Puri by the same road[^28].
+In the temple of Adi-Keshava, sitting with the devotees of the place, the Lord found a manuscript with one chapter of
+the *Brahma-samhita*. He was so glad that He trembled and wept, and He had it copied[^23]. The second book, the
+*Krishna-karnamrita* of Bilvamangala, was read by all the brahmanas on the bank of the Krishna-venva. That too was
+copied for Him. He showed both to Ramananda: they confirm everything you told Me. Ramananda had copies made for
+himself[^24].
 
-## Did you know?
+## Pandharpur
 
-- The devotees gave the Lord the servant Krishnadasa as a companion because Mahaprabhu's hands were busy counting the
-  holy names[^2].
-- As the Lord walked south, Krishnadeva Raya had just ascended the throne of Vijayanagara and the Portuguese were taking
-  Goa[^5][^7].
-- At Srirangam the brahmanas vied so eagerly to feed the Lord that in four months many never got a day[^19].
-- At Setubandha the Lord copied the crumbling leaves of the *Kurma Purana* about maya-Sita[^21].
-- From the southern journey the Lord brought back the *Brahma-samhita* and the *Krishna-karnamrita*[^24][^27].
-- At Pandharpur Mahaprabhu learned of the passing of His elder brother Vishvarupa[^27].
+At Pandharpur the Lord danced before Vitthala, and the brahmana at whose house He ate told Him that Sri Ranga Puri, a
+disciple of Madhavendra Puri, was staying in the village. The Lord went to see him. They talked of Krishna for almost
+a week. At last the old man asked where He was born. In Navadvipa.
+
+Ranga Puri had been there. Once he had come with Madhavendra Puri and eaten at the house of Jagannatha Mishra. He
+remembered a curry of banana flowers, and the lady of the house, who fed sannyasis as if they were her sons. One son
+of hers, he said, took sannyasa very young, under the name Shankararanya. He attained perfection here, at Pandharpur.
+
+> In My former āśrama he was My brother, and Jagannātha Miśra was My father.
+
+Ranga Puri went off to Dvaraka, and the Lord stayed another four days at Pandharpur[^25].
+
+He returned to Ramananda and then to Puri by the road He had gone out by. The people in the villages came out to meet
+Him again. The whole journey had taken two years[^26].
 
 Cards for the article: mc-kurma-village, mc-south-peoples, mc-srirangam-chaturmasya, mc-pandharpur-krishna-venva,
 mc-orissa-towns, mc-brahma-samhita-manuscript
 
-[^1]: CC Madhya 7.3–6.
-[^2]: CC Madhya 7.37–40.
-[^3]: CC Madhya 9.1–340; years — from the table of rulers (1510–1511 the South, 1512 Puri).
-[^4]: Table of rulers by place (Godavari, Rajamahendri, Kondavidu — Orissa until 1515–1519).
-[^5]: Event `hv-1509-krishnadeva-accession` (Banerji, *History of Orissa* I, 1930, p. 323; the coronation date is disputed — Aug. 1509 or Dec. 1509 / Jan. 1510).
-[^6]: Table of rulers (Kanchi, Srirangam, Madurai, Setubandha, Udupi — Vijayanagara; Pandharpur — Bijapur border, disputed).
-[^7]: Event `hv-1510-horses-for-vijayanagara` (Sewell, *A Forgotten Empire*, 1900, pp. 123–127).
-[^8]: Events `hv-1513-udayagiri-balakrishna`, `hv-1517-krishnadeva-peace` (Sewell 1900, pp. 130–131; Banerji 1930, pp. 323–327).
-[^9]: CC Madhya 7.59, 7.75–94.
-[^10]: CC Madhya 7.95–97.
-[^11]: CC Madhya 7.97–105.
-[^12]: CC Madhya 7.113–135; card `mc-kurma-village`.
-[^13]: CC Madhya 7.113–146.
-[^14]: CC Madhya 8.3–25; card `mc-kurma-village`.
-[^15]: CC Madhya 9.11; card `mc-south-peoples`.
-[^16]: CC Madhya 9.18–27.
-[^17]: CC Madhya 9.42–62; card `mc-south-peoples`.
-[^18]: CC Madhya 9.16, 9.64–79.
-[^19]: CC Madhya 9.79–104; card `mc-srirangam-chaturmasya`.
-[^20]: CC Madhya 9.165–166.
-[^21]: CC Madhya 9.179–218.
-[^22]: CC Madhya 9.219–223.
-[^23]: CC Madhya 9.224–233; card `mc-south-peoples`.
-[^24]: CC Madhya 9.234–241; card `mc-brahma-samhita-manuscript`.
-[^25]: CC Madhya 9.241–244.
-[^26]: CC Madhya 9.245–254; card `mc-south-peoples`.
-[^27]: CC Madhya 9.281–310; card `mc-pandharpur-krishna-venva`.
-[^28]: CC Madhya 9.316–336.
+[^1]: CC Madhya 7.3–6, 7.11–13. Vishvarupa is sixteen in Murari Gupta, 1.7.4; on his leaving see the article `childhood-nimai`.
+[^2]: CC Madhya 7.36–40.
+[^3]: CC Madhya 7.76–94.
+[^4]: CC Madhya 7.95–105.
+[^5]: CC Madhya 7.113–135; card `mc-kurma-village`.
+[^6]: CC Madhya 7.136–148.
+[^7]: CC Madhya 9.5–6. The table follows 7.113–8.14 and 9.14–318; on the towns of Orissa see the card `mc-orissa-towns`.
+[^8]: CC Madhya 8.10–27.
+[^9]: CC Madhya 9.11; card `mc-south-peoples`.
+[^10]: CC Madhya 9.17–37.
+[^11]: CC Madhya 9.42–62.
+[^12]: CC Madhya 9.179–197.
+[^13]: CC Madhya 9.200–217. In the original (9.209) new leaves are written and put into the book, and the old ones taken *pratīti lāgi’*, "for assurance".
+[^14]: CC Madhya 9.224–233, 10.62–75; card `mc-south-peoples`. The original of 9.227 has *strī-dhana dekhāñā*, "showing women and wealth".
+[^15]: CC Madhya 9.245–277.
+[^16]: CC Madhya 9.79–92; card `mc-srirangam-chaturmasya`.
+[^17]: CC Madhya 9.93–103; the words quoted are from 9.102.
+[^18]: CC Madhya 9.109–126.
+[^19]: CC Madhya 9.164–166.
+[^20]: Event `hv-1509-krishnadeva-accession` (Banerji, *History of Orissa* I, 1930, p. 323; the coronation is placed both in August 1509 and in December 1509 – January 1510) and the combined table of rulers by place.
+[^21]: Combined table of rulers; for Pandharpur in 1511 nothing is certain. On the Portuguese and horses for Vijayanagara: event `hv-1510-horses-for-vijayanagara` (Sewell, *A Forgotten Empire*, 1900, pp. 123–127).
+[^22]: Events `hv-1513-udayagiri-balakrishna`, `hv-1517-krishnadeva-peace` (Sewell 1900, pp. 130–131; Banerji 1930, pp. 323–327).
+[^23]: CC Madhya 9.234–241; card `mc-brahma-samhita-manuscript`.
+[^24]: CC Madhya 9.304–309, 9.323–325; card `mc-pandharpur-krishna-venva`.
+[^25]: CC Madhya 9.282–303; the verse quoted is 9.301.
+[^26]: CC Madhya 9.317–339, 16.84.
