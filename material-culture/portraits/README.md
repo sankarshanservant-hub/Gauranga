@@ -14,8 +14,8 @@
 |---|---|---|
 | 1 | `chand-kazi` — Чанд Кази | готов, ru + en |
 | 2 | `husain-shah` — Хусейн-шах | готов, ru + en |
-| 3 | `prataparudra` — Пратапарудра | в работе |
-| 4 | `sarvabhauma` — Сарвабхаума Бхаттачарья | |
+| 3 | `prataparudra` — Пратапарудра | готов, ru + en |
+| 4 | `sarvabhauma` — Сарвабхаума Бхаттачарья | в работе |
 | 5 | `ramananda-raya` — Рамананда Рай | |
 | 6 | `rupa-sanatana` — Рупа и Санатана | |
 | 7 | `haridasa-thakura` — Харидас Тхакур | |

@@ -55,7 +55,7 @@ for ru in sorted(glob.glob(D + '/*.ru.md')):
         body1 = re.sub(r'(?:^>.*\n?)+', '', body, flags=re.M)
         if l == 'ru': q += re.findall(r'«([^»]{25,})»', body1.replace('\n', ' '))
         else: q += [x for par in re.split(r'\n\s*\n|\n- ', body1) for x in re.split(r'["“”]', par.replace('\n', ' '))[1::2] if len(x) >= 25]
-        miss = [x for x in q if not all(norm(p) in C[l] for p in re.split(r'…|\.\.\.', x))]
+        miss = [x for x in q if not all(norm(p) in C[l] for p in re.split(r'(?<=[.?!…])\s+|…|\.\.\.', x))]
         print(f'{n} {l}: слов {words}, цитат {len(q)}, не найдено дословно {len(miss)}')
         if '-q' not in sys.argv:
             for m in miss: print('    ?', m[:160])
