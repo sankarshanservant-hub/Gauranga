@@ -1,188 +1,182 @@
 <!-- GauraLila · article · id: art-wedding · language: en · pair: wedding.ru.md
      Cards for the article — at the end (ids mc-…). Sources — in the footnotes. -->
 
-# The wedding of Vishvambhara and Vishnupriya
+# Come in the Evening for Pan
 
-*A matchmaker, five haritaki fruits, an adhivasa with pan given "threefold", Buddhimanta Khan's palanquin, lights
-along the Ganga, seven circlings and the first glance. How Navadvipa celebrated a wedding — and how it celebrated the
-grandest of them.*
+*A wedding in Navadvipa: matchmakers, dowry, the eve, the procession, the rite, the journey home. Told from the two
+weddings of Nimai Pandita, to Lakshmipriya and to Vishnupriya, as Vrindavana Dasa and Lochana Dasa described them.*
 
-Nimai married twice. The first wedding, to Lakshmipriya, was the modest wedding of a poor brahmana; the second, to
-Vishnupriya, was a festival for the whole town, which Navadvipa said it had not seen even in the houses of the rich.
-Vrindavana dasa describes both in detail, rite by rite, and from them one can reconstruct a Bengali wedding of the
-early sixteenth century almost whole. For the hagiographer it is not merely a family event: both brides are Lakshmi,
-the Lord's eternal consort, and Vrindavana dasa calls the couple plainly "Lakshmi and Narayana"[^1].
+The day before Vishvambhara married Vishnupriya, an invitation went round Navadvipa: come in the evening and have some
+pan. The brahmanas of the town, Vrindavana Dasa says, were past counting, and it looks as if they all came. Each had a
+garland put round his neck, was anointed with sandal and given a box of pan. And some of them, having got theirs, went
+off, changed their clothes and turned up again. Who would recognise them in such a crowd?
 
-## When people married
+The bridegroom saw it all. He smiled and said that everyone should be given three times over, and never mind the cost.
+The brahmanas got their three shares and stopped cheating. What the guests dropped on the ground, writes Vrindavana
+Dasa, would have paid for five ordinary weddings[^1].
 
-In Bengal daughters were married early. A father was thought fortunate who married his daughter in her ninth year,
-better still in her seventh; if a girl had turned twelve and there was still no groom, the neighbours reproached her
-father. A child wedding was more a betrothal: the wife moved to her husband's house later. Boys were married at
-eleven to sixteen, and a bachelor of twenty-five was pitied[^2]. Nor would any month do: the smriti advise against
-weddings in the rains and autumn, from Ashadha to Karttika; a wedding in Paush threatens widowhood, while Magh,
-Phalgun, Vaishakh, Jyaishtha and Agrahayan are lucky[^3]. The day and hour were chosen by an astrologer from the
-almanac.
+Nimai's first wedding, to Lakshmipriya, was a good deal humbler. Vrindavana Dasa described both in order, from the
+matchmaking to the return home, and he lets us see how it was done in those days. Both times he calls the bride
+Lakshmi, and the couple Lakshmi and Narayana[^2].
 
-Nimai married as a young scholar who already had His own school. Kaviraja Gosvami gives His thought: "A house without
-a wife is no house"[^4].
+## The age and the month
 
-## The matchmaker and five haritaki
+People tried to marry off a daughter before she was ten. Boys were married at eleven, at fourteen, at sixteen, and a
+man still single at twenty-five was pitied. After a wedding like that the girl went on living with her parents[^3].
+Weddings were not advised in the rains and the autumn, from Ashadha to Karttika, nor in Pausha, which threatened
+widowhood. The good months were Magha, Phalguna, Vaishakha, Jyeshtha and Agrahayana[^4], and an astrologer found
+the day and the hour in the almanac.
 
-Nimai met His first bride at the Ganga. Lakshmi, the daughter of Vallabhacharya, had come to bathe, and the Lord,
-seeing her, smiled: they recognised each other, and each went home[^5]. That same day the brahmana Vanamali — a
-*ghatak*, a matchmaker — came to Shachi: "Why not think of your son's marriage? Vallabhacharya has a daughter equal to
-Lakshmi." Shachi refused: the boy is growing up without a father, let Him study first. The matchmaker left
-disappointed — and on the way met Nimai. The Lord heard him out, was silent, smiled, and at home asked His mother: "Why
-did you refuse the brahmana?" Shachi understood, and the next day herself sent for the matchmaker[^6].
+Nimai was no longer a boy when He first married. Krishnadasa Kaviraja gives His reasoning: since He had stayed at
+home, He ought to live as a householder does, and "it is not the house that is called the home; the wife is called the
+home"[^5].
 
-Vallabhacharya was overjoyed but confessed: "I am poor. As a dowry I can give only five haritaki fruits"[^7]. Haritaki
-is the dried myrobalan, a medicinal fruit worth next to nothing. It was enough. Such was this household: its wealth
-was learning and piety, not gold.
+## The matchmaker
 
-The second bride Shachi chose herself. The daughter of Sanatana Mishra, the raja-pandita, went to the Ganga several
-times a day and each time bowed to Shachi, who blessed her: "May Krishna send you a worthy husband," — and thought:
-"If only she would become my son's wife." This time the matchmaker was Kashinatha Pandita; Sanatana consulted his wife
-and kin, and they said: "What is there to think about? Agree!"[^8]
+A brahmana named Vanamali, a *ghataka*, that is, a matchmaker, came to Shachi and spoke of Vallabhacharya's daughter.
+Shachi answered that the boy was growing up without a father, and let Him finish His studies first. The matchmaker
+went away upset. On the road he met Nimai, Who asked him all about it, was silent for a while, smiled, and at home
+asked His mother why she had refused. Shachi was delighted, and next day she sent for the man herself[^6].
 
-## Who pays
+Vallabhacharya was happy, but embarrassed[^7]:
 
-Lakshmi's wedding was simple. Vishnupriya's wedding was taken on by friends and students. The wealthy Buddhimanta
-Khan announced: "All the expenses are mine." Mukunda Sanjaya, in whose house Nimai's school met, objected: "Then what
-is left for me?" — "This will not be a modest brahmana's wedding," Buddhimanta replied. "I will arrange it so that
-people will say a king's son is marrying"[^9].
+> I can give only five haritaki fruits. Please ask if that is possible.
 
-In merchant families, to judge by Mukundarama's poem of the end of the century, before the wedding a whole procession
-of porters with shoulder-poles went from the groom's house: oil and *sindur*, betel, fruit, jars of ghee and curd,
-sweets, Ganga water, fish, dyed cloth, a mirror and kohl. Among the forest hunters in the same poem the groom's family
-pays a bride-price — twelve kahans of cowries — and the father gives as dowry a bow and three arrows[^10]. Against this
-background Vallabhacharya's five haritaki are a sign of brahmana poverty, not of meanness.
+Haritaki is a dried fruit taken for the stomach. They agreed to that.
 
-## Adhivasa
+The second bride Shachi found for herself. Every day at the Ganga she met a girl who bowed to her. Shachi wished her a
+good husband and thought, if only she could be for my son. This was Vishnupriya, the daughter of Sanatana Mishra, a
+man of means and a raja-pandita. Kashinatha Pandita went to make the offer. Sanatana talked it over with his wife and
+relations, and they said there was nothing to think about[^8].
 
-On the eve of the wedding the *adhivasa*, the consecration of the groom, is performed. Shachi's courtyard was covered
-with great awnings, young banana trees were planted on four sides, and ropes with mango leaves and bright flags were
-strung between them; in the house, at the doors and in the yard stood full water pots, lamps, rice, curd and mango
-twigs, and the ground was painted with patterns of coloured powder[^11]. All the Vaishnavas and brahmanas were
-invited: "Come in the evening and take pan."
+Lochana Dasa tells how it all nearly fell through. Sanatana had already ordered the jewellery and called an astrologer
+to fix the day, and the man said: I met Vishvambhara today and congratulated Him on the wedding, and He asked me whose
+wedding, and who is the bride? Sanatana decided that he had been refused. He grieved, and his wife comforted him. But
+Vishvambhara had been joking. When He learned what had come of the joke, He sent a friend to tell them to go on with
+the preparations: nobody was going to overrule His mother's word[^9].
 
-After midday the musicians began — mridanga, *sanai*, great drums, kartals; reciters sang praises, women trilled the
-*ulu*. The brahmanas sat around the Lord, and each was given sandal paste, a garland and a box of pan. Nadia had
-brahmanas beyond counting, and the greediest, having received their gifts, changed clothes and came again. The Lord,
-smiling, ordered that each be given three times as much — and there was no more point in cheating[^12]. What fell on
-the ground, says Vrindavana dasa, would have done for five weddings. Then Sanatana Mishra arrived with his own
-musicians and singers and at the auspicious moment put sandal on the groom's forehead[^13].
+## Dowry and expenses
 
-In the morning the Lord bathed in the Ganga, worshipped Vishnu and performed the rite for the ancestors, *nandimukha*.
-Shachi, with music, went to honour the Ganga and the goddess Shashthi, visited the houses of her kin and gave the women
-*khai*, bananas, oil, pan and kumkum — so generously that "all the women seemed to have bathed in oil"[^14].
+Buddhimanta Khan, a rich man and greatly devoted to Nimai, said at once that he would pay for everything. "And what is
+left for me?" asked Mukunda Sanjaya, in whose house Nimai had His school. Buddhimanta answered that this would not be
+the usual brahmana wedding, but one fit for the son of a king[^10].
 
-## The groom's attire
+How it went with people of other ranks we have from Mukundarama, at the end of the 16th century. Among merchants a
+whole train of porters with shoulder poles goes from the groom's house to the bride's. They carry oil, *sindura*,
+betel, fruit, jars of ghee and sour milk, Ganga water, fish, dyed cloth and a mirror. Among the forest hunters it is
+the groom's family that pays for the bride, twelve kahans of shells, and her father gives a bow and three arrows as
+dowry[^11].
 
-When the midday heat abated, they began to dress the Lord. His body was anointed with sandal and aguru, a crescent was
-drawn on His forehead, a crown was placed on His head and garlands round His neck; He was dressed in fine yellow cloth
-tucked in three places in the customary way, and His eyes were lined with kajal. A thread with durva grass was tied on
-His right wrist, a mirror and a young banana shoot were put in His hands, gold earrings in His ears and jewelled
-bracelets on His arms[^15].
+## The eve
 
-## The procession of lights
+The day before is called *adhivasa*. Awnings were stretched over Shachi's yard, young banana trees were dug in on the
+four sides, and between them ran strings of mango leaves and little flags. Full jars were set out, with lamps, rice
+and curds. The ground was painted with coloured powders[^12]. In the afternoon the music began, reciters sang
+praises, the women raised the *ulu-ulu*, and then came those guests for pan. Later Sanatana Mishra arrived, with
+musicians of his own, and put sandal on the bridegroom's forehead. And the bridegroom's relations went to the bride's
+house to do the same for her[^13].
 
-Towards evening Buddhimanta Khan brought a splendid palanquin. The procession did not go straight to the bride: they
-decided to go round the town while it was light and reach the bride's house at dusk. The Lord circled His mother,
-bowed to the brahmanas and mounted the palanquin; the women trilled the *ulu*. The procession moved towards the Ganga
-under the young moon. Thousands of lamps and torches were lit, and "fire-sports of many kinds" were set off. In front
-walked Buddhimanta Khan's foot soldiers, then in two rows his stewards, behind them standard-bearers, jesters in
-motley, dancers; jaya-dhaks and vira-dhaks thundered, mridangas, kettledrums, conches, flutes, kartals and horns[^16].
-Children danced to the music; even grave scholars danced. At the Ganga they cast flowers on the water and moved on
-through the streets.
+On the morning of the wedding Vishvambhara bathed in the Ganga, worshipped Vishnu and honoured His ancestors in the
+rite called *nandimukha*. Shachi went with musicians to worship the Ganga and Shashthi, the guardian of children, and
+then round the houses of her relations. She gave the women puffed rice, bananas, pan, kumkum and oil, five or seven
+times to each, and it looked as if they had bathed in that oil[^14].
 
-People said: "We have seen splendid weddings, but never one like this." And the brahmanas with unmarried daughters
-sighed: "Why not our daughter?"[^17]
+## Dressing the bridegroom
 
-## Seven circlings and the first glance
+They waited for the heat to go. He was anointed with sandal mixed with aguru, a crescent and *tilaka* were drawn on
+His forehead, and a crown and garlands were put on Him. He was dressed in fine yellow cloth, tucked in at three places
+as custom has it, and His eyes were lined. Durva grass was tied to His right wrist with a thread, and He was given a
+mirror and a young banana shoot to hold. There were gold earrings too, and bracelets set with stones[^15].
 
-At dusk the procession reached Sanatana Mishra's house, and the musicians of the groom and of the bride, meeting,
-began to compete. Sanatana lifted the Lord down from the palanquin, embraced Him, showered Him with flowers and
-received Him as an honoured guest: with water for the feet, *arghya*, water for sipping, cloth and ornaments. The
-bride's mother placed durva and rice on His head and waved before Him a lamp of seven wicks; the women showered the
-groom with puffed rice and coins[^18].
+## Through the town
 
-Vishnupriya, adorned, was carried in on a seat. Between bride and groom a cloth was held — the *antah-pata* — and the
-bride circled the Lord seven times and bowed before Him. The women showered the couple with flowers, both bands struck
-up again. The bride offered her garland, and the Lord, smiling, His. Then both were lifted up, and a merry game began:
-whose side would lift theirs higher. When the cloth was taken away and the couple looked at each other for the first
-time, the music, says Vrindavana dasa, drowned out everything[^19].
+They did not want to go straight to the bride. It was decided to go round Navadvipa while it was light and to reach
+her house at dusk. Buddhimanta Khan brought a palanquin. Vishvambhara walked round His mother, bowed to the brahmanas
+and got in, and they set off for the Ganga.
 
-Then Sanatana Mishra performed the main rite — *kanyadana*, "the gift of the maiden": he offered water for the
-son-in-law's feet, declared his resolve and placed his daughter in the Lord's hands. He gave the couple cows, land,
-bedding, servants and maids. Vishnupriya was seated on her husband's left, the *homa*, the fire offering, was
-performed, and after the feast the couple were led to the inner apartments[^20].
+A half moon stood in the sky. Thousands of lamps were lit and fireworks let off. Buddhimanta's foot soldiers went in
+front, then his stewards in two rows, then men with flags, jesters in motley, and dancers. There were several kinds of
+drum alone, and besides them kettledrums, conches, flutes and horns, until Vrindavana Dasa gives up listing them. The
+children danced, and so did venerable scholars, looking at them[^16]. They left flowers in the Ganga and went
+on through the streets.
 
-The first wedding had the same order: adhivasa, procession at dusk, reception of the groom, seven circlings — only
-there the bride was carried round Nimai in people's arms — garlands, first glance, gift of the maiden[^21].
+People said that they had seen rich weddings, but none like this. Fathers with daughters to marry were
+upset[^17].
 
-## The women's half of the wedding
+## Seven times round
 
-Besides the brahmanical rite, a wedding had its own women's part — *stri-achar*, "the women's customs". Vrindavana
-dasa only mentions that after the gift of the maiden "the pious women performed the family rites"[^22]. Mukundarama
-spells them out: at the gate a mock scuffle breaks out between the two parties; the bride's mother washes the
-son-in-law's feet, measures his lips and arms with a thread and ties that thread to her daughter — "so that the
-husband may never open his mouth to scold"; married women wind an auspicious thread round the groom seven times; and
-in the morning the jokers will not let the couple go until they pay "the fee for getting up"[^23]. This is a poem of
-the late sixteenth century and a merchant's wedding, but it too helps us imagine what filled the bride's courtyard.
+At Sanatana's house the two bands, the groom's and the bride's, began to play against each other. Sanatana helped
+Vishvambhara down, embraced Him, gave Him a seat and received Him as an honoured guest, with water for His feet and
+with ornaments. The bride's mother put durva and rice on His head and waved a seven-wicked lamp before Him, and the
+women showered Him with puffed rice and coins[^18].
 
-## Homecoming
+Vishnupriya was carried out on a seat. A cloth was held between her and the bridegroom so that they could not see each
+other, and she went round Him seven times and bowed. The cloth was taken away. "Four eyes met," writes Lochana Dasa.
+They began to throw flowers at each other, and exchanged garlands. Then both were lifted up, to see whose side would
+lift higher[^19].
 
-The next day after noon the couple took their seats in the palanquin. Again drums, sanai and kartals played, the
-brahmanas recited blessings for the road, and along the way the women of Navadvipa talked among themselves: "They are
-like Shiva and Parvati." — "No, this is Lakshmi and Hari." — "Like Rama and Sita"[^24]. At the gate Shachi was waiting;
-she welcomed her daughter-in-law lovingly and led her into the house[^25].
+After that Sanatana put his daughter's hand in Vishvambhara's. This is *kanyadana*, the gift of a maiden, and there is
+no wedding without it. With his daughter he gave cows, land, bedding, menservants and maids. Vishnupriya was seated on
+her husband's left, the fire offering was made, they had supper, and the couple were taken to the inner
+rooms[^20].
 
-With Lakshmipriya it had been the same: the couple were carried in a palanquin, anointed with sandal, garlanded, their
-eyes lined with kajal, and people ran out of their houses to look[^26]. Soon Lakshmipriya left this world while the
-Lord was in East Bengal; Kaviraja Gosvami says that "the snake of separation bit her"[^27]. Then, he adds briefly, the
-Lord married Vishnupriya — and soon after defeated the digvijayi Keshava Kashmiri[^28].
+With Lakshmipriya everything went in the same order, except that she did not walk round the bridegroom. She was
+carried[^21].
 
-## Did you know?
+## What the women did
 
-- Lakshmipriya's entire dowry was five haritaki fruits[^7].
-- When crafty brahmanas began coming back for gifts a second time, the Lord ordered that everyone be given three times
-  as much[^12].
-- Vishvambhara's wedding procession went with fireworks, thousands of lamps and Buddhimanta Khan's soldiers in
-  front[^16].
-- The musicians of groom and bride competed to outplay each other, and the families competed to lift the couple
-  higher[^19].
-- The bride circled the groom seven times behind a cloth; the first glance came at the end of the rite[^19].
-- According to the smriti, a wedding in the month of Paush threatens widowhood[^3].
+Vrindavana Dasa has one sentence on this: the good women carried out the customs of the family[^22]. Lochana Dasa
+has more. At dawn they rub Vishvambhara with oil and turmeric and bathe Him. At the bride's house they go round Him
+seven times with lamps and pour curds on His feet, and do not want to go in. At night they come to the couple's room
+with betel and garlands[^23].
+
+In Mukundarama, where it is merchants who marry, things are merrier and rougher. There is a fight at the gate, not in
+earnest, until the father-in-law parts them. The bride's mother measures her son-in-law's lips and hands with a thread
+and ties the thread to her daughter, so that he will never abuse her. In the morning the couple are not let out of the
+bedroom until they pay[^24].
+
+## Home
+
+They left the next day, in the afternoon, again in a palanquin and with music. The women along the way argued over
+whom they looked like. Shiva and Parvati. No, it is Lakshmi and Hari. Rama and Sita. Shachi was waiting at the house
+and led her daughter-in-law in at the door[^25]. The Lord gave clothes and money to the brahmanas, to relations, to
+the performers and to everyone who had come. Buddhimanta Khan He embraced[^26].
+
+Vrindavana Dasa described the way home with Lakshmipriya too. People ran out of their houses to look at them, both in
+garlands, with their eyes lined[^27]. She did not live with Him long. He went away to teach in East Bengal,
+and "the serpent of separation from the Lord bit Lakṣmī"[^28]. It was after this that He married
+Vishnupriya[^29].
 
 Cards for the article: mc-marriage-age, mc-st-wedding-months, mc-adhivasa, mc-auspicious-gifts, mc-ulu-dhvani,
 mc-groom-attire, mc-wedding-procession, mc-hl-wedding-fireworks, mc-wedding-instruments, mc-wedding-rite,
 mc-cm-stri-achar, mc-cm-wedding-gifts, mc-cm-hunters-wedding
 
-[^1]: CB Adi 10.96, 15.178, 15.210.
-[^2]: Das Gupta, *Bengal in the Sixteenth Century* (1914), pp. 128, 178 (after Mukundarama); card `mc-marriage-age`.
-[^3]: Raghunandana, *Smriti-tattva*, vol. II, *Udvaha-tattva* (ed. 1895), c. pp. 125–130; card `mc-st-wedding-months`.
-[^4]: CC Adi 15.26–27.
-[^5]: CB Adi 10.46–51; CC Adi 14.62–64, 15.28–29.
-[^6]: CB Adi 10.52–66; CC Adi 15.29–30.
-[^7]: CB Adi 10.74–75.
-[^8]: CB Adi 15.40–67.
-[^9]: CB Adi 15.68–72.
-[^10]: Mukundarama, *Kavikankan Chandi*, ed. 1868, pp. 29–30, 76–78; cards `mc-cm-wedding-gifts`, `mc-cm-hunters-wedding`.
-[^11]: CB Adi 15.73–77; card `mc-adhivasa`.
-[^12]: CB Adi 15.79–96.
-[^13]: CB Adi 15.101–105.
+[^1]: CB Adi 15.77–97. Passages from CB are rendered from our Russian edition.
+[^2]: CB Adi 10.96, 15.178, 15.210.
+[^3]: Das Gupta, *Bengal in the Sixteenth Century* (1914), pp. 128, 178 (after Mukundarama); card `mc-marriage-age`.
+[^4]: Raghunandana, *Smriti-tattva*, vol. II, *Udvaha-tattva* (ed. 1895), c. pp. 125–130; card `mc-st-wedding-months`.
+[^5]: CC Adi 15.25–27.
+[^6]: CB Adi 10.52–66; CC Adi 15.29–30. On Nimai meeting Lakshmipriya at the Ganga: CB Adi 10.49–51; CC Adi 14.62–64, 15.28–29.
+[^7]: CB Adi 10.71–77; the words quoted are from 10.75.
+[^8]: CB Adi 15.38–67.
+[^9]: Lochana, Adi-khanda, pt. 13, vv. 43–78; cf. Murari 1.13.18–30.
+[^10]: CB Adi 15.68–72; on Buddhimanta Khan: CC Adi 10.74.
+[^11]: Mukundarama, *Kavikankana Chandi*, ed. 1868, pp. 29–30, 76–78; cards `mc-cm-wedding-gifts`, `mc-cm-hunters-wedding`.
+[^12]: CB Adi 15.73–77, 15.112–113; card `mc-adhivasa`.
+[^13]: CB Adi 15.79–82, 15.101–107; card `mc-ulu-dhvani`.
 [^14]: CB Adi 15.109–119; card `mc-auspicious-gifts`.
-[^15]: CB Adi 15.126–132; card `mc-groom-attire`.
-[^16]: CB Adi 15.135–149; cards `mc-wedding-procession`, `mc-hl-wedding-fireworks`, `mc-wedding-instruments`.
-[^17]: CB Adi 15.150–158.
+[^15]: CB Adi 15.126–132; card `mc-groom-attire`. "At three places" is *trikaccha* in the original.
+[^16]: CB Adi 15.135–153; cards `mc-wedding-procession`, `mc-hl-wedding-fireworks`, `mc-wedding-instruments`. What fireworks (*nānā-vidha bāji*) Bengal knew at that time we have not checked against other sources.
+[^17]: CB Adi 15.154–158.
 [^18]: CB Adi 15.161–169.
-[^19]: CB Adi 15.170–185; in the original of 15.172 — *antaḥpaṭa*, a cloth held between bride and groom; card `mc-wedding-rite`.
+[^19]: CB Adi 15.170–184; Lochana, Adi-khanda, pt. 14, v. 157. CB 15.172 has *antaḥpaṭa*, a cloth held between bride and groom; the Russian translation says the Lord was blindfolded. Card `mc-wedding-rite`.
 [^20]: CB Adi 15.186–193.
 [^21]: CB Adi 10.79–105.
 [^22]: CB Adi 10.106.
-[^23]: Mukundarama, *Kavikankan Chandi*, ed. 1868, pp. 77–78; card `mc-cm-stri-achar`.
-[^24]: CB Adi 15.197–211.
-[^25]: CB Adi 15.212–214.
-[^26]: CB Adi 10.107–110.
-[^27]: CC Adi 16.20–21.
-[^28]: CC Adi 16.25.
+[^23]: Lochana, Adi-khanda, pt. 14, vv. 98–98+5, 151–152, 161–165.
+[^24]: Mukundarama, ed. 1868, pp. 77–78; card `mc-cm-stri-achar`.
+[^25]: CB Adi 15.197–213.
+[^26]: CB Adi 15.218–220.
+[^27]: CB Adi 10.107–112.
+[^28]: CC Adi 16.20–21; CB Adi 14.99–105.
+[^29]: CB Adi 15.38; CC Adi 16.25.
