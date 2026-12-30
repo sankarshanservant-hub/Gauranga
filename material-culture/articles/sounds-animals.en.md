@@ -1,151 +1,145 @@
 <!-- GauraLila · article · id: art-sounds-animals · language: en · pair: sounds-animals.ru.md
      Cards for the article — at the end (ids mc-…). Sources — in the footnotes. -->
 
-# Animals and sounds of Navadvipa
+# Ten Panas for a Dog
 
-*A snake in Mishra's house, crocodiles in the flooded Ganga, the koel in the mango leaves, jackals across the river,
-fireflies over the pond, a dog that chanted "Krishna", and a tiger that broke into a dance. The soundscape of the age —
-and the place of animals in the biographies.*
+*The animals around Mahaprabhu and His companions: dogs, crows, koels, cows, jackals, crocodiles, tigers. Which of
+them are heard in Bengal by day and by night, and what the biographies tell of them.*
 
-Were we to enter the Navadvipa of 1500, we would hear it before seeing it. There are no engines, no church bells, no
-radio; the sounds come from people, the river and the animals. In the biographies animals are not mere background: a
-snake lies beneath the infant Lord, a dog attains liberation, tigers and deer dance together. This article is about
-who lived alongside people, how day and night sounded, and what of this can still be heard today.
+A dog attached itself to the Bengalis who were walking to the Ratha-yatra. Their leader was Shivananda Sena, who saw
+to everyone's food and lodging on the road, and he began to feed the dog as well. At one crossing the boatman, an
+Oriya, refused to take a dog in his boat. Shivananda was upset, and gave him ten panas of cowries, eight hundred
+shells, for the one dog.
 
-## Morning: crows, doves, the koel
+Then Shivananda was held up by a toll-collector, and his servant forgot to feed it. Shivananda came back at night and
+asked about the dog before supper. It had not been fed, and nobody knew where it was. Ten men were sent to look. They
+did not find it, and he ate nothing that night. In the morning there was still no dog, and they went on without it.
 
-A Bengali morning begins with crows. The house crow is the noisiest neighbour of the courtyard: it caws on the roofs
-from dawn, steals anything left unwatched and, by popular belief, announces guests with its cawing[^1]. In the
-biographies the crow is an image of lowliness: Sarvabhauma Bhattacharya, the logician, said of himself that Mahaprabhu
-"turned a crow into Garuda", and added: "Living among jackal-logicians I could only bark, and now with the same lips I
-chant the names of Krishna"[^2].
+In Puri they all came to the Lord, and saw the dog sitting not far from Him. The Lord was throwing it pieces of
+coconut, laughing and telling it: say "Rama", "Krishna", "Hari"! The dog ate and said over and over: "Krishna,
+Krishna." Shivananda bowed down to the ground before the dog and asked its forgiveness. The next day nobody saw it any
+more; it had gone to Vaikuntha[^1].
 
-At dawn the courtyard is full of birdsong: bulbuls whistle in the bushes, doves coo on the roof, a kingfisher flashes
-over the pond with a sharp cry, and flocks of grey babblers bustle in the bamboo. The biographies hardly name these
-birds — this is background drawn from the nature of Lower Bengal[^3].
+## Dogs and cats
 
-The koel, the Indian cuckoo, is another matter. The male is blue-black with a red eye and almost invisible in the mango
-leaves, but his ringing, rising "ku-oo, ku-oo" is heard across the village from the end of winter to the rains[^4]. For
-poets its voice is the measure of sweetness: Radha's speech "surpasses the cuckoo's song", Krishna's voice "puts the
-cuckoo to shame". In the Jagannatha-vallabha garden in Puri, on the full moon of Vaishakha, "the shuka and shari
-parrots, the cuckoos and the bees conversed among themselves"[^5]. Red-beaked *shuka* parrots scream in flocks over the
-orchards, and *shari* mynas strut about the yard; both were kept in cages and taught to talk[^6].
+In a brahmana's house a dog was held unclean, and the puppy that little Nimai brought home was let go by Shachi
+(`mishra-house`). In Lochana Dasa this puppy too goes to the spiritual world, to Goloka[^2]. The Lord altogether spoke
+of dogs differently from other people. When Shrivasa refused to think ill of Nityananda, the Lord promised that his
+whole household would have devotion to Him, down to the cats and dogs[^3]. And of the village of Kulinagrama He said
+that any dog there was dear to Him[^4].
 
-## Day: cows, bullocks, the river
+Lochana also has a story of why everyone eats Jagannatha's prasada. Shiva ate it by himself and did not share it with
+his wife. She was angry and made a vow: I will give this maha-prasada to the whole world, and jackals and dogs shall
+have it[^5].
 
-By day the main voices of the courtyard are the cows and bullocks. The cow is the provider: milk, curd, ghee, dung for
-fuel and plaster; the bullock ploughs, draws the cart, turns the oil press. Arguing with the Kazi, the Lord called the
-cow man's mother and the bull his father[^7]. Black buffaloes with curving horns lie in the ponds to escape the heat,
-and their horns are made into bugles: the boys of Ekachakra led by little Nityananda, playing at cowherds, came home
-blowing buffalo horns[^8].
+## Birds
 
-The cows loved Mahaprabhu in Puri as well. One night, in the ecstasy of separation, He left the Gambhira and fell
-unconscious by the Lion Gate among the cows from Tailanga. The devotees found Him with torches: His arms and legs were
-drawn into His body, "and He looked like a tortoise", and the cows were sniffing Him from all sides and would not leave
-Him however they were driven off[^9].
+From daybreak the crows are shouting. A crow will carry off anything left lying in the yard, and if it caws by the
+house, people say there will be guests[^6]. Sarvabhauma Bhattacharya, the great logician, called himself a crow: the
+Lord, he said, had made a Garuda out of a crow. He used to bark like a jackal along with the other logicians, and now
+with the same mouth he says "Krishna" and "Hari"[^7].
 
-The river has its own voices. Splashing at the ghats, boatmen's shouts, the noisy breath of a Gangetic dolphin
-surfacing from the muddy water; turtles bask on the sandbanks[^10]. The river is full of fish, and fishermen with nets
-are a constant part of the scene, though Vaishnavas neither eat fish nor offer it to the Lord[^11].
+The *kokila*, the koel, is seldom seen, being black and sitting deep in the mango leaves. But the whole village hears
+it, from the end of winter until the rains[^8]. Poets compare everything that is sweetest with its voice. In
+Krishnadasa Kaviraja, Krishna says that Radha's speech is lovelier than the koel's song, and Krishna's own voice puts
+the koel to shame[^9].
 
-## The Ganga in the rains: crocodiles
+The parrot is called *shuka* and the myna *shari*. Both were kept in cages and taught to speak[^10]. They talk in the
+forest too: in Vrindavana a pair flew down on to the Lord's hand and began to argue over who was better, Krishna or
+Radha (`vrindavan-1515`). And in Puri, in the Jagannatha-vallabha garden, on the full moon of Vaishakha, the shuka and
+shari were conversing with the koels and the bees[^11]. Bulbuls, kingfishers and grey babblers, of which any Bengali
+garden is full, are not named in the biographies[^12].
 
-In the rainy season, when the Ganga is in flood, "many crocodiles swam" in it: the long-snouted gharial that catches
-fish, and the mugger, the *kumir*, dangerous to people. Bathers were wary — but not Nityananda. He splashed in the
-flooded river without a trace of fear, and once tried to grab a crocodile by the tail and plunged after it into the
-Ganga; Gadadhara and Srivasa could only cry out, until the Lord called Him back, reminding Him that the Vyasa-puja was
-near[^12]. On the way to Puri near Chhatrabhoga the boatmen were doubly afraid: land on the bank and a tiger attacks,
-capsize and the crocodiles eat you[^13].
+## Cows
 
-## A snake in the house
+A house could not do without a cow: milk, curd, ghee, dung for fuel and for coating the floor. The ox ploughed and
+turned the oil-press. When the Kazi had a mridanga broken in the town and the Lord came to him with a crowd, it was
+cows that they talked of afterwards. You drink her milk, said the Lord, she is your mother, and the bull feeds you, he
+is your father, so how can you eat them?[^13]
 
-In the rains, when the fields are under water, snakes — cobras, kraits, vipers — crawl into dry houses and
-storerooms[^14]. One crawled into Mishra's house too. Baby Nimai, crawling on the floor, seized it, and when it coiled
-up He lay down on it as on a couch. The grown-ups shrieked in terror, His parents wept, people cried "Garuda! Garuda!",
-and the infant smiled calmly, resting on the snake's coils[^15]. For the reader of the biography the scene is clear: so
-Vishnu reclines on the serpent Ananta. Against snakebite many in Navadvipa sought protection from Vishahari, the snake
-goddess[^16].
+Buffalo horns were made into bugles. Little Nityananda and His friends in Ekachakra played at Krishna and the cowherd
+boys all day long, and in the evening went home blowing them[^14].
 
-Besides snakes, the house was shared with cats, dogs and rats in the storeroom. The Lord blessed Srivasa: "Anyone who
-lives in your house, even a dog or a cat, will attain unalloyed devotion to Me"[^17].
+Cows loved the Lord. On the road through the forests of Vrindavana a herd surrounded Him, lowing, and began to lick
+Him. He stroked them, and the herdsman had hard work to get them away[^15]. In Puri there were cows from Tailanga by
+the Lion Gate. One night the Lord heard a flute, went out and fell among them unconscious. The cows sniffed at Him;
+they were driven off and would not leave[^16].
 
-## Evening and night: jackals, fireflies, frogs
+## The river
 
-With darkness the howling of jackals rises over Bengali villages: one pack starts "hua-hua", another answers from the
-far bank. By day jackals hide in the thickets; at night they come close to the houses and to the cremation
-grounds[^18]. Somewhere an owl hoots: "as the light of the sun is unbearable to owls," says Kaviraja Gosvami, so
-unbelievers cannot see the Lord's greatness[^19].
+Fish splash in the Ganga, turtles warm themselves on the shoals, and every now and then a dolphin sighs loudly as it
+comes up for air. There is no dolphin in the biographies, it must be said[^17]. There are crocodiles. In the rains
+there were many more of them, and people bathed with an eye on the water.
 
-In the rains the bushes and bamboo along the ponds glitter with thousands of fireflies. Rupa Gosvami, in humility,
-called himself a firefly before the sun, Sanatana[^20]. Crickets chirp all night in the grass, clouds of mosquitoes whine
-after the rains, and the chorus of frogs in the flooded fields opens the monsoon; the biographies do not describe these
-sounds, but without them a Bengali night does not sound right[^20]. By day and evening black *bhramara* bees hum over
-the lotuses — perhaps the most frequent simile of the biographies: the devotees are like bees intoxicated by the honey
-of the Lord's lotus feet[^21].
+Nityananda had only just come to Navadvipa and was living at Shrivasa's. In the morning He went to the river with the
+Lord and the devotees, saw a crocodile and rushed off to catch it. Gadadhara and Shrivasa could only moan: "Oh! Oh!"
+It was no use trying to stop Him, He listened to nobody but the Lord. The Lord shouted that it would soon be
+Vyasa-puja and time to come back, and He came out of the water[^18]. He went on swimming in the floods after that;
+people on the bank screamed with fright, and He laughed[^19].
 
-## Shivananda's dog
+## Night
 
-The most touching animal story in the biographies is that of Shivananda Sena's dog. On the way to Puri a stray dog
-attached itself to the caravan of Bengali pilgrims, and Shivananda took it under his protection and fed it himself.
-When an Oriya boatman refused to take the dog in his boat, Shivananda paid him a large sum. Once Shivananda was held up
-by a toll collector, the servant forgot to feed the dog, and it disappeared; Shivananda sent ten men to search and
-refused his supper. And in Puri the devotees saw that very dog sitting before the Lord. Mahaprabhu was feeding it the
-pulp of a green coconut and saying with a smile: "Chant: Rama, Krishna, Hari!" — and the dog, eating coconut, repeated
-"Krishna, Krishna". Shivananda prostrated himself before the dog, asking its forgiveness. No one saw the dog again: it
-attained a spiritual body and went to Vaikuntha[^22].
+When it gets dark the jackals begin to howl. One pack howls, and another answers from the far bank. By day they hide
+in the thickets, and at night they come up to the houses and to the places where the dead are burned[^20]. There was a
+brahmana in Radha-desha who proclaimed himself to be Gopala, and for that people nicknamed him *shiyala*, the
+jackal[^21].
 
-## The tigers of Jharikhanda
+In the rains frogs and crickets join them, fireflies drift over the ponds and mosquitoes whine. The biographies do not
+describe this; the firefly turns up there in a conversation. Ramananda Raya asked Rupa Gosvami to read the opening of
+his new play. Rupa answered that beside such a sun he was a firefly and dared not open his mouth. Then he read it all
+the same[^22].
 
-Farther from home lie the forests of Jharikhanda, through which Mahaprabhu walked to Vrindavana with a single
-companion, Balabhadra Bhattacharya. Tigers, elephants, rhinoceroses and boars did not touch the travellers. Once the
-Lord in ecstasy stepped on a sleeping tiger and cried: "Chant: Krishna!" — and the tiger rose, chanted and broke into a
-dance. A herd of wild elephants, splashed with river water, trumpeted and chanted "Krishna!"; deer walked beside Him,
-five or seven tigers walked peacefully with them, and the tigers and deer, dancing, embraced[^23]. In Vrindavana the
-deer licked the Lord's body, parrots, cuckoos and bees sang on the fifth note, peacocks danced — and the peacocks' blue
-necks reminded Him of Krishna's colour, so that He fell unconscious[^24].
+Snakes creep into houses at flood time, where it is dry[^23]. One crept into the Mishras', and Nimai, who could not
+walk yet, lay down on it (`childhood-nimai`). The cave of Haridasa, where there was also a snake, is described in
+`healers-medicine`.
 
-In Navadvipa animals behave as animals, while near the Lord, the biographies say, they chant Krishna's name. This is no fairy tale about talking animals but mercy, of which Kaviraja Gosvami says: He delivered even a dog by making it chant Krishna's name[^22].
+## Tigers
 
-## What can be heard today
+Tigers were feared even on the water: the boatmen at Chhatrabhoga did not want to put in to the bank[^24]. But
+Nityananda's companion Murari Chaitanya Dasa chased a tiger through the forest, jumped on its back and slapped it on
+the cheek. He could also sit with a huge python in his lap[^25].
 
-Many of these voices have not fallen silent, and there are recordings that help us hear them: a peacock's call, frogs and crickets by a forest pond in Bankura district after a downpour, a pre-monsoon storm, the surf of the Bay of Bengal (as at Puri), a morning bath at a ghat, mynas at their evening roost, a night in Vrindavana, the koel, the bulbul, the jackal's howl[^25]. Close your eyes, take away in thought the engines, trains and loudspeakers, and what remains is what the Lord's companions heard.
+The Lord walked through the forests of Jharikhanda with Balabhadra Bhattacharya and one more brahmana. The tiger He
+stepped on is described in `vrindavan-1515`. The next day He was bathing in a river, and wild elephants came to drink.
+He splashed water on them: chant "Krishna"! The elephants trumpeted and chanted, and some of them fell on the ground.
+Later does were walking beside Him while He sang and stroked them, and five or seven tigers joined them. The Lord
+remembered Vrindavana, where animals have no enmity, and told them to chant. The tigers and the deer danced, wept,
+embraced and kissed one another. Balabhadra looked on in amazement. The Lord smiled and went on His way[^26].
 
-## Did you know?
+## Listening now
 
-- Baby Nimai lay down on the coils of a snake that had crawled into the house, and people cried "Garuda!
-  Garuda!"[^15]
-- Nityananda tried to catch a crocodile of the Ganga by the tail[^12].
-- The Lord promised that anyone living in Srivasa's house, "even a dog or a cat", would attain devotion[^17].
-- Shivananda Sena's dog ate coconut from Mahaprabhu's hand and chanted "Krishna"[^22].
-- In Jharikhanda Mahaprabhu stepped on a sleeping tiger, and it began to chant "Krishna"[^23].
-- In Puri, as the Lord lay unconscious by the Lion Gate, the cows from Tailanga sniffed Him[^9].
+The koel, the jackals and the frogs in Bengal are the same. There are recordings in free archives: frogs and crickets
+by a forest pond in Bankura after a downpour, a summer storm in Calcutta, mynas at their roost, a peacock's call, the
+surf of the Bay of Bengal, a night in Vrindavana from the roof of a temple[^27].
 
 Cards for the article: mc-crow-kite-owl, mc-small-birds, mc-koel, mc-parrots-mynas, mc-cattle-buffalo, mc-cowshed,
 mc-turtles-dolphins, mc-ganga-fish, mc-crocodiles, mc-tiger, mc-snakes, mc-house-animals, mc-jackal, mc-night-insects,
 mc-bees, mc-shivananda-dog, mc-jharikhanda-animals, mc-peacock, mc-water-birds, mc-fisherman
 
-[^1]: Card `mc-crow-kite-owl` (from the nature of Bengal).
-[^2]: CC Madhya 12.182–183.
-[^3]: Card `mc-small-birds` (reconstruction from the nature of Lower Bengal; doves — Karnapura 9.83, 9.94).
-[^4]: Card `mc-koel`.
-[^5]: CC Adi 4.259; CC Antya 17.41; CC Antya 19.78–80.
-[^6]: CC Antya 19.80; card `mc-parrots-mynas`.
-[^7]: CC Adi 17.153; cards `mc-cowshed`, `mc-cattle-buffalo`.
-[^8]: CB Adi 9.31; card `mc-cattle-buffalo`.
-[^9]: CC Antya 17.8–18.
-[^10]: Card `mc-turtles-dolphins` (the dolphin is not mentioned in the biographies — a natural-history note).
-[^11]: Cards `mc-ganga-fish`, `mc-fisherman`.
-[^12]: CB Madhya 5.74–77, 12.6–7; card `mc-crocodiles`.
-[^13]: CB Antya 2.135–136; card `mc-tiger`.
-[^14]: Card `mc-snakes`.
-[^15]: CB Adi 4.66–70.
-[^16]: CB Adi 2.65.
-[^17]: CB Madhya 8.20–21; card `mc-house-animals`.
-[^18]: Card `mc-jackal` (night howling — general observation; jackals by the Ganga and at prasada — CB Antya 1.118–119).
-[^19]: CC Adi 3.85.
-[^20]: CC Antya 1.173; card `mc-night-insects`.
-[^21]: CC Adi 10.1; CC Madhya 17.199; card `mc-bees`.
-[^22]: CC Antya 1.17–33; card `mc-shivananda-dog`.
-[^23]: CC Madhya 17.26–44; card `mc-jharikhanda-animals`.
-[^24]: CC Madhya 17.197–199, 17.217–218; card `mc-peacock`.
-[^25]: Free recordings in the radio aporee sound archive (archive.org) and on Wikimedia Commons.
+[^1]: CC Antya 1.16–33. The ten panas are in the Bengali of verse 1.19 (*dasha pana kadi*); a pana is 80 cowries. Card `mc-shivananda-dog`.
+[^2]: Lochana Dasa, Adi-khanda, part 4, v. 348.
+[^3]: CB Madhya 8.18–21; card `mc-house-animals`. Passages from CB are rendered here from our Russian edition.
+[^4]: CC Adi 10.82.
+[^5]: Lochana Dasa, Sutra-khanda, part 4, vv. 248–256; cf. Madhya-khanda, part 22, v. 196.
+[^6]: Card `mc-crow-kite-owl` (from the nature and beliefs of Bengal).
+[^7]: CC Madhya 12.182–183.
+[^8]: Card `mc-koel`.
+[^9]: CC Adi 4.259; CC Antya 17.41.
+[^10]: Card `mc-parrots-mynas`.
+[^11]: CC Antya 19.78–80.
+[^12]: Card `mc-small-birds` (from the nature of Lower Bengal).
+[^13]: CC Adi 17.153–154; cards `mc-cowshed`, `mc-cattle-buffalo`.
+[^14]: CB Adi 9.29–31.
+[^15]: CC Madhya 17.194–197.
+[^16]: CC Antya 17.8–18.
+[^17]: Cards `mc-ganga-fish`, `mc-turtles-dolphins`.
+[^18]: CB Madhya 5.72–78; card `mc-crocodiles`.
+[^19]: CB Madhya 12.6–7.
+[^20]: Card `mc-jackal` (the howling at night is common observation).
+[^21]: CB Adi 14.87.
+[^22]: CC Antya 1.172–174; card `mc-night-insects`.
+[^23]: Card `mc-snakes`.
+[^24]: CB Antya 2.135–136; card `mc-tiger`.
+[^25]: CB Antya 5.426–429; CC Adi 11.20.
+[^26]: CC Madhya 17.30–43; card `mc-jharikhanda-animals`.
+[^27]: The sound archive radio aporee (archive.org) and Wikimedia Commons.
