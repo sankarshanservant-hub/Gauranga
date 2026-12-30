@@ -11,7 +11,7 @@
 
 | № | slug | Тема и о чём | Для каких лил и мест игры | Опора (карточки / файлы) | Пр. | Статус |
 |---|---|---|---|---|---|---|
-| 0 | smarta-vaishnava | **Смарты и вайшнавы в Навадвипе.** Споры о громком Имени, касте, экадаши; Харидас, Кази. | Киртан у Шривасы, Кази, Харидас в Харинади | `smarta.yaml`, `smriti.yaml`, `hbv.yaml` | 1 | ✅ |
+| 0 | smarta-vaishnava | **Поминальное блюдо для Харидаса.** (смарты и вайшнавы) Споры о громком Имени, касте, экадаши; Харидас, Кази. | Киртан у Шривасы, Кази, Харидас в Харинади | `smarta.yaml`, `smriti.yaml`, `hbv.yaml` | 1 | ✅ |
 | 1 | day-in-navadvipa | **Две прахары.** Один день в Навадвипе около 1500 года. От брахма-мухурты и омовения в Ганге до толов, рынка, полуденной трапезы, вечерних лампад и ночного киртана; счёт времени в дандах и прахарах. | Детство и учёба Нимая, гхаты, тол, улицы; суточный цикл игры | `life.yaml` (danda-prahara, night, watchmen), `hbv.yaml` (утро), `food.yaml` (meal-times), `body.yaml`, `society.yaml` (navadvipa-city), `town.yaml` | 1 | ✅ |
 | 2 | mishra-house | **Следы на полу.** Дом Джаганнатхи Мишры: устройство, кто где жил. Хижины-чала, двор, туласи-манча, комната Божества, кухня, коровник, пруд; родня, слуги, гости; достаток бедного брахмана. | Локация `mishra-house/*` целиком | `home.yaml`, `household.yaml`, `kitchen.yaml`, `rites.yaml` (сутика-гхар) | 1 | ✅ |
 | 3 | shachi-kitchen | **Пустой поднос.** Кухня Шачиматы: что ели и как готовили. Очаг, горшки, лист; рис и шукта, дал, шак; порядок блюд; бхога для Вишну; чистота стряпни; блюда, которые любил Господь. | `mishra-house/kitchen`, трапезы у Шачи и Адвайты, Панихати | `kitchen.yaml`, `food.yaml`, `achaya.yaml`, `recipes/`, `hbv.yaml` (bhoga) | 1 | ✅ |
@@ -90,3 +90,6 @@
 - 2026-12-30 — так же переписаны (RU+EN) ещё девять: ratha-yatra-pilgrim, jagannatha-temple-day, orissa-travel,
   gambhira-last-years, neighbours-faiths, night-and-danger, healers-medicine, sounds-animals, names-titles-address. Новые
   названия — в таблице; неверные карточки исправлены по стихам, список — в `research/translation-flags.md`.
+- 2026-12-30 — переписаны по руководству «Живой текст» (RU+EN) последние девять: navadvipa-map, navadvipa-monsoon,
+  letters-and-books, no-chili, gauda-capital, portuguese-coast, kashi-prayaga, vrindavan-gosvamis-after, smarta-vaishnava.
+  Не решено: годы Рагхунанданы (1520–1570 или после «Хари-бхакти-виласы»).

@@ -164,7 +164,7 @@ mc-sultan-gauda
 [^18]: *Riyaz*, pp. 112–117; Firishta in the translator's note, ibid., p. 113, and in H. Blochmann, *Contributions to the Geography and History of Bengal* (1873). The *Riyaz* was written in 1788, Firishta in the early 17th century.
 [^19]: *Riyaz*, pp. 114–118; event `hv-1418-jalaluddin-jadu`.
 [^20]: *Prema-vilasa* 24.848–852, 24.1535–1548. On the dates, see the note to our translation of that chapter.
-[^21]: *Riyaz*, pp. 118–120; Stewart 1813, pp. 100–103; events `hv-1437-ilyas-shahi-restored`, `hv-1459-barbak-shah`, `hv-1493-husain-shah-accession`. More in "Husain Shah's Bengal" (`hussain-shah-bengal`).
+[^21]: *Riyaz*, pp. 118–120; Stewart 1813, pp. 100–103; events `hv-1437-ilyas-shahi-restored`, `hv-1459-barbak-shah`, `hv-1493-husain-shah-accession`. More in "Six Months without Pay" (`hussain-shah-bengal`).
 [^22]: Jayananda, *Chaitanya-mangala*, Nadiya-khanda, sec. 4, 17–50 (our translation); couplets 25–26 and 45 are quoted.
 [^23]: A conjecture of historians (Bhaduri, *Social Formation in Medieval Bengal*, 2001, pp. 236–237); event `hv-1481-fath-shah`.
 [^24]: CB Adi 3.9–13.
