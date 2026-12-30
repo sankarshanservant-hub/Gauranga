@@ -1,157 +1,142 @@
 <!-- GauraLila · article · id: art-crafts-trades · language: en · pair: crafts-trades.ru.md
      Cards for the article — at the end (ids mc-…). Sources — in the footnotes. -->
 
-# Crafts and castes of Navadvipa
+# Half Price
 
-*The weaver, the cowherds, the perfumer, the florist, the betel seller, the conch-shell maker, the astrologer and poor
-Shridhara. How Nimai went round the shops of Navadvipa — and who lived in a Bengali town of the sixteenth century.*
+*The craftsmen and traders of Navadvipa: Shridhara with his banana goods, the weaver, the cowherds, the oil-seller,
+the florist, the conch-worker. Who settled where in a Bengali town, and what each lived by.*
 
-"Navadvipa was like Mathura. Millions of people of every class lived there," says Vrindavana dasa[^1]. So the town was
-not only brahmana houses and tols. Around them looms clatter, potters' wheels spin, the air smells of oil and flowers,
-and nets dry by the river. And there is one chapter of the *Chaitanya-bhagavata* in which young Nimai Pandita and His
-students visit the houses of craftsmen one after another — let us follow Him.
+Shridhara would buy one banana tree, chop it up and sell it in pieces: the bark that plates and cups are made of, the
+pith of the stem, the flowers, the fruit. What he earned in a day he divided in two. With one half he bought offerings
+for the Ganga, on the other he lived. He always named the true price and did not change it, and those who knew him
+paid what he said.
 
-## A town by quarters
+Nimai Pandita gave half, every day. They would argue for an hour or two. Nimai would pay half the price and take the
+goods Himself, Shridhara would get up and pull them back, and it came to pushing. Buy at another stall, it's cheaper
+there, Shridhara would say. No, Nimai would answer, I don't leave My supplier. You buy things for the Ganga every day,
+so let Me have something off too, I am this Ganga's father. Shridhara would stop his ears, cry "Vishnu! Vishnu!" and
+give in. Here is a piece of bark for You, here is a piece of pith, here are bananas, only leave me in peace. Later the
+Lord told him that He had always eaten His rice from his plates[^1].
 
-A Bengali town was divided into quarters: each community — *jati* — settled in its own row. So the poet Mukundarama
-describes a new town at the end of the sixteenth century. In the honoured part lived brahmanas with their temples and
-tols, and beside them physicians, vaidyas; the scribes, kayasthas, asked for the southern side and the best tax-free
-land: "Sarasvati is generous to us — we can all read and write." At the eastern end the crafts were at work: weavers,
-oil-pressers, smiths, potters, coppersmiths, florists, fishermen and washermen. The Muslims lived in their own quarter
-in the west[^2]. A craft passed from father to son together with the caste: a weaver was born a weaver, a potter a
-potter.
+## A walk round the shops
 
-Nadia in those years was a land that wove, traded and studied. Travellers and revenue records of the following century
-name it among the places where muslin was made[^3]. Yet the town's chief glory remained learning: people came to study
-from many lands, and at a single ghat a hundred thousand people bathed every day[^4]. The town was made up of quarters,
-*paras*, and the crafts had their own streets: of perfumers, florists, conch-shell makers, weavers.
+Once Nimai and His students went round the houses of the craftsmen, and Vrindavana Dasa lists where He was.
 
-## Nimai's walk
+He asked a weaver to bring some cloth, asked the price and said that He had no money with Him. Pay in two weeks,
+Gosani, the weaver answered. Take it and wear it in good health[^2]. In Bengal it was men who wove, and the
+Italian Varthema, about 1505, was surprised at it[^3]. They worked at hand looms right by the house and made
+dhotis, saris and plain cloth. A few years later, when the Lord was going through the town with the great kirtan and
+turned towards Shridhara's house, He passed first through the conch-workers' settlement and then through the weavers',
+and the weavers were beside themselves with joy[^4].
 
-One day Nimai came to a weaver's house. The owner bowed, and the Lord asked: "Bring Me a length of cloth." — "How much
-do you want for it?" — "Give whatever You like." — "I have no money with Me." — "O Gosani, pay within two weeks. Take
-it and wear it in good health"[^5]. The weavers — *tantuvayas* — wove cotton dhotis, saris and cloth on hand looms right
-by the house; an Italian visitor around 1505 was surprised that in Bengal cloth was woven not by women but by men[^6].
+At the cowherds' Nimai sat down on the veranda and demanded milk and curd, like a brahmana who has come for his gifts.
+The cowherds took up the joke. Uncle, uncle, they shouted, come and eat rice with us! One put Him on his shoulders and
+carried Him into the house. Another asked: don't You remember how much rice You used to eat at my place? The goddess
+Sarasvati, says Vrindavana Dasa, had put the truth into their mouths, and they did not know it[^5]. Nimai told
+Shridhara Himself that He was not a brahmana but a cowherd's son. Shridhara laughed[^6].
 
-Then Nimai went to the cowherds. He sat on a veranda and jokingly imitated brahmanas begging alms: "Son, bring Me some
-milk and curd. Today I accept alms in your house." The cowherds — *gopas*, or *goalas* — called Him "uncle", one lifted
-Him onto his shoulders, and all vied to bring milk, ghee, curd, cream and butter[^7]. For a Vaishnava this community is
-special: Krishna's companions in Vraja came from the gopas. Later Nimai would tell Shridhara: "You think I am a
-brahmana's son? I am a cowherd's son"[^8].
+The seller of fragrant oil, the *gandhabanik*, would not name a price. Rub it on, he said, go home, and if tomorrow
+after Your bath the oil still smells, pay whatever You like. And he rubbed Him with it himself. The florist put a
+garland on Him. The betel-seller gave Him areca nuts and then pan with camphor, and when he was asked why he took no
+payment, he said that he had done as his heart told him. The conch-worker, the *shankhari*, put a conch into His
+hands. You'll pay later, he said, and if You don't, that's nothing either[^7]. From conches he also sawed the
+bangles that married women wear in Bengal[^8].
 
-Next came the house of a dealer in fragrant oils, a *gandhabanik*. "Bring your best oil." — "How could I take payment
-from You? Anoint Yourself and go home. If tomorrow after Your bath the body is still fragrant, pay whatever You wish,"
-— and he himself rubbed the Lord with oil. A florist, a *malakar*, saw Nimai from afar, seated Him and put a garland
-round His neck: "You need pay nothing"[^9]. The gandhabaniks traded in sandal, aguru and oils, the malakars grew flowers
-and wove garlands — no puja or wedding could do without them[^10].
+The last before Shridhara was an astrologer. Nimai asked who He had been in His previous birth. The astrologer began
+to repeat the Gopala mantra and saw the Lord with four arms in Kamsa's prison, then the baby in Gokula, then the
+flute-player among the gopis. He opened his eyes: before him stood Gauranga. He closed them, and there came Rama,
+Varaha, Nrisimha, Vamana, Matsya, Balarama, Jagannatha. The astrologer decided that the young brahmana was strong in
+mantras, or else that some god had come to test him. Go home, he said, I'll tell You in the evening[^9].
 
-The betel seller — a *tambuli* — received the Lord as the god of love himself, and without being asked treated Him to
-areca nuts, then to pan with camphor and spices. "Why do you take no payment?" — "I did as my heart told me"[^11].
-Betel was grown by the *baruis* in shaded, covered gardens; everyone chewed pan, and Nimai walked the streets with betel
-in His mouth, tilaka on His forehead and books in His hands[^12].
+## Who lived where
 
-At the conch-shell maker's — a *shankhari* — the Lord said: "I would like to buy your fine conches, but I have no
-money," — and the man put a conch into His hands: "Take it, pay later if You see fit"[^13]. The shankharis sawed sea
-shells into bangles — the sign of a married Bengali woman — and made conches for worship[^14].
+Each craft had its own streets in the town. How a new Bengali town was settled was described at the end of the
+sixteenth century by Mukundarama, and in him you can see who was put next to whom[^10].
 
-Nimai also looked in on an astrologer, a *ganaka*. "Tell Me, who was I in My previous birth?" The astrologer began to
-repeat the Gopala-mantra — and in meditation saw Krishna in Kamsa's prison, the infant in Gokula, the Lord with His
-flute, Rama on the throne, Varaha, Nrisimha, Vamana, Balarama, Jagannatha… Astonished, he could only say: "Go home. I
-will tell You in the evening"[^15].
+| Who | What Mukundarama says of them |
+|---|---|
+| brahmanas | rows of Vishnu temples, students from many lands; there are unlearned ones too, who carry home bundles of rice |
+| vaidyas, physicians | go out in the morning with a book under the arm; when they see an incurable man, they look for an excuse to leave |
+| kayasthas, scribes | ask for good land and say: we can all read and write, we are the ornament of every town |
+| the smith, *kamar* | hoes, axes, ploughshares, spears |
+| potters, *kumbhakaras* | pots, and the shells of mridangas too |
+| weavers, *tantubais* | dhotis, saris |
+| gardeners, *malis* | garlands, wedding crowns; they carry flowers in baskets from town to town |
+| betel-sellers and the *baruis* who grow it | rolled pan; covered betel gardens |
+| confectioners | sugar and laddus, on a tray on the head, for children |
+| gold-merchants | the touchstone; they live in the middle of the town |
+| fishermen | knit their own nets |
+| tailors, *darjis* | live by the pay for sewing and settle apart |
+| Muslims | a quarter of their own: *jola* weavers, fish-sellers, paper-makers |
 
-Vrindavana dasa stresses one thing: no one took money from Nimai. He "visited every house of Navadvipa", and so, writes
-the poet, the people of Navadvipa still find shelter at His feet[^16].
+It is a poem, and the town in it is a model one. In Nadia, by the accounts of seventeenth-century visitors, muslin was
+made as well[^11].
 
-## Shridhara, the seller of banana leaves
+Hindus sewed little, because a dhoti, a sari and a wrap are not sewn. It was more often Muslims who worked with the
+needle. One such tailor sewed for Shrivasa Pandita. The Lord showed him His form, and he cried, "I have seen! I have
+seen!", danced like a madman and became a great Vaishnava[^12].
 
-The poorest of these "merchants" was Shridhara. He lived by selling banana leaves, flowers, stems and leaf cups. Nimai
-came every day to haggle with him. "You are always chanting Hari's name — why are you so poor? Your cloth is patched,
-all the thatch has blown off your roof. Look at those who worship Chandi or Vishahari — they lack neither food nor
-clothing." — "I do not go hungry, and I always have some cloth on me." In the end Shridhara, afraid of the hot-tempered
-brahmana, would give Him everything free: "Only leave me in peace!"[^17] The Lord ate vegetables cooked from his leaves,
-flowers and stems, and the gourd that grew on his thatched roof He took and ate, cooked with milk and black pepper; He
-also drank from Shridhara's broken iron pot[^18]. Kaviraja Gosvami calls Shridhara "the twenty-ninth branch" of the
-Chaitanya tree[^19].
+The potter spins the heavy wheel with a stick, after that the wheel goes by itself, and he draws a pot up out of the
+clay. Krishnadasa Kaviraja thinks of this wheel when he speaks of the Lord's last years in Puri. He was wholly in love
+for Krishna and did not remember Himself, and yet He bathed in the sea, took prasada and went to the temple as always,
+like a wheel that keeps on turning[^13].
 
-Shridhara is the key to how the biographies see poverty: outwardly a beggarly trader, inwardly a "hidden treasure"
-which the Lord promises one day to reveal to all[^20].
+Kayasthas served as scribes and revenue collectors, under the sultan and under the raja. Raghunatha Dasa was a
+kayastha. When he was put under guard over revenue that his uncle owed, the official shouted at him every day, but was
+afraid to strike him[^14].
 
-## Who else
+For a bank you had a merchant you knew. Rupa Gosvami, leaving to join the Lord, left ten thousand coins for his
+brother with a grocer in Gauda[^15]. Brahmanas ranked the gold-merchants low, and Vrindavana Dasa says so
+outright: foolish and low. Nityananda settled in Saptagrama with one of them, Uddharana Datta, and held kirtan in all
+the merchants' houses, and people marvelled at the devotion these traders had[^16].
 
-**The potter.** The potters, *kumars*, lived in their own quarter by the river, where the clay was good. The master sat
-on the ground before a heavy wooden wheel, spun it with a stick and, while it turned on its own, drew up a pot. There
-was always work: earthenware cooking pots were replaced often, and after mourning or an eclipse all of them were thrown
-away. Kaviraja Gosvami compared the Lord Himself in Puri to such a wheel: in separation from Krishna He went on with His
-bathing, darshan and kirtan like a wheel that keeps turning by itself[^21].
+## The fisherman of Puri
 
-**The smith.** The blacksmith, *kamar*, lived on the working edge of town and forged all the village's iron:
-ploughshare, sickle, spade, axe, kitchen knife, bits for the horses of the great, and weapons for the guards[^22].
+He fished at night, alone, and was not afraid of spirits, because he remembered Nrisimha. The net grew heavy. He
+decided that it was a big fish, hauled it out and saw a dead man, and as he was untangling him he touched him. Towards
+morning he was met by Svarupa Damodara and other devotees, who had been looking for Mahaprabhu all night. The
+fisherman was walking with the net on his shoulder, laughing, weeping, dancing and repeating "Hari! Hari!" He was
+frightened, he was on his way to an exorcist. A spirit has got into me, he explained, and if I die, how will my wife
+and children live?
 
-**The tailor.** Hindus wore unstitched cloth, so the needle was a special craft, held more often by Muslim *darjis*. One
-such tailor sewed clothes for Srivasa. Mahaprabhu showed him special mercy, revealing His eternal form, and the tailor
-danced, crying "I see! I see!" — and so became one of the best of Vaishnavas[^23].
+I am an exorcist myself, said Svarupa, recited a mantra, laid a hand on his head and slapped him three times: the
+spirit has run away. And then he told him Whom he had pulled out. The fisherman did not believe it. He had seen
+Mahaprabhu many times, and this was not He[^17].
 
-**The fisherman.** Fishermen, *jaliyas* and *kaivartas*, fished with nets and traps; fish was the main food of the
-Bengalis, except for Vaishnava brahmanas and widows. In Puri a fisherman one night drew up in his net the Lord Himself,
-lying unconscious[^24].
+## Shridhara's pot
 
-**The scribe.** Writing was in the hands of the kayasthas: they kept revenue accounts, wrote decrees and served as
-treasurers to sultan and raja. Raghunatha dasa was a kayastha, and the Muslim official who held him under guard dared
-not strike him[^25].
+People made fun of Shridhara. At night he did not sleep but called loudly on Hari, and the neighbours complained that
+his shouting split their ears: the fellow doesn't get enough to eat, so he can't sleep for hunger. Nimai teased him
+too: you serve the husband of Lakshmi, and your dhoti is all knots and there is no straw on your roof. Look at those
+who worship Chandi and Vishahari, they have everything. I don't go hungry, Shridhara would answer, and I do have some
+sort of cloth on me. A king has jewels, birds live in the trees, and time passes the same for everyone. The Lord told
+him that he had a great treasure hidden away and that He would soon let everybody know of it[^18].
 
-**The merchant and the money-changer.** There were no banks, but there were merchants, *banias*, and money-changers:
-they changed silver for cowries, lent at interest and kept money on deposit. Rupa, leaving to join the Lord, left ten
-thousand coins with a Bengali merchant he knew — and with them Sanatana later bought his freedom[^26]. Rich dealers in
-gold lived in Saptagram; brahmanas looked down on the merchant castes, but Nityananda stayed in the house of the
-merchant Uddharana Datta and sang kirtan in every merchant house of the town[^27].
+On the night of the great kirtan the Lord came into his yard. The house was one broken-down room. By the door stood an
+iron pot, patched so many times that not even a thief would have taken it. The Lord saw water in it, lifted it and
+drank. "I am dead! I am dead!" cried Shridhara, and he fell unconscious[^19].
 
-## Caste and mercy
+Cards for the article: mc-navadvipa-crafts, mc-town-quarters, mc-craft-map, mc-weaver, mc-cowherds,
+mc-perfumer-florist, mc-betel-seller, mc-conch-and-bells, mc-shridhar-hut, mc-potter-wheel, mc-blacksmith,
+mc-tailor-darji, mc-fisherman, mc-kayastha-scribe, mc-moneylender, mc-merchants-saptagram, mc-hat-market,
+mc-shankha-bangles, mc-navadvipa-city
 
-The communities in the world of the biographies are real: Vrindavana dasa knows who is a weaver, who a cowherd, who a
-conch-shell dealer, and Nimai speaks to each in his own language. But the Lord's mercy goes above them. The craftsmen
-of Navadvipa, the Muslim tailor, poor Shridhara, the fisherman of Puri — in the biographies they receive what the
-proud scholars did not. Every craft has its shop, its wares and its conversation, but anyone one meets in these
-streets may turn out to be "the best of Vaishnavas".
-
-## Did you know?
-
-- The weaver gave Nimai cloth on two weeks' credit, and the perfumer suggested payment only if the scent lasted till
-  the next day[^5][^9].
-- The cowherds called young Nimai "uncle" and carried Him on their shoulders[^7].
-- Shridhara sold banana leaves, and the Lord haggled with him every day — and took everything free[^17].
-- The astrologer whom Nimai asked about His previous birth saw in meditation Krishna, Rama, Nrisimha and
-  Jagannatha[^15].
-- In Bengal the needle was mostly in the hands of Muslim darjis: Hindus wore unstitched cloth[^23].
-- Kaviraja Gosvami compared the Lord in separation to a spinning potter's wheel[^21].
-
-Cards for the article: mc-navadvipa-crafts, mc-town-quarters, mc-craft-map, mc-weaver, mc-cowherds, mc-perfumer-florist,
-mc-betel-seller, mc-conch-and-bells, mc-shridhar-hut, mc-potter-wheel, mc-blacksmith, mc-tailor-darji, mc-fisherman,
-mc-kayastha-scribe, mc-moneylender, mc-merchants-saptagram, mc-hat-market, mc-shankha-bangles, mc-navadvipa-city
-
-[^1]: CB Adi 12.143.
-[^2]: Mukundarama, *Kavikankan Chandi*, ed. 1868, pp. 52–57; after Das Gupta, *Bengal in the Sixteenth Century* (1914), pp. 89–93, 155–160; card `mc-town-quarters`.
-[^3]: Habib, *An Atlas of the Mughal Empire* (1982), sheets 11B, 12B, Notes, pp. 48–52; card `mc-craft-map`.
-[^4]: CB Adi 2.57–62; Sen (1911), pp. 409–410 (quarters of Navadvipa after the *Bhakti-ratnakara*); card `mc-navadvipa-city`.
-[^5]: CB Adi 12.108–112; card `mc-weaver`.
-[^6]: Varthema (c. 1505), tr. Jones–Badger (1863), p. 214; card `mc-weaver`.
-[^7]: CB Adi 12.113–121; card `mc-cowherds`.
-[^8]: CB Adi 12.207–208.
-[^9]: CB Adi 12.122–134.
-[^10]: Das Gupta (1914), pp. 158–159; CB Adi 15.84–100; card `mc-perfumer-florist`.
-[^11]: CB Adi 12.135–142.
-[^12]: CB Adi 12.244; card `mc-betel-seller`.
-[^13]: CB Adi 12.146–150.
-[^14]: Sen (1911), pp. 240, 262; CB Adi 12.146–149; card `mc-shankha-bangles`.
-[^15]: CB Adi 12.153–177.
-[^16]: CB Adi 12.151–152; card `mc-navadvipa-crafts`.
-[^17]: CB Adi 12.183–203.
-[^18]: CB Adi 12.204–205; CC Adi 10.68; card `mc-shridhar-hut`.
-[^19]: CC Adi 10.67.
-[^20]: CB Adi 12.191, 12.196.
-[^21]: CC Antya 15.6; Das Gupta (1914), p. 158; card `mc-potter-wheel`.
-[^22]: Das Gupta (1914), p. 158 (after Mukundarama); card `mc-blacksmith`.
-[^23]: CC Adi 17.231–232; Das Gupta (1914), p. 159; card `mc-tailor-darji`.
-[^24]: CC Antya 18.44–70; card `mc-fisherman`.
-[^25]: CC Antya 6.23; card `mc-kayastha-scribe`.
-[^26]: CC Madhya 19.8–9, 19.34; card `mc-moneylender`.
-[^27]: CB Antya 5.443–468; card `mc-merchants-saptagram`.
+[^1]: CB Madhya 9.140–145, 9.158–184; CB Adi 12.194–205; card `mc-shridhar-hut`. *Khola* is the layered bark of the banana, which dishes are made of.
+[^2]: CB Adi 12.108–113; card `mc-weaver`.
+[^3]: Varthema (c. 1505), tr. Jones–Badger (1863), p. 214; card `mc-weaver`.
+[^4]: CB Madhya 23.428–436.
+[^5]: CB Adi 12.114–121; card `mc-cowherds`.
+[^6]: CB Adi 12.207–209.
+[^7]: CB Adi 12.122–150; cards `mc-navadvipa-crafts`, `mc-perfumer-florist`, `mc-betel-seller`, `mc-conch-and-bells`.
+[^8]: Sen (1911), pp. 240, 262; card `mc-shankha-bangles`.
+[^9]: CB Adi 12.153–177.
+[^10]: Mukundarama, *Kavikankan Chandi*, ed. 1868, pp. 52–57; Das Gupta, *Bengal in the Sixteenth Century* (1914), pp. 89–93, 155–160; cards `mc-town-quarters`, `mc-blacksmith`, `mc-hat-market`. For the quarters of Navadvipa itself: Sen (1911), pp. 409–410, after the *Bhakti-ratnakara*; card `mc-navadvipa-city`.
+[^11]: Habib, *An Atlas of the Mughal Empire* (1982), sheet 12B, Notes, pp. 48–52; card `mc-craft-map`.
+[^12]: CC Adi 17.231–232; card `mc-tailor-darji`.
+[^13]: CC Antya 15.4–6; card `mc-potter-wheel`.
+[^14]: CC Antya 6.20–23; card `mc-kayastha-scribe`.
+[^15]: CC Madhya 19.9; card `mc-moneylender`. What became of this money is told in the article `money-prices`.
+[^16]: CB Antya 5.449–458; card `mc-merchants-saptagram`.
+[^17]: CC Antya 18.37–70; card `mc-fisherman`.
+[^18]: CB Madhya 9.146–149; CB Adi 12.183–192.
+[^19]: CB Madhya 23.436–443 (the cry in our rendering from the Russian edition); CC Adi 10.67–68.
