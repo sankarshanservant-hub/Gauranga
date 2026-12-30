@@ -1,103 +1,105 @@
 <!-- GauraLila · article · id: art-jagannatha-temple-day · language: en · pair: jagannatha-temple-day.ru.md
      Cards for the article — at the end (ids mc-…). Sources — in the footnotes. -->
 
-# One day in Jagannatha's temple
+# The Doorkeeper at the Lion Gate
 
-*The Lion Gate and its doorkeeper, the Garuda pillar, the morning "gopala-vallabha", six baths and offerings a day, the
-Lord's servants, the evening *Gita-govinda*, Vaishnava beggars at the gate and the mahaprasada market. How the Puri
-temple lived while Mahaprabhu came to it every day.*
+*A day in the temple of Jagannatha at Puri, when Mahaprabhu came there every morning: darshan, offerings, the temple
+servants, the evening kirtan and the beggars at the gate.*
 
-For eighteen years Mahaprabhu lived in Puri, and nearly every day of His began at Jagannatha's temple[^1]. This temple
-is not a monument of the past but the Lord's living house, where He is served from morning till night as a king is
-served. This survey follows the round of a single day — from the morning darshan to the evening songs of Jayadeva.
+One morning at the Lion Gate the doorkeeper came up to Mahaprabhu and bowed. The Lord took him by the hand. "Where is
+Krishna, the Lord of My life? Show Me Krishna!" The doorkeeper was not at a loss. "The son of the king of Vraja is
+right here. Come with me, I'll show You." You are My friend, said the Lord, and so, holding on to his hand, He went
+into the *jagamohana*, the hall in front of the sanctuary. "There He is, Shri Purushottama," said the doorkeeper.
+"Look at Him to Your eyes' content." The Lord stood in His usual place, behind the Garuda pillar, and saw Krishna with
+a flute[^1].
 
-## The Lion Gate
-
-The temple is entered from the east, through the Lion Gate. The Bengalis arriving in Puri for the first time kept it on
-their right and went on to the house of Kashi Mishra, where the Lord lived[^2]. A doorkeeper stands at the gate. Once,
-when Mahaprabhu came for darshan, the doorkeeper bowed to Him, and the Lord, taking him by the hand, pleaded: "Where is
-Krishna, the Lord of My life? Show Him to Me!" — "The son of the king of Vraja is here," the man replied. "Come, I will
-show Him to You"[^3].
-
-At the same gate Vaishnava beggars always stood. In the evening, going home from their service, the temple servants
-bought food from the vendors and fed them — "so it has been since time immemorial". Raghunatha dasa, giving up the meals
-in the Lord's house, began to beg at the Lion Gate every evening, and Mahaprabhu was very pleased with this[^4].
-
-## The Garuda pillar
-
-Inside, in the hall before the sanctum — the *jagamohana* — stands a stone pillar topped with an image of Garuda. On His
-first day in Puri Mahaprabhu, seeing Jagannatha, rushed to embrace Him and fell unconscious; a guard had already raised
-his hand when Sarvabhauma stopped him[^5]. From then on the Lord looked at Jagannatha from a distance, standing behind
-the Garuda pillar, and saw in Him Krishna with the flute at His lips[^6]. Thousands of people stood in front of Him. Once
-an Oriya woman, unable to see the Deity over the crowd, climbed the pillar, setting her foot on Mahaprabhu's shoulder.
-Govinda wanted to pull her down, but the Lord rebuked him: "Let her look! Jagannatha has not given Me such a thirst to
-see Him!"[^7]
+Raghunatha Dasa made a verse about this, and Krishnadasa Kaviraja has told what happened in the temple afterwards,
+right up to the evening[^2].
 
 ## Morning
 
-In the morning Jagannatha is offered the "gopala-vallabha" breakfast to the sound of conches and bells. When the offering
-was over, the servants brought prasada to Mahaprabhu, placed a garland on Him and put the prasada in His hands. The Lord
-put a morsel on His tongue — and was amazed: "Where does such a taste come from? Krishna's lip-nectar must have entered
-it"[^8]. The rest He tied into the end of Govinda's cloth[^8].
+The day began with the waking of Jagannatha. Mahaprabhu would come for it while it was still dark: on the morning when
+He brought Sarvabhauma the rice, the sun had not risen[^3]. Then the *gopala-vallabha*, the morning meal, was offered,
+with conches and bells and arati. On the day when the doorkeeper led Him by the hand, the servants brought Him a
+garland and prasada after it and begged Him to taste at least a little. He put a crumb on His tongue, and the hair
+stood up on His body. Where did such a taste come from? He understood that Krishna's lips had touched the food, but
+the servants were standing there, and He controlled Himself and only kept repeating, "a scrap of the leavings, a scrap
+of the leavings". What does that mean, they asked. What you have given Me, He answered, even Brahma does not get. The
+rest He tied up in the end of Govinda's wrap[^4].
 
-## Six baths
+In the evening He had it brought out and shared it among them all. Sugar, camphor, pepper, cardamom, cloves, you know
+all these, He said, but taste. They tasted it, calling the name of Hari aloud, and Ramananda Raya recited the gopis'
+verse about Krishna's lips[^5].
 
-According to an account written down at Akbar's court in the 1590s, the three Deities are bathed and dressed anew six
-times a day, and each time great dishes of food are brought out; fifty or sixty brahmanas serve, and twenty thousand
-people partake of the remnants[^9]. This is an outsider's view, at second hand, but it conveys the essential: the
-temple's day is a round of baths, dressings and offerings, and the Lord's mercy in Puri never runs dry from morning to
-night[^9].
+After the gopala-vallabha came the *upala-bhoga*, another morning offering. When He had seen it, the Lord went to
+Haridasa Thakura. Haridasa, Rupa and Sanatana did not go into the temple, so every day He went to them Himself and
+took them prasada[^6]. When Haridasa was gone, the Lord came to the Lion Gate, held out the skirt of His cloth and
+began begging the stallholders for prasada for his feast. They brought out whole baskets. Svarupa Damodara sent the
+Lord home and took a little from each[^7].
 
-## The Lord's servants
+## How Jagannatha is served
 
-Jagannatha has a host of servants, each with his own service. When Mahaprabhu returned from the South, Sarvabhauma
-introduced them to Him: Janardana, who at the proper time renews the Deity's body; Krishnadasa with the golden staff;
-the scribe Shikhi Mahiti; Pradyumna Mishra[^10]. The temple superintendent Tulasi and Kashi Mishra brought so much
-prasada that it would have fed five hundred[^11]. The *dayita* bearers, "as strong as elephants", carry the Lord at the
-Ratha-yatra[^12]. The chief servant is the king himself: at the festival he sweeps the road before the chariot with a
-golden broom[^12].
+At Akbar's court they wrote down from hearsay that the Deities of Puri are bathed and dressed afresh six times a
+day[^8]. The priests of the temple itself counted differently. Worship here is called *dhupa*, because afterwards the
+sanctuary is full of incense smoke, and it is done five times a day. The order of it is set down in a manual ascribed
+to King Purushottama, Prataparudra's father, that is, not long before Mahaprabhu came. In the morning the Deities'
+teeth are cleaned and Their reflection in bronze mirrors is bathed, and then They are dressed for the day. Three
+priests serve at once. In winter the Deities wear woollen wraps[^9].
 
-## Mahaprasada
+Sarvabhauma introduced the Lord to the people who did all this when He came back from the South. Janardana serves
+Jagannatha's body in the two weeks after the bathing, when the doors are shut. Krishnadasa carries the golden staff.
+Shikhi Mahiti is the scribe and keeps the temple chronicle. Pradyumna Mishra is the head cook[^10]. The superintendent
+was called Tulasi. It was he, with Kashi Mishra, who used to bring prasada in such quantities, once enough for five
+hundred[^11]. The daitas, Jagannatha's bearers, and the king with his broom have their work at the festival of the
+chariots, which has an article of its own (`ratha-yatra-pilgrim`).
 
-Food offered to Jagannatha is called mahaprasada, "great mercy". It is brought from the temple in clay pots, and by the
-scriptures it is taken at once, wherever it is received, even dried. Once the Lord brought mahaprasada to Sarvabhauma at
-dawn, and he, not yet having washed, ate it at once — Mahaprabhu rejoiced: the Bhattacharya's faith had become firm[^13].
-Half a century later the poet Mukundarama described a prasada market in Puri: rice offered to Jagannatha is sold right
-in the bazaar, and people of all four classes eat it together[^14]. Temple sweets — amrita-gutika, manohara, kadma,
-sugar lotuses called padmachini — were also sold at the gate[^15].
+The Garuda pillar, the woman who climbed it and stood on the Lord's shoulder, the orders carved on the doors and the
+bazaar where all the castes eat Jagannatha's rice together are in the article on Puri (`puri-prataparudra`). At the
+foot of the pillar, writes Krishnadasa Kaviraja, there was a little channel, and it used to fill with Mahaprabhu's
+tears[^12].
 
 ## Evening
 
-In the evening the *Gita-govinda* is heard in the temple. Eleven years before Mahaprabhu came to Puri, Prataparudra had
-a decree carved on the gate: during the evening offerings the temple dancers sing only Jayadeva's songs and no
-others[^16]. Once, hearing from afar a singer singing the *Gita-govinda* in the gujari melody, Mahaprabhu in ecstasy
-rushed towards the voice through thorny bushes, and only Govinda managed to hold Him back: "It is a woman singing!"[^16]
+On the very first evening after the Bengalis came, the Lord took them to the temple. The incense and the lamps were
+lit and the kirtan began, four parties, eight mridangas, thirty-two pairs of karatalas. The superintendent came out
+and put a garland on each of them. They went dancing round the temple. Nityananda kept close so that the Lord should
+not fall, and His tears flew so that everyone near Him was wet. The whole town came running. The king was up on the
+palace roof again. It ended when flowers were offered to Jagannatha, which is the *pushpanjali*, and they all went
+home to supper[^13].
 
-## Did you know?
+From the evening offering until the hour when Jagannatha is put to bed the temple dancers sang Jayadeva, as
+Prataparudra had ordered back in 1499[^14]. Once, on the way to Yameshvara, the Lord heard the *Gita-govinda* from a
+distance, sung to the melody Gujjari. Whether it was a man or a woman He did not notice, and He ran towards the voice
+straight through the thorns. Govinda tore after Him and got his arms round Him when He was almost there. "It's a woman
+singing!" The Lord turned back. You have saved My life, He said, and I don't know how to repay you. Govinda answered
+that it was Jagannatha who had saved Him[^15].
 
-- Mahaprabhu looked at Jagannatha not from the sanctum but from afar — behind the Garuda pillar[^6].
-- An Oriya woman once stood on the Lord's shoulder to see Jagannatha — and He praised her thirst[^7].
-- Tasting the morning prasada, the Lord said it held the nectar of Krishna's lips[^8].
-- According to an account of the 1590s, twenty thousand people partook of the offerings' remnants in Puri[^9].
-- Jagannatha had a servant who renewed the Deity's body — Janardana[^10].
-- The *Gita-govinda* was sung in the temple by royal decree[^16].
+## At the gate
+
+After the pushpanjali the servants went home. At that hour there were Vaishnavas standing at the Lion Gate who had
+nothing of their own, and the servants would buy food for them from the stalls. So it has always been, says
+Krishnadasa Kaviraja. A man could sing and look at Jagannatha all day long and not think about dinner.
+
+Raghunatha Dasa, a rich man's son from Saptagrama, took to standing there too. For five days Govinda had fed him with
+what the Lord left, and on the sixth he did not come for it. This was reported to the Lord. "He has done well," said
+the Lord[^16].
 
 Cards for the article: mc-jagannatha-darshan, mc-jagannatha-six-baths, mc-mahaprasad, mc-prasad-bazar, mc-jagannatha-sweets,
 mc-gita-govinda-decree, mc-hl-decree-on-the-gate, mc-king-sweeper, mc-rathayatra-chariots, mc-gajapati-court
 
-[^1]: CC Adi 13.37–39 (the last eighteen years in Puri); table of rulers.
-[^2]: CC Madhya 11.125.
-[^3]: CC Antya 16.80–85.
-[^4]: CC Antya 6.214–222.
-[^5]: CC Madhya 6.3–8.
-[^6]: CC Madhya 2.54, 6.63; Antya 16.85; card `mc-jagannatha-darshan`.
-[^7]: CC Antya 14.23–30.
-[^8]: CC Antya 16.88–94.
-[^9]: *Ain-i Akbari* (1590s), tr. Jarrett, vol. II (1891), p. 128; card `mc-jagannatha-six-baths`.
-[^10]: CC Madhya 10.38–44.
+[^1]: CC Antya 16.80–85; card `mc-jagannatha-darshan`.
+[^2]: CC Antya 16.86–118; the verse is from Raghunatha Dasa Gosvami's *Chaitanya-stava-kalpavriksha*.
+[^3]: CC Madhya 6.216–219; CC Antya 10.57; card `mc-mahaprasad`. What happened to the rice is in the article `puri-prataparudra`.
+[^4]: CC Antya 16.88–98. *Phela-lava* is "a scrap of the leavings".
+[^5]: CC Antya 16.104–117; the gopis' verse is *Shrimad-Bhagavatam* 10.31.14.
+[^6]: CC Antya 16.101, 1.47, 1.59, 4.16; CC Madhya 1.63–65.
+[^7]: CC Antya 11.73–79.
+[^8]: *Ain-i Akbari* (1590s), tr. Jarrett, vol. II (1891), p. 128: fifty or sixty brahmanas serve and twenty thousand people eat the leavings; card `mc-jagannatha-six-baths`.
+[^9]: G. C. Tripathi in *The Cult of Jagannath* (1978), pp. 285–288, 300–301, 306, from the manual *Gopalarchana-vidhi*; card `mc-jagannatha-six-baths`.
+[^10]: CC Madhya 10.38–44; the offices are explained by Shrila Bhaktivinoda Thakura in his *Amrita-pravaha-bhashya* on verses 41–43. Of Janardana the verse says *anavasare*, in the days when the temple is closed.
 [^11]: CC Madhya 12.154.
-[^12]: CC Madhya 13.8–18; cards `mc-rathayatra-chariots`, `mc-king-sweeper`, `mc-gajapati-court`.
-[^13]: CC Madhya 6.224–234; card `mc-mahaprasad`.
-[^14]: Mukundarama, *Chandi-mangala* (c. 1590), ed. 1868, pp. 148–149; card `mc-prasad-bazar`.
-[^15]: CC Madhya 14.25–34; card `mc-jagannatha-sweets`.
-[^16]: CC Antya 13.78–87; Banerji, *History of Orissa* (1930), vol. I, pp. 334, 336; cards `mc-gita-govinda-decree`, `mc-hl-decree-on-the-gate`.
+[^12]: CC Madhya 2.54; the woman — CC Antya 14.23–30; the bazaar — cards `mc-prasad-bazar`, `mc-jagannatha-sweets`.
+[^13]: CC Madhya 11.213–239.
+[^14]: R. D. Banerji, *History of Orissa*, I (1930), pp. 334, 336; cards `mc-gita-govinda-decree`, `mc-hl-decree-on-the-gate`. Scholars disagree about what exactly the king ordered.
+[^15]: CC Antya 13.78–87.
+[^16]: CC Antya 6.213–222; the beginning of the Lord's answer, 6.222, is quoted.
