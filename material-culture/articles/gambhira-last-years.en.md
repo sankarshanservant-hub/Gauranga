@@ -68,7 +68,7 @@ Cards for the article: mc-govinda-servant, mc-doors-bolts, mc-ascetic-bed, mc-ha
 [^16]: CC Antya 20.4–8; the "Shikshashtaka" verses — CC Antya 20.12–47 (e.g. 20.12, 20.16, 20.21, 20.29).
 [^17]: CC Antya 12.102–114.
 [^18]: CC Antya 12.115–119.
-[^19]: CC Antya 13.4–19; more in the article "Sannyasa and wandering: how a sannyasi lived" and card mc-ascetic-bed.
+[^19]: CC Antya 13.4–19; more in the article "A Blanket Worth Three Coins" (`sannyasi-life`) and card mc-ascetic-bed.
 [^20]: CC Madhya 2.7.
 [^21]: CC Antya 19.58–64.
 [^22]: CC Antya 19.66–73.

@@ -1,158 +1,153 @@
 <!-- GauraLila · article · id: art-vrindavan-1515 · language: en · pair: vrindavan-1515.ru.md
      Cards for the article — at the end (ids mc-…). Sources — in the footnotes. -->
 
-# Vrindavana and Mathura in 1515
+# A Fisherman on Kaliya's Lake
 
-*The forest road through Jharikhanda, Kashi and the ghats of the Ganga, Mathura and the Sanodiya brahmana, the forests
-of Vraja without great temples, Govardhana and the hidden Gopala, Pathans on the way back and Prayaga in the month of
-Magha. What North India was like when Mahaprabhu came there.*
+*Mahaprabhu's journey to Vrindavana in the autumn and winter of 1515: the way through the forest, Mathura, the forests
+of Vraja, Govardhana and Gopala, and the road back through Prayaga and Kashi.*
 
-For years Mahaprabhu had meant to go to Vrindavana, and for years the devotees had held Him back in Puri. At last, in
-the autumn, He left — before dawn, secretly, and not by the main road but by a roundabout way through the empty
-forests of Jharikhanda[^1]. Two went with Him: the learned brahmana Balabhadra Bhattacharya, who begged and cooked on
-the way, and a brahmana servant[^2]. This journey is the opposite of the southern one: not from temple to temple
-through busy towns, but through wild forests to the quiet pastures of Vraja, where there are no great temples yet.
+One morning people from Vrindavana came noisily to Akrura-tirtha, where the Lord was staying. Krishna has appeared on
+Kaliya's lake, they said, He dances at night on the serpent's head, and the jewels on the serpent flash. For three
+nights people went to look. Balabhadra Bhattacharya, a learned brahmana who had come with the Lord from Puri, asked
+leave to go too. The Lord gave him a slap: you are a pandita, and you listen to fools. Sit at home, you can go
+tomorrow night.
 
-## Who ruled the North
+In the morning some respectable people called, and the Lord asked whether they had seen Krishna. It is a fisherman,
+they answered. At night he catches fish from a boat by the light of a lamp, and from far off the boat is taken for the
+serpent, the lamp for the jewels and the fisherman for Krishna. But Krishna really has come to Vrindavana, they added,
+and people have seen Him. They meant the Lord Himself. "Viṣṇu! Viṣṇu!" He answered, and forbade them to talk like
+that[^1].
 
-Kashi, Prayaga, Mathura and Vrindavana belonged to the Delhi Sultanate. Its ruler was Sikandar Lodi, an Afghan, who had
-moved his capital to Agra; his armies had more than once come to the very threshold of Bengal[^3]. The biographies name
-the power simply: "Turks", "Pathans", "the Muslim king". The people of Vraja remembered that Deities had to be hidden
-from raids: Gopala on Govardhana once "fled" to a neighbouring village at a rumour of Turks[^4]. In two years Sikandar
-would die, and nine years after that Babur at Panipat would replace the Lodis with the Great Mughals — but in 1515 that
-was far off[^5].
+## Through the forest
 
-## The forest road
+He had long wanted to go to Vrindavana. The first time He went by way of Bengal, thousands of people came after Him,
+and from Ramakeli He had to turn back. This time, in the autumn, He asked Svarupa and Ramananda to see that nobody
+followed, and left Puri in the dark. His friends got Him to agree only to Balabhadra, who would collect alms and cook,
+and one more brahmana to carry the water pot and the cloth[^2].
 
-Jharikhanda — today's Jharkhand and northern Orissa — is a land of forests, hills and scattered villages. Every forest
-seemed to the Lord to be Vrindavana, every hill Govardhana, every river the Yamuna[^6]. Tigers, elephants and deer
-walked beside Him and, hearing Him, chanted "Krishna!"[^7]. Balabhadra meanwhile did his work: in the villages five or
-seven brahmanas would come out to invite the Lord home; where there were no brahmanas, other respectable people invited
-Him; and in the deep forest Balabhadra gathered greens, roots and fruit and cooked over a fire[^8]. The road was hard:
-later Sanatana Gosvami, travelling the same forest road, drank stale water and fell gravely ill[^9].
+They left Cuttack on their right and turned off the highway into Jharikhanda, the forests of what is now Jharkhand and
+the north of Orissa. Tigers and elephants made way for the Lord, and Balabhadra was terrified. Once the Lord stepped
+on a tiger lying on the path and said: chant "Krishna!" The tiger jumped up and danced[^3]. Any forest He took for
+Vrindavana, a hill for Govardhana, a river for the Yamuna. In villages brahmanas invited Him, five or seven at once,
+and where there were no brahmanas, other good people did. Sometimes for several days they came to no village at all.
+Balabhadra cooked the rice he had with him, and greens, roots and fruit from the forest. The Lord said He had never
+been so happy. They bathed in warm springs, and warmed themselves at a fire morning and evening[^4]. Later
+Sanatana came to Puri by this road. He starved, drank bad water and arrived covered with sores[^5].
 
-## Kashi
-
-At Kashi the Lord bathed at Manikarnika ghat. Tapana Mishra was standing in the Ganga there — a Bengali brahmana who
-had known Nimai since East Bengal. Recognising Him, he fell at His feet in tears, took Him for darshan of Vishveshvara
-and Bindu-Madhava, and then home: he washed His feet, drank the water with his family and fed Him; his little son
-Raghu, the future Raghunatha Bhatta, massaged the Lord's feet[^10]. Kashi was a city of sannyasis and philosophers;
-the Bengali Chandrashekhara complained that here "they speak of nothing but the six philosophical doctrines". The Lord
-ate only with Tapana and Chandrashekhara and declined the invitations of the proud Mayavadi monks[^11].
+In Kashi the Lord stayed about ten days, in Prayaga three. When He saw the Yamuna He jumped into it, and Balabhadra
+pulled Him out. After that He jumped in wherever the road came down to the river[^6]. Kashi and Prayaga have an
+article of their own (`kashi-prayaga`).
 
 ## Mathura
 
-Seeing Mathura from afar, the Lord fell prostrate. Here He met a brahmana of the Sanodiya community, a disciple of
-Madhavendra Puri. By local rule not even water was accepted from a Sanodiya's hands, and sannyasis did not dine with
-them. But Madhavendra, seeing a Vaishnava in this brahmana, ate with him — and Mahaprabhu asked the same brahmana to
-cook for Him too. "You are above all rules," the man replied, "but fools will blame You." The Lord said: the Vedas,
-Puranas and sages disagree among themselves, and true dharma is shown by the conduct of saints; "the conduct of
-Madhavendra Puri is the essence of dharma"[^12].
+In Mathura He bathed at Vishrama-ghat, bowed at the place of Krishna's birth and danced before Keshava. A brahmana
+joined Him, and the two of them danced together. The Lord took him aside and asked where such love had come to him
+from. It turned out that Madhavendra Puri had once eaten at his house and given him initiation. The Lord, whose own
+guru Ishvara Puri was Madhavendra's disciple, bowed down at his feet, and the brahmana took fright[^7].
 
-With this brahmana as guide the Lord visited all twenty-four ghats of the Yamuna: Vishrama-tirtha, Krishna's birthplace,
-Svayambhu, Bhuteshvara and others[^13]. Mathura was full of pilgrims from all over India: brahmanas from the South and
-from Kanyakubja cooked for themselves at Akrura ghat, offered the food to the shalagrama and begged the Lord to accept
-it[^14].
+He was one of the *Sanodiyas*, and sannyasis do not eat with them. So he asked Balabhadra to cook. The Lord said: Puri
+ate at your house, you cook for Me yourself. Foolish people will blame You, answered the brahmana, and I shall not be
+able to bear it. The Lord replied that the scriptures and the sages do not agree with one another.
 
-## The forests of Vraja
+> The conduct of a sādhu is what establishes dharma, and the conduct of Purī Gosāñi is the essence of
+> dharma[^8].
 
-The Vrindavana of the early sixteenth century is not a town but a country of pastures and forests along the Yamuna
-with scattered cowherd villages. The Lord went from forest to forest — Madhuvana, Talavana, Kumudavana, Bahulavana.
-Herds of cows surrounded Him lowing and licked His body, so that the cowherd could hardly lead them away; deer walked
-beside Him without fear; parrots, cuckoos and bees sang, peacocks danced, and a pair of parrots flew onto His hand and
-started a debate about Krishna and Radha[^15]. Then came Shrivana, Lohavana, Mahavana, Gokula, the place where Krishna
-broke the twin yamala-arjuna trees[^16].
+This brahmana went round all the twenty-four ghats of the Yamuna with Him, and then took Him to the forests[^9].
 
-The crowds in Mathura disturbed Him, and the Lord settled in solitude — at Akrura-tirtha between Mathura and
-Vrindavana. From there He went every morning to Vrindavana: He bathed in the Kaliya lake and at Chira ghat and rested
-under the ancient tamarind of Imli-tala, said to have survived from Krishna's time[^17].
+## In the forests
 
-Once a rumour went round Vrindavana: at night on the Kaliya lake people had seen Krishna Himself dancing on the
-serpent, in the glitter of jewels. Balabhadra was eager to go and see, but the Lord stopped him: "Don't go mad." In the
-morning respectable people explained: a fisherman fishes at night, luring the fish with the light of a lamp; the boat
-is taken for the serpent, the flame for jewels. "But Krishna has truly returned to Vrindavana," they added. "People
-are not lying when they say they have seen Him": everyone had seen Mahaprabhu Himself[^18].
+Vrindavana then was forest and pasture along the Yamuna. Krishnadasa Kaviraja mentions temples in Mathura and at
+Govardhana and a cave with Deities at Nandishvara, but in Vrindavana itself only ghats, lakes and trees[^10]. The
+Lord went through Madhuvana, Talavana, Kumudavana and Bahulavana. Cows surrounded Him, lowing and licking Him, and the
+herdsman could hardly get them away. Deer walked beside Him. Two parrots flew down onto His hand and began to argue:
+he praised Krishna, she Radha. The blue necks of the peacocks reminded Him of Krishna, and He fell. Balabhadra
+sprinkled Him with water, fanned Him with a cloth, and then held Him on his lap, because He had been cut by
+thorns[^11].
 
-## Govardhana and the hidden Gopala
+At Aritgrama He asked where Radha-kunda was. No one knew, not even His guide. The Lord bathed in the shallow water of
+two rice fields: that was it. He put on tilaka with clay from its bank, and took some of the clay with Him[^12].
 
-Seeing the hill of Govardhana from afar, the Lord fell prostrate and embraced a stone: for a Vaishnava the hill is
-Krishna Himself, and the Lord would not set foot on it. But how then to see Gopala, the Deity Madhavendra Puri had
-installed on the summit? Gopala Himself found a way. To the village of Annakuta, whose people were mostly Rajputs, came
-the news: "The Turks are going to attack!" — and at night the villagers carried the Deity down and hid Him in a
-brahmana's house. So for three days the Lord beheld Gopala at the foot of the hill[^4].
+At Nandishvara He went up the hill and asked if there were Deities there. There are, He was told, in a cave: a stout
+father and mother, and between them a lovely child. He went in, bowed to Nanda and Yashoda, touched Krishna, and sang
+there till evening[^13]. Then came Khadiravana, Bhandiravana, Bhadravana, Shrivana, Lohavana and Gokula,
+where the two yamala-arjuna trees were broken[^14].
 
-## Pathans on the way back
+## Gopala comes down the hill
 
-Returning, the Lord went along the Ganga towards Prayaga. Once at a halt, hearing a cowherd boy's flute, He fell
-unconscious. Just then ten Pathan horsemen rode up. Seeing the motionless sannyasi and His four companions, they
-decided these had poisoned him for his money and meant to execute them. Krishnadasa, a Rajput, was not afraid, and the
-Sanodiya brahmana pleaded: "Wait, he will come round." The Lord came to Himself, spoke with the Pathans about the
-Quran — and their leader, the young prince Vijali Khan, and all his men became Vaishnavas; they were afterwards known
-as the "Pathan Vaishnavas"[^19].
+The Lord would not climb Govardhana. When He saw the hill He fell flat and embraced a stone. And at the top, in the
+village of Annakuta, stood Gopala, whom Madhavendra Puri had found. How He was to see Him the Lord asked no one; He
+only thought it.
 
-## Prayaga in the month of Magha
+Towards night word came to Annakuta that Turks were marching on the village: leave, all of you, and take Gopala away.
+The people, nearly all Rajputs, carried Him down to the village of Gatholi and hid Him at a brahmana's. In the morning
+the Lord was going round the hill, heard where Gopala was, and went there. For three days He sang before Him. On the
+fourth Gopala went back up, and the Lord saw Him to the foot of the hill and stayed below. Whether the Turks came we
+are not told. Krishnadasa Kaviraja writes that Gopala played on this fear on purpose. He was often hidden, now in a
+grove, now in one village or another[^15].
 
-The companions deliberately hurried the Lord out of Vraja: the month of Magha was beginning, and they had to reach
-Prayaga in time for the Makara-sankranti bathing[^20]. Prayaga is "the king of holy places", where the clear Ganga meets
-the dark-blue Yamuna. The Lord bathed at the confluence for all ten days of the festival and danced before
-Bindu-Madhava in front of hundreds of thousands of people[^21]. Here too Rupa Gosvami, who had fled the sultan's
-service, found Him — and received the instructions from which the whole literature of Vrindavana would grow[^22].
+These parts were ruled from Delhi and Agra by Sikandar Lodi, an Afghan. He died in 1517, and in 1526 Babur put an end
+to his dynasty[^16].
 
-The Vrindavana of 1515 is silence. There are no temples of Govindaji and Madana-Mohana, no town quarters: they will be
-built by the disciples the Lord will send here later — Rupa, Sanatana and the other Gosvamis. There is forest, the
-Yamuna, cows, cowherds, the tamarind at Imli-tala and a hill one may not step on.
+## Akrura-tirtha
 
-## Kashi again
+Mathura was too crowded, and the Lord settled at Akrura-ghat, between the town and Vrindavana. In the morning He would
+go to Vrindavana, bathe, and sit down under a tamarind that was said to have stood since Krishna's time. There was a
+smooth platform under the tree, and a breeze from the Yamuna. Until noon He chanted the name of Krishna there, then
+went back to eat, and towards evening He came out to the people[^17]. It was under the tamarind that Krishnadasa
+found Him, a Rajput from across the river, a family man. He had had a dream; he came, and stayed on to carry the water
+pot[^18].
 
-On the way back the Lord stayed again in Kashi — at Chandrashekhara's house, eating with Tapana Mishra. Here, having
-escaped from the sultan's prison, came Sanatana Gosvami, a former minister of Husain Shah, and sat down at the gate.
-"There is a Vaishnava at your gate," the Lord told Chandrashekhara. "Call him in." He went out and came back: "There is
-no Vaishnava, only some dervish." The Lord embraced this "dervish", told him to shave and bathe in the Ganga, and
-Tapana Mishra gave him an old dhoti[^23]. On Sanatana's shoulders there remained a costly woollen blanket, and the Lord
-kept glancing at it. Sanatana understood: he went to the Ganga, found a Bengali pilgrim drying a torn wrap on the bank
-and persuaded him to exchange. "This blanket worth three gold coins does not suit the life of an ascetic who lives by
-begging," said the Lord[^24].
+Ten or twenty people a day would invite Him to dinner, and Balabhadra accepted one invitation. Brahmanas from the
+South and from Kanyakubja came to the ghat in the morning, cooked on the spot, offered the food to the Shalagrama and
+then to the Lord[^19].
 
-For two months the Lord instructed Sanatana in Kashi, and Paramananda Kirtaniya, a friend of Chandrashekhara, sang for
-Him[^25]. Here too He won over the Mayavadi sannyasis headed by Prakashananda Sarasvati[^26]. The Kashi of 1516 is a
-city where two worlds meet: solemn learned monks at the ghats and poor Bengali Vaishnavas in small houses.
+One day at this ghat He remembered that Akrura had seen Vaikuntha here in the water, jumped into the river and did not
+come up. Krishnadasa shouted, Balabhadra dived and brought Him out. After that Balabhadra said to the brahmana from
+Mathura: today I was near, but what if He jumps in when I am not? They decided to get Him away. The month of Magha was
+beginning, and they could be in time for the bathing at Prayaga. The Lord did not want to leave.
 
-## Did you know?
+> You brought Me here and showed Me Vṛndāvana. I shall never be able to repay this debt.
 
-- The Lord went to Vrindavana not by the main road but through the forests of Jharikhanda, where tigers and deer chanted
-  "Krishna"[^1][^7].
-- In Mathura the Lord dined with a Sanodiya brahmana, although by local rule sannyasis did not eat with Sanodiyas[^12].
-- The "Krishna on the Kaliya lake" seen at night was a fisherman with a lamp[^18].
-- The villagers hid Gopala of Govardhana from the "Turks" in a brahmana's house at the foot of the hill[^4].
-- A band of Pathans who wanted to execute the Lord's companions became "Pathan Vaishnavas"[^19].
-- The Lord stayed not in Mathura but at Akrura-tirtha, escaping the crowds[^17].
+And He said He would go wherever Balabhadra led[^20].
+
+## The way back
+
+Five of them went along the Ganga, Krishnadasa and the brahmana from Mathura among them. While they were resting a
+cowherd boy began to play a flute, and the Lord fell unconscious. Ten Pathans rode up and decided that four robbers
+had drugged a monk. The two Bengalis were trembling. Krishnadasa said that his village was right there, with two
+hundred Turks and a hundred guns, and he had only to give the signal. Then the Lord came to Himself[^21]. How it
+ended, and what He talked about with their pir, is told in the article `under-the-sultans`.
+
+At Prayaga He bathed for ten days at the meeting of the rivers. Rupa came to Him there, having left the sultan's
+service. Then the Lord lived in Kashi, taught Sanatana there for two months, and received the obeisance of
+Prakashananda, the head of the sannyasis of the place[^22]. For Sanatana's blanket see `sannyasi-life`. From Kashi
+He sent Sanatana to Vrindavana, told him to look after the devotees who would be coming there, for they are poor, and
+went off to Puri through the same Jharikhanda[^23]. What Rupa and Sanatana did in Vraja is in the article
+`vrindavan-gosvamis-after`.
 
 Cards for the article: mc-jharikhanda-animals, mc-varanasi, mc-mathura, mc-sanodiya-brahmana, mc-vraja-forests,
 mc-govardhana-gopala, mc-prayaga, mc-peacock, mc-parrots-mynas
 
-[^1]: CC Madhya 16.88; 17.3–6, 17.21–25; years — from the table of rulers (1515 — Vrindavana, Prayaga, Kashi).
-[^2]: CC Madhya 17.12–20.
-[^3]: Table of rulers (1515: Kashi, Prayaga, Mathura, Vrindavana — Delhi Sultanate, Sikandar Lodi); event "Sikandar Lodi becomes Sultan of Delhi" (Stewart 1813, pp. 113–114).
-[^4]: CC Madhya 18.15–54; card `mc-govardhana-gopala`.
-[^5]: Table of rulers (Delhi–Agra: Sikandar Lodi until 1517, Ibrahim Lodi, from 1526 Babur).
-[^6]: CC Madhya 17.53–56.
-[^7]: CC Madhya 17.26–46; card `mc-jharikhanda-animals`.
-[^8]: CC Madhya 17.57–62.
-[^9]: CC Antya 4.203; card `mc-jharikhanda-animals`.
-[^10]: CC Madhya 17.82–90; card `mc-varanasi`.
-[^11]: CC Madhya 17.95–104; card `mc-varanasi`.
-[^12]: CC Madhya 17.155–186; card `mc-sanodiya-brahmana`.
-[^13]: CC Madhya 17.155–156, 17.190–191; card `mc-mathura`.
-[^14]: CC Madhya 18.129–134; card `mc-mathura`.
-[^15]: CC Madhya 17.192–219; card `mc-vraja-forests`.
-[^16]: CC Madhya 18.67–69.
-[^17]: CC Madhya 18.70–76.
-[^18]: CC Madhya 18.91–108; card `mc-vraja-forests`.
-[^19]: CC Madhya 18.159–212.
-[^20]: CC Madhya 18.141–146; card `mc-prayaga`.
-[^21]: CC Madhya 18.222; 19.38–50; card `mc-prayaga`.
-[^22]: CC Madhya 19.44–80.
-[^23]: CC Madhya 20.45–78.
-[^24]: CC Madhya 20.82–92.
-[^25]: CC Madhya 25.3–4.
-[^26]: CC Madhya 25.1–5; CC Adi 7.40–150; card `mc-varanasi`.
+[^1]: CC Madhya 18.92–111; card `mc-vraja-forests`.
+[^2]: CC Madhya 17.3–23, 17.70–74. The year is from the combined table of rulers.
+[^3]: CC Madhya 17.24–46; card `mc-jharikhanda-animals`.
+[^4]: CC Madhya 17.55–69.
+[^5]: CC Antya 4.4–5, 4.203.
+[^6]: CC Madhya 17.82–100, 17.149–154; cards `mc-varanasi`, `mc-prayaga`.
+[^7]: CC Madhya 17.155–174; card `mc-mathura`.
+[^8]: CC Madhya 17.175–187; the words quoted are from 17.185; card `mc-sanodiya-brahmana`.
+[^9]: CC Madhya 17.190–192.
+[^10]: CC Madhya 17.156, 18.17–18, 18.26, 18.57–62, 18.71–77.
+[^11]: CC Madhya 17.193–224; cards `mc-vraja-forests`, `mc-peacock`, `mc-parrots-mynas`.
+[^12]: CC Madhya 18.3–14.
+[^13]: CC Madhya 18.57–63.
+[^14]: CC Madhya 18.63–68.
+[^15]: CC Madhya 18.15–44; card `mc-govardhana-gopala`.
+[^16]: Combined table of rulers; event `hv-1489-sikandar-lodi` (Stewart, 1813, pp. 113–114).
+[^17]: CC Madhya 18.70–81.
+[^18]: CC Madhya 18.82–90.
+[^19]: CC Madhya 18.129–134.
+[^20]: CC Madhya 18.135–154; the verse quoted is 18.153.
+[^21]: CC Madhya 18.155–176.
+[^22]: CC Madhya 18.222, 19.37–60, 20.45–92, 25.3–4, 25.65–73; CC Adi 7.40–150.
+[^23]: CC Madhya 25.170–177.
