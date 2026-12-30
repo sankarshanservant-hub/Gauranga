@@ -1,99 +1,112 @@
 <!-- GauraLila · article · id: art-night-and-danger · language: en · pair: night-and-danger.ru.md
      Cards for the article — at the end (ids mc-…). Sources — in the footnotes. -->
 
-# Night, thieves and robbers
+# Robbers under a Tree
 
-*Darkness without street lamps, a clay lamp and a torch with a pot of oil, the paik watchmen, the thieves who carried
-off little Nimai, a brahmana robber's gang, tigers by the river and Pathan horsemen. What people feared at night and on
-the road — and why in the biographies fear each time turns into mercy.*
+*Night in Navadvipa: the gang that came three times to rob Nityananda, what people used for light, who kept watch and
+who stayed awake, whom the name of Nrisimha protected them from. And what they were afraid of on the roads.*
 
-In the fifteenth century night was truly dark. At sunset the village sank into gloom: a lamp burned by the tulasi, the
-embers of the hearths glowed red, lamp oil was used sparingly, and after supper most people went to sleep. One heard
-jackals howling, crickets ringing, fish splashing in the pond, dogs barking[^1]. Night was a time of fears: people
-talked of spirits by the water and of thieves who wait until the house is asleep. But in the biographies night is also
-the time of what is most intimate: behind the closed doors of Srivasa's house kirtan sounds until dawn[^1]. The
-Navadvipa night has two poles: darkness outside and the light of the holy name within.
+After Mahaprabhu took sannyasa Nityananda lived for a time in Navadvipa with Hiranya Pandita, who was a poor man. He
+Himself went about in gold, coral and pearls. A certain brahmana began to follow Him everywhere. He was a brahmana by
+birth only; for the rest he was a gang leader and a killer, and all Nadiya was afraid of him. He said to his men: why
+should we go hungry, when Chandi has gathered such a treasure for us in one place? It's half an hour's work.
 
-## Light
+On the first night they came with swords, shields, knives and tridents and sent one man ahead to look. He came back:
+the Avadhuta is at supper, and the rest are shouting and singing and not thinking of bed. All right, let them eat and
+lie down. They sat under a tree to wait and began dividing things up. The gold bracelets for me, the pearls for me,
+the earrings for me, and I'll have the silver bells off His feet. And they fell asleep. The crows woke them, and it
+was already light. They hid their swords in the forest and went to bathe in the Ganga, quarrelling on the way. You
+fell asleep first! As if you were awake?
 
-Light in the house was a small clay cup, the *pradipa*, with oil and a cotton wick. For the Deity the best oil was ghee;
-in daily life mustard or sesame oil was burned[^2]. Light for the street was carried along: a torch was a bamboo pole
-with rag wound tightly round it, dipped in oil, and beside it walked a man with a clay pot who kept pouring oil so the
-flame would not die. On the night of the procession to the Kazi's house every household prepared its own torch, trying
-to make it bigger than the neighbour's, and took spare ones; the town was lit so that the glow mingled with the
-moonlight[^3]. At the night kirtans in Srivasa's house Sriman Pandita held the torch, lighting the Lord's dance[^3].
+The chief reasoned that this was Chandi's doing, since they had not worshipped her. So they did, with wine and meat,
+and the next night they set out again, all in blue, like heroes. A guard was standing round the house, tall men with
+weapons, garlanded, smeared with sandal, and they were singing the names of Krishna. The robbers drew off and sat down
+to confer. The Avadhuta must have got Himself some guards, said one. Those aren't people at all, said another. The
+chief decided that some king's officer had come, and his guards were sentimental, and that was why they sang. Let's go
+home, brothers, for ten days or so.
 
-## The watch
+The third time the night was black and clouded over. Right by the house they stopped seeing. One fell into a ditch, to
+the leeches, one into a pit of scraps and scorpions, one into thorns, and one broke his arms and legs. Then came a
+downpour with hail. And now it occurred to the chief that Nityananda was not a man after all, and he began to call on
+Him for help. Their sight came back and they got home somehow. But he went to Nityananda on his own, told Him about
+all three nights and asked leave to drown himself in the Ganga. Nityananda told him not to steal any more, to gather
+his men and lead them after him, and took off His garland and put it on him. The gang, writes Vrindavana Dasa, became
+Vaishnavas[^1].
 
-Order in the town was kept by foot watchmen — *paiks* — with staves, spears and shields. They served the kazi and the
-governor: they seized whomever they were told to and patrolled the streets at night. It was they who, on the judge's
-order, led Haridasa through twenty-two markets and beat him, while he prayed for them[^4]. On the border of Bengal and
-Orissa stood posts with soldiers where every traveller was checked; the biographies tell in detail how the Lord was let
-through them[^4]. Wealthy houses hired their own guards.
+## What they had for light
 
-## Thieves
+There was no walking the streets without a light. Indoors a *pradipa* burned, a little clay cup with oil and a cotton
+wick. For the Deity people used ghee, for themselves something cheaper, mustard or sesame oil, and even that they
+tried not to burn for nothing[^2]. Out of doors they carried a torch, a stick with rag wound tightly round it, and a
+pot of oil to feed it from.
 
-Even children of modest families were decked in gold and silver, and that drew thieves. Two thieves saw little Nimai in
-His fine ornaments, set Him on their shoulders — "Let's go home!" — and carried Him through crowded Navadvipa; passers-by
-thought a father was carrying his son. On the way one of them slipped the child a sandesh. But the thieves lost their way
-and themselves set Him down by Jagannatha Mishra's house, where the family was already searching for the little one in
-tears; the kidnappers fled, deciding that Chandi had saved them. Vrindavana dasa calls them the most fortunate of men:
-they carried the Lord Himself on their shoulders[^5].
+On the day when Nimai Pandita decided to go with kirtan to the Kazi's house, He told everybody to bring a torch. They
+were at it all day. When a father had made one, his son made his own all the same, and everyone tried to have the
+bigger one. They got thousands of spare ones ready. In the evening the Lord gave a shout, and they lit them all at
+once. You could not tell, writes Vrindavana Dasa, whether the full moon had risen or the sun[^3]. How the procession
+ended is told in the article `under-the-sultans`.
 
-## The brahmana robber's gang
+And at the ordinary night kirtans the torch was held by Shriman Pandita, while the Lord danced[^4].
 
-In Navadvipa lived a brahmana by birth who led a gang. Noticing the gold, coral and pearls on Nityananda, he gathered
-his men with swords, shields, knives and tridents, and at night they crept up to the house of Hiranya Pandita, where
-He was staying. They waited for the house to fall asleep — and fell asleep themselves, waking at the cawing of crows
-at dawn. The second time they went out "like heroes", in blue clothes, but saw round the house tall guards in garlands
-singing Krishna's names, and drew back. In the end the leader fell in tears at Nityananda's feet and became a
-devotee[^6]. It all begins like a robber tale — a whispered plot, weapons, waiting — and in the end the strength turns
-out to be with those who sing.
+## Who was not asleep
 
-## Dangers of the road
+The town was guarded by *paiks*, foot guards with staves and spears. They went round the streets and seized whomever
+the Kazi pointed out. It was they who led Haridasa Thakura through twenty-two markets, beating him, while he prayed
+for them[^5]. With kirtan they had no luck. The Kazi used to tell how the man he had sent to forbid the singing came
+back with his beard burnt: fire had flared up right in his face. And the others came with the same story[^6].
 
-A long journey was more dangerous still. When Mahaprabhu set out to go south alone, Nityananda pleaded: "Take at least one
-or two of us, so as not to fall into the hands of thieves and robbers"[^7]. Sending Jagadananda to Vrindavana, the Lord
-instructed him: go without fear as far as Varanasi, but after that only together with kshatriyas — robbers seize a lone
-Bengali traveller, rob him and make him work for them[^8]. Travellers were drugged with datura and robbed, so pilgrims
-went in large parties[^8].
+Rich men hired watchmen of their own. Hiranya, of course, had none.
 
-The rivers had their own fears. When the Lord sailed to Orissa through the mouth of the Ganga at Chhatrabhoga, the
-boatman begged the devotees to stop singing: "If we land, a tiger will attack; if we capsize, crocodiles will eat us; and
-there are robbers in these waters too"[^9]. The Ganga held both gharials and the mugger, the marsh crocodile dangerous to
-people[^10]. And in the forests of Jharikhanda, on the way to Vrindavana, the Lord walked past tigers and elephants
-without noticing them, and once, intoxicated with love, stepped on a sleeping tiger — which leapt up and began to dance,
-repeating "Krishna!"[^11].
+Those who sang were awake too. At Shrivasa's the doors were locked fast by the Lord's order and no strangers were let
+in. People came running at the sound, stood at the gate in the dark, demanded to be let in and made up what was going
+on inside. They use mantras to call five maidens with things to eat, said one. It's because of them that there's no
+rain and the rice is drying up, said another, tomorrow we go to the judge. Somebody said: perhaps it's we who are so
+sinful that we can't see, and they are the lucky ones? They drove him away. Inside nobody heard a thing[^7]. There
+were also nights when the neighbours themselves did not go to bed, singing for Mangala-Chandi; the article on that is
+`neighbours-faiths`.
 
-## The Pathan horsemen
+## Ghosts
 
-The sultans' strength was cavalry. On the way from Mathura to Prayaga the Lord fell unconscious in ecstasy, and ten
-Pathan horsemen — Afghan soldiers — came upon His companions. They decided the companions had drugged and robbed the
-monk and were about to execute them; the Rajput Krishnadasa threatened that he had only to give a signal and two
-hundred fighters would come running from his village. But Mahaprabhu came to with a loud "Hari!" — and the Pathans
-themselves fell at His feet[^12].
+Ghosts were said to live by the water and on waste ground[^8]. The name of Nrisimha helped against them. When
+somebody's shadow was seen one night in Mishra's house, some cried "Stop thief!" and others "Nrisimha!"
+(`childhood-nimai`)[^9].
 
-## Did you know?
+A fisherman in Puri explained to Svarupa Damodara that he fished alone at night and had no fear of ghosts, because he
+remembered Nrisimha. That night, as it happened, he was frightened, but it was no ghost that he had pulled out. The
+article on this is `gambhira-last-years`[^10].
 
-- Thieves carried little Nimai off on their shoulders — and themselves brought Him back to His house[^5].
-- On the night of the procession to the Kazi every household tried to make its torch bigger than the neighbour's[^3].
-- The robbers who set out for Nityananda's house slept until the crows cawed[^6].
-- The boatman on the way to Orissa feared tigers, crocodiles and robbers — and asked them not to sing kirtan[^9].
-- The Lord advised Jagadananda to travel beyond Varanasi only with kshatriyas[^8].
-- In Jharikhanda the tiger the Lord stepped on began to sing "Krishna!"[^11].
+Little Nimai had real thieves. They carried Him off on their shoulders for the sake of His ornaments, lost their way
+and brought Him back themselves; that is told in the article `mishra-house`.
+
+## On the road
+
+When Mahaprabhu was about to go south alone, Nityananda asked Him to take somebody, because of thieves and
+robbers[^11]. He Himself afterwards saw Jagadananda off to Vrindavana with this advice. As far as Varanasi you may go
+without fear, but from there on only with kshatriyas:
+
+> If they find a lone Bengali, highwaymen seize him, rob him of everything and keep him bound.
+
+Travellers were also drugged with *dhatura*, thorn-apple[^12]. That is why pilgrims walked in a crowd
+(`road-to-puri`). When the Lord fell senseless under a tree and Pathans rode up, they decided at once that it was
+dhatura and seized His companions (`vrindavan-1515`, `under-the-sultans`).
+
+In the forests there was the tiger, and in the water the crocodile. Near Chhatrabhoga a boatman begged them not to
+sing, because there were tigers on the bank, crocodiles in the water and robbers all around, and they all fell silent.
+The Lord sprang up and said: don't you see that Sudarshana is over us? And they began to sing again[^13].
 
 Cards for the article: mc-night, mc-clay-lamp, mc-torches, mc-watchmen, mc-child-thieves, mc-dacoits, mc-tiger,
 mc-crocodiles, mc-jharikhanda-animals, mc-weapons-pathans
 
-[^1]: CB Adi 2.64; CC Adi 17.205; Lal Behari Day, *Bengal Peasant Life* (1874/1916), p. 223; card `mc-night`.
-[^2]: CB Adi 14.42, 15.168; CC Adi 17.134; *Hari-bhakti-vilasa* 8.39–46; card `mc-clay-lamp`.
-[^3]: CB Madhya 23.125–139, 23.163–164; CC Adi 17.134; CC Adi 10.37; card `mc-torches`.
-[^4]: CB Adi 16.101–128; CC Madhya 16.156–161; Hobson-Jobson (1903), s.v. PYKE; card `mc-watchmen`.
-[^5]: CB Adi 4.108–132; CC Adi 14.38; card `mc-child-thieves`.
-[^6]: CB Antya 5.526–600, 5.618–656; card `mc-dacoits`.
-[^7]: CC Madhya 7.15–17.
-[^8]: CC Antya 13.34–35; on datura — CC Madhya 18.165, 18.182; Hobson-Jobson (1903), s.v. DATURA; card `mc-dacoits`.
-[^9]: CB Antya 2.133–137; card `mc-tiger`.
-[^10]: CB Madhya 12.6, 13.137; card `mc-crocodiles`.
-[^11]: CC Madhya 17.25–29; card `mc-jharikhanda-animals`.
-[^12]: CC Madhya 18.163–212; card `mc-weapons-pathans`.
+[^1]: CB Antya 5.528–699; card `mc-dacoits`. Passages from CB are rendered here from our Russian edition.
+[^2]: *Hari-bhakti-vilasa* 8.39–46; card `mc-clay-lamp`.
+[^3]: CB Madhya 23.121–137, 23.161–167; CC Adi 17.133–134; card `mc-torches`.
+[^4]: CC Adi 10.37.
+[^5]: CB Adi 16.98–112; Hobson-Jobson (1903), s.v. PYKE; card `mc-watchmen`.
+[^6]: CC Adi 17.188–191.
+[^7]: CB Madhya 8.228–232, 8.241–250, 8.258–259.
+[^8]: Card `mc-night`.
+[^9]: CB Adi 4.7–16.
+[^10]: CC Antya 18.44–70.
+[^11]: CC Madhya 7.15–16.
+[^12]: CC Antya 13.34–35; on dhatura — CC Madhya 18.164–165, 18.182; Hobson-Jobson (1903), s.v. DATURA; card `mc-dacoits`.
+[^13]: CB Antya 2.133–142; cards `mc-tiger`, `mc-crocodiles`.
