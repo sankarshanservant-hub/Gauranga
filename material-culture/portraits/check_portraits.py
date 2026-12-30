@@ -9,7 +9,7 @@ ids = {p['id'] for p in json.load(open(j('lila-db/export/persons.json'), encodin
 hist = set(re.findall(r'id: ((?:hp|hv)-[\w-]+)', rd(j('material-culture/history/persons.yaml')) + rd(j('material-culture/history/events.yaml'))))
 cards = set()
 for f in glob.glob(j('material-culture/items/*.yaml')): cards |= set(re.findall(r'id: (mc-[\w-]+)', rd(f)))
-slugs = {os.path.basename(f)[:-6] for f in glob.glob(j('material-culture/articles/*.ru.md')) + glob.glob(D + '/*.ru.md')}
+slugs = {os.path.basename(f)[:-6] for f in glob.glob(j('material-culture/articles/*.ru.md')) + glob.glob(D + '/*.ru.md') + glob.glob(j('material-culture/lila-context/*.ru.md'))}
 
 def norm(s):
     s = re.sub(r'\[\^[^\]]+\]', '', s).lower().replace('ё', 'е')

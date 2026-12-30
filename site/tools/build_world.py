@@ -193,6 +193,7 @@ def inl(s, lang):
 
 def plain(s, n=150):
     s = re.sub(r'<[^>]+>', '', re.sub(r'[*`]', '', s)).strip()
+    s = re.sub(r'\s*\((?:(?:см\.|see)\s*)?(?:mc|hv|hp|rc)-[a-z0-9-]+(?:,\s*(?:mc|hv|hp|rc)-[a-z0-9-]+)*\)', '', s)   # в подводках ссылок нет
     if len(s) <= n:
         return s
     return s[:n].rsplit(' ', 1)[0].rstrip(' ,;:—–-(«') + '…'

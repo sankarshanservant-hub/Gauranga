@@ -100,7 +100,9 @@ Vrindavana Dasa has none of this. In his book the Kazi hears the noise and wonde
 of ghosts", sends his servants to look, threatens to take the caste of the entire town, and when the crowd comes near
 he bolts like a mouse from a snake. The servants throw off their turbans and dance with the rest so as not to be
 recognised, and the bearded ones keep their chins down. The Lord orders the house burned, the devotees plead with Him,
-and the procession moves on. The Kazi doesn't appear in that book again[^13].
+and the procession moves on. Vrindavana Dasa does say that the
+Kazi found devotion, but only at the very start of the book, in a single line[^13]. The whole evening, step by step, is
+in `nagara-kirtana-kazi`.
 
 For the house and garden Krishnadasa Kaviraja refers us to Vrindavana Dasa, and he adds the conversation. Narahari
 Chakravarti, who wrote much later, says the Kazi went out to the Lord himself, in tears. The *Gaura-krishnodaya* says
@@ -111,7 +113,7 @@ The kazi who had Haridasa Thakura tried is a different man.
 
 ## House and garden
 
-The house stood on the edge of town, in Simuliya. It had rooms, and doors that got broken, a front side, a flower
+The house stood on the edge of town, in Simuliya. It had rooms, and doors that got broken, outbuildings, a flower
 garden, mangoes, jackfruit trees and bananas[^16]. The historian Abdul Karim thought this garden a rare case of a
 source showing us a Muslim homestead[^17]. The Kazi had servants and guards about him, bearded men in turbans.
 
@@ -144,7 +146,7 @@ mc-kazi-nagar-kirtan, mc-muslims-in-the-lilas, mc-muslim-dress, hv-1509-chand-ka
 [^10]: CC Adi 17.175, 17.210; the verse quoted is 17.215.
 [^11]: CC Adi 17.216–222; *Amrita-pravaha-bhashya* on 17.222.
 [^12]: CC Adi 17.223–225. Srila Bhaktivinoda Thakura writes in the *Amrita-pravaha-bhashya* that the Kazi went with the kirtan as far as Shridhara's yard.
-[^13]: CB Madhya 23.359–420; the wedding and the ghosts, 23.360; the mouse and the snake, 23.381; the turbans and beards, 23.383–384.
+[^13]: CB Madhya 23.359–420; the wedding and the ghosts, 23.360; the mouse and the snake, 23.381; the turbans and beards, 23.383–384; the Kazi's devotion, Adi 1.131.
 [^14]: CC Adi 17.142; *Bhakti-ratnakara* 2.315–317; Govinda-deva, *Gaura-krishnodaya* 5.44.
 [^15]: Jayananda, *Chaitanya-mangala*, ed. N. Vasu, the list of the Lord's pastimes (our translation).
 [^16]: CB Madhya 23.348, 23.392–398.
