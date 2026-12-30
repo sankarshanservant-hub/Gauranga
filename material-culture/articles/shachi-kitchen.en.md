@@ -119,8 +119,8 @@ tears and was bewildered: who ate it? Bala-Gopala? Did I imagine it? Did some an
 I forget to serve it? She went to check the cooking pots — and the pots were full of rice and vegetables[^29].
 
 This story is the key to Shachimata's whole kitchen. Everything here was cooked for the Lord, and the Lord, Who eats
-only what is offered with love, came and ate. For the player, every object in this hut — the pot, the leaf, the little
-bowl, the pinch of salt on the edge of the leaf — is part of a service, not mere housekeeping.
+only what is offered with love, came and ate. Every object in this hut — the pot, the leaf, the little bowl, the pinch
+of salt on the edge of the leaf — is part of a service, not mere housekeeping.
 
 ## Did you know?
 
@@ -146,7 +146,7 @@ mc-leaf-cups, mc-meal-serving, mc-hl-fifty-dishes, mc-eating-etiquette, mc-shesh
 [^5]: Linschoten (1596) — after cards `mc-pot-heap`, `mc-hl-new-pot-every-time`; CC Adi 14.73–75.
 [^6]: CC Madhya 3.42; CC Adi 10.68; card `mc-metal-ware`.
 [^7]: Card `mc-shil-nora` (from 19th-c. ethnography).
-[^8]: Card `mc-dhenki`; *Shunya-purana*, ed. 1907, pp. 77–79 — translation in `primary/shunya-purana/02-dharma-rites.md`.
+[^8]: Card `mc-dhenki`; *Shunya-purana*, ed. 1907, pp. 77–79 — our translation.
 [^9]: CC Madhya 3.41–42, 3.56; CB Adi 5.18–31; cards `mc-cooking-for-vishnu`, `mc-kitchen-purity`.
 [^10]: CC Madhya 4.119–121.
 [^11]: CB Adi 5.18–112.
@@ -163,12 +163,12 @@ mc-leaf-cups, mc-meal-serving, mc-hl-fifty-dishes, mc-eating-etiquette, mc-shesh
 [^21]: CB Antya 4.276–299; card `mc-shak`.
 [^22]: CC Madhya 3.46; CC Madhya 15.210; CC Antya 10.15–20; card `mc-shukta`.
 [^23]: CC Madhya 3.45–50, 3.53; CC Madhya 15.54–55, 15.211–213; cards `mc-nimba-begun`, `mc-patol`, `mc-mocha-ghanta`
-    (method from 19th-c. cookery books), `mc-dugdha-lau`, `mc-mankachu`, `mc-payasa`. Recipes, marking what comes from
-    the biography and what from a 19th-c. book, are in `material-culture/recipes/`.
+    (method from 19th-c. cookery books), `mc-dugdha-lau`, `mc-mankachu`, `mc-payasa`. The recipes mark what comes from
+    the biography and what from a 19th-c. book.
 [^24]: CC Madhya 3.43–44, 3.51–52; cards `mc-banana-leaf-plate`, `mc-leaf-cups`, `mc-meal-serving` (salt and lime on
     the edge of the leaf — from 19th-c. descriptions).
-[^25]: Cards `mc-meal-serving`, `mc-hl-fifty-dishes`; Mukundarama, *Chandi-mangala* (c. 1590), ed. 1868, pp. 100–101
-    — translation in `primary/chandimangal/01-kitchen.md`.
+[^25]: Cards `mc-meal-serving`, `mc-hl-fifty-dishes`; Mukundarama, *Chandi-mangala* (c. 1590), ed. 1868, pp. 100–101 —
+    our translation.
 [^26]: CC Madhya 3.41–57. Of the jugs by the trays the original of 3.56 says *suvasita jala*, "fragrant water" (our
     verse translation has "rose water").
 [^27]: CC Madhya 14.39–43; CC Antya 6.60–70; CC Antya 12.124–140; card `mc-eating-etiquette`.

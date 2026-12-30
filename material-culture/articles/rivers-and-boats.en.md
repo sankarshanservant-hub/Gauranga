@@ -8,10 +8,11 @@ awnings, rafts of banana trunks and merchant ships bound for Ceylon. How the peo
 water.*
 
 Bengal is a land of rivers. There were no bridges over the big rivers and almost no paved roads, but there was water:
-the Ganges with its branches, channels, oxbow lakes, a pond by every house. Rice and cloth travelled by water, scholars
-and pilgrims arrived by water, and every day began and ended in the water. The biographies are full of rivers: Nimai
-splashes at the ghat, Nityananda chases a crocodile, a crowd swims across to see the Lord, and the Lord Himself sails
-in a cabin boat guarded by ten vessels. This article is the map and the pilot's guide for the game's Bengal scenes.
+the Ganges with its branches, channels, oxbow lakes, a pond by every house. Rice and cloth travelled by water,
+scholars and pilgrims arrived by water, and every day began and ended in the water. The biographies are full of
+rivers: Nimai splashes at the ghat, Nityananda chases a crocodile, a crowd swims across to see the Lord, and the Lord
+Himself sails in a cabin boat guarded by ten vessels. This article is a map and a pilot's guide for anyone who would
+sail these rivers after the Lord.
 
 ## How the Ganges is shaped
 
@@ -39,8 +40,8 @@ By Bhadra, the end of the rains, the Ganges is at its highest. Muddy brown water
 carries off trees and huts; the current is so strong that boatmen charge double[^8]. Vrindavana dasa compares the
 stream of tears from the Lord's eyes to the Bhadra flood[^9]. The flood brings fertile silt to the fields but can also
 wash a village away: the Ganges at Navadvipa changed course more than once, and the places where houses stood in
-Mahaprabhu's time later ended up under water or on the other bank[^10]. This matters for the game: "Mahaprabhu's
-Navadvipa" is not today's map but a town on a moving river.
+Mahaprabhu's time later ended up under water or on the other bank[^10]. So "Mahaprabhu's Navadvipa" is not today's map
+but a town on a moving river.
 
 In flood the Ganges "teems with crocodiles"[^11]. There were two kinds: the long-snouted gharial that catches fish, and
 the mugger, the marsh crocodile dangerous to people, called *kumir*[^12]. Bathers at the ghats were wary, but not

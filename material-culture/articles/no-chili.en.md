@@ -8,9 +8,9 @@ Shachi's kitchen did not yet have: chili, potatoes, tomatoes, tea, tobacco. What
 like.*
 
 Today Bengali cooking is unthinkable without red pepper. But Mahaprabhu never tasted it: chili is an American plant,
-brought to India by the Portuguese, and it reached Bengali villages only after the age of the biographies[^1]. For the
-game this is the first rule of the sixteenth-century kitchen: no strings of red pods by the door, no red oil in the
-curry. And yet the food was hot — it simply burned differently.
+brought to India by the Portuguese, and it reached Bengali villages only after the age of the biographies[^1]. Step
+into a sixteenth-century kitchen and you will see no strings of red pods by the door, no red oil in the curry. And yet
+the food was hot — it simply burned differently.
 
 ## What burned
 
@@ -67,8 +67,7 @@ came to Bengal through the Portuguese, most of them in the later sixteenth and t
 - **Marigolds.** Garlands for the Lord were woven not of the orange marigolds familiar from temples today but of
   jasmine, champaka, bakula, kadamba, lotuses and tulasi[^14].
 
-The list is worth keeping at hand for artists and writers: a single potato in a pot or a packet of tea on a shelf
-moves a scene three hundred years forward.
+The list is worth remembering when we picture a meal at Shachi's: a single potato in the pot or a packet of tea on the shelf, and we are already three hundred years later.
 
 ## Without onion and garlic
 
@@ -77,11 +76,12 @@ eaten[^16]. Aroma came from turmeric, cumin, coriander, fennel, fenugreek, asafo
 offerings, camphor, cloves, cardamom. After a meal a guest was offered *mukhavasa* — cardamom, cloves, bits of areca —
 to freshen the mouth[^2].
 
-## What it means for the game
+## A taste that can be brought back
 
 The heat of the age is "warm" rather than "fiery": pepper and ginger warm, mustard strikes the nose, while bitter and
-sour balance them. If the player cooks in Shachi's kitchen, in hand will be the stone slab *shil-nora* for grinding
-spices, a pot of mustard oil, a ginger root, black pepper and neem leaves — and no red powder[^2][^17].
+sour balance them. If you would like to cook a meal for the Lord as it was cooked in Shachi's kitchen, you will need
+the stone slab *shil-nora* for grinding spices, a pot of mustard oil, a ginger root, black pepper and neem leaves —
+and no red powder[^2][^17].
 
 ## Did you know?
 
@@ -97,7 +97,7 @@ mc-new-world-plants-absent, mc-hl-no-tea-no-tobacco, mc-hbv-bhoga-rules
 
 [^1]: Achaya, *A Historical Dictionary of Indian Food* (1998), pp. 42–43, s.v. chilli; card `mc-hl-pungency-without-chili`.
 [^2]: Achaya (1998), pp. 182 (long and round pepper), 80 (ginger), 56 (cumin), 10 (asafoetida); Bose (1881), p. 14; card `mc-spices`.
-[^3]: CC Madhya 3.45–47; the original of 3.46 has *cha-i-maricha* (our translation reads "bitter melon", see `material-culture/research/translation-flags.md`).
+[^3]: CC Madhya 3.45–47; the original of 3.46 has *cha-i-maricha* (our translation reads "bitter melon").
 [^4]: CC Madhya 15.210; card `mc-spices`.
 [^5]: CB Adi 12.205; recipe `rc-dugdha-lau`.
 [^6]: CB Adi 4.21; CC Madhya 25.199; Achaya (1998), pp. 167–168; card `mc-mustard-sesame`.
@@ -111,4 +111,4 @@ mc-new-world-plants-absent, mc-hl-no-tea-no-tobacco, mc-hbv-bhoga-rules
 [^14]: Achaya (1998), pp. 42–43, 194, 252–253, 188, 177, 95–96, 37–38, 138; Watt, *Dictionary of the Economic Products of India* (1889–96), s.v. Capsicum; card `mc-new-world-plants-absent`.
 [^15]: Ma Huan (1433), tr. Rockhill (1915), p. 439; Achaya (1998), p. 252, s.v. tobacco; card `mc-hl-no-tea-no-tobacco`.
 [^16]: Bose (1881), p. 14; *Hari-bhakti-vilasa* 8.113–151; card `mc-hbv-bhoga-rules`.
-[^17]: `material-culture/recipes/recipes.yaml` (recipes of the age, without chili).
+[^17]: Recipes of the age, without chili: `rc-shukta`, `rc-nimba-begun`, `rc-amra-kasundi`, `rc-ada-lembu`.

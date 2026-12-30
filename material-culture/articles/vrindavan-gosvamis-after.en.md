@@ -10,9 +10,9 @@ after Him.*
 
 When Mahaprabhu let Rupa go from Puri after the Dola-yatra, He said: "Go to Vrindavana and live there. Write books on
 the treasure of the spiritual rasas and restore the forgotten holy places. Serve Krishna and preach rasa-bhakti"[^1].
-That charge became the work of the six Gosvamis. For the game this is the epilogue: Navadvipa and Puri remain the places
-of the Lord's manifest pastimes, while Vrindavana is where His teaching was written down and the holy places of Vraja
-were found again.
+That charge became the work of the six Gosvamis. So the Gaura-lila found its continuation: Navadvipa and Puri remain
+the places of the Lord's manifest pastimes, while Vrindavana is where His teaching was written down and the holy
+places of Vraja were found again.
 
 ## Forgotten Vraja
 

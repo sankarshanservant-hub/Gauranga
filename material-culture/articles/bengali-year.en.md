@@ -8,8 +8,8 @@ Puri — and in which season Mahaprabhu's great pastimes took place.*
 
 The biographies seldom name the season outright, yet it stands behind every scene: the Lord appears on a spring night,
 takes sannyasa in winter, reaches Puri at the start of the rains, throws Himself into the sea on an autumn moonlit
-night. Knowing the Bengali year gives these scenes colour, scent and weather. For the game it is a calendar: what grows,
-what people eat, what they celebrate and what work fills each month.
+night. Knowing the Bengali year gives these scenes colour, scent and weather. So let us follow the year round: what
+grows, what people eat, what they celebrate and what work fills each month.
 
 ## How the year was counted
 
@@ -177,7 +177,7 @@ mc-st-wedding-months, mc-cold-season, mc-kantha, mc-bhota-kambala, mc-festival-y
 [^31]: *Smriti-tattva* (PD) — after card `mc-st-torches-ancestors`.
 [^32]: *Hari-bhakti-vilasa* (PD) — after card `mc-hbv-prabodhini-ratha`.
 [^33]: Cards `mc-rice-varieties`, `mc-food-calendar`.
-[^34]: *Shunya-purana*, ed. 1907, pp. 108–112 — translation in `primary/shunya-purana/01-rice.md`; card `mc-sp-farming-year`.
+[^34]: *Shunya-purana*, ed. 1907, pp. 108–112 — our translation; card `mc-sp-farming-year`.
 [^35]: *Smriti-tattva* (PD) — after card `mc-st-wedding-months`.
 [^36]: CC Madhya 20.44, 20.82–92; cards `mc-cold-season`, `mc-kantha`, `mc-bhota-kambala`.
 [^37]: CC Madhya 18.145; CC Antya 3.29–35.

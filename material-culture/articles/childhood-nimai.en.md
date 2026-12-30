@@ -9,7 +9,7 @@ Himself was.*
 
 Mahaprabhu's childhood lilas are the most homely in all the biographies. There are no kings and no debates in them:
 only Jagannatha Mishra's courtyard, the neighbour women, the ghat and the river. Yet every step here is framed by a
-rite, and every prank lands on someone's morning puja. To play these lilas, one needs to know the Bengali child's
+rite, and every prank lands on someone's morning puja. To enter these lilas, one needs to know the Bengali child's
 year, from the lying-in hut to the sacred thread.
 
 ## The night of the eclipse
@@ -73,8 +73,8 @@ the baby *Vishvambhara*, "He who sustains the world", since at His birth a droug
 that He would have both names[^20].
 
 The biographies disagree about when the naming took place: Vrindavana dasa puts it soon after the first month, Lochana
-dasa on the day of the first rice, and the jurist Raghunandana prescribes the eleventh day[^21]. For the game this is a
-good example: the sources do not always agree, and there is no need to argue with them.
+dasa on the day of the first rice, and the jurist Raghunandana prescribes the eleventh day[^21]. The sources do not
+always agree, and there is no need to argue with them: each author has kept his own touch of that day.
 
 After a month the mother first came out of the lying-in room with her child. Shachi went to the Ganges with the women,
 with singing and music; they bathed, honoured Ganga and the goddess Shashthi, guardian of children, and at home Shachi
@@ -119,9 +119,9 @@ of discarded pots in the rubbish pit, and when His mother reproached Him for tou
 whole teaching on pure and impure[^33]. And when Mishra lost patience and scolded his son severely, that night he
 dreamt of a brahmin who told him: "You do not know who your son is"[^34].
 
-According to Lochana, the boys once found a puppy, and Nimai tied it with a rope by the clay plinth of the hut.
-Shachi was horrified: a brahmin's son playing with a dog! The puppy was let go[^35]. The detail matters for the game:
-in a brahmin household a dog was considered unclean.
+According to Lochana, the boys once found a puppy, and Nimai tied it with a rope by the clay plinth of the hut. Shachi
+was horrified: a brahmin's son playing with a dog! The puppy was let go[^35]. Her horror is easy to understand: in a
+brahmin household a dog was considered unclean.
 
 ## Chalk in the hand and the thread
 
@@ -161,12 +161,11 @@ mc-upanayana
 
 [^1]: CC Adi 13.89–90.
 [^2]: CC Adi 13.91–92.
-[^3]: Calculation in `material-culture/history/eclipses.md` (NASA no. 08401; local mean time of Navadvipa) and
-    `material-culture/history/calendar.md`.
+[^3]: The eclipse is calculated from the NASA Canon (no. 08401; local mean time of Navadvipa); the tithi and the position of the moon, from a calendar calculation.
 [^4]: Card `mc-eclipse-bath`.
 [^5]: CC Adi 13.93–96; card `mc-ulu-dhvani`.
 [^6]: CB Adi 3.2–5; CC Adi 13.98–103.
-[^7]: `material-culture/history/rulers.md`, years 1486–1487.
+[^7]: Table of rulers, years 1486–1487.
 [^8]: CB Adi 4.17–18; CC Adi 13.118; the arrangement of the room after ethnography; card `mc-sutika-ghar`.
 [^9]: CC Adi 13.104, 13.108–110; CB Adi 3.32–33; card `mc-jatakarma`.
 [^10]: CB Adi 2.211, 3.33; CC Adi 13.106, 13.109; card `mc-birth-music`.

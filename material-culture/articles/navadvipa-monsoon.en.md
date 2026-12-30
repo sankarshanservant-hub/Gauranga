@@ -8,17 +8,17 @@ a drought blamed on kirtan, fireflies and a chorus of frogs, Srivasa's locked ga
 rains came and night fell.*
 
 The Bengali year is divided into six seasons, and the longest and strongest of them is *varsha*, the rains, the months
-of Ashadha and Shravana, followed by *sharat*, autumn, with high water and clear skies[^1]. For the game this means that
-Navadvipa in July and in October are two different towns: in summer heavy clouds, damp, mud on the paths and a swollen
-river; in autumn white clouds, clear water and the moon of the rasa dance[^2]. Add the night, and we have a third
-Navadvipa, where behind Srivasa's locked gates kirtan sounds until dawn.
+of Ashadha and Shravana, followed by *sharat*, autumn, with high water and clear skies[^1]. Navadvipa in July and
+Navadvipa in October are two different towns: in summer heavy clouds, damp, mud on the paths and a swollen river; in
+autumn white clouds, clear water and the moon of the rasa dance[^2]. Add the night, and we have a third Navadvipa,
+where behind Srivasa's locked gates kirtan sounds until dawn.
 
 ## The Ganga rises
 
 By the end of the rains, in the month of Bhadra, the Ganga rises highest: muddy brown water floods the low banks and
 islands, and the current turns fierce. Vrindavana dasa compares the flood of tears from the Lord's eyes to the Bhadra
-flood[^3]. The river at Navadvipa has changed its course many times, and places where houses stood in Mahaprabhu's time
-later ended up under water or on the other bank — an important caveat for the game's map[^3].
+flood[^3]. The river at Navadvipa has changed its course many times, and places where houses stood in Mahaprabhu's
+time later ended up under water or on the other bank; they should be sought on today's map with caution[^3].
 
 High water brought more crocodiles. "In the rainy season the Ganga teems with crocodiles," writes Vrindavana dasa, and
 Nityananda, absorbed in the mood of Ananta, swam among them without a trace of fear. People on the bank screamed in
@@ -59,9 +59,9 @@ Vaishnavas, absorbed in bliss, did not even remember their bodies[^13]. Outside 
 there was wine-drinking within, others that mantras were being chanted to summon maidens with fine food, others
 threatened to go to court in the morning and drive Srivasa out of Nadia[^14].
 
-For the game this scene rests on contrast: outside — darkness, rain, mud at the gates, angry voices and knocking;
-inside — the light of lamps and torches, garlands, sandal paste and kirtan until dawn. Sriman Pandita held the torch by
-the dancing Lord[^15].
+Let us stand for a moment at those gates. Outside — darkness, rain, mud at the gates, angry voices and knocking;
+inside — the light of lamps and torches, garlands, sandal paste and kirtan until dawn. Sriman Pandita held the torch
+by the dancing Lord[^15].
 
 ## Autumn
 

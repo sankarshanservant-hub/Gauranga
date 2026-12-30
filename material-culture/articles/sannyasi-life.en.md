@@ -7,10 +7,11 @@
 how he carried himself, and why Mahaprabhu, once He became one, lived more strictly than anyone, yet broke the rules
 for the sake of love.*
 
-At twenty-four the foremost pandit of Navadvipa shaved off His curls, put on the reddish cloth and left home. From that
-day to the end, another twenty-four years, Mahaprabhu lived as a sannyasi. That is half the Lord's life and almost all
-His lilas in Puri, in the South and in Vrindavana. To show them in the game we need to understand sannyasa not in
-words but in things: what a sannyasi carried, how he ate and slept, how people bowed to him and what he was forbidden.
+At twenty-four the foremost pandit of Navadvipa shaved off His curls, put on the reddish cloth and left home. From
+that day to the end, another twenty-four years, Mahaprabhu lived as a sannyasi. That is half the Lord's life and
+almost all His lilas in Puri, in the South and in Vrindavana. To see these lilas more clearly we need to understand
+sannyasa not in words but in things: what a sannyasi carried, how he ate and slept, how people bowed to him and what
+he was forbidden.
 
 ## Katwa
 
@@ -108,10 +109,10 @@ the strictest passages in the biographies, and one of the most important for und
 purity of His followers.
 
 There was another view of sannyasa too. In Varanasi the Mayavadi sannyasis, followers of Shankara, mocked Him: "He has
-taken renunciation, but instead of studying Vedanta He sings and dances. An ignorant, sentimental sannyasi!" Mahaprabhu
-only smiled to Himself and passed by[^31]. Later He won them over not by singing but by explaining the Vedanta, but that
-belongs to another article. For the game one thing matters: Bengal and Kashi had thousands of sannyasis, and Mahaprabhu
-was a special one among them, a sannyasi who weeps, dances and chants the names.
+taken renunciation, but instead of studying Vedanta He sings and dances. An ignorant, sentimental sannyasi!"
+Mahaprabhu only smiled to Himself and passed by[^31]. Later He won them over not by singing but by explaining the
+Vedanta, but that belongs to another article. Here let us note one thing: Bengal and Kashi had thousands of sannyasis,
+and Mahaprabhu was a special one among them, a sannyasi who weeps, dances and chants the names.
 
 ## A sannyasi on the road
 
@@ -159,8 +160,7 @@ mc-sannyasi-etiquette, mc-japa-counting, mc-dandavat
 [^18]: CC Madhya 20.36, 20.42–44, 20.82–92; card `mc-bhota-kambala`.
 [^19]: CC Antya 19.71–73; CC Madhya 19.129; card `mc-kantha`.
 [^20]: Card `mc-bhiksha`.
-[^21]: CC Madhya 15.205; CC Antya 10.152–155; CC Antya 8.38, 8.85–86; card `mc-bhiksha`; conversion in
-    `material-culture/units.yaml` (id `prasad-meal`).
+[^21]: CC Madhya 15.205; CC Antya 10.152–155; CC Antya 8.38, 8.85–86; card `mc-bhiksha`; converted by the measures and money of the period.
 [^22]: CC Antya 8.41–58.
 [^23]: CC Antya 8.60–67.
 [^24]: CC Antya 6.236–237.

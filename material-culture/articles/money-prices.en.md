@@ -79,8 +79,8 @@ The biographies preserve a handful of real prices, and together they form a livi
 
 ## How to convert it into our money
 
-There is no direct "exchange rate" from cowries to roubles or dollars: prices and incomes worked differently then.
-GauraLila converts in three ways (selectable in the app's settings)[^20].
+There is no direct "exchange rate" from cowries to roubles or dollars: prices and incomes worked differently then. But
+there are three ways to get a feel for these sums[^20].
 
 1. **By basket.** Take the anchor purchases of the period — a chicken, a coconut, a choice coconut, a meal of
    prasada — and see what they cost today in Kolkata and Puri. One cowrie then "weighs" about 1.4 rupees (about 1.5 US
@@ -172,16 +172,15 @@ mc-ferries-tolls, mc-cm-poet-flight-tax, mc-hat-market.
 
 [^1]: Hobson-Jobson (1903), s.v. Cowry, pp. 269–270 (*Tabaqat-i Nasiri*, c. 1240; Ibn Battuta, c. 1350); T. Pires,
     *Suma Oriental* (ed. Cortesão 1944), pp. 93–95; card `mc-cowrie-money`.
-[^2]: `units.yaml` (section `money`); CC Antya 9.40, Madhya 15.70 (ganda), Antya 10.155 (pana); Pires (1944), p. 93;
+[^2]: Measures and money of the period; CC Antya 9.40, Madhya 15.70 (ganda), Antya 10.155 (pana); Pires (1944), p. 93;
     *Ain-i Akbari* (1590s, 16 or 20 panas to the kahan in Orissa); card `mc-cowrie-money`.
 [^3]: Card `mc-cowrie-money`; Sen 1911, pp. 356–357.
 [^4]: CB Adi 12.111, 12.147.
-[^5]: Mukundarama, *Chandi-mangala* (c. 1590), ed. 1868, pp. 98–99 — translation in `primary/chandimangal/02-market.md`;
-    card `mc-cm-durbala-shopping` (the prices are poetic, but the proportions are true to life).
+[^5]: Mukundarama, *Chandi-mangala* (c. 1590), ed. 1868, pp. 98–99 — our translation; card `mc-cm-durbala-shopping` (the prices are poetic, but the proportions are true to life).
 [^6]: Cards `mc-silver-taka`, `mc-mint-treasury` (after Bhaduri 2001, pp. 189–196, and numismatics); a full-weight
-    tanka ≈ 10.4 g — Tarafdar 1965 (`units.yaml`).
-[^7]: Card `mc-hl-new-sultan-new-coins` (Bhaduri 2001, pp. 189–190, 194–195; restriking is the view of the
-    numismatist M. R. Tarafdar). Reign dates — `material-culture/history/rulers.md`.
+    tanka ≈ 10.4 g — Tarafdar 1965.
+[^7]: Card `mc-hl-new-sultan-new-coins` (Bhaduri 2001, pp. 189–190, 194–195; restriking is the view of the numismatist
+    M. R. Tarafdar). Reign dates — from the table of rulers.
 [^8]: CC Madhya 20.16–35; card `mc-gold-mohur`.
 [^9]: CC Antya 6.146, 6.153.
 [^10]: CC Madhya 19.8–9, 19.34; CC Madhya 20.8, 20.14.
@@ -193,11 +192,9 @@ mc-ferries-tolls, mc-cm-poet-flight-tax, mc-hat-market.
 [^16]: Pires (1944), p. 94; card `mc-hl-cowrie-chicken`.
 [^17]: Mukundarama, ed. 1868, p. 31; cards `mc-phullara-market`, `mc-hl-yak-tail-for-four-panas`.
 [^18]: Mukundarama, ed. 1868, pp. 98–99; card `mc-cm-durbala-shopping`.
-[^19]: Mukundarama, ed. 1868, pp. 45–46 — translation in `primary/chandimangal/02-market.md`; cards
-    `mc-cm-gold-to-moneychanger`, `mc-weights-scales`.
-[^20]: `material-culture/UNITS.md`; calculation — `python3 material-culture/tools/units.py <number> <unit>` (basket at
-    December 2026 prices). The spread between anchors is wide (for a cowrie, 0.4 to 2.5 ₹), so all figures are orders
-    of magnitude.
+[^19]: Mukundarama, ed. 1868, pp. 45–46 — our translation; cards `mc-cm-gold-to-moneychanger`, `mc-weights-scales`.
+[^20]: Our own calculation from the measures and money of the period; the basket is at December 2026 prices. The
+    spread between anchors is wide (for a cowrie, 0.4 to 2.5 ₹), so all figures are orders of magnitude.
 [^21]: Bipradasa Piplai, *Manasa-vijaya* (1494–95), as summarised by Bhaduri 2001, pp. 152, 155–156; card
     `mc-field-labourer`.
 [^22]: CC Adi 13.109; card `mc-poor-brahmin-life`.
@@ -209,5 +206,4 @@ mc-ferries-tolls, mc-cm-poet-flight-tax, mc-hat-market.
 [^28]: CC Antya 9.13–54, 9.110–135 (*dui-laksha kahana kaudi*); card `mc-revenue-collector`.
 [^29]: Pires (1944), pp. 92–95; card `mc-hl-three-of-eight`.
 [^30]: CC Antya 1.18–20; CB Antya 2.164–185; card `mc-ferries-tolls`.
-[^31]: Mukundarama, autobiographical introduction to the *Chandi-mangala* — translation in
-    `primary/chandimangal/07-intro.md`; cards `mc-peasant-revenue`, `mc-cm-poet-flight-tax`.
+[^31]: Mukundarama, autobiographical introduction to the *Chandi-mangala* — our translation; cards `mc-peasant-revenue`, `mc-cm-poet-flight-tax`.

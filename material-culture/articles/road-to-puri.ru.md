@@ -139,7 +139,7 @@ mc-messengers, mc-hl-measured-by-a-shout, mc-length-distance.
 [^6]: ЧБ Антья 2.280–311; ЧЧ Мадхья 4.12–19; ЧЧ Мадхья 5.3–5, 5.123–151; карточки `mc-road-to-puri`,
     `mc-orissa-towns`.
 [^7]: Hobson-Jobson (1903), s.v. COSS; J. Prinsep, *Useful Tables* (1858), vol. II, p. 122; карточки
-    `mc-hl-measured-by-a-shout`, `mc-length-distance`; `units.yaml` (крош ≈ 3–4 км).
+    `mc-hl-measured-by-a-shout`, `mc-length-distance`; меры эпохи (крош ≈ 3–4 км).
 [^8]: Карточка `mc-pilgrim-on-foot`.
 [^9]: ЧЧ Мадхья 5.146–151.
 [^10]: ЧБ Ади 17.12; ЧЧ Мадхья 1.149; ЧЧ Мадхья 16.150; карточка `mc-seeing-off`.
@@ -161,7 +161,7 @@ mc-messengers, mc-hl-measured-by-a-shout, mc-length-distance.
 [^25]: ЧБ Антья 2.11–13, 2.95–102; карточка `mc-gauda-orissa-war`.
 [^26]: ЧБ Антья 2.130–148; ЧБ Антья 2.135–136; карточки `mc-tiger`, `mc-crocodiles`.
 [^27]: ЧЧ Мадхья 16.156–200.
-[^28]: ЧЧ Мадхья 19.24–30; годы — `material-culture/history/rulers.md`.
+[^28]: ЧЧ Мадхья 19.24–30; годы — по таблице правителей.
 [^29]: T. Pires, *Suma Oriental* (ed. Cortesão 1944), p. 95; карточка `mc-hl-three-of-eight`.
 [^30]: ЧЧ Мадхья 4.150–153, 4.176.
 [^31]: ЧБ Антья 2.164–185; карточка `mc-ferries-tolls`.

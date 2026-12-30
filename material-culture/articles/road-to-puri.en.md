@@ -147,7 +147,7 @@ mc-messengers, mc-hl-measured-by-a-shout, mc-length-distance.
 [^5]: CB Antya 2.130–148.
 [^6]: CB Antya 2.280–311; CC Madhya 4.12–19; CC Madhya 5.3–5, 5.123–151; cards `mc-road-to-puri`, `mc-orissa-towns`.
 [^7]: Hobson-Jobson (1903), s.v. COSS; J. Prinsep, *Useful Tables* (1858), vol. II, p. 122; cards
-    `mc-hl-measured-by-a-shout`, `mc-length-distance`; `units.yaml` (krosha ≈ 3–4 km).
+    `mc-hl-measured-by-a-shout`, `mc-length-distance`; measures of the period (krosha ≈ 3–4 km).
 [^8]: Card `mc-pilgrim-on-foot`.
 [^9]: CC Madhya 5.146–151.
 [^10]: CB Adi 17.12; CC Madhya 1.149; CC Madhya 16.150; card `mc-seeing-off`.
@@ -169,7 +169,7 @@ mc-messengers, mc-hl-measured-by-a-shout, mc-length-distance.
 [^25]: CB Antya 2.11–13, 2.95–102; card `mc-gauda-orissa-war`.
 [^26]: CB Antya 2.130–148; CB Antya 2.135–136; cards `mc-tiger`, `mc-crocodiles`.
 [^27]: CC Madhya 16.156–200.
-[^28]: CC Madhya 19.24–30; dates — `material-culture/history/rulers.md`.
+[^28]: CC Madhya 19.24–30; dates — from the table of rulers.
 [^29]: T. Pires, *Suma Oriental* (ed. Cortesão 1944), p. 95; card `mc-hl-three-of-eight`.
 [^30]: CC Madhya 4.150–153, 4.176.
 [^31]: CB Antya 2.164–185; card `mc-ferries-tolls`.

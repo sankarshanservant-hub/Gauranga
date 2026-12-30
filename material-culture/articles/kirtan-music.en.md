@@ -8,8 +8,8 @@ of Jayadeva. How Mahaprabhu's age sounded — and how His kirtan sounded.*
 
 If one could hear Navadvipa in 1509, the first sound would probably be the boom of the mridanga. Mahaprabhu brought
 into the world not a teaching written in books but singing: Krishna's name sung together, to drums and small cymbals,
-in the street and in the courtyard. To convey this in the game, one needs to know what was played, what was sung, and
-how a festival of that time sounded.
+in the street and in the courtyard. To hear it across five centuries, one needs to know what was played, what was
+sung, and how a festival of that time sounded.
 
 ## Mridanga and kartals
 
@@ -40,11 +40,11 @@ began to sing and the Lord danced without stopping[^9].
 
 ## Kirtan in the street
 
-When Chand Kazi broke a mridanga and forbade kirtan, the Lord answered not with argument but with a procession.
-"Today I will go with sankirtana through all the quarters of Navadvipa. Light lamps and torches in every house"[^10].
-At the thresholds people set water pots, bananas, durva grass and ghee lamps; several kirtan parties with mridangas
-and kartals moved through the town to the Kazi's house[^11]. For the game this is the great "sound" scene of
-Navadvipa: thousands of voices, torches, drums — and a frightened Kazi behind his door.
+When Chand Kazi broke a mridanga and forbade kirtan, the Lord answered not with argument but with a procession. "Today
+I will go with sankirtana through all the quarters of Navadvipa. Light lamps and torches in every house"[^10]. At the
+thresholds people set water pots, bananas, durva grass and ghee lamps; several kirtan parties with mridangas and
+kartals moved through the town to the Kazi's house[^11]. This is the loudest hour of Navadvipa: thousands of voices,
+torches, drums — and a frightened Kazi behind his door.
 
 ## Fourteen mridangas
 
@@ -67,12 +67,12 @@ gandharvas"[^17].
 The biography opens with kirtan. On the evening of 18 February 1486, the full moon of Phalguna, there was a lunar
 eclipse, and by custom all Nadia went down to the Ganga to bathe and sing the names of Hari; at that very moment the
 Lord appeared[^28]. Hindus sang Krishna's name, Muslims mimicked it in jest — yet they too repeated it; women,
-chanting the name, trilled the *ulu*, the warbling cry of an auspicious event. Advaita, in his own house, jumped up and
-began to dance, loudly singing sankirtana with Haridasa — and so, wherever the eclipse found them, all the devotees
-sang and danced[^29]. In the following days musicians came to Mishra's house with drums, flutes and horns and played
-without pause; Jagannatha Mishra gave away to the singers, dancers and all who came everything there was in the
-house[^30]. For the game this is the first musical scene: the eclipse, the moonlit night, thousands of people by the
-river and the hum of the names over the water.
+chanting the name, trilled the *ulu*, the warbling cry of an auspicious event. Advaita, in his own house, jumped up
+and began to dance, loudly singing sankirtana with Haridasa — and so, wherever the eclipse found them, all the
+devotees sang and danced[^29]. In the following days musicians came to Mishra's house with drums, flutes and horns and
+played without pause; Jagannatha Mishra gave away to the singers, dancers and all who came everything there was in the
+house[^30]. Such is the first music of this lila: the eclipse, the moonlit night, thousands of people by the river and
+the hum of the names over the water.
 
 ## The festival band
 
@@ -112,9 +112,8 @@ news[^26].
 Mahaprabhu taught what the singer's heart should be: "One should chant the holy name constantly, thinking oneself
 lower than a blade of grass, more tolerant than a tree, offering respect to others and expecting none for
 oneself"[^27]. This is the chief rule of kirtan — not loudness and not art, but humility. In the biographies everyone
-sings: the learned and the unlettered, brahmanas and Muslims, women at an infant's name-giving and Pathans on the
-road from Mathura. In the game, therefore, kirtan should sound not like a concert but like a shared prayer that anyone
-can join.
+sings: the learned and the unlettered, brahmanas and Muslims, women at an infant's name-giving and Pathans on the road
+from Mathura. Kirtan, therefore, is not a concert but a shared prayer that anyone can join.
 
 ## Did you know?
 
@@ -157,6 +156,6 @@ mc-dawn-musicians, mc-conch-and-bells, mc-ulu-dhvani, mc-panchali-singer, mc-bha
 [^25]: CC Antya 13.126–128; card `mc-bhagavata-reading`.
 [^26]: CC Antya 11.58, 11.68; CB Madhya 28.151; card `mc-hari-bol`.
 [^27]: CC Antya 20.21 (*Shikshashtaka*, 3).
-[^28]: CC Adi 13.89–94; CB Adi 2.199–205; eclipse checked: `material-culture/history/eclipses.md` (18.02.1486).
+[^28]: CC Adi 13.89–94; CB Adi 2.199–205; eclipse checked against the calculation (NASA Canon, 18.02.1486).
 [^29]: CC Adi 13.95–103; card `mc-ulu-dhvani`.
 [^30]: CB Adi 3.33; CC Adi 13.106–109; card `mc-birth-music`.

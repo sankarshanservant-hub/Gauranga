@@ -11,8 +11,8 @@ In the fifteenth century night was truly dark. At sunset the village sank into g
 embers of the hearths glowed red, lamp oil was used sparingly, and after supper most people went to sleep. One heard
 jackals howling, crickets ringing, fish splashing in the pond, dogs barking[^1]. Night was a time of fears: people
 talked of spirits by the water and of thieves who wait until the house is asleep. But in the biographies night is also
-the time of what is most intimate: behind the closed doors of Srivasa's house kirtan sounds until dawn[^1]. For the game
-a night scene is built on two poles: darkness outside and the light of the holy name within.
+the time of what is most intimate: behind the closed doors of Srivasa's house kirtan sounds until dawn[^1]. The
+Navadvipa night has two poles: darkness outside and the light of the holy name within.
 
 ## Light
 
@@ -43,12 +43,12 @@ they carried the Lord Himself on their shoulders[^5].
 ## The brahmana robber's gang
 
 In Navadvipa lived a brahmana by birth who led a gang. Noticing the gold, coral and pearls on Nityananda, he gathered
-his men with swords, shields, knives and tridents, and at night they crept up to the house of Hiranya Pandita, where He
-was staying. They waited for the house to fall asleep — and fell asleep themselves, waking at the cawing of crows at
-dawn. The second time they went out "like heroes", in blue clothes, but saw round the house tall guards in garlands
+his men with swords, shields, knives and tridents, and at night they crept up to the house of Hiranya Pandita, where
+He was staying. They waited for the house to fall asleep — and fell asleep themselves, waking at the cawing of crows
+at dawn. The second time they went out "like heroes", in blue clothes, but saw round the house tall guards in garlands
 singing Krishna's names, and drew back. In the end the leader fell in tears at Nityananda's feet and became a
-devotee[^6]. For the game this is a ready night scene: a whispered plot, weapons, waiting — and an ending where the
-strength turns out to be with those who sing.
+devotee[^6]. It all begins like a robber tale — a whispered plot, weapons, waiting — and in the end the strength turns
+out to be with those who sing.
 
 ## Dangers of the road
 

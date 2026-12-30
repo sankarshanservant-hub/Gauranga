@@ -6,10 +6,10 @@
 *Two unstitched cloths, the young pandit's yellow cloth, Nityananda's blue turban, conch-shell bangles, tilaka and
 curls. How Mahaprabhu's contemporaries dressed and looked, from poor Sridhara to the king of Orissa.*
 
-To draw a character you need to know what they are wearing. The biographies are more generous here than one might
-think. They do not describe clothing for its own sake, but again and again they let fall a detail: the colour of a
-cloth, a patch, a turban, a knot of hair. Put together, those details make a living picture. Add the testimony of
-travellers and of Bengali poets of the same period, and Navadvipa gets dressed.
+To see Navadvipa with the mind's eye, you need to know what its people are wearing. The biographies are more generous
+here than one might think. They do not describe clothing for its own sake, but again and again they let fall a detail:
+the colour of a cloth, a patch, a turban, a knot of hair. Put together, those details make a living picture. Add the
+testimony of travellers and of Bengali poets of the same period, and Navadvipa gets dressed.
 
 ## Unstitched and stitched
 
@@ -23,8 +23,8 @@ Stitched clothing was worn by Muslims. The Portuguese Barbosa, writing in the ye
 pictures a noble Muslim of Bengal in a long white gown of fine cloth reaching to the ankles, with a silk sash and a
 silver-mounted dagger, rings on his fingers and a thin cotton cap on his head; humbler men wore short shirts,
 trousers, a small turban, and leather shoes worked with silk[^4]. That is probably how the Kazi of Navadvipa, the tax
-collectors and the courtiers of Husain Shah looked, and Rupa and Sanatana themselves while they served the sultan. For
-the game this gives a simple rule: stitched clothes and leather shoes mark a man of the court as against the brahmin
+collectors and the courtiers of Husain Shah looked, and Rupa and Sanatana themselves while they served the sultan.
+Stitched clothes and leather shoes marked out a man of the court at first glance among the people of the brahmin
 quarter.
 
 Women wore the *sari*, a long unstitched cloth wrapped round the body and thrown over the shoulder. Its end, the
@@ -76,12 +76,12 @@ mirror and a young banana leaf were put in His hands[^20].
 
 ## Other portraits
 
-Around Nimai stands a gallery. Sridhara, the poor seller of leaves: the Lord teases him that his clothes are "darned in
-many places" and the thatch has blown off his roof[^21]. Pundarika Vidyanidhi of Chittagong is his opposite: a couch
-under red cloth with copper armrests, three canopies, a bed spread with the finest silk, two servants fanning him with
-peacock-feather fans, a sandal tilaka with dots of vermilion, and hair dressed with amalaki oil. Gadadhara doubted
-whether this was a Vaishnava at all, but at a single verse of the *Bhagavatam* Vidyanidhi fell senseless in tears of
-love[^22]. A lesson for the player: in the biographies, appearances often deceive.
+Around Nimai stands a gallery. Sridhara, the poor seller of leaves: the Lord teases him that his clothes are "darned
+in many places" and the thatch has blown off his roof[^21]. Pundarika Vidyanidhi of Chittagong is his opposite: a
+couch under red cloth with copper armrests, three canopies, a bed spread with the finest silk, two servants fanning
+him with peacock-feather fans, a sandal tilaka with dots of vermilion, and hair dressed with amalaki oil. Gadadhara
+doubted whether this was a Vaishnava at all, but at a single verse of the *Bhagavatam* Vidyanidhi fell senseless in
+tears of love[^22]. So the biographies teach us not to judge by appearances: they often deceive.
 
 Nityananda appeared to the Lord before he arrived, in a dream: "He wore blue clothes and a turban of blue cloth", with
 a water pot in His left hand and a golden earring in His left ear, "like Baladeva"[^23]. Turbans in that period were
@@ -111,8 +111,8 @@ hair[^31].
 And beside all this, white. When a woman was widowed she wiped off her sindur, broke her conch-shell bangles and put
 on white cloth with no coloured border; poets of the 1490s already describe widows this way[^32]. Shachi-mata became
 such a widow after Jagannatha Mishra's passing. In the biographies she is "the widowed mother", and that is why the
-devotees, trying to talk Nimai out of sannyasa, reminded Him that He was her only support[^33]. In the game, Shachi's
-white sari is not poverty but status.
+devotees, trying to talk Nimai out of sannyasa, reminded Him that He was her only support[^33]. Shachi's white sari
+speaks not of poverty but of her status.
 
 ## Children
 

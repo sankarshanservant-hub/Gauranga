@@ -34,9 +34,9 @@ famous bags[^7].
 
 On the eve of the festival Mahaprabhu asked the superintendent for a hundred new clay pots and brooms and with the
 devotees washed the Gundicha temple, to which Jagannatha would ride on His chariot. They swept the dust even from the
-ceiling, threw water onto the walls and vault, hundreds of people carried water from the tank, and the Lord polished the
-altar with His own cloth[^8]. So the heart is cleansed for the Lord to sit in it — and the pilgrim in the game begins
-the festival not with a spectacle but with service.
+ceiling, threw water onto the walls and vault, hundreds of people carried water from the tank, and the Lord polished
+the altar with His own cloth[^8]. So the heart is cleansed for the Lord to sit in it — and the pilgrim begins the
+festival not with a spectacle but with service.
 
 ## The morning of the chariots
 
@@ -102,8 +102,8 @@ Cards for the article: mc-jagannatha-six-baths, mc-gundicha-cleaning, mc-rathaya
 mc-hl-king-sweeper, mc-kirtan-groups, mc-mahaprasad, mc-raghava-jhali, mc-ferries-tolls
 
 [^1]: CC Antya 10.12, 10.106; Madhya 15.16; card `mc-ferries-tolls`.
-[^2]: `material-culture/history/calendar.md` (Ratha-yatras in the Lord's presence: 1512 — 15 June); Mukherjee, in *The Cult of Jagannath* (1978), p. 311; card `mc-gundicha-cleaning`.
-[^3]: CC Madhya 11.60–63; `material-culture/history/calendar.md` (Snana-yatra).
+[^2]: Calendar calculation (Ratha-yatras in the Lord's presence: 1512 — 15 June); Mukherjee, in *The Cult of Jagannath* (1978), p. 311; card `mc-gundicha-cleaning`.
+[^3]: CC Madhya 11.60–63; calendar calculation (Snana-yatra).
 [^4]: CC Antya 1.18–20, 10.12; card `mc-ferries-tolls`.
 [^5]: CC Madhya 11.70–82.
 [^6]: CC Madhya 11.132, 11.180–184.

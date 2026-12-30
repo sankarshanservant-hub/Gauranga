@@ -9,9 +9,9 @@ the South was like when a sannyasi from Bengal passed through it.*
 
 In the spring of 1510, at the beginning of the month of Vaishakha, Mahaprabhu set out from Puri for the South[^1]. He
 had one companion — the simple-hearted brahmana Krishnadasa, whom the devotees charged with carrying the Lord's water
-pot and cloth: "You are always counting the holy names on Your hands — how will You carry a water pot?"[^2] The journey
-took almost two years: the Lord went as far as Cape Comorin, went up the west coast to Udupi, crossed the Maratha
-country and returned to the Godavari and Puri[^3]. For the game this is the longest journey in the biographies: other
+pot and cloth: "You are always counting the holy names on Your hands — how will You carry a water pot?"[^2] The
+journey took almost two years: the Lord went as far as Cape Comorin, went up the west coast to Udupi, crossed the
+Maratha country and returned to the Godavari and Puri[^3]. This is the longest journey in the biographies: other
 languages, other food, other temples — and other kings.
 
 ## Who ruled the South
@@ -41,10 +41,10 @@ returning to their villages, taught their neighbours the same: "Whomever you mee
 So, says Kaviraja Gosvami, the instruction passed from one to another, and soon "all the people of South India became
 Vaishnavas"[^11].
 
-For the game this sets the rhythm of the journey. The sannyasi walks, with one companion, without money; He sleeps
-where He is invited and eats what is given; in every village a crowd gathers round Him, and when He leaves He leaves
-singing people behind. The languages change — Oriya, Telugu, Tamil, Malayalam, Kannada, Marathi — but Krishna's name
-is the same everywhere.
+The journey has a rhythm of its own. The sannyasi walks, with one companion, without money; He sleeps where He is
+invited and eats what is given; in every village a crowd gathers round Him, and when He leaves He leaves singing
+people behind. The languages change — Oriya, Telugu, Tamil, Malayalam, Kannada, Marathi — but Krishna's name is the
+same everywhere.
 
 ## The Telugu country: Kurma and the Godavari
 
@@ -56,8 +56,9 @@ Vasudeva, whom everyone shunned; the Lord embraced him, and the disease left him
 
 On the bank of the Godavari, which reminded the Lord of the Yamuna, He saw the governor Ramananda Raya: he had come to
 bathe in a palanquin, with music, surrounded by brahmanas[^14]. So began one of the great conversations of the
-biographies — on the highest goal and on the love of the gopis; for the game what matters is the setting: the king's
-governor of southern Orissa, with palanquin, musicians and retinue, falls at the feet of a penniless sannyasi[^14].
+biographies — on the highest goal and on the love of the gopis; but let us also see how that meeting looked: the
+king's governor of southern Orissa, with palanquin, musicians and retinue, falls at the feet of a penniless
+sannyasi[^14].
 
 ## Tamil land: temples and Rama
 
@@ -67,7 +68,7 @@ disciples of Madhvacharya. One brahmana had chanted only Rama's name since child
 not stop Krishna's name on his tongue[^16]. Here too lived scholars of other schools, Shaivas and even Buddhist
 preachers who challenged the Lord to debate[^17].
 
-The list of temples Kaviraja Gosvami gives is a ready-made map for the game: Tirupati and Tirumala with the four-armed
+The list of temples Kaviraja Gosvami gives is a whole map of pilgrimage: Tirupati and Tirumala with the four-armed
 Deity, Ahobala-Nrisimha, Shiva-kanchi and Vishnu-kanchi, Trikala-hasti, Vriddhakola with Shveta-Varaha, the Durga
 temple at Shiyali, the bank of the Kaveri…[^18] Many temples of the South with their huge gopura towers still stand on
 the same sites.
@@ -98,8 +99,8 @@ hills and Cape Comorin, Kanya-kumari, the southern tip of India[^22].
 
 On the west coast, in Malabar, Krishnadasa was seduced by the *Bhattatharis* — nomads in the dress of renunciants;
 their women lured the simple servant. Mahaprabhu came for him; the Bhattatharis seized their weapons, but the weapons
-fell from their hands and wounded them, and the Lord pulled Krishnadasa away by the hair[^23]. For the game this is one
-of the few truly dangerous scenes of the journey.
+fell from their hands and wounded them, and the Lord pulled Krishnadasa away by the hair[^23]. This is one of the few
+truly dangerous hours of the journey.
 
 In the temple of Adi-Keshava on the Payasvini river the Lord found a chapter of the ancient *Brahma-samhita*, copied it
 and took it with Him[^24]. Then came Ananta-Padmanabha (Trivandrum), Janardana, and Sringeri, the monastery of
@@ -134,10 +135,10 @@ mc-orissa-towns, mc-brahma-samhita-manuscript
 
 [^1]: CC Madhya 7.3–6.
 [^2]: CC Madhya 7.37–40.
-[^3]: CC Madhya 9.1–340; years — `material-culture/history/rulers.md` (1510–1511 the South, 1512 Puri).
-[^4]: `material-culture/history/rulers.md`, table by places (Godavari, Rajamahendri, Kondavidu — Orissa until 1515–1519).
+[^3]: CC Madhya 9.1–340; years — from the table of rulers (1510–1511 the South, 1512 Puri).
+[^4]: Table of rulers by place (Godavari, Rajamahendri, Kondavidu — Orissa until 1515–1519).
 [^5]: Event `hv-1509-krishnadeva-accession` (Banerji, *History of Orissa* I, 1930, p. 323; the coronation date is disputed — Aug. 1509 or Dec. 1509 / Jan. 1510).
-[^6]: `material-culture/history/rulers.md` (Kanchi, Srirangam, Madurai, Setubandha, Udupi — Vijayanagara; Pandharpur — Bijapur border, disputed).
+[^6]: Table of rulers (Kanchi, Srirangam, Madurai, Setubandha, Udupi — Vijayanagara; Pandharpur — Bijapur border, disputed).
 [^7]: Event `hv-1510-horses-for-vijayanagara` (Sewell, *A Forgotten Empire*, 1900, pp. 123–127).
 [^8]: Events `hv-1513-udayagiri-balakrishna`, `hv-1517-krishnadeva-peace` (Sewell 1900, pp. 130–131; Banerji 1930, pp. 323–327).
 [^9]: CC Madhya 7.59, 7.75–94.

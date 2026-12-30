@@ -9,8 +9,7 @@ border with Orissa. What kind of state Mahaprabhu lived in, and how it met the k
 Navadvipa, where the Lord was born and grew up, lay not in a Hindu kingdom but in the sultanate of Bengal. Muslim
 rulers governed it from the capital, Gauda; a kazi held court in the town, revenue farmers collected the taxes, and
 the best brahmin minds served at court as scribes and ministers. The biographies speak of this world without much
-explanation, since it was familiar to their authors. For the player it is the backdrop of all the Bengal lilas: who
-holds power here, whom people fear, who pays whom.
+explanation, since it was familiar to their authors. We have to learn it anew, for it surrounds all the Bengal lilas: who holds power here, whom people fear, who pays whom.
 
 ## How the sultans changed
 
@@ -118,7 +117,7 @@ him[^29]. Haridasa, born into a Muslim family, was beaten in twenty-two marketpl
 he prayed for his tormentors[^30]. And on the night of the Lord's appearance, Muslims mimicked the singers and so
 repeated the name too[^31].
 
-So Husain Shah's Bengal in the game is not the scenery of a "foreign kingdom". It is a world where a brahmin serves the
+So Husain Shah's Bengal in the biographies is not simply a "foreign kingdom". It is a world where a brahmin serves the
 sultan, the sultan acknowledges the Lord, the kazi calls Nimai his nephew, and a Pathan falls at His feet[^32].
 
 ## Did you know?
@@ -138,11 +137,11 @@ mc-hl-new-sultan-new-coins, mc-gauda-citadel, mc-hl-gauda-palm-huts, mc-royal-mi
 mc-prison-sanatana, mc-pirs-fakirs, mc-kazi, mc-kazi-nagar-kirtan, mc-cow-and-purity, mc-revenue-collector,
 mc-hl-no-word-muslim, mc-muslims-in-the-lilas, mc-muslim-dress, mc-weapons-pathans, mc-bengal-neighbours
 
-[^1]: `material-culture/history/rulers.md`, years 1486–1487; card `mc-habshi-court`.
+[^1]: Table of rulers, years 1486–1487; card `mc-habshi-court`.
 [^2]: Tomé Pires, *Suma Oriental* (1512–1515, from merchants' reports), pp. 8, 88–89; cards `mc-habshi-court`,
     `mc-hl-who-kills-the-king`. Pires probably repeats information already out of date in his time.
-[^3]: `material-culture/history/rulers.md`, years 1493–1494 and notes.
-[^4]: `material-culture/history/rulers.md`, years 1519, 1532–1533.
+[^3]: Table of rulers, years 1493–1494 and notes.
+[^4]: Table of rulers, years 1519, 1532–1533.
 [^5]: Bhaduri (2001), pp. 189–196; cards `mc-silver-taka`, `mc-mint-treasury`, `mc-hl-new-sultan-new-coins`.
 [^6]: CC Madhya 25.180–190.
 [^7]: Abid Ali, *Memoirs of Gaur and Pandua*, ed. Stapleton (1931), p. 50 ff.; Barros (1530s); card `mc-gauda-citadel`.
@@ -171,4 +170,4 @@ mc-hl-no-word-muslim, mc-muslims-in-the-lilas, mc-muslim-dress, mc-weapons-patha
 [^30]: CB Adi 16.96–117.
 [^31]: CC Adi 13.95.
 [^32]: CC Madhya 18.163–212; card `mc-weapons-pathans`.
-[^33]: `material-culture/history/rulers.md`, year 1514.
+[^33]: Table of rulers, year 1514.

@@ -7,9 +7,9 @@
 Lord's servants, the evening *Gita-govinda*, Vaishnava beggars at the gate and the mahaprasada market. How the Puri
 temple lived while Mahaprabhu came to it every day.*
 
-For eighteen years Mahaprabhu lived in Puri, and nearly every day of His began at Jagannatha's temple[^1]. For the game
-the temple is not a museum but the Lord's living house, where He is served from morning till night as a king is served.
-This survey follows the round of a single day — from the morning darshan to the evening songs of Jayadeva.
+For eighteen years Mahaprabhu lived in Puri, and nearly every day of His began at Jagannatha's temple[^1]. This temple
+is not a monument of the past but the Lord's living house, where He is served from morning till night as a king is
+served. This survey follows the round of a single day — from the morning darshan to the evening songs of Jayadeva.
 
 ## The Lion Gate
 
@@ -85,7 +85,7 @@ rushed towards the voice through thorny bushes, and only Govinda managed to hold
 Cards for the article: mc-jagannatha-darshan, mc-jagannatha-six-baths, mc-mahaprasad, mc-prasad-bazar, mc-jagannatha-sweets,
 mc-gita-govinda-decree, mc-hl-decree-on-the-gate, mc-king-sweeper, mc-rathayatra-chariots, mc-gajapati-court
 
-[^1]: CC Adi 13.37–39 (the last eighteen years in Puri); `material-culture/history/rulers.md`.
+[^1]: CC Adi 13.37–39 (the last eighteen years in Puri); table of rulers.
 [^2]: CC Madhya 11.125.
 [^3]: CC Antya 16.80–85.
 [^4]: CC Antya 6.214–222.

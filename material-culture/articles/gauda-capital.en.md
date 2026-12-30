@@ -8,9 +8,9 @@ Abyssinians at court, palm-leaf huts — and the brahmana village of Ramakeli, w
 
 Gauda, or Gaur, was the capital of the sultans of Bengal, a city on an old bed of the Ganga, a few days upriver from
 Navadvipa. For the biographies it is the seat of power: from here Husain Shah ruled, here Rupa and Sanatana served as
-ministers, and here, in the summer of 1514, on His way to Vrindavana, Mahaprabhu came — to the village of Ramakeli just
-by the capital's walls[^1]. For the game Gauda is the only truly great city of the sultanate in the world of the lilas,
-quite unlike scholarly Navadvipa or temple-centred Puri.
+ministers, and here, in the summer of 1514, on His way to Vrindavana, Mahaprabhu came — to the village of Ramakeli
+just by the capital's walls[^1]. Gauda is the only truly great city of the sultanate in the world of the lilas, quite
+unlike scholarly Navadvipa or temple-centred Puri.
 
 ## A city along the Ganga
 
@@ -24,7 +24,7 @@ to complete the tower[^3].
 
 But the great city was not only brick. The Portuguese heard from merchants that the dwellings in Gauda were nearly all
 huts of palm leaves, and only the king's house was of brick; the inhabitants numbered some forty thousand. The
-Bengalis, Tomé Pires added, believe that their Ganga flows from heaven[^4]. For an artist this means: beyond the citadel
+Bengalis, Tomé Pires added, believe that their Ganga flows from heaven[^4]. So let us picture it: beyond the citadel
 walls lies a sea of thatched and palm-leaf roofs, above which rise the domes of mosques and the minar.
 
 ## Who built it
@@ -90,7 +90,7 @@ stretching three leagues along the Ganga had seen its last flowering[^15].
 Cards for the article: mc-gauda-citadel, mc-hl-gauda-palm-huts, mc-hl-boastful-mason, mc-masons-terracotta, mc-habshi-court,
 mc-mint-treasury, mc-hl-new-sultan-new-coins, mc-ramakeli
 
-[^1]: `material-culture/history/rulers.md` (1514: Puri → Gauda (Ramakeli) → Puri); CC Madhya 1.166.
+[^1]: Table of rulers (1514: Puri → Gauda (Ramakeli) → Puri); CC Madhya 1.166.
 [^2]: Abid Ali, *Memoirs of Gaur and Pandua*, ed. Stapleton (1931), pp. 34–35, 50–53; Barros (1530s), after Badger's note in Varthema (1863), p. 211; card `mc-gauda-citadel`.
 [^3]: Bhaduri, *Social Formation in Medieval Bengal* (2001), p. 172; card `mc-hl-boastful-mason`.
 [^4]: Pires, *Suma Oriental* (ed. Cortesão 1944), pp. 90–91; card `mc-hl-gauda-palm-huts`.

@@ -82,8 +82,8 @@ crowds streamed to the Lord's house. After five days He left for Puri alone, thr
 
 Cards for the article: mc-varanasi, mc-prayaga, mc-prison-sanatana
 
-[^1]: CC Madhya 17.82–146, 18.143–158, 19.38–97, 20.45–80, 25.1–175; `material-culture/history/rulers.md`.
-[^2]: Event `hv-1476-jaunpur-bahlul`; `material-culture/history/rulers.md` (1515: Sikandar Lodi).
+[^1]: CC Madhya 17.82–146, 18.143–158, 19.38–97, 20.45–80, 25.1–175; table of rulers.
+[^2]: Event `hv-1476-jaunpur-bahlul`; table of rulers (1515: Sikandar Lodi).
 [^3]: Fitch (1586), in Ryley, *Ralph Fitch* (1899), pp. 104–109; card `mc-varanasi`.
 [^4]: CC Madhya 17.82–91.
 [^5]: CC Madhya 17.92–96.

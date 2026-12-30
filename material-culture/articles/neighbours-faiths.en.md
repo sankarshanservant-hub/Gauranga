@@ -9,19 +9,19 @@ Mahaprabhu's neighbours worshipped — and how the biographies look at it.*
 Fifteenth-century Navadvipa is a city of pandits, not a city of devotees. Vrindavana dasa, opening his biography,
 describes it plainly: people lived in plenty, scholars argued over logic, and religion had become gain and profit; at
 night people stayed awake singing the songs of Mangala-Chandi; some proudly worshipped Vishahari, the snake goddess,
-and spent fortunes on lavish rites, while not even an ascetic uttered the name of Hari[^1]. For the game this means that
-on the streets where Nimai walks one hears not kirtan — there is none yet — but night songs to goddesses, festival drums
-and the call to prayer from the mosque.
+and spent fortunes on lavish rites, while not even an ascetic uttered the name of Hari[^1]. On the streets where young
+Nimai walks one hears not kirtan — there is none yet — but night songs to goddesses, festival drums and the call to
+prayer from the mosque.
 
 ## How to look at it
 
 The biographies do not mock the neighbours or wage war on the goddesses. Vrindavana dasa grieves over something else:
-people ask the goddesses for wealth, children and luck, and have forgotten Krishna, the Lord of all the gods[^1]. In the
-Gaudiya Vaishnava understanding Durga is not Krishna's rival but His servant: the *Brahma-samhita*, which Mahaprabhu
-brought back from the South, calls her the shadow of His inner potency, by whose will she creates, maintains and
-dissolves the world[^2]. So a Vaishnava honours the goddess as a devotee of the Lord but asks nothing worldly of her.
-For the game this is the chief rule of tone: the neighbours are not villains but people who have not yet heard the holy
-name.
+people ask the goddesses for wealth, children and luck, and have forgotten Krishna, the Lord of all the gods[^1]. In
+the Gaudiya Vaishnava understanding Durga is not Krishna's rival but His servant: the *Brahma-samhita*, which
+Mahaprabhu brought back from the South, calls her the shadow of His inner potency, by whose will she creates,
+maintains and dissolves the world[^2]. So a Vaishnava honours the goddess as a devotee of the Lord but asks nothing
+worldly of her. The biographies see the neighbours in the same light: they are not villains but people who have not
+yet heard the holy name.
 
 ## Mangala-Chandi
 
@@ -60,12 +60,12 @@ neighbours were indignant and called a sweeper, and Gopala soon fell ill with le
 
 ## The village Dharma
 
-In the villages of western Bengal, Rarh, people worshipped Dharma — the god "Niranjana", served not by brahmanas but by
-priests of humble castes. His festival, the *gajan*, was noisy: "sannyasis" under a vow went into the forest for wood
-for staves, the resin *dhuna* was burned before the shrine, *dhak* drums thundered, and a fair sprang up around[^12].
-Women made vows to Dharma: on Friday they ate only plain rice cooked with their own hands, nothing fried and no
-meat[^13]. This information comes from the *Shunya-purana*, a text later than the biographies, so for the game it is a
-reconstruction of the village background, not scenes from the lilas.
+In the villages of western Bengal, Rarh, people worshipped Dharma — the god "Niranjana", served not by brahmanas but
+by priests of humble castes. His festival, the *gajan*, was noisy: "sannyasis" under a vow went into the forest for
+wood for staves, the resin *dhuna* was burned before the shrine, *dhak* drums thundered, and a fair sprang up
+around[^12]. Women made vows to Dharma: on Friday they ate only plain rice cooked with their own hands, nothing fried
+and no meat[^13]. This information comes from the *Shunya-purana*, a text later than the biographies, so what we have
+here is a reconstruction of village life, not an account of the lilas.
 
 ## Muslim neighbours
 

@@ -9,8 +9,8 @@ Mahaprabhu's time, and what place His mother, His wives and the mothers among Hi
 In the biographies the men debate, travel and sing in the streets. The women more often stay behind walls: in the
 inner apartments, at the hearth, at the household altar. Yet many of the tenderest lilas happen there. Shachi feeds
 twenty sannyasis, Lakshmipriya draws conches and discs on the floor, Malini feeds Nityananda like her own son,
-Damayanti year after year prepares a hundred relishes for the Lord. For the player to enter those rooms, one needs to
-know how a Bengali woman of the sixteenth century lived.
+Damayanti year after year prepares a hundred relishes for the Lord. To enter those rooms in thought, one needs to know
+how a Bengali woman of the sixteenth century lived.
 
 ## The inner apartments
 
@@ -22,8 +22,8 @@ inside[^1]. After a wedding the couple was led "into the inner apartments"[^2].
 A married woman covered her head and part of her face with the end of her sari in front of the senior men of her
 husband's family; in her parents' home she went uncovered. The bride Lakshmipriya sat beside the Lord "bashfully
 lowering her face", and Lochana dasa notes how a wife "set aside her modesty" when she spoke before her husband in
-grief[^3]. This reserve was a sign of dignity, not humiliation. In the game it means that women's scenes take place
-within their own walls, and the player enters as a guest, not a passer-by.
+grief[^3]. This reserve was a sign of dignity, not humiliation. Such lilas take place within the walls of the house,
+and the reader of the biographies enters as a guest, not a passer-by.
 
 Families were large. In Srivasa's house lived four brothers with their wives and children, a mother-in-law, servants
 and maids, and for years Nityananda as well[^4]. The household was run by the wife: the smriti says she should be put in

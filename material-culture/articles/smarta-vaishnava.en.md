@@ -335,12 +335,11 @@ by birth alone[^65].
 
 ## Notes
 
-[^1]: The range of a smarta code — calendar and food by lunar day, shraddha, fasts and vigils, marriage
-    prohibitions, long journeys: D. C. Sen, *History of Bengali Language and Literature*, Calcutta, 1911 (hereafter
-    Sen 1911), p. 74–75; in more detail — `material-culture/research/smriti-facts.md` (notes from Raghunandana's
-    *Smriti-tattva*).
+[^1]: The range of a smarta code — calendar and food by lunar day, shraddha, fasts and vigils, marriage prohibitions,
+    long journeys: D. C. Sen, *History of Bengali Language and Literature*, Calcutta, 1911 (hereafter Sen 1911), p.
+    74–75; in more detail — Raghunandana's *Smriti-tattva* itself.
 [^2]: Srila Bhaktisiddhanta Sarasvati's *Anubhashya* on CC Madhya 3.98, and the subheading to 3.101 ("A Vaishnava's
-    sannyasa sets aside the rules of the smartas") — our translation, `chaitanya-charitamrita/ed/ru/Madhya03-anu.md`.
+    sannyasa sets aside the rules of the smartas") — our translation.
 [^3]: *Anubhashya* on CC Madhya 22.109 (word-for-word gloss of the *Padma Purana* verse *smartavyah satatam
     vishnuh*).
 [^4]: *Anubhashya* on CC Madhya 12.180.
@@ -348,16 +347,14 @@ by birth alone[^65].
 [^6]: CB Adi 2.67–72.
 [^7]: CB Adi 2.64–66; cf. CB Adi 2.87.
 [^8]: The Mithila tradition and Sarvabhauma's school: *Sri Gaura-parshada o Gaudiya-acharyaganera charitavali*
-    (Mayapur, 2019; hereafter *Charitavali*), p. 1018; B. B. Tirtha, *Sri Chaitanya: His Life and Associates*
-    (2001), p. 112 (following the *Anubhashya*); notes — `parshadas/facts/sarvabhauma.md`, F14–F16. Some historians
-    treat the Mithila story as legend (ibid., F18).
+    (Mayapur, 2019; hereafter *Charitavali*), p. 1018; B. B. Tirtha, *Sri Chaitanya: His Life and Associates* (2001),
+    p. 112 (following the *Anubhashya*). Some historians treat the Mithila story as legend (ibid.).
 [^9]: Tirtha 2001, p. 112 ("according to some," citing the *Anubhashya*); D. C. Sen, *Chaitanya and His Age*,
     Calcutta, 1922 (hereafter Sen 1922), p. 100: the school of logic founded by Sarvabhauma and developed by Raghunatha
     Shiromani.
 [^10]: CB Adi 8.26–28 (Gangadasa Pandita); Nimai's own school in the chandi-mandapa of Mukunda Sanjaya's house — CB
     Adi 10.38–40, 12.63.
-[^11]: Raghunandana, *Shuddhi-tattva*, Bangabasi ed., Calcutta, 1908 (hereafter ST 1908), p. 58–59 — via
-    `material-culture/research/smriti-facts.md`.
+[^11]: Raghunandana, *Shuddhi-tattva*, Bangabasi ed., Calcutta, 1908 (hereafter ST 1908), p. 58–59.
 [^12]: CB Adi 11.53–57.
 [^13]: CB Adi 16.256–262.
 [^14]: CC Adi 17.203–213 (the vigils of Mangala-chandi and Vishahari — 17.205; the name and the mantra — 17.212).
@@ -370,13 +367,13 @@ by birth alone[^65].
     (16.306–307).
 [^20]: CC Antya 4.66–69.
 [^21]: CC Madhya 8.127.
-[^22]: ST 1908, p. 57–58 (periods of impurity by varna, after Manu 5.83) and p. 166–167 ("present-day kshatriyas
-    have become shudras," after Manu 10.43 and the *Vishnu Purana*) — via `smriti-facts.md`.
+[^22]: ST 1908, p. 57–58 (periods of impurity by varna, after Manu 5.83) and p. 166–167 ("present-day kshatriyas have
+    become shudras," after Manu 10.43 and the *Vishnu Purana*).
 [^23]: *Anubhashya* on CC Adi 7.45 (on Chandrashekhara, a vaidya by birth).
 [^24]: CC Antya 3.215–220.
 [^25]: CC Antya 3.216–219.
-[^26]: *Prema-vilasa*, vilasa 24.232–249 (our translation — `prema-vilasa/ru/24.md`). ⚠ The 24th vilasa is a late
-    part of the poem and its authenticity is disputed; the story is given as tradition.
+[^26]: *Prema-vilasa*, vilasa 24.232–249 (our translation). The 24th vilasa is a late part of the poem and its
+    authenticity is disputed; the story is given as tradition.
 [^27]: CC Antya 16.8–38 (kinship with Raghunatha dasa — 16.8; Jhadu Thakura — 16.14–16; "one who has devotion…" —
     16.28; the mango remnants — 16.33–37).
 [^28]: *Hari-bhakti-vilasa* 2.12 (quoting the *Tantra-sagara*: *yathā kāñcanatāṁ yāti kāṁsyaṁ rasa-vidhānataḥ /
@@ -384,15 +381,14 @@ by birth alone[^65].
 [^29]: CC Madhya 24.326.
 [^30]: Sen 1911, p. 74, note (an example of tithi prohibitions from Raghunandana's code).
 [^31]: CC Adi 15.9–10; CB Adi 16.261.
-[^32]: *Hari-bhakti-vilasa* 12.30–31 (ed. 1891) — via `material-culture/research/hbv-facts.md`.
+[^32]: *Hari-bhakti-vilasa* 12.30–31 (ed. 1891).
 [^33]: CC Madhya 24.337.
 [^34]: CC Madhya 17.176–186; commentary — *Anubhashya* on 17.183.
 [^35]: CC Madhya 6.222–234 (the *Padma Purana* verses — 6.225–226).
 [^36]: CC Madhya 12.181–184.
 [^37]: Mukundarama, *Chandi-mangala* (c. 1590), ed. 1868, p. 148–149 — see card `mc-prasad-bazar`.
 [^38]: CB Adi 17.11 (shraddha for His father), 17.66–79 (shraddha at the Gaya sites).
-[^39]: *Charitavali*, p. 619–620 (on the *Sat-kriya-sara-dipika*; notes — `parshadas/facts/gopala-bhatta.md`,
-    F81–F83).
+[^39]: *Charitavali*, p. 619–620 (on the *Sat-kriya-sara-dipika*).
 [^40]: CC Adi 17.36–59.
 [^41]: CC Adi 17.60–64.
 [^42]: CC Adi 17.247–258.
@@ -408,36 +404,32 @@ by birth alone[^65].
     1486 (Shaka 1407).
 [^49]: CB Adi 8.26–28.
 [^50]: CC Madhya 6.18, 6.52–54.
-[^51]: Dating c. 1520–1570 — per `smriti-facts.md`; M. T. Kennedy, *The Chaitanya Movement*, Calcutta, 1925
-    (hereafter Kennedy 1925), p. 2; Sen 1922, p. 100.
-[^52]: *Charitavali*, p. 487 and 614 (following Bhaktisiddhanta; notes — `parshadas/facts/sanatana-gosvami.md`,
-    F469, F471).
+[^51]: Dating c. 1520–1570: M. T. Kennedy, *The Chaitanya Movement*, Calcutta, 1925 (hereafter Kennedy 1925), p. 2;
+    Sen 1922, p. 100.
+[^52]: *Charitavali*, p. 487 and 614 (following Bhaktisiddhanta).
 [^53]: *Anubhashya* on CC Antya 12.108 (on ghee and mustard oil for a householder's anointing).
 [^54]: Sen 1911, p. 471.
 [^55]: CC Madhya 24.325–340.
-[^56]: On its composition and authorship — `material-culture/research/hbv-facts.md` (introduction); *Anubhashya* on
-    CC Madhya 1.35.
+[^56]: On its composition and authorship — *Anubhashya* on CC Madhya 1.35.
 [^57]: *Anubhashya* on CC Madhya 1.35 and Antya 4.221.
-[^58]: *Anubhashya* on CC Adi 12.27 (on Advaita's descendants; `chaitanya-charitamrita/ed/ru/Adi12-anu.md`).
+[^58]: *Anubhashya* on CC Adi 12.27 (on Advaita's descendants).
 [^59]: Sen 1911, p. 968.
 [^60]: Kennedy 1925, p. 158–161. Kennedy's judgement that even in Chaitanya's day Vaishnavas kept to the smarta rules
     in household life is an outside observer's view from the 1920s; the hagiographies show otherwise (Haridasa,
     mahaprasada, the Sanodiya brahmana).
-[^61]: *Charitavali*, p. 1123–1124; Tirtha 2001, p. 235 and 250 (notes — `parshadas/facts/bhaktisiddhanta.md`, F52,
-    F245); retelling — `parshadas/ru/bhaktisiddhanta.md`, section "Vaishnava and brahmana."
-[^62]: *Charitavali*, p. 1126 (`parshadas/facts/bhaktisiddhanta.md`, F202).
-[^63]: *Charitavali*, p. 1124, 1128; Tirtha 2001, p. 251 (F60, F219, F225).
-[^64]: *Charitavali*, p. 1126 (F203).
-[^65]: `parshadas/ru/bhaktisiddhanta.md`, section "Vaishnava and brahmana"; cf. CC Antya 4.66–69.
-[^66]: Raghunandana, *Ekadashi-tattva*, in *Smṛititattva*, ed. Jivananda Vidyasagara, Calcutta, 1895, vol. II, c.
-    p. 36–42 — via `material-culture/research/smriti-facts.md`, section 2 (page numbers approximate). Cf.
-    *Hari-bhakti-vilasa* 12.31 (both halves of the month, for everyone).
-[^67]: Ibid., vol. II, c. p. 47–55; on the danda see `material-culture/units.yaml`.
+[^61]: *Charitavali*, p. 1123–1124; Tirtha 2001, p. 235 and 250; retelling — in our life of Srila Bhaktisiddhanta Sarasvati, section "Vaishnava and brahmana."
+[^62]: *Charitavali*, p. 1126.
+[^63]: *Charitavali*, p. 1124, 1128; Tirtha 2001, p. 251.
+[^64]: *Charitavali*, p. 1126.
+[^65]: Our life of Srila Bhaktisiddhanta Sarasvati, section "Vaishnava and brahmana"; cf. CC Antya 4.66–69.
+[^66]: Raghunandana, *Ekadashi-tattva*, in *Smṛititattva*, ed. Jivananda Vidyasagara, Calcutta, 1895, vol. II, c. p.
+    36–42 (page numbers approximate). Cf. *Hari-bhakti-vilasa* 12.31 (both halves of the month, for everyone).
+[^67]: Ibid., vol. II, c. p. 47–55; on the danda see the article "A Day in Navadvipa around 1500" (`day-in-navadvipa`).
 [^68]: Ibid., vol. II, c. p. 73–80 (Bhag. 11.6.46 and others).
-[^69]: Raghunandana, *Shraddha-tattva*, in *Smṛititattva*, ed. Jivananda Vidyasagara, Calcutta, 1895, vol. I, c.
-    pp. 190–230, 312 (page numbers approximate); more in `material-culture/research/smriti-facts.md`, section 11.
+[^69]: Raghunandana, *Shraddha-tattva*, in *Smṛititattva*, ed. Jivananda Vidyasagara, Calcutta, 1895, vol. I, c. pp.
+    190–230, 312 (page numbers approximate).
 [^70]: Ibid., vol. I, c. pp. 225–226 (Manu 3.267 ff., Yajnavalkya 1.257–259). The Vaishnava norm — a shraddha with
     Vishnu's remnants, see note 39; Advaita and Haridasa — CC Antya 3.215–220.
 [^71]: Raghunandana, *Vyavahara-tattva* and *Divya-tattva*, ibid., vol. II, c. pp. 211–216, 575–609; separate edition
-    of the *Vyavahara-tattva* — Calcutta, 1828; more in `smriti-facts.md`, sections 13–14.
+    of the *Vyavahara-tattva* — Calcutta, 1828.
 [^72]: CC Madhya 5.77–80, 5.90, 5.112.

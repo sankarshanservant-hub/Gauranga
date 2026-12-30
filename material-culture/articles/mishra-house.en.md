@@ -9,11 +9,11 @@ courtyard, where Shachi cooked, where baby Nimai slept, who came to the house an
 "The fifth son, Shri Jagannatha Mishra, settled on the bank of the Ganga in Navadvipa" — so the
 *Chaitanya-charitamrita* introduces the house in which Shri Chaitanya appeared[^1]. The family came from Shrihatta
 (Sylhet) in eastern Bengal, home of Jagannatha's father, the "wealthy, wise and learned" Upendra Mishra[^2].
-Jagannatha himself was not well off in Navadvipa: "Mishra and Shachi were poor," says Vrindavana Dasa plainly[^3].
-No biography gives a plan of the house. But from separate scenes — where the baby played, where Shrivasa's
-mother-in-law hid, where Nimai sat after His meal — and from the way Bengali homesteads were built, it can be
-reconstructed fairly closely. For the game this is the central location, so let us walk through it from the gate to
-the back yard.
+Jagannatha himself was not well off in Navadvipa: "Mishra and Shachi were poor," says Vrindavana Dasa plainly[^3]. No
+biography gives a plan of the house. But from separate scenes — where the baby played, where Shrivasa's mother-in-law
+hid, where Nimai sat after His meal — and from the way Bengali homesteads were built, it can be reconstructed fairly
+closely. Here the Lord's childhood and youth were spent, so let us walk through the house from the gate to the back
+yard.
 
 ## Not a house but a homestead
 
@@ -92,12 +92,12 @@ to "tie the door from outside", and the father sat on guard at the threshold[^31
 
 ## The birthing hut
 
-For childbirth a special room or temporary hut was set up — the *sutika-ghar*. Mother and baby lived there for about
-a month, apart from the kitchen and household work; by custom a fire was kept at the entrance, with iron and other
+For childbirth a special room or temporary hut was set up — the *sutika-ghar*. Mother and baby lived there for about a
+month, apart from the kitchen and household work; by custom a fire was kept at the entrance, with iron and other
 charms[^32]. Here, after Nimai's appearance on the night of the lunar eclipse, the women of Navadvipa came with trays
 of gifts, and after a month Shachi carried her son to the Ganga for the first time[^33]. Sita Thakurani brought gold
-ornaments, a tiger's claw set in gold, silk cloth and sweets[^34]. For the game this is a separate location with a
-rule of its own: outside men do not enter.
+ornaments, a tiger's claw set in gold, silk cloth and sweets[^34]. The room had a rule of its own: outside men did not
+enter.
 
 ## The back yard: garden, pots, cowshed, Ganga
 

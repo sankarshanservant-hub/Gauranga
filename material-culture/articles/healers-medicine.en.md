@@ -8,10 +8,10 @@ fever, cholera, leprosy, snakebite and Sanatana's sores. How people fell ill and
 and how the biographies look at illness.*
 
 In the biographies people fall ill often and are treated in different ways: with the vaidya's oils and powders, with
-the exorcist's spells, with a vow to a goddess — and with Krishna's name. For the game there are two tasks here. The
-first is to show the everyday medicine of the age: who treated, with what, for what fee. The second is not to confuse it
-with what the biographies describe as the Lord's play: Nimai's "illness", the healing of Vasudeva, Sanatana's sores are
-not medical stories but manifestations of mercy.
+the exorcist's spells, with a vow to a goddess — and with Krishna's name. This article is about the everyday medicine
+of the age: who treated, with what, for what fee. But let us not confuse it with what the biographies describe as the
+Lord's play: Nimai's "illness", the healing of Vasudeva, Sanatana's sores are not medical stories but manifestations
+of mercy.
 
 ## The vaidya
 
@@ -51,9 +51,9 @@ They rubbed medicated oils into His head and then put Him into a wooden tub of o
 gave Him a fragrant medicated oil for His head[^8].
 
 Vrindavana dasa says plainly how to understand this: "Can He be 'cured' with medicines?" The Lord was playing the part
-of a sick man, and by His yogamaya those around Him saw an illness, while in those moments He was proclaiming: "I am the
-Lord of all that exists"[^8]. For the game this matters: the scene can be shown with oils and the tub, but not as a
-medical case.
+of a sick man, and by His yogamaya those around Him saw an illness, while in those moments He was proclaiming: "I am
+the Lord of all that exists"[^8]. The oils and the tub here are real and thoroughly Bengali, but there was no illness:
+this is not a medical case but a lila.
 
 ## Jagadananda's sandalwood oil
 

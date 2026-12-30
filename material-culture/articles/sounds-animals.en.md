@@ -7,10 +7,10 @@
 fireflies over the pond, a dog that chanted "Krishna", and a tiger that broke into a dance. The soundscape of the age —
 and the place of animals in the biographies.*
 
-A player entering the Navadvipa of 1500 will hear it before seeing it. There are no engines, no church bells, no radio;
-the sounds come from people, the river and the animals. In the biographies animals are not mere background: a snake
-lies beneath the infant Lord, a dog attains liberation, tigers and deer dance together. This article is about who lived
-alongside people, how day and night sounded, and what of this survives in free recordings for the game.
+Were we to enter the Navadvipa of 1500, we would hear it before seeing it. There are no engines, no church bells, no
+radio; the sounds come from people, the river and the animals. In the biographies animals are not mere background: a
+snake lies beneath the infant Lord, a dog attains liberation, tigers and deer dance together. This article is about
+who lived alongside people, how day and night sounded, and what of this can still be heard today.
 
 ## Morning: crows, doves, the koel
 
@@ -104,17 +104,11 @@ five or seven tigers walked peacefully with them, and the tigers and deer, danci
 deer licked the Lord's body, parrots, cuckoos and bees sang on the fifth note, peacocks danced — and the peacocks' blue
 necks reminded Him of Krishna's colour, so that He fell unconscious[^24].
 
-For the game this is an important boundary: in Navadvipa animals behave as animals, while near the Lord in the
-biographies they chant His name. None of these scenes should look like a fairy tale about talking animals — this is
-mercy, of which Kaviraja Gosvami says: He delivered even a dog by making it chant Krishna's name[^22].
+In Navadvipa animals behave as animals, while near the Lord, the biographies say, they chant Krishna's name. This is no fairy tale about talking animals but mercy, of which Kaviraja Gosvami says: He delivered even a dog by making it chant Krishna's name[^22].
 
-## What the game can hear
+## What can be heard today
 
-The project archive already holds free recordings for the sound background: a peacock's call, frogs and crickets by a
-forest pond in Bankura district after a downpour, a pre-monsoon storm, the surf of the Bay of Bengal (as at Puri), a
-morning bath at a ghat, mynas at their evening roost, a night in Vrindavana. The koel, the bulbul and the jackal's howl
-have been found on Wikimedia Commons under free licences and await download[^25]. What the age did not have should not
-be heard: no engines, no trains, no loudspeakers.
+Many of these voices have not fallen silent, and there are recordings that help us hear them: a peacock's call, frogs and crickets by a forest pond in Bankura district after a downpour, a pre-monsoon storm, the surf of the Bay of Bengal (as at Puri), a morning bath at a ghat, mynas at their evening roost, a night in Vrindavana, the koel, the bulbul, the jackal's howl[^25]. Close your eyes, take away in thought the engines, trains and loudspeakers, and what remains is what the Lord's companions heard.
 
 ## Did you know?
 
@@ -154,4 +148,4 @@ mc-bees, mc-shivananda-dog, mc-jharikhanda-animals, mc-peacock, mc-water-birds, 
 [^22]: CC Antya 1.17–33; card `mc-shivananda-dog`.
 [^23]: CC Madhya 17.26–44; card `mc-jharikhanda-animals`.
 [^24]: CC Madhya 17.197–199, 17.217–218; card `mc-peacock`.
-[^25]: `material-culture/research/audio.md`; files in `material-culture/audio/`.
+[^25]: Free recordings in the radio aporee sound archive (archive.org) and on Wikimedia Commons.

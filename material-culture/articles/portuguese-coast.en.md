@@ -7,12 +7,12 @@
 Saptagram, the first Portuguese ships and the word "harmad". The maritime world that surrounded Mahaprabhu's life,
 though the biographies say almost nothing of it.*
 
-The biographies of Mahaprabhu look at the Ganga, not at the sea. Yet the years of His earthly pastimes coincided with a
-turning point in the whole maritime history of India: the Portuguese entered the Indian Ocean. When Nimai was twelve,
-Vasco da Gama dropped anchor off Calicut; while the Lord walked through the South, Albuquerque was taking Goa; and in the
-years when He lived in Puri, the first Portuguese ships appeared off Chittagong[^1]. For the game this is a backdrop —
-distant, but real: the camphor in the Lord's sweets came from across the sea, and the merchants of Saptagram, in whose
-houses Nityananda sang kirtan, lived by sea trade.
+The biographies of Mahaprabhu look at the Ganga, not at the sea. Yet the years of His earthly pastimes coincided with
+a turning point in the whole maritime history of India: the Portuguese entered the Indian Ocean. When Nimai was
+twelve, Vasco da Gama dropped anchor off Calicut; while the Lord walked through the South, Albuquerque was taking Goa;
+and in the years when He lived in Puri, the first Portuguese ships appeared off Chittagong[^1]. The sea is far from
+these lilas, yet truly bound up with them: the camphor in the Lord's sweets came from across the sea, and the
+merchants of Saptagram, in whose houses Nityananda sang kirtan, lived by sea trade.
 
 ## The sea route opens
 
@@ -57,9 +57,9 @@ Saptagram, the "Little Haven": a town of some ten thousand people where rice, su
 
 Saptagram is a place of the biographies. Nityananda came here, bathed at the Triveni ghat, "where the Jahnavi, the
 Yamuna and the Sarasvati meet", and stayed in the house of the wealthy merchant Uddharana Datta. Brahmanas looked down
-on the trading castes, but Nityananda sang kirtan in every merchant's house, and, in Vrindavana dasa's words, the whole
-trading community was purified[^14]. For the game, Uddharana's house is a door into the maritime world: bales of cloth,
-vessels from overseas, talk of junks and monsoons.
+on the trading castes, but Nityananda sang kirtan in every merchant's house, and, in Vrindavana dasa's words, the
+whole trading community was purified[^14]. In Uddharana's house it is easy to imagine that whole maritime world: bales
+of cloth, vessels from overseas, talk of junks and monsoons.
 
 ## The first firingis
 
@@ -86,7 +86,7 @@ the "land of the firingis", ply their oars without a pause[^17].
 Cards for the article: mc-sea-trade-malacca, mc-junk-share, mc-malacca-shahbandar, mc-foreign-merchants, mc-imports-bengal,
 mc-ports-chittagong-satgaon, mc-merchants-saptagram, mc-hl-harmad-armada
 
-[^1]: `material-culture/history/rulers.md` (Goa: Albuquerque from 1509); events `hv-1498-vasco-da-gama`, `hv-1510-goa-taken`, `hv-1517-silveira-chittagong`.
+[^1]: Table of rulers (Goa: Albuquerque from 1509); events `hv-1498-vasco-da-gama`, `hv-1510-goa-taken`, `hv-1517-silveira-chittagong`.
 [^2]: Event `hv-1498-vasco-da-gama` (May 1498; Campos, *History of the Portuguese in Bengal*, 1919, pp. 12–13).
 [^3]: Event `hv-1510-goa-taken` (November 1510; Campos 1919, pp. 13–14).
 [^4]: Event `hv-1510-horses-for-vijayanagara` (Sewell, *A Forgotten Empire*, 1900, pp. 123–127).

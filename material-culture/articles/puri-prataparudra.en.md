@@ -9,8 +9,8 @@ eighteen years Sri Chaitanya lived there, from the Lion Gate to the gardens by t
 A Bengali who reached Puri after a month on the road arrived in another country. A Hindu king ruled here, not a
 sultan, people spoke Oriya rather than Bengali, and everything from the bazaar to the palace turned around one house:
 the temple of Lord Jagannatha, the Lord of the universe. For Mahaprabhu, Puri became Nilachala, the "Blue Mountain",
-where He spent His last eighteen years; for the player, it is the main stage of the second half of the Lord's life.
-This article is about how that city worked.
+where He spent His last eighteen years; it is the chief place of the second half of His manifest pastimes. This
+article is about how that city worked.
 
 ## A city with one Master
 
@@ -38,8 +38,8 @@ From then on the Lord did not go up to the throne. He watched Jagannatha from a 
 pillar topped with a figure of Garuda in the jagamohana, with thousands of people in front of Him. One day an Oriya
 woman who could see nothing over the crowd climbed that pillar and put her foot on Mahaprabhu's shoulder. Govinda
 wanted to pull her down, but the Lord scolded him: "Let her look as much as she likes!" Later He said that Jagannatha
-had not given Him such a thirst to see Him[^6]. For the game this is a good scene: the place by the Garuda pillar is
-not a bench for honoured guests but a corner in the crowd.
+had not given Him such a thirst to see Him[^6]. Such was the Lord's place by the Garuda pillar: not a bench for
+honoured guests but a corner in the crowd.
 
 ## A Lord served as a king
 
@@ -196,8 +196,7 @@ mc-navakalevara
 [^13]: CC Madhya 6.222–236 (the *Padma Purana* verses at 6.225–226); CC Madhya 11.116; cards `mc-mahaprasad`,
     `mc-hl-mahaprasad-before-washing`.
 [^14]: Mukundaram, *Chandi-mangal* (c. 1590), 1868 ed., pp. 148–149; card `mc-prasad-bazar`.
-[^15]: CC Antya 8.38, 8.85–86; CC Antya 10.154–156; conversion in `material-culture/units.yaml` (id `prasad-meal`)
-    and `tools/units.py`; the basket in `material-culture/UNITS.md`.
+[^15]: CC Antya 8.38, 8.85–86; CC Antya 10.154–156; converted by the measures and money of the period; more in the article "Money and Prices" (`money-prices`).
 [^16]: CC Antya 6.315–322.
 [^17]: CC Madhya 14.23–45; card `mc-jagannatha-sweets`.
 [^18]: *Ain-i Akbari* (1590s); card `mc-cuttack-palace`.
@@ -207,7 +206,7 @@ mc-navakalevara
 [^22]: CC Madhya 13.15–18; card `mc-king-sweeper`.
 [^23]: Hunter (1872), via card `mc-king-sweeper`.
 [^24]: CC Madhya 11.55; CC Madhya 14.4–18 (the *Bhagavatam* verse 10.31.9 at Madhya 14.13); card `mc-king-attire`.
-[^25]: CC Antya 9.17–30, 9.120–134; two lakhs of kahanas converted to cowries with `tools/units.py 200000 kahan`.
+[^25]: CC Antya 9.17–30, 9.120–134; two lakhs of kahanas converted to cowries by the measures and money of the period.
 [^26]: CC Antya 9.140–144.
 [^27]: CC Madhya 12.77–108; card `mc-gundicha-cleaning`.
 [^28]: CC Madhya 13.4–13; card `mc-dayitas`.

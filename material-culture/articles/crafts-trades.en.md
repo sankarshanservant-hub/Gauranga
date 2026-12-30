@@ -6,11 +6,10 @@
 *The weaver, the cowherds, the perfumer, the florist, the betel seller, the conch-shell maker, the astrologer and poor
 Shridhara. How Nimai went round the shops of Navadvipa — and who lived in a Bengali town of the sixteenth century.*
 
-"Navadvipa was like Mathura. Millions of people of every class lived there," says Vrindavana dasa[^1]. For the game
-this means the town is not only brahmana houses and tols. Around them looms clatter, potters' wheels spin, the air
-smells of oil and flowers, and nets dry by the river. And there is one chapter of the *Chaitanya-bhagavata* in which
-young Nimai Pandita and His students visit the houses of craftsmen one after another — a ready-made route for the
-player.
+"Navadvipa was like Mathura. Millions of people of every class lived there," says Vrindavana dasa[^1]. So the town was
+not only brahmana houses and tols. Around them looms clatter, potters' wheels spin, the air smells of oil and flowers,
+and nets dry by the river. And there is one chapter of the *Chaitanya-bhagavata* in which young Nimai Pandita and His
+students visit the houses of craftsmen one after another — let us follow Him.
 
 ## A town by quarters
 
@@ -74,8 +73,8 @@ flowers and stems, and the gourd that grew on his thatched roof He took and ate,
 also drank from Shridhara's broken iron pot[^18]. Kaviraja Gosvami calls Shridhara "the twenty-ninth branch" of the
 Chaitanya tree[^19].
 
-For the game Shridhara is the key to how the biographies see poverty: outwardly a beggarly trader, inwardly a "hidden
-treasure" which the Lord promises one day to reveal to all[^20].
+Shridhara is the key to how the biographies see poverty: outwardly a beggarly trader, inwardly a "hidden treasure"
+which the Lord promises one day to reveal to all[^20].
 
 ## Who else
 
@@ -110,9 +109,9 @@ merchant Uddharana Datta and sang kirtan in every merchant house of the town[^27
 
 The communities in the world of the biographies are real: Vrindavana dasa knows who is a weaver, who a cowherd, who a
 conch-shell dealer, and Nimai speaks to each in his own language. But the Lord's mercy goes above them. The craftsmen
-of Navadvipa, the Muslim tailor, poor Shridhara, the fisherman of Puri — in the biographies they receive what the proud
-scholars did not. For the game this is a good principle: every craft has its shop, its wares and its conversation, but
-anyone one meets may turn out to be "the best of Vaishnavas".
+of Navadvipa, the Muslim tailor, poor Shridhara, the fisherman of Puri — in the biographies they receive what the
+proud scholars did not. Every craft has its shop, its wares and its conversation, but anyone one meets in these
+streets may turn out to be "the best of Vaishnavas".
 
 ## Did you know?
 

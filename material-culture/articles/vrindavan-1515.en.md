@@ -8,9 +8,9 @@ of Vraja without great temples, Govardhana and the hidden Gopala, Pathans on the
 Magha. What North India was like when Mahaprabhu came there.*
 
 For years Mahaprabhu had meant to go to Vrindavana, and for years the devotees had held Him back in Puri. At last, in
-the autumn, He left — before dawn, secretly, and not by the main road but by a roundabout way through the empty forests
-of Jharikhanda[^1]. Two went with Him: the learned brahmana Balabhadra Bhattacharya, who begged and cooked on the way,
-and a brahmana servant[^2]. For the game this journey is the opposite of the southern one: not from temple to temple
+the autumn, He left — before dawn, secretly, and not by the main road but by a roundabout way through the empty
+forests of Jharikhanda[^1]. Two went with Him: the learned brahmana Balabhadra Bhattacharya, who begged and cooked on
+the way, and a brahmana servant[^2]. This journey is the opposite of the southern one: not from temple to temple
 through busy towns, but through wild forests to the quiet pastures of Vraja, where there are no great temples yet.
 
 ## Who ruled the North
@@ -98,9 +98,9 @@ the dark-blue Yamuna. The Lord bathed at the confluence for all ten days of the 
 Bindu-Madhava in front of hundreds of thousands of people[^21]. Here too Rupa Gosvami, who had fled the sultan's
 service, found Him — and received the instructions from which the whole literature of Vrindavana would grow[^22].
 
-For the game the Vrindavana of 1515 is silence. There are no temples of Govindaji and Madana-Mohana, no town quarters:
-they will be built by the disciples the Lord will send here later — Rupa, Sanatana and the other Gosvamis. There is
-forest, the Yamuna, cows, cowherds, the tamarind at Imli-tala and a hill one may not step on.
+The Vrindavana of 1515 is silence. There are no temples of Govindaji and Madana-Mohana, no town quarters: they will be
+built by the disciples the Lord will send here later — Rupa, Sanatana and the other Gosvamis. There is forest, the
+Yamuna, cows, cowherds, the tamarind at Imli-tala and a hill one may not step on.
 
 ## Kashi again
 
@@ -114,8 +114,8 @@ and persuaded him to exchange. "This blanket worth three gold coins does not sui
 begging," said the Lord[^24].
 
 For two months the Lord instructed Sanatana in Kashi, and Paramananda Kirtaniya, a friend of Chandrashekhara, sang for
-Him[^25]. Here too He won over the Mayavadi sannyasis headed by Prakashananda Sarasvati[^26]. For the game the Kashi of
-1516 is a city where two worlds meet: solemn learned monks at the ghats and poor Bengali Vaishnavas in small houses.
+Him[^25]. Here too He won over the Mayavadi sannyasis headed by Prakashananda Sarasvati[^26]. The Kashi of 1516 is a
+city where two worlds meet: solemn learned monks at the ghats and poor Bengali Vaishnavas in small houses.
 
 ## Did you know?
 
@@ -130,11 +130,11 @@ Him[^25]. Here too He won over the Mayavadi sannyasis headed by Prakashananda Sa
 Cards for the article: mc-jharikhanda-animals, mc-varanasi, mc-mathura, mc-sanodiya-brahmana, mc-vraja-forests,
 mc-govardhana-gopala, mc-prayaga, mc-peacock, mc-parrots-mynas
 
-[^1]: CC Madhya 16.88; 17.3–6, 17.21–25; years — `material-culture/history/rulers.md` (1515 — Vrindavana, Prayaga, Kashi).
+[^1]: CC Madhya 16.88; 17.3–6, 17.21–25; years — from the table of rulers (1515 — Vrindavana, Prayaga, Kashi).
 [^2]: CC Madhya 17.12–20.
-[^3]: `material-culture/history/rulers.md` (1515: Kashi, Prayaga, Mathura, Vrindavana — Delhi Sultanate, Sikandar Lodi); event "Sikandar Lodi becomes Sultan of Delhi" (Stewart 1813, pp. 113–114).
+[^3]: Table of rulers (1515: Kashi, Prayaga, Mathura, Vrindavana — Delhi Sultanate, Sikandar Lodi); event "Sikandar Lodi becomes Sultan of Delhi" (Stewart 1813, pp. 113–114).
 [^4]: CC Madhya 18.15–54; card `mc-govardhana-gopala`.
-[^5]: `material-culture/history/rulers.md` (Delhi–Agra: Sikandar Lodi until 1517, Ibrahim Lodi, from 1526 Babur).
+[^5]: Table of rulers (Delhi–Agra: Sikandar Lodi until 1517, Ibrahim Lodi, from 1526 Babur).
 [^6]: CC Madhya 17.53–56.
 [^7]: CC Madhya 17.26–46; card `mc-jharikhanda-animals`.
 [^8]: CC Madhya 17.57–62.

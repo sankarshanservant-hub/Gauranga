@@ -35,9 +35,9 @@ Lakshmi." Shachi refused: the boy is growing up without a father, let Him study 
 disappointed — and on the way met Nimai. The Lord heard him out, was silent, smiled, and at home asked His mother: "Why
 did you refuse the brahmana?" Shachi understood, and the next day herself sent for the matchmaker[^6].
 
-Vallabhacharya was overjoyed but confessed: "I am poor. As a dowry I can give only five haritaki fruits"[^7].
-Haritaki is the dried myrobalan, a medicinal fruit worth next to nothing. It was enough. For the game this is a fine
-detail: a household whose wealth is learning and piety, not gold.
+Vallabhacharya was overjoyed but confessed: "I am poor. As a dowry I can give only five haritaki fruits"[^7]. Haritaki
+is the dried myrobalan, a medicinal fruit worth next to nothing. It was enough. Such was this household: its wealth
+was learning and piety, not gold.
 
 The second bride Shachi chose herself. The daughter of Sanatana Mishra, the raja-pandita, went to the Ganga several
 times a day and each time bowed to Shachi, who blessed her: "May Krishna send you a worthy husband," — and thought:
@@ -122,13 +122,13 @@ there the bride was carried round Nimai in people's arms — garlands, first gla
 
 ## The women's half of the wedding
 
-Besides the brahmanical rite, a wedding had its own women's part — *stri-achar*, "the women's customs". Vrindavana dasa
-only mentions that after the gift of the maiden "the pious women performed the family rites"[^22]. Mukundarama spells
-them out: at the gate a mock scuffle breaks out between the two parties; the bride's mother washes the son-in-law's
-feet, measures his lips and arms with a thread and ties that thread to her daughter — "so that the husband may never
-open his mouth to scold"; married women wind an auspicious thread round the groom seven times; and in the morning the
-jokers will not let the couple go until they pay "the fee for getting up"[^23]. This is a poem of the late sixteenth
-century and a merchant's wedding, but it serves as background for the scene.
+Besides the brahmanical rite, a wedding had its own women's part — *stri-achar*, "the women's customs". Vrindavana
+dasa only mentions that after the gift of the maiden "the pious women performed the family rites"[^22]. Mukundarama
+spells them out: at the gate a mock scuffle breaks out between the two parties; the bride's mother washes the
+son-in-law's feet, measures his lips and arms with a thread and ties that thread to her daughter — "so that the
+husband may never open his mouth to scold"; married women wind an auspicious thread round the groom seven times; and
+in the morning the jokers will not let the couple go until they pay "the fee for getting up"[^23]. This is a poem of
+the late sixteenth century and a merchant's wedding, but it too helps us imagine what filled the bride's courtyard.
 
 ## Homecoming
 

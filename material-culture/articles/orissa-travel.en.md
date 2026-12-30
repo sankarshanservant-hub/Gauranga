@@ -69,10 +69,10 @@ beyond[^14]. That this border saw war for years is told in the card on the Gauda
 
 ## By-paths
 
-The Lord left for Vrindavana quite differently. He wanted no large retinue and took only Balabhadra Bhattacharya with a
-servant: "Balabhadra will beg alms and cook, and the servant will carry Your cloth and water pot," Svarupa said. Rising at
-the end of the night, the Lord slipped out of Puri secretly, avoiding the main road, left Cuttack on His right and went
-straight through the jungle[^16]. For the game these are two different ways of travelling in Orissa: along the highway,
+The Lord left for Vrindavana quite differently. He wanted no large retinue and took only Balabhadra Bhattacharya with
+a servant: "Balabhadra will beg alms and cook, and the servant will carry Your cloth and water pot," Svarupa said.
+Rising at the end of the night, the Lord slipped out of Puri secretly, avoiding the main road, left Cuttack on His
+right and went straight through the jungle[^16]. So the biographies show two roads through Orissa: along the highway,
 with royal huts, boats and runners bringing prasada, and by secret paths, with one companion, alms and the forest all
 round.
 
@@ -95,7 +95,7 @@ sannyasi[^18].
 Cards for the article: mc-orissa-towns, mc-length-distance, mc-pilgrim-on-foot, mc-palanquin, mc-lodging-on-road,
 mc-gauda-orissa-war, mc-ferries-tolls, mc-chaturmasya
 
-[^1]: CC Madhya 7, 16, 17; `material-culture/history/rulers.md` (1510 — the South; 1514 — Puri → Gauda (Ramakeli) → Puri).
+[^1]: CC Madhya 7, 16, 17; table of rulers (1510 — the South; 1514 — Puri → Gauda (Ramakeli) → Puri).
 [^2]: CB Antya 2.280–302; CC Madhya 5.3–5, 16.99–100, 16.150–156; card `mc-orissa-towns`.
 [^3]: CC Madhya 7.76, 7.113; 8.2, 8.11–15.
 [^4]: CC Madhya 5.146; card `mc-length-distance`.
