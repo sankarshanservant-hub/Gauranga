@@ -1,117 +1,130 @@
 <!-- GauraLila · article · id: art-neighbours-faiths · language: en · pair: neighbours-faiths.ru.md
      Cards for the article — at the end (ids mc-…). Sources — in the footnotes. -->
 
-# Neighbours in faith: Chandi, Manasa, Dharma, the pirs
+# The Offering for Shashthi
 
-*Night songs to Mangala-Chandi, a pot ringed with snakes for Vishahari, Dharma's gajan, pirs and the kazi. Whom
-Mahaprabhu's neighbours worshipped — and how the biographies look at it.*
+*Whom Mahaprabhu's neighbours in Bengal prayed to: Shashthi, Chandi, the snake goddess Vishahari, the village god
+Dharma, the Muslim pirs. And what the biographies say about it.*
 
-Fifteenth-century Navadvipa is a city of pandits, not a city of devotees. Vrindavana dasa, opening his biography,
-describes it plainly: people lived in plenty, scholars argued over logic, and religion had become gain and profit; at
-night people stayed awake singing the songs of Mangala-Chandi; some proudly worshipped Vishahari, the snake goddess,
-and spent fortunes on lavish rites, while not even an ascetic uttered the name of Hari[^1]. On the streets where young
-Nimai walks one hears not kirtan — there is none yet — but night songs to goddesses, festival drums and the call to
-prayer from the mosque.
+Shachi had prepared an offering for Shashthi, who watches over children, covered it with the end of her sari and set
+off for the banyan where the women were gathering. Nimai was playing on the road. He saw His mother, spread out His
+arms and wouldn't let her by: what have you got there? It is for the goddess, said Shachi, You play now, and on my way
+back I'll bring You the prasada. I'm hungry, He said, and He grabbed the offering and stuffed His mouth full. There
+was ghee in it, and honey, and milk things.
 
-## How to look at it
+His mother nearly wept. A brahmana's son, and He doesn't honour the gods! Nimai grew angry. Whatever there is in the
+world is I alone, He told her. Water the root of a tree and all the branches are fed. And He put His arms round her
+neck. Shachi was astonished, and went on to the banyan all the same. She begged Shashthi not to be offended: you gave
+me this wild boy yourself. Then she bowed to all the older women in turn, asking them to bless her son with a long
+life.
 
-The biographies do not mock the neighbours or wage war on the goddesses. Vrindavana dasa grieves over something else:
-people ask the goddesses for wealth, children and luck, and have forgotten Krishna, the Lord of all the gods[^1]. In
-the Gaudiya Vaishnava understanding Durga is not Krishna's rival but His servant: the *Brahma-samhita*, which
-Mahaprabhu brought back from the South, calls her the shadow of His inner potency, by whose will she creates,
-maintains and dissolves the world[^2]. So a Vaishnava honours the goddess as a devotee of the Lord but asks nothing
-worldly of her. The biographies see the neighbours in the same light: they are not villains but people who have not
-yet heard the holy name.
+That is how Lochana Dasa tells it[^1]. Shachi had been to Shashthi before this, when Nimai was a month old, and she
+went again before His wedding, with musicians[^2]. At home she worshipped Vishnu, and with the women of the town she
+did what everybody did.
 
-## Mangala-Chandi
+## Chandi's nights
 
-Bengal's most beloved goddess was Chandi, the "auspicious" Mangala-Chandi. Long songs were sung to her all night;
-women asked her for their children's health and their husbands' luck and made vows to her[^3]. In a wealthy house a
-*chandi-mandapa* stood in the outer courtyard — an open pavilion on pillars with a raised clay floor: once a year the
-goddess's image was set up there, and the rest of the time guests sat in it and children were taught. It was in the
-chandi-mandapa of Mukunda Sanjaya that young Nimai Pandita kept His school[^4].
+The best loved of all was Mangala-Chandi. Once a year an image of her was set up, women made vows to her for their
+children, and the songs in her honour went on all night long[^3]. Vrindavana Dasa begins his account of Navadvipa with
+this. The town is rich and learned, and all its religion consists in staying awake at night for Mangala-Chandi. One
+man serves Vishahari and is proud of it, another spends a fortune on images and on his children's weddings. The name
+of Hari is not to be heard even from the hermits[^4].
 
-Everyone knew Chandi's songs. The drunken Jagai and Madhai, meeting Nimai, asked Him to "sing the songs of
-Mangala-Chandi"[^5]. And robbers who planned to rob Nityananda simply fell asleep the first night — and decided that
-Chandi had sent the stupor because they had not worshipped her before the job. They worshipped her with wine and
-meat — and on the second night saw tall guards around the house, singing Krishna's names. In the end their leader, a
-brahmana turned robber, took shelter of Nityananda[^6]. Half a century after Mahaprabhu's departure the poet
-Mukundarama composed a great poem in Chandi's honour — and opened it with a bow to Sri Chaitanya[^7].
+In wealthy courtyards they built the goddess a *chandi-mandapa*, a roof on posts with a raised clay floor. The
+festival passed, and for the rest of the year guests sat there and children had their lessons. Nimai Pandita kept His
+school in one of these, at Mukunda Sanjaya's. He would come first and sit down, and the pupils would gather[^5].
 
-## Vishahari, the snake goddess
+When He had come back from Gaya and there was singing at Shrivasa's every night, Jagai and Madhai decided it was for
+Chandi. Who else would it be for? They were drinking close by, danced to the mridangas and were thoroughly pleased.
+When they met the Lord they said to Him:
 
-In a land of rivers and marshes, where cobras crawl into houses, people worshipped Vishahari, "She who takes away
-poison", also called Manasa. Branches of spurge were planted before houses; in the rains a water pot ringed with clay
-snakes was set out, and at night songs were sung of the merchant Chand, who refused to worship her and lost his sons.
-In the very years of Mahaprabhu's birth Bengali poets were composing whole poems on Manasa[^8]. Beside her stood
-Shashthi, the goddess who guards infants[^9].
+> You ought to sing all the songs of Mangalachandi. You have very good singers, and we want to see them.
 
-Nimai once teased poor Shridhara: "Look at those who worship Chandi or Vishahari — their houses lack neither food nor
-clothes!" And Shridhara, the seller of banana leaves in his patched cloth, replied that time passes alike for the king
-and for the bird in the tree[^10].
+And they promised to bring Him whatever He wished[^6].
 
-## The dark side: Bhavani with wine
+Thieves relied on Chandi too. The gang that had come to rob Nityananda slept under a tree until morning, and the chief
+explained that the goddess had clouded their wits because they had not worshipped her. The next day they did, with
+wine and meat. What came of it is told in the article on night and robbers (`night-and-danger`)[^7].
 
-There were tantric rites too — worship of the goddess with wine and meat for wealth and offspring[^9]. Everyone knew
-their signs: a red *oda* flower, turmeric, sindur, red sandalwood and rice on a banana leaf, with a pot of wine beside
-it. The envious brahmana Gopala Chapala laid all this out by night at Srivasa's door to disgrace the Vaishnava who sang
-kirtan at night. In the morning Srivasa, smiling, called the neighbours: "Look, this is how I worship Bhavani!" The
-neighbours were indignant and called a sweeper, and Gopala soon fell ill with leprosy[^11].
+It was not only thieves who offered wine and meat. Vrindavana Dasa mentions people who asked in this way for wealth
+and sons[^8]. Everyone in Navadvipa knew what it looked like: the red *oda* flower, turmeric, vermilion, red sandal
+and rice on a banana leaf, with a jar of wine next to it. One night the brahmana Gopala Chapala laid all this out at
+Shrivasa's door. In the morning Shrivasa called his respected neighbours and said, laughing: you see, every night I
+worship Bhavani[^9].
 
-## The village Dharma
+Some sixty years after Mahaprabhu's departure the poet Mukundarama composed a long poem on Chandi, as she had told him
+to in a dream. In the introduction he bows to Shri Chaitanya: in His descent "Sri Hari Himself was manifest". And when
+his merchant Dhanapati is sailing on the Ganga, he puts in at Navadvipa and bows to His feet[^10].
 
-In the villages of western Bengal, Rarh, people worshipped Dharma — the god "Niranjana", served not by brahmanas but
-by priests of humble castes. His festival, the *gajan*, was noisy: "sannyasis" under a vow went into the forest for
-wood for staves, the resin *dhuna* was burned before the shrine, *dhak* drums thundered, and a fair sprang up
-around[^12]. Women made vows to Dharma: on Friday they ate only plain rice cooked with their own hands, nothing fried
-and no meat[^13]. This information comes from the *Shunya-purana*, a text later than the biographies, so what we have
-here is a reconstruction of village life, not an account of the lilas.
+## A pot with snakes
 
-## Muslim neighbours
+Vishahari means "she who takes poison away"; her other name is Manasa. Cobras got into the houses, and people asked
+her that nobody should be bitten. How they did it is known from a description of the early nineteenth century. A
+branch of spurge was planted in front of the house, and in the rains they set out a pot of water with clay snakes
+wound about it[^11]. At night they sang of the merchant Chand, who refused to bow to her and lost all his sons. Two
+such poems, by Vijaya Gupta and Bipradasa, were composed while Nimai was still a boy[^12].
 
-Bengal was ruled by a sultan, and Muslims — judges, tax collectors, soldiers, weavers, tailors — were part of everyday
-life. The biographies do not know the word "Muslim": they say *yavana*, "foreigner", and to a Bengali of the time this
-was one more caste with its own dress and customs[^14]. Muslims had their own saints: the *pir*, a teacher to whose tomb
-Hindus and Muslims alike came with vows, and the *fakir*, a wandering dervish. Sanatana, persuading his jailer, flatters
-him: "You are a living pir, learned in the Koran"[^15].
+Nimai Himself teased poor Shridhara with this goddess. Look at the people who worship Chandi and Vishahari, they all
+have food and clothes, and your roof has no straw on it. Time passes just the same, answered Shridhara, for the king
+and for a bird in a tree[^13].
 
-The chief Muslim of Navadvipa is Chand Kazi, the sultan's judge. Curiously, it was not only Muslims who complained to
-him about kirtan: "five or seven Hindus" came too and said Nimai had perverted their dharma — singing and dancing are
-proper only at the night vigils of Mangala-Chandi or Vishahari, while He sings Krishna's name with the low-born[^16]. In
-the same conversation the Lord argued with the Kazi about cows, and the Kazi admitted He was right and promised that his
-descendants would never obstruct kirtan[^17]. And on the road from Mathura a band of Pathans met the Lord, and their
-learned man in black, who began to prove from the Koran that God is impersonal, himself admitted that the highest goal
-is service to the Lord; he was named Ramadasa, and the young prince Vijuli Khan became a great devotee[^18].
+## The god Dharma
 
-## Did you know?
+In the villages of Rarh, in western Bengal, they also honoured Dharma, a god without form, *Niranjana*, and his
+priests were not brahmanas. He is not in the biographies. He is described in the *Shunya-purana*, a book of rites that
+is probably later than they are.
 
-- Nimai kept His school in a pavilion built for the festival of the goddess Chandi[^4].
-- Hindus complained to the Kazi about Nimai: singing and dancing, they said, belong only at Chandi's and Vishahari's
-  vigils[^16].
-- Robbers blamed their failure on Chandi: they had not worshipped her before raiding Nityananda's house[^6].
-- Chandi's poet Mukundarama opened his poem with a bow to Sri Chaitanya[^7].
-- The biographies have no word for "Muslim" — only "yavana"[^14].
-- The Pathan scholar who argued with the Lord about the Koran was given the name Ramadasa[^18].
+According to it, at the festival, the *gajan*, people under a vow went into the forest with banners, found a gambhari
+tree, bowed to it, cut it down and carried it to the smith to be made into gear for the rite. In front of the shrine
+they burned *dhuna* resin with ghee, the *dhak* drums thundered, and there was a fair alongside[^14]. A woman who had
+made a vow to Dharma ate nothing on Friday but plain rice that she had cooked herself, and on Saturday she went to the
+temple[^15].
+
+## Yavanas
+
+The biographies call Muslims *yavana*, foreigner. They were written about as one writes of a caste that has its own
+dress and its own customs[^16]. They had holy men, the pirs, and Hindus too went to their tombs with vows. When
+Sanatana was persuading his jailer to let him go, he called him a living pir[^17]. The judge of Navadvipa, the
+sultan's court and Mahaprabhu's talk with a pir about the Koran have an article of their own, `under-the-sultans`.
+
+But the complaint that the Kazi received from Hindus belongs here. There were five or seven of them, and this is what
+they said. There are the night vigils of Mangala-Chandi and Vishahari, and that is the place for dancing, singing and
+playing. But Nimai sings every night, nobody can sleep, the karatalas are deafening. He claps His hands, laughs,
+weeps, rolls on the ground. He sings the name of Krishna with the low-born. And then, the name of God is a mantra, and
+a mantra that everybody hears loses its power. The Kazi repeated all this to Nimai Himself, and as he did so he
+uttered "Hari", "Krishna" and "Narayana". You have been purified, said the Lord, delighted[^18].
+
+## Why not Chandi
+
+Vrindavana Dasa does not laugh at the neighbours. He is sorry that the goddesses are asked for money and children
+while Krishna is not remembered, and he writes that Madhavendra Puri grieved over the same thing: he had nobody to
+talk to[^19]. Vaishnavas do honour the goddess. In the *Brahma-samhita*, which Mahaprabhu found in the south and had
+copied, Durga creates, preserves and destroys the world as the shadow of Govinda's own power, and acts by His
+will[^20]. She is a devotee of the Lord. To the girls who prayed on the bank of the Ganga for husbands Nimai said just
+that: Ganga and Durga are My maidservants. And He ate their bananas[^21].
 
 Cards for the article: mc-chandi-worship, mc-chandi-mandapa, mc-hl-chandi-poet-bows-to-chaitanya, mc-manasa-vishahari,
 mc-bhavani-puja-items, mc-sp-gajan, mc-sp-friday-vow, mc-hl-no-word-muslim, mc-pirs-fakirs, mc-hl-hindus-at-the-kazi,
 mc-kazi, mc-muslims-in-the-lilas
 
-[^1]: CB Adi 2.62–70.
-[^2]: *Brahma-samhita* 5.44 (the finding of the manuscript — CC Madhya 9.237–241).
-[^3]: CB Adi 2.64; Antya 4.413; Ward (1863), p. 87; card `mc-chandi-worship`.
-[^4]: CB Adi 10.40, 12.91, 15.7; Madhya 1.126; card `mc-chandi-mandapa`.
-[^5]: CB Madhya 13.165–171.
-[^6]: CB Antya 5.538–578, 5.618–656.
-[^7]: Mukundarama, *Chandi-mangala* (c. 1590), after Das Gupta, *Bengal in the Sixteenth Century* (1914), pp. 60–64; card `mc-hl-chandi-poet-bows-to-chaitanya`.
-[^8]: CB Adi 2.65; Ward (1863), pp. 108–110; Sen, *History of Bengali Language and Literature* (1911), pp. 252–253, 278; card `mc-manasa-vishahari`.
-[^9]: CB Antya 4.414–415.
-[^10]: CB Adi 12.184–189.
-[^11]: CC Adi 17.37–48; card `mc-bhavani-puja-items`.
-[^12]: *Shunya-purana*, ed. N. Vasu (1907), pp. 37, 62, 67–68, 79–81, 123; card `mc-sp-gajan`.
-[^13]: *Shunya-purana* (1907), pp. 42, 60, 76; card `mc-sp-friday-vow`.
-[^14]: Dimock, "Hinduism and Islam in Medieval Bengal" (1975), pp. 5–6; cards `mc-hl-no-word-muslim`, `mc-muslims-in-the-lilas`.
-[^15]: CC Madhya 20.5; card `mc-pirs-fakirs`.
-[^16]: CC Adi 17.203–213; card `mc-hl-hindus-at-the-kazi`.
-[^17]: CC Adi 17.153–170, 17.221–222; card `mc-kazi`.
-[^18]: CC Madhya 18.185–212.
+[^1]: Lochana Dasa, *Chaitanya-mangala*, Adi-khanda, part 4, vv. 358–379. "I alone", because all that exists is His energy; for the root of the tree the text quotes *Bhagavatam* 4.31.14.
+[^2]: CB Adi 4.18–20, 15.115. Passages from CB are rendered here from our Russian edition.
+[^3]: CB Adi 2.64; CB Antya 4.413; on the vows — Ward (1863), p. 87; card `mc-chandi-worship`.
+[^4]: CB Adi 2.62–70.
+[^5]: CB Adi 10.38–41, 15.6–7; CB Madhya 1.126. The look of the pavilion is reconstructed: card `mc-chandi-mandapa`.
+[^6]: CB Madhya 13.165–171.
+[^7]: CB Antya 5.551–568.
+[^8]: CB Antya 4.415.
+[^9]: CC Adi 17.37–44; card `mc-bhavani-puja-items`. How it ended for Gopala Chapala — CC Adi 17.45–59 and the article `smarta-vaishnava`.
+[^10]: Mukundarama, *Chandi-mangala* (c. 1590), ed. 1868, pp. 2–4, 123; Das Gupta, *Bengal in the Sixteenth Century* (1914), pp. 60–64; card `mc-hl-chandi-poet-bows-to-chaitanya`.
+[^11]: CB Adi 2.65; Ward (1863), pp. 108–110; card `mc-manasa-vishahari`.
+[^12]: Sen, *History of Bengali Language and Literature* (1911), pp. 252–253, 278: Vijaya Gupta's poem is of 1484 or 1494; Bipradasa, 1494–95, after Bhaduri, *Social Formation in Medieval Bengal* (2001), p. 152.
+[^13]: CB Adi 12.183–190. The whole conversation is in the article `crafts-trades`.
+[^14]: *Shunya-purana*, ed. N. Vasu (1907), pp. 37, 62, 67–68, 79–81, 123; card `mc-sp-gajan`.
+[^15]: *Shunya-purana* (1907), pp. 42, 60, 76; card `mc-sp-friday-vow`.
+[^16]: Dimock, "Hinduism and Islam in Medieval Bengal" (1975), pp. 5–6; cards `mc-hl-no-word-muslim`, `mc-muslims-in-the-lilas`.
+[^17]: CC Madhya 20.5; on the tombs of the pirs — card `mc-pirs-fakirs`.
+[^18]: CC Adi 17.203–218; cards `mc-hl-hindus-at-the-kazi`, `mc-kazi`.
+[^19]: CB Adi 2.62–70; CB Antya 4.410–420.
+[^20]: *Brahma-samhita* 5.44; the finding of the manuscript — CC Madhya 9.237–241.
+[^21]: CC Adi 14.48–51.
