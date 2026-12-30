@@ -424,7 +424,7 @@ by birth alone[^65].
 [^65]: Our life of Srila Bhaktisiddhanta Sarasvati, section "Vaishnava and brahmana"; cf. CC Antya 4.66–69.
 [^66]: Raghunandana, *Ekadashi-tattva*, in *Smṛititattva*, ed. Jivananda Vidyasagara, Calcutta, 1895, vol. II, c. p.
     36–42 (page numbers approximate). Cf. *Hari-bhakti-vilasa* 12.31 (both halves of the month, for everyone).
-[^67]: Ibid., vol. II, c. p. 47–55; on the danda see the article "A Day in Navadvipa around 1500" (`day-in-navadvipa`).
+[^67]: Ibid., vol. II, c. p. 47–55; on the danda see the article "Two Praharas" (`day-in-navadvipa`).
 [^68]: Ibid., vol. II, c. p. 73–80 (Bhag. 11.6.46 and others).
 [^69]: Raghunandana, *Shraddha-tattva*, in *Smṛititattva*, ed. Jivananda Vidyasagara, Calcutta, 1895, vol. I, c. pp.
     190–230, 312 (page numbers approximate).

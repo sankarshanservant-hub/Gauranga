@@ -79,8 +79,8 @@ If someone turned up with no tilaka on his forehead, his lesson was over before 
 The rest worked at the *Kalapa* grammar: the sutras, and on top of them *vritti*, *panji* and *tika*, explanations and
 explanations of explanations[^18]. Nimai would prove a thing, raise objections to it Himself, demolish it and
 prove it again. Sometimes a servant rubbed medicinal oil into His head while He went on talking[^19]. In other
-schools about the town they were arguing at the same hour over logic, and over what is pure and what is not. That is
-in the article "Smartas and Vaishnavas in Navadvipa" (`smarta-vaishnava`)[^20].
+schools about the town they were arguing at the same hour over logic, and over what is pure and what is not. There is
+a separate article on that (`smarta-vaishnava`)[^20].
 
 ## Noon
 
