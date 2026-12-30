@@ -98,3 +98,7 @@ cd site && python3 -m http.server 8000   # открыть http://localhost:8000
 Сборщик убирает служебные поля и пути к файлам репозитория; если что-то осталось — печатает `LEAK` и завершается с ошибкой.
 Адреса: `#world/articles/<slug>`, `#world/things/<id>`, `#world/things/in/<rubric>`, `#world/history[/context|/people|/<id>]`,
 `#world/years[/<год>|/rulers]`, `#world/kitchen/<id>`, `#world/texts/<id>`, `#world/measures`, `#world/credits`.
+
+**Портреты** (`#world/portraits/<slug>`): тексты в `material-culture/portraits/`, чьи они и порядок показа — словарь `PORTRAITS` в
+`tools/build_world.py` (новый портрет без строки в нём остановит сборку). Открываются из раздела, из «Что вокруг» («Кто здесь»), из лица истории
+и кнопкой «Портрет» в свитке спутника.

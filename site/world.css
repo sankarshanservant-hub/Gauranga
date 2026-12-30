@@ -26,7 +26,7 @@
 .w-door b { display: block; font: 600 23px/1.15 var(--display); color: #4a250b; }
 .w-door b i { font: 400 15px/1 var(--body); color: var(--sepia); margin-left: 4px; }
 .w-door__b > span { display: block; margin-top: 3px; font-size: 16px; line-height: 1.35; color: var(--ink-soft); }
-.w-page a.w-door:not(.has-img) { grid-column: span 4; }
+.w-page a.w-door:not(.has-img) { grid-column: span 3; }
 .w-did { padding: 16px 20px 6px; border-radius: 6px; background: rgba(122, 61, 14, .1); }
 .w-did h3 { margin: 0 0 4px; font: italic 600 18px/1.2 var(--display); color: var(--sepia); }
 .w-did h4 { margin: 0 0 8px; font: 600 25px/1.15 var(--display); }

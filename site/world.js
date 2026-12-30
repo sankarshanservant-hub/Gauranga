@@ -1,5 +1,5 @@
 /* Раздел «Мир» — эпоха Гауранги: статьи, быт, история, год за годом, кухня (site/README.md, «Мир»).
-   Данные — data/world/*.json, собирает site/tools/build_world.py. Адреса: #world, #world/articles/<slug>, #world/things/<id>,
+   Данные — data/world/*.json, собирает site/tools/build_world.py. Адреса: #world, #world/articles/<slug>, #world/portraits/<slug>, #world/things/<id>,
    #world/history/<id>, #world/years/<год>, #world/kitchen/<id>, #world/texts/<id>.
    Каждая страница — функция путь → {k, t, html}; её показывают и вкладка «Мир», и свиток поверх лилы («Что вокруг»). */
 window.GLWorld = (function () {
@@ -7,7 +7,7 @@ window.GLWorld = (function () {
   const T = {
     ru: {
       title: 'Мир Гауранги', lead: 'Дома и дворы Навадвипы, дорога в Пури, рынок и кухня, цари и праздники — всё, что окружало лилы Господа. По житиям и свидетельствам эпохи.',
-      articles: 'Статьи', articlesP: 'Прогулки по эпохе: дом Мишры, дорога в Пури, южные храмы', things: 'Как это было', thingsP: 'Предметы, обычаи, ремёсла, природа — карточки по темам',
+      articles: 'Статьи', articlesP: 'Прогулки по эпохе: дом Мишры, дорога в Пури, южные храмы', portraits: 'Портреты', portraitsP: 'Люди рядом с Господом: как жили, что говорили, чего мы о них не знаем', portrait: 'Портрет', things: 'Как это было', thingsP: 'Предметы, обычаи, ремёсла, природа — карточки по темам',
       years: 'Год за годом', yearsP: 'Где был Господь, кто правил, когда были праздники и затмения', kitchen: 'Кухня Махапрабху', kitchenP: 'Блюда из житий и как их готовить',
       history: 'Лица и события', historyP: 'История вокруг лил и сам фон эпохи', texts: 'Голоса эпохи', textsP: 'Наши переводы бенгальских поэм о жизни того времени', measures: 'Меры и деньги', measuresP: 'Каури, пана, тола, крош — в привычных величинах',
       did: 'Знаете ли вы?', another: 'Ещё одно', all: 'Все', find: 'Найти: лодка, пан, зонт…', nothing: 'Ничего не нашлось.', found: n => `Найдено: ${n}`,
@@ -21,12 +21,12 @@ window.GLWorld = (function () {
       served: 'Где подают', ing: 'Что нужно', cook: 'Как готовить', offer: 'Предложение Господу', notes: 'Заметки', msrc: 'Откуда способ', ours: 'Способ наш — ещё не проверен', card: 'О самом блюде',
       ourTr: 'Наш перевод', about: 'О поэме', cmA: '«Чанди-мангал» Мукундарама Чакраварти, около 1590 года. Поэт кланяется Шри Чайтанье в начале книги, но сама поэма не вайшнавская: она о богине Чанди, о купцах и охотниках. Мы читаем её не как писание, а как лучшее описание бенгальской жизни того века — вместе с рыбным рынком, свадьбами и плаванием к морю.', spA: '«Шунья-пурана» — старинная книга культа Дхармы, не вайшнавская. Из неё взята только глава о рисе: год земледельца, плуг, жатва и названия сортов.',
       cm: 'Мукундарам, «Чанди-мангал»', sp: '«Шунья-пурана»', mFrom: 'Сколько', mUnit: 'Мера', mEq: 'Это', money: 'Деньги', weight: 'Вес', volume: 'Объём', length: 'Длина', time: 'Время', mNote: 'Меры в разных краях и книгах расходились; мы берём бенгальские и орисские значения. Пересчёт приблизительный.',
-      around: 'Что вокруг', aroundT: 'Что вокруг этой лилы', aThings: 'Быт и обычаи', aHist: 'История рядом', aArts: 'Почитать', aYear: y => `${y} год: кто правил, праздники, небо`, more: n => `Ещё ${n}`, back: '‹ Назад', toWorld: 'Мир', min: n => `${n} мин`, loading: 'Загружаю…', failed: 'Не удалось загрузить. Проверьте интернет и попробуйте ещё раз.', gone: 'Такой страницы нет.',
+      around: 'Что вокруг', aroundT: 'Что вокруг этой лилы', aThings: 'Быт и обычаи', aHist: 'История рядом', aPts: 'Кто здесь', aArts: 'Почитать', aYear: y => `${y} год: кто правил, праздники, небо`, more: n => `Ещё ${n}`, back: '‹ Назад', toWorld: 'Мир', min: n => `${n} мин`, loading: 'Загружаю…', failed: 'Не удалось загрузить. Проверьте интернет и попробуйте ещё раз.', gone: 'Такой страницы нет.',
       credits: 'Чьи это изображения и звуки', creditsP: 'Картины и гравюры — в общественном достоянии или под свободными лицензиями; многие сделаны позже эпохи Господа и даны, чтобы представить облик вещей.', listen: 'Послушать', book: 'Вся книга в PDF ↗', kinds: { political: 'власть', war: 'война', religious: 'вера', building: 'строительство', cultural: 'книги и искусство', foreign: 'чужеземцы', natural: 'природа', economic: 'хозяйство' },
     },
     en: {
       title: 'The World of Gauranga', lead: 'The houses and courtyards of Navadvipa, the road to Puri, market and kitchen, kings and festivals — all that surrounded the Lord’s pastimes. From the biographies and the evidence of the age.',
-      articles: 'Articles', articlesP: 'Walks through the age: the Mishra house, the road to Puri, the southern temples', things: 'How it was', thingsP: 'Objects, customs, crafts, nature — cards by theme',
+      articles: 'Articles', articlesP: 'Walks through the age: the Mishra house, the road to Puri, the southern temples', portraits: 'Portraits', portraitsP: 'The people beside the Lord: how they lived, what they said, what we do not know of them', portrait: 'Portrait', things: 'How it was', thingsP: 'Objects, customs, crafts, nature — cards by theme',
       years: 'Year by year', yearsP: 'Where the Lord was, who ruled, when the festivals and eclipses fell', kitchen: 'Mahaprabhu’s Kitchen', kitchenP: 'Dishes from the biographies and how to cook them',
       history: 'People and events', historyP: 'History around the pastimes, and the backdrop of the age', texts: 'Voices of the age', textsP: 'Our translations of Bengali poems about life in those times', measures: 'Measures and money', measuresP: 'Kauri, pana, tola, krosha — in familiar units',
       did: 'Did you know?', another: 'Another one', all: 'All', find: 'Find: boat, betel, umbrella…', nothing: 'Nothing found.', found: n => `Found: ${n}`,
@@ -40,7 +40,7 @@ window.GLWorld = (function () {
       served: 'Where it is served', ing: 'You need', cook: 'How to cook', offer: 'Offering to the Lord', notes: 'Notes', msrc: 'Source of the method', ours: 'The method is ours — not tested yet', card: 'About the dish itself',
       ourTr: 'Our translation', about: 'About the poem', cmA: 'The Chandi-mangal of Mukundarama Chakravarti, c. 1590. The poet bows to Sri Chaitanya at the opening, but the poem itself is not Vaishnava: it is about the goddess Chandi, merchants and hunters. We read it not as scripture but as the best description of Bengali life in that century — fish market, weddings, the voyage to the sea and all.', spA: 'The Shunya Purana is an old book of the Dharma cult, not a Vaishnava one. Only its chapter on rice is taken here: the farmer’s year, the plough, the harvest and the names of the varieties.',
       cm: 'Mukundarama, Chandi-mangal', sp: 'Shunya Purana', mFrom: 'How many', mUnit: 'Unit', mEq: 'That is', money: 'Money', weight: 'Weight', volume: 'Volume', length: 'Length', time: 'Time', mNote: 'Measures differed from region to region and book to book; we use Bengali and Orissan values. The conversion is approximate.',
-      around: 'Around it', aroundT: 'Around this pastime', aThings: 'Daily life and customs', aHist: 'History nearby', aArts: 'To read', aYear: y => `${y}: who ruled, festivals, the sky`, more: n => `${n} more`, back: '‹ Back', toWorld: 'World', min: n => `${n} min`, loading: 'Loading…', failed: 'Could not load. Check the connection and try again.', gone: 'There is no such page.',
+      around: 'Around it', aroundT: 'Around this pastime', aThings: 'Daily life and customs', aHist: 'History nearby', aPts: 'Who is here', aArts: 'To read', aYear: y => `${y}: who ruled, festivals, the sky`, more: n => `${n} more`, back: '‹ Back', toWorld: 'World', min: n => `${n} min`, loading: 'Loading…', failed: 'Could not load. Check the connection and try again.', gone: 'There is no such page.',
       credits: 'Whose images and sounds these are', creditsP: 'The paintings and prints are in the public domain or freely licensed; many were made after the Lord’s time and are shown to give an idea of how things looked.', listen: 'Listen', book: 'The whole book as a PDF ↗', kinds: { political: 'power', war: 'war', religious: 'faith', building: 'building', cultural: 'books and arts', foreign: 'foreigners', natural: 'nature', economic: 'economy' },
     },
   };
@@ -81,9 +81,10 @@ window.GLWorld = (function () {
     return { k: '', t: tt.title, home: 1, html: `<p class="w-lead">${tt.lead}</p>
       <div class="w-doors">
         ${door('articles', tt.articles, tt.articlesP, n.articles, pic('day-in-navadvipa') || pic('mishra-house'))}
-        ${door('history', tt.history, tt.historyP, n.lila + n.context, pic('hussain-shah-bengal') || pic('gauda-capital'))}
+        ${door('history', tt.history, tt.historyP, n.lila + n.context, thing('mc-sultan-gauda'))}
         ${door('years', tt.years, tt.yearsP, '1486–1534', pic('puri-prataparudra'))}
         ${door('things', tt.things, tt.thingsP, n.things, pic('crafts-trades') || thing('mc-monsoon'))}
+        ${door('portraits', tt.portraits, tt.portraitsP, n.portraits)}
         ${door('kitchen', tt.kitchen, tt.kitchenP, n.kitchen)}
         ${door('texts', tt.texts, tt.textsP)}
         ${door('measures', tt.measures, tt.measuresP)}
@@ -103,6 +104,18 @@ window.GLWorld = (function () {
     figs.slice(1).forEach((m, k) => { let c = 0; h = h.replace(/<h3>/g, s => (++c === 2 + k * 2 ? figure(m) + s : s)); });
     return { k: a('articles', tt.articles), t: d.t, html: `<div class="w-text article">${figs[0] ? figure(figs[0], 1) : ''}${h}</div>` +
       sec(tt.see, inlineThings(await thingRows(d.things))) + `<p class="w-next">${a('articles/' + nx.s, esc(nx.t) + ' →')}</p>` };
+  }
+  const ptRow = x => ['portraits/' + x.s, esc(x.t), esc(x.p)];
+  async function portraits(slug) {
+    const I = await L('index'), tt = t();
+    if (!slug) return { k: tt.title, t: tt.portraits, html: `<p class="w-lead">${tt.portraitsP}.</p>` + linkRows(I.portraits.map(ptRow)) };
+    const i = I.portraits.findIndex(x => x.s === slug);
+    if (i < 0) return null;
+    const d = await L('portrait-' + slug), H = await L('history'), nx = I.portraits[(i + 1) % I.portraits.length];
+    return { k: a('portraits', tt.portraits), t: d.t, html: `<div class="w-text article">${d.html}</div>` +
+      (d.tags.length ? sec(tt.who, `<p class="w-chips">${d.tags.map(([n, tag]) => `<button type="button" data-w-person="${tag}">${esc(n)}</button>`).join('')}</p>`) : '') +
+      (d.hist.length ? sec(tt.aHist, linkRows(d.hist.map(k => H.events[k] ? evRow([k, H.events[k]]) : ['history/' + k, esc(H.persons[k].t), esc(H.persons[k].role)]))) : '') +
+      sec(tt.see, inlineThings(await thingRows(d.things))) + `<p class="w-next">${a('portraits/' + nx.s, esc(nx.t) + ' →')}</p>` };
   }
   const norm = s => s.toLowerCase().replace(/ё/g, 'е');
   function thingGrid(I) {
@@ -149,7 +162,7 @@ window.GLWorld = (function () {
         (e.lilas.length ? sec(tt.inLilas, A.lilaList(e.lilas)) : '') + sec(tt.see, inlineThings(await thingRows(e.see))) +
         more(tt.how, (e.disp ? `<h4>${tt.disp}</h4><p>${e.disp}</p>` : '') + (e.refs.length ? `<h4>${tt.refs}</h4>${list(e.refs)}` : '') + `<h4>${tt.src}</h4>${list(e.src)}`) };
     }
-    if (p) return { k: a('history/people', tt.faces), t: p.t, sub: [p.role, p.life].filter(Boolean).join(' · '), html: `<div class="w-text">${p.html}</div>` + (p.tag ? `<p><button type="button" class="w-btn" data-w-person="${p.tag}">${tt.inLilas} →</button></p>` : '') +
+    if (p) return { k: a('history/people', tt.faces), t: p.t, sub: [p.role, p.life].filter(Boolean).join(' · '), html: `<div class="w-text">${p.html}</div>` + (p.pt ? `<p>${a('portraits/' + p.pt, tt.portrait + ' →', 'w-btn')}</p>` : '') + (p.tag ? `<p><button type="button" class="w-btn" data-w-person="${p.tag}">${tt.inLilas} →</button></p>` : '') +
       sec(tt.events, linkRows(p.ev.map(i => evRow([i, H.events[i]])))) + more(tt.src, list(p.src)) };
     return null;
   }
@@ -213,7 +226,7 @@ window.GLWorld = (function () {
     for (const [r] of I.rubrics) for (const x of Object.values(await L('things-' + r))) for (const m of x.img.concat(x.aud)) if (!seen.has(m.src)) { seen.add(m.src); rows.push(`<li>${m.s ? `<img src="${m.s}" alt="" loading="lazy">` : ''}<span>${esc(x.t)}<br>${credit(m)}</span></li>`); }
     return { k: tt.title, t: tt.credits, html: `<p class="w-lead">${tt.creditsP}</p><ul class="w-credits">${rows.join('')}</ul>` };
   }
-  const PAGES = { articles, things, history, years, kitchen, texts, measures, credits };
+  const PAGES = { articles, portraits, things, history, years, kitchen, texts, measures, credits };
   function page(path) {
     const [s, x, y] = path.split('/');
     return !s ? home() : Object.prototype.hasOwnProperty.call(PAGES, s) ? PAGES[s](x, y) : Promise.resolve(null);
@@ -272,12 +285,13 @@ window.GLWorld = (function () {
 
   /* ——— «Что вокруг» — в свитке поверх лилы ——— */
   const links = () => get('links');
-  function count(K, ev) { return K ? (K.things[ev] || []).length + (K.history[ev] || []).length : 0; }
+  function count(K, ev) { return K ? (K.things[ev] || []).length + (K.history[ev] || []).length + (K.portraits[ev] || []).length : 0; }
   async function around(ev) {
     const K = await links(), I = await L('index'), H = await L('history'), tt = t();
     const xs = await thingRows(K.things[ev.id] || []), y = ev.years && ev.years[0] >= 1486 && ev.years[1] <= 1534 && ev.years[1] - ev.years[0] <= 2 ? ev.years[0] : 0;
     const arts = (K.articles[ev.id] || []).map(s => I.articles.find(x => x.s === s)).filter(Boolean), first = xs.slice(0, 8), rest = xs.slice(8);
-    return (first.length ? sec(tt.aThings, `<div class="w-tiles">${first.map(thingTile).join('')}</div>` + (rest.length ? more(tt.more(rest.length), `<div class="w-tiles">${rest.map(thingTile).join('')}</div>`) : '')) : '') +
+    return ((K.portraits[ev.id] || []).length ? sec(tt.aPts, linkRows(K.portraits[ev.id].map(s => I.portraits.find(x => x.s === s)).filter(Boolean).map(ptRow))) : '') +
+      (first.length ? sec(tt.aThings, `<div class="w-tiles">${first.map(thingTile).join('')}</div>` + (rest.length ? more(tt.more(rest.length), `<div class="w-tiles">${rest.map(thingTile).join('')}</div>`) : '')) : '') +
       ((K.history[ev.id] || []).length ? sec(tt.aHist, linkRows(K.history[ev.id].map(i => evRow([i, H.events[i]])))) : '') +
       (y ? `<p>${a('years/' + y, tt.aYear(y) + ' →', 'w-btn')}</p>` : '') +
       (arts.length ? sec(tt.aArts, linkRows(arts.map(x => ['articles/' + x.s, esc(x.t)]))) : '');

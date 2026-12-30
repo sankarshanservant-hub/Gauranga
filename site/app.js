@@ -33,7 +33,7 @@
       hintGame: 'Реплики — щелчком, дальше — золотой круг или «Дальше ▸». На весь экран — «В отдельной вкладке».',
       libToc: 'Оглавление', libAll: '← Все писания', libTitle: 'Писания', libIntro: 'Все наши переводы — целиком, по главам. Выберите писание слева.',
       libChapters: n => `${n} ${plural(n, 'глава', 'главы', 'глав')}`, libEn: '', libNoEn: '', libStart: 'Читать с начала',
-      libRuOnly: '', libAbout: 'О писании', libFacts: 'Кратко', toBio: 'Жизнеописание', toLilas: n => `Лилы · ${n}`, readChapter: 'Читать главу целиком →', hintLib: 'Выберите писание и главу. Кнопки над текстом включают оригинал, транслитерацию, пословный перевод и примечания.',
+      libRuOnly: '', libAbout: 'О писании', libFacts: 'Кратко', toBio: 'Жизнеописание', portrait: 'Портрет', toLilas: n => `Лилы · ${n}`, readChapter: 'Читать главу целиком →', hintLib: 'Выберите писание и главу. Кнопки над текстом включают оригинал, транслитерацию, пословный перевод и примечания.',
       article: 'Жизнеописание', loadingArticle: 'Загружаю жизнеописание…', withArticle: 'Только с жизнеописанием',
       appearance: 'Явление', disappearance: 'Уход', hasArticle: 'жизнеописание',
       mapNote: 'Святыни — по таблице раздела «Путешествие» (Holy Spots и исследование миссии); пунктир — точка ещё не сверена.',
@@ -76,7 +76,7 @@
       hintGame: 'Click to turn the lines; to go on — the golden circle or “Continue ▸”. Full screen — “Open in a new tab”.',
       libToc: 'Contents', libAll: '← All scriptures', libTitle: 'Scriptures', libIntro: 'All our translations, complete, chapter by chapter. Choose a scripture on the left.',
       libChapters: n => `${n} chapter${n === 1 ? '' : 's'}`, libEn: 'EN', libNoEn: 'Russian only so far', libStart: 'Start reading',
-      libRuOnly: 'No English translation yet — shown in Russian.', libAbout: 'About the scripture', libFacts: 'In brief', toBio: 'Life', toLilas: n => `Pastimes · ${n}`, readChapter: 'Read the whole chapter →', hintLib: 'Choose a scripture and a chapter. The buttons above the text turn on the original, transliteration, word-for-word and notes.',
+      libRuOnly: 'No English translation yet — shown in Russian.', libAbout: 'About the scripture', libFacts: 'In brief', toBio: 'Life', portrait: 'Portrait', toLilas: n => `Pastimes · ${n}`, readChapter: 'Read the whole chapter →', hintLib: 'Choose a scripture and a chapter. The buttons above the text turn on the original, transliteration, word-for-word and notes.',
       article: 'Life', loadingArticle: 'Loading the life…', withArticle: 'Only with a full life',
       appearance: 'Appearance', disappearance: 'Departure', hasArticle: 'life',
       mapNote: 'Holy places — from the table of the “Travel” section (Holy Spots and the mission’s research); dashed — not yet checked.',
@@ -573,7 +573,8 @@
     $('r-author').textContent = '';
     $('layers').innerHTML = (p.article ? `<button type="button" data-act="goto-bio">${tt.toBio}</button>` : '') +
       (evs.length ? `<button type="button" data-act="goto-lilas">${tt.toLilas(evs.length)}</button>` : '') +
-      (places.length ? `<button type="button" data-act="person-map">${tt.onMap} · ${places.length}</button>` : '');
+      (places.length ? `<button type="button" data-act="person-map">${tt.onMap} · ${places.length}</button>` : '') +
+      (S.wlinks && S.wlinks.people[tag] ? `<button type="button" data-act="goto-portrait">${tt.portrait}</button>` : '');
     $('r-body').innerHTML = `<section class="person"><div id="p-bio">${personBody(tag)}</div>${ORN}<h3 class="person__name" id="p-lilas">${tt.allLilas(evs.length)}</h3>${lilaList(evs.map(e => e.id))}</section>`;
     $('r-ref').textContent = ''; $('r-prev').disabled = $('r-next').disabled = true;
     $('r-prev').dataset.person = $('r-next').dataset.person = '';
@@ -1007,6 +1008,7 @@
     }
     const pf = e.target.closest('[data-act="place-fly"]');
     if (pf) { if (S.tab !== 'map') { showTab('map'); const go = () => MAPC.ready ? flyToPlace(S.reader.tag) : setTimeout(go, 120); go(); } else flyToPlace(S.reader.tag); return; }
+    if (e.target.closest('[data-act="goto-portrait"]')) { const s = S.wlinks.people[S.reader.tag]; closeReader(); showTab('world', false); GLWorld.go('portraits/' + s, true); return; }
     const b = e.target.closest('[data-act="person-map"]');
     if (!b) return;
     const tag = S.reader.tag;

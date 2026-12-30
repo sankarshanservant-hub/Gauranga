@@ -52,6 +52,7 @@ def dump(name, obj):
 leaks = []
 items = load('items.json')
 articles = load('articles.json')
+portraits = load('portraits.json')
 events = load('history_events.json')
 persons = load('history_persons.json')
 recipes = load('recipes.json')
@@ -77,6 +78,14 @@ for x in persons:
 for x in recipes:
     LINK[x['id']] = ('kitchen/' + x['id'], x['title'])
 SLUGS = {a['slug']: ('articles/' + a['slug'], a['title']) for a in articles}
+# портреты: чей портрет (теги лиц базы лил) — для ссылок из лил, свитка спутника и раздела «Лица»; порядок — порядок показа
+PORTRAITS = {'shachi': ['@shachi'], 'vishnupriya': ['@vishnupriya'], 'advaita-acharya': ['@advaita'], 'haridasa-thakura': ['@haridasa-thakura'], 'shrivasa': ['@srivasa'],
+             'jagai-madhai': ['@jagai-madhai'], 'chand-kazi': ['@chand-kazi'], 'husain-shah': ['@gauda-sultan'], 'rupa-sanatana': ['@rupa-gosvami', '@sanatana-gosvami'],
+             'sarvabhauma': ['@sarvabhauma'], 'ramananda-raya': ['@ramananda-raya'], 'prataparudra': ['@prataparudra'], 'shivananda-sena': ['@shivananda-sena'],
+             'jagadananda': ['@jagadananda-pandita'], 'raghunatha-dasa': ['@raghunatha-dasa']}
+portraits = sorted((x for x in portraits if len(x['markdown']) == 2), key=lambda x: list(PORTRAITS).index(x['slug']))
+SLUGS.update({x['slug']: ('portraits/' + x['slug'], x['title']) for x in portraits})
+PT_HP = {i: x['slug'] for x in portraits for i in x['ids'] if i.startswith('hp-') for p in persons if p['id'] == i and p.get('same_as') in PORTRAITS[x['slug']]}
 
 
 def a_html(path, text):
@@ -273,7 +282,14 @@ for e, ids in ev_items.items():
     top = [s for s, n in c.most_common(3) if n > 0]
     if top:
         ev_arts[e] = top
-dump('links', {'things': ev_items, 'history': ev_hist, 'articles': ev_arts})
+pt_of = {t: x['slug'] for x in portraits for t in PORTRAITS[x['slug']]}
+ev_pts = {}
+for ep in timeline['episodes']:
+    for e in ep['events']:
+        l = list(dict.fromkeys(pt_of[t] for t in e.get('persons') or [] if t in pt_of))
+        if l:
+            ev_pts[e['id']] = l
+dump('links', {'things': ev_items, 'history': ev_hist, 'articles': ev_arts, 'portraits': ev_pts, 'people': pt_of})
 
 RUBRICS = ['home', 'kitchen', 'dress', 'town', 'rites', 'nature', 'travel', 'puri', 'music']
 KITCHEN_LEVEL = {'hagiography', 'epoch', 'later-reconstruction'}
@@ -434,6 +450,15 @@ for lang in LANGS:
                 if len(figs) < 3 and m['src'] not in [f['src'] for f in figs]:
                     figs.append({**m, 'card': c})
         dump(f'article-{a["slug"]}.{lang}', {'t': title or a['title'][lang], 'html': linkify(h, lang), 'things': cards, 'img': figs})
+    # портреты
+    idx_pts = []
+    for x in portraits:
+        md = '\n'.join(clean(l, lang) for l in x['markdown'][lang].split('\n'))
+        title, h = mdhtml.render(md, lang=lang)
+        lead = re.sub(r'\s+', ' ', re.search(r'(?sm)^\*([^*].*?)\*\s*$', x['markdown'][lang]).group(1))
+        idx_pts.append({'s': x['slug'], 't': x['title'][lang], 'p': plain(lead, 260), 'n': round(len(re.sub('<[^>]+>', '', h)) / (1100 if ru else 1200))})
+        dump(f'portrait-{x["slug"]}.{lang}', {'t': title or x['title'][lang], 'html': linkify(h, lang), 'tags': [[tag_name(i, lang), i] for i in x['ids'] if i[0] == '@' and tag_name(i, lang)],
+                                              'things': [LINK[i][0].split('/')[1] for i in x['ids'] if i.startswith('mc-') and i in LINK], 'hist': [i for i in x['ids'] if i[:3] in ('hv-', 'hp-') and i in LINK]})
     # история
     hv, hp = {}, {}
     for e in events:
@@ -461,7 +486,7 @@ for lang in LANGS:
                 life = re.sub(rf'(?<![А-Яа-яё]){a}(?![А-Яа-яё])', b, life)
             if CYR.search(life): print('годы без перевода:', life); life = ''
         hp[p['id']] = {'t': p[lang], 'l': p['layer'], 'life': life, 'role': g(p['role']), 'html': f'<p>{inl(g(p["summary"]), lang)}</p>', 'src': refs(p['sources'], lang) or refs(p['sources'], 'ru'), 'ev': [x for x in p['events'] if x in hv],
-                       **({'tag': p['same_as']} if p.get('same_as') in site_persons else {})}
+                       **({'tag': p['same_as']} if p.get('same_as') in site_persons else {}), **({'pt': PT_HP[p['id']]} if p['id'] in PT_HP else {})}
     dump(f'history.{lang}', {'events': hv, 'persons': hp})
     # годы: где Господь, кто правил, праздники, затмения
     years = {}
@@ -500,8 +525,8 @@ for lang in LANGS:
         slug = f'{book}-{re.sub(r"^[0-9]+-|[.]md$", "", f)}'
         idx_txt.append({'s': slug, 'b': book, 't': T_TITLE[f][0 if ru else 1]})
         dump(f'text-{slug}.{lang}', {'t': T_TITLE[f][0 if ru else 1], 'b': book, 'html': linkify(h, lang)})
-    dump(f'index.{lang}', {'things': idx_items, 'rubrics': [[r, next(g(x['rubric_title']) for x in items if x['rubric'] == r)] for r in RUBRICS], 'articles': idx_art, 'texts': idx_txt,
-                           'n': {'things': len(items), 'articles': len(articles), 'lila': sum(e['layer'] == 'lila' for e in events), 'context': sum(e['layer'] == 'context' for e in events), 'persons': len(persons), 'kitchen': len(recipes)}})
+    dump(f'index.{lang}', {'things': idx_items, 'rubrics': [[r, next(g(x['rubric_title']) for x in items if x['rubric'] == r)] for r in RUBRICS], 'articles': idx_art, 'portraits': idx_pts, 'texts': idx_txt,
+                           'n': {'things': len(items), 'articles': len(articles), 'portraits': len(portraits), 'lila': sum(e['layer'] == 'lila' for e in events), 'context': sum(e['layer'] == 'context' for e in events), 'persons': len(persons), 'kitchen': len(recipes)}})
 assert set(x['rubric'] for x in items) == set(RUBRICS)
 dump('units', units)
 if qty_left:
