@@ -10,28 +10,32 @@
   era_evidence: later-reconstruction
   evidence_note:
     ru: >-
-      Поэма ок. 1590-х: Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 98–99 (перевод — primary/chandimangal/02-market.md).
-      Служанка Дурбала берёт 50 кахан на пир по случаю возвращения хозяина и отчитывается по статьям. Цены поэтичны и
-      местами завышены ради сатиры (служанка обсчитывает хозяйку), но соотношения правдоподобны. Чхана в списке — ⚠
-      вероятная поздняя вставка или иной смысл слова.
+      Поэма ок. 1590-х: Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 98–99 (перевод —
+      primary/chandimangal/02-market.md). Купец Дханапати, вернувшись домой, даёт служанке Дурбале 50 кахан на пир
+      (98.1); она отчитывается ему по статьям (99.4–99.11). Поэт зовёт её хитрой и показывает, что она робеет за свой
+      счёт, так что цены — не прейскурант, но соотношения правдоподобны. Чхана в списке — ⚠ вероятная поздняя вставка
+      или иной смысл слова.
     en: >-
       Poem of c. 1590s: Mukundaram, Kavikankan Chandi, ed. 1868, pp. 98–99 (translation in
-      primary/chandimangal/02-market.md). The maid Durbala takes 50 kahans for a homecoming feast and accounts item by
-      item. The prices are poetic and partly inflated for satire (the maid cheats her mistress), but the proportions are
-      plausible. Chhana in the list is ⚠ a probable later insertion or a different sense of the word.
+      primary/chandimangal/02-market.md). The merchant Dhanapati, home again, gives the maid Durbala 50 kahans for a
+      feast (98.1); she accounts to him item by item (99.4–99.11). The poet calls her shrewd and shows her nervous about
+      her reckoning, so the prices are no price-list, but the proportions are plausible. Chhana in the list is ⚠ a
+      probable later insertion or a different sense of the word.
   text:
     ru: >-
-      Для большого пира служанка взяла у хозяйки пятьдесят каханов каури и наняла десять носильщиков. Холощёный козёл
-      обошёлся в восемь каханов (10 240 раковин), масло — по десять буди за сер, живых зайца и черепаху взяли за десять
-      пана; камфары на все деньги вышло лишь четыре толы. Звездочёту заплатили кахан, знахарю-оджхе — десять пана,
-      носильщикам — десять пана, себе служанка взяла четыре пана, а семь пана, по её словам, ушло на «плохие» раковины,
-      которые не взял торговец. Хозяйка, проверив счёт, грозит ей: «отрежу нос!».
+      Купец, вернувшись домой, дал служанке Дурбале пятьдесят каханов каури и десять носильщиков и послал на рынок за
+      припасами для пира. Холощёный козёл обошёлся в восемь каханов (10 240 раковин), растительное масло — по десять
+      буди за сер, живой заяц, черепаха и рыба кои — в десять пана; камфоры на всём рынке нашлось лишь четыре толы.
+      Звездочёту Дурбала дала кахан, городскому оджхе, который читал Веду и благословлял, — десять пана, царскому
+      сказителю и носильщикам — по десять пана, сама проела четыре пана, а порченых раковин набралось на семь пана.
+      Считала она в уме, читать и писать не умела, и отчитывалась со страхом: «Если слова мои ложны — отрежь мне нос!»
     en: >-
-      For a great feast the maid took fifty kahans of cowries from her mistress and hired ten porters. A gelded goat cost
-      eight kahans (10,240 shells), oil ten budis a ser, a live hare and turtle ten panas together; for all that money
-      only four tolas of camphor were had. The astrologer was paid a kahan, the ojha ten panas, the porters ten panas;
-      the maid kept four panas for herself, and seven panas, she says, went on 'bad' cowries the trader refused. Checking
-      the account, the mistress threatens her: 'I'll cut off your nose!'
+      The merchant, home again, gave the maid Durbala fifty kahans of cowries and ten porters and sent her to market for
+      a feast. A gelded goat cost eight kahans (10,240 shells), oil ten budis a ser, a live hare, a turtle and koi fish
+      ten panas; in the whole market only four tolas of camphor were to be had. Durbala gave the astrologer a kahan, the
+      town ojha, who was reading the Veda and giving blessings, ten panas, the royal bard and the porters ten panas
+      each; she herself ate four panas’ worth, and the bad cowries came to seven panas. She kept the reckoning in her
+      head, for she could not read or write, and gave it in fear: "If my words are false, cut off my nose!"
   hagiography: []
   sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868 (archive.org dli.bengal.10689.5823), с. 98–99; перевод — primary/chandimangal/02-market.md",
             "Пересчёт денег — material-culture/units.yaml (кахан = 1280 каури, пана = 80, буди = 20)"]
@@ -186,17 +190,17 @@
   era_evidence: later-reconstruction
   evidence_note:
     ru: >-
-      Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 123–124 (перевод — 05-voyage.md). Купец Дханапати плывёт из Уджани
-      (р. Аджай) вниз по Ганге; в Навадвипе он кланяется стопам Шри Чайтаньи (с. 123.5) — анахронизм поэта: по сюжету купец
-      — современник Махапрабху. Список селений: Шантипур, Гуптипара, Пхулия, Халишахар, Тривени (купцы Саптаграма уже не
-      плавают), Ичхапур, Махеш, Кхардаха, Читпур, Калката, Бетор, Калигхат, Чхатрабхог. Одно из ранних упоминаний
-      Калькутты. Многие названия по OCR искажены.
+      Поэма ок. 1590-х: Мукундарам, изд. 1868, с. 123–124 (перевод — 05-voyage.md). Купец Дханапати плывёт из Уджани (р.
+      Аджай) вниз по Ганге; в Навадвипе он кланяется стопам Шри Чайтаньи (с. 123.5) — хотя сам он шиваит; когда
+      происходит действие, поэма не говорит. Список селений: Шантипур, Гуптипара, Пхулия, Халишахар, Тривени (купцы
+      Саптаграма уже не плавают), Ичхапур, Махеш, Кхардаха, Читпур, Калката, Бетор, Калигхат, Чхатрабхог. Одно из ранних
+      упоминаний Калькутты. Многие названия по OCR искажены.
     en: >-
       Poem of c. 1590s: Mukundaram, ed. 1868, pp. 123–124 (translation in 05-voyage.md). The merchant Dhanapati sails
-      from Ujani (on the Ajay) down the Ganga; at Navadvipa he bows to Sri Chaitanya's feet (p. 123.5) — the poet's
-      anachronism: in the story the merchant is Mahaprabhu's contemporary. Places: Shantipur, Guptipara, Phuliya,
-      Halisahar, Triveni (the Saptagram merchants no longer sail), Ichhapur, Mahesh, Khardaha, Chitpur, Kalikata, Betor,
-      Kalighat, Chhatrabhog. One of the early mentions of Calcutta. Many names are garbled in the OCR.
+      from Ujani (on the Ajay) down the Ganga; at Navadvipa he bows to Sri Chaitanya's feet (p. 123.5) — though he is
+      himself a worshipper of Shiva; the poem does not say when the story takes place. Places: Shantipur, Guptipara,
+      Phuliya, Halisahar, Triveni (the Saptagram merchants no longer sail), Ichhapur, Mahesh, Khardaha, Chitpur,
+      Kalikata, Betor, Kalighat, Chhatrabhog. One of the early mentions of Calcutta. Many names are garbled in the OCR.
   text:
     ru: >-
       Из глубины Бенгалии купеческие корабли спускались к морю по Ганге, останавливаясь у святых мест. У Навадвипы купец
@@ -348,14 +352,15 @@
       Сборщики податей мерили поле укороченной верёвкой, и крестьянин платил за землю, которой у него не было; пустоши
       записывали как пашню. Меняла при размене серебряной танки удерживал часть и каждый день брал проценты, а зерно и
       коров, которые все бросились продавать, никто не покупал. Чтобы крестьяне не разбежались, у дверей ставили стражу.
-      Семья поэта всё же ушла ночью, по рекам, без масла для омовения, с плачущим от голода ребёнком; у пруда поэт
-      поднёс богине стебли кувшинки — и во сне получил повеление слагать песнь.
+      Поэт с братом всё же ушли из Дамуньи с помощью Шриманта-хана и плыли по рекам, без масла для омовения, с плачущим
+      от голода ребёнком; у пруда поэт поднёс богине стебли кувшинки — и во сне получил повеление слагать песнь.
     en: >-
       Tax-gatherers measured fields with a shortened rope, so the peasant paid for land he did not have; waste land was
-      recorded as tilled. The money-changer kept back part of every silver tanka he changed and took interest daily, and the
-      grain and cattle everyone rushed to sell found no buyers. To stop the peasants running away, guards were posted at
-      their doors. The poet's family fled all the same, by the rivers, without oil to bathe with, the child crying with
-      hunger; by a pond the poet offered water-lily stalks to the goddess — and in a dream was bidden to compose a song.
+      recorded as tilled. The money-changer kept back part of every silver tanka he changed and took interest daily, and
+      the grain and cattle everyone rushed to sell found no buyers. To stop the peasants running away, guards were
+      posted at their doors. The poet and his brother left Damunya all the same, with the help of Shrimanta Khan, and
+      went by the rivers, without oil to bathe with, the child crying with hunger; by a pond the poet offered water-lily
+      stalks to the goddess — and in a dream was bidden to compose a song.
   hagiography: []
   sources: ["Мукундарам, «Кавиканкан Чанди», изд. 1868, с. 3–4; перевод — primary/chandimangal/07-intro.md"]
   images: []

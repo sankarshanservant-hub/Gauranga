@@ -416,25 +416,27 @@
       18.128–151. Animals — fauna.yaml.
   text:
     ru: >-
-      Вриндаван начала XVI века — не город, а край пастбищ и лесов вдоль Ямуны, с редкими деревнями пастухов. Ещё нет
-      больших храмов: их построят ученики Махапрабху. Господь шёл из леса в лес — Мадхуван, Талаван, Кумудаван,
-      Бахулаван, — и стада коров с мычанием окружали Его, олени шли рядом без страха, павлины танцевали, а пара
-      попугаев слетела Ему на руку и затеяла спор о Кришне и Радхе. Ночами на озере Калия люди видели «Кришну, пляшущего
-      на змее, в сиянии драгоценных камней», — а это рыбак в лодке приманивал рыбу светом лампы. «Кришна действительно
-      вернулся во Вриндаван», — говорили жители, глядя на Самого Махапрабху.
+      Вриндаван начала XVI века — не город, а край пастбищ и лесов вдоль Ямуны, с редкими деревнями пастухов. Храмы есть
+      у Матхуры и Говардхана: Кешавы, Харидэвы, Гопала в Аннакуте. В самом Вриндаване больших храмов ещё нет, их
+      построят ученики Махапрабху. Господь шёл из леса в лес — Мадхуван, Талаван, Кумудаван, Бахулаван, — и стада коров
+      с мычанием окружали Его, олени шли рядом без страха, павлины танцевали, а пара попугаев слетела Ему на руку и
+      затеяла спор о Кришне и Радхе. Ночами на озере Калия люди видели «Кришну, пляшущего на змее, в сиянии драгоценных
+      камней», — а это рыбак в лодке приманивал рыбу светом лампы. «Кришна действительно вернулся во Вриндаван», —
+      говорили жители, глядя на Самого Махапрабху.
     en: >-
       The Vrindavana of the early sixteenth century is not a town but a country of pastures and forests along the Yamuna
-      with scattered cowherd villages. There are no great temples yet: Mahaprabhu's disciples will build them. The Lord
-      walked from forest to forest — Madhuvana, Talavana, Kumudavana, Bahulavana — and herds of cows surrounded Him
+      with scattered cowherd villages. There are temples at Mathura and Govardhana, of Keshava, Harideva and, at
+      Annakuta, Gopala. In Vrindavana itself there are no great temples yet; Mahaprabhu's disciples will build them. The
+      Lord walked from forest to forest — Madhuvana, Talavana, Kumudavana, Bahulavana — and herds of cows surrounded Him
       lowing, deer walked beside Him without fear, peacocks danced, and a pair of parrots flew down onto His hand and
-      began a debate about Krishna and Radha. At night on Kaliya lake people saw 'Krishna dancing on the serpent amid the
-      glitter of jewels' — but it was a fisherman in a boat luring fish with the light of a lamp. 'Krishna really has
-      returned to Vrindavana,' said the inhabitants, looking at Mahaprabhu Himself.
-  hagiography: ["ЧЧ Мадхья 17.192–219", "ЧЧ Мадхья 18.67", "ЧЧ Мадхья 18.91–108", "ЧЧ Мадхья 18.128–151"]
+      began a debate about Krishna and Radha. At night on Kaliya lake people saw 'Krishna dancing on the serpent amid
+      the glitter of jewels' — but it was a fisherman in a boat luring fish with the light of a lamp. 'Krishna really
+      has returned to Vrindavana,' said the inhabitants, looking at Mahaprabhu Himself.
+  hagiography: ["ЧЧ Мадхья 17.192–219", "ЧЧ Мадхья 17.156", "ЧЧ Мадхья 18.17–26", "ЧЧ Мадхья 18.67", "ЧЧ Мадхья 18.91–108", "ЧЧ Мадхья 18.128–151"]
   sources: []
   images: []
   game: {model: "леса кадамбы и тамалы, пастбища, стадо коров; ночью — лодка с лампой на озере", where: ["travel/vraja"],
-         notes: "отсутствие больших храмов в 1515 г. — важно для достоверности"}
+         notes: "отсутствие больших храмов в самом Вриндаване в 1515 г. — важно для достоверности"}
 
 - id: mc-govardhana-gopala
   title: {ru: "Говардхан и Гопала, которого прятали от «турок»", en: "Govardhana and Gopala, hidden from the 'Turks'"}

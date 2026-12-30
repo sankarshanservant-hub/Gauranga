@@ -122,9 +122,10 @@ works what is left[^26].
 
 ## Gundicha
 
-The chariots go out at the beginning of the rains, on the second bright day of Ashadha[^27]. Two days before
-that, Mahaprabhu begged for Himself the job of cleaning the Gundicha temple, where Jagannatha was to go. The temple
-superintendent was embarrassed, but gave Him a hundred new pots and a hundred brooms. They swept it twice. The Lord
+The chariots go out at the beginning of the rains, on the second bright day of Ashadha[^27]. Before
+the festival Mahaprabhu begged for Himself the job of cleaning the Gundicha temple, where Jagannatha was to go. The temple
+superintendent was embarrassed, but gave Him a hundred new pots and a hundred brooms. The work was
+done two days before the chariots. They swept it twice. The Lord
 carried the rubbish out in His wrap, and His heap was bigger than anyone's. They threw water up at the ceiling and it
 ran down the walls. There was no room to move by the pond, and pots knocked together and broke. The Lord wiped the
 throne with His own cloth[^28].

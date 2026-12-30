@@ -84,7 +84,7 @@ fields, and the *aman* rice rises along with it[^18].
 Lord Vishnu lies down to sleep for four months, from Ashadha to Karttika. This is chaturmasya. Sannyasis stay where
 they are. Mahaprabhu spent His first four months of this kind with Venkata Bhatta at Shrirangam, and later passed the
 rains in Puri[^19]. The Bengalis used to arrive there just as the rains began, for Ratha-yatra. King
-Prataparudra walked in front of the chariot with a broom that had a golden handle and swept the road. The Lord
+Prataparudra walked in front of the chariot and swept the road with a golden broom. The Lord
 danced[^20]. All through the four months the devotees invited Him to dinner, and so many wanted to that not
 everybody got a turn[^21].
 
