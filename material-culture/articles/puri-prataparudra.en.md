@@ -1,223 +1,202 @@
 <!-- GauraLila · article · id: art-puri-prataparudra · language: en · pair: puri-prataparudra.ru.md
-     Cards for the article are listed at the end (mc-… ids). Sources are in the footnotes. -->
+     Cards for the article — at the end (ids mc-…). Sources — in the footnotes. -->
 
-# Puri under Prataparudra: the temple, mahaprasada, Ratha-yatra
+# The King on the Roof
 
-*A city where the Lord lives as a king and the king serves as a sweeper. What Purushottama-kshetra was like during the
-eighteen years Sri Chaitanya lived there, from the Lion Gate to the gardens by the Gundicha temple.*
+*Puri under King Prataparudra, while Mahaprabhu lived there: the temple, prasada from the bazaar, the king's service
+and the festival of the chariots.*
 
-A Bengali who reached Puri after a month on the road arrived in another country. A Hindu king ruled here, not a
-sultan, people spoke Oriya rather than Bengali, and everything from the bazaar to the palace turned around one house:
-the temple of Lord Jagannatha, the Lord of the universe. For Mahaprabhu, Puri became Nilachala, the "Blue Mountain",
-where He spent His last eighteen years; it is the chief place of the second half of His manifest pastimes. This
-article is about how that city worked.
+Some two hundred devotees had come to Mahaprabhu from Bengal. King Prataparudra longed to see them, but he was not
+allowed near the Lord himself. He went up on the palace roof and asked from there who that was with the garland, and
+who was that one over there. Gopinatha Acharya told him the names. Then the king saw Vaninatha, Bhavananda Raya's son,
+go by with five or seven men, carrying prasada from the temple, all of it to Mahaprabhu's house. He was
+puzzled[^1]:
 
-## A city with one Master
+> Fasting and shaving the head are the rules for a holy place. Why will they eat and drink without observing them?
 
-In the revenue registers of the emperor Akbar, compiled half a century after Mahaprabhu, Puri appears as two fiscal
-units: "Purushottam", the town with the temple, and "Khetra", the holy land around it, with its ponds, gardens and
-pilgrim villages[^1]. The Bengali jurist Raghunandana, a contemporary of the Lord's younger companions, wrote a whole
-guidebook for his countrymen: on the way, a fast and offerings to the ancestors at Viraja; in Puri, a bath in the ocean
-"equal to a great sacrifice", and the Lord whose body is a log that floated over the sea "without a man"[^2]. That was
-Puri seen by a Bengali smarta: a place to earn merit. Mahaprabhu saw something else: Krishna Himself is here, on the
-throne, looking at His devotees.
+Those were the rules at any tirtha. Raghunandana, a Bengali authority on ritual in the same century, tells the pilgrim
+to Puri to fast on the way, bathe at Viraja and offer pinda to his ancestors[^2]. But the man on the roof with the
+king was Sarvabhauma Bhattacharya, the first scholar of the city. The king had the rule right, he said, only here the
+Lord Himself was giving out the prasada with His own hands, and to fast then would be an offence. And he told what had
+happened to him.
 
-The temple stood on raised ground, reached by a broad road, the Bada-danda, along which the chariots roll[^39]. The
-pilgrim's entrance was the Lion Gate, the Simha-dvara. Beggars, traders and cows crowded there, and prasada was carried
-out there for sale[^3]. Passing through the courtyards, a visitor came into the jagamohana hall and from there looked
-through the Jaya-Vijaya gate at the throne where Jagannatha, Baladeva and Subhadra stand side by side[^4].
+## Rice before washing
 
-## The first darshan
+One day at dawn Mahaprabhu came to him straight from the temple, untied the end of His wrap and put Jagannatha's rice
+into his palms. Sarvabhauma was sitting on his bed. He had not cleaned his teeth, or bathed, or said his morning
+prayers, and he was the very man who taught that you do not eat until you have. He ate the rice there and then, and
+recited from the *Padma Purana* that mahaprasada waits for no time and no place. The Lord embraced him and they
+danced. "Today I have conquered the three worlds without effort," said the Lord[^3].
 
-Mahaprabhu first came here as a new sannyasi whom nobody knew. "At the sight of the Deity His prema increased
-many times over": He rushed to embrace Jagannatha and fell unconscious. A temple guard was already raising his hand
-when Sarvabhauma Bhattacharya, the foremost scholar of Puri, stopped him. He had the stranger carried to his own house
-and held a wisp of cotton to His nostrils to see whether He was breathing[^5]. So the Puri lila began.
+*Mahaprasada*, "great mercy", is anything that has been offered to Jagannatha. It was carried out of the temple in
+clay pots and sold. The poet Mukundarama, who took his merchant through Puri some sixty years later, tells of
+something no Bengali saw at home: cooked rice lies in the bazaar and people of all four varnas eat it together,
+because prasada is as pure as the water of the Ganga[^4]. When Mahaprabhu was asked to dinner by someone who could
+not cook for Him, that was bought too. It cost three hundred and twenty cowries at first, and later a hundred and
+sixty[^5]. Whether that was much or little you can see from the article on prices (`money-prices`).
 
-From then on the Lord did not go up to the throne. He watched Jagannatha from a distance, standing behind a stone
-pillar topped with a figure of Garuda in the jagamohana, with thousands of people in front of Him. One day an Oriya
-woman who could see nothing over the crowd climbed that pillar and put her foot on Mahaprabhu's shoulder. Govinda
-wanted to pull her down, but the Lord scolded him: "Let her look as much as she likes!" Later He said that Jagannatha
-had not given Him such a thirst to see Him[^6]. Such was the Lord's place by the Garuda pillar: not a bench for
-honoured guests but a corner in the crowd.
+What was not sold went bad in two or three days, and the rice was tipped out for the cows by the Lion Gate. The cows
+turned away from the smell. At night Raghunatha Dasa came, took it home, washed it for a long time and ate with salt
+whatever was left hard in the middle. Svarupa Damodara saw him, laughed and asked for some. "Every day you eat such
+nectar and never give any to us!" The next day Mahaprabhu came, took a handful and ate it. The second handful Svarupa
+pulled out of His hand[^6].
 
-## A Lord served as a king
+And at the Ratha-yatra, while the chariot stood at Balagandi, the king sent so many of the temple sweets that they
+filled half the garden. Krishnadasa Kaviraja spends about ten verses naming them: coconuts, mangoes, *amrita-gutika*,
+*manohara*, *kshirsa*, *amriti*, sugar *padmachini*, whole little orange and mango trees made of sugar, with their
+fruit and leaves. The Lord served it all round Himself, until He was told that nobody would begin without Him. What
+was left would have fed a thousand, and Govinda called in the beggars[^7].
 
-In Puri, Jagannatha is served all day long, as a sovereign is served. Akbar's chronicler, writing from hearsay, was
-told that the Deities are bathed and freshly dressed six times a day, that fifty or sixty brahmins serve Them, and that
-twenty thousand people eat the remnants of the offerings[^7]. One need not trust every number, but the picture is
-right: a palace where the Master keeps His own routine of waking, anointing, meals and rest.
+## By the pillar
 
-That royal routine had its own voice. In the summer of 1499, eleven years before Mahaprabhu arrived, King
-Prataparudra had an edict carved on the Jaya-Vijaya gate: during the evening offerings the temple dancers were to sing
-only the songs of Jayadeva's *Gita-govinda* and no others, and four Vaishnava singers were added to them. Whoever
-allowed any other song would be going against Jagannatha Himself[^8]. Kings carved other edicts on the same gate, as
-if reporting them to the Lord: around 1438 Kapilendra abolished the tax on salt and cowries there[^9]. So Jayadeva's
-verses were heard in Puri every evening. Once, hearing a temple singer in the distance singing the *Gita-govinda*,
-Mahaprabhu ran towards the voice through thorny bushes, and Govinda barely managed to stop Him: it was a woman
-singing[^10].
+You entered the temple by the Lion Gate, then came the hall, the *jagamohana*, and beyond it one more door,
+Jaya-Vijaya, and the throne with Jagannatha, Baladeva and Subhadra[^8]. Abu'l-Fazl, at Akbar's court, had not been
+to Puri. He was told that the Deities were bathed and dressed afresh six times a day, that fifty or sixty brahmanas
+served Them and that twenty thousand people lived on what was left[^9].
 
-The temple also lived by a yearly round. On the full moon of Jyaishtha comes the Snana-yatra: the Deities are brought
-out onto a platform and bathed with many pitchers of water. Then the doors close for two weeks, the *anavasara*. The
-Lord, as they say in Puri, is "unwell", and only the *daitas*, a special clan of servants, attend Him. For Mahaprabhu
-these were days of separation: He went off to Alalanatha and wept before the Deity of Narayana there[^11]. Kaviraja
-Gosvami explains the same period differently, as fifteen days the Lord spends alone with Maha-Lakshmi before driving
-out to His devotees[^12].
+When Mahaprabhu first came in here no one knew Him. He saw Jagannatha, ran to embrace Him and fell. A guard raised his
+hand to strike, and Sarvabhauma stopped him. Time passed, the food had to be offered, and the stranger lay there
+without breathing. Sarvabhauma had Him carried to his own house and held a wisp of cotton to His nostrils. The cotton
+stirred a little[^10].
 
-## Mahaprasada
+From then on the Lord did not go close. He looked from behind a stone pillar with Garuda on it, and in front of Him
+were people in their thousands. A woman of Orissa who could see nothing over them climbed the pillar and set her foot
+on His shoulder. Govinda rushed to get her down. "Let her look at Jagannatha as much as she wishes," said the Lord.
+And afterwards: Jagannatha has not given Me such a thirst[^11].
 
-Everything offered to Jagannatha becomes *mahaprasada*, "great mercy". It was brought out of the temple in clay pots,
-and in Puri it was everyday food for the scholar, the king and the beggar alike. By the rules a smarta does not eat
-until he has washed and said his morning prayers. But one dawn Mahaprabhu put mahaprasada into Sarvabhauma's hands,
-and the Bhattacharya, still sitting on his bed, ate it at once, quoting a verse of the *Padma Purana*: mahaprasada is
-to be taken immediately, wherever and whenever it is received, even dried. The Lord embraced him; that day the
-Bhattacharya stopped being merely a smarta[^13].
+On the Jaya-Vijaya door the kings had their orders carved, as though they were laying them before Jagannatha Himself.
+About 1438 Kapilendra announced there that he would take no more tax on salt and cowries[^12]. In 1499
+Prataparudra ordered the dancers and four Vaishnava singers to sing the *Gita-govinda* alone at the evening
+offering[^13]. We have a separate article on the songs of Puri (`kirtan-music`).
 
-Prasada was sold. The Bengali poet Mukundaram, leading his merchant hero through Puri some sixty years later, was
-amazed: here rice offered to the Lord is sold right in the bazaar, and people of all four varnas eat it together, for
-prasada is as holy as the water of the Ganges[^14]. The biographies even give the price. Inviting Mahaprabhu to a
-meal of prasada for two or three people first cost 320 cowries, and later, when the Lord cut the expense, "two panas",
-160 shells[^15]. By our rough basket that is around two or three US dollars: a modest but real meal.
+Once a year the temple was shut for two weeks. On the full moon of Jyaishtha the Deities were taken out on to a
+platform and bathed, which is the Snana-yatra, and after it the Lord was "ill" and only the *daitas*, a clan of
+servitors, looked after Him[^14]. Krishnadasa Kaviraja says that He spent this time alone with
+Maha-Lakshmi[^15]. Mahaprabhu was happy at the bathing. When the doors closed He left everyone and went away to
+Alalanatha[^16].
 
-The chain had another end. Rice that went unsold spoiled after a couple of days and was thrown to the cows at the
-Lion Gate, yet even the cows would not eat it. Raghunatha dasa gathered it at night, washed it in plenty of water and
-ate the hard centres of the grains with a pinch of salt. Svarupa Damodara tasted it and said: "You eat nectar every day
-and never share it with us!" Then Mahaprabhu came and took a handful from him by force[^16]. In Puri the same food
-stands between the Lord and the last beggar.
+## "Narayana! Narayana!"
 
-Sweets were a world of their own. The biographies list dozens: *amrita-gutika*, thick puris soaked in reduced milk;
-*manohara*; *kshirsa*; *amriti*; sugar lotuses called *padmachini*; moon-shaped *chandrakanti*. When the chariot halted
-at Balagandi during the Ratha-yatra, the king sent so much of this prasada that it covered half the garden. Mahaprabhu
-Himself served it along the rows of devotees, and Govinda gave what was left to the poor amid cries of
-"Haribol!"[^17].
+He did not want to see the king. Sarvabhauma tried to bring it up, and the Lord put His hands over His ears. For a
+sannyasi, seeing a king was like taking poison, He said, and if it was mentioned again He would leave[^17]. The king
+had to serve from a distance. He ordered that the Bengalis be given lodging, prasada and free entry to the
+temple[^18].
 
-## The servant king
+The kings of Orissa had called themselves servants of Jagannatha before him; it is there in inscriptions from 1464.
+People told how the king of Kanchi refused his daughter to Purushottama, Prataparudra's father, because the man swept
+the street[^19]. At the Ratha-yatra Prataparudra took a golden broom, swept the road in front of the chariot and
+sprinkled it with sandalwood water. Mahaprabhu saw this and was glad[^20]. In the nineteenth century the raja of
+Khurda was still down in the list of temple servants as the sweeper[^21].
 
-Prataparudra was a *gajapati*, a "lord of elephants", and ruled a large country from the stone fortress of Cuttack, on
-the spit of land where the Mahanadi divides[^18]. But in Puri he was above all Jagannatha's servant. He governed
-through officials, and the whole family of Bhavananda Raya served him: Ramananda was governor in the south at
-Rajamahendri, Gopinatha collected revenue, and Vaninatha served at court[^19].
+The same day, in the garden at Balagandi, the Lord was lying on the ground with His eyes shut. The king took off
+everything royal, put on what a plain Vaishnava wears, asked leave of each of those present and began to rub His feet.
+He was reciting the song of the gopis from the *Bhagavata*. Go on, said the Lord, go on. At the verse *tava
+kathamritam* He got up and embraced him, and only then asked who he was. "I am a servant of Your servants," said
+Prataparudra[^22].
 
-Mahaprabhu did not want to see the king. When Sarvabhauma raised the subject, the Lord covered His ears: "Narayana!
-Narayana!" For a sannyasi, meeting a king is like drinking poison, and a king is like a venomous snake; mention it
-again and I will leave Puri[^20]. All Prataparudra could do was serve. When the Bengali devotees arrived, he went up on
-the palace roof to watch them, and Gopinatha Acharya named each one for him. Then the king told Kashi Mishra and the
-temple superintendent to give all of them lodging and prasada[^21].
+## The platform and the swords
 
-On the day of the Ratha-yatra the king, "setting aside his rank", swept the road in front of the chariot with a
-golden-handled broom and sprinkled it with sandalwood water, and Mahaprabhu was happy to see it[^22]. The custom lasted:
-in the nineteenth century the Raja of Khurda still stood at the head of the temple servants in the office of
-sweeper[^23]. Later, in the garden at Balagandi, Prataparudra followed Sarvabhauma's advice, took off his royal
-clothes, went in alone in the plain dress of a Vaishnava and began to massage the feet of the Lord, who lay in trance,
-while reciting verses of the *Gopi-gita*. At the line *tava kathamritam* Mahaprabhu rose and embraced him: "You are the
-most generous!" Only then did He ask, "Who are you?" "A servant of Your servants"[^24].
+The king governed from Cuttack, a stone fortress on the point where the Mahanadi divides[^23], and he governed
+through his officers. Bhavananda Raya's family alone gave him several: Ramananda was governor at Rajamahendri,
+Vaninatha served at court, Gopinatha collected the revenue[^24].
 
-One story shows what life under this king was like. Gopinatha Pattanayaka, Ramananda's brother, owed the treasury
-"two lakhs of kahanas", about 256 million cowries. He offered horses in payment, but the prince who valued them beat
-down the price. Gopinatha joked about the prince's habit of tossing his head upwards, and the prince had him raised on
-a platform to be thrown onto swords. Mahaprabhu refused to intervene ("why does he spend the king's money?"), but the
-king, on learning of it, forgave the whole debt himself, doubled Gopinatha's salary and said: "Bhavananda's sons are
-like my own family"[^25]. The Lord gave Gopinatha one instruction: first pay the king his share, and spend the rest on
-good works[^26].
+Gopinatha owed the treasury two hundred thousand kahanas, which is two hundred and fifty-six million cowries. He could
+not pay at once, and offered horses. The king sent a son of his who knew about horses, and the prince named a low
+price. Now this prince had a way of twisting his neck and looking up. "My horse raises its neck, but it does not look
+upward," said Gopinatha. The prince complained to his father, got leave to collect the debt however he liked, stood
+Gopinatha on a platform and had swords laid out underneath.
 
-## Ratha-yatra
+People came running to Mahaprabhu. He was angry with Gopinatha: he takes the king's money and spends it on harlots and
+dancers, and what has the king done wrong? The devotees pleaded. Was He to go to the king, then, He answered, and hold
+out the end of His cloth? They give a sannyasi twenty cowries, who will give him two hundred thousand kahanas? Pray to
+Jagannatha. Meanwhile an officer, Harichandana, spoke to the king, and it turned out that the king knew nothing about
+an execution. Gopinatha was brought down, and the horses were taken at a fair price. All the Lord wanted to know was
+what Vaninatha had done when they tied him up. He was repeating Hare Krishna, they told Him, counting on his fingers,
+and drawing a line on his body at every thousand. That pleased Him very much[^25].
 
-The great festival of the year falls at the start of the rains, on the second day of the bright fortnight of
-Ashadha[^38]. The day before, Mahaprabhu asked the temple superintendent for a hundred new pitchers and brooms and
-washed the Gundicha temple together with the devotees. They threw water onto the walls and ceiling and washed the
-altar, and the Lord polished it with His own cloth. Hundreds of people carried water from the pond until there was no
-room left on its bank[^27].
+Then He said that He would move to Alalanatha, where one didn't have to hear about other people's money. When the king
+learned of it he forgave Gopinatha the whole debt, gave him back his post and doubled his salary. And he sent word
+that he was not doing it for the Lord's sake; Bhavananda's sons were like his own in any case. Gopinatha came to bow
+down with the king's silk on his head. The Lord gave him one rule: first pay the king what is his, and spend on good
+works what is left[^26].
 
-In the morning the *pandu-vijaya* began. The daitas, "as strong as maddened elephants", tied a thick silk rope around
-Jagannatha and carried Him from the throne to the chariot over large cotton cushions called *tuli*. The cushions burst
-under His tread and clouds of cotton rose into the air[^28]. Mahaprabhu cried "Manima! Manima!", but in the roar of the
-instruments He could hardly be heard[^29]. The chariot looked golden, "as tall as Mount Sumeru", with hundreds of
-white chamaras, mirrors, a canopy and a banner, gongs and little bells. The road was strewn with white sand "like the
-banks of the Yamuna", and the Gaudas pulled the chariot by ropes, yet, as the text says, it moved only by the Lord's
-will[^30].
+## Gundicha
 
-In front of the chariot went a kirtan that Mahaprabhu Himself had arranged: seven groups, each with a lead singer,
-five responders, a dancer and two mridanga players, so that fourteen drums sounded at once. Four groups went in front,
-two at the sides and one behind; before it all began, the Lord adorned everyone with garlands and sandal paste with His
-own hands[^31]. Once the chariot stuck fast. The king had elephants harnessed to it, the elephants bellowed under the
-goads, and nothing happened. Then Mahaprabhu sent the elephants away, gave the ropes to His companions and pushed the
-chariot from behind with His head. It rolled on by itself, and the crowd roared: "Glory to Gaurachandra!"[^32]
+The chariots go out at the beginning of the rains, on the second bright day of Ashadha[^27]. Two days before
+that, Mahaprabhu begged for Himself the job of cleaning the Gundicha temple, where Jagannatha was to go. The temple
+superintendent was embarrassed, but gave Him a hundred new pots and a hundred brooms. They swept it twice. The Lord
+carried the rubbish out in His wrap, and His heap was bigger than anyone's. They threw water up at the ceiling and it
+ran down the walls. There was no room to move by the pond, and pots knocked together and broke. The Lord wiped the
+throne with His own cloth[^28].
 
-For Mahaprabhu the Ratha-yatra was not a parade. Krishna is returning from Dvaraka to Vrindavana, and the gardens
-around Gundicha are His groves; that is how the Lord explained to Svarupa Damodara why Jagannatha does not take
-Lakshmi with Him[^33]. On the fifth day, Hera-panchami, the angry goddess came out on a golden palanquin with fans,
-umbrellas, flags, musicians and hundreds of maidservants carrying betel and water pitchers, and her maids "took
-prisoner" Jagannatha's servants, to everyone's laughter[^34]. That year the king ordered the festival to be held so
-that it "surpassed even the Ratha-yatra", with twice the usual prasada[^35].
+In the morning the daitas, strong as drunken elephants, tied a thick silk rope round Jagannatha and brought Him to the
+chariot over big cotton cushions. The cushions burst and the cotton flew about in the air. Mahaprabhu was calling
+"Manima! Manima!", but He could hardly be heard for the music[^29]. The chariot was all silk, mirrors and little
+bells, the road was strewn with white sand, and the *gaudas* pulled[^30].
 
-## After Mahaprabhu
+After Balagandi it stuck. The king called in wrestlers and took hold of the rope himself, and then he brought
+elephants. The elephants bellowed under the goads and the chariot stood. Mahaprabhu had the elephants led away, gave
+the ropes to His companions, went round behind and pushed with His head. It rumbled and went off by itself, and they
+had to run to keep up[^31].
 
-This Puri did not last long. Prataparudra died around 1540, seven years after the Lord's departure, and Orissa sank
-into turmoil. In 1568 the Afghan general Kalapahar plundered the temple; the servants hid the Deity, but the enemy
-found Him. For almost two centuries the priests repeatedly carried the Lord away into the hills and onto islands of
-Lake Chilika, until Ramachandra of Khurda returned Him to His throne around 1590[^36]. Devotees remember those years as
-a test of His servants' faithfulness. And once every twelve or nineteen years the Lord still takes a "new body", the
-Navakalevara; whether that festival took place in Mahaprabhu's time, the sources do not say[^37].
+Where Jagannatha is going He explained in this way. He lives in Dvaraka, but once a year He wants to see Vrindavana,
+and the gardens round Gundicha are His groves. Why then does He not take Lakshmi with Him? It was Svarupa Damodara who
+answered that: she has no entry to those pastimes, only the gopis have[^32]. For the feast of Hera-panchami the
+king ordered double of everything, so that it would be better than the Ratha-yatra itself. Lakshmi came out on a
+golden palanquin with music, umbrellas and a hundred maids, and the maids tied up Jagannatha's chief servants and
+threw them down at her feet. Mahaprabhu's companions laughed behind their hands[^33]. The whole festival is
+described day by day in another article (`ratha-yatra-pilgrim`).
 
-So Mahaprabhu's Puri was a brief golden age: an independent kingdom, a Vaishnava king, Jayadeva's songs every evening,
-and Krishna Himself dancing before Krishna.
+## Afterwards
 
-## Did you know?
+Prataparudra died about 1540, some seven years after Mahaprabhu. In 1568 the general Kalapahar took Puri. The
+servitors hid Jagannatha, but the enemy found Him. Ramachandra, raja of Khurda, set Him on His throne again about
+1590, and many times after that the priests carried the Lord away from armies, into the hills and to the islands of
+Lake Chilika[^34]. It was then that Akbar's clerks wrote down the town and the holy land round it as two revenue
+districts, "Purushottam" and "Khetra"[^35].
 
-- When Mahaprabhu first saw Jagannatha, He fainted, and Sarvabhauma checked His breathing with a wisp of cotton[^5].
-- Prataparudra's order that only the *Gita-govinda* be sung in the temple was carved in stone on 17 July 1499, eleven
-  years before the Lord arrived[^8].
-- A meal of mahaprasada for two or three people cost 160 cowries, two panas[^15].
-- The king of Orissa swept the road before the chariot with a golden-handled broom[^22].
-- The chariot that elephants could not move, Mahaprabhu moved by pushing it with His head[^32].
-- Gopinatha Pattanayaka's debt was 256 million cowries, and the king forgave all of it[^25].
+Every twelve or nineteen years, when there are two months of Ashadha, Jagannatha takes a new body; this is the
+Navakalevara. Whether it happened in Mahaprabhu's time we do not know. The biographies say nothing about it[^36].
 
 Cards for the article: mc-jagannatha-darshan, mc-mahaprasad, mc-hl-mahaprasad-before-washing, mc-prasad-bazar,
 mc-jagannatha-sweets, mc-jagannatha-six-baths, mc-gita-govinda-decree, mc-jaya-vijaya-gate, mc-hl-decree-on-the-gate,
 mc-snana-anavasara, mc-dayitas, mc-gundicha-cleaning, mc-rathayatra-chariots, mc-king-sweeper, mc-kirtan-groups,
-mc-king-attire, mc-gajapati-court, mc-cuttack-palace, mc-st-puri-guide, mc-puri-purushottama-khetra, mc-kalapahar-1568,
-mc-navakalevara
+mc-king-attire, mc-gajapati-court, mc-cuttack-palace, mc-st-puri-guide, mc-puri-purushottama-khetra,
+mc-kalapahar-1568, mc-navakalevara
 
-[^1]: *Ain-i Akbari* as mapped by Habib, *An Atlas of the Mughal Empire*, sheet 12A and Notes, p. 50; card
-    `mc-puri-purushottama-khetra`.
+[^1]: CC Madhya 11.67–116; the verse quoted is 11.111.
 [^2]: Raghunandana, *Smriti-tattva*, vol. II, *Purushottama-tattva*, c. pp. 563–573; card `mc-st-puri-guide`.
-[^3]: CC Antya 6.315–316; CC Antya 16.80–92; card `mc-jagannatha-darshan`.
-[^4]: Cards `mc-jaya-vijaya-gate`, `mc-jagannatha-darshan`.
-[^5]: CC Madhya 6.3–14.
-[^6]: CC Antya 14.23–30; darshan from the Garuda pillar also CC Madhya 2.54.
-[^7]: *Ain-i Akbari*, tr. Jarrett, vol. II (1891), p. 128; card `mc-jagannatha-six-baths`.
-[^8]: Prataparudra's inscription at the Jaya-Vijaya gate (17 July 1499), after Banerji (1930) and Dash and Mukherjee in
-    *The Cult of Jagannath* (1978); card `mc-gita-govinda-decree`.
-[^9]: Kulke in *The Cult of Jagannath* (1978), pp. 204–208; cards `mc-jaya-vijaya-gate`, `mc-hl-decree-on-the-gate`.
-[^10]: CC Antya 13.78–87.
-[^11]: CC Madhya 11.60–63; CC Madhya 1.122; the rite after Tripathi in *The Cult of Jagannath* (1978), pp. 223–225;
-    cards `mc-snana-anavasara`, `mc-dayitas`.
-[^12]: CC Madhya 13.23–24.
-[^13]: CC Madhya 6.222–236 (the *Padma Purana* verses at 6.225–226); CC Madhya 11.116; cards `mc-mahaprasad`,
-    `mc-hl-mahaprasad-before-washing`.
-[^14]: Mukundaram, *Chandi-mangal* (c. 1590), 1868 ed., pp. 148–149; card `mc-prasad-bazar`.
-[^15]: CC Antya 8.38, 8.85–86; CC Antya 10.154–156; converted by the measures and money of the period; more in the article "Money and Prices" (`money-prices`).
-[^16]: CC Antya 6.315–322.
-[^17]: CC Madhya 14.23–45; card `mc-jagannatha-sweets`.
-[^18]: *Ain-i Akbari* (1590s); card `mc-cuttack-palace`.
-[^19]: CC Antya 9.13–54, 9.120–123; card `mc-gajapati-court`.
-[^20]: CC Madhya 11.5–12 (verses of the *Chaitanya-chandrodaya-nataka* 8.24–25).
-[^21]: CC Madhya 11.68–80, 11.108–110, 11.119–121.
-[^22]: CC Madhya 13.15–18; card `mc-king-sweeper`.
-[^23]: Hunter (1872), via card `mc-king-sweeper`.
-[^24]: CC Madhya 11.55; CC Madhya 14.4–18 (the *Bhagavatam* verse 10.31.9 at Madhya 14.13); card `mc-king-attire`.
-[^25]: CC Antya 9.17–30, 9.120–134; two lakhs of kahanas converted to cowries by the measures and money of the period.
-[^26]: CC Antya 9.140–144.
-[^27]: CC Madhya 12.77–108; card `mc-gundicha-cleaning`.
-[^28]: CC Madhya 13.4–13; card `mc-dayitas`.
-[^29]: CC Madhya 13.14.
-[^30]: CC Madhya 13.19–28; card `mc-rathayatra-chariots`.
-[^31]: CC Madhya 13.29–49; card `mc-kirtan-groups`.
-[^32]: CC Madhya 14.50–59.
-[^33]: CC Madhya 14.116–127.
-[^34]: CC Madhya 14.128–135.
-[^35]: CC Madhya 14.106–112.
-[^36]: Kulke in *The Cult of Jagannath* (1978), pp. 321–326; card `mc-kalapahar-1568`.
-[^37]: Tripathi in *The Cult of Jagannath* (1978), pp. 223–225, 231, 261–262; card `mc-navakalevara`.
-[^38]: Raghunandana, *Smriti-tattva*, vol. II, *Purushottama-tattva*; card `mc-st-puri-guide`.
-[^39]: The Oriya poet Achyutananda, via card `mc-kirtan-groups`; CC Madhya 13.
+[^3]: CC Madhya 6.216–236, 11.116; the Lord's words are 6.230; cards `mc-mahaprasad`, `mc-hl-mahaprasad-before-washing`.
+[^4]: Mukundarama, *Chandi-mangala* (c. 1590), ed. 1868, pp. 148–149; card `mc-prasad-bazar`.
+[^5]: CC Antya 8.38–39, 8.84–87, 10.154–156. The lower figure dates from Ramachandra Puri's fault-finding.
+[^6]: CC Antya 6.315–324.
+[^7]: CC Madhya 14.24–46; card `mc-jagannatha-sweets`.
+[^8]: CC Antya 16.80–85; cards `mc-jaya-vijaya-gate`, `mc-jagannatha-darshan`.
+[^9]: *Ain-i Akbari*, tr. Jarrett, vol. II (1891), p. 128; card `mc-jagannatha-six-baths`.
+[^10]: CC Madhya 6.3–10.
+[^11]: CC Antya 14.23–30; CC Madhya 2.54.
+[^12]: H. Kulke in *The Cult of Jagannath* (1978), pp. 204–208; cards `mc-jaya-vijaya-gate`, `mc-hl-decree-on-the-gate`.
+[^13]: Inscription of 17 July 1499: R. D. Banerji, *History of Orissa*, I (1930), p. 334; card `mc-gita-govinda-decree`.
+[^14]: G. C. Tripathi in *The Cult of Jagannath* (1978), pp. 223–225, from twentieth-century observation; cards `mc-snana-anavasara`, `mc-dayitas`.
+[^15]: CC Madhya 13.23–24.
+[^16]: CC Madhya 11.61–63, 1.122.
+[^17]: CC Madhya 11.5–12.
+[^18]: CC Madhya 11.119–121.
+[^19]: Kulke, pp. 205–207; Dash, in the same volume, p. 215. The *Kanchi-kaveri* legend was already known to Balarama Dasa, a contemporary of Prataparudra; card `mc-king-sweeper`.
+[^20]: CC Madhya 13.15–18.
+[^21]: Hunter, *Orissa*, I (1872), p. 138; card `mc-king-sweeper`.
+[^22]: CC Madhya 14.4–18; the verse is *Shrimad-Bhagavatam* 10.31.9; card `mc-king-attire`.
+[^23]: *Ain-i Akbari*, tr. Jarrett, vol. II, p. 127; card `mc-cuttack-palace`.
+[^24]: CC Antya 9.17–18, 9.120–123; CC Madhya 11.108; card `mc-gajapati-court`.
+[^25]: CC Antya 9.13–58. A kahana is 1,280 cowries.
+[^26]: CC Antya 9.60–63, 9.93–144.
+[^27]: Raghunandana, *Purushottama-tattva*; card `mc-st-puri-guide`.
+[^28]: CC Madhya 12.72–110. The temple opened the day after the cleaning (12.204), and the chariots went out the day after that (12.220); card `mc-gundicha-cleaning`.
+[^29]: CC Madhya 13.5–14; card `mc-dayitas`.
+[^30]: CC Madhya 13.19–28; card `mc-rathayatra-chariots`. On the kirtan before the chariot see the article `kirtan-music` and card `mc-kirtan-groups`.
+[^31]: CC Madhya 14.47–58.
+[^32]: CC Madhya 14.117–125.
+[^33]: CC Madhya 14.106–112, 14.128–135.
+[^34]: Kulke, pp. 321–326; card `mc-kalapahar-1568`.
+[^35]: *Ain-i Akbari* after Habib, *An Atlas of the Mughal Empire* (1982), sheet 12A, Notes, p. 50; card `mc-puri-purushottama-khetra`.
+[^36]: Tripathi, pp. 223–225, 231, 261–262; card `mc-navakalevara`.
