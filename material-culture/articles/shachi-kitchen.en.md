@@ -1,137 +1,136 @@
 <!-- GauraLila · article · id: art-shachi-kitchen · language: en · pair: shachi-kitchen.ru.md
      Cards for the article — at the end (ids mc-…). Recipes — material-culture/recipes/. Sources — in the footnotes. -->
 
-# Shachimata's Kitchen: What They Ate and How They Cooked
+# The Empty Plate
 
-*A clay hearth, a pot used only once, a mound of rice on a banana leaf and twenty kinds of shak. How food was cooked
-in the house where Nimai grew up — and why every dish was first set before the Lord.*
+*What was cooked and eaten in Shachi's house in Navadvipa: hearth and pots, rice, greens, the bitter and the sweet,
+how a meal was served and who sat down last.*
 
-The biographies tell us a surprising amount about Shachi-devi's kitchen. Not recipes — measures and steps are almost
-never given — but lists of dishes, loving and detailed, like an inventory of treasures. Vrindavana Dasa and
-Krishnadasa Kaviraja knew that a Vaishnava reader would want to know what the Lord ate. Let us step into this kitchen
-and see it through Shachi's own eyes.
+On Vijaya-dashami day Shachi cooked as if for a festival: shali rice, five or seven vegetable dishes, shak, a
+mocha-ghanta of banana flowers, patol fried with neem leaves, lemon with ginger, yogurt, milk, sugar candy. She
+offered it all to the shalagrama of the house, took the plate on her lap and wept: "All these dishes are my Nimāi’s
+favorites. Nimāi is not here — who will eat them?"[^1]
 
-## A hut with a hearth
+Her son had been living in Puri for years. "I went at once and ate everything," He tells Shrivasa there. Shachi wiped
+her eyes, looked, and the plate was empty. Who had eaten it? Bala-Gopala? Or had some animal got at it while she
+cried? Or had she forgotten to put the food on at all? She went to the kitchen to look in the pots. The pots were
+full[^2]. She called the servant Ishana, had everything washed and made the offering over again. The Lord asked
+Shrivasa to tell her that she had not imagined it.
 
-The kitchen — *rannaghar* — is a separate hut in the inner courtyard, the second purest place in the house after the
-Deity's room[^1]. A hearth, *chula*, is moulded into its floor: a horseshoe-shaped hollow with an opening in front for
-fuel and three lugs on top on which the pot stands; sometimes a double chula is made so that two dishes can cook at
-once. The hearth is smeared with fresh clay every day[^2]. It burns whatever the yard provides: dry mango branches,
-bamboo, rice straw and cakes of cow-dung mixed with straw, dried on a wall or tree-trunk; in the rains the fuel is kept
-under a shelter[^3].
+There are next to no recipes in the biographies. There are lists of dishes, though, and long ones. Vrindavana Dasa and
+Krishnadasa Kaviraja were writing down what the Lord ate, and from their lists we can now see what people ate in
+Bengal five hundred years ago.
 
-Food is cooked in round-bottomed clay pots, *handi*, which potters turn on the wheel by the hundred. Milk, yoghurt
-and ghee also stand in pots — the very pots little Nimai used to smash, spilling everything on the floor, just as
-Krishna did in Vraja[^4]. Clay ware is cheap, so a defiled pot is thrown away rather than washed; the Dutchman
-Linschoten marvelled in 1596 that Bengalis never cooked twice in the same pot[^5]. Metal ware — plates (*thala*),
-bowls and jugs of bell-metal (*kansa*), copper and brass — is family wealth, carefully kept and given as dowry[^6].
-Spices are ground with water on a flat stone, the *shil*, with an oblong stone roller, the *nora*[^7]; rice is husked
-in the wooden pounder, the *dhenki*, in the yard[^8].
+## Hearth and pots
 
-## Cooking for the Lord
+The kitchen, the *rannaghar*, was most likely a hut by itself in the yard. No place in the home is cleaner except the
+Deity's room[^3]. The hearth, the *chula*, is modelled in clay straight into the floor, a horseshoe with a hole
+in front for the fuel and three knobs on top to hold the pot. Some are made for two pots. It gets a fresh coat of clay
+every day[^4]. They burn dry mango branches, bamboo, straw and cow-dung cakes, which are slapped on a wall to dry
+and brought under cover before the rains[^5].
 
-The first rule of this kitchen is not a culinary one. In a Vaishnava home food is cooked not for oneself but for the
-Lord: the cook bathes and puts on clean cloth; nothing is tasted in the kitchen — the Lord tastes first; the finished
-food is set before the Deity, a tulasi leaf is placed on each dish, mantras are recited, and only then are the
-remnants — *prasada* — eaten[^9]. Even the great Madhavendra Puri, merely for wishing to know the taste of Gopinatha's
-khira before it was offered, felt ashamed and left the temple[^10].
+They cooked in round-bottomed clay pots, *handis*. Milk, yogurt and ghee were kept in the same sort of pot, and little
+Nimai, left alone in the house, poured the lot over the floor[^6]. A pot cost next to nothing, and once defiled it
+was thrown out rather than scrubbed. The Dutchman Linschoten wrote in 1596 that Bengalis never cook twice in one pot
+at all[^7]. That is how the heap behind the house grew, the one Nimai sat on once, black with soot
+(`childhood-nimai`). Copper, brass and bell-metal, *kansa*, were another matter. They were looked after and given with
+a daughter[^8].
 
-Little Nimai put this boundary to the test. A wandering brahmana came to Mishra who ate only what he himself had
-cooked and offered to his Bala-Gopala. The kitchen was washed and the best provisions brought — and when the guest sat
-with closed eyes offering the food, the toddler came and ate straight from the offering. Three times the kitchen was
-washed, three times the brahmana cooked again — and three times Nimai ate His own bhoga, until He revealed to the
-guest Whom he was really worshipping[^11].
+Spices were ground with water on a stone slab, the *shil*, with a stone roller[^9]. Rice was husked in a *dhenki*,
+a beam on a pivot, something like a seesaw. One woman treads on the short end, and the other end drops its pestle into
+a hollow full of grain. A second woman meanwhile stirs the grain with her hand[^10].
 
-Beside "food for the Lord" lived the smarta reckoning of purity. Rice, dal and anything boiled in water is the
-"strictest" food: it is cooked fresh for each meal and eaten only within one's own circle. Food that first touched
-ghee — fried sweets, parched rice — is sturdier: it can be stored, taken on a journey and accepted from other
-hands[^12]. That is why Raghava's sister Damayanti sent the Lord in Puri a whole year's supply of just such treats in
-the famous bags, *jhali*[^13].
+## Who tastes it first
 
-## What was on the table
+No human being. The woman of the house bathes, puts on clean cloth and cooks without tasting anything, because the
+Lord eats first. Tulasi is laid on the finished food, it is set before the Deity, mantras are recited, and only then
+does the family eat. That is *prasada*[^11]. At Remuna Madhavendra Puri saw khira being offered to Gopinatha and
+thought how good it would be to taste it and make the same for his own Gopala. He was at once so ashamed that he
+waited for the arati to finish and left the temple without a word[^12].
 
-The foundation of everything is boiled rice, *bhat*. Winter *aman*, harvested in hemanta, when "new rice appears all
-over the world", and summer *aus*; fine fragrant *shali* for the Deity and guests, coarse rice for every day; *atap*,
-husked without parboiling, for offerings and payasa[^14]. Rice is boiled in plenty of water and the gruel is poured
-off through the half-covered rim of the pot[^15]. With the rice come *dal* of mung, vegetables and greens. Advaita
-describes a brahmana's modest meal as "a little rice, soup, simple vegetables and spinach"[^16].
+Only Nimai ate before everybody. He spoiled a brahmana guest's dinner that way, twice running, and twice the kitchen
+had to be washed again[^13].
 
-The oil is mustard for everyday frying, and sesame; ghee from cow's milk is costly and festive — it is poured over the
-rice for the Lord and for guests[^17]. Pungency comes from black pepper, the forest long pepper *chai*, ginger and
-mustard; fragrance from turmeric, cumin, coriander, fennel, fenugreek and asafoetida (*hing*), and for the finest
-offerings camphor, clove and cardamom[^18]. Vaishnava cooking knows neither onion nor garlic. Chillies, potatoes and
-tomatoes did not exist here at all — they would come from America later; see the article "Without Chilli"
-(`no-chili`).
+There was another reckoning of purity as well, the ordinary one of brahmana houses. Rice and dal boiled in water are
+eaten at once and only among one's own, and by the next day they are unclean. What has been fried in ghee can be kept,
+taken on a journey and accepted from others[^14]. Every year Damayanti, the sister of Raghava Pandita, packed
+twelve months' food for the Lord in Puri, and nearly all of it is of this kind: rice fried in ghee and boiled in
+syrup, balls of coconut, of ginger, of fennel with coriander. It took three porters to carry Raghava's bags, the
+*jhali*[^15].
 
-Dairy is the great luxury of a Vaishnava table: milk is boiled down to thick *khira*, set into yoghurt (*dadhi*),
-skimmed for cream, clarified into ghee[^19]. "Father will soon come and bring thickened milk and bananas," Shachi sang
-to her son as she put Him to bed[^20].
+## Rice, and what goes with it
 
-### The Lord's favourite dishes
+They eat rice. Fine fragrant shali is for the Lord and for guests, on ordinary days it is something coarser. The
+winter rice, *aman*, is cut in November and December, and there is a summer one too, *aus*. For offerings and sweet
+dishes they take *atap*, rice husked without parboiling[^16]. A great deal of water goes into the pot and is then
+poured off with the lid held on[^17]. With the rice go mung dal, vegetables and greens. When Advaita was coaxing the
+Lord to His house at Shantipura, He promised "a handful of rice", "some plain vegetables, *dāl* and greens"[^18].
+What there really was we shall come to.
 
-Ask the biographies what Mahaprabhu loved most and they answer as one: **shak**, stewed leafy greens. When the Lord
-stayed in Shantipur after taking sannyasa, Advaita asked that Shachi herself cook for Him. "Knowing that the Lord
-loves shak, Shachimata prepared twenty kinds of it," and every dish in ten or twenty variations. She laid out the rice
-and vegetables in rows, placed tulasi buds on top and a beautiful seat in the centre. Seeing it, the Lord fell
-prostrate: "Even by smelling these dishes one gains devotion to Krishna," walked around the meal and sat down to eat.
-He ate the shak without stopping and, laughing, praised each kind: "This shak is called *achyuta* — whoever eats it
-gains attachment to Krishna. Patala, vastuka and kala give the company of Vaishnavas birth after birth, and salincha
-and helencha protect from disease"[^21].
+They fried in mustard oil and in sesame. Ghee was expensive, and it was poured on rice for the Deity and for
+guests[^19]. The heat came from black pepper, ginger, mustard and *chai*, a forest cousin of long pepper. There were
+turmeric, cumin, coriander, fennel, fenugreek and asafoetida, and for the best dishes camphor, cloves and
+cardamom[^20]. Vaishnavas do not eat onions or garlic. Chillies, potatoes and tomatoes had not reached Bengal yet,
+and there is a separate article about that (`no-chili`).
 
-The meal begins with the bitter. **Shukta** is vegetables stewed with bitter gourd, bitter greens or neem leaves,
-with pepper, ginger and mustard. Bitterness "wakes up" the digestion; Krishnadasa Kaviraja remarks that to the Lord
-shukta was sweeter than panchamrita, and Damayanti sent Him even dried bitter leaves for shukta in Puri — afraid that
-all the rich treats would upset His stomach[^22]. Then come **eggplant with young neem leaves**, **patol** fried with
-neem, **mocha-ghanta** of banana blossom (it is taken apart into "teeth" and the hard pistil removed from each floret —
-long women's work), **gourd simmered in milk**, the giant taro *manakachu*, fried dal cakes, sour dishes, and at the
-end **payasa**: rice simmered long in milk until thick, "the supreme food"[^23].
+Milk was boiled down until thick, set into yogurt, churned for butter, and the butter clarified into ghee[^21].
+"Nimai's father will come right now, bringing thickened milk and bananas," Shachi used to tell her little son to get
+Him to sleep[^22].
 
-## How it was served
+## Shak
 
-The plate is a fresh banana leaf. In the middle, a mound of rice with ghee; around it, little bowls folded from leaves
-or cut from the thick sheath of the banana stem, holding vegetables, dal, fried cakes; at the sides, pots of payasa,
-thickened milk and yoghurt; nearby a jug of cool water; on the edge of the leaf a pinch of salt and a slice of
-lime[^24]. One eats in order: bitter with rice, then greens, fried things, dal and vegetables, then sour, and sweets at
-the end[^25].
+What the Lord loved most was *shak*, stewed greens, and Shachi knew it. When He was staying at Shantipura after
+sannyasa, and Advaita asked that she should do the cooking, there were twenty kinds of shak. She set out the rice and
+vegetables in rows on both sides and put a seat in the middle. When the Lord saw this He bowed to the ground before
+the food, walked round it and sat down.
 
-Here is how such a table looked in Advaita's house in Shantipur, where the Lord came after sannyasa: the Acharya's
-wife cooked and Advaita offered it to Vishnu. Everything was divided into three parts: one was set before Krishna on a
-metal tray, the other two were laid out on whole, uncut leaves of a huge banana tree. In the middle of each leaf, a
-mountain of rice with ghee; around it crowded little pots — patol, gourd, manakachu, ginger salad, stewed greens, five
-kinds of shukta, eggplant with neem leaves, gourd in milk, banana-flower curry, sour fritters, sweet rice in new clay
-pots, jugs of thickened milk, yoghurt with sandesh; a hundred little bowls round each leaf, tulasi buds on everything,
-and by each tray a jug of fragrant water[^26].
+> Most glorious of all the dishes was the shak, for the Lord ate it without stopping.
 
-Hosts do not eat with their guests: they serve, adding again and again, and eat afterwards, the mistress of the house
-last of all. No one begins before the elder or the saint; one eats with the right hand, never touching another's
-leaf; afterwards one rinses the mouth and washes the hands, and the guest is offered betel and spices to freshen the
-mouth[^27]. The leftovers of ordinary food are impure, but the remnants of the Lord's meal — *shesha*, "the nectar of
-His lips" — are the greatest mercy: people wait for them and share them crumb by crumb[^28].
+Everyone was smiling by now, and He began to praise them one at a time. This shak is called achyuta, whoever eats it
+becomes attached to Krishna. Patala, vastuka and kala will have you living among Vaishnavas birth after birth, and
+salincha and helencha keep off disease[^23].
 
-## Shachi and the empty tray
+At Panihati Raghava Pandita cooked shak for Him too, and the Lord said He had never eaten any like it. In Puri
+Gadadhara picked some in his own garden, where nobody had planted it. The Lord said the same about that[^24].
 
-The most touching scene in this kitchen happened when Nimai was no longer in Navadvipa. Mahaprabhu Himself told of it
-in Puri. One day Shachi cooked a great feast: choice rice, half a dozen vegetable dishes, shak, banana-flower curry,
-fried patol with neem leaves, fresh ginger with lime, yoghurt, milk, sugar-candy — and offered it all to the household
-shalagrama. Then she took the tray of prasada on her lap and wept: "My Nimai loves all this so much. But Nimai is not
-here — who will eat it?" "I came at once and ate everything," says the Lord. Seeing the empty tray, Shachi wiped her
-tears and was bewildered: who ate it? Bala-Gopala? Did I imagine it? Did some animal eat it while I was crying? Or did
-I forget to serve it? She went to check the cooking pots — and the pots were full of rice and vegetables[^29].
+## From bitter to sweet
 
-This story is the key to Shachimata's whole kitchen. Everything here was cooked for the Lord, and the Lord, Who eats
-only what is offered with love, came and ate. Every object in this hut — the pot, the leaf, the little bowl, the pinch
-of salt on the edge of the leaf — is part of a service, not mere housekeeping.
+One begins with the bitter. *Shukta* is vegetables and roots stewed with bitter greens or neem leaves, with pepper,
+ginger and mustard, and it is supposed to make you hungry. Krishnadasa Kaviraja stands up for it: "Do not look down on
+it because it is only *śuktā*: the joy found in *śuktā* is not found even in *pañcāmṛta*." Damayanti packed that in
+the bags as well, dried and powdered, for fear that all the rich food would upset the Lord's stomach[^25].
 
-## Did you know?
+Then comes everything else. In spring the neem puts out soft reddish leaves, and eggplant is fried with them. *Patol*,
+a small striped gourd off a vine, is fried whole. *Mocha-ghanta* is made from the flower of the banana. It is picked
+apart into florets and the hard pistil is pulled out of every one. It is slow work and women do it, with oil on their
+fingers so as not to blacken them. Pumpkin is simmered in milk. *Manakachu* is a taro whose tuber weighs several kilos
+and whose leaf will keep the rain off you. After that something sour. And last of all *payasa*, rice cooked for a long
+time in milk[^26].
 
-- For the Lord in Shantipur Shachi cooked **twenty kinds of shak**, and He laughingly explained what each one
-  bestows[^21].
-- A Bengali meal begins **with the bitter** and ends with the sweet[^25].
-- Bengalis **never cooked twice in the same clay pot**, as the Dutchman Linschoten noted in 1596[^5].
-- *Mocha-ghanta* is made from **banana blossom**, removing the hard pistil from every floret[^23].
-- Weeping in separation from her son, Shachi found **an empty tray** — while the pots in the kitchen were still
-  full[^29].
-- Nothing is **tasted** in a Vaishnava kitchen: the Lord tastes first[^9].
+This order was not peculiar to Vaishnavas. In Mukundarama's *Chandi-mangala*, about 1590, the merchant's wife Khullana
+feeds her husband fifty dishes, and she too has pumpkin in milk, banana flowers and taro[^27].
+
+## On a banana leaf
+
+For a plate they take a banana leaf, rinse it, and throw it away afterwards. Rice with ghee is heaped in the middle.
+Round it go little cups folded from leaves or cut from the sheath of the banana stem, the kind Shridhara sold in
+Navadvipa. Yogurt, payasa and milk stand at the sides with a jug of water, and on the edge of the leaf there is a
+pinch of salt and a slice of lime[^28].
+
+At Advaita's house in Shantipura, where a handful of rice and plain vegetables had been promised, His wife cooked and
+He Himself offered it all to Vishnu. One share was put before Krishna on a metal dish, and two were laid out on uncut
+leaves of a huge banana. Each had about a hundred cups round it. Krishnadasa Kaviraja goes through them: patol,
+pumpkin, manakachu, five kinds of bitter things with pepper, eggplant with neem leaves, mocha-ghanta, pumpkin in milk,
+cakes of mung and of urad, coconut, payasa in new pots. Then he gives up: "I cannot describe all that they
+made"[^29]. The Lord would eat half of a cup, and Advaita would fill it again on the spot. Nityananda announced
+that He was still hungry and threw a handful of rice at Him[^30].
+
+The hosts eat afterwards, the lady of the house last. While the guests are sitting they are given more and more.
+Nobody starts before the eldest. One eats with the right hand, does not touch another person's leaf, and rinses the
+mouth at the end, and the guest is offered spices or betel[^31]. To finish somebody else's food is unclean. To
+finish the Lord's is happiness, and people waited for what He left and shared it out. Once in Puri Jagadananda Pandita
+made Mahaprabhu eat ten times as much as usual. The Lord went to rest, but left Govinda behind to see that Jagadananda
+had his dinner too. He gave what was left on the Lord's leaf to four others and ate last[^32].
 
 Cards for the article: mc-rannaghar, mc-chula, mc-fuel, mc-handi, mc-pot-heap, mc-hl-new-pot-every-time,
 mc-metal-ware, mc-shil-nora, mc-dhenki, mc-cooking-for-vishnu, mc-kitchen-purity, mc-kaccha-pakka, mc-raghava-jhali,
@@ -139,38 +138,35 @@ mc-rice-varieties, mc-rice-dal, mc-ghee-oil-salt, mc-spices, mc-hl-pungency-with
 mc-shukta, mc-nimba-begun, mc-patol, mc-mocha-ghanta, mc-dugdha-lau, mc-mankachu, mc-payasa, mc-banana-leaf-plate,
 mc-leaf-cups, mc-meal-serving, mc-hl-fifty-dishes, mc-eating-etiquette, mc-shesha-prasad, mc-guest-reception.
 
-[^1]: CB Adi 5.29–30, 5.48–49; card `mc-rannaghar` (a separate hut is reconstructed from the usual homestead plan).
-[^2]: CC Antya 13.55; card `mc-chula` (shape of the hearth from 19th-c. ethnography).
-[^3]: Card `mc-fuel` (reconstruction).
-[^4]: CB Adi 4.30–38, 4.101; cards `mc-handi`, `mc-dairy`.
-[^5]: Linschoten (1596) — after cards `mc-pot-heap`, `mc-hl-new-pot-every-time`; CC Adi 14.73–75.
-[^6]: CC Madhya 3.42; CC Adi 10.68; card `mc-metal-ware`.
-[^7]: Card `mc-shil-nora` (from 19th-c. ethnography).
-[^8]: Card `mc-dhenki`; *Shunya-purana*, ed. 1907, pp. 77–79 — our translation.
-[^9]: CC Madhya 3.41–42, 3.56; CB Adi 5.18–31; cards `mc-cooking-for-vishnu`, `mc-kitchen-purity`.
-[^10]: CC Madhya 4.119–121.
-[^11]: CB Adi 5.18–112.
-[^12]: K. T. Achaya, *Indian Food: A Historical Companion* (1994) — after card `mc-kaccha-pakka` (facts in our own
-    words); CC Antya 10.14–25.
-[^13]: CC Antya 10.13–40; card `mc-raghava-jhali`.
-[^14]: CC Madhya 3.44; CC Madhya 15.207–208; CC Antya 6.110; card `mc-rice-varieties`.
-[^15]: Card `mc-rice-varieties` (method from 19th-c. cookery books and the *Charaka*).
-[^16]: CC Madhya 3.39; card `mc-rice-dal`.
-[^17]: CC Madhya 3.44; CC Antya 6.72; card `mc-ghee-oil-salt`.
-[^18]: CC Madhya 3.46; CC Madhya 15.210; CC Antya 10.22–30; cards `mc-spices`, `mc-hl-pungency-without-chili`.
-[^19]: CC Madhya 3.53–54; card `mc-dairy`.
-[^20]: Lochana, Adi-khanda, pt. 2, vv. 121–124.
-[^21]: CB Antya 4.276–299; card `mc-shak`.
-[^22]: CC Madhya 3.46; CC Madhya 15.210; CC Antya 10.15–20; card `mc-shukta`.
-[^23]: CC Madhya 3.45–50, 3.53; CC Madhya 15.54–55, 15.211–213; cards `mc-nimba-begun`, `mc-patol`, `mc-mocha-ghanta`
-    (method from 19th-c. cookery books), `mc-dugdha-lau`, `mc-mankachu`, `mc-payasa`. The recipes mark what comes from
-    the biography and what from a 19th-c. book.
-[^24]: CC Madhya 3.43–44, 3.51–52; cards `mc-banana-leaf-plate`, `mc-leaf-cups`, `mc-meal-serving` (salt and lime on
-    the edge of the leaf — from 19th-c. descriptions).
-[^25]: Cards `mc-meal-serving`, `mc-hl-fifty-dishes`; Mukundarama, *Chandi-mangala* (c. 1590), ed. 1868, pp. 100–101 —
-    our translation.
-[^26]: CC Madhya 3.41–57. Of the jugs by the trays the original of 3.56 says *suvasita jala*, "fragrant water" (our
-    verse translation has "rose water").
-[^27]: CC Madhya 14.39–43; CC Antya 6.60–70; CC Antya 12.124–140; card `mc-eating-etiquette`.
-[^28]: CC Madhya 15.230–237; CC Antya 12.144–149; card `mc-shesha-prasad`.
-[^29]: CC Madhya 15.52–62.
+[^1]: CC Madhya 15.54–57, 15.66.
+[^2]: CC Madhya 15.58–66.
+[^3]: CB Adi 5.29–30, 5.48–49; card `mc-rannaghar` (a separate hut is a reconstruction from the layout of a homestead).
+[^4]: CC Antya 13.55; card `mc-chula` (the shape of the hearth from 19th-c. ethnography).
+[^5]: Card `mc-fuel` (reconstruction).
+[^6]: CB Adi 4.30–38; card `mc-handi`.
+[^7]: Linschoten (1596), after the cards `mc-pot-heap`, `mc-hl-new-pot-every-time`.
+[^8]: CC Madhya 3.42; card `mc-metal-ware`.
+[^9]: Card `mc-shil-nora` (from 19th-c. ethnography).
+[^10]: Card `mc-dhenki`; *Shunya-purana*, ed. 1907, pp. 77–79 (our translation).
+[^11]: CC Madhya 3.41–42, 3.56; CB Adi 5.18–31; cards `mc-cooking-for-vishnu`, `mc-kitchen-purity`.
+[^12]: CC Madhya 4.117–124.
+[^13]: CB Adi 5.18–112; card `mc-guest-reception`.
+[^14]: K. T. Achaya, *Indian Food: A Historical Companion* (1994), after the card `mc-kaccha-pakka` (facts in our own words; the description concerns 20th-c. northern India and the dharmashastras).
+[^15]: CC Antya 10.13–40; card `mc-raghava-jhali`.
+[^16]: CC Madhya 3.44, 15.207–208; CC Antya 6.110; card `mc-rice-varieties`.
+[^17]: Card `mc-rice-varieties` (the method from 19th-c. cookery books and the *Charaka*).
+[^18]: CC Madhya 3.39; card `mc-rice-dal`.
+[^19]: CC Madhya 3.44; CC Antya 6.72; card `mc-ghee-oil-salt`.
+[^20]: CC Madhya 3.46, 15.210; CC Antya 10.22–30; cards `mc-spices`, `mc-hl-pungency-without-chili`.
+[^21]: CC Madhya 3.53–54; card `mc-dairy`.
+[^22]: Lochana, Adi-khanda, pt. 2, vv. 121–124.
+[^23]: CB Antya 4.276–299; the verse quoted is 4.293, rendered from our Russian edition; card `mc-shak`.
+[^24]: CB Antya 5.84–90, 7.137–154.
+[^25]: CC Madhya 3.46, 15.210; CC Antya 10.15–20 (the verse quoted is 10.17); card `mc-shukta`.
+[^26]: CC Madhya 3.45–50, 3.53, 15.54–55, 15.211–217; cards `mc-nimba-begun`, `mc-patol`, `mc-mocha-ghanta` (the method from 19th-c. cookery books), `mc-dugdha-lau`, `mc-mankachu`, `mc-payasa`. The recipes mark what comes from the biographies and what from a 19th-c. book.
+[^27]: Mukundarama, *Chandi-mangala* (c. 1590), ed. 1868, pp. 100–101 (our translation); card `mc-hl-fifty-dishes`.
+[^28]: CC Madhya 3.43–44, 3.51–56; CB Adi 12.195, 12.202; cards `mc-banana-leaf-plate`, `mc-leaf-cups`, `mc-meal-serving` (salt and lime on the edge of the leaf from 19th-c. descriptions).
+[^29]: CC Madhya 3.41–57; the verse quoted is 3.54. For the cups the original of 3.52 has *pañcāśa pañcāśa*, "fifty and fifty".
+[^30]: CC Madhya 3.88–98.
+[^31]: CC Madhya 14.39–43; CC Antya 6.60–70, 12.140; card `mc-eating-etiquette`.
+[^32]: CC Antya 12.124–149; card `mc-shesha-prasad`.
