@@ -1,157 +1,178 @@
 <!-- GauraLila · article · id: art-childhood-nimai · language: en · pair: childhood-nimai.ru.md
      Cards for the article — at the end (ids mc-…). Sources — in the footnotes. -->
 
-# Nimai's childhood: rites and games
+# The Moon out of the Sky
 
-*An eclipse on the night of His appearance, a bitter protective name, the first rice, chalk in the hand, a snake in
-the courtyard and a gang of boys at the Ganges. How a child was raised in Navadvipa, and what kind of child the Lord
-Himself was.*
+*Nimai's childhood, from the night of the eclipse to the sacred thread: the rites performed over a child in Navadvipa,
+what they feared for Him, and what He got up to.*
 
-Mahaprabhu's childhood lilas are the most homely in all the biographies. There are no kings and no debates in them:
-only Jagannatha Mishra's courtyard, the neighbour women, the ghat and the river. Yet every step here is framed by a
-rite, and every prank lands on someone's morning puja. To enter these lilas, one needs to know the Bengali child's
-year, from the lying-in hut to the sacred thread.
+Nimai saw a bird in the sky and demanded that somebody catch it. Nobody could, and He rolled in the dust. Another time
+He wanted the moon, or a star at least, and when He was refused He beat the ground with His hands and feet[^1]:
+
+> They all tried to quiet the little one and took Him in their arms, but Vishvambhara would not be calmed and went on
+> demanding, "Give it to Me! Give it!"
+
+One thing worked. Someone would start clapping and singing the names of Hari, and Nimai went quiet at once. So there
+was singing in Jagannatha Mishra's house almost without a break, and there had been since the day He was born.
+Vrindavana Dasa says that was why He cried, to make them sing[^2].
+
+Once even singing did not help. They asked Nimai what it was He wanted, and He explained. It was ekadashi, two
+brahmanas called Jagadisha and Hiranya had food ready for Vishnu, and He had to eat it, and then He would stop. Shachi
+said that such things are not done. But the brahmanas, when they were told, were delighted and brought it all round
+themselves[^3].
 
 ## The night of the eclipse
 
-The Lord appeared on the evening of the full moon of Phalguna in the year 1407 of the Shaka era, that is, in 1486; the
-moon stood in Leo, and Leo was rising in the east[^1]. And then, says Kaviraja Gosvami, "the dark planet Rahu
-eclipsed the full moon": there was no need for the spotted moon to shine once the spotless moon of Gaurachandra had
-risen[^2].
+He was born on the evening of the full moon of Phalguna in the year 1407 of the Shaka era, our 1486. The moon was in
+Leo, and Leo was rising[^4]. When the spotless moon of Gaurachandra had risen, writes Krishnadasa Kaviraja, what
+use was the spotted one? So Rahu covered it up[^5].
 
-That eclipse was real. A calculation of the sky that night shows that on Saturday, 18 February 1486 (Julian
-calendar), there was a total lunar eclipse over Navadvipa. The moon rose around six in the evening, almost as the sun
-set; around nine the shadow fell on it, the total phase lasted roughly from 22:13 to 23:11, and the moon stood high in
-sidereal Leo, while the Phalguna purnima ended at the very moment of the eclipse[^3]. The calculation does not give
-the hour of the appearance. It only shows what the sky looked like.
+That eclipse can be calculated, and we have looked at what the sky was doing. On 18 February 1486, a Saturday, the
+moon came up over Navadvipa about six in the evening. Shortly before nine the shadow touched it, and from 22:13 to
+23:11 it was covered completely, standing high in the sky. The full-moon tithi ended at 22:38, in the middle of
+totality[^6]. The calculation cannot tell us the hour of the birth. The *Chaitanya-charitamrita* has evening,
+Murari Gupta has midnight[^7].
 
-For a Bengali, an eclipse is the time to run to the Ganges. Custom says to bathe in those hours, repeat the names of
-God and give gifts[^4]. So that night all Nadia streamed to the river crying "Hari!" Hindus sang the holy names, and
-Muslims mimicked them and so repeated the name too; women gave the trilling *ulu-ulu* cry with their tongues, with
-which Bengal greets every auspicious event[^5]. Advaita, Haridasa and Srivasa bathed in the Ganges and gave gifts,
-without yet understanding why their hearts were rejoicing[^6].
+When Rahu covers the moon a Hindu goes to the river. He bathes, repeats the name of God and gives away what he
+can[^8]. So all Nadia was running to the Ganga, and people were crying "Hari" who had never said it in their
+lives. Muslims laughed at the Hindus and mimicked them, and that came out as "Hari" too. The women raised the
+*ulu-ulu*, the trilling call with which Bengal greets anything good[^9]. At Shantipura Advaita Acharya and Haridasa
+were laughing and dancing, and nobody could see why[^10].
 
-It was an unsettled year. Sultan Fath Shah ruled in Gauda; the very next year he would be killed in a palace coup,
-and for several years the throne would pass to the Abyssinian guards[^7]. But in Navadvipa that night, people sang.
+Fath Shah ruled in the capital. A year later his own eunuchs killed him[^11]. The drought that lay on the country
+round about ended when the boy was born[^12].
 
-## The lying-in room and the first days
+## The first month
 
-Childbirth took place in a special room or a hastily built hut, the *sutika-ghar*. Mother and baby lived there for
-about a month, away from the kitchen and the housework, since that time counted as ritually impure[^8]. Right after
-the birth, Srivasa Thakura and Chandrashekhara Acharya performed the birth rite according to scripture, and guests
-came to see the baby carrying trays of gifts. Jagannatha Mishra, a poor brahmin, gave away to brahmins, singers,
-dancers and the poor everything he had received; no one left without a present[^9]. Drummers, flute players and
-trumpeters came, and according to the biographies the gandharvas sang in the sky too[^10].
+Shachi gave birth in a separate room or hut, the *sutika-ghar*, and by custom stayed there with the child for about a
+month[^13]. Chandrashekhara Acharya and Shrivasa Thakura performed the birth rite. So many people came that, in
+Krishnadasa Kaviraja's words, no one knew who was arriving, who was leaving and who was singing. There were drums,
+flutes, horns. Jagannatha Mishra gave the brahmanas, singers and beggars all that had been given to him and all that
+was in the house[^14].
 
-The baby's grandfather, the learned astrologer Nilambara Chakravarti, cast the horoscope at once: the moon in Leo,
-Leo rising, all the planets strong, the signs of a great king. On that happy day nobody mentioned sannyasa[^11]. On
-the eighth day, Lochana dasa tells us, the children were given "eight kinds of beans", a custom that survives in
-Bengal to this day; on the ninth night the music played again[^12].
+The grandfather, Nilambara Chakravarti, a good astrologer, drew up the horoscope and found the signs of a great king
+in it. There was another brahmana present who foretold that the boy would save the world. He also saw that He would
+become a sannyasi, but on a day like that he thought it better not to say so[^15].
 
-The baby was guarded in every way. His family stayed by Him day and night: some sang mantras of Vishnu, others walked
-round the house "binding" the ten directions with mantras. When an invisible god who had come to see the Lord flitted
-past like a shadow, they all shouted "Thief! Catch the thief!" and began calling on Nrisimha[^13]. Every day Shachi
-rubbed her son's little body with fragrant oil and turmeric, lined His eyes with kajal, and drew a tilaka of yellow
-gorochana on His forehead[^14].
+On the eighth day the children were given "eight kinds of pulses", and on the ninth night the music played
+again[^16]. Bengalis still hand out the pulses on the eighth day.
 
-## Sita Thakurani's gifts
+The baby was never left alone for a minute. Some recited mantras of Vishnu, some walked round the house "tying it up"
+with mantras on every side. Once a shadow slipped past, and they all shouted, "Thief! Stop thief!" and called on
+Nrisimha. It was one of the gods, come to look at the Lord. The rest of the gods, says Vrindavana Dasa, were standing
+there unseen and laughing[^17]. Every day Shachi rubbed her son with oil and turmeric, blackened the rims of His
+eyes and put a tilaka of yellow gorochana on His forehead[^18].
 
-One day Sita Thakurani, Advaita Acharya's wife, came from Shantipur in a covered palanquin with her maids. Her gifts
-are the most detailed list in the biographies: gold bangles for arms and legs, coins and necklaces, a tiger's claw set
-in gold, little belts of silk and lace, embroidered saris, silk baby clothes, and in baskets durva grass, unhusked
-rice, turmeric, sandal paste, vermilion and cloth[^15]. A tiger's claw was hung round a child's neck as an amulet;
-tigers then lived in the jungles of Bengal, and everyone knew such a gift[^16]. Sita touched the baby's head with
-fresh grass and rice, saying "May both brothers live long!", and, according to Kaviraja Gosvami, it was she who named
-Him Nimai, to protect Him from witches and evil spirits[^17].
+When the month was over the women led her to the Ganga with music. They bathed, honoured Ganga and Shashthi, who looks
+after children, and at home Shachi gave everyone puffed rice, bananas, oil, sindura and betel[^19].
 
-## A bitter name
+## Why Nimai
 
-Shachi and Jagannatha had lost one daughter after another. So the women advised giving the boy a "bitter" name,
-*Nimai*, from the bitter neem tree: evil powers will not covet what is bitter[^18]. According to Lochana, Shachi told
-the neighbour women: "The boy is not mine. Call Him your own and bless Him"[^19]. The brahmins, for their part, named
-the baby *Vishvambhara*, "He who sustains the world", since at His birth a drought ended and rain fell. It was decided
-that He would have both names[^20].
+Shachi had lost eight daughters, one after another[^20]. They trembled over the boy. "The boy is not mine —
+call Him your own and bless Him," she says to the neighbours in Lochana Dasa, to put fate off the scent[^21].
+That is why He got a bitter name, from the neem tree. Evil things have no taste for what is bitter. Who thought of it
+is told in two ways. In Vrindavana Dasa it is the women's advice, and in Krishnadasa Kaviraja it is Sita Thakurani,
+Advaita Acharya's wife. She came from Shantipura in a covered palanquin and brought gold bangles, necklaces, coins,
+silk clothes and a tiger's claw set in gold, the kind that is hung on children against the evil eye. She laid durva
+grass and rice on the baby's head, wished both brothers a long life and called Him Nimai[^22].
 
-The biographies disagree about when the naming took place: Vrindavana dasa puts it soon after the first month, Lochana
-dasa on the day of the first rice, and the jurist Raghunandana prescribes the eleventh day[^21]. The sources do not
-always agree, and there is no need to argue with them: each author has kept his own touch of that day.
+The pandits proposed another name. The rain had come and people were no longer going hungry, so let Him be
+Vishvambhara, "sustainer of the world". It was settled that He would have both[^23]. The biographies differ
+about the day, too. Vrindavana Dasa puts the rite soon after the first month, and Lochana Dasa on the day of the first
+rice, at six months. The jurist Raghunandana wanted the name given on the eleventh day[^24].
 
-After a month the mother first came out of the lying-in room with her child. Shachi went to the Ganges with the women,
-with singing and music; they bathed, honoured Ganga and the goddess Shashthi, guardian of children, and at home Shachi
-gave the women puffed rice, bananas, oil, sindur, areca and betel[^22].
+## Rice, coins and a book
 
-## First rice and the choice of a book
+A child gets his first rice at about six months. Jagannatha Mishra held a feast and they dressed his son up, with
+bracelets on His arms and wrists, pearls round His neck, a gold chain at His waist and anklets on His feet[^25].
 
-At about six months a child is given rice for the first time, the *annaprashana*. Lochana describes how Mishra held a
-feast: the baby was dressed in armlets and bracelets, a pearl necklace, a gold chain round the waist and anklets[^23].
-At such a time it was also customary to guess the child's inclinations. Rice, grain, books, coins, gold and silver
-were laid out before Him: "Vishvambhara, choose what You like." Without a glance at the rest, the baby hugged the
-*Srimad-Bhagavatam*. The women cried "Jaya!": He will be a great scholar. Someone else said: a great Vaishnava[^24].
+There was also a way of finding out what a child would grow up to be. They laid rice, grain, books, coins, gold and
+silver in front of Nimai, and His father told Him to choose. He hugged the *Srimad-Bhagavatam*. The women cried
+"Glory!" and decided He would be a scholar. Somebody said, a Vaishnava[^26].
 
-## Crawling
+## Crawling and walking
 
-When Nimai was learning to walk, His parents saw in His footprints on the floor the marks of Vishnu: flag,
-thunderbolt, conch, disc and fish. Mishra thought they were the footprints of Krishna Himself from the household
-shalagrama-shila, but when Shachi was nursing her son she saw the same marks on His feet[^25]. Crawling, He grabbed
-everything, fire or snake alike. Once a snake crept into the house; the baby seized it and lay down on its coils. The
-grown-ups shouted "Garuda! Garuda!", the parents wept, the snake slid away, and the family tied an amulet on the child,
-recited blessings and sprinkled Him with water from Vishnu's feet. Someone said: "That was the king of serpents
-himself", Ananta[^26].
+When He crawled He grabbed whatever He could reach, even fire. A snake got into the house, and He caught it, and when
+it coiled up He lay down on top. The grown-ups screamed "Garuda! Garuda!" The snake left, and Nimai went crawling
+after it. They put a charm on Him and sprinkled Him with water from Vishnu's feet. One man reasoned that it must have
+been the king of snakes himself, and so no harm was done. Vrindavana Dasa knows who it was: Ananta[^27].
 
-The child ran about naked, with a belt of little bells, a necklace and bracelets[^27]. It was for these ornaments that
-thieves carried Him off. They put Him on their shoulders saying "Let's go home!", gave Him a sandesh and carried Him
-through crowded Navadvipa. But they lost their way, set Him down by Mishra's house, where the family was already
-searching for the baby in tears, and fled, deciding that "the goddess Chandi had saved them". The neighbours wanted to
-give whoever brought the child back a new silk turban[^28]. And once His parents heard the jingling of bells from His
-feet when He was wearing no bells at all[^29].
+He wore no clothes, but He had bells on a cord round His waist[^28], and the gold on Him was real. It was for the
+gold that He was stolen. How the thieves put Nimai on their shoulders, treated Him to sandesh, and carried Him back to
+His father themselves is told in the article on Mishra's house (`mishra-house`). Afterwards the thieves embraced and
+agreed that the goddess Chandi had saved them. The family wanted to give a silk turban to whoever had found the child,
+and kept looking for someone to give it to[^29].
 
-He would cry on purpose so that the women would sing the names of Hari, and laugh when they sang[^30]. That was
-Mahaprabhu's first kirtan.
+The brahmana guest, whose rice for Krishna Nimai had eaten twice, was persuaded to cook a third time. It was getting
+on for midnight. The house fell asleep, and the brahmana again saw the boy beside his offering and again cried out.
+"You called Me yourself," said Nimai. And the brahmana saw the One he had been calling, with a flute and a peacock
+feather, and Vrindavana around Him, kadamba trees and cowherds. The Lord told him to say nothing, went back to His
+room and fell asleep. The shouts woke the household, and they were glad their guest had got his supper at
+last[^30].
 
-## Pranks
+## Earth, pots and a puppy
 
-The childhood pranks in the biographies are recognisable even today. Shachi left her son a tray of puffed rice and
-sweets, and He secretly ate earth instead. "You gave Me earth yourself," He cried, "rice and sweets are the same
-earth!" His mother answered Him in her own way: a pot is made of clay, yet water poured on the ground just soaks
-away[^31]. With His friends He climbed into neighbours' houses for treats and fought with other boys, and when He was
-scolded He smashed the pots and jars at home; afterwards Shachi would take Him on her lap[^32]. Once He sat on a heap
-of discarded pots in the rubbish pit, and when His mother reproached Him for touching impure things, He gave her a
-whole teaching on pure and impure[^33]. And when Mishra lost patience and scolded his son severely, that night he
-dreamt of a brahmin who told him: "You do not know who your son is"[^34].
+Shachi put a dish of puffed rice and sweets in front of her son and went off to her work. When she came back He was
+eating earth. She took it away and He cried: rice and sweets are earth too, only in another form, so why are you
+scolding Me? Shachi was equal to that[^31]:
 
-According to Lochana, the boys once found a puppy, and Nimai tied it with a rope by the clay plinth of the hut. Shachi
-was horrified: a brahmin's son playing with a dog! The puppy was let go[^35]. Her horror is easy to understand: in a
-brahmin household a dog was considered unclean.
+> In a pot, which is a transformation of earth, I fill and carry water; but when I pour water on a lump of earth, it
+> soaks away.
 
-## Chalk in the hand and the thread
+Nimai agreed, and said He would not do it again.
 
-Schooling began with a rite. On an auspicious day the father puts a piece of chalk in the child's hand, and the child
-traces the first letters on the ground or on a board. So Mishra solemnly put chalk in his son's hand, and within a few
-days Nimai knew all the letters and their combinations[^36]. Later He came home from school covered in dust, with His
-books and drops of ink on His golden skin[^37].
+He made promises easily. He got into the neighbours' houses with His friends and ate the best of what was there, and
+if there was nothing He broke the pots. When they caught Him He fell at their feet: let Me go, I won't do it any more.
+No one could manage to be angry with Him[^32]. When He was scolded at home He smashed all the jars there
+too[^33].
 
-After school, the Ganges. At midday the boys ran to the river, swam, dived and splashed. Nimai and His gang drenched
-the brahmins reciting the gayatri waist-deep in the water, stole flower baskets and dry clothes, mixed up the men's and
-women's clothes, and threw prickly *okada* seeds into the girls' hair. The brahmins went to complain to His
-father[^38]. The neighbourhood girls came to the Ganges to worship the gods for good husbands, and Nimai sat down
-beside them: "Worship Me, and I'll give you the best husbands!" Then He ate their offerings. The girls were angry "for
-show", and glad of His blessing[^39].
+The puppy He brought home Shachi quietly let go. Lochana Dasa tells what became of it. It danced through Nadia crying
+"Radha-Krishna, Govinda!", and then a golden chariot came down for it and took it to Goloka[^34].
 
-Childhood ended with two events. When their father planned to marry off the elder brother Vishvarupa, he left home and
-took sannyasa, and Nimai comforted His parents: "I will serve you in his place"[^40]. Then, in an auspicious month, on
-an auspicious day and hour, Nimai received the sacred thread. The women sang of Krishna, mridangas and flutes played,
-and the boy went from house to house with a staff and a bag, begging alms like a brahmachari student. Everyone saw in
-Him Lord Vamana, and the women smilingly put gifts into His bag[^41].
+## School and the Ganga
 
-## Did you know?
+On a good day His father put a piece of chalk in His hand, and Nimai wrote His first letters. That is still how
+children begin. Within a few days He was writing the names of Krishna. Soon afterwards they pierced His ears and
+shaved His head[^35].
 
-- There really was a total lunar eclipse over Navadvipa on the night the Lord appeared: the calculation gives
-  18 February 1486, with the total phase from about 22:13 to 23:11[^3].
-- "Nimai" is a bitter protective name from the neem tree: Shachi had lost daughters before Him[^18].
-- Choosing among rice, coins, gold and books, the baby hugged the *Srimad-Bhagavatam*[^24].
-- The thieves who carried Nimai off for His ornaments brought Him straight back to Mishra's house[^28].
-- Little Nimai cried on purpose so that the women would sing the names of Hari[^30].
-- On the day of His upanayana, the boy Nimai with staff and bag reminded everyone of Lord Vamana[^41].
+He came out of school covered in ink and jumped straight into the Ganga with the other boys. One day a crowd collected
+with complaints, and Vrindavana Dasa took them all down. One man had been standing waist-deep reciting the gayatri
+when Nimai pulled him under by the legs. He had gone off with another's basket of flowers and a third's *Gita*. He had
+eaten a fourth man's offering to Vishnu, and told him into the bargain that the One it was meant for had come in
+person and eaten it. He had swapped the men's clothes with the women's. The girls went to Shachi separately. He had
+thrown itching seeds in one girl's hair and announced to another that He would marry her. "We have heard about the
+doings of Maharaja Nanda's son," they said, "and your Nimai's are exactly like them." Shachi promised to tie Him up
+and beat Him. Mishra set out to look for Him, but those same girls warned Nimai that His father was coming[^36].
+
+Smaller girls prayed on the bank for good husbands. He would sit down next to them. Worship Me, He said, Ganga and
+Durga are My maidservants. He put on their garland and ate their bananas. If a girl would not hand over hers, He
+promised her an old husband with four wives. They took fright and brought it back[^37].
+
+## The thread
+
+It was decided to find a wife for the elder brother, Vishvarupa. When He heard of it He left home and became a
+sannyasi. Nimai told His parents that He would look after them now[^38].
+
+Jagannatha Mishra grew afraid for his second son. Vishvarupa had read all the scriptures and seen what this world is
+worth, the younger one would read them and go as well. So he forbade Nimai to study: "Better that He should stay
+ignorant, but live at home"[^39]. Nimai obeyed, and began breaking everything that came to hand, and then settled
+Himself behind the house on the heap of discarded pots, black with soot. Shachi told Him to come down, it was an
+unclean place. How should I know that, He answered, if you don't let Me learn? And He explained to her that no place
+is unclean where He is, and that these pots, besides, had been used to cook for Vishnu. He came down when the
+neighbours had taken His side and His mother pulled Him off by the arm[^40]. The neighbours talked His father round
+as well. Krishna will do what He wants in any case, they said, so let the boy study, and it is time He had His thread.
+
+They chose the best month, day and hour. Women sang, mridangas, shawms and flutes played, brahmanas recited hymns.
+Then the new student did what new students do: He took a staff, hung a bag over His shoulder and went out for alms.
+Everyone who looked at Him thought of Vamana, and the women smiled and put in His bag whatever they could[^41].
+
+And His father did scold Him. Once he scolded so hard that an angry brahmana appeared to him that night in a dream:
+you don't know who your son is, that's why you shout at Him. He may be a god or a great sage, said Jagannatha Mishra,
+but now He is my son. But if He has known everything from birth, what are you going to teach Him?[^42]
+
+> Even if my son is Nārāyaṇa—why not?—still, it is a father’s *dharma* to teach his son.
+
+The brahmana went away pleased.
 
 Cards for the article: mc-eclipse-bath, mc-ulu-dhvani, mc-birth-music, mc-sutika-ghar, mc-jatakarma, mc-horoscope,
 mc-ashta-kalai, mc-protective-mantras, mc-oil-turmeric-kajal, mc-sita-gifts, mc-tiger-claw, mc-durva-blessing,
@@ -159,45 +180,45 @@ mc-name-nimai, mc-namakarana, mc-nishkramana, mc-auspicious-gifts, mc-annaprasha
 mc-child-ornaments, mc-child-dress, mc-child-thieves, mc-child-mischief, mc-puppy, mc-vidyarambha, mc-ganga-boyhood,
 mc-upanayana
 
-[^1]: CC Adi 13.89–90.
-[^2]: CC Adi 13.91–92.
-[^3]: The eclipse is calculated from the NASA Canon (no. 08401; local mean time of Navadvipa); the tithi and the position of the moon, from a calendar calculation.
-[^4]: Card `mc-eclipse-bath`.
-[^5]: CC Adi 13.93–96; card `mc-ulu-dhvani`.
-[^6]: CB Adi 3.2–5; CC Adi 13.98–103.
-[^7]: Table of rulers, years 1486–1487.
-[^8]: CB Adi 4.17–18; CC Adi 13.118; the arrangement of the room after ethnography; card `mc-sutika-ghar`.
-[^9]: CC Adi 13.104, 13.108–110; CB Adi 3.32–33; card `mc-jatakarma`.
-[^10]: CB Adi 2.211, 3.33; CC Adi 13.106, 13.109; card `mc-birth-music`.
-[^11]: CB Adi 3.9–31; CC Adi 13.88–90; card `mc-horoscope`.
-[^12]: Lochana dasa, *Chaitanya-mangala*, Adi-khanda, ch. 1, v. 84; card `mc-ashta-kalai`.
-[^13]: CB Adi 4.6–17; card `mc-protective-mantras`.
-[^14]: Lochana, Adi-khanda, ch. 1, vv. 85, 87; card `mc-oil-turmeric-kajal`.
-[^15]: CC Adi 13.111–114; card `mc-sita-gifts`.
-[^16]: CC Adi 13.113; the amulet's meaning is folk belief; card `mc-tiger-claw`.
-[^17]: CC Adi 13.116–117; card `mc-durva-blessing`.
-[^18]: CC Adi 13.117; CB Adi 4.45, 4.50; Murari Gupta, *Kadacha* 1.2.5; card `mc-name-nimai`.
-[^19]: Lochana, Adi-khanda, ch. 1, vv. 82–83.
-[^20]: CB Adi 4.41–52; card `mc-namakarana`.
-[^21]: CB Adi 4.41–52; CC Adi 14.18–20; Lochana, Adi-khanda, ch. 2, v. 103; Raghunandana, *Samskara-tattva*; card
-    `mc-namakarana`.
-[^22]: CB Adi 4.17–22; CC Adi 13.118; cards `mc-nishkramana`, `mc-auspicious-gifts`.
-[^23]: Lochana, Adi-khanda, ch. 2, vv. 103–108; card `mc-annaprashana`.
-[^24]: CB Adi 4.53–57; card `mc-object-choice`.
-[^25]: CC Adi 14.7–11.
-[^26]: CB Adi 4.66–74.
-[^27]: CB Adi 4.65; CB Adi 7.39; cards `mc-child-dress`, `mc-child-ornaments`.
-[^28]: CB Adi 4.108–133; CC Adi 14.38; card `mc-child-thieves`.
-[^29]: CC Adi 14.78–79.
-[^30]: CC Adi 14.22.
-[^31]: CC Adi 14.24–32.
-[^32]: CC Adi 14.40–44; card `mc-child-mischief`.
-[^33]: CC Adi 14.72–75.
-[^34]: CC Adi 14.83–85.
-[^35]: Lochana, Adi-khanda, ch. 3, vv. 284–322; card `mc-puppy`.
-[^36]: CC Adi 14.94; CB Adi 6.2; card `mc-vidyarambha`.
-[^37]: CB Adi 6.46, 6.112–113.
-[^38]: CB Adi 6.47–99; CB Adi 8.40–49; card `mc-ganga-boyhood`.
-[^39]: CC Adi 14.48–56.
-[^40]: CC Adi 15.11–15; CB Adi 7.72–77.
-[^41]: CB Adi 8.7–22; card `mc-upanayana`.
+[^1]: CB Adi 6.10–12. Passages from CB are rendered from our Russian edition.
+[^2]: CB Adi 4.8–9, 4.24–28, 6.13–15; CC Adi 14.22.
+[^3]: CB Adi 6.16–40; CC Adi 14.39.
+[^4]: CC Adi 13.89–90.
+[^5]: CC Adi 13.91–92.
+[^6]: Calculated from the NASA eclipse canon (no. 08401), Navadvipa mean time, Julian date; event `hv-1486-lunar-eclipse-advent`.
+[^7]: CC Adi 13.89; Murari 1, sarga 5, v. 16.
+[^8]: CB Adi 3.2–5; card `mc-eclipse-bath`.
+[^9]: CB Adi 3.2–5; CC Adi 13.95–96; card `mc-ulu-dhvani`.
+[^10]: CC Adi 13.99–101.
+[^11]: Events `hv-1481-fath-shah`, `hv-1487-shahzada-coup`.
+[^12]: CB Adi 4.47; event `hv-1486-drought-advent`.
+[^13]: CB Adi 4.17–18; card `mc-sutika-ghar` (a separate hut from ethnography).
+[^14]: CC Adi 13.104–109; CB Adi 3.33; cards `mc-jatakarma`, `mc-birth-music`.
+[^15]: CB Adi 3.9–31; CC Adi 13.88–90; card `mc-horoscope`.
+[^16]: Lochana, Adi-khanda, pt. 1, v. 84; card `mc-ashta-kalai`.
+[^17]: CB Adi 4.6–17; card `mc-protective-mantras`.
+[^18]: Lochana, Adi-khanda, pt. 1, vv. 85, 87; card `mc-oil-turmeric-kajal`.
+[^19]: CB Adi 4.18–22; CC Adi 13.118; cards `mc-nishkramana`, `mc-auspicious-gifts`.
+[^20]: CC Adi 13.72; Murari 1, sarga 2, v. 5. Lochana Dasa has seven.
+[^21]: Lochana, Adi-khanda, pt. 1, vv. 82–83.
+[^22]: CB Adi 4.45; CC Adi 13.111–117; cards `mc-name-nimai`, `mc-sita-gifts`, `mc-durva-blessing`, `mc-tiger-claw` (what the claw was for is popular belief).
+[^23]: CB Adi 4.46–50.
+[^24]: CB Adi 4.41–52; CC Adi 14.18–20; Lochana, Adi-khanda, pt. 2, v. 103; Raghunandana, *Samskara-tattva*; card `mc-namakarana`.
+[^25]: Lochana, Adi-khanda, pt. 2, vv. 103–108; cards `mc-annaprashana`, `mc-child-ornaments`.
+[^26]: CB Adi 4.53–57; card `mc-object-choice`.
+[^27]: CB Adi 4.66–75.
+[^28]: CB Adi 4.65, 7.39; card `mc-child-dress`.
+[^29]: CB Adi 4.108–135; CC Adi 14.38; card `mc-child-thieves`.
+[^30]: CB Adi 5.102–160; CC Adi 14.37.
+[^31]: CC Adi 14.24–35; the verse quoted is 14.32.
+[^32]: CB Adi 4.100–106; CC Adi 14.40; card `mc-child-mischief`.
+[^33]: CC Adi 14.41–44.
+[^34]: Lochana, Adi-khanda, pt. 3, vv. 283–315; pt. 4, vv. 324–345; card `mc-puppy`.
+[^35]: CC Adi 14.94; CB Adi 6.1–5; card `mc-vidyarambha`.
+[^36]: CB Adi 6.46–93; the verse quoted is 6.80; card `mc-ganga-boyhood`.
+[^37]: CC Adi 14.48–60.
+[^38]: CC Adi 15.11–15; CB Adi 7.70–73.
+[^39]: CB Adi 7.121–149; the verse quoted is 7.127.
+[^40]: CB Adi 7.151–202. In CC Adi 14.72–75 and in Murari (1, sarga 6, vv. 13–18) the incident stands by itself, with no ban on studying.
+[^41]: CB Adi 8.7–20; card `mc-upanayana`.
+[^42]: CC Adi 14.83–91; the verse quoted is 14.89.
