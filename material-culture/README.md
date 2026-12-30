@@ -71,7 +71,7 @@ cowshed|backyard|pond|fence|lane`, `ganga-ghat`, `navadvipa/...`).
 **Переводы первоисточников** (`primary/`, только перевод RU + EN): Мукундарам, «Чанди-мангал», изд. 1868 — 7 частей
 (`primary/chandimangal/01-kitchen.md` … `07-intro.md`; ссылки в карточках — по печатной нумерации, см. README перевода);
 «Шунья-пурана», изд. 1907 — 3 части (`primary/shunya-purana/01-rice.md`, `02-dharma-rites.md`, `03-rushma.md`).
-**Статьи:** `articles/smarta-vaishnava.ru.md` / `.en.md` — «Смарты и вайшнавы». **История:** `history/` — 85 событий
+**Статьи:** `articles/smarta-vaishnava.ru.md` / `.en.md` — «Поминальное блюдо для Харидаса» (смарты и вайшнавы). **История:** `history/` — 85 событий
 1480–1540 и 40 лиц (`events.yaml`, `persons.yaml`).
 
 | Рубрика | Карточек | epoch / hagiography / later-reconstruction | Файлы |
