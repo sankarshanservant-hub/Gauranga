@@ -1,7 +1,7 @@
 <!-- GauraLila · article · id: art-sounds-animals · language: en · pair: sounds-animals.ru.md
      Cards for the article — at the end (ids mc-…). Sources — in the footnotes. -->
 
-# Ten Panas for a Dog
+# Shivananda's Dog
 
 *The animals around Mahaprabhu and His companions: dogs, crows, koels, cows, jackals, crocodiles, tigers. Which of
 them are heard in Bengal by day and by night, and what the biographies tell of them.*

@@ -1799,6 +1799,9 @@
   "mc-jagannatha-sweets",
   "mc-laphra"
  ],
+ "cc-2041": [
+  "mc-gundicha-cleaning"
+ ],
  "cc-2043": [
   "mc-hbv-prabodhini-ratha"
  ],
@@ -2055,6 +2058,7 @@
   "mc-jharikhanda-animals"
  ],
  "cc-2115": [
+  "mc-jharikhanda-animals",
   "mc-pilgrim-on-foot"
  ],
  "cc-2116": [
@@ -2068,6 +2072,7 @@
   "mc-tiger"
  ],
  "cc-2117": [
+  "mc-jharikhanda-animals",
   "mc-lodging-on-road"
  ],
  "cc-2118": [
@@ -2077,7 +2082,8 @@
   "mc-varanasi"
  ],
  "cc-2121": [
-  "mc-mathura"
+  "mc-mathura",
+  "mc-vraja-forests"
  ],
  "cc-2122": [
   "mc-mathura",
@@ -2110,12 +2116,14 @@
  ],
  "cc-3003": [
   "mc-govardhana-gopala",
-  "mc-hl-lord-in-hiding"
+  "mc-hl-lord-in-hiding",
+  "mc-vraja-forests"
  ],
  "cc-3004": [
   "mc-govardhana-gopala",
   "mc-hl-lord-in-hiding",
-  "mc-muslims-in-the-lilas"
+  "mc-muslims-in-the-lilas",
+  "mc-vraja-forests"
  ],
  "cc-3005": [
   "mc-govardhana-gopala",
@@ -2394,6 +2402,7 @@
  ],
  "cc-4033": [
   "mc-ghata-pata-logic",
+  "mc-kayastha-scribe",
   "mc-landlord-estate",
   "mc-leprosy",
   "mc-revenue-collector"
@@ -2485,7 +2494,6 @@
   "mc-letters-riddles"
  ],
  "cc-4071": [
-  "mc-kayastha-scribe",
   "mc-landlord-estate",
   "mc-letters-riddles",
   "mc-messengers",

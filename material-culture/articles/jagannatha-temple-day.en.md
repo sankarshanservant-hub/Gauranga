@@ -23,8 +23,8 @@ He brought Sarvabhauma the rice, the sun had not risen[^3]. Then the *gopala-val
 with conches and bells and arati. On the day when the doorkeeper led Him by the hand, the servants brought Him a
 garland and prasada after it and begged Him to taste at least a little. He put a crumb on His tongue, and the hair
 stood up on His body. Where did such a taste come from? He understood that Krishna's lips had touched the food, but
-the servants were standing there, and He controlled Himself and only kept repeating, "a scrap of the leavings, a scrap
-of the leavings". What does that mean, they asked. What you have given Me, He answered, even Brahma does not get. The
+the servants were standing there, and He controlled Himself and only kept repeating, *sukriti-labhya
+phela-lava*, "a scrap of the leavings that sukriti brings". What does that mean, they asked. What you have given Me, He answered, even Brahma does not get. The
 rest He tied up in the end of Govinda's wrap[^4].
 
 In the evening He had it brought out and shared it among them all. Sugar, camphor, pepper, cardamom, cloves, you know
@@ -90,7 +90,7 @@ mc-gita-govinda-decree, mc-hl-decree-on-the-gate, mc-king-sweeper, mc-rathayatra
 [^1]: CC Antya 16.80–85; card `mc-jagannatha-darshan`.
 [^2]: CC Antya 16.86–118; the verse is from Raghunatha Dasa Gosvami's *Chaitanya-stava-kalpavriksha*.
 [^3]: CC Madhya 6.216–219; CC Antya 10.57; card `mc-mahaprasad`. What happened to the rice is in the article `puri-prataparudra`.
-[^4]: CC Antya 16.88–98. *Phela-lava* is "a scrap of the leavings".
+[^4]: CC Antya 16.88–98. *Phela* is what is left of Krishna's meal; *sukriti* is the piety gathered over many lives.
 [^5]: CC Antya 16.104–117; the gopis' verse is *Shrimad-Bhagavatam* 10.31.14.
 [^6]: CC Antya 16.101, 1.47, 1.59, 4.16; CC Madhya 1.63–65.
 [^7]: CC Antya 11.73–79.
