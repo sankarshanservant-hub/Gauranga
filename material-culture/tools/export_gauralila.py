@@ -235,19 +235,25 @@ def main():
                     a['items'] = sorted(set(a['items']) | {c['id'] for c in yaml.safe_load(open(yp, encoding='utf-8')) or []})
         dump('articles.json', list(arts.values()))
         meta['articles'] = len(arts)
-    por_dir, pors = os.path.join(BASE, 'portraits'), {}   # портреты лиц эпохи (portraits/README.md)
-    for fn in sorted(glob.glob(os.path.join(por_dir, '*.*.md'))):
-        slug, lang = os.path.basename(fn)[:-3].rsplit('.', 1)
-        md = open(fn, encoding='utf-8').read()
-        x = pors.setdefault(slug, {'id': 'pt-' + slug, 'slug': slug, 'title': {}, 'markdown': {}, 'ids': []})
-        x['title'][lang] = re.search(r'(?m)^# (.+)$', md)[1]
-        tail = re.search(r'(?sm)^(?:Лица и карточки|People and cards): (.*?)(?=\n\s*\n|\Z)', md)
-        if tail and not x['ids']:
-            x['ids'] = [i for i in re.split(r'[,\s]+', tail[1]) if i]
-        md = re.sub(r'(?s)^<!--.*?-->\s*', '', md)
-        x['markdown'][lang] = md.replace(tail[0], '') if tail else md
-    dump('portraits.json', list(pors.values()))
-    meta['portraits'] = len(pors)
+    # портреты лиц эпохи (portraits/README.md) и разборы лил (lila-context/README.md) — один формат
+    for folder, pre in (('portraits', 'pt-'), ('lila-context', 'lc-')):
+        out = {}
+        for fn in sorted(glob.glob(os.path.join(BASE, folder, '*.*.md'))):
+            slug, lang = os.path.basename(fn)[:-3].rsplit('.', 1)
+            md = open(fn, encoding='utf-8').read()
+            x = out.setdefault(slug, {'id': pre + slug, 'slug': slug, 'title': {}, 'markdown': {}, 'ids': []})
+            ev = re.search(r'лила: (ev-[\w-]+)', md)
+            if ev:
+                x['event'] = ev[1]
+            x['title'][lang] = re.search(r'(?m)^# (.+)$', md)[1]
+            tail = re.search(r'(?sm)^(?:Лица и карточки|People and cards): (.*?)(?=\n\s*\n|\Z)', md)
+            if tail and not x['ids']:
+                x['ids'] = [i for i in re.split(r'[,\s]+', tail[1]) if i]
+            md = re.sub(r'(?s)^<!--.*?-->\s*', '', md)
+            x['markdown'][lang] = md.replace(tail[0], '') if tail else md
+        name = folder.replace('-', '_')
+        dump(name + '.json', list(out.values()))
+        meta[name] = len(out)
     meta['quantities'] = sum(len(i['quantities']) for i in out_items)
     meta['codex_keys'] = len(codex)
     dump('meta.json', meta)

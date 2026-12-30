@@ -1,5 +1,5 @@
 /* Раздел «Мир» — эпоха Гауранги: статьи, быт, история, год за годом, кухня (site/README.md, «Мир»).
-   Данные — data/world/*.json, собирает site/tools/build_world.py. Адреса: #world, #world/articles/<slug>, #world/portraits/<slug>, #world/things/<id>,
+   Данные — data/world/*.json, собирает site/tools/build_world.py. Адреса: #world, #world/articles/<slug>, #world/portraits/<slug>, #world/lilas/<slug>, #world/things/<id>,
    #world/history/<id>, #world/years/<год>, #world/kitchen/<id>, #world/texts/<id>.
    Каждая страница — функция путь → {k, t, html}; её показывают и вкладка «Мир», и свиток поверх лилы («Что вокруг»). */
 window.GLWorld = (function () {
@@ -7,7 +7,7 @@ window.GLWorld = (function () {
   const T = {
     ru: {
       title: 'Мир Гауранги', lead: 'Дома и дворы Навадвипы, дорога в Пури, рынок и кухня, цари и праздники — всё, что окружало лилы Господа. По житиям и свидетельствам эпохи.',
-      articles: 'Статьи', articlesP: 'Прогулки по эпохе: дом Мишры, дорога в Пури, южные храмы', portraits: 'Портреты', portraitsP: 'Люди рядом с Господом: как жили, что говорили, чего мы о них не знаем', portrait: 'Портрет', things: 'Как это было', thingsP: 'Предметы, обычаи, ремёсла, природа — карточки по темам',
+      articles: 'Статьи', articlesP: 'Прогулки по эпохе: дом Мишры, дорога в Пури, южные храмы', lilas: 'Лила целиком', lilasP: 'Один вечер со всех сторон: где, когда, кто рядом, что в руках и что в стране', openLila: 'К самой лиле', portraits: 'Портреты', portraitsP: 'Люди рядом с Господом: как жили, что говорили, чего мы о них не знаем', portrait: 'Портрет', things: 'Как это было', thingsP: 'Предметы, обычаи, ремёсла, природа — карточки по темам',
       years: 'Год за годом', yearsP: 'Где был Господь, кто правил, когда были праздники и затмения', kitchen: 'Кухня Махапрабху', kitchenP: 'Блюда из житий и как их готовить',
       history: 'Лица и события', historyP: 'История вокруг лил и сам фон эпохи', texts: 'Голоса эпохи', textsP: 'Наши переводы бенгальских поэм о жизни того времени', measures: 'Меры и деньги', measuresP: 'Каури, пана, тола, крош — в привычных величинах',
       did: 'Знаете ли вы?', another: 'Ещё одно', all: 'Все', find: 'Найти: лодка, пан, зонт…', nothing: 'Ничего не нашлось.', found: n => `Найдено: ${n}`,
@@ -26,7 +26,7 @@ window.GLWorld = (function () {
     },
     en: {
       title: 'The World of Gauranga', lead: 'The houses and courtyards of Navadvipa, the road to Puri, market and kitchen, kings and festivals — all that surrounded the Lord’s pastimes. From the biographies and the evidence of the age.',
-      articles: 'Articles', articlesP: 'Walks through the age: the Mishra house, the road to Puri, the southern temples', portraits: 'Portraits', portraitsP: 'The people beside the Lord: how they lived, what they said, what we do not know of them', portrait: 'Portrait', things: 'How it was', thingsP: 'Objects, customs, crafts, nature — cards by theme',
+      articles: 'Articles', articlesP: 'Walks through the age: the Mishra house, the road to Puri, the southern temples', lilas: 'A pastime in full', lilasP: 'One evening from every side: where, when, who was there, what they carried, what went on in the land', openLila: 'To the pastime itself', portraits: 'Portraits', portraitsP: 'The people beside the Lord: how they lived, what they said, what we do not know of them', portrait: 'Portrait', things: 'How it was', thingsP: 'Objects, customs, crafts, nature — cards by theme',
       years: 'Year by year', yearsP: 'Where the Lord was, who ruled, when the festivals and eclipses fell', kitchen: 'Mahaprabhu’s Kitchen', kitchenP: 'Dishes from the biographies and how to cook them',
       history: 'People and events', historyP: 'History around the pastimes, and the backdrop of the age', texts: 'Voices of the age', textsP: 'Our translations of Bengali poems about life in those times', measures: 'Measures and money', measuresP: 'Kauri, pana, tola, krosha — in familiar units',
       did: 'Did you know?', another: 'Another one', all: 'All', find: 'Find: boat, betel, umbrella…', nothing: 'Nothing found.', found: n => `Found: ${n}`,
@@ -85,6 +85,7 @@ window.GLWorld = (function () {
         ${door('years', tt.years, tt.yearsP, '1486–1534', pic('puri-prataparudra'))}
         ${door('things', tt.things, tt.thingsP, n.things, pic('crafts-trades') || thing('mc-monsoon'))}
         ${door('portraits', tt.portraits, tt.portraitsP, n.portraits)}
+        ${I.lilas.length ? door('lilas', tt.lilas, tt.lilasP) : ''}
         ${door('kitchen', tt.kitchen, tt.kitchenP, n.kitchen)}
         ${door('texts', tt.texts, tt.textsP)}
         ${door('measures', tt.measures, tt.measuresP)}
@@ -106,17 +107,19 @@ window.GLWorld = (function () {
       sec(tt.see, inlineThings(await thingRows(d.things))) + `<p class="w-next">${a('articles/' + nx.s, esc(nx.t) + ' →')}</p>` };
   }
   const ptRow = x => ['portraits/' + x.s, esc(x.t), esc(x.p)];
-  async function portraits(slug) {
-    const I = await L('index'), tt = t();
-    if (!slug) return { k: tt.title, t: tt.portraits, html: `<p class="w-lead">${tt.portraitsP}.</p>` + linkRows(I.portraits.map(ptRow)) };
-    const i = I.portraits.findIndex(x => x.s === slug);
+  // портреты и разборы лил устроены одинаково
+  const story = (sect, file) => async slug => {
+    const I = await L('index'), tt = t(), xs = I[sect];
+    if (!slug) return { k: tt.title, t: tt[sect], html: `<p class="w-lead">${tt[sect + 'P']}.</p>` + linkRows(xs.map(x => [sect + '/' + x.s, esc(x.t), esc(x.p)])) };
+    const i = xs.findIndex(x => x.s === slug);
     if (i < 0) return null;
-    const d = await L('portrait-' + slug), H = await L('history'), nx = I.portraits[(i + 1) % I.portraits.length];
-    return { k: a('portraits', tt.portraits), t: d.t, html: `<div class="w-text article">${d.html}</div>` +
+    const d = await L(file + slug), H = await L('history'), nx = xs.length > 1 && xs[(i + 1) % xs.length];
+    return { k: a(sect, tt[sect]), t: d.t, html: `<div class="w-text article">${d.html}</div>` + (d.ev ? sec(tt.openLila, A.lilaList([d.ev])) : '') +
       (d.tags.length ? sec(tt.who, `<p class="w-chips">${d.tags.map(([n, tag]) => `<button type="button" data-w-person="${tag}">${esc(n)}</button>`).join('')}</p>`) : '') +
       (d.hist.length ? sec(tt.aHist, linkRows(d.hist.map(k => H.events[k] ? evRow([k, H.events[k]]) : ['history/' + k, esc(H.persons[k].t), esc(H.persons[k].role)]))) : '') +
-      sec(tt.see, inlineThings(await thingRows(d.things))) + `<p class="w-next">${a('portraits/' + nx.s, esc(nx.t) + ' →')}</p>` };
-  }
+      sec(tt.see, inlineThings(await thingRows(d.things))) + (nx ? `<p class="w-next">${a(sect + '/' + nx.s, esc(nx.t) + ' →')}</p>` : '') };
+  };
+  const portraits = story('portraits', 'portrait-'), lilas = story('lilas', 'lila-');
   const norm = s => s.toLowerCase().replace(/ё/g, 'е');
   function thingGrid(I) {
     const q = norm(W.q.trim()), r = W.rub || '', xs = I.things.filter(x => (q ? norm(x.t + ' ' + x.p).includes(q) : !r || x.r === r));
@@ -226,7 +229,7 @@ window.GLWorld = (function () {
     for (const [r] of I.rubrics) for (const x of Object.values(await L('things-' + r))) for (const m of x.img.concat(x.aud)) if (!seen.has(m.src)) { seen.add(m.src); rows.push(`<li>${m.s ? `<img src="${m.s}" alt="" loading="lazy">` : ''}<span>${esc(x.t)}<br>${credit(m)}</span></li>`); }
     return { k: tt.title, t: tt.credits, html: `<p class="w-lead">${tt.creditsP}</p><ul class="w-credits">${rows.join('')}</ul>` };
   }
-  const PAGES = { articles, portraits, things, history, years, kitchen, texts, measures, credits };
+  const PAGES = { articles, portraits, lilas, things, history, years, kitchen, texts, measures, credits };
   function page(path) {
     const [s, x, y] = path.split('/');
     return !s ? home() : Object.prototype.hasOwnProperty.call(PAGES, s) ? PAGES[s](x, y) : Promise.resolve(null);
@@ -290,7 +293,9 @@ window.GLWorld = (function () {
     const K = await links(), I = await L('index'), H = await L('history'), tt = t();
     const xs = await thingRows(K.things[ev.id] || []), y = ev.years && ev.years[0] >= 1486 && ev.years[1] <= 1534 && ev.years[1] - ev.years[0] <= 2 ? ev.years[0] : 0;
     const arts = (K.articles[ev.id] || []).map(s => I.articles.find(x => x.s === s)).filter(Boolean), first = xs.slice(0, 8), rest = xs.slice(8);
-    return ((K.portraits[ev.id] || []).length ? sec(tt.aPts, linkRows(K.portraits[ev.id].map(s => I.portraits.find(x => x.s === s)).filter(Boolean).map(ptRow))) : '') +
+    const full = I.lilas.find(x => x.s === K.full[ev.id]);
+    return (full ? sec(tt.lilas, linkRows([['lilas/' + full.s, esc(full.t), esc(full.p)]])) : '') +
+      ((K.portraits[ev.id] || []).length ? sec(tt.aPts, linkRows(K.portraits[ev.id].map(s => I.portraits.find(x => x.s === s)).filter(Boolean).map(ptRow))) : '') +
       (first.length ? sec(tt.aThings, `<div class="w-tiles">${first.map(thingTile).join('')}</div>` + (rest.length ? more(tt.more(rest.length), `<div class="w-tiles">${rest.map(thingTile).join('')}</div>`) : '')) : '') +
       ((K.history[ev.id] || []).length ? sec(tt.aHist, linkRows(K.history[ev.id].map(i => evRow([i, H.events[i]])))) : '') +
       (y ? `<p>${a('years/' + y, tt.aYear(y) + ' →', 'w-btn')}</p>` : '') +
