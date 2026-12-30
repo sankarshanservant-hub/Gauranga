@@ -203,10 +203,10 @@ def qty(s, lang):
 qty_left = collections.Counter()
 
 # ——— картинки и звуки ———
-AUTHOR_EN = [('грав.', 'engr.'), ('гравёр', 'engraver'), ('литограф', 'lithographer'), ('лит.', 'lith.'), ('ок.', 'c.'), ('(позднее, для облика)', '(later, for the look)'), ('(Калькутта — позднее, для облика)', '(Calcutta; later, for the look)'),
+AUTHOR_EN = [('грав.', 'engr.'), ('гравёр', 'engraver'), ('батталская литография', 'Battala lithograph'), ('литограф', 'lithographer'), ('лит.', 'lith.'), ('ок.', 'c.'), ('(позднее, для облика)', '(later, for the look)'), ('(Калькутта — позднее, для облика)', '(Calcutta; later, for the look)'),
              ('по рисунку', 'after a drawing by'), ('из альбома', 'from the album'), ('рисовано в Бенгалии', 'drawn in Bengal'), ('бенгальский художник', 'Bengali artist'), ('живописец-читракар из Пури (патачитра, «карта храма»)', 'chitrakar painter of Puri (patachitra, “temple map”)'),
              ('неизв. индийский художник, XIX в.', 'unknown Indian artist, 19th c.'), ('неизвестен (подписи по-французски; вероятно, из французского издания Сольвинса «Les Hindoûs», 1808–1812, или естественно-исторической серии).', 'unknown (French captions; probably from the French edition of Solvyns, “Les Hindoûs”, 1808–1812, or a natural-history series)'),
-             ('неизвестный бенгальский мастер (Калькутта, батталская литография).', 'unknown Bengali master (Calcutta, Battala lithograph)'), ('неизвестный индийский художник', 'unknown Indian artist'), ('литейщик', 'bronze-caster'), ('мастер-писец', 'scribe'),
+             ('неизвестный бенгальский мастер (Калькутта, Battala lithograph).', 'unknown Bengali master (Calcutta, Battala lithograph)'), ('неизвестный индийский художник', 'unknown Indian artist'), ('литейщик', 'bronze-caster'), ('мастер-писец', 'scribe'),
              ('ориcсский', 'Orissan'), ('ориccский', 'Orissan'), ('кон. XVIII в.', 'late 18th c.'), ('писец Викрамашилы, 1119 г. (пальмовая рукопись — для облика)', 'scribe of Vikramashila, 1119 (palm-leaf manuscript, for the look)'),
              ('писец монастыря Викрамашила (Бихар); живопись — Катманду', 'scribe of Vikramashila monastery (Bihar); painting — Kathmandu'), ('резчик из Гуджарата', 'carver from Gujarat'), ('художник-патуа Калигхата', 'patua artist of Kalighat'), ('художник Калигхата', 'Kalighat artist')]
 
@@ -416,15 +416,17 @@ for lang in LANGS:
     for r, d in by.items():
         dump(f'things-{r}.{lang}', d)
     # статьи
-    idx_art = []
+    idx_art, used = [], set()
     for a in articles:
         md = clean_md = a['markdown'][lang]
         md = '\n'.join(clean(l, lang) if not l.startswith('    ') else '    ' + clean(l, lang) for l in clean_md.split('\n'))
         title, h = mdhtml.render(md, lang=lang)
         first = re.search(r'^\*([^*].*?)\*\s*$', re.sub(r'<!--.*?-->', '', a['markdown'][lang], flags=re.S), re.S | re.M)
-        lead = re.sub(r'\s+', ' ', first.group(1)) if first else plain(re.sub(r'<[^>]+>', ' ', h), 200)
+        lead = re.sub(r'\s+', ' ', first.group(1)) if first else plain(re.sub(r'<[^>]+>', ' ', re.sub(r'<sup.*?</sup>', '', h)), 200)
         cards = art_items[a['slug']]
-        im = next((IMG[c][0]['s'] for c in cards if IMG.get(c)), None)
+        pics = [m['s'] for c in cards for m in IMG.get(c, [])]
+        im = next((x for x in pics if x not in used), None)   # одна картинка — одной статье
+        used.add(im)
         idx_art.append({'s': a['slug'], 't': a['title'][lang], 'p': plain(lead, 260), 'n': round(len(re.sub('<[^>]+>', '', h)) / (1100 if ru else 1200)), **({'i': im} if im else {})})
         figs = []
         for c in cards:
@@ -450,9 +452,14 @@ for lang in LANGS:
     for p in persons:
         life = p['life'] or ''
         if not ru:
-            for a, b in (('правил(?:а|и)?', 'ruled'), ('ок\\.', 'c.'), ('ум\\.', 'd.'), ('род\\.', 'b.'), ('до', 'until'), ('после', 'after'), ('с', 'from'), ('и', 'and'), ('г\\.', ''), ('гг\\.', ''), ('в\\.', 'c.'), ('нач\\.', 'early'), ('упом\\.', 'mentioned'), ('упомянут', 'mentioned'), ('регент', 'regent'), ('жил', 'lived'), ('возможно', 'perhaps')):
+            for a, b in (('около 8 месяцев', 'about 8 months'), ('около трёх месяцев', 'about three months'), ('последнего десятилетия XVI — второго десятилетия XVII в\\.', 'the 1590s–1610s'), ('в последней четверти XV в\\.', 'in the last quarter of the 15th c.'), ('монеты наследника с 1515', 'coins as heir from 1515'),
+                         ('погиб при Панипате', 'killed at Panipat'), ('на службе в Гауде до 1514', 'served at Gauda until 1514'), ('по преданию', 'by tradition'), ('по Уэсткотту', 'after Westcott'), ('легендарный основатель', 'legendary founder'), ('VII–VIII в\\.', '7th–8th c.'), ('губернатор [Пп]ортугальской Индии', 'governor of Portuguese India'),
+                         ('в Малакке', 'at Malacca'), ('на Востоке', 'in the East'), ('в Бенгалии', 'in Bengal'), ('в Виджаянагаре', 'at Vijayanagara'), ('падишах Индостана', 'padishah of Hindustan'), ('падишах', 'padishah'), ('с 1556', 'from 1556'), ('поэма', 'poem'), ('встреча с Господом', 'met the Lord'), ('набег на Пури', 'raid on Puri'), ('надпись', 'inscription'),
+                         ('казнён', 'executed'), ('убит в', 'killed in'), ('низложен', 'deposed'), ('наместник Чакарии', 'governor of Chakaria'), ('правил Ориссой', 'ruled Orissa'), ('правил Араканом', 'ruled Arakan'), ('правил Ахмаднагаром', 'ruled Ahmadnagar'), ('правил Бенгалией', 'ruled Bengal'), ('правил Биджапуром', 'ruled Bijapur'), ('правил Дели', 'ruled Delhi'), ('правил Меваром', 'ruled Mewar'),
+                         ('в Голконде', 'at Golconda'), ('в Джаунпуре', 'at Jaunpur'), ('в Трипуре', 'in Tripura'), ('царевич при Сухунгмунге', 'prince under Suhungmung'), ('царь ахомов', 'king of the Ahoms'), ('23 января 1565', '23 January 1565'), ('кон\\. XV – XVI в\\.', 'late 15th–16th c.'), ('кон\\. XV — нач\\. XVI в\\.', 'late 15th–early 16th c.'), ('кон\\. XV — сер\\. XVI в\\.', 'late 15th–mid-16th c.'),
+                         ('кон\\.', 'late'), ('сер\\.', 'mid-'), ('нач\\.', 'early'), ('XVII в\\.', '17th c.'), ('XVI в\\.', '16th c.'), ('XV в\\.', '15th c.'), ('1490-х', 'the 1490s'), ('правил(?:а|и)?', 'ruled'), ('ок\\.', 'c.'), ('ум\\.', 'd.'), ('род\\.', 'b.'), ('до', 'until'), ('после', 'after'), ('с', 'from'), ('и', 'and'), ('г\\.', ''), ('гг\\.', ''), ('в\\.', 'c.'), ('нач\\.', 'early'), ('упом\\.', 'mentioned'), ('упомянут', 'mentioned'), ('регент', 'regent'), ('жил', 'lived'), ('возможно', 'perhaps')):
                 life = re.sub(rf'(?<![А-Яа-яё]){a}(?![А-Яа-яё])', b, life)
-            if CYR.search(life): life = ''
+            if CYR.search(life): print('годы без перевода:', life); life = ''
         hp[p['id']] = {'t': p[lang], 'l': p['layer'], 'life': life, 'role': g(p['role']), 'html': f'<p>{inl(g(p["summary"]), lang)}</p>', 'src': refs(p['sources'], lang) or refs(p['sources'], 'ru'), 'ev': [x for x in p['events'] if x in hv],
                        **({'tag': p['same_as']} if p.get('same_as') in site_persons else {})}
     dump(f'history.{lang}', {'events': hv, 'persons': hp})

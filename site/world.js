@@ -17,7 +17,7 @@ window.GLWorld = (function () {
       facesLila: 'Встречаются в лилах', disp: 'Другие версии', who: 'Лица', where: 'Места', when: 'Когда', events: 'События',
       thatYear: 'Этот год целиком', at: 'Где Господь', ruled: 'Кто правил', feasts: 'Праздники', ecl: 'Затмения', happened: 'Что происходило', lilasY: 'Лилы этого года', noEv: 'В нашей хронике событий на этот год нет.',
       newR: 'в этот год сменился', eclK: { lunar: 'лунное', solar: 'солнечное' }, seen: (a, b) => `видно с ${a} до ${b}`, maxAt: 'середина в', adhika: 'Дополнительный месяц', hera: 'По юлианскому календарю. Даты рассчитаны нами по титхи; у альманахов того времени могли расходиться на день.',
-      yearsLead: 'Выберите год — и увидите, чем он был для Навадвипы, Пури и всей Индии.', rulersT: 'Таблица правителей', rulersNote: 'Золотом отмечены годы, когда правитель сменился. Годы правления в источниках спорны в пределах года-двух.', yr: 'Год', ages: a => a < 0 ? '' : a === 0 ? 'год явления Господа' : `Господу ${a}`,
+      yearsLead: 'Выберите год — и увидите, чем он был для Навадвипы, Пури и всей Индии.', rulersT: 'Таблица правителей', rulersNote: 'Золотом отмечены годы, когда правитель сменился. Годы правления в источниках спорны в пределах года-двух.', yr: 'Год', ages: a => a < 0 ? '' : a === 0 ? 'год явления Господа' : `Господу ${a} ${a % 10 === 1 && a !== 11 ? 'год' : a % 10 > 1 && a % 10 < 5 && (a < 10 || a > 20) ? 'года' : 'лет'}`,
       served: 'Где подают', ing: 'Что нужно', cook: 'Как готовить', offer: 'Предложение Господу', notes: 'Заметки', msrc: 'Откуда способ', ours: 'Способ наш — ещё не проверен', card: 'О самом блюде',
       ourTr: 'Наш перевод', about: 'О поэме', cmA: '«Чанди-мангал» Мукундарама Чакраварти, около 1590 года. Поэт кланяется Шри Чайтанье в начале книги, но сама поэма не вайшнавская: она о богине Чанди, о купцах и охотниках. Мы читаем её не как писание, а как лучшее описание бенгальской жизни того века — вместе с рыбным рынком, свадьбами и плаванием к морю.', spA: '«Шунья-пурана» — старинная книга культа Дхармы, не вайшнавская. Из неё взята только глава о рисе: год земледельца, плуг, жатва и названия сортов.',
       cm: 'Мукундарам, «Чанди-мангал»', sp: '«Шунья-пурана»', mFrom: 'Сколько', mUnit: 'Мера', mEq: 'Это', money: 'Деньги', weight: 'Вес', volume: 'Объём', length: 'Длина', time: 'Время', mNote: 'Меры в разных краях и книгах расходились; мы берём бенгальские и орисские значения. Пересчёт приблизительный.',
@@ -81,10 +81,10 @@ window.GLWorld = (function () {
     return { k: '', t: tt.title, home: 1, html: `<p class="w-lead">${tt.lead}</p>
       <div class="w-doors">
         ${door('articles', tt.articles, tt.articlesP, n.articles, pic('day-in-navadvipa') || pic('mishra-house'))}
+        ${door('history', tt.history, tt.historyP, n.lila + n.context, pic('hussain-shah-bengal') || pic('gauda-capital'))}
         ${door('years', tt.years, tt.yearsP, '1486–1534', pic('puri-prataparudra'))}
         ${door('things', tt.things, tt.thingsP, n.things, pic('crafts-trades') || thing('mc-monsoon'))}
         ${door('kitchen', tt.kitchen, tt.kitchenP, n.kitchen)}
-        ${door('history', tt.history, tt.historyP, n.lila + n.context)}
         ${door('texts', tt.texts, tt.textsP)}
         ${door('measures', tt.measures, tt.measuresP)}
       </div>
@@ -174,7 +174,7 @@ window.GLWorld = (function () {
   }
   async function kitchen(id) {
     const K = await L('kitchen'), tt = t();
-    if (!id) return { k: tt.title, t: tt.kitchen, html: `<p class="w-lead">${tt.kitchenP}.</p><p class="w-all"><a href="https://github.com/sankarshanservant-hub/Gauranga" hidden></a></p>` + linkRows(Object.entries(K).map(([i, r]) => ['kitchen/' + i, esc(r.t), r.served.map(s => esc(s[0])).slice(0, 3).join(' · ')])) };
+    if (!id) return { k: tt.title, t: tt.kitchen, html: `<p class="w-lead">${tt.kitchenP}.</p>` + linkRows(Object.entries(K).map(([i, r]) => ['kitchen/' + i, esc(r.t), r.served.map(s => esc(s[0])).slice(0, 3).join(' · ')])) };
     const r = K[id];
     if (!r) return null;
     return { k: a('kitchen', tt.kitchen), t: r.t, html: `<div class="w-text">${r.i ? figure(r.i, 1) : ''}${r.from ? `<p>${r.from}</p>` : ''}</div>` +

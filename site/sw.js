@@ -12,7 +12,7 @@
 const V = 'dev';
 const CORE = 'gl-core', DATA = 'gl-data', EXT = 'gl-ext', TILES = 'gl-tiles', TILES_MAX = 2500;
 const BASE = new URL('./', self.location).href;
-const DATA_DIRS = ['data/library/', 'data/verses/', 'data/parshadas/'];
+const DATA_DIRS = ['data/library/', 'data/verses/', 'data/parshadas/', 'data/world/', 'assets/world/'];
 
 function key(href) {
   const u = new URL(href); u.search = ''; u.hash = '';

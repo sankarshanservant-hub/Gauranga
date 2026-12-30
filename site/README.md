@@ -83,3 +83,18 @@ cd site && python3 -m http.server 8000   # открыть http://localhost:8000
 ## Что дальше
 - Крупные эпизоды пока заданы в `tools/build_data.py` (`EPISODES`, по периодам; «Явление Господа» выделено).
 - ЧЧ и ЧБ появятся автоматически, когда будут внесены в базу лил.
+
+## Раздел «Мир» (вкладка `world`)
+
+Эпоха вокруг лил: статьи, карточки «Как это было», лица и события (слои «История в лилах» и «Фон эпохи»), год за годом
+1486–1534 (где Господь, правители, праздники, затмения), кухня, переводы поэм, меры и деньги. Код — `world.js`, `world.css`;
+кнопка «Что вокруг» в лиле — `openAround` в `app.js` (карточки открываются в том же свитке).
+
+Данные не править руками. Источник — база `material-culture/`:
+
+    python3 material-culture/tools/export_gauralila.py
+    python3 site/tools/build_world.py          # site/data/world, site/assets/world (нужны Pillow и ffmpeg)
+
+Сборщик убирает служебные поля и пути к файлам репозитория; если что-то осталось — печатает `LEAK` и завершается с ошибкой.
+Адреса: `#world/articles/<slug>`, `#world/things/<id>`, `#world/things/in/<rubric>`, `#world/history[/context|/people|/<id>]`,
+`#world/years[/<год>|/rulers]`, `#world/kitchen/<id>`, `#world/texts/<id>`, `#world/measures`, `#world/credits`.

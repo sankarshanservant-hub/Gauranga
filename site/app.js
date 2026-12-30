@@ -25,7 +25,7 @@
       draft: 'Временный текст — будет заменён описанием из выбранных источников.', noBio: 'Описание готовится.',
       ggd: '«Гаура-ганоддеша-дипика» Кави Карнапуры — кем был прежде', ggdOnlyRu: '',
       of: (i, n) => `${i} из ${n}`,
-      tabLilas: 'Лилы', tabMap: 'Карта', tabPeople: 'Спутники', tabLib: 'Писания', tabGame: 'Игра',
+      tabLilas: 'Лилы', tabMap: 'Карта', tabPeople: 'Спутники', tabLib: 'Писания', tabWorld: 'Мир', tabGame: 'Игра', around: 'Что вокруг', aroundT: 'Что вокруг этой лилы', back: '‹ Назад', hintWorld: 'Мир, в котором шли лилы: дома, дороги, праздники, люди. Любое подчёркнутое слово открывается.',
       gameKicker: 'Игра по Гаура-лиле · пробная глава', gameTitle: 'Незримый гость', gamePlay: 'Играть ▸', gameLila: 'Эта лила в писаниях', gameBack: '‹ К описанию', gameOut: 'В отдельной вкладке ↗',
       gameLead: 'Вы — молодой гандхарва, небесный музыкант. Вам позволили незримо спуститься в глиняный двор Джаганнатхи Мишры в Навадвипе около 1490 года и увидеть, как маленький Нимай трижды съедает подношение странствующего брахмана — и в третий раз, ночью, являет ему Свой восьмирукий облик («Шри Чайтанья-бхагавата», Ади 5).',
       gamePoints: ['Реплики — словами писания — вы листаете щелчком, в своём темпе; когда лила ждёт, на земле горит золотой круг: подойдите к нему или нажмите «Дальше ▸»', 'Предметы быта той эпохи — с карточками «Как это было» из исторической базы', 'Кухня и комнаты — изнутри; день, сумерки и ночь; небесное зрение — Нидра-деви и Читрасена', 'Тихая музыка в раге по времени суток и звуки бенгальской природы'],
@@ -68,7 +68,7 @@
       draft: 'Provisional text — to be replaced with descriptions from the chosen sources.', noBio: 'Description in preparation.',
       ggd: 'Gaura-ganoddesha-dipika of Kavi Karnapura — who they were before', ggdOnlyRu: 'Translated into Russian only so far.',
       of: (i, n) => `${i} of ${n}`,
-      tabLilas: 'Pastimes', tabMap: 'Map', tabPeople: 'Associates', tabLib: 'Scriptures', tabGame: 'Game',
+      tabLilas: 'Pastimes', tabMap: 'Map', tabPeople: 'Associates', tabLib: 'Scriptures', tabWorld: 'World', tabGame: 'Game', around: 'Around it', aroundT: 'Around this pastime', back: '‹ Back', hintWorld: 'The world where the pastimes took place: houses, roads, festivals, people. Every underlined word opens.',
       gameKicker: 'A game of Gaura-lila · trial chapter', gameTitle: 'The Unseen Guest', gamePlay: 'Play ▸', gameLila: 'This pastime in the scriptures', gameBack: '‹ Back to the description', gameOut: 'Open in a new tab ↗',
       gameLead: 'You are a young gandharva, a celestial musician, allowed to descend unseen into the clay courtyard of Jagannatha Mishra in Navadvipa around 1490 and to witness how little Nimai three times eats the offering of a wandering brahmana — and the third time, at night, reveals to him His eight-armed form (Sri Chaitanya-bhagavata, Adi 5).',
       gamePoints: ['You turn the lines — in the words of the scripture — with a click, at your own pace; when the pastime is waiting, a golden circle glows on the ground: walk to it or press “Continue ▸”', 'Objects of daily life of the period — with “How it was” cards from our historical base', 'The kitchen and rooms from inside; day, dusk and night; celestial vision — Nidra Devi and Chitrasena', 'Quiet music in the raga of the hour and the sounds of Bengal'],
@@ -148,9 +148,14 @@
     const n = (o.persons || []).length;
     return n ? `<button type="button" class="people-btn" data-people="${kind}:${o.id}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><circle cx="16.5" cy="9" r="2.6"/><path d="M3.5 19c.6-3.4 2.8-5.3 5.5-5.3s4.9 1.9 5.5 5.3M14 14.2c.8-.5 1.6-.7 2.5-.7 2.2 0 3.8 1.5 4.3 4.5"/></svg>${kind === 'ep' ? t().peopleEp : t().people} · ${n}</button>` : '';
   }
+  // «Что вокруг»: быт, история и статьи к лиле — раздел «Мир» (world.js, data/world/links.json)
+  function aroundBtn(ev) {
+    const n = GLWorld.count(S.wlinks, ev.id);
+    return n ? `<button type="button" class="people-btn around-btn" data-around="${ev.id}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5 12 5l8.5 6.5M6 10v9h12v-9M10 19v-5h4v5"/></svg>${t().around} · ${n}</button>` : '';
+  }
   function booksHtml(ev) {
-    const pb = peopleBtn('ev', ev);
-    return (pb ? `<li>${pb}</li>` : '') + ev.sources.map(s => `<li><button type="button" class="book" data-ev="${ev.id}" data-src="${s.id}"><b class="auth auth--${s.authority}" title="${s.authority}">${s.authority}</b><span class="book__t">${esc(L(s, 'title'))}</span><span class="book__author">${esc(L(s, 'author'))}</span></button></li>`).join('');
+    const pb = peopleBtn('ev', ev), ab = aroundBtn(ev);
+    return (pb ? `<li>${pb}</li>` : '') + (ab ? `<li>${ab}</li>` : '') + ev.sources.map(s => `<li><button type="button" class="book" data-ev="${ev.id}" data-src="${s.id}"><b class="auth auth--${s.authority}" title="${s.authority}">${s.authority}</b><span class="book__t">${esc(L(s, 'title'))}</span><span class="book__author">${esc(L(s, 'author'))}</span></button></li>`).join('');
   }
   function lilaCard(ev) {
     const on = S.open === ev.id, tt = t();
@@ -224,6 +229,7 @@
     el.addEventListener('click', (e) => {
       const tg = e.target instanceof Element ? e.target : null; if (!tg) return;
       if (tg.closest('.lpage__back')) { lpClose(); return; }
+      const ab = tg.closest('[data-around]'); if (ab) { openAround(ab.dataset.around); return; }
       const pb = tg.closest('.people-btn'); if (pb) { openPeople(pb.dataset.people); return; }
       const b = tg.closest('.book'); if (b) openReader(b.dataset.ev, b.dataset.src);
     });
@@ -312,6 +318,7 @@
   });
   ribbon.addEventListener('click', e => {
     if (justDragged) { e.preventDefault(); e.stopPropagation(); return; }
+    const abtn = e.target.closest('[data-around]'); if (abtn) { openAround(abtn.dataset.around); return; }
     const pbtn = e.target.closest('.people-btn');
     if (pbtn) { openPeople(pbtn.dataset.people); return; }
     const book = e.target.closest('.book');
@@ -340,6 +347,7 @@
   $('next').addEventListener('click', () => step(1));
   jump.addEventListener('change', () => openLila(jump.value, true, true));
   mbooks.addEventListener('click', e => {
+    const ab = e.target.closest('[data-around]'); if (ab) { openAround(ab.dataset.around); return; }
     const pb = e.target.closest('.people-btn'); if (pb) { openPeople(pb.dataset.people); return; }
     const b = e.target.closest('.book'); if (b) openReader(b.dataset.ev, b.dataset.src);
   });
@@ -481,6 +489,7 @@
     if (S.reader.mode === 'people') return renderPeople();
     if (S.reader.mode === 'person') return renderPerson();
     if (S.reader.mode === 'place') return renderPlace();
+    if (S.reader.mode === 'around') return renderAround();
     const [, ev] = findEv(S.reader.ev), tt = t();
     const idx = ev.sources.findIndex(s => s.id === S.reader.src);
     const src = ev.sources[idx];
@@ -616,24 +625,53 @@
     if (op) openPerson(op.dataset.openPerson);
   });
 
+  /* ——— «Что вокруг» лилы: список и сами карточки раздела «Мир» — в том же свитке, лила остаётся на месте ——— */
+  function openAround(id) { openSide({ mode: 'around', id, stack: [] }); $('r-close').focus({ preventScroll: true }); }
+  function renderAround() {
+    const r = S.reader, tt = t(), [, ev] = findEv(r.id), path = r.stack[r.stack.length - 1];
+    $('r-lila').textContent = L(ev, 'title'); $('r-author').textContent = ''; $('r-ref').textContent = '';
+    $('r-prev').disabled = $('r-next').disabled = true; $('r-prev').dataset.src = $('r-next').dataset.src = '';
+    $('layers').innerHTML = path ? `<button type="button" data-act="w-back">${tt.back}</button>` : '';
+    if (!path) $('r-title').textContent = tt.aroundT;
+    $('r-body').innerHTML = `<p class="scroll__msg">${tt.loading}</p>`;
+    const cur = () => S.reader === r && r.stack[r.stack.length - 1] === path;
+    (path ? GLWorld.page(path) : GLWorld.around(ev)).then(p => {
+      if (!cur()) return;
+      if (path && p) $('r-title').textContent = p.t;
+      $('r-body').innerHTML = `<div class="w-page w-page--side">${path ? (p ? (p.sub ? `<p class="w-sub">${esc(p.sub)}</p>` : '') + p.html : '') : p}</div>`;
+      $('r-body').scrollTop = r.tops && r.tops[r.stack.length] || 0;
+    }).catch(() => { if (cur()) $('r-body').innerHTML = `<p class="scroll__msg">${tt.failed}</p>`; });
+  }
+  $('r-body').addEventListener('click', e => {
+    const r = S.reader; if (!r || r.mode !== 'around') return;
+    GLWorld.click(e, path => {
+      r.tops = r.tops || []; r.tops[r.stack.length] = $('r-body').scrollTop; r.stack.push(path); r.tops[r.stack.length] = 0;
+      renderAround();
+    });
+  });
+  $('layers').addEventListener('click', e => { if (e.target.closest('[data-act="w-back"]') && S.reader && S.reader.mode === 'around') { S.reader.stack.pop(); renderAround(); } });
+
   /* ——— вкладки ——— */
-  const TABS = ['lilas', 'lib', 'map', 'people', 'game'];
+  const TABS = ['lilas', 'lib', 'map', 'people', 'world', 'game'];
   function showTab(tab, push = true) {
     S.tab = tab;
     TABS.forEach(x => { $('view-' + x).hidden = x !== tab; });
     document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-current', b.dataset.tab === tab ? 'page' : 'false'));
     document.body.dataset.tab = tab;
     const hint = document.querySelector('.foot .hint');
-    hint.textContent = tab === 'map' ? t().hintMap : tab === 'people' ? t().hintPeople : tab === 'lib' ? t().hintLib : tab === 'game' ? t().hintGame : t().hint;
+    hint.textContent = tab === 'map' ? t().hintMap : tab === 'people' ? t().hintPeople : tab === 'lib' ? t().hintLib : tab === 'game' ? t().hintGame : tab === 'world' ? t().hintWorld : t().hint;
     if (tab === 'map') initMap();
     if (tab === 'people') renderPeopleList();
     if (tab === 'game') renderGame();
     if (tab === 'lib') renderLib();
+    if (tab === 'world') GLWorld.show();
     if (push && tab === 'lib') libHash();
+    else if (push && tab === 'world') history.replaceState(null, '', GLWorld.hash());
     else if (push && tab !== 'lilas') history.replaceState(null, '', '#' + tab);
     if (push && tab === 'lilas') history.replaceState(null, '', '#' + (S.open || S.ep || ''));
   }
   document.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', () => {
+    if (b.dataset.tab === 'world' && S.tab === 'world') { GLWorld.go('', true); return; }  // повторное нажатие — к началу раздела
     if (S.reader && S.reader.mode === 'books') closeReader();
     showTab(b.dataset.tab);
   }));
@@ -1194,6 +1232,23 @@
   musicLabel();
   if (M.on) musicPlay(); // если браузер разрешит — сразу, иначе с первого нажатия
 
+  /* ——— раздел «Мир» ——— */
+  GLWorld.init({
+    lang: () => S.lang, esc, S, lilaList,
+    goLila: id => { history.pushState({}, '', '#' + id); showTab('lilas'); openLila(id, true, true); },
+    openPerson, openPlace: tag => { if ((S.places || {})[tag]) openPlace(tag); },
+  });
+  GLWorld.links().then(k => { S.wlinks = k; if (S.data && S.open && !S.reader) { const [, ev] = findEv(S.open); document.querySelectorAll('.card.is-open .books').forEach(b => { b.innerHTML = booksHtml(ev); }); if (lp && lp.ctl.open) lpFill(ev); } }).catch(() => {});
+  window.addEventListener('popstate', () => {
+    if (!S.data) return;
+    const h = location.hash.slice(1);
+    if (h === 'world' || h.startsWith('world/')) {
+      const path = h.slice(6);
+      if (S.tab !== 'world') { GLWorld.W.path = path; showTab('world', false); }
+      else if (path !== GLWorld.W.path) GLWorld.show(path);
+    } else if (S.tab === 'world' && !S.reader) showTab(TABS.includes(h) ? h : 'lilas', false);
+  });
+
   /* ——— запуск: по умолчанию раскрыт эпизод «Явление Господа» и лила рождения ——— */
   fetch('data/persons.json').then(r => r.json()).then(p => { S.persons = p; renderReader(); if (S.tab === 'people') renderPeopleList(); }).catch(() => { S.persons = {}; });
   fetch('data/places.json').then(r => r.json()).then(p => { if (!S.places) S.places = p; }).catch(() => {});
@@ -1206,7 +1261,8 @@
       const def = 'ev-gaura-appearance', want = findEv(h)[0] ? h : null;
       S.open = want || (sheetMode() ? null : def); S.ep = findEv(want || def)[0].id;
     }
-    S.tab = TABS.includes(h) ? h : h.startsWith('lib/') ? 'lib' : h.startsWith('map/') ? 'map' : 'lilas';
+    S.tab = TABS.includes(h) ? h : h.startsWith('lib/') ? 'lib' : h.startsWith('map/') ? 'map' : h.startsWith('world/') ? 'world' : 'lilas';
+    if (h.startsWith('world/')) GLWorld.W.path = h.slice(6);
     if (h.startsWith('lib/')) { const [, b, n] = h.split('/'); LIB.book = b || null; LIB.ch = n ? +n - 1 : null; }
     applyLang();
     requestAnimationFrame(() => { centerOn(S.open || S.ep, false); updateCenter(); });

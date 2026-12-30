@@ -16,6 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Serif+Bengali:wght@400;500&family=Tiro+Devanagari+Sanskrit&display=swap">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="world.css">
 <!-- движения и отклик (скилл apple-design, копия /apps/feel.js harekrishna.info): вжатие кнопок, поля ≥16px на iPhone, «Было · Стало» — ?feel=compare -->
 <script src="vendor/hk-feel/feel.js"></script>
 </head>
@@ -47,6 +48,7 @@
       <button type="button" data-tab="lib" data-i18n="tabLib">Писания</button>
       <button type="button" data-tab="map" data-i18n="tabMap">Карта</button>
       <button type="button" data-tab="people" data-i18n="tabPeople">Спутники</button>
+      <button type="button" data-tab="world" data-i18n="tabWorld">Мир</button>
       <button type="button" data-tab="game" data-i18n="tabGame">Игра</button>
     </nav>
     <label class="jump">
@@ -122,6 +124,9 @@
     <div class="people-list" id="people-list"></div>
   </div>
 </div>
+<div class="view view--sheet" id="view-world" hidden>
+  <div class="sheet sheet--world"><div class="w-body" id="w-body" tabindex="0"></div></div>
+</div>
 <div class="view view--sheet" id="view-game" hidden>
   <div class="sheet sheet--game">
     <article class="game">
@@ -182,6 +187,7 @@
   </article>
 </div>
 
+<script src="world.js"></script>
 <script src="app.js"></script>
 <script src="offline.js" defer></script>
 </body>

@@ -14,7 +14,7 @@ import os
 import sys
 
 root, version = sys.argv[1], sys.argv[2]
-DATA_DIRS = ('data/library/', 'data/verses/', 'data/parshadas/')
+DATA_DIRS = ('data/library/', 'data/verses/', 'data/parshadas/', 'data/world/', 'assets/world/')
 core, data = [], []
 for d, _, names in os.walk(root):
     for n in sorted(names):
