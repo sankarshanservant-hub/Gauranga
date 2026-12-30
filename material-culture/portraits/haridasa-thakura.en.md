@@ -42,9 +42,9 @@ also helps those who can't say it themselves, birds, animals, insects (`smarta-v
 
 In Benapola the local landlord, Ramachandra Khan, couldn't bear the respect people had for Haridasa and sent a
 beautiful young woman to him. She sat down on his doorstep and said what she wanted. He didn't drive her away or shame
-her. Very well, he said, only let me finish my number, and meanwhile sit and listen. It was dawn before he stopped.
-The second night he apologised for having disappointed her, and it all happened again. On the third she fell at his
-feet and told him who had sent her. It turned out that he had known from the start[^3]:
+her. Very well, he said, only let me finish my number, and meanwhile sit and listen. Dawn came, and he was still
+chanting. The second night he apologised for having disappointed her, and it all happened again. On the third she fell
+at his feet and told him who had sent her. It turned out that he had known from the start[^3]:
 
 > I would have left this place that very day; I stayed three days for your sake.
 
