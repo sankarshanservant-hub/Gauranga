@@ -1,173 +1,165 @@
 <!-- GauraLila · article · id: art-tols-navadvipa · language: en · pair: tols-navadvipa.ru.md
      Cards for the article — at the end (ids mc-…). Sources — in the footnotes. -->
 
-# The Tols of Navadvipa: How People Studied
+# The String round the Book
 
-*Chalk in the hand, "ka, kha, ga, gha" in chorus, a reed pen and ink drops on the skin; the sutras of Kalapa, the
-logicians' "pot and cloth", the scroll of victory — and a teacher who saw only Krishna in every sutra.*
+*How people studied in Navadvipa: first letters, school and tol, grammar and logic, handwritten books, the debates of
+scholars. And how Nimai Pandita studied, taught, and gave up teaching.*
 
-Navadvipa at the turn of the 15th and 16th centuries was the learned capital of Bengal — and, many thought, of all
-India. Students came here "from many provinces"; "countless students and teachers" lived in the town[^1]. And for the
-first twenty-odd years of His earthly life Shri Chaitanya was above all a scholar: schoolboy, student, teacher. To
-understand these chapters of the biographies — the quarrels at the ghats, the victory over Keshava Kashmiri, the
-strange lessons after Gaya — we need to know how people studied in Navadvipa.
+After He came back from Gaya, Nimai gave lessons for ten days, and His students understood nothing. They asked Him
+what a *dhatu* is, the root of a verb. He answered that it is Krishna's energy. They asked why the letters stand in
+the order they do, and were told that Narayana is in every letter. At last they plucked up courage and said:
+everything You say is true, only our studies have come to a stop.
 
-## Chalk in the hand
+He asked why they had kept quiet for so long. He said that everywhere He looked He saw a dark boy playing a flute, and
+that He could not talk about anything else. He asked their forgiveness[^1].
 
-Learning began with a rite. On an auspicious day the father placed a piece of chalk in the child's hand, and the child
-traced his first letters on the ground or on a board; the rite was called *hate-khadi*, "chalk in the hand". Jagannatha
-Mishra performed it solemnly for his son[^2]. Earlier still, as a baby, Nimai had already "chosen" His destiny: rice,
-grain, books, coins, gold and silver were laid out before Him, and without a glance at the rest He embraced the
-*Shrimad-Bhagavatam*. The women cried, "He will be a great scholar!" — and someone said, "He will be a great
-Vaishnava"[^3].
+> From this day I will not teach you any more.
 
-## The pathshala: letters and ligatures
+He gave them leave to go to any other teacher. Then, weeping, He tied the string round His book. Books in those days
+were piles of loose leaves between two boards, and after a lesson they always had to be tied up[^2]. The students
+said they would not go to anyone else, and began tying up theirs.
 
-The first school was the *pathshala*, under a shelter or a tree, where a guru taught children writing and reckoning.
-Letters were first drawn with a stick in the dust or with chalk on a board, then written with a reed pen on banana and
-palm leaves; the alphabet was chanted in chorus — "ka, kha, ga, gha"[^4]. Nimai remembered a letter at a single glance,
-mastered all the ligatures (*phala*) within a few days and wrote Krishna's names on the leaves: "Rama, Krishna, Murari,
-Mukunda"[^5]. He spent two praharas — six hours — at school, and to His parents they seemed two yugas[^6]. He came home
-covered in dust, books in hand, with drops of ink on His golden skin; Vrindavana Dasa compares them to bees around a
-champaka flower[^7].
+He had spent nearly all His life until that day in schools, first as a pupil and then as a teacher.
 
-## Upanayana and the tol
+## Chalk
 
-For a brahmana boy the next step was *upanayana*, the sacred-thread ceremony: Jagannatha Mishra invited all his
-friends and relatives to it[^8]. After that real study began — in a *tol*. A tol is not a building but a teacher: his
-house, shed or courtyard pavilion, where students sit on mats with their manuscripts. The teacher fed and often lodged
-his students and himself lived on the gifts of patrons and pupils[^9].
+Study began with a rite. On a good day the father put a piece of chalk in the child's hand, and the child drew his
+first letters. The rite was called just that, *hate-khadi*, "chalk in the hand". Jagannatha Mishra did it all in due
+form, and Nimai would remember a letter after one look at it[^3].
 
-Nimai chose the best grammarian in town — Gangadasa Pandita. His father brought Him there: "I give you my son — teach
-Him everything." Gangadasa came out to meet Mishra, embraced him, seated him in the place of honour and replied, "I am
-extraordinarily fortunate"[^10]. Gangadasa's school had "thousands upon thousands" of students, but none could defeat
-Nimai in debate; He needed to hear a lesson only once, and sometimes He refuted His teacher's explanation and then
-re-established it. His classmates included Murari Gupta, Kamalakanta and Krishnananda[^11].
+Children of different castes went to the first school, the *pathshala*. They sat under an awning, or simply under a
+tree, drew with a stick on the ground, later wrote with a reed pen on banana and palm leaves, and repeated in chorus:
+ka, kha, ga, gha[^4]. In a few days Nimai had mastered the compound letters, and wrote all day long: Rama,
+Krishna, Murari, Mukunda[^5]. He spent two praharas at school, some six hours, and to His parents they were like
+two yugas. He came home with drops of ink on His golden skin. Vrindavana Dasa says they were like bees on a champaka
+flower[^6].
 
-## What was taught
+He had chosen a book while still a baby, when rice, coins, gold and the *Srimad-Bhagavatam* were laid out before
+Him[^7]. There is more about that in a separate article (`childhood-nimai`).
 
-Study went in stages. First, Sanskrit **grammar**. In Navadvipa it was taught by the *Kalapa* (*Katantra*) system:
-the sutras, with their glosses (*vritti*) and the commentaries *panji* and *tika*, learned by heart and argued over
-rule by rule[^12]. Nimai Himself wrote commentaries on the sutras[^13]. Then came **poetics** (*alankara*) and
-literature, **law** (*smriti*: how to perform rites, what is pure and impure, how many days a family is impure), and for
-the strongest, **logic** (*nyaya*)[^14].
+## The tol
 
-Nyaya was Navadvipa's pride. Tradition says Vasudeva Sarvabhauma memorised the books of the Mithila logicians, who
-would not let outsiders copy them, and opened his own school in Navadvipa; his successor was Raghunatha Shiromani[^15].
-The logicians analysed the world through the examples of a pot (*ghata*) and a piece of cloth (*pata*): what the pot is
-made of, where its "pot-ness" resides, how it differs from cloth. Hence the jibe "you are only a wrangler about pots
-and cloth — what do you know of bhakti?", thrown by the priest Balarama Acharya at a young official who had mocked
-Haridasa[^16]. And Sarvabhauma, once he had become a Vaishnava, recalled that "among the jackal-logicians I could only
-howl"[^17].
+After *upanayana*, the rite of the sacred thread, a brahmana boy was sent to a *tol*[^8]. The word meant a
+teacher together with his yard. The students sat on mats under his awning, often ate and lived with him too, and he
+lived on what patrons gave him[^9].
 
-Much later, in 1810, Bengali pandits told the Englishman Colebrooke a fine legend: four men supposedly studied together
-under Sarvabhauma — the logician Raghunatha, the jurist Raghunandana, the tantric scholar Krishnananda and Chaitanya.
-The biographies say otherwise: Nimai studied under Gangadasa, and when Sarvabhauma met Him in Puri he did not know His
-face[^18]. Yet the legend is true in spirit: they were all children of one town and one age of learning.
+It was Nimai's own wish to go to Gangadasa Pandita, the best man in town for grammar. His father brought Him and said,
+"I give you my son. Teach Him everything." Gangadasa said that he was extraordinarily lucky, and came to love the boy
+like his own. Nimai would sometimes refute everything the teacher had explained, and then prove that the teacher had
+been right. Murari Gupta, Kamalakanta and Krishnananda studied with Him[^10].
 
-## His own tol
+At noon the students of all the tols met at the Ganga. It began with somebody saying that your teacher isn't so very
+learned, then somebody asked for a sutra to be explained, and it ended in sand, water and a fight in the mud. The
+river got so cloudy that one could neither draw water nor bathe. Nimai went from ghat to ghat and argued for an hour
+or two at each[^11].
 
-While still very young Nimai opened His own school. It was held in the *chandi-mandapa*, the open pavilion in the
-courtyard of the well-to-do Mukunda Sanjaya[^19]. The teacher arrived first; students without tilaka were sent home to
-finish their morning worship; the lesson ran from morning to noon, and "anyone fortunate enough to study under the Lord
-became an expert in the scriptures within a year"[^20]. In the afternoon He went with His students to the Ganga and
-continued on the bank, challenging everyone He met — "He grabs a man the way a tax-collector grabs a debtor"[^21].
+## Grammar
 
-### Books
+They began with Sanskrit grammar. Navadvipa taught it from the *Kalapa*: the sutras, a gloss on them, the *vritti*,
+commentaries on that, the *panji* and the *tika*, and all of it by heart[^12]. Nimai wrote commentaries on the
+sutras Himself[^13]. Grammar was thought of as a science for children. A visiting scholar could tell a grown man
+who taught the *Kalapa* that he knew nothing about poetry[^14].
 
-A "book" of the time was a manuscript, *punthi*: a stack of long narrow leaves between two wooden boards, tied with
-cord and wrapped in cloth. Later these boards (*pata*) were painted in Bengal — Krishna with His flute, dancing
-cowherd girls, and later Gauranga Himself with His associates on the covers of the *Chaitanya-charitamrita*[^22].
-People wrote with a reed pen in soot ink, or scratched letters with an iron stylus on palm leaf and rubbed them with
-soot; paper was known too — a Chinese traveller of the 1430s praised Bengali paper made from bark, white and smooth
-"as deerskin"[^23]. Books were not printed but copied; smriti taught the scribe to sit facing east, keep his hands still
-and make his letters "full, in even lines, of one size"[^24]. A book was revered as knowledge itself and never put on
-the ground.
+After grammar came poetics, and then *smriti*, that is, law and ritual. There is a separate article on smriti
+(`smarta-vaishnava`). The ablest took up logic, *nyaya*[^15].
 
-What did Vaishnavas read? Above all the *Shrimad-Bhagavatam*, and also the *Gita*, Jayadeva's *Gita-govinda*,
-Bilvamangala's *Krishna-karnamrita*, the songs of Chandidasa and Vidyapati[^25]. Two precious manuscripts Mahaprabhu
-Himself found in the South — the *Brahma-samhita* and the *Krishna-karnamrita* — and had them copied[^26].
+## Pot and cloth
 
-## Battles of learning
+Navadvipa was proud of its logic. The story goes that people used to travel to Mithila for it, and the scholars there
+would not let the books be copied. Vasudeva Sarvabhauma learned them by heart and opened a school of his own in
+Navadvipa. After him it was Raghunatha Shiromani who became famous[^16].
 
-Learning was proved in debate. At noon the students of different teachers met at the ghats and challenged one another
-to explain a sutra — ending now in praise, now in a scuffle in the mud[^27]. Victorious scholars, *digvijayis*, toured
-the land in palanquins with retinues, elephants and horses, demanding from every town either an opponent or a "scroll of
-victory", *jaya-patra*, conceding defeat[^28]. Victories brought titles that became part of names: *Bhattacharya*,
-*Sarvabhauma* — "lord of the whole earth" of learning — *Vidya-vachaspati*, *Vidyanidhi*[^29].
+This science always used the same examples, a pot and a piece of cloth. What makes a pot a pot? How does it differ
+from cloth? The logicians were teased for it. When a young revenue collector, Gopala Chakravarti, began to mock
+Haridasa Thakura, the priest Balarama Acharya said to him: "You are a fool who argues about pots and cloth"[^17]. And
+Sarvabhauma, when he was a Vaishnava, said of himself, "I used to howl with the jackals of logic"[^18].
 
-One such digvijayi, the famous Keshava Kashmiri, once came to Navadvipa. Young Nimai met him one evening on the bank of
-the Ganga, asked him to compose verses about the Ganga — and at once analysed them by every rule of poetics, finding
-faults. Keshava was struck dumb: "You have not studied the subtleties of poetry — how could You give such an
-explanation?" Nimai answered jokingly that the goddess Sarasvati herself had said it all — and forbade His students to
-laugh at the defeated man[^30]. That night, worshipping Sarasvati, Keshava heard from her that the Supreme Lord Himself
-had descended to earth as Nimai Pandita, and in the morning the proud scholar surrendered at His feet[^31].
+In 1810 some pandits told the Englishman Colebrooke that four people had once studied together under Sarvabhauma:
+Raghunatha, the jurist Raghunandana, the tantric scholar Krishnananda, and Chaitanya. By the biographies this is not
+so. Nimai studied with Gangadasa, and when Sarvabhauma met Him in Puri he did not know who He was[^19].
 
-## When the teacher sees only Krishna
+## The school at Mukunda Sanjaya's
 
-The most astonishing page in the history of Navadvipa's tols is the last page of Nimai's school. After returning from
-Gaya He went on teaching, but "explained nothing except Krishna". The students would open their books saying "Hari!
-Hari!" — and their teacher was overwhelmed with bliss. "What is a *dhatu*, a verbal root?" — "These are the names of
-Shri Krishna's energies." "Why are the letters in this order?" — "Narayana dwells in every letter of the
-alphabet"[^32]. The students complained to Gangadasa, who gently asked his former pupil: "Promise to teach without
-giving your own interpretations"[^33].
+While still very young Nimai began to teach. In Mukunda Sanjaya's yard there was a large open pavilion, a
+*chandi-mandapa*, and there He gathered His students[^20]. He was the first to arrive. Anyone who turned up
+without *tilaka* He sent home to finish his morning worship. Lessons lasted till noon, but He did not close His books
+till midnight. In a year, says Vrindavana Dasa, a student of His became an expert[^21]. The books were in Sanskrit,
+but people talked Bengali, each in his own way. Nimai mimicked those who came from Shrihatta until they lost their
+tempers: why, His own parents were from there[^22]!
 
-After ten days the students summoned the courage to say: "Everything You say is true — the meaning of all the sutras
-and commentaries is Krishna. But for ten days now our studies have stopped." The Lord replied: "You are quite right.
-Forgive Me — from today I will not teach you any more. Study with any teacher you choose. In every word I see only the
-names of Krishna"[^34]. So His school came to an end — and the sankirtana began: the same voice that had explained the
-sutras of Kalapa now sang the names of Hari in the streets of Navadvipa.
+Towards evening He sat with His students by the Ganga and drew everyone who passed into an argument. People who knew
+Him tried not to be seen. They said He seized a man as a tax collector seizes a debtor[^23].
 
-## Did you know?
+## How books were made
 
-- Learning began with the rite of **"chalk in the hand"**, *hate-khadi*[^2].
-- Nimai remembered a letter **at a single glance** and wrote Krishna's names on palm leaves[^5].
-- Gangadasa Pandita's school had **"thousands upon thousands"** of students[^11].
-- Navadvipa's logicians were teased as **"wranglers about pots and cloth"**[^16].
-- Wandering scholars demanded from towns a **"scroll of victory"**[^28].
-- The teacher Nimai **closed His school** because He saw only Krishna's names in every sutra[^34].
+The leaves are long and narrow, palm leaves. One wrote on them with a reed pen in ink made of soot, or scratched the
+letters with an iron stylus and rubbed soot in[^24]. Paper was known as well. A Chinese traveller of the 1430s
+praised the Bengali kind, made of bark, white and smooth "like deer skin"[^25]. The boards that held the leaves
+came to be painted later on. There are some with Krishna and the cowherd boys, and there are some made for the
+*Chaitanya-charitamrita*[^26].
+
+If you need a book, you have it copied. Smriti tells the scribe to sit facing east, to keep his hands still, and to
+make his letters full, in even lines and all of one size[^27]. Some books a man might never see in his whole life.
+Mahaprabhu found the *Brahma-samhita* in a temple in the south and had a copy made; the *Krishna-karnamrita* He copied
+from the brahmanas on the river Krishna-venya; and He carried both back to Puri as a treasure[^28]. What Vaishnavas
+read above all was the *Srimad-Bhagavatam*, and besides it the *Gita*, Jayadeva's *Gita-govinda*, and the songs of
+Chandidasa and Vidyapati[^29].
+
+## The scroll of victory
+
+There were scholars who went from town to town challenging everybody to debate. Such a man was called a *digvijayi*, a
+conqueror of the quarters. He arrived in a palanquin, with elephants and horses, and the town either put up an
+opponent or signed him a *jaya-patra*, a scroll that said it was beaten[^30]. Victories and posts brought titles
+which turned into names: Bhattacharya, Sarvabhauma, Vidyanidhi[^31].
+
+Keshava Kashmiri came upon Nimai by the Ganga in the evening, at full moon. He talked down to Him: I hear You teach
+children grammar. Nimai agreed that even they did not understand Him very well, and asked for some verses on the
+Ganga. Keshava composed a hundred in under half an hour. Nimai repeated one of the hundred from memory, and found five
+merits in it and five faults.
+
+Keshava could not utter a word. Then he asked how He had done it without ever having studied poetics. Nimai answered
+that it was all Sarasvati's words. The students burst out laughing. He stopped them, and began to praise Keshava's
+verses, and as for faults, He said, they can be found in Kalidasa too. That night Keshava prayed to Sarasvati, and she
+revealed to him Who Nimai Pandita was. In the morning he came to Him[^32]. According to Vrindavana Dasa, he gave
+away his elephants, his horses and everything he had[^33].
 
 Cards for the article: mc-navadvipa-city, mc-vidyarambha, mc-object-choice, mc-hl-baby-chooses-book, mc-pathshala,
 mc-upanayana, mc-tol-school, mc-sastra-subjects, mc-ghata-pata-logic, mc-hl-four-classmates, mc-st-raghunandana,
 mc-chandi-mandapa, mc-manuscript-ink, mc-manuscript-covers, mc-palm-leaf-notes, mc-bark-paper, mc-st-scribe,
 mc-sacred-books, mc-brahma-samhita-manuscript, mc-scholars-debate, mc-hl-victory-scroll, mc-scholar-titles,
-mc-schoolboy-disputes, mc-languages.
+mc-schoolboy-disputes, mc-languages
 
-[^1]: CB Adi 2.57–62; card `mc-navadvipa-city`.
-[^2]: CC Adi 14.94; CB Adi 6.2; card `mc-vidyarambha` (name of the rite after Tarafdar 1965).
-[^3]: CB Adi 4.53–57; cards `mc-object-choice`, `mc-hl-baby-chooses-book`.
+[^1]: CB Madhya 1.252, 1.325, 1.348–379; the words quoted are from 1.377. Passages from CB are rendered from our Russian edition.
+[^2]: CB Madhya 1.380–388 (in the original *pũthite ḍora*, "a string to the book"); card `mc-manuscript-ink`.
+[^3]: CC Adi 14.94; CB Adi 6.2–4; card `mc-vidyarambha` (the name of the rite is from Tarafdar 1965).
 [^4]: Card `mc-pathshala`.
-[^5]: CB Adi 6.1–8.
-[^6]: CB Adi 6.135.
-[^7]: CB Adi 6.46, 6.112–113; card `mc-manuscript-ink`.
+[^5]: CB Adi 6.5–8.
+[^6]: CB Adi 6.112–113, 6.135; card `mc-manuscript-ink`.
+[^7]: CB Adi 4.53–57; cards `mc-object-choice`, `mc-hl-baby-chooses-book`.
 [^8]: CB Adi 8.7–22; card `mc-upanayana`.
-[^9]: Card `mc-tol-school` (the arrangement of a tol from 19th-c. data).
-[^10]: CB Adi 8.26–32.
-[^11]: CB Adi 8.33–39.
+[^9]: Card `mc-tol-school` (the arrangement of a tol is from 19th-c. accounts). On students coming to Navadvipa from many lands: CB Adi 2.57–61; card `mc-navadvipa-city`.
+[^10]: CB Adi 8.26–39.
+[^11]: CB Adi 8.40–64; card `mc-schoolboy-disputes`.
 [^12]: CC Adi 16.32; CB Adi 8.54, 10.26, 11.42; card `mc-sastra-subjects`.
 [^13]: CB Adi 8.75.
-[^14]: CC Adi 16.50–52; card `mc-sastra-subjects`; on smriti, the article "Smartas and Vaishnavas" (`smarta-vaishnava`).
-[^15]: *Shri Gaura-parshada o Gaudiya-acharyaganera charitavali* (Mayapur, 2019), p. 1018; D. C. Sen, *Chaitanya and
-    His Age* (1922), p. 100. Some historians regard the Mithila story as legend.
-[^16]: CC Antya 3.188–207 (*ghata-patiya* — 3.199); card `mc-ghata-pata-logic`.
-[^17]: CC Madhya 12.181–184.
-[^18]: Colebrooke (1810) — after the English translation of the *Daya-tattva* (2nd ed., Calcutta, 1904), pp. i–ii;
-    CB Adi 8.26–28; CC Madhya 6.18, 6.52–54; card `mc-hl-four-classmates`.
-[^19]: CB Adi 10.38–40, 12.91, 15.6–7; card `mc-chandi-mandapa`.
-[^20]: CB Adi 15.4–15, 15.35–37.
-[^21]: CB Adi 12.30–37.
-[^22]: G. Michell (ed.), *Brick Temples of Bengal* (1983), p. 180 — after card `mc-manuscript-covers` (painted covers
-    are known from the 16th century onward).
-[^23]: Ma Huan (1433), tr. Rockhill 1915, p. 440; *Ain-i Akbari* (1590s) — the stylus in Orissa; cards
-    `mc-bark-paper`, `mc-palm-leaf-notes`, `mc-hl-verse-in-the-thatch`.
-[^24]: *Smriti-tattva*, vol. I, *Ahnika-tattva*, c. pp. 347–348 (PD); card `mc-st-scribe`.
-[^25]: CC Madhya 2.77; CC Adi 13.42; CC Antya 17.6; card `mc-sacred-books`.
-[^26]: CC Madhya 9.237–241, 9.305–309; card `mc-brahma-samhita-manuscript`.
-[^27]: CB Adi 8.40–64; card `mc-schoolboy-disputes`.
-[^28]: CB Adi 13.35–41, 13.189–190; cards `mc-scholars-debate`, `mc-hl-victory-scroll`.
-[^29]: CB Adi 2.67; card `mc-scholar-titles`.
-[^30]: CC Adi 16.25–104 (Keshava's question — 16.92; the Lord's answer — 16.94).
-[^31]: CC Adi 16.105–108.
-[^32]: CB Madhya 1.142–147, 1.250–260, 1.322–325.
-[^33]: CB Madhya 1.261–278.
-[^34]: CB Madhya 1.349–379.
+[^14]: CC Adi 16.31–32, 16.50.
+[^15]: Cards `mc-sastra-subjects`, `mc-st-raghunandana`.
+[^16]: *Shri Gaura-parshada o Gaudiya-acharyaganera charitavali* (Mayapur, 2019), p. 1018; D. C. Sen, *Chaitanya and His Age* (1922), p. 100. Some historians regard the Mithila story as legend.
+[^17]: CC Antya 3.188–199; card `mc-ghata-pata-logic`.
+[^18]: CC Madhya 12.181–184.
+[^19]: Colebrooke (1810), in the English translation of the *Daya-tattva* (2nd ed., Calcutta, 1904), pp. i–ii; CB Adi 8.26–28; CC Madhya 6.18, 6.52–54; card `mc-hl-four-classmates`.
+[^20]: CB Adi 10.38–41, 15.5–7; card `mc-chandi-mandapa`.
+[^21]: CB Adi 15.7–15, 15.35–37.
+[^22]: CB Adi 15.18–26; card `mc-languages`.
+[^23]: CB Adi 12.30–37.
+[^24]: Cards `mc-manuscript-ink`, `mc-palm-leaf-notes`. On the stylus in Orissa: *Ain-i Akbari* (1590s); card `mc-hl-verse-in-the-thatch`.
+[^25]: Ma Huan (1433), tr. Rockhill 1915, p. 440; card `mc-bark-paper`.
+[^26]: G. Michell (ed.), *Brick Temples of Bengal* (1983), p. 180, from the card `mc-manuscript-covers` (painted covers are known from the 16th c. and later).
+[^27]: *Smriti-tattva*, vol. I, *Ahnika-tattva*, c. pp. 347–348; card `mc-st-scribe`.
+[^28]: CC Madhya 9.237–241, 9.305–309; card `mc-brahma-samhita-manuscript`.
+[^29]: CC Madhya 2.77; CC Adi 13.42; CC Antya 17.6; card `mc-sacred-books`.
+[^30]: CB Adi 13.35–41; cards `mc-scholars-debate`, `mc-hl-victory-scroll`.
+[^31]: CB Adi 2.67; card `mc-scholar-titles`.
+[^32]: CC Adi 16.28–107.
+[^33]: CB Adi 13.187–190.

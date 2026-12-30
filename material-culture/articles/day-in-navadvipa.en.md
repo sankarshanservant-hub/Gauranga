@@ -86,8 +86,8 @@ a separate article on that (`smarta-vaishnava`)[^20].
 
 Lessons stopped at noon[^21] and the whole learned town was in the river. "Your teacher isn't so very learned," one
 schoolboy would say to another, and they were off, debating sutras, until they were throwing sand and rolling in the
-mud. One boy would declare himself king, and on his orders the others seized "criminals", who got away to the far
-bank. The girls could not fill their pots with clean water, and respectable brahmanas could not get in to
+mud. One would seize another "in the king's name", and somebody who had hit a friend would get away from him to the
+far bank. The girls could not fill their pots with clean water, and respectable brahmanas could not get in to
 bathe[^22].
 
 From the river Nimai went home, worshipped Vishnu, watered the tulasi, walked round her and sat down to eat.
@@ -180,7 +180,7 @@ mc-night, mc-jackal, mc-torches, mc-watchmen, mc-dacoits, mc-chandi-worship, mc-
 [^19]: CB Adi 15.34.
 [^20]: Card `mc-ghata-pata-logic`.
 [^21]: CB Adi 15.35.
-[^22]: CB Adi 8.40–52; cards `mc-schoolboy-disputes`, `mc-ganga-boyhood`. These are Nimai's own schooldays.
+[^22]: CB Adi 8.40–52; cards `mc-schoolboy-disputes`, `mc-ganga-boyhood`. These are Nimai's own schooldays. In 8.47 we follow the original (*rājāra dohāi diyā*); the Russian translation says that a boy declared himself king.
 [^23]: CB Adi 12.99–102; card `mc-meal-times`.
 [^24]: CC Madhya 3.43–57 (the meal at Advaita's), 15.207–220; card `mc-meal-serving`.
 [^25]: *Smriti-tattva*, Calcutta, 1895, vol. I, *Ahnika-tattva*, c. pp. 459–460 (PD); cards `mc-st-eight-parts-day`, `mc-pan`.
