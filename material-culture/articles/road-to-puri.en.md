@@ -1,184 +1,175 @@
 <!-- GauraLila · article · id: art-road-to-puri · language: en · pair: road-to-puri.ru.md
      Cards for the article — at the end (ids mc-…). Sources — in the footnotes. -->
 
-# The Road to Puri: Route, Ferries, Toll-Collectors, Dangers
+# Where Is Shivananda?
 
-*A month on foot and by boat, rivers without bridges, the border of two warring kingdoms, night crossings, a dog that
-reached the Lord. How people travelled from Navadvipa to Jagannatha — and why this road became part of the lila.*
+*The road from Navadvipa to Puri: the route, lodging, food, crossings, toll posts and robbers.*
 
-The road from Bengal to Puri is one of the great "stages" of the Gaura-lila. Early in 1510, right after taking
-sannyasa, Mahaprabhu Himself walked it with four companions[^1]. Every year before the Ratha-yatra a caravan of Bengali
-Vaishnavas walked it too — some two hundred people, with wives and children, with bags of treats for the Lord[^2].
-Along it travelled messengers, letters, money and news between Navadvipa and Puri[^3]. To feel these chapters of the
-biographies, we have to picture what this road was like.
+Once the pilgrims from Bengal, some two or three hundred of them, were stopped at a toll post. Shivananda Sena stayed
+behind to settle it and the others were let through. They reached a village and sat down under a tree. Without
+Shivananda nobody knew where to sleep or how to get food, since he always arranged it himself. Nityananda Prabhu was
+hungry. He waited and waited and began to scold: there is no sign of Shivananda, so let his three sons die!
+Shivananda's wife burst into tears.
 
-## The route
+Shivananda came. She told him what had happened.
 
-From Navadvipa to Puri took about a month. The way led south along the Ganga — through Shantipur, Kulia, Panihati —
-to **Chhatrabhoga**, where the great river splits into many channels[^4]. Here the sultan's Bengal ended. Beyond, by
-boat, at night, through the coastal creeks into Orissa, to Prayaga-ghat[^5]. And from there on foot along the old
-pilgrim road: **Remuna** with its temple of Gopinatha, **Jajpur** on the Vaitarani, **Cuttack** on the Mahanadi — King
-Prataparudra's capital, with the temple of Sakshi-Gopala — **Bhuvaneshvara**, the city of Shiva, **Kamalapura**, and
-at last Puri[^6].
+> Crazy woman, why are you killing yourself with weeping? Let my three sons die, taking His misfortunes upon
+> themselves!
 
-Distance was measured in *kroshas* — originally the distance a shout carries, three or four kilometres[^7]. A walker
-covered a few kroshas a day and rested by a pond or in a grove[^8]. The last three kroshas before Puri were the longest:
-from here the temple of Jagannatha could already be seen, and to the Lord, overwhelmed by ecstasy, this stretch seemed
-a thousand yojanas long[^9].
+He went to Nityananda, and Nityananda kicked him. Shivananda was delighted. He found Him a room in a milkman's house,
+took Him there and said that today the Lord had at last accepted him as His servant. Even Brahma does not get such
+dust from His feet. Nityananda stood up and embraced him. Then Shivananda found lodging for Advaita Acharya and all
+the rest[^1].
 
-## Setting out
+This is how they went to Puri every year, before the Ratha-yatra. They gathered in Navadvipa, took leave of Mother
+Shachi and set off with kirtan. Wives and children went too. The people of Kulina-grama carried silk ropes for
+Jagannatha, and Raghava Pandita brought his bags. They lived in Puri for four months and then went home[^2].
 
-Before a long journey one asked leave of one's mother and elders, bowed to them and walked around them. A guest was
-never let go alone: he was escorted to the edge of the village, an honoured guest for many days' march. Ramananda Raya
-accompanied Mahaprabhu as far as Bhadraka, the king's ministers as far as Jajpur[^10]. One set out early in the
-morning, with Hari's name on one's lips.
+## A month on the road
 
-On foot, barefoot, along dusty paths between villages. A sannyasi carried a bamboo staff, *danda*, a water-pot,
-*kamandalu*, a bundle with a spare cloth and a wrap for the night[^11]. Mahaprabhu's staff ended its days on this road:
-at Kamalapura, while the Lord bathed in the Bhargi river and visited the Shiva temple, Nityananda broke it in three and
-threw it into the river. Mahaprabhu, slightly angered, told His companions, "You did not protect My only possession,"
-and went ahead alone[^12]. After escaping from prison, Sanatana was left on the road with a single water-pot and an old
-blanket[^13].
+The Lord took sannyasa in the bright half of Magha, and in Phalguna He was already in Puri. That makes about a month,
+counting the days in Shantipura[^3]. This is the road.
 
-For the road people took what would not spoil — "food touched by ghee", which could be kept and accepted from others'
-hands: rice flakes and puffed rice, dry *nadu* balls, sugar, pickles in mustard oil, dried badi[^14]. The famous bags of
-Raghava — *Raghavera jhali* — were carried to Puri a year ahead: bitter and sour relishes, balls of fennel and
-coriander in syrup, ginger pellets, coconut balls "white as the waters of the Ganga", rice flakes in ghee with camphor,
-and even purified Ganga clay for tilaka; the big bags took three porters[^15].
+| Place | What there was when the Lord walked it |
+|---|---|
+| Atisara | a night in the house of Ananta Pandita, talking of Krishna till morning |
+| Chhatrabhoga | the Ganga divides into a hundred arms; the sultan's last post, into a boat by night |
+| Prayaga-ghata | the first bank of Orissa |
+| the river Suvarnarekha | a bath; here, according to Vrindavana Dasa, the staff was broken |
+| Remuna | Gopinatha, "the Thief of Sweet Rice" |
+| Jajpur on the Vaitarani | a town of brahmanas and temples |
+| Cuttack on the Mahanadi | the king's capital, the temple of Sakshi-Gopala |
+| Bhuvaneshvara | Shiva's town, the lake Bindu-sarovara |
+| Kamalapura | from here you see the temple of Jagannatha |
+| Atharanala | the bridge just outside Puri |
+
+[^4]
+
+It could be done faster. Raghunatha Dasa had run away from home and was afraid of being chased, so he left the main
+road. On the first day he walked fifteen *kroshas*, some fifty kilometres, and spent the night in a cowherd's shed.
+The cowherd saw that his guest had eaten nothing and gave him milk. His father sent ten men after him, and they caught
+up with Shivananda's party at Jhankara, but Raghunatha was not there. He was going by villages and through the forest.
+He reached Puri on the twelfth day, and in all that time he had eaten three times[^5].
+
+A *krosha* is as far as a shout can be heard, three or four kilometres[^6].
+
+## What they took
+
+At the start of the journey the Lord asked His companions what they had with them, and who had given it. Nothing, they
+answered; would we take anything without Your leave? He was very pleased. If a man is meant to eat today, He said, he
+will find food in the forest too. And if he isn't, then even in a palace he will quarrel with somebody and shout, "I'm
+not eating!"[^7]
+
+He begged Himself as well. On the Orissan shore He left His companions by a temple and went from house to house
+holding out the end of His cloth, and people put in rice and the best of whatever they had. The devotees looked at how
+much He had brought, laughed, and said: You can keep us fed. Jagadananda cooked it[^8].
+
+A sannyasi carried a bamboo staff, the *danda*, a water-pot and a change of cloth[^9]. Family people took
+food that keeps: puffed rice, flattened rice, sweet balls, pickles in oil[^10]. Raghava Pandita took the most. His
+sister Damayanti cooked for Mahaprabhu for a whole year. There was mango in mustard, ginger balls, flakes of fine rice
+in a big new cloth bag, little cakes of Ganga clay that had been strained through cloth. There was *shukta* too, a
+powder of bitter greens, because Damayanti was afraid that the Lord would overeat when He was invited out and His
+stomach would hurt. The bags were sealed, three porters took turns with them, and Makaradhvaja Kara looked after them
+as if they were his own life[^11].
 
 ## Lodging
 
-There were no inns. A traveller slept by a temple, in a grove or garden, under a shelter by a pond, or under a tree;
-village householders came out on their own to invite sannyasis and pilgrims in — feeding a guest was a blessing[^16].
-On the way the Lord Himself once went begging in a village and collected plenty of rice and other food[^17]. The leader
-of the caravan, Shivananda Sena, found "the best places to stay" for everyone in advance, bought food and paid for
-all[^18]. And when the Lord returned to Bengal in 1514, King Prataparudra ordered new huts built and stocked with
-provisions in every village on His way[^19].
+There were no inns. People slept by a temple, in a grove, under a shelter by a pond. Often a householder came out to
+the pilgrims himself and asked them in[^12]. Whoever was leaving was seen off. When Mahaprabhu was returning from
+Puri to Bengal, Ramananda Raya went with Him as far as Remuna and fainted there, and the king ordered a new house to
+be built and stocked in every village on the way[^13]. There is a separate article on Orissa (`orissa-travel`).
 
-## Rivers without bridges
+News also travelled with the pilgrims. Raghunatha's father learned that his son was alive only when Shivananda came
+back from Puri. Govardhana at once got together two servants, a brahmana and four hundred coins to send to him. You
+won't get there on your own, Shivananda told them, go home, I'll take you next year[^14].
 
-There were hardly any bridges over the big rivers — only on the sultan's important roads, such as the bridge between
-Triveni and Saptagrama[^20]. Everything depended on the boatman. Mahaprabhu, "crossing many rivers", blessed the toll
-collectors, and they put no obstacles in His way[^21]. For the Bengali caravan every ferry was Shivananda's concern:
-once an Oriya boatman refused to take on board a dog that had attached itself to the pilgrims, and Shivananda paid for
-the dog separately[^22].
+## Across the rivers
 
-The river boats came in every size: small *dinghis* and dugouts, long passenger boats with an awning of bamboo and
-thatch, heavy barges of the nobility with a cabin amidships[^23]. When there were not enough boats, people crossed
-however they could. When word spread that the Lord was at Vidya-vachaspati's, hundreds of thousands rushed to the
-Ganga: hundreds crammed into each boat, the boats capsized, and people lashed rafts together, swam clutching an
-upturned clay pot to their chests, clung to felled banana trunks, and paid the boatman with their upper cloth.
-Vrindavana Dasa writes that by the Lord's will a sandbank rose under every sinking boat, and no one drowned[^24].
+In Orissa there were stone bridges over the small rivers; Europeans saw them later. In Bengal there were hardly any
+bridges, though you met them on the sultan's main roads[^15]. For a big river you needed a boat anywhere, and so
+a boatman. One of them did not want to take a dog, and Shivananda paid him extra. What became of the dog is told in
+the article on prices (`money-prices`).
 
-## The border of two kingdoms
+When there were not enough boats, people crossed as they could. When it was known that the Lord was staying with
+Vidya-vachaspati, such a crowd gathered at the ferry that the boatmen did not know what to do. Hundreds climbed into a
+boat and it capsized. They gave the boatman their upper cloth. They went on rafts and on banana trunks, and with an
+upturned clay pot held to the chest. There were blind and lame people there, and women with child. Vrindavana Dasa
+says that nobody drowned: where a boat went down, there the Ganga became dry land[^16]. Boats and rivers have an
+article to themselves (`rivers-and-boats`).
 
-All the years the Lord lived in Puri, Muslim Gauda and Hindu Orissa were either at war or in a wary peace. The border
-ran along the rivers of south-western Bengal. When Mahaprabhu reached Chhatrabhoga, the local ruler Ramachandra Khan
-warned Him: "The two kingdoms are on the brink of war. The king's men have planted sharp stakes on the roads; any
-stranger is declared a spy and executed"[^25]. Yet he took the risk and ferried the Lord across secretly by night. The
-boatman feared both river pirates and tigers on the bank: land, and a tiger attacks; capsize, and the crocodiles eat
-you[^26].
+## The toll post
 
-Four years later, on the Lord's return journey, everything was different. The Muslim governor of the frontier, hearing
-of Him from his spy, came to Mahaprabhu himself, unarmed, with only seven servants, made a truce with the Oriya
-governor and ferried the Lord across the dangerous waters under the escort of ten vessels[^27]. And in 1514–1515, when
-the Lord set out for Vrindavana by way of Ramakeli, Sultan Husain Shah was just preparing a campaign against Orissa —
-and Sanatana, his minister, refused to go with him, for which he was thrown into prison[^28].
+The sultan's land ended at Chhatrabhoga. Because of the war the roads were closed, and the Lord was taken across by
+night, in secret. The boatman was afraid of tigers, crocodiles and robbers and begged them not to sing. The article on
+the war begins with that (`war-gauda-orissa`).
 
-## Toll-collectors
+A toll was taken at the posts. Pires heard that in Bengal ten or twelve men collect it, each for himself[^17]. It
+was not taken from the Lord Himself. For the others Shivananda paid, and he knew both the roads and the people.
 
-Collectors waited at ferries and borders. According to the Portuguese Pires, in Bengal duties were taken by ten or
-twelve officials, each his own share, and each tried to squeeze the traveller[^29]. To protect Madhavendra Puri, who
-was carrying sandalwood and camphor for Gopala through Muslim lands, the ministers of the king of Orissa gave him a pass
-bearing the royal seal[^30]. One collector on the Lord's way to Puri demanded a toll from His companions — "you are not
-sannyasis and must pay" — and let them all go only when moved by the Lord's tears[^31]. Another collector once detained
-Shivananda Sena — and meanwhile his servant forgot to feed the dog[^32].
+Madhavendra Puri was carrying more than thirty kilos of sandalwood, and camphor, from Puri to Vrindavana for Gopala.
+Through ministers whom they knew, the devotees of Puri got him a royal paper, and the Orissan collector who wanted to
+take the sandalwood drew back. All the Muslim country was still ahead of him. Madhavendra Puri gave it no thought. But
+Gopala did, and came to him in a dream at Remuna: smear Gopinatha with this sandalwood, He and I are one[^18].
 
-## Robbers
+## Bad men
 
-The roads were unsafe. On distant routes travellers were drugged and robbed; so pilgrims went in large parties, and the
-Lord was advised not to travel alone[^33]. Wildest of all were the forests of Jharikhanda, through which Mahaprabhu
-walked to Vrindavana: tigers, elephants, rhinoceroses and boars roamed there — and on seeing the Lord they moved out
-of His way[^34]. In the Patara hills Sanatana nearly lost his life over the eight gold coins his servant was secretly
-carrying[^35].
+Pilgrims went in large parties. A traveller could be drugged and stripped of everything. On the road from Vrindavana
+some Pathans decided that this was just what had happened to Mahaprabhu, and seized His companions[^19]. In the
+forests of Jharikhanda, on the way to Vrindavana, there were tigers and elephants, and they moved aside for the
+Lord[^20]. Orissa had a good name. The Chinese Wang Dayuan wrote in 1349 that people there do not pick up what has
+been dropped on the road, and Federici heard that under the former kings one could walk through the country with gold
+in one's hand[^21].
 
-## Holy places along the way
+## The holy places
 
-For a pilgrim this road was not just distance but a chain of holy places. At **Remuna** Mahaprabhu told His companions
-why the local Gopinatha is called "Kshira-chora", "the Thief of Sweet Rice": for Madhavendra Puri's sake the Deity hid
-a pot of khira under His cloth[^36]. Every evening Gopinatha was offered sweet rice in twelve clay pots, and the temple
-priest set twelve such pots before Nityananda[^37]. At **Cuttack** stands Sakshi-Gopala, "the Witness Lord", Who walked
-all the way from Vrindavana to confirm a poor youth's word; His steps could be heard by the jingling of His ankle-bells[^38].
-**Jajpur**, "the city of brahmanas", where every building is a temple and the Lord, slipping away from His companions,
-visited them all alone; **Bhuvaneshvara**, where He bathed in the Bindu-sarovara lake[^39].
+At Remuna the Lord bowed to Gopinatha, and the wreath from the Deity's head fell on His. There He told His companions
+how Gopinatha hid a little pot of sweet rice under His cloth for Madhavendra Puri[^22]. At Cuttack it was
+Nityananda who told the story. The Gopala who stood there had come from Vrindavana on foot to bear witness before
+people to a promise that an old brahmana had made to a young one. The young man walked in front and heard the bells on
+His feet[^23].
 
-## The dog that made it
+At Jajpur the Lord suddenly disappeared. They looked for Him in the temples, and there were so many that Vrindavana
+Dasa gives up counting them. Nityananda calmed everybody: He wants to see the town alone. They went for alms, ate and
+stayed the night. The next day the Lord came by Himself[^24].
 
-And finally, the most touching story of this road. A stray dog attached itself to the Bengali caravan. Shivananda Sena
-took it under his care: he fed it himself and paid the boatman for it. One day, while a collector was holding
-Shivananda, the dog went without supper and disappeared; Shivananda sent ten men to search and would not eat himself.
-And in Puri the dog was found — sitting before Mahaprabhu. The Lord was tossing it pieces of coconut, and the dog ate
-them, saying "Krishna, Krishna"[^40].
+And His staff was lost on this same road. Nityananda broke it in three. Vrindavana Dasa writes that this was by the
+Suvarnarekha. Jagadananda was carrying the staff and gave it to Nityananda to hold, and Nityananda said to it that it
+was not right for the One He carries in His heart to be carrying a staff, and broke it. In Krishnadasa Kaviraja it is
+Kamalapura, the staff floated away down the river Bhargi, and Nityananda's answer to the Lord is this: You fell, I
+caught You, we came down together on Your staff, and so it broke. The Lord was angry and said He would not walk beside
+them any more. You go ahead, then, Mukunda suggested. So He did, and He went fast[^25].
 
-So the road to Puri, with its ferries, checkpoints, dusty paths and toll-collectors, itself became part of devotional
-service. Its hardships were the price of meeting the Lord, and its wonders show that He Himself guides those who walk
-towards Him.
-
-## Did you know?
-
-- The journey from Navadvipa to Puri took **about a month**, and a *krosha* was originally the distance a shout
-  carries[^7].
-- Mahaprabhu's staff was **broken by Nityananda** at Kamalapura and thrown into the river[^12].
-- Madhavendra Puri, carrying sandalwood for Gopala, was given **a pass with the royal seal** against toll
-  collectors[^30].
-- The Muslim governor of the frontier himself **ferried the Lord under the escort of ten vessels**[^27].
-- **A dog** from the Bengali caravan reached Puri and said "Krishna, Krishna" before Mahaprabhu[^40].
+From Kamalapura to Puri is three kroshas. To Him the way seemed a thousand yojanas[^26].
 
 Cards for the article: mc-road-to-puri, mc-seeing-off, mc-pilgrim-on-foot, mc-danda-kamandalu, mc-travel-food,
 mc-raghava-jhali, mc-kaccha-pakka, mc-lodging-on-road, mc-roads-embankments, mc-ferries-tolls, mc-boat-types,
 mc-crowd-crossing, mc-hl-banana-trunk-crossing, mc-gauda-orissa-war, mc-hl-three-of-eight, mc-dacoits, mc-tiger,
 mc-crocodiles, mc-gold-mohur, mc-gopinatha-remuna, mc-sakshi-gopala, mc-orissa-towns, mc-shivananda-dog,
-mc-messengers, mc-hl-measured-by-a-shout, mc-length-distance.
+mc-messengers, mc-hl-measured-by-a-shout, mc-length-distance
 
-[^1]: CC Madhya 4.10.
-[^2]: CC Madhya 11.67; CC Madhya 16.19–26; CC Antya 1.15–25; CC Antya 10.9–12.
-[^3]: Card `mc-messengers`; CC Antya 6.249–268.
-[^4]: CB Antya 2.60–80; card `mc-road-to-puri`.
-[^5]: CB Antya 2.130–148.
-[^6]: CB Antya 2.280–311; CC Madhya 4.12–19; CC Madhya 5.3–5, 5.123–151; cards `mc-road-to-puri`, `mc-orissa-towns`.
-[^7]: Hobson-Jobson (1903), s.v. COSS; J. Prinsep, *Useful Tables* (1858), vol. II, p. 122; cards
-    `mc-hl-measured-by-a-shout`, `mc-length-distance`; measures of the period (krosha ≈ 3–4 km).
-[^8]: Card `mc-pilgrim-on-foot`.
-[^9]: CC Madhya 5.146–151.
-[^10]: CB Adi 17.12; CC Madhya 1.149; CC Madhya 16.150; card `mc-seeing-off`.
-[^11]: CC Madhya 17.19; cards `mc-pilgrim-on-foot`, `mc-danda-kamandalu`.
-[^12]: CC Madhya 5.141–158 (on the deep meaning of this pastime — 5.157–158).
-[^13]: CC Madhya 20.36.
-[^14]: Cards `mc-travel-food`, `mc-kaccha-pakka`.
-[^15]: CC Antya 10.13–40; card `mc-raghava-jhali`.
-[^16]: Card `mc-lodging-on-road`; CC Madhya 20.37; CB Antya 2.101–106.
-[^17]: CC Madhya 4.11.
-[^18]: CC Madhya 16.26; CC Antya 12.16–17.
-[^19]: CC Madhya 16.111–112, 16.152.
-[^20]: Bhaduri, *Social Formation in Medieval Bengal* (2001), pp. 166–167 — after card `mc-roads-embankments`.
-[^21]: CC Madhya 4.12.
-[^22]: CC Antya 1.17–20; card `mc-shivananda-dog`.
-[^23]: CC Madhya 3.21–40; CC Madhya 16.114, 16.194–202; card `mc-boat-types` (names of boat types from 16th–19th-c.
-    sources).
-[^24]: CB Antya 1.185–194, 3.305–314, 3.383–385; cards `mc-crowd-crossing`, `mc-hl-banana-trunk-crossing`.
-[^25]: CB Antya 2.11–13, 2.95–102; card `mc-gauda-orissa-war`.
-[^26]: CB Antya 2.130–148; CB Antya 2.135–136; cards `mc-tiger`, `mc-crocodiles`.
-[^27]: CC Madhya 16.156–200.
-[^28]: CC Madhya 19.24–30; dates — from the table of rulers.
-[^29]: T. Pires, *Suma Oriental* (ed. Cortesão 1944), p. 95; card `mc-hl-three-of-eight`.
-[^30]: CC Madhya 4.150–153, 4.176.
-[^31]: CB Antya 2.164–185; card `mc-ferries-tolls`.
-[^32]: CC Antya 1.18–24.
-[^33]: CC Madhya 7.16; CC Madhya 18.164–182; card `mc-dacoits`.
-[^34]: CC Madhya 17.24–26; cards `mc-tiger`, `mc-jharikhanda-animals`.
-[^35]: CC Madhya 20.16–35; card `mc-gold-mohur`.
-[^36]: CC Madhya 4.19, 4.112–142; card `mc-gopinatha-remuna`.
-[^37]: CC Madhya 4.115–120; CC Madhya 16.30.
-[^38]: CC Madhya 5.10–125; card `mc-sakshi-gopala`.
-[^39]: CB Antya 2.280–311; CC Madhya 5.3–4; card `mc-orissa-towns`.
-[^40]: CC Antya 1.17–33; card `mc-shivananda-dog`.
+[^1]: CC Antya 12.13–32; the verse quoted is 12.23. *Balai* in this verse means misfortunes and illnesses that one takes upon oneself in place of another.
+[^2]: CC Madhya 16.12–27; CC Antya 12.7–16, 6.248.
+[^3]: CC Madhya 7.4; card `mc-road-to-puri`.
+[^4]: CB Antya 2.50–62, 2.148–153, 2.190–208, 2.276–312; CC Madhya 5.1–8, 5.139–147; card `mc-orissa-towns`. For the seventeenth-century road from Hugli by Midnapur, Balasore, Bhadrak and Cuttack: Habib, *An Atlas of the Mughal Empire* (1982), sheets 11B–12B.
+[^5]: CC Antya 6.166–188.
+[^6]: Hobson-Jobson (1903), s.v. COSS; Prinsep, *Useful Tables* (1858), vol. II, p. 122; cards `mc-hl-measured-by-a-shout`, `mc-length-distance`.
+[^7]: CB Antya 2.36–47.
+[^8]: CB Antya 2.154–162; cf. CC Madhya 4.11.
+[^9]: Cards `mc-danda-kamandalu`, `mc-pilgrim-on-foot`.
+[^10]: Cards `mc-travel-food`, `mc-kaccha-pakka`.
+[^11]: CC Antya 10.13–40; card `mc-raghava-jhali`.
+[^12]: CB Antya 2.51–57, 2.101–106; card `mc-lodging-on-road`.
+[^13]: CC Madhya 16.109–116, 16.150–155; card `mc-seeing-off`.
+[^14]: CC Antya 6.248–267; card `mc-messengers`.
+[^15]: Habib, sheets 12A–12B, Notes, pp. 50–51; Bhaduri (2001), pp. 166–167; cards `mc-road-to-puri`, `mc-roads-embankments`, `mc-ferries-tolls`, `mc-shivananda-dog`.
+[^16]: CB Antya 1.185–194, 3.305–312, 3.383–385; cards `mc-crowd-crossing`, `mc-hl-banana-trunk-crossing`, `mc-boat-types`.
+[^17]: T. Pires, *Suma Oriental* (ed. Cortesão 1944), p. 95; cards `mc-hl-three-of-eight`, `mc-gauda-orissa-war`, `mc-crocodiles`. That none was taken from the Lord: CB Antya 2.168; CC Madhya 4.12.
+[^18]: CC Madhya 4.150–189. The original has a maund of sandalwood and twenty tolas of camphor.
+[^19]: CC Madhya 18.163–176; card `mc-dacoits`. For the robber and Sanatana's gold, see the article `money-prices` and card `mc-gold-mohur`.
+[^20]: CC Madhya 17.24–28; cards `mc-tiger`, `mc-jharikhanda-animals`.
+[^21]: Wang Dayuan, tr. Rockhill, *T'oung Pao* 16 (1915), pp. 444–446; Federici (1569) in Hakluyt, V (1904), p. 409; card `mc-road-to-puri`.
+[^22]: CC Madhya 4.12–19, 4.112–142; card `mc-gopinatha-remuna`.
+[^23]: CC Madhya 5.8–125; card `mc-sakshi-gopala`.
+[^24]: CB Antya 2.280–299.
+[^25]: CB Antya 2.190–224; CC Madhya 5.141–158.
+[^26]: CC Madhya 5.146.
