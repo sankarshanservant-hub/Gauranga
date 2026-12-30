@@ -1,209 +1,173 @@
 <!-- GauraLila · article · id: art-money-prices · language: en · pair: money-prices.ru.md
-     Cards for the article — at the end (ids mc-…). Conversion — material-culture/units.yaml, UNITS.md,
-     tools/units.py. Sources — in the footnotes. -->
+     Cards for the article — at the end (ids mc-…). Conversion — material-culture/units.yaml, UNITS.md, tools/units.py. Sources — in the footnotes. -->
 
-# Money and Prices: What Things Cost in Mahaprabhu's Time
+# Ten Panas for a Dog
 
-*A purse full of shells; a coconut for twenty cowries and Raghava's coconut for three hundred and twenty; a meal of
-prasada for two panas; a debt of two hundred and fifty million cowries. How money was counted in Bengal and Orissa —
-and how to translate it into ours.*
+*Money and prices in Mahaprabhu's time: cowries, silver and gold, what things cost, wages, debts, taxes and tolls.*
 
-When a price flashes by in a biography — "five gandas", "two panas of cowries", "seven thousand coins" — a modern
-reader usually skips it. That is a pity: behind those figures lies a whole world. They show who was poor and who was
-rich, what Sanatana risked in bribing his jailer, and why Raghava Pandita performed a small feat every time he bought
-coconuts for the Lord. Let us work it out.
+Every year Shivananda Sena took the devotees of Bengal to Puri and paid for everyone on the road. Once a dog joined
+them, and he fed it too. At some river the Oriya boatman would not have the dog in his boat. Shivananda was upset, and
+gave ten panas of cowries for it[^1]. The boatman agreed.
 
-## Shells instead of coins
+Ten panas is eight hundred shells. You could have bought forty coconuts with that, or invited Mahaprabhu to dinner
+five times. You read such places in the biographies more closely once you know the prices. That dog was lost later on
+the way, and they found it in Puri. It was sitting near the Lord, He was tossing it coconut pulp, and it was saying
+"Krishna"[^2].
 
-What jingled in a Bengali's purse was not silver but shells. Small white *cowries* were shipped from the Maldive
-Islands in exchange for rice, and as early as the 13th century they were the money of Bengal, and of Orissa too[^1].
-They were counted in fours:
+## Cowries
+
+Small change in Bengal and Orissa meant *cowrie* shells. They came by sea from the Maldives, where they were bought
+with rice, and people were already paying with them in the thirteenth century[^3]. They were counted in fours.
 
 | Unit | Cowries |
 |---|---|
 | *ganda* | 4 |
-| *budi* (buri) | 20 (5 gandas) |
-| *pana* (pan) | 80 (20 gandas) |
-| *kahan* | 1,280 (16 panas; in Orissa sometimes 20 panas) |
-| silver *tanka* | about 9,000 (7 kahans in Pires) |
+| *budi* (buri) | 20, that is 5 gandas |
+| *pana* (pan) | 80, that is 20 gandas |
+| *kahan* | 1,280, that is 16 panas; in Orissa sometimes 20 panas |
+| silver *tanka* | about 9,000; 7 kahans in Pires |
 
-[^2]
+[^4]
 
-Cowries bought vegetables at the market, betel and lime; singers were paid and beggars given alms in them[^3]. For an
-ordinary person they sufficed for a lifetime: many probably never held a silver coin. Even young Nimai Pandita, making
-the round of the shops of Navadvipa, "had no money with Him" and took cloth and conches on credit[^4]. Not every shell
-was accepted: in Mukundarama's poem the maid Durbala writes off seven panas for "bad" cowries the trader refused — and
-her mistress threatens to cut off her nose over such accounts[^5].
+Cowries bought rice, vegetables and betel; singers were paid in them and beggars given them. "I have no money with
+Me," young Nimai tells the weaver, and the Bengali word there is *kadi*, cowries[^5]. Some of the shells were bad.
+In Mukundarama's poem the maid Durbala is back from the bazaar and giving an account to the merchant, her master. The
+defective cowries came to seven panas, she says among other things, and I ate another four. And if I'm lying, cut off
+my nose[^6].
 
-## Silver, gold and the "coins" of the biographies
+## Silver and gold
 
-Above the small change stood the silver **tanka**, ancestor of the rupee; Bengalis still call the rupee "taka". The
-sultans of Gauda struck it with Arabic legends and no images; Husain Shah's tanka weighed a little over ten grams[^6]. Only
-a lawful ruler could strike coin: a new sultan's first act was to have his name struck on silver and recited in the
-Friday prayer. It is said that the old coins were then gathered from the markets, melted down and restruck — so when
-Nimai was a boy the purses held Husain Shah's coins, and by the end of His earthly pastimes those of his son Nusrat
-Shah[^7].
+Some nine thousand shells went to one silver *tanka*, a little over ten grams. Bengalis still call a rupee a "taka".
+The coin had the sultan's name on it in Arabic letters and no picture of any kind[^7]. A new sultan struck his own
+at once, and the old ones, the numismatist Tarafdar thinks, were collected and melted down. So the money of Nimai's
+childhood was Husain Shah's, and at the time of His departure it was that of Nusrat, Husain's son[^8].
 
-Gold was rare: it paid for large things and was hidden for a rainy day. Sanatana's servant Ishana secretly carried
-eight gold *mohurs* on the road — and in the Patara hills nearly cost his master his life by it: the chief of the
-bhuiya robbers learned of the gold through a fortune-teller. Sanatana himself gave the coins to the robber, who, moved
-by his honesty, guided the travellers over the hills[^8]. Gold was also reckoned by weight, in tolas (about 11–12 g):
-Raghunatha dasa gave seven tolas of gold for Nityananda's festival[^9].
+For large sums the biographies say simply *mudra*, a coin. Translators often make it "gold coins", but the metal is
+not named, and most likely it was silver[^9]. When Rupa left to join Mahaprabhu he put ten thousand of these with
+a shopkeeper they knew, for Sanatana. Sanatana was in prison then. He promised the jailer five thousand, saw that the
+man was wavering, and poured out seven before him[^10].
 
-Large sums the biographies call simply *mudra*, "coin", without naming the metal: Rupa left ten thousand coins with a
-merchant for his brother; Sanatana first promised the head jailer five thousand and then poured out seven thousand
-before him[^10]. Translations often call them "gold coins" — an interpretation; most likely silver tankas are
-meant[^11].
+Where there was gold, it is called gold. Sanatana's servant Ishana was carrying eight *mohurs* tied in his cloth, and
+to his master he owned up to seven. In the Patara hills a fortune-teller whispered about them to a robber chief, a
+bhuiya, who became very obliging. Sanatana had been a minister, and this put him on his guard. He went to the robber
+himself and gave him seven coins. The man laughed: your servant has eight, and I was going to kill you tonight. By now
+he did not want the gold, and Sanatana had to talk him into it, because otherwise somebody else would kill for it. The
+last mohur he left to Ishana for the journey home[^11]. Gold was also reckoned by weight, in *tolas* of some eleven
+or twelve grams. Raghunatha Dasa secretly gave Nityananda's treasurer seven tolas and a hundred coins[^12].
 
 ## What things cost
 
-The biographies preserve a handful of real prices, and together they form a living picture.
+There are not many real prices in the biographies. Here they are, with a few from outside. The Portuguese Tomé Pires
+wrote his down in Malacca from what merchants told him, and Mukundarama lived some sixty years later. The last column
+is what it might be now.
 
-- **A coconut** at market cost five gandas — twenty cowries. But Raghava Pandita travelled more than thirty
-  kilometres for the sweetest coconuts for Krishna and paid four panas each — sixteen times as much; every day he
-  cooled five to seven nuts in water, peeled them, cut off the tops and offered them to the Lord[^12].
-- **Alms** to a sannyasi or brahmana — the same five gandas, twenty cowries[^13].
-- **A meal of prasada** in Puri. To invite Mahaprabhu, a devotee bought prasada from the temple; at first this cost
-  four panas — three hundred and twenty cowries. When Ramachandra Puri began to reproach the Lord for eating too much,
-  He reduced His invitation to a quarter pot of rice and vegetables worth five gandas — to the devotees' grief. Later
-  they settled on two panas (160 cowries); such a meal fed two or three people[^14].
-- **A woollen blanket** from Bhota (Tibet or Bhutan) cost three coins. Mahaprabhu silently kept glancing at it until
-  Sanatana understood and traded it by the Ganga for an old wrap: "A blanket worth three coins does not suit one who
-  lives by begging"[^15].
-- **A chicken** — about 448 cowries, according to hearsay recorded by the Portuguese Tome Pires (1512–1515)[^16].
-- **At the hunter's wife's market** in Mukundarama's poem (c. 1590): a yak's tail for a chamara whisk, four panas; a
-  pair of buffalo horns, one pana[^17]. A gelded goat for a feast, eight kahans; ghee, ten budis (two hundred cowries)
-  a seer; the astrologer, one kahan; the exorcist, ten panas[^18].
-- **Gold at the money-changer's**: a ring is valued by weight in *ratis* — gunja seeds (about 0.12 g) — at ten gandas
-  per rati, rubbed on a black touchstone, and the price is beaten down at once: "where would a hunter get gold?"[^19]
+| What | Price | In cowries | Roughly now, ₹ |
+|---|---|---|---|
+| a coconut; alms to a sannyasi[^13] | 5 gandas | 20 | 28 |
+| a coconut for Raghava Pandita[^14] | 4 panas | 320 | 440 |
+| a meal of prasada in Puri, for two or three[^15] | 2 panas | 160 | 220 |
+| ferrying the dog[^1] | 10 panas | 800 | 1,100 |
+| a blanket from Bhota[^16] | 3 coins | about 27,000 | 37,000 |
+| a chicken, in Pires[^17] | — | 448 | 620 |
+| a yak's tail for a chamara, in Mukundarama[^18] | 4 panas | 320 | 440 |
+| a pair of buffalo horns, also his[^18] | a pana | 80 | 110 |
+| oil, one *seer*[^19] | 10 budis | 200 | 280 |
+| a gelded goat for a feast[^19] | 8 kahans | 10,240 | 14,000 |
 
-## How to convert it into our money
+The conversion is very rough. We took a chicken, a plain coconut, a choice coconut and a meal of prasada, looked at
+what they cost in Kolkata and Puri in December 2026, and got about 1.4 rupees to a shell. But some of these things
+give 0.4 and others 2.5. By the silver it would come out far lower, because silver has become cheap since
+then[^20]. It is safer to measure by what they had themselves: a chicken cost as much as twenty-two coconuts.
 
-There is no direct "exchange rate" from cowries to roubles or dollars: prices and incomes worked differently then. But
-there are three ways to get a feel for these sums[^20].
+Raghava Pandita lived in Panihati and had hundreds of coconut palms in his own garden. But if he heard that the nuts
+were sweeter somewhere else he would have them brought from ten *kroshas* away, which is over thirty kilometres, and
+he paid sixteen times the price. Every day five to seven nuts were cooled in water, husked, opened at the top and
+offered to Krishna. Krishna drank the water, and Raghava was glad to find the nut empty[^14].
 
-1. **By basket.** Take the anchor purchases of the period — a chicken, a coconut, a choice coconut, a meal of
-   prasada — and see what they cost today in Kolkata and Puri. One cowrie then "weighs" about 1.4 rupees (about 1.5 US
-   cents). So:
+A dinner for Mahaprabhu cost four panas at first. Then Ramachandra Puri came and began saying that a sannyasi doesn't
+eat that much. The Lord told Govinda to accept a quarter of a pot of rice and five gandas' worth of vegetables. The
+brahmana who had invited Him that day beat his head in grief. Govinda went half hungry too, and all the devotees
+stopped eating. Later Ramachandra Puri left, the Lord was talked round, and the price settled at two panas[^15].
 
-   | Item | Cowries | By basket, ₹ (≈ US$) |
-   |---|---|---|
-   | coconut at market, alms | 20 | ≈ 28 (≈ 0.30) |
-   | pana | 80 | ≈ 110 (≈ 1.20) |
-   | meal of prasada for two or three | 160 | ≈ 220 (≈ 2.40) |
-   | Raghava's coconut | 320 | ≈ 440 (≈ 4.80) |
-   | Pires's chicken | 448 | ≈ 620 (≈ 6.80) |
-   | kahan | 1,280 | ≈ 1,770 (≈ 19) |
-   | silver tanka | ≈ 9,000 | ≈ 12,400 (≈ 130) |
+As for the blanket, Sanatana got it for the road from Shrikanta, his sister's husband, who was buying horses for the
+sultan at Hajipur. In Varanasi Mahaprabhu was delighted with Sanatana's renunciation and kept glancing at the blanket.
+Sanatana understood, went down to the Ganga and gave it to a Bengali for an old quilt. The Bengali thought he was
+being made fun of[^16].
 
-2. **By silver.** A tanka is about 10.4 g of silver; multiply by today's metal price. The result is far too low:
-   silver was incomparably more precious then.
-3. **In things of the period.** No currency at all: "448 cowries is a good chicken, or 22 coconuts, or nearly three
-   meals of prasada." This way best conveys how prices felt at the time.
+## Wages
 
-## Earnings, debts and interest
+What an ordinary man earned we know from Bipradasa, whose poem was finished when Nimai was about eight. A good
+ploughman on a master's field was due three meals a day, four pieces of cloth and a tanka a month. In the same place
+he says that with the poor the masters haggled, gave no money, and one cloth in place of the rest[^21].
 
-What did an ordinary man earn? The poet Bipradasa, writing the *Manasa-vijaya* in 1494–1495, when Nimai was eight,
-names the fair wage of a skilled ploughman on a lord's field: three meals a day, four pieces of cloth and one tanka a
-month. And he complains in the same breath that the poor were not paid money at all — only fed[^21]. A tanka a month is
-about twelve thousand rupees by basket: a wage comparable to a village one today.
+A brahmana lived on what he was given. When Nimai was born, Jagannatha Mishra gave everything they brought straight
+away to brahmanas, singers and the poor[^22]. Shrivasa Pandita did not go out asking at all, and the Lord once
+wanted to know how he fed such a large family. Shrivasa clapped his hands three times: one, two, three. If there is no
+food for three days I will tie a pot to my neck and walk into the Ganga. The Lord jumped up with a shout: even if
+Lakshmi has to go begging, poverty will not come to your house[^23].
 
-A learned brahmana neither ploughed nor traded: he lived on gifts for rites, his students' fees and offerings.
-Jagannatha Mishra gave away to brahmanas and singers everything presented at his son's birth celebration[^22].
-Shrivasa Pandita did not even go out for alms; when the Lord asked how he fed his large family, he clapped his hands
-three times: "If nothing comes for three days, I will tie a pot to my neck and throw myself into the Ganga." The Lord
-replied that Lakshmi herself would go begging before poverty touched his house[^23].
-
-There were no banks, but there were *baniya* merchants and *saraf* money-changers: they changed silver into cowries,
-lent at interest and took money for safekeeping. So Rupa left ten thousand coins with a Bengali merchant he knew, and
-Sanatana bought his freedom with them; so old Subuddhi Raya in Mathura, selling firewood, spent one small coin on food
-and deposited the rest with a trader[^24]. The law, in the code of Navadvipa's jurist Raghunandana, allowed a lender to
-take one eightieth of the debt per month — about one and a half per cent — while a brahmana could practise money-lending
-only through others[^25].
+People left their money with a merchant or a money-changer, as there were no banks. Subuddhi Raya, once a great man in
+Gauda, carried firewood into Mathura and sold it at five or six *paisas* a bundle. He himself lived on one paisa's
+worth of roasted chickpeas and put the rest by with a merchant, and out of that he fed poor Vaishnavas, and for the
+Bengalis bought curd, rice and oil to rub themselves with[^24]. The interest allowed on a loan in Raghunandana's
+code was one eightieth a month, that is one and a quarter per cent. A brahmana could lend at interest only through
+others[^25]. The money-changer weighed gold against *rati* seeds and rubbed it on a black stone. In Mukundarama
+he also asks what a hunter is doing with a gold ring[^26].
 
 ## Taxes and tolls
 
-Money also flowed upward, from peasant to sultan. Land revenue was paid in grain or cowries to the landholder, by him
-to the revenue-farmer, by the farmer to the treasury, and something stuck at every step[^26]. The brothers Hiranya and
-Govardhana Majumdar of Saptagrama farmed the revenue of a whole district: they collected twenty lakhs, gave twelve to
-the sultan and kept the rest. The sole heir to that wealth, Raghunatha, was "rich as Indra" — and left it all for the
-Lord[^27].
+The peasant paid his tax in grain or in cowries, and on its way to the sultan it went through several pairs of
+hands[^27]. The brothers Hiranya and Govardhana of Saptagrama collected twenty lakhs, gave twelve to the sultan and
+kept eight. The only heir was Raghunatha, the same one, with the seven tolas of gold[^28]. What a collector
+risked you can see from Gopinatha Pattanayaka, who owed the king of Orissa two hundred thousand kahanas and ended up
+on a platform over swords. That is told in the article on Puri (`puri-prataparudra`).
 
-A revenue-farmer answered with his head. Gopinatha Pattanayaka, brother of Ramananda Raya and revenue collector in
-Orissa, fell short by **two lakhs of kahans of cowries** — two hundred thousand kahans, over two hundred and fifty
-million shells (by basket, on the order of three hundred and fifty million rupees). The prince had him hoisted onto a
-platform to be thrown down onto upturned swords. Mahaprabhu refused to intervene: "I am a beggar sannyasi." But by
-Jagannatha's mercy King Prataparudra remitted the debt, doubled Gopinatha's salary and presented him with a silk
-cloth[^28].
+From merchants in Bengal, according to Pires, they took three eighths of the value of the goods; in Malacca it was six
+hundredths. Ten or twelve men collected it, and each one looked after himself[^29]. There were collectors on the
+roads as well. One kept Shivananda Sena until nightfall, and without him his servant forgot to feed the dog; that was
+when it disappeared[^2]. Another would not let Mahaprabhu's own companions through, when He was first on His
+way to Puri. No toll is taken from sannyasis, but you are not sannyasis, he said. The Lord went on ahead, sat down by
+the road, lowered His head and wept. The collector looked at Him, asked who He was, and let them all pass[^30].
 
-Merchants fared no better. According to Pires, Bengal levied duty of "three in eight" — more than a third of a cargo's
-value (in Malacca, six per cent) — collected by ten or twelve officials, each taking his share[^29]. Ferries and
-borders had their own collectors: one detained Shivananda Sena, who led the Bengali devotees to Puri every year and
-paid the tolls for all; another refused to let the Lord's companions pass — "you are not sannyasis!" — and let them go
-only when moved by their weeping[^30]. Half a century later the poet Mukundarama told how a new governor measured
-fields with a false rod, taxed even waste land and posted a guard at every hut so the peasants could not flee — and the
-poet himself fled with his family wherever his feet would take him[^31].
-
-## Money in the lila
-
-Against this background familiar stories read anew. Nimai takes cloth on credit from a weaver — and the weaver is glad
-to give it for nothing[^4]. Raghava pays sixteen times the price for a coconut — because it is a coconut for
-Krishna[^12]. Sanatana gives the jailer seven thousand coins — a fortune — and goes to the Lord a pauper, then hands
-the robber his last eight gold pieces and trades a costly blanket for a torn wrap[^8][^15]. In Puri Mahaprabhu lets
-Himself be invited only to a meal worth two panas — so that a poor brahmana can invite Him on equal terms with a rich
-one[^14]. The figures in the biographies are not bookkeeping but a measure of devotion: how much a person was ready to
-give — and how little the Lord needed.
-
-## Did you know?
-
-- An ordinary coconut cost **20 cowries**, but Raghava Pandita paid **320** for a coconut for Krishna[^12].
-- Inviting Mahaprabhu to a meal in Puri cost **two panas of cowries** — 160 shells, about two hundred rupees by
-  basket[^14].
-- Gopinatha Pattanayaka's debt was **over 250 million cowries**; the king forgave it and doubled his salary[^28].
-- A ploughman in 1494 could expect **one tanka a month**, three meals a day and four pieces of cloth[^21].
-- Bengal levied duty of **"three in eight"** — more than a third of the value of goods[^29].
-- New sultan, **new coins**: the old ones, it is said, were melted down[^7].
+Mukundarama went through this himself. A new governor had the fields measured with a short rope and waste land written
+down as ploughed, and put guards at the doors so that nobody could leave. People were selling their cattle and there
+was no one to buy. The poet fled with his family, kind people took them in, and on the way the child cried from
+hunger[^31]. That was already in Akbar's time.
 
 Cards for the article: mc-cowrie-money, mc-hl-cowrie-chicken, mc-prices, mc-silver-taka, mc-gold-mohur,
 mc-mint-treasury, mc-hl-new-sultan-new-coins, mc-cm-durbala-shopping, mc-cm-gold-to-moneychanger, mc-phullara-market,
 mc-hl-yak-tail-for-four-panas, mc-bhota-kambala, mc-weights-scales, mc-field-labourer, mc-poor-brahmin-life,
 mc-moneylender, mc-st-interest, mc-peasant-revenue, mc-landlord-estate, mc-revenue-collector, mc-hl-three-of-eight,
-mc-ferries-tolls, mc-cm-poet-flight-tax, mc-hat-market.
+mc-ferries-tolls, mc-cm-poet-flight-tax, mc-hat-market
 
-[^1]: Hobson-Jobson (1903), s.v. Cowry, pp. 269–270 (*Tabaqat-i Nasiri*, c. 1240; Ibn Battuta, c. 1350); T. Pires,
-    *Suma Oriental* (ed. Cortesão 1944), pp. 93–95; card `mc-cowrie-money`.
-[^2]: Measures and money of the period; CC Antya 9.40, Madhya 15.70 (ganda), Antya 10.155 (pana); Pires (1944), p. 93;
-    *Ain-i Akbari* (1590s, 16 or 20 panas to the kahan in Orissa); card `mc-cowrie-money`.
-[^3]: Card `mc-cowrie-money`; Sen 1911, pp. 356–357.
-[^4]: CB Adi 12.111, 12.147.
-[^5]: Mukundarama, *Chandi-mangala* (c. 1590), ed. 1868, pp. 98–99 — our translation; card `mc-cm-durbala-shopping` (the prices are poetic, but the proportions are true to life).
-[^6]: Cards `mc-silver-taka`, `mc-mint-treasury` (after Bhaduri 2001, pp. 189–196, and numismatics); a full-weight
-    tanka ≈ 10.4 g — Tarafdar 1965.
-[^7]: Card `mc-hl-new-sultan-new-coins` (Bhaduri 2001, pp. 189–190, 194–195; restriking is the view of the numismatist
-    M. R. Tarafdar). Reign dates — from the table of rulers.
-[^8]: CC Madhya 20.16–35; card `mc-gold-mohur`.
-[^9]: CC Antya 6.146, 6.153.
-[^10]: CC Madhya 19.8–9, 19.34; CC Madhya 20.8, 20.14.
-[^11]: Card `mc-silver-taka`: the original has *mudra*, "coin", without naming the metal.
-[^12]: CC Madhya 15.70–74 (*pancha ganda* and *chari pana*).
-[^13]: CC Antya 9.40.
-[^14]: CC Antya 8.38–39, 8.51–56, 8.85–86; CC Antya 10.154–156; card `mc-prices`.
-[^15]: CC Madhya 20.36, 20.42–44, 20.82–92; card `mc-bhota-kambala`.
-[^16]: Pires (1944), p. 94; card `mc-hl-cowrie-chicken`.
-[^17]: Mukundarama, ed. 1868, p. 31; cards `mc-phullara-market`, `mc-hl-yak-tail-for-four-panas`.
-[^18]: Mukundarama, ed. 1868, pp. 98–99; card `mc-cm-durbala-shopping`.
-[^19]: Mukundarama, ed. 1868, pp. 45–46 — our translation; cards `mc-cm-gold-to-moneychanger`, `mc-weights-scales`.
-[^20]: Our own calculation from the measures and money of the period; the basket is at December 2026 prices. The
-    spread between anchors is wide (for a cowrie, 0.4 to 2.5 ₹), so all figures are orders of magnitude.
-[^21]: Bipradasa Piplai, *Manasa-vijaya* (1494–95), as summarised by Bhaduri 2001, pp. 152, 155–156; card
-    `mc-field-labourer`.
+[^1]: CC Antya 1.16–19 (*dasha pana kadi*); card `mc-ferries-tolls`.
+[^2]: CC Antya 1.20–32.
+[^3]: Hobson-Jobson (1903), s.v. Cowry, pp. 269–270 (*Tabaqat-i Nasiri*, c. 1240; Ibn Battuta, c. 1350); T. Pires, *Suma Oriental* (ed. Cortesão 1944), pp. 93–95; card `mc-cowrie-money`.
+[^4]: CC Madhya 15.70, Antya 9.40 (ganda), Antya 10.155 (pana); Pires, p. 93; *Ain-i Akbari*, tr. Jarrett, vol. II (1891), p. 126 (16 or 20 panas to the kahan, Orissa); card `mc-cowrie-money`.
+[^5]: CB Adi 12.111, our rendering from the Russian edition; He says the same to the conch-seller, 12.147. On singers and beggars: Sen 1911, pp. 356–357. Nimai's round of the shops is in the article `day-in-navadvipa`.
+[^6]: Mukundarama, *Chandi-mangala* (c. 1590), ed. 1868, pp. 98–99, our translation; card `mc-cm-durbala-shopping`.
+[^7]: Cards `mc-silver-taka`, `mc-mint-treasury` (Bhaduri 2001, pp. 189–196); a full tanka was about 10.4 g: Tarafdar 1965, pp. 151–156.
+[^8]: Bhaduri 2001, pp. 189–190, 194–195, citing Tarafdar; card `mc-hl-new-sultan-new-coins`.
+[^9]: Card `mc-silver-taka`.
+[^10]: CC Madhya 19.9, 19.34 (*mudi*, a grocer or shopkeeper); 20.4–15.
+[^11]: CC Madhya 20.16–35; card `mc-gold-mohur`.
+[^12]: CC Antya 6.146–147. He gave Raghava Pandita another two tolas and a hundred coins for the devotees (6.153); card `mc-weights-scales`.
+[^13]: CC Madhya 15.70; CC Antya 9.40; card `mc-prices`.
+[^14]: CC Madhya 15.70–76 (*pancha ganda*, *chari pana*, *dasha krosha*).
+[^15]: CC Antya 8.38–39, 8.51–60, 8.84–86, 10.154–156; card `mc-prices`.
+[^16]: CC Madhya 20.38–44, 20.82–92 (*tina mudra*, the metal not named; the cowries are reckoned as for silver); card `mc-bhota-kambala`.
+[^17]: Pires, p. 94; card `mc-hl-cowrie-chicken`.
+[^18]: Mukundarama, ed. 1868, p. 31; cards `mc-phullara-market`, `mc-hl-yak-tail-for-four-panas`. On the market see also card `mc-hat-market`.
+[^19]: Mukundarama, ed. 1868, pp. 98–99: the purchases of the same Durbala, who seems to be fibbing. In the bazaar she gave an astrologer a kahan, and a brahmana reciting the Veda ten panas.
+[^20]: The reckoning is ours. The anchors are 448, 20, 320 and 160 cowries.
+[^21]: Bipradasa Piplai, *Manasa-vijaya* (1494–95), as summarised by Bhaduri 2001, pp. 152, 155–156; card `mc-field-labourer`.
 [^22]: CC Adi 13.109; card `mc-poor-brahmin-life`.
-[^23]: CB Antya 5.40–54.
-[^24]: CC Madhya 19.8–9, 19.34; CC Madhya 25.197–198; card `mc-moneylender`.
-[^25]: *Smriti-tattva*, vol. I, *Ahnika-tattva*, c. pp. 349–350 (after Manu 8.140–142); card `mc-st-interest`.
-[^26]: Card `mc-peasant-revenue`.
-[^27]: CC Antya 6.17–19, 6.39 (the unit of the sum is not named in the original); card `mc-landlord-estate`.
-[^28]: CC Antya 9.13–54, 9.110–135 (*dui-laksha kahana kaudi*); card `mc-revenue-collector`.
-[^29]: Pires (1944), pp. 92–95; card `mc-hl-three-of-eight`.
-[^30]: CC Antya 1.18–20; CB Antya 2.164–185; card `mc-ferries-tolls`.
-[^31]: Mukundarama, autobiographical introduction to the *Chandi-mangala* — our translation; cards `mc-peasant-revenue`, `mc-cm-poet-flight-tax`.
+[^23]: CB Antya 5.38–54.
+[^24]: CC Madhya 25.187–199; card `mc-moneylender`.
+[^25]: Raghunandana, *Smriti-tattva*, vol. I, *Ahnika-tattva*, c. pp. 349–350 (after Manu 8.140–142); card `mc-st-interest`.
+[^26]: Mukundarama, ed. 1868, pp. 45–46; card `mc-cm-gold-to-moneychanger`.
+[^27]: Card `mc-peasant-revenue`.
+[^28]: CC Antya 6.17–19. The text does not say lakhs of what; card `mc-landlord-estate`.
+[^29]: Pires, pp. 92–95; card `mc-hl-three-of-eight`. On Gopinatha's debt, card `mc-revenue-collector`.
+[^30]: CB Antya 2.164–185.
+[^31]: Mukundarama, ed. 1868, pp. 3–4, our translation; card `mc-cm-poet-flight-tax`.
