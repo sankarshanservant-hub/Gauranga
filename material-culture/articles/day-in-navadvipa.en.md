@@ -1,154 +1,157 @@
 <!-- GauraLila · article · id: art-day-in-navadvipa · language: en · pair: day-in-navadvipa.ru.md
      Cards for the article — at the end (ids mc-…). Sources — in the footnotes. -->
 
-# A Day in Navadvipa around 1500
+# Two Praharas
 
-*From the "hour of Brahma" to the midnight kirtan: how the hours passed in the town where young Nimai Pandita
-lived — by watches, dandas and the sounds of the street.*
+*How a day and a night went by in Navadvipa around 1500, from the hour before dawn until late, and how people told the
+time.*
 
-Let us imagine an ordinary day in Navadvipa sometime between 1504 and 1508. Nimai Pandita is about twenty. He has
-already opened His own school, is married to Lakshmipriya, and His learning is the talk of the town. Gaya — after
-which Navadvipa will be flooded with kirtan — is still a few years away. The town lives its ordinary life, and the
-Lord Himself walks through that ordinary life. Let us spend twenty-four hours with it, from pre-dawn darkness to
-midnight.
+In the morning little Nimai went off to school and His parents waited for Him to come home. Vrindavana Dasa tells us
+how long that was[^1]:
 
-## How time was reckoned
+> The two praharas (six hours) that Nimai spent at school were like two yugas to His father and mother.
 
-Clocks with hands were unknown here. The day-and-night was divided into sixty *dandas* (also called *ghatis*) of
-twenty-four of our minutes each, and a danda into sixty *palas*. Larger units were the eight "watches", *praharas*,
-of three hours each: four from sunrise to sunset and four at night. Two dandas made a *muhurta*[^1]. At temples and
-courts time was measured by water clocks: a copper cup with a tiny hole in its bottom, set floating in a tub, sank
-in exactly one danda, and the watchman struck a gong[^2]. At home people knew the time by the sun, the shadows, the
-birds and their own work. That is why the biographies say: "Nimai spends two praharas at school", "He danced through
-the whole second prahara of the day", "four dandas before the end of the night"[^3].
+A yuga is a whole age of the world. A prahara, a "watch", is only three hours. There are eight of them, four between
+sunrise and sunset and four at night.
 
-## Before dawn: "Krishna, Krishna"
+The smaller measure was the danda, also called ghati, twenty-four of our minutes. Sixty dandas made a day and night,
+sixty palas made a danda, and two dandas were called a muhurta[^2]. At temples and courts water kept the time. A
+copper cup with a tiny hole in the bottom was floated in a tub, and when it had filled and sunk the watchman struck a
+gong[^3]. At home the sun, the shadows and the birds were enough, but people still counted in the same units.
+Raghunatha, the future Gosvami, got his chance to slip away from his guards when four dandas of the night were left,
+about an hour and a half before dawn. And at the Ratha-yatra in Puri the Lord danced before the chariot right through
+the second prahara of the day[^4].
 
-A Vaishnava rises in the *brahma-muhurta*, about an hour and a half before sunrise, while the Ganga is still dark
-and only the jackals call to one another from the far bank. His first words are "Krishna, Krishna". He washes his
-hands and feet, rinses his mouth and changes his night cloth for a clean one[^4]. Teeth are cleaned with a twig of
-neem or babul, its end chewed into a brush; the split twig then scrapes the tongue. This is to be done not in the
-Ganga itself but aside, with water drawn into a pot — Vrindavana Dasa counts carelessness at the holy river as
-disrespect[^5].
+Nimai grew up and became a teacher Himself, and Vrindavana Dasa goes through an ordinary day of His in order, from the
+morning worship to midnight. We can follow it.
 
-Then comes the ringing of the bell at the Deity's room. The Lord is awakened with prayers, yesterday's garlands are
-removed (except the tulasi leaves), and the morning arati is shown — the whole household is meant to see it[^6].
-Meanwhile the women sweep the courtyard and smear the threshold and the clay floor with a wash of earth and cow-dung:
-the floor becomes smooth, does not raise dust and is held to be purified; on it one may later draw *alpana*
-patterns in rice paste[^7]. At the gates of noble houses, if we believe the Chinese traveller Ma Huan (1433),
-wandering musicians played at this hour — shawm and drum, softly at first and then faster — and moved on to the
-next gate[^8].
+## Before light
 
-## Daybreak: thousands at the ghats
+A Vaishnava gets up in the *brahma-muhurta*, about an hour and a half before sunrise, and the first thing he says is
+"Krishna, Krishna". He washes his hands and feet, cleans his teeth, rinses his mouth and changes the cloth he slept in
+for a clean one[^5]. For the teeth there is a twig of neem or babul. You chew the end into a brush, and
+afterwards split the twig and scrape your tongue with it. The water is drawn into a pot and used away from the river.
+People who did all this in the Ganga itself upset Pundarika Vidyanidhi so much that he went to her only at night, so
+as not to see it. He himself did not dare even to touch her with his feet[^6].
 
-At sunrise the town goes down to the water. Before bathing the body is rubbed with oil, usually mustard oil; little
-Nimai, after His games, would shout to His mother, "Ma, give Me oil — I'm going to bathe!"[^9] The
-*Hari-bhakti-vilasa* describes how to bathe properly: one leaves a clean cloth, a bunch of kusha grass and a lump of
-clay on the steps; offers the river a handful of water, asks permission to enter, faces upstream and dips twelve
-times, each time calling one of the Lord's names — Keshava, Narayana, Madhava…[^10]
+Then a bell rings at the Deity's room. The Lord is woken with prayers, yesterday's garlands are taken off, all but the
+tulasi, and the morning arati is offered, with the whole household there to see it[^7].
 
-Navadvipa has many ghats, and they are thronged. "Who can describe the wealth of Navadvipa?" writes Vrindavana Dasa.
-"At a single ghat a hundred thousand people bathe every day"[^11]. Yet he also notes with sorrow that while bathing
-in the Ganga only the most pious would whisper "Govinda" or "Pundarikaksha"; most bathed and prayed without
-remembering Hari[^12]. These are the people — learned, wealthy, content with themselves — whom Nimai will come to
-awaken.
+The women have been up for some time. Lakshmipriya, Nimai's first wife, rose at daybreak and did everything in the
+house with her own hands. She drew svastikas, conches and discs on the floor where the Deity was worshipped, ground
+sandalwood, got the flowers, incense, lamps and scented water ready[^8]. The floor was clay, smeared with a thin
+wash of earth and cow-dung. That makes it smooth, keeps the dust down and counts as purifying, and one can draw on it
+with rice paste[^9].
 
-## Morning: to school
+In the capital there was music at this hour. A Chinese traveller, Ma Huan, writes in 1433 that before it was light
+musicians with a shawm and a drum came to the gates of the Bengali nobles, began softly, played faster and louder, and
+moved on to the next gate[^10]. Whether they did so in Navadvipa we don't know.
 
-Back from the river, the householder performs his *nitya-karma*, the daily worship of the home Deity. Nimai began
-His day the same way: "Early in the morning the Lord performed His daily worship, then bowed to His mother and went
-to school"[^13]. His *tol* was held in the *chandi-mandapa* — an open pavilion on pillars in the courtyard of the
-well-to-do Mukunda Sanjaya. Nimai arrived first and sat down, and the students gathered around Him in groups[^14].
+## At the water
 
-A strict inspection waited at the school's threshold. If a student came without tilaka on his forehead, Nimai would
-shame him: "Brother, why do I not see tilaka on your forehead? The Vedas say a brahmana's brow without tilaka is like
-a cremation ground. So you have not done your morning worship, and the morning is wasted. Go home, finish it, and
-then come back"[^15]. Here the Lord, not yet "revealed", is already teaching dharma: study comes after service, not
-in its place.
+People oiled themselves before a bath, usually with mustard oil. One day Nimai had been making trouble at the ghat for
+hours. Complaints reached His father, His father went out to find Him, and Nimai ran home by another road, spotted
+with ink, His books in His hands, shouting from the door[^11]:
 
-The lesson ran "from morning till noon"[^16]. The students worked through the sutras of the *Kalapa* grammar and
-its commentaries — *vritti*, *panji*, *tika*; the teacher "explained the sutras with arguments, objections, proofs
-and refutations"[^17]. Sometimes Nimai had a servant rub medicated oil into His head and went on explaining without
-a pause[^18]. In neighbouring tols, at the same hours, others argued about logic and the rules of smriti — about
-"the pot and the cloth", about impurity and fast days[^19].
+> Mother, mother! Give Me some scented oil. I want to go and bathe.
 
-## Noon: the Ganga, quarrels and the meal
+If He was asking for oil, He could not have bathed yet. Shachi believed Him and not the people who complained.
 
-At noon, released from lessons, the schoolboys of the whole town race to the Ganga — "who could count all the
-students of Navadvipa?"[^20] It begins with a cocky "your teacher isn't so learned!" and questions on the sutras,
-and ends with splashing, sand-throwing and wrestling in the mud of the bank, until the girls cannot fill their pots
-with clean water. The boys play "the king's court": crying "in the king's name!" they seize a "culprit", who escapes
-by swimming away[^21]. At the same ghats the elders take their midday bath and recite the gayatri waist-deep in the
-river.
+A grown Vaishnava leaves a clean cloth, a bunch of kusha grass and a lump of clay on the steps, offers the river a
+handful of water and asks leave to go in. Then he stands facing upstream and dips twelve times, each time with another
+name of the Lord: Keshava, Narayana, Madhava, and on to the twelfth[^12].
 
-People go home for the main meal. It does not begin until food has been offered to the Lord. Here is Nimai's day on
-His return from East Bengal: He bathed in the Ganga with His students, came home, worshipped the home Deity, and only
-then sat down to eat; after the meal He sat on the threshold of the Deity's room, the family gathered round, and,
-chewing betel, He joked and laughed, imitating the speech of the East Bengalis[^22]. The meal is a mound of rice in
-the middle of a banana leaf with little bowls around it: first the bitter *shukta*, then vegetables, dal, *shak*,
-and at the end sweets and yoghurt[^23]. One eats with the right hand, seated on a low wooden *pidi*, and afterwards
-rinses the mouth and washes the hands.
+The town had many ghats, and Vrindavana Dasa says that at just one of them a hundred thousand people bathed every
+day[^13]. But only the most pious, he adds, said the name of Govinda as they went in[^14].
 
-Betel after the meal is a universal custom. The smarta lawgiver Raghunandana even prescribes how to handle it: nut,
-leaf and lime are first offered to the gods and brahmanas, and the leaf's stalk, tip and midrib are torn off[^24].
-According to his code a householder's day has eight parts; after the meal, in the sixth and seventh, one should hear
-the Puranas[^25].
+## The morning lesson
 
-## Afternoon: streets, shops, market
+Nimai did His worship in the morning, bowed to His mother and left[^15]. He taught in Mukunda Sanjaya's
+*chandi-mandapa*, a roomy open pavilion on posts that stood in the man's courtyard. He came first and sat down, and
+the students settled round Him in groups[^16].
 
-The hot afternoon hours are for walks and business. Navadvipa is made up of many quarters, *paras*, and each craft
-has its own street: perfumers, flower-sellers, conch-carvers, weavers, the market hill[^26]. Vrindavana Dasa tells
-how the young teacher made the round of them with His students: a weaver gave Him cloth on credit, the cowherds
-treated Him to milk, ghee, yoghurt and cream, a perfumer anointed Him with fragrant oil ("if the scent is still
-there tomorrow after Your bath, pay what You like"), a florist put a garland on Him, a betel-seller offered pan with
-camphor, a conch-carver gave Him a conch — and nobody would take His money[^27]. Things were bought with cowries,
-shells counted in fours, *gandas*[^28]. In the surrounding villages a *hat*, an open-air market, met once or twice a
-week; by evening it was empty[^29].
+If someone turned up with no tilaka on his forehead, his lesson was over before it began[^17]:
 
-## Evening: the riverbank and the lamp by the tulasi
+> Brother, tell Me, why do I not see tilaka on your forehead? What answer will you give Me?
+>
+> Go home and finish your daily morning duties. Only then may you come back and go on with your studies.
 
-"Every day in the afternoon Nimai came to the bank of the Ganga with His students" and went on explaining the
-scriptures right there on the bank. "In the evening all the Vaishnavas also gathered on the bank of the Ganga" —
-they sat a little way off, listened and sighed: what use is such beauty and learning if He does not worship Krishna?
-Others replied that no one could argue with Him: "Whenever He sees someone, He grabs him like a tax-collector grabs a
-debtor." And bowing to Him they blessed Him: "May His mind turn to Krishna"[^30]. These Vaishnavas — Shrivasa,
-Murari, Mukunda, Gadadhara — also gathered in the afternoon at the house of Advaita Acharya: as soon as Mukunda began
-to sing of Krishna, some wept, some laughed, some danced[^31].
+The rest worked at the *Kalapa* grammar: the sutras, and on top of them *vritti*, *panji* and *tika*, explanations and
+explanations of explanations[^18]. Nimai would prove a thing, raise objections to it Himself, demolish it and
+prove it again. Sometimes a servant rubbed medicinal oil into His head while He went on talking[^19]. In other
+schools about the town they were arguing at the same hour over logic, and over what is pure and what is not. That is
+in the article "Smartas and Vaishnavas in Navadvipa" (`smarta-vaishnava`)[^20].
 
-At sunset the householder goes to the river for the evening prayer[^32]. At home a lamp is lit — a little clay cup
-of oil with a cotton wick — by the tulasi and before the Deity[^33]. Oil is costly, and soon after supper most people
-go to sleep; the evening meal is light — milk, sweets, simple dishes[^34]. Nimai, says Vrindavana Dasa, spent the rest
-of the day with the scriptures, "from morning till midnight"[^35].
+## Noon
 
-## Night: jackals, watchmen and mridangas
+Lessons stopped at noon[^21] and the whole learned town was in the river. "Your teacher isn't so very learned," one
+schoolboy would say to another, and they were off, debating sutras, until they were throwing sand and rolling in the
+mud. One boy would declare himself king, and on his orders the others seized "criminals", who got away to the far
+bank. The girls could not fill their pots with clean water, and respectable brahmanas could not get in to
+bathe[^22].
 
-With darkness the town sinks into near-total black: only the lamp by the tulasi and the red glow of hearths. One
-hears the jackals — one pack starts "hua-hua", another answers from the far bank — the crickets, a fish splashing in
-the pond, dogs barking[^36]. People walk with torches: a bamboo pole wrapped with rags, and beside it someone carrying
-a pot of oil[^37]. The Kazi's foot-watchmen, *paiks*, patrol at night with staves and spears[^38], while thieves wait
-for a house to fall asleep — and, as Vrindavana Dasa tells of the robbers who meant to plunder Nityananda, they come to
-their senses only when the crows start cawing at dawn[^39].
+From the river Nimai went home, worshipped Vishnu, watered the tulasi, walked round her and sat down to eat.
+Lakshmipriya served the rice, and Shachi looked on and was happy[^23]. On a good day dinner was a mound of rice in
+the middle of a banana leaf, with small bowls round it: bitter *shukta* first, then vegetables, dal and greens, with
+sweets and yoghurt at the end[^24]. One sat on a low board, a *pidi*, ate with the right hand and rinsed the mouth
+afterwards.
 
-Night is the time of other vigils too. Many in Nadia "stayed awake all night singing of Mangala-Chandi", with drums
-and songs[^40]. And on the full moon of autumnal Ashvina all of Nadia stayed up: this was *Kojagara*, "who is awake?"
-— a night for honouring the moon and guarding the welfare of the house[^41].
+After the meal came betel. Raghunandana, a smarta authority of the same century, has rules even for this: offer the
+nut, the leaf and the lime to the gods and to brahmanas first, and tear off the stalk, the tip and the middle vein of
+the leaf[^25]. He divides a householder's day into eight parts, and after dinner, in the sixth and seventh, he is
+to listen to the Puranas[^26]. Nimai lay down for a little while after dinner and Lakshmipriya rubbed His feet.
+Then He picked up His books and went out again[^27].
 
-Only a few years later a new sound will rise above these night noises: for a whole year Mahaprabhu will sing the holy
-names with His intimates in Shrivasa's courtyard, behind locked doors, until dawn. Outside, people will hear only the
-thunder of mridangas, the ring of karatalas and cries of "Hari!" — and the neighbours will grumble that they cannot
-sleep after their meal[^42]. The ordinary Navadvipa day, with its ghats, tols and lamps, became the frame for the most
-extraordinary of stories — and whenever a biography says "at noon", "at sunset" or "in the second prahara of the
-night", we can picture how it sounded and looked.
+## Round the shops
 
-## Did you know?
+One day He went through the quarters of the town, where every trade had its own street[^28]. A weaver let Him have
+cloth on credit. The cowherds called Him uncle, brought milk, ghee, yoghurt, cream and butter, and carried Him indoors
+on their shoulders to eat with them. A perfumer rubbed Him with oil and said he would take money if the scent was
+still there tomorrow, after His bath. A flower-seller put a garland on Him, a betel-seller gave Him pan with camphor,
+and a conch-worker laid a conch in His hand. He had no money with Him, and none of them pressed Him for it[^29].
 
-- The day in Navadvipa consisted of **sixty dandas** of 24 minutes; temples measured time with a sinking copper
-  cup[^2].
-- According to Vrindavana Dasa, **at a single ghat** of Navadvipa a hundred thousand people bathed every day[^11].
-- Nimai Pandita **sent students home if they came without tilaka**: "the morning is wasted — go and finish your
-  worship"[^15].
-- A Chinese traveller of 1433 saw **musicians waking noble houses** in Bengal with shawm and drum before dawn[^8].
-- Bengalis called the autumn full-moon night **"Kojagara" — "Who is awake?"**[^41].
+He asked an astrologer to tell Him who He had been in His last birth. The man closed his eyes, began repeating his
+mantra, and saw Krishna, then Rama, Varaha, Nrisimha, Jagannatha. He could make nothing of it and asked Him to come
+back in the evening[^30].
+
+An ordinary customer paid in cowrie shells, counted by fours, in *gandas*[^31]. In the villages there was a *hat*,
+an open-air market, on its own days of the week. By evening it was deserted. In one such deserted market, at Remuna,
+Madhavendra Puri once sat singing the holy name[^32].
+
+## Evening on the bank
+
+> Every day, in the afternoon, Nimai came to the bank of the Ganga with His students.
+
+He explained the shastras to them, and towards evening the Vaishnavas would sit down a little way off. Listening to
+Him made them glad and sad at once, because Nimai with all His learning did not speak of Krishna. One of them said you
+had better keep out of His sight: if He catches you He hangs on to you like a tax-collector with a debtor. Another
+said it was happiness just to look at Him. Then they bowed to Him and prayed to Krishna to make Jagannatha Mishra's
+son a devotee[^33]. They had their own meetings in the afternoon, at Advaita Acharya's. Mukunda would start to sing
+about Krishna, and some wept, some laughed, some rolled on the ground[^34].
+
+At sunset a householder went out to the river for the evening prayer[^35]. At home a lamp was lit by the tulasi
+and before the Deity, a little clay cup of oil with a cotton wick[^36]. Supper was light[^37], and people went
+to bed early, since oil cost money. Nimai sat over His books till midnight[^38].
+
+## Night
+
+It was too dark to go out without a light. A torch was a bamboo with rags wound round it, and somebody walked
+alongside with a pot of oil[^39]. Jackals howled across the river and the ones on this side answered[^40].
+Order was kept by the Kazi's *paiks*, footmen with staves and spears[^41], and robbers waited for a house to fall
+asleep. The band that meant to rob Nityananda sat down under a tree to wait, shared out His bracelets and earrings in
+advance, and fell asleep themselves. The crows woke them[^42].
+
+Some nights the town stayed up on purpose. People sang to Mangala-Chandi till morning[^43]. The full moon of the
+autumn month of Ashvina was *Kojagara*, "who is awake?". They fasted by day, decked their houses with flowers and
+rice, honoured the moon in the evening and did not go to bed[^44].
+
+And there were complaints about Shrivasa and his brothers, who sang so that "we can't fall asleep after
+eating"[^45]. When Nimai came back from Gaya there was kirtan in that house every night, and it went on for a
+year. The doors were locked. A crowd stood at the gate shouting to be let in and guessing what went on inside. Some
+said they were drinking, others that they just ate a great deal[^46].
+
+He left home, too, in the *brahma-muhurta*, at the hour when a Vaishnava gets up and says "Krishna". Shachi had not
+gone to sleep that night. She came out and sat down at the door[^47].
 
 Cards for the article: mc-danda-prahara, mc-hl-sixty-dandas, mc-hbv-morning-routine, mc-teeth-cleaning,
 mc-cowdung-plaster, mc-alpana, mc-dawn-musicians, mc-oil-before-bath, mc-hbv-tirtha-snana, mc-navadvipa-city,
@@ -156,51 +159,50 @@ mc-chandi-mandapa, mc-tol-school, mc-sastra-subjects, mc-schoolboy-disputes, mc-
 mc-meal-serving, mc-st-eight-parts-day, mc-pan, mc-navadvipa-crafts, mc-hat-market, mc-cowrie-money, mc-clay-lamp,
 mc-night, mc-jackal, mc-torches, mc-watchmen, mc-dacoits, mc-chandi-worship, mc-st-kojagara, mc-house-kirtan.
 
-[^1]: CC Madhya 20.386–388; card `mc-danda-prahara`.
-[^2]: Hobson-Jobson (1903), s.v. GHURRY, PUHUR; J. Prinsep, *Useful Tables* (1858), vol. II, p. 151; card
-    `mc-hl-sixty-dandas`.
-[^3]: CB Adi 6.135; CC Madhya 1.56; CC Antya 6.160.
-[^4]: *Hari-bhakti-vilasa* 3.20–23 (Skt., PD); card `mc-hbv-morning-routine`. Mahaprabhu asked Sanatana to describe a
-    Vaishnava's morning duties — CC Madhya 24.327.
-[^5]: CB Madhya 7.26; neem twig — Bose 1881, p. 133; card `mc-teeth-cleaning`.
-[^6]: *Hari-bhakti-vilasa* 3.130–152.
-[^7]: CC Adi 17.44 (a place purified with cow-dung water); morning smearing of the threshold — Ward (ed. 1863),
-    p. 12 (reconstruction from the 19th c.); cards `mc-cowdung-plaster`, `mc-alpana`.
-[^8]: Ma Huan, *Ying-yai sheng-lan* (1433), tr. Rockhill, *T'oung Pao* 16 (1915), p. 438; card `mc-dawn-musicians`.
-    He describes the capital and nobility of Bengal, not Navadvipa.
-[^9]: CB Adi 6.114; card `mc-oil-before-bath`.
-[^10]: *Hari-bhakti-vilasa* 3.262–272; card `mc-hbv-tirtha-snana`.
-[^11]: CB Adi 2.57–62; card `mc-navadvipa-city`.
-[^12]: CB Adi 2.67–72.
-[^13]: CB Adi 15.4.
-[^14]: CB Adi 15.6–7; CB Adi 10.38–40; CB Adi 15.33; card `mc-chandi-mandapa`.
-[^15]: CB Adi 15.8–15.
-[^16]: CB Adi 15.35.
-[^17]: CB Adi 12.64; on sutra, *vritti*, *panji* and *tika* — CB Adi 8.54, 10.26; cards `mc-tol-school`,
-    `mc-sastra-subjects`.
-[^18]: CB Adi 15.34.
-[^19]: See the article "Smartas and Vaishnavas in Navadvipa" (`smarta-vaishnava`) and card `mc-ghata-pata-logic`.
-[^20]: CB Adi 8.41.
-[^21]: CB Adi 8.40–65; cards `mc-schoolboy-disputes`, `mc-ganga-boyhood`.
-[^22]: CB Adi 14.158–170; card `mc-meal-times`.
-[^23]: Order of dishes — CC Madhya 3.43–57 (the meal at Advaita's), CC Madhya 15.207–220; card `mc-meal-serving`.
-[^24]: *Smriti-tattva*, Calcutta, 1895, vol. I, *Ahnika-tattva*, c. pp. 459–460 (PD); card `mc-st-eight-parts-day`.
-[^25]: Ibid., c. pp. 325–326.
-[^26]: CB Adi 2.57–62; quarters — D. C. Sen, *History of Bengali Language and Literature* (1911), pp. 409–410 (after
-    the *Bhakti-ratnakara*).
-[^27]: CB Adi 12.106–145; card `mc-navadvipa-crafts`.
-[^28]: Card `mc-cowrie-money`; more in the article "Money and Prices" (`money-prices`).
-[^29]: CC Madhya 4.125–132 (the market at Remuna, empty by evening); card `mc-hat-market`.
-[^30]: CB Adi 12.30–42.
-[^31]: CB Adi 11.23–26.
-[^32]: *Smriti-tattva*, vol. I, *Ahnika-tattva*, c. pp. 459–460.
-[^33]: CB Adi 14.42; Sen 1911, p. 23 (*Dak-vachana*: a lamp is lit in the evening); card `mc-clay-lamp`.
-[^34]: Card `mc-meal-times`; CC Antya 10.132 (evening sweets for the Lord in Puri).
-[^35]: CB Adi 15.36.
-[^36]: Cards `mc-night`, `mc-jackal`; Lal Behari Day, *Bengal Peasant Life* (1874), p. 223.
-[^37]: CB Madhya 23.125–139; card `mc-torches`.
-[^38]: CB Adi 16.101–128; Hobson-Jobson (1903), s.v. PYKE; card `mc-watchmen`.
-[^39]: CB Antya 5.543–570; card `mc-dacoits`.
-[^40]: CB Adi 2.64; CC Adi 17.205; card `mc-chandi-worship`.
-[^41]: *Smriti-tattva*, vol. I, *Tithi-tattva*, pp. 125–126 (PD); card `mc-st-kojagara`.
-[^42]: CC Adi 17.34–36; CB Adi 11.53–57; CB Madhya 8.138–244; card `mc-house-kirtan`.
+[^1]: CB Adi 6.135. Passages from CB are rendered here from our Russian edition.
+[^2]: CC Madhya 20.386–388; card `mc-danda-prahara`.
+[^3]: Hobson-Jobson (1903), s.v. GHURRY, PUHUR; J. Prinsep, *Useful Tables* (1858), vol. II, p. 151; card `mc-hl-sixty-dandas`.
+[^4]: CC Antya 6.158–160 (Raghunatha); CC Madhya 1.56 (Ratha-yatra).
+[^5]: *Hari-bhakti-vilasa* 3.20–23 (Skt., PD); card `mc-hbv-morning-routine`. It was Mahaprabhu who asked Sanatana to describe a Vaishnava's morning duties: CC Madhya 24.327.
+[^6]: CB Madhya 7.25–27; on the twig, *Hari-bhakti-vilasa* 3.209–234, card `mc-teeth-cleaning`.
+[^7]: *Hari-bhakti-vilasa* 3.130–152.
+[^8]: CB Adi 14.40–42.
+[^9]: CC Adi 17.44 (a place purified with cow-dung water); on smearing the threshold in the morning, Ward (ed. 1863), p. 12 (19th c.); cards `mc-cowdung-plaster`, `mc-alpana`.
+[^10]: Ma Huan, *Ying-yai sheng-lan* (1433), tr. Rockhill, *T'oung Pao* 16 (1915), p. 438; card `mc-dawn-musicians`.
+[^11]: CB Adi 6.110–117; on mustard oil, card `mc-oil-before-bath`.
+[^12]: *Hari-bhakti-vilasa* 3.262–272; card `mc-hbv-tirtha-snana`.
+[^13]: CB Adi 2.57; card `mc-navadvipa-city`.
+[^14]: CB Adi 2.71.
+[^15]: CB Adi 15.4.
+[^16]: CB Adi 10.38–41, 15.6–7, 15.33; card `mc-chandi-mandapa`.
+[^17]: CB Adi 15.8–15; quoted are 15.11 and 15.14.
+[^18]: CB Adi 12.64, 8.54; the name of the grammar, CC Adi 16.32; cards `mc-tol-school`, `mc-sastra-subjects`.
+[^19]: CB Adi 15.34.
+[^20]: Card `mc-ghata-pata-logic`.
+[^21]: CB Adi 15.35.
+[^22]: CB Adi 8.40–52; cards `mc-schoolboy-disputes`, `mc-ganga-boyhood`. These are Nimai's own schooldays.
+[^23]: CB Adi 12.99–102; card `mc-meal-times`.
+[^24]: CC Madhya 3.43–57 (the meal at Advaita's), 15.207–220; card `mc-meal-serving`.
+[^25]: *Smriti-tattva*, Calcutta, 1895, vol. I, *Ahnika-tattva*, c. pp. 459–460 (PD); cards `mc-st-eight-parts-day`, `mc-pan`.
+[^26]: Ibid., c. pp. 325–326, 459–460.
+[^27]: CB Adi 12.103–104.
+[^28]: D. C. Sen, *History of Bengali Language and Literature* (1911), pp. 409–410 (after the *Bhakti-ratnakara*, 18th c.).
+[^29]: CB Adi 12.108–150; card `mc-navadvipa-crafts`.
+[^30]: CB Adi 12.153–177.
+[^31]: Card `mc-cowrie-money`; more in the article on money and prices (`money-prices`).
+[^32]: CC Madhya 4.125–132; card `mc-hat-market`.
+[^33]: CB Adi 12.30–44; the verse quoted is 12.30.
+[^34]: CB Adi 11.23–27.
+[^35]: *Smriti-tattva*, vol. I, *Ahnika-tattva*, c. pp. 459–460.
+[^36]: CB Adi 14.42; Sen 1911, p. 23 (*Dak-vachana*: a lamp is lit in the evening); card `mc-clay-lamp`.
+[^37]: Card `mc-meal-times`; cf. CC Antya 10.132, evening sweets for the Lord in Puri.
+[^38]: CB Adi 15.36.
+[^39]: CB Madhya 23.125–139; card `mc-torches`.
+[^40]: Cards `mc-night`, `mc-jackal`; Lal Behari Day, *Bengal Peasant Life* (1874), p. 223. The biographies do not mention the howling; it is simply what a Bengal village sounds like.
+[^41]: CB Adi 16.100–101 (the Kazi's guards); Hobson-Jobson (1903), s.v. PYKE; card `mc-watchmen`.
+[^42]: CB Antya 5.543–560; card `mc-dacoits`.
+[^43]: CB Adi 2.64; CC Adi 17.205; card `mc-chandi-worship`.
+[^44]: *Smriti-tattva*, vol. I, *Tithi-tattva*, pp. 125–126 (PD); card `mc-st-kojagara`.
+[^45]: CB Adi 11.56.
+[^46]: CC Adi 17.34–35; CB Madhya 8.229–236; card `mc-house-kirtan`.
+[^47]: CB Madhya 28.45–49.
