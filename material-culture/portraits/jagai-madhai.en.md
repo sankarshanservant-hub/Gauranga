@@ -32,7 +32,7 @@ who was friends with the Padishah himself. They were called rajas, and the Kazi 
 Lochana Dasa too the brothers are "the masters of Navadvipa", with men and messengers of their own, and they get up
 late.
 
-What they did, everyone lists. They drank, ate meat, robbed, set fire to houses, and beat whoever came their way.
+What they did, everyone lists. They drank, ate beef, robbed, set fire to houses, and beat whoever came their way.
 Lochana Dasa and the *Prema-vilasa* also speak openly of murders and of other men's wives. When they settled by the
 river, people went to the Ganga at night only in a crowd. Anyone touched by their shadow went to bathe.
 
@@ -51,7 +51,7 @@ men who now hugged and now pulled each other's hair. People told them not to go 
 brothers chased Him and Haridasa, shouting "Catch them!" They were fat and drunk, and they fell down and started
 fighting each other[^6].
 
-At night He came alone. Who are You? Avadhuta. At that name Madhai flew into a rage, snatched up a clay pot and hit Him
+Then one night, some time later, He came alone. The brothers grabbed hold of Him. Who are You? Avadhuta. At that name Madhai flew into a rage, snatched up a clay pot and hit Him
 on the head. Blood ran. Madhai swung again, and Jagai caught him by the arm[^7]:
 
 > Leave the avadhuta alone. Don't hit him any more. What will you get by beating a sannyasi?
@@ -108,7 +108,7 @@ tomb of both brothers is in a village south of Katwa[^15].
 
 ## What we do not know
 
-- Whether they were brothers or cousins. Vrindavana Dasa writes simply "the two" and speaks of one father, the
+- Whether they were brothers or cousins. Vrindavana Dasa writes simply "the two" and speaks of one father, in Kavi Karnapura's play they are full brothers, the
   *Prema-vilasa* of two.
 - Whether they had families. Madhai's descendants imply a wife, but the biographies don't mention her.
 - What became of the stolen goods, and whether anyone asked for them back.

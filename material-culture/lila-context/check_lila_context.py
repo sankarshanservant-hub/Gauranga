@@ -4,7 +4,7 @@ import os, re, glob
 D = os.path.dirname(os.path.abspath(__file__)); P = os.path.join(os.path.dirname(D), 'portraits')
 src = open(os.path.join(P, 'check_portraits.py'), encoding='utf-8').read()
 # те же проверки, но папка — эта; портреты остаются среди допустимых slug
-src = src.replace("glob.glob(D + '/*.ru.md')}", "glob.glob(D + '/*.ru.md') + glob.glob(%r + '/*.ru.md')}" % P)
+src = src.replace("glob.glob(j('material-culture/lila-context/*.ru.md'))}", "glob.glob(%r + '/*.ru.md') + glob.glob(j('material-culture/lila-context/*.ru.md'))}" % P)
 exec(compile(src, 'check_portraits.py', 'exec'), {'__file__': os.path.abspath(__file__)})
 events = set(re.findall(r'"id":\s*"(ev-[\w-]+)"', open(os.path.join(D, '../../site/data/timeline.json'), encoding='utf-8').read()))
 for f in sorted(glob.glob(D + '/*.md')):
