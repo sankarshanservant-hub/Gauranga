@@ -64,7 +64,7 @@
 | 3 | Махапракаша в доме Шривасы — **сделано**, `mahaprakasha` | `ev-mahaprakasha-abhisheka` (на странице рассказаны и `ev-gangadasa-ferry-rescue`, `ev-murari-sees-rama-mahaprakasha`, `ev-haridasa-scars-mahaprakasha`, `ev-mukunda-danda-prasada`, коротко `ev-duhkhi-named-sukhi`) |
 | 4 | Освобождение Джагая и Мадхая — **сделано**, `jagai-madhai-deliverance` | `ev-jagai-madhai-deliverance` |
 | 5 | Представление у Чандрашекхары — **сделано**, `chandrashekhara-drama` | `ev-chandrashekhara-drama` |
-| 6 | Уход из дома и санньяса в Катве | `ev-leaving-navadvipa`, `ev-sannyasa-katwa` |
+| 6 | Уход из дома и санньяса в Катве — **сделано**, `sannyasa-katwa` | `ev-sannyasa-katwa` (на странице рассказаны и `ev-leaving-navadvipa`, `ev-students-offend-sannyasa-resolve`, `ev-sannyasa-mantra-dream`, `ev-keshava-bharati-navadvipa`, `ev-sannyasa-decision-devotees-grief`, `ev-lament-after-lord-leaves`, `ev-nityananda-follows-to-katwa`, `ev-gangadhara-becomes-chaitanya-dasa`, `ev-keshava-bharati-dances-katwa`, коротко `ev-lord-consoles-shachi-before-sannyasa`, `ev-vishnupriya-pleads-before-sannyasa`, `ev-last-night-vishnupriya`) |
 | 7 | Встреча с матушкой Шачи в Шантипуре | `ev-shantipura-reunion` |
 | 8 | Сарвабхаума | `ev-sarvabhauma-meeting`, `ev-sarvabhauma-deliverance` |
 | 9 | Беседы с Раманандой Раем на Годавари | `ev-ramananda-raya-godavari` |
@@ -72,7 +72,7 @@
 | 11 | Рамакели: Рупа и Санатана ночью у Господа | `ev-ramakeli-rupa-sanatana` |
 | 12 | Уход Харидаса Тхакура | `ev-haridasa-departure` |
 
-Про запас: `ev-panihati-chida-dadhi`, `ev-varanasi-sannyasis`. Дальше — по порядку, с № 6.
+Про запас: `ev-panihati-chida-dadhi`, `ev-varanasi-sannyasis`. Дальше — по порядку, с № 7.
 
 Из опыта № 1: гороскоп в «Амрита-праваха-бхашье» к ЧЧ Ади 13.89 читается как час явления (17:51 местного времени) и
 сходится с расчётом планет; тень коснулась луны только в 20:57. Обе даты и часы брать отсюда, если о них зайдёт речь в
@@ -90,6 +90,11 @@
 Из опыта № 5: роли у каждого жития свои, поэтому таблица «кто кого играл» полезнее пересказа. Рассказ очевидца один,
 Мурари Гупты (2.15–2.17); у Карнапуры сцена дважды, в «Махакавье» (11) и в драме (действие 3, сбор пошлины). Против
 подражания: «Анубхашья» к ЧЧ Мадхья 8.202–204 и Ади 17.276–278, «Шри Чайтанья-даршане», с. 312 и 520.
+
+Из опыта № 6: по расчёту солнце вошло в Кумбху в субботу 26 января 1510 года (29 магхи 1431), около 19:35 местного
+времени; полнолуние кончилось утром 25-го. Отсюда счёт дней Радхи и Шантипура: из Катвы Господь вышел на рассвете 27-го.
+У «Амрита-праваха-бхашьи» к ЧЧ Ади 17.272 готовая хроника ухода с Нидая-гхатом. Двор в Катве описан у Харидаса Даса
+(«Абхидхана», т. 4, «Катоя»). Последняя ночь с Вишнуприей у Лочана есть не во всех изданиях.
 
 Из опыта № 10: русские цитаты ЧЧ брать из `chaitanya-charitamrita/ed/vcd-rev/` (в `ed/vcd/` текст до правки, скрипт
 находит и его). Карнапура часто рассказывает о другом годе, чем Кришнадас Кавирадж: смотреть, после какого акта или
