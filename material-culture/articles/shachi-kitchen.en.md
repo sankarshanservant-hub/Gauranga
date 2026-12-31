@@ -79,7 +79,7 @@ Him to sleep[^22].
 
 ## Shak
 
-What the Lord loved most was *shak*, stewed greens, and Shachi knew it. When He was staying at Shantipura after
+What the Lord loved most was *shak*, stewed greens, and Shachi knew it. When He was staying at Shantipura again, some years after
 sannyasa, and Advaita asked that she should do the cooking, there were twenty kinds of shak. She set out the rice and
 vegetables in rows on both sides and put a seat in the middle. When the Lord saw this He bowed to the ground before
 the food, walked round it and sat down.
@@ -119,7 +119,7 @@ pinch of salt and a slice of lime[^28].
 
 At Advaita's house in Shantipura, where a handful of rice and plain vegetables had been promised, His wife cooked and
 He Himself offered it all to Vishnu. One share was put before Krishna on a metal dish, and two were laid out on uncut
-leaves of a huge banana. Each had about a hundred cups round it. Krishnadasa Kaviraja goes through them: patol,
+leaves of a huge banana. Each had some fifty cups round it. Krishnadasa Kaviraja goes through them: patol,
 pumpkin, manakachu, five kinds of bitter things with pepper, eggplant with neem leaves, mocha-ghanta, pumpkin in milk,
 cakes of mung and of urad, coconut, payasa in new pots. Then he gives up: "I cannot describe all that they
 made"[^29]. The Lord would eat half of a cup, and Advaita would fill it again on the spot. Nityananda announced

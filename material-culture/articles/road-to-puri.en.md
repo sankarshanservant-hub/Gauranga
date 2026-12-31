@@ -28,7 +28,7 @@ Jagannatha, and Raghava Pandita brought his bags. They lived in Puri for four mo
 ## A month on the road
 
 The Lord took sannyasa in the bright half of Magha, and in Phalguna He was already in Puri. That makes about a month,
-counting the days in Shantipura[^3]. This is the road.
+counting the days in Shantipura, and leaves some two weeks for the road from there[^3]. This is the road.
 
 | Place | What there was when the Lord walked it |
 |---|---|
