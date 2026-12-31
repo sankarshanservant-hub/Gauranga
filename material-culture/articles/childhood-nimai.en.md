@@ -28,9 +28,9 @@ Leo, and Leo was rising[^4]. When the spotless moon of Gaurachandra had risen, w
 use was the spotted one? So Rahu covered it up[^5].
 
 That eclipse can be calculated, and we have looked at what the sky was doing. On 18 February 1486, a Saturday, the
-moon came up over Navadvipa about six in the evening. Shortly before nine the shadow touched it, and from 22:13 to
+moon came up over Navadvipa at a quarter to six, before the sun had set. Shortly before nine the shadow touched it, and from 22:13 to
 23:11 it was covered completely, standing high in the sky. The full-moon tithi ended at 22:38, in the middle of
-totality[^6]. The calculation cannot tell us the hour of the birth. The *Chaitanya-charitamrita* has evening,
+totality[^6]. The eclipse cannot tell us the hour of the birth, but the horoscope printed by Srila Bhaktivinoda Thakura we read as 17:51, just before sunset (`gaura-appearance`). The *Chaitanya-charitamrita* has evening,
 Murari Gupta has midnight[^7].
 
 When Rahu covers the moon a Hindu goes to the river. He bathes, repeats the name of God and gives away what he
@@ -39,15 +39,15 @@ lives. Muslims laughed at the Hindus and mimicked them, and that came out as "Ha
 *ulu-ulu*, the trilling call with which Bengal greets anything good[^9]. At Shantipura Advaita Acharya and Haridasa
 were laughing and dancing, and nobody could see why[^10].
 
-Fath Shah ruled in the capital. A year later his own eunuchs killed him[^11]. The drought that lay on the country
-round about ended when the boy was born[^12].
+Fath Shah ruled in the capital. A year later his own eunuchs killed him[^11]. The famine and drought, the pandits said, ended when
+the boy was born[^12].
 
 ## The first month
 
 Shachi gave birth in a separate room or hut, the *sutika-ghar*, and by custom stayed there with the child for about a
-month[^13]. Chandrashekhara Acharya and Shrivasa Thakura performed the birth rite. So many people came that, in
+month[^13]. Chandrashekhara Acharya and Shrivasa Thakura reminded Mishra of the birth rite, and he performed it. So many people came that, in
 Krishnadasa Kaviraja's words, no one knew who was arriving, who was leaving and who was singing. There were drums,
-flutes, horns. Jagannatha Mishra gave the brahmanas, singers and beggars all that had been given to him and all that
+flutes, shehnais. Jagannatha Mishra gave the brahmanas, singers and beggars all that had been given to him and all that
 was in the house[^14].
 
 The grandfather, Nilambara Chakravarti, a good astrologer, drew up the horoscope and found the signs of a great king

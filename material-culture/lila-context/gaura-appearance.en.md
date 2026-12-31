@@ -180,12 +180,11 @@ his own Sagittarius, Venus in Aries, Saturn in Scorpio. Every sign and lunar man
 calculation; only Ketu stands right on the border of his. Where the horoscope was taken from, he does not say. An
 astrologer of later times could also have computed it.
 
-So the Lord appeared just before sunset, and the shadow touched the moon some three hours later. That is how it stands in
+If we read the figures rightly, the Lord appeared just before sunset, and the shadow touched the moon some three hours later. That is how it stands in
 Krishnadasa Kaviraja: first Gaurachandra rose, then Rahu covered the moon. Murari Gupta's midnight does not fit with Leo
 rising, for by 18:33 Leo had all come up, and at midnight it was Scorpio. The *Bhakti-ratnakara*, and the book Nishikanta
 Sanyal wrote under Srila Bhaktisiddhanta, say that the moon was already eclipsed when it rose[^36]. By calculation it rose
-clear. We think that in the devotees' memory the evening, the Name and the eclipse drew together into one, and that is how
-the night is celebrated.
+clear. For the devotees the evening, the Name and the eclipse cannot be parted, and that is how the night is celebrated.
 
 Even the year has been doubted. The *Anubhashya* mentions people who preferred Shaka 1426, but beside them it quotes Kavi
 Karnapura, who has 1407[^37]. The sky agrees with 1407: there was a total eclipse then, on the full moon of Phalguna, with
