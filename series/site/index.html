@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Карта пересечений линий</title>
+<meta name="claude:search" content="Карта пересечений сюжетных линий для сериала о Шри Чайтанье Махапрабху. Сетка: герои восьми линий по строкам, шестнадцать периодов жизни Господа по столбцам; клетка показывает, сколько записей о герое в периоде. По нажатию открываются узлы, где сходятся линии, и события истории Бенгалии и Ориссы того же времени. Рабочий инструмент сценариста, тепловая карта и список событий.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* Макет: слева липкий столбец героев, сгруппированных по линиям; вправо — периоды как на свитке;
+   под сеткой — подробности выбранного столбца, клетки или героя. */
+:root{
+  --bg:#f3f4f1; --surface:#fbfcfa; --ink:#1c2430; --muted:#5d6876; --rule:#d5d9d6;
+  --accent:#b07a12; --accent-ink:#7a5406;
+  --l1:#7b5ea7; --l2:#b5651d; --l3:#2f7d6b; --l4:#2a6fa8; --l5:#a8433f; --l6:#5c7a1f; --l7:#8a5a83; --l8:#59636f;
+  --display:"Spectral","PT Serif",Georgia,serif; --body:"Golos Text","Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12161c; --surface:#1a2029; --ink:#e6e9ec; --muted:#98a3b0; --rule:#2d3642;
+  --accent:#e0b04a; --accent-ink:#f0cd7c;
+  --l1:#a990d6; --l2:#e09a55; --l3:#5fbfa8; --l4:#69a9de; --l5:#e07f7a; --l6:#9fc057; --l7:#c493bd; --l8:#9aa5b1;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12161c; --surface:#1a2029; --ink:#e6e9ec; --muted:#98a3b0; --rule:#2d3642;
+  --accent:#e0b04a; --accent-ink:#f0cd7c;
+  --l1:#a990d6; --l2:#e09a55; --l3:#5fbfa8; --l4:#69a9de; --l5:#e07f7a; --l6:#9fc057; --l7:#c493bd; --l8:#9aa5b1;
+  color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--body)}
+main{max-width:1280px;margin:0 auto;padding:24px 16px 48px;display:flex;flex-direction:column;gap:20px}
+h1{font:600 30px/1.15 var(--display);margin:0;text-wrap:balance}
+h2{font:600 21px/1.2 var(--display);margin:0;text-wrap:balance}
+h3{font:600 13px/1.3 var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:0}
+p{margin:0}
+.lede{max-width:68ch;color:var(--muted)}
+.stats{display:flex;flex-wrap:wrap;gap:8px 20px;color:var(--muted);font-variant-numeric:tabular-nums}
+.stats b{color:var(--ink);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:6px;vertical-align:baseline}
+.scroller{overflow-x:auto;background:var(--surface);border:1px solid var(--rule);border-radius:6px}
+table{border-collapse:separate;border-spacing:0;font-size:13px;min-width:980px;width:100%}
+th,td{padding:0;border-bottom:1px solid var(--rule)}
+thead th{position:sticky;top:0;background:var(--surface);vertical-align:bottom}
+th.name,td.name{position:sticky;left:0;background:var(--surface);text-align:left;z-index:1;min-width:190px;max-width:220px;border-right:1px solid var(--rule)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.per{display:flex;flex-direction:column;gap:2px;width:100%;padding:8px 4px;text-align:center;line-height:1.2}
+.per small{color:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}
+.per b{font-weight:600;font-size:12px}
+.per[aria-pressed="true"]{box-shadow:inset 0 -3px 0 var(--accent)}
+.hero{display:block;width:100%;text-align:left;padding:5px 8px 5px 12px;border-left:4px solid var(--c);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hero:hover,.per:hover{color:var(--accent-ink)}
+.hero[aria-pressed="true"]{font-weight:600;color:var(--accent-ink)}
+tr.line td{padding:10px 12px 4px;font:600 12px/1.3 var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--c);background:var(--surface);position:sticky;left:0}
+td.cell{text-align:center;border-left:1px solid var(--rule)}
+td.sel{box-shadow:inset 0 0 0 2px var(--accent)}
+.cell button{display:block;width:100%;height:28px;font-variant-numeric:tabular-nums;font-size:12px;
+  background:color-mix(in srgb,var(--c) calc(var(--v)*1%),transparent)}
+.cell button.hot{color:var(--surface)}
+.cell button:hover{box-shadow:inset 0 0 0 2px var(--ink)}
+tr.sum td{font-variant-numeric:tabular-nums;text-align:center;color:var(--muted);padding:5px 2px;border-left:1px solid var(--rule)}
+tr.sum td.name{color:var(--ink);padding-left:12px;font-weight:500;text-align:left}
+.detail{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px}
+@media (max-width:860px){.detail{grid-template-columns:minmax(0,1fr)}}
+.col{display:flex;flex-direction:column;gap:12px;min-width:0}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+.seg[hidden]{display:none}
+.seg button{padding:4px 10px;font-size:13px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--surface)}
+ol,ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+li.ev{padding:10px 0;border-top:1px solid var(--rule);display:flex;flex-direction:column;gap:4px}
+.ev .t{font-weight:500}
+.ev .who{color:var(--muted);font-size:13px}
+.ev .meta{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:12px;color:var(--muted);align-items:center}
+.pill{border:1px solid var(--accent);color:var(--accent-ink);border-radius:999px;padding:0 8px;font-size:12px}
+.auth{font-variant-numeric:tabular-nums;border:1px solid var(--rule);border-radius:4px;padding:0 5px}
+li.hv{padding:7px 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:44px 1fr;gap:8px;font-size:14px}
+li.hv time{font-variant-numeric:tabular-nums;color:var(--muted)}
+li.hv.lila span{font-weight:500}
+.empty{color:var(--muted);padding:8px 0}
+footer{color:var(--muted);font-size:13px;max-width:72ch}
+</style>
+</head>
+<body>
+<main>
+  <header class="col">
+    <h1>Карта пересечений линий</h1>
+    <p class="lede">Герои сериала по строкам, периоды жизни Господа по столбцам. Число в клетке показывает, сколько записей базы лил говорит о герое в этом периоде. Нажмите на период, клетку или имя.</p>
+    <div class="stats" id="stats"></div>
+    <div class="legend" id="legend"></div>
+  </header>
+  <div class="scroller"><table id="grid" aria-label="Герои по периодам"></table></div>
+  <section class="detail">
+    <div class="col">
+      <div class="head"><h2 id="dtitle"></h2>
+        <div class="seg" id="seg" role="group" aria-label="Сколько линий сходится"></div></div>
+      <p class="lede" id="dnote"></p>
+      <ol id="events"></ol>
+    </div>
+    <div class="col">
+      <h2 id="htitle">В стране в это время</h2>
+      <p class="lede">Полужирным — события, прямо связанные с лилой; остальное — фон эпохи.</p>
+      <ul id="history"></ul>
+    </div>
+  </section>
+  <footer>Собрано из базы лил и картотеки истории эпохи. «Впервые рядом с Господом» — подсказка по порядку записей, не установленная первая встреча. Буква у события — авторитетность лучшего источника (A–D).</footer>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+let D, state = { period: 'P07', hero: null, min: 3 };
+const lineOf = {}, heroName = {}, lineIdx = {};
+
+fetch('crossmap.json').then(r => r.json()).then(a => { D = a[0]; boot(); })
+  .catch(() => { $('dtitle').textContent = 'Не удалось загрузить данные карты. Обновите страницу.'; });
+
+function boot() {
+  D.lines.forEach((l, i) => { lineIdx[l.id] = i + 1; l.persons.forEach(p => { lineOf[p.id] = l.id; heroName[p.id] = p.name; }); });
+  const nodes = D.events.filter(e => e.l.length >= 3).length;
+  const heroes = D.lines.reduce((n, l) => n + l.persons.length, 0);
+  [[heroes, 'героев'], [D.lines.length, 'линий'], [D.events.length, 'событий с героями'], [nodes, 'узлов, где сходятся три линии и больше'], [D.history.length, 'событий истории']]
+    .forEach(([n, t]) => { const s = el('span'); s.append(el('b', '', n), ' ' + t); $('stats').append(s); });
+  D.lines.forEach(l => { const s = el('span'); const d = el('i', 'dot'); d.style.setProperty('--c', `var(--l${lineIdx[l.id]})`); s.append(d, l.name); $('legend').append(s); });
+  [2, 3, 4, 5].forEach(n => { const b = el('button', '', n + '+'); b.type = 'button'; b.title = `Узлы, где сходится не меньше ${n} линий`; b.onclick = () => { state.min = n; render(); }; b.dataset.n = n; $('seg').append(b); });
+  buildGrid(); render();
+}
+
+function buildGrid() {
+  const t = $('grid'), head = el('thead'), hr = el('tr');
+  hr.append(el('th', 'name'));
+  D.periods.forEach(p => { const th = el('th'), b = el('button', 'per'); b.type = 'button'; b.dataset.p = p.id;
+    b.append(el('b', '', p.name), el('small', '', p.years || 'вечность'));
+    b.onclick = () => { state.period = p.id; state.hero = null; render(); }; th.append(b); hr.append(th); });
+  head.append(hr); t.append(head);
+  const body = el('tbody');
+  const sum = (label, fn) => { const tr = el('tr', 'sum'); tr.append(el('td', 'name', label)); D.periods.forEach(p => tr.append(el('td', '', fn(p.id) || '·'))); body.append(tr); };
+  sum('Узлы (3+ линии)', id => D.events.filter(e => e.p === id && e.l.length >= 3).length);
+  sum('События истории', id => D.history.filter(h => h.p === id).length);
+  D.lines.forEach(l => {
+    const lr = el('tr', 'line'), td = el('td', '', l.name); td.colSpan = D.periods.length + 1; td.style.setProperty('--c', `var(--l${lineIdx[l.id]})`); lr.append(td); body.append(lr);
+    l.persons.forEach(h => {
+      const tr = el('tr'), max = Math.max(...h.presence, 1);
+      tr.style.setProperty('--c', `var(--l${lineIdx[l.id]})`);
+      const nt = el('td', 'name'), nb = el('button', 'hero', h.name); nb.type = 'button'; nb.dataset.h = h.id; nb.title = h.name;
+      nb.onclick = () => { state.hero = state.hero === h.id ? null : h.id; if (state.hero) state.period = null; else state.period = 'P07'; render(); };
+      nt.append(nb); tr.append(nt);
+      h.presence.forEach((n, i) => { const td = el('td', 'cell'); td.dataset.k = h.id + D.periods[i].id;
+        if (n) { const v = Math.round(12 + 78 * Math.log(1 + n) / Math.log(1 + max)); const b = el('button', v > 60 ? 'hot' : '', n); b.type = 'button';
+          b.style.setProperty('--v', v); b.setAttribute('aria-label', `${h.name}, ${D.periods[i].name}: ${n}`);
+          b.onclick = () => { state.hero = h.id; state.period = D.periods[i].id; render(); }; td.append(b); }
+        tr.append(td); });
+      body.append(tr);
+    });
+  });
+  t.append(body);
+}
+
+function eventItem(e) {
+  const li = el('li', 'ev'); li.append(el('span', 't', e.t));
+  li.append(el('span', 'who', e.k.map(t => heroName[t]).join(', ')));
+  const m = el('span', 'meta');
+  e.l.forEach(c => { const d = el('i', 'dot'); d.style.setProperty('--c', `var(--l${lineIdx[c]})`); d.title = D.lines[lineIdx[c] - 1].name; m.append(d); });
+  m.append(el('span', '', `линий: ${e.l.length}`), el('span', 'auth', e.a), el('span', '', e.s.join(', ')));
+  if (e.f.length) m.append(el('span', 'pill', 'впервые рядом с Господом: ' + e.f.map(t => heroName[t]).join(', ')));
+  li.append(m); return li;
+}
+
+function render() {
+  const { period, hero, min } = state, P = D.periods.find(p => p.id === period);
+  document.querySelectorAll('.per').forEach(b => b.setAttribute('aria-pressed', b.dataset.p === period));
+  document.querySelectorAll('.hero').forEach(b => b.setAttribute('aria-pressed', b.dataset.h === hero));
+  document.querySelectorAll('td.cell').forEach(td => td.classList.toggle('sel', !!hero && !!period && td.dataset.k === hero + period));
+  document.querySelectorAll('#seg button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.n === min));
+  $('seg').hidden = !!hero;
+  let list, title, note;
+  if (hero && period) { list = D.events.filter(e => e.p === period && e.k.includes(hero)); title = `${heroName[hero]} · ${P.name}`; note = 'Все события периода, где действует этот герой, по порядку изложения.'; }
+  else if (hero) { list = D.events.filter(e => e.k.includes(hero) && e.l.length >= 3); title = `${heroName[hero]}: узлы линии`; note = 'События всех периодов, где этот герой сходится с героями ещё двух и более линий.'; }
+  else { list = D.events.filter(e => e.p === period && e.l.length >= min); title = `${P.name}${P.years ? ', ' + P.years : ''}: узлы`; note = `События, где сходятся герои не меньше ${min} линий, по порядку изложения.`; }
+  $('dtitle').textContent = `${title} (${list.length})`; $('dnote').textContent = note;
+  const ol = $('events'); ol.replaceChildren(...list.slice(0, 150).map(eventItem));
+  if (!list.length) ol.append(el('li', 'empty', 'В этом периоде таких событий нет. Понизьте порог линий или выберите другой период.'));
+  if (list.length > 150) ol.append(el('li', 'empty', `Показаны первые 150 из ${list.length}. Выберите клетку периода, чтобы сузить список.`));
+  const hs = D.history.filter(h => period ? h.p === period : false), ul = $('history');
+  $('htitle').textContent = period ? `В стране в это время (${hs.length})` : 'В стране в это время';
+  ul.replaceChildren(...hs.map(h => { const li = el('li', 'hv' + (h.layer === 'lila' ? ' lila' : '')); li.append(el('time', '', h.y), el('span', '', h.t)); return li; }));
+  if (!hs.length) ul.append(el('li', 'empty', period ? 'Для этого периода в картотеке истории записей нет.' : 'Выберите период, чтобы увидеть исторический фон.'));
+}
+</script>
+</body>
+</html>
