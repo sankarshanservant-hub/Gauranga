@@ -60,7 +60,7 @@
 | № | Лила | Событие |
 |---|---|---|
 | 1 | Явление в ночь затмения — **сделано**, `gaura-appearance` | `ev-gaura-appearance` |
-| 2 | Гая: встреча с Ишварой Пури и посвящение | `ev-gaya-ishvara-puri-initiation` |
+| 2 | Гая: встреча с Ишварой Пури и посвящение — **сделано**, `gaya-initiation` | `ev-gaya-ishvara-puri-initiation` (на странице рассказаны и `ev-ishvara-puri-navadvipa`, `ev-departure-for-gaya`, `ev-gaya-journey-deer-lesson`, `ev-mandara-fever-brahmana-water`, `ev-jagannatha-mishra-accepts-pinda`, `ev-gaya-vishnupada-prema`, `ev-gaya-heavenly-voice-return`, `ev-kanai-natashala-vision-after-gaya`, `ev-return-navadvipa-welcome`) |
 | 3 | Махапракаша в доме Шривасы | `ev-mahaprakasha-abhisheka` |
 | 4 | Освобождение Джагая и Мадхая — **сделано**, `jagai-madhai-deliverance` | `ev-jagai-madhai-deliverance` |
 | 5 | Представление у Чандрашекхары | `ev-chandrashekhara-drama` |
@@ -72,11 +72,15 @@
 | 11 | Рамакели: Рупа и Санатана ночью у Господа | `ev-ramakeli-rupa-sanatana` |
 | 12 | Уход Харидаса Тхакура | `ev-haridasa-departure` |
 
-Про запас: `ev-panihati-chida-dadhi`, `ev-varanasi-sannyasis`. Дальше — по порядку, с № 2.
+Про запас: `ev-panihati-chida-dadhi`, `ev-varanasi-sannyasis`. Дальше — по порядку, с № 3.
 
 Из опыта № 1: гороскоп в «Амрита-праваха-бхашье» к ЧЧ Ади 13.89 читается как час явления (17:51 местного времени) и
 сходится с расчётом планет; тень коснулась луны только в 20:57. Обе даты и часы брать отсюда, если о них зайдёт речь в
 других разборах.
+
+Из опыта № 2: у Вриндавана Даса посвящение после обрядов, у Мурари, Карнапуры и Лочана до них; Брахма-кунда у первого в
+Гае, у остальных в Раджгире. Месяц возвращения (конец пауши) есть только в «Махакавье» Карнапуры, 4.76, от него считается
+и начало киртанов в доме Шриваса. О старой Гае полезны дневник Бьюкенена 1811 года (archive.org) и Epigraphia Indica XXXIII.
 
 Из опыта № 10: русские цитаты ЧЧ брать из `chaitanya-charitamrita/ed/vcd-rev/` (в `ed/vcd/` текст до правки, скрипт
 находит и его). Карнапура часто рассказывает о другом годе, чем Кришнадас Кавирадж: смотреть, после какого акта или
