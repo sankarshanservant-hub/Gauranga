@@ -53,6 +53,8 @@ leaks = []
 items = load('items.json')
 articles = load('articles.json')
 portraits = load('portraits.json')
+# разбор рассказывает несколько лил: в заголовке одна, остальные — здесь
+ALSO = {'ev-gundicha-marjana': 'gundicha-and-ratha-yatra', 'ev-prataparudra-mercy': 'gundicha-and-ratha-yatra'}
 contexts = load('lila_context.json')   # разборы лил: по одному на событие
 events = load('history_events.json')
 persons = load('history_persons.json')
@@ -295,7 +297,7 @@ for ep in timeline['episodes']:
         l = list(dict.fromkeys(pt_of[t] for t in e.get('persons') or [] if t in pt_of))
         if l:
             ev_pts[e['id']] = l
-dump('links', {'things': ev_items, 'history': ev_hist, 'articles': ev_arts, 'portraits': ev_pts, 'people': pt_of, 'full': {x['event']: x['slug'] for x in contexts}})
+dump('links', {'things': ev_items, 'history': ev_hist, 'articles': ev_arts, 'portraits': ev_pts, 'people': pt_of, 'full': {**{e: s for e, s in ALSO.items() if any(x['slug'] == s for x in contexts)}, **{x['event']: x['slug'] for x in contexts}}})
 
 RUBRICS = ['home', 'kitchen', 'dress', 'town', 'rites', 'nature', 'travel', 'puri', 'music']
 KITCHEN_LEVEL = {'hagiography', 'epoch', 'later-reconstruction'}

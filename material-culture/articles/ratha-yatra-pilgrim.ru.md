@@ -121,7 +121,7 @@
 Карточки к статье: mc-jagannatha-six-baths, mc-gundicha-cleaning, mc-rathayatra-chariots, mc-king-sweeper,
 mc-hl-king-sweeper, mc-kirtan-groups, mc-mahaprasad, mc-raghava-jhali, mc-ferries-tolls
 
-[^1]: ЧЧ Мадхья 13.88–97; приведён стих 13.97. *Ча̄пад̣а* — удар ладонью, в русском издании «шлёпнул».
+[^1]: ЧЧ Мадхья 13.88–97; приведён стих 13.97. *Ча̄пад̣а* — удар ладонью.
 [^2]: ЧЧ Мадхья 1.46–50, 15.40; ЧЧ Антья 10.12; карточка `mc-ferries-tolls`.
 [^3]: Расчёт календаря для Пури: полнолуние Снана-ятры 30 мая, колесницы 15 июня 1512 г.; к этому же году относит описание P. Mukherjee, *The Cult of Jagannath* (1978), с. 311; карточка `mc-gundicha-cleaning`.
 [^4]: ЧЧ Мадхья 11.60–65; карточка `mc-jagannatha-six-baths`.
@@ -131,7 +131,7 @@ mc-hl-king-sweeper, mc-kirtan-groups, mc-mahaprasad, mc-raghava-jhali, mc-ferrie
 [^8]: ЧЧ Мадхья 12.122–132.
 [^9]: ЧЧ Мадхья 12.204–219.
 [^10]: ЧЧ Мадхья 13.4–13; карточка `mc-rathayatra-chariots`.
-[^11]: ЧЧ Мадхья 13.15–18, 13.29–53; карточки `mc-king-sweeper`, `mc-hl-king-sweeper`, `mc-kirtan-groups`. *Суварн̣а-ма̄рджанӣ* — «золотая метла»; в русском издании «метла с золотой рукоятью».
+[^11]: ЧЧ Мадхья 13.15–18, 13.29–53; карточки `mc-king-sweeper`, `mc-hl-king-sweeper`, `mc-kirtan-groups`. *Суварн̣а-ма̄рджанӣ* — «золотая метла».
 [^12]: ЧЧ Мадхья 13.72–86, 13.108, 13.112–131, 13.165–166; приведён стих 13.113.
 [^13]: ЧЧ Мадхья 13.180–187.
 [^14]: ЧЧ Мадхья 13.193–200; карточка `mc-mahaprasad`.
