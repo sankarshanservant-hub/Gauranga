@@ -61,7 +61,7 @@ In Murari Gupta the Lord explains his very name[^6]:
 
 He tells everyone to do as Shrivasa decides, and tells Ramai to serve his elder brother. In Kavi Karnapura's book on
 who the Lord's companions had been before, Shrivasa is the sage Narada, and Ramai is Narada's friend Parvata[^7]. When
-they acted a play about Krishna at Chandrashekhara's house, he was the one who played Narada: a long white beard, a
+they acted a play at Chandrashekhara's house and the Lord danced as Rukmini, he was the one who played Narada: a long white beard, a
 vina on his shoulder, and Ramai behind him with a water pot and a straw mat. Who are you? Advaita asked sternly. I've
 been to Vaikuntha, said Shrivasa, and it's empty, the houses are standing and there's nobody in them. I heard Krishna
 had gone to Nadia, so I came. Shachi asked Malini, is that Shrivasa? Yes, said Malini, it is[^8].
