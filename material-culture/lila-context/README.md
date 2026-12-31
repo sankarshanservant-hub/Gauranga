@@ -63,7 +63,7 @@
 | 2 | Гая: встреча с Ишварой Пури и посвящение — **сделано**, `gaya-initiation` | `ev-gaya-ishvara-puri-initiation` (на странице рассказаны и `ev-ishvara-puri-navadvipa`, `ev-departure-for-gaya`, `ev-gaya-journey-deer-lesson`, `ev-mandara-fever-brahmana-water`, `ev-jagannatha-mishra-accepts-pinda`, `ev-gaya-vishnupada-prema`, `ev-gaya-heavenly-voice-return`, `ev-kanai-natashala-vision-after-gaya`, `ev-return-navadvipa-welcome`) |
 | 3 | Махапракаша в доме Шривасы — **сделано**, `mahaprakasha` | `ev-mahaprakasha-abhisheka` (на странице рассказаны и `ev-gangadasa-ferry-rescue`, `ev-murari-sees-rama-mahaprakasha`, `ev-haridasa-scars-mahaprakasha`, `ev-mukunda-danda-prasada`, коротко `ev-duhkhi-named-sukhi`) |
 | 4 | Освобождение Джагая и Мадхая — **сделано**, `jagai-madhai-deliverance` | `ev-jagai-madhai-deliverance` |
-| 5 | Представление у Чандрашекхары | `ev-chandrashekhara-drama` |
+| 5 | Представление у Чандрашекхары — **сделано**, `chandrashekhara-drama` | `ev-chandrashekhara-drama` |
 | 6 | Уход из дома и санньяса в Катве | `ev-leaving-navadvipa`, `ev-sannyasa-katwa` |
 | 7 | Встреча с матушкой Шачи в Шантипуре | `ev-shantipura-reunion` |
 | 8 | Сарвабхаума | `ev-sarvabhauma-meeting`, `ev-sarvabhauma-deliverance` |
@@ -72,7 +72,7 @@
 | 11 | Рамакели: Рупа и Санатана ночью у Господа | `ev-ramakeli-rupa-sanatana` |
 | 12 | Уход Харидаса Тхакура | `ev-haridasa-departure` |
 
-Про запас: `ev-panihati-chida-dadhi`, `ev-varanasi-sannyasis`. Дальше — по порядку, с № 5.
+Про запас: `ev-panihati-chida-dadhi`, `ev-varanasi-sannyasis`. Дальше — по порядку, с № 6.
 
 Из опыта № 1: гороскоп в «Амрита-праваха-бхашье» к ЧЧ Ади 13.89 читается как час явления (17:51 местного времени) и
 сходится с расчётом планет; тень коснулась луны только в 20:57. Обе даты и часы брать отсюда, если о них зайдёт речь в
@@ -86,6 +86,10 @@
 по-разному (в «Махакавье» 11 страж, в драме 18). Слова Шрилы Бхактисиддханты о подражании — «Шри Чайтанья-даршане», с. 79
 и 663; печатная страница равна странице PDF минус 16. Реплики драмы проверять по говорящему: в первом акте о Господе
 правильно говорит Кали.
+
+Из опыта № 5: роли у каждого жития свои, поэтому таблица «кто кого играл» полезнее пересказа. Рассказ очевидца один,
+Мурари Гупты (2.15–2.17); у Карнапуры сцена дважды, в «Махакавье» (11) и в драме (действие 3, сбор пошлины). Против
+подражания: «Анубхашья» к ЧЧ Мадхья 8.202–204 и Ади 17.276–278, «Шри Чайтанья-даршане», с. 312 и 520.
 
 Из опыта № 10: русские цитаты ЧЧ брать из `chaitanya-charitamrita/ed/vcd-rev/` (в `ed/vcd/` текст до правки, скрипт
 находит и его). Карнапура часто рассказывает о другом годе, чем Кришнадас Кавирадж: смотреть, после какого акта или
