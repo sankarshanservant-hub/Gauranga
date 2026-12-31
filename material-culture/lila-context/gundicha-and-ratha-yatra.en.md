@@ -228,8 +228,7 @@ notes that the story is not in the *Chaitanya-bhagavata*. It is in Karnapura's p
 ## Which day, and what hour
 
 The books do not name the year. The Lord took sannyasa early in 1510 and travelled in the South for about two years,
-and the Bengalis came in the first year after His return. That gives 1512, and historians reckon the same, but it is
-a reckoning[^43]. The chariots go out on the second day of the bright fortnight of Ashadha. In 1512 this was Tuesday,
+and the Bengalis came in the first year after His return. That gives 1512, and the historian P. Mukherjee dates it the same way, but it is a reckoning[^43]. The chariots go out on the second day of the bright fortnight of Ashadha. In 1512 this was Tuesday,
 15 June by the old calendar. The cleaning would then fall on the 13th and the opening of the doors on the 14th.
 
 The days were the longest of the year. At Puri the sky began to pale around four, the sun rose at about twenty past
@@ -371,7 +370,7 @@ mc-jagannatha-darshan, hp-prataparudra-hist, hv-1509-ismail-gazi-raid, hv-1513-u
 [^40]: CC Madhya 14.58–74.
 [^41]: Murari Gupta, *Kadacha* 4.20.6–19; *Chaitanya-chandrodaya*, acts 8 and 10; *Chaitanya-charita-mahakavya* 14.8–10, 15.8–97, 16.28; CB Antya 5.186–208; CC Madhya 11.60–65. In the play the cleaning comes after act 9, in which the Lord goes to Vrindavana. For other accounts of the king, see the portrait `prataparudra`.
 [^42]: CC Madhya 12.150 and the *Anubhashya* on it; *Chaitanya-chandrodaya*, act 10, verse 39.
-[^43]: CC Madhya 1.46–49; P. Mukherjee, *The Cult of Jagannath* (1978), p. 311; card `mc-gundicha-cleaning`. If the festival was a year or two later, the chariots went out on 5 June 1513 or 24 June 1514.
+[^43]: CC Madhya 16.84; 1.46 says only "in the first year" (*prathama vatsare*), which can be taken in more than one way; P. Mukherjee, *The Cult of Jagannath* (1978), p. 311; card `mc-gundicha-cleaning`. If the festival was a year or two later, the chariots went out on 5 June 1513 or 24 June 1514.
 [^44]: Our calculation for Puri, in local solar time and the Julian calendar. For the order of the days, CC Madhya 12.204, 12.220, 13.4.
 [^45]: *Amrita-pravaha-bhashya* on CC Madhya 12.136 and 13.193. The direction is from the *Anubhashya* on 12.73, the distance from the map.
 [^46]: *Anubhashya* on CC Madhya 12.73, 12.82, 12.87. A cubit is about 45 cm.
