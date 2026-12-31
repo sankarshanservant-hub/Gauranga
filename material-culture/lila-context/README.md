@@ -66,13 +66,13 @@
 | 5 | Представление у Чандрашекхары — **сделано**, `chandrashekhara-drama` | `ev-chandrashekhara-drama` |
 | 6 | Уход из дома и санньяса в Катве — **сделано**, `sannyasa-katwa` | `ev-sannyasa-katwa` (на странице рассказаны и `ev-leaving-navadvipa`, `ev-students-offend-sannyasa-resolve`, `ev-sannyasa-mantra-dream`, `ev-keshava-bharati-navadvipa`, `ev-sannyasa-decision-devotees-grief`, `ev-lament-after-lord-leaves`, `ev-nityananda-follows-to-katwa`, `ev-gangadhara-becomes-chaitanya-dasa`, `ev-keshava-bharati-dances-katwa`, коротко `ev-lord-consoles-shachi-before-sannyasa`, `ev-vishnupriya-pleads-before-sannyasa`, `ev-last-night-vishnupriya`) |
 | 7 | Встреча с матушкой Шачи в Шантипуре — **сделано**, `shantipura-reunion` | `ev-shantipura-reunion` (на странице рассказаны и `ev-radha-desha-wandering`, `ev-lord-praises-ganga`, `ev-advaita-boat-ganga-vrindavana`, `ev-advaita-feast-shantipura`, `ev-devotees-bind-lord-by-name`, `ev-shachi-breaks-fast-nityananda`, `ev-nityananda-brings-navadvipa-to-shantipura`, `ev-crowds-cross-ganga-phulia`, `ev-achyuta-child-meets-sannyasi-lord`, `ev-farewell-shantipura`, коротко `ev-chandrashekhara-sent-back`, `ev-navadvipa-lament-after-sannyasa`, `ev-shantipura-mahaprakasha`, `ev-gopinatha-acharya-sees-lords-body`) |
-| 8 | Сарвабхаума | `ev-sarvabhauma-meeting`, `ev-sarvabhauma-deliverance` |
+| 8 | Сарвабхаума — **сделано**, `sarvabhauma` | `ev-sarvabhauma-deliverance` (на странице рассказаны и `ev-sarvabhauma-meeting`, `ev-first-darshan-jagannatha`, `ev-gopinatha-sarvabhauma-debate`, коротко `ev-jagannatha-embraces-gaura`, `ev-sarvabhauma-verse-lord-returns`) |
 | 9 | Беседы с Раманандой Раем на Годавари | `ev-ramananda-raya-godavari` |
 | 10 | Уборка Гундичи и Ратха-ятра | `ev-gundicha-marjana`, `ev-ratha-yatra-gundicha`, `ev-prataparudra-mercy` |
 | 11 | Рамакели: Рупа и Санатана ночью у Господа | `ev-ramakeli-rupa-sanatana` |
 | 12 | Уход Харидаса Тхакура | `ev-haridasa-departure` |
 
-Про запас: `ev-panihati-chida-dadhi`, `ev-varanasi-sannyasis`. Дальше — по порядку, с № 8.
+Про запас: `ev-panihati-chida-dadhi`, `ev-varanasi-sannyasis`. Дальше — по порядку, с № 9.
 
 Из опыта № 1: гороскоп в «Амрита-праваха-бхашье» к ЧЧ Ади 13.89 читается как час явления (17:51 местного времени) и
 сходится с расчётом планет; тень коснулась луны только в 20:57. Обе даты и часы брать отсюда, если о них зайдёт речь в
@@ -102,6 +102,13 @@
 «Абхидханы» Харидаса Даса, т. 4 (OCR лежит в `sources/narahari-chakravarti/`). О разлуке — «Трагедия разлуки» Шрилы
 Шридхара Махараджа, scsmath.com/retro/1995/sept/math/volcano.html. В «Чаритамрите» М 3.113 Нитьянанда держит Адвайту, а не
 Господа (Господа — в 3.131).
+
+Из опыта № 8: slug страницы совпадает с портретом `sarvabhauma` (папки разные), в тексте писать «портрет `sarvabhauma`».
+Главное расхождение: у Кришнадаса Кавираджа и Вриндавана Даса Господь сначала в храме, у Мурари, Лочана и Карнапуры сначала
+у Сарвабхаумы. Комментарии ачарьев к главе лежат в `chaitanya-charitamrita/ed/ru/Madhya06-apb.md` и `-anu.md`. О самом
+Сарвабхауме читать статью Динешчандры Бхаттачарьи (Indian Historical Quarterly 16, 1940, с. 58–69; archive.org,
+in.ernet.dli.2015.33107): там рукописи и спор о дате. «Золотой вулкан» Шрилы Шридхара Махараджа по главам —
+scsmathinternational.com; о Сарвабхауме глава «A Mysterious Incarnation».
 
 Из опыта № 10: русские цитаты ЧЧ брать из `chaitanya-charitamrita/ed/vcd-rev/` (в `ed/vcd/` текст до правки, скрипт
 находит и его). Карнапура часто рассказывает о другом годе, чем Кришнадас Кавирадж: смотреть, после какого акта или

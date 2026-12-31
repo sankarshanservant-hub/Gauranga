@@ -180,8 +180,8 @@ from far away. They embraced and began to dance, both in tears. The Lord said[^2
 
 > “Today I have conquered the three worlds without effort. Today I have ascended to Vaikuṇṭha.
 
-The hundred verses had not made Him so happy. Sarvabhauma believed that Jagannatha had really eaten that rice, and he never
-thought of the rules.
+The hundred verses had not made Him so happy. Sarvabhauma believed that Jagannatha had really eaten that rice, and the rules
+did not hold him back.
 
 ## The wall, and one word
 
