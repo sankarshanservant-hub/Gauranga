@@ -1,0 +1,894 @@
+# Мировой календарь 1450–1600: что происходило за пределами Индии при жизни Господа и Его спутников.
+# Только совпадения во времени; причинных связей с лилой не утверждаем. Формат — README.md.
+- id: wv-1453-mehmed-ii-takes-constantinople
+  year: 1453
+  region: ottoman
+  theme: power
+  title:
+    ru: Мехмед II берёт Константинополь
+    en: Mehmed II takes Constantinople
+  text: Османский султан после осады входит в столицу Византии. Греческие книжники уезжают в Италию и везут с собой рукописи.
+  wiki: Fall of Constantinople
+  check: '1453'
+- id: wv-1453-the-hundred-years-war-ends
+  year: 1453
+  region: europe
+  theme: power
+  title:
+    ru: Конец Столетней войны
+    en: The Hundred Years' War ends
+  text: Битва при Кастийоне завершает войну Англии и Франции, длившуюся больше века.
+  wiki: Battle of Castillon
+  check: '1453'
+- id: wv-1455-the-gutenberg-bible
+  year: 1455
+  region: europe
+  theme: book
+  title:
+    ru: Библия Гутенберга
+    en: The Gutenberg Bible
+  text: В Майнце выходит первая большая книга, напечатанная подвижными литерами. Книга перестаёт быть только рукописью.
+  wiki: Gutenberg Bible
+  check: '1455'
+- id: wv-1462-ivan-iii-becomes-grand-prince-of-moscow
+  year: 1462
+  region: russia
+  theme: power
+  title:
+    ru: Иван III — великий князь Московский
+    en: Ivan III becomes Grand Prince of Moscow
+  text: Начинается собирание русских земель вокруг Москвы.
+  wiki: Ivan III of Russia
+  check: '1462'
+- id: wv-1467-the-onin-war-in-japan
+  year: 1467
+  region: east-asia
+  theme: power
+  title:
+    ru: Война годов Онин в Японии
+    en: The Onin War in Japan
+  text: Десятилетняя смута разоряет Киото; начинается век воюющих провинций.
+  wiki: Ōnin War
+  check: '1467'
+- id: wv-1469-lorenzo-de-medici-rules-florence
+  year: 1469
+  region: europe
+  theme: power
+  title:
+    ru: Лоренцо Медичи правит Флоренцией
+    en: Lorenzo de' Medici rules Florence
+  text: При Лоренцо Великолепном Флоренция становится домом художников и философов.
+  wiki: Lorenzo de' Medici
+  check: '1469'
+- id: wv-1469-ferdinand-and-isabella-marry
+  year: 1469
+  region: europe
+  theme: power
+  title:
+    ru: Брак Фердинанда и Изабеллы
+    en: Ferdinand and Isabella marry
+  text: Союз Арагона и Кастилии кладёт начало единой Испании.
+  wiki: Catholic Monarchs of Spain
+  check: '1469'
+- id: wv-1471-afanasy-nikitin-in-india
+  year: 1471
+  to: 1474
+  region: russia
+  theme: sea
+  title:
+    ru: Афанасий Никитин в Индии
+    en: Afanasy Nikitin in India
+  text: 'Тверской купец отплывает из Ормуза в Индию, живёт в Бидаре в султанате Бахмани и описывает увиденное в «Хожении за три моря». Годы пути спорны: прежде считали 1466–1472.'
+  wiki: Afanasy Nikitin
+  check: '1471'
+- id: wv-1478-the-spanish-inquisition-is-established
+  year: 1478
+  region: europe
+  theme: faith
+  title:
+    ru: Учреждена испанская инквизиция
+    en: The Spanish Inquisition is established
+  text: Папа разрешает католическим королям учредить в Кастилии церковный суд по делам веры.
+  wiki: Spanish Inquisition
+  check: '1478'
+- id: wv-1480-the-great-stand-on-the-ugra-river
+  year: 1480
+  region: russia
+  theme: power
+  title:
+    ru: Стояние на Угре
+    en: The Great Stand on the Ugra River
+  text: Войска Ивана III и хана Ахмата расходятся без битвы; зависимость Руси от Орды кончается.
+  wiki: Great Stand on the Ugra River
+  check: '1480'
+- id: wv-1483-martin-luther-is-born
+  year: 1483
+  region: europe
+  theme: faith
+  title:
+    ru: Рождение Мартина Лютера
+    en: Martin Luther is born
+  text: В Айслебене в семье рудокопа рождается Мартин Лютер. Он на три года старше Нимая.
+  wiki: Martin Luther
+  check: '1483'
+- id: wv-1485-the-tudors-take-the-english-throne
+  year: 1485
+  region: europe
+  theme: power
+  title:
+    ru: Тюдоры на английском троне
+    en: The Tudors take the English throne
+  text: Битва при Босворте кончает войну Алой и Белой розы; королём становится Генрих VII.
+  wiki: Battle of Bosworth Field
+  check: '1485'
+- id: wv-1486-pico-della-mirandolas-oration-on-the-dig
+  year: 1486
+  region: europe
+  theme: man
+  title:
+    ru: 'Пико делла Мирандола: «Речь о достоинстве человека»'
+    en: Pico della Mirandola's Oration on the Dignity of Man
+  text: Двадцатитрёхлетний флорентийский философ пишет речь о том, что человек сам избирает своё место в мироздании. Год явления Господа в Навадвипе.
+  wiki: Oration on the Dignity of Man
+  check: '1486'
+- id: wv-1486-the-malleus-maleficarum
+  year: 1486
+  region: europe
+  theme: faith
+  title:
+    ru: «Молот ведьм»
+    en: The Malleus Maleficarum
+  text: В Германии напечатано руководство по розыску и суду над ведьмами.
+  wiki: Malleus Maleficarum
+  check: '1486'
+- id: wv-1487-the-great-temple-of-tenochtitlan-is-rede
+  year: 1487
+  region: americas
+  theme: power
+  title:
+    ru: Освящение Великого храма в Теночтитлане
+    en: The Great Temple of Tenochtitlan is rededicated
+  text: Ацтекский правитель Ауисотль освящает перестроенный главный храм столицы.
+  wiki: Templo Mayor
+  check: '1487'
+- id: wv-1488-dias-rounds-the-cape-of-good-hope
+  year: 1488
+  region: sea
+  theme: sea
+  title:
+    ru: Диаш огибает мыс Доброй Надежды
+    en: Dias rounds the Cape of Good Hope
+  text: Португальский мореход находит морской выход из Атлантики в Индийский океан.
+  wiki: Bartolomeu Dias
+  check: '1488'
+- id: wv-1492-the-fall-of-granada
+  year: 1492
+  region: europe
+  theme: power
+  title:
+    ru: Падение Гранады
+    en: The fall of Granada
+  text: Последний мусульманский эмират Испании сдаётся Фердинанду и Изабелле.
+  wiki: Granada War
+  check: '1492'
+- id: wv-1492-the-expulsion-of-the-jews-from-spain
+  year: 1492
+  region: europe
+  theme: faith
+  title:
+    ru: Изгнание иудеев из Испании
+    en: The expulsion of the Jews from Spain
+  text: Альгамбрский эдикт велит иудеям Кастилии и Арагона креститься или уехать.
+  wiki: Alhambra Decree
+  check: '1492'
+- id: wv-1492-columbus-crosses-the-atlantic
+  year: 1492
+  region: sea
+  theme: sea
+  title:
+    ru: Колумб пересекает Атлантику
+    en: Columbus crosses the Atlantic
+  text: Корабли Колумба, искавшего западный путь в Индию, выходят к островам Карибского моря.
+  wiki: Voyages of Christopher Columbus
+  check: '1492'
+- id: wv-1494-the-treaty-of-tordesillas
+  year: 1494
+  region: sea
+  theme: power
+  title:
+    ru: Тордесильясский договор
+    en: The Treaty of Tordesillas
+  text: Испания и Португалия делят между собой ещё не открытые земли по меридиану в Атлантике.
+  wiki: Treaty of Tordesillas
+  check: '1494'
+- id: wv-1494-the-italian-wars-begin
+  year: 1494
+  region: europe
+  theme: power
+  title:
+    ru: Начало Итальянских войн
+    en: The Italian Wars begin
+  text: Французский король Карл VIII вторгается в Италию; полвека за неё воюют Франция, Испания и империя.
+  wiki: Italian Wars
+  check: '1494'
+- id: wv-1497-savonarolas-bonfire-of-the-vanities
+  year: 1497
+  region: europe
+  theme: faith
+  title:
+    ru: 'Савонарола: «костёр тщеславия»'
+    en: Savonarola's bonfire of the vanities
+  text: Во Флоренции по призыву монаха-проповедника жгут зеркала, наряды, картины и книги. Через год сожгут его самого.
+  wiki: Bonfire of the vanities
+  check: '1497'
+- id: wv-1498-leonardo-completes-the-last-supper
+  year: 1498
+  region: europe
+  theme: art
+  title:
+    ru: Леонардо завершает «Тайную вечерю»
+    en: Leonardo completes the Last Supper
+  text: Роспись трапезной миланского монастыря Санта-Мария-делле-Грацие.
+  wiki: The Last Supper (Leonardo)
+  check: '1498'
+- id: wv-1499-michelangelos-pietà
+  year: 1499
+  region: europe
+  theme: art
+  title:
+    ru: «Пьета» Микеланджело
+    en: Michelangelo's Pietà
+  text: Двадцатичетырёхлетний скульптор заканчивает в Риме мраморное оплакивание Христа.
+  wiki: Pietà (Michelangelo)
+  check: '1499'
+- id: wv-1500-cabral-reaches-brazil
+  year: 1500
+  region: sea
+  theme: sea
+  title:
+    ru: Кабрал у берегов Бразилии
+    en: Cabral reaches Brazil
+  text: Португальский флот по пути в Индию выходит к берегу Южной Америки.
+  wiki: Pedro Álvares Cabral
+  check: '1500'
+- id: wv-1500-shaybani-khan-takes-samarkand
+  year: 1500
+  region: persia-central-asia
+  theme: power
+  title:
+    ru: Шейбани-хан берёт Самарканд
+    en: Shaybani Khan takes Samarkand
+  text: Узбеки вытесняют Тимуридов из Мавераннахра; юный Бабур теряет родовой удел и уходит на юг.
+  wiki: Muhammad Shaybani
+  check: '1500'
+- id: wv-1501-ismail-i-becomes-shah-of-iran
+  year: 1501
+  region: persia-central-asia
+  theme: power
+  title:
+    ru: Исмаил I — шах Ирана
+    en: Ismail I becomes shah of Iran
+  text: Четырнадцатилетний глава суфийского ордена сефевидов занимает Тебриз и объявляет шиизм верой державы.
+  wiki: Ismail I
+  check: '1501'
+- id: wv-1502-moctezuma-ii-rules-the-aztecs
+  year: 1502
+  region: americas
+  theme: power
+  title:
+    ru: Монтесума II — правитель ацтеков
+    en: Moctezuma II rules the Aztecs
+  text: На трон Теночтитлана восходит правитель, при котором придут испанцы.
+  wiki: Moctezuma II
+  check: '1502'
+- id: wv-1503-leonardo-begins-the-mona-lisa
+  year: 1503
+  region: europe
+  theme: art
+  title:
+    ru: Леонардо начинает «Мону Лизу»
+    en: Leonardo begins the Mona Lisa
+  text: Портрет флорентийки, над которым художник работает много лет.
+  wiki: Mona Lisa
+  check: '1503'
+- id: wv-1504-michelangelos-david
+  year: 1504
+  region: europe
+  theme: art
+  title:
+    ru: «Давид» Микеланджело
+    en: Michelangelo's David
+  text: Во Флоренции на площади ставят мраморного Давида высотой больше пяти метров.
+  wiki: David (Michelangelo)
+  check: '1504'
+- id: wv-1505-the-zhengde-emperor-in-china
+  year: 1505
+  region: east-asia
+  theme: power
+  title:
+    ru: Император Чжэндэ в Китае
+    en: The Zhengde Emperor in China
+  text: На трон империи Мин восходит четырнадцатилетний император.
+  wiki: Zhengde Emperor
+  check: '1505'
+- id: wv-1506-the-new-st-peters-basilica-is-begun
+  year: 1506
+  region: europe
+  theme: faith
+  title:
+    ru: Заложен новый собор Святого Петра
+    en: The new St Peter's Basilica is begun
+  text: Папа Юлий II кладёт первый камень. Деньги на стройку будут собирать продажей индульгенций.
+  wiki: St. Peter's Basilica
+  check: '1506'
+- id: wv-1506-wang-yangming-exiled
+  year: 1506
+  region: east-asia
+  theme: man
+  title:
+    ru: Ссылка Ван Янмина
+    en: Wang Yangming is banished
+  text: Китайский чиновник и мыслитель наказан и сослан на окраину империи. В ссылке складывается его учение о врождённом знании блага в сердце человека.
+  wiki: Wang Yangming
+  check: '1506'
+- id: wv-1507-the-name-america-appears-on-a-map
+  year: 1507
+  region: sea
+  theme: sea
+  title:
+    ru: На карте появляется имя «Америка»
+    en: The name America appears on a map
+  text: Картограф Вальдземюллер называет новые земли по имени Америго Веспуччи.
+  wiki: Waldseemüller map
+  check: '1507'
+- id: wv-1508-michelangelo-paints-the-sistine-chapel-c
+  year: 1508
+  to: 1512
+  region: europe
+  theme: art
+  title:
+    ru: Микеланджело расписывает Сикстинскую капеллу
+    en: Michelangelo paints the Sistine Chapel ceiling
+  text: 'Четыре года работы над сводом папской капеллы: сотворение мира и человека.'
+  wiki: Sistine Chapel ceiling
+  check: '1508'
+- id: wv-1509-erasmus-writes-in-praise-of-folly
+  year: 1509
+  region: europe
+  theme: man
+  title:
+    ru: Эразм пишет «Похвалу глупости»
+    en: Erasmus writes In Praise of Folly
+  text: Гуманист из Роттердама высмеивает учёных, монахов и богословов; книга выйдет в 1511 году.
+  wiki: In Praise of Folly
+  check: '1509'
+- id: wv-1509-henry-viii-becomes-king-of-england
+  year: 1509
+  region: europe
+  theme: power
+  title:
+    ru: Генрих VIII — король Англии
+    en: Henry VIII becomes king of England
+  text: На английский трон восходит семнадцатилетний Генрих VIII.
+  wiki: Henry VIII
+  check: '1509'
+- id: wv-1509-the-battle-of-diu
+  year: 1509
+  region: sea
+  theme: sea
+  title:
+    ru: Морская битва при Диу
+    en: The Battle of Diu
+  text: Португальцы разбивают флот Гуджарата, мамлюков и Каликута; море у берегов Индии переходит к ним.
+  wiki: Battle of Diu
+  check: '1509'
+- id: wv-1510-the-battle-of-merv
+  year: 1510
+  region: persia-central-asia
+  theme: power
+  title:
+    ru: Битва под Мервом
+    en: The Battle of Merv
+  text: Шах Исмаил разбивает узбеков; Шейбани-хан гибнет.
+  wiki: Battle of Merv
+  check: '1510'
+- id: wv-1511-raphaels-school-of-athens
+  year: 1511
+  region: europe
+  theme: art
+  title:
+    ru: «Афинская школа» Рафаэля
+    en: Raphael's School of Athens
+  text: 'Фреска в папских покоях: философы древности под одним сводом.'
+  wiki: The School of Athens
+  check: '1511'
+- id: wv-1512-luther-doctor-of-theology
+  year: 1512
+  region: europe
+  theme: faith
+  title:
+    ru: Лютер — доктор богословия
+    en: Luther becomes a doctor of theology
+  text: Монах-августинец получает в Виттенберге докторскую степень и кафедру толкования Писания. Он на три года старше Господа, который в это время возвращается с юга в Пури.
+  wiki: Martin Luther
+  check: '1512'
+- id: wv-1513-machiavelli-writes-the-prince
+  year: 1513
+  region: europe
+  theme: power
+  title:
+    ru: Макиавелли пишет «Государя»
+    en: Machiavelli writes The Prince
+  text: Отставной флорентийский секретарь пишет книгу о том, как берут и удерживают власть.
+  wiki: The Prince
+  check: '1513'
+- id: wv-1513-balboa-sights-the-pacific
+  year: 1513
+  region: sea
+  theme: sea
+  title:
+    ru: Бальбоа видит Тихий океан
+    en: Balboa sights the Pacific
+  text: Испанский отряд пересекает Панамский перешеек.
+  wiki: Vasco Núñez de Balboa
+  check: '1513'
+- id: wv-1513-the-portuguese-reach-china
+  year: 1513
+  region: east-asia
+  theme: sea
+  title:
+    ru: Португальцы у берегов Китая
+    en: The Portuguese reach China
+  text: Жоржи Алвариш высаживается на острове в устье Жемчужной реки.
+  wiki: Jorge Álvares
+  check: '1513'
+- id: wv-1514-the-battle-of-chaldiran
+  year: 1514
+  region: ottoman
+  theme: power
+  title:
+    ru: Чалдыранская битва
+    en: The Battle of Chaldiran
+  text: Османский султан Селим I разбивает шаха Исмаила; граница суннитской и шиитской держав ложится надолго.
+  wiki: Battle of Chaldiran
+  check: '1514'
+- id: wv-1516-thomas-mores-utopia
+  year: 1516
+  region: europe
+  theme: man
+  title:
+    ru: «Утопия» Томаса Мора
+    en: Thomas More's Utopia
+  text: Английский гуманист описывает остров, где нет частной собственности.
+  wiki: Utopia (book)
+  check: '1516'
+- id: wv-1516-erasmus-publishes-the-greek-new-testamen
+  year: 1516
+  region: europe
+  theme: book
+  title:
+    ru: Эразм издаёт Новый Завет по-гречески
+    en: Erasmus publishes the Greek New Testament
+  text: Первое печатное издание греческого текста с новым латинским переводом. Писание начинают читать в подлиннике.
+  wiki: Novum Instrumentum omne
+  check: '1516'
+- id: wv-1517-luthers-ninety-five-theses
+  year: 1517
+  region: europe
+  theme: faith
+  title:
+    ru: 95 тезисов Лютера
+    en: Luther's Ninety-five Theses
+  text: Виттенбергский профессор оспаривает продажу индульгенций. Господь в это время живёт в Пури.
+  wiki: Ninety-five Theses
+  check: '1517'
+- id: wv-1517-the-ottomans-take-cairo
+  year: 1517
+  region: ottoman
+  theme: power
+  title:
+    ru: Османы берут Каир
+    en: The Ottomans take Cairo
+  text: Селим I покоряет державу мамлюков; Мекка и Медина переходят под руку османов.
+  wiki: Ottoman–Mamluk War (1516–1517)
+  check: '1517'
+- id: wv-1519-charles-v-is-elected-emperor
+  year: 1519
+  region: europe
+  theme: power
+  title:
+    ru: Карл V — император
+    en: Charles V is elected emperor
+  text: Король Испании избран императором Священной Римской империи; под его рукой пол-Европы и заморские земли.
+  wiki: Charles V, Holy Roman Emperor
+  check: '1519'
+- id: wv-1519-leonardo-da-vinci-dies
+  year: 1519
+  region: europe
+  theme: art
+  title:
+    ru: Смерть Леонардо да Винчи
+    en: Leonardo da Vinci dies
+  text: Художник и исследователь умирает во Франции, в Амбуазе.
+  wiki: Leonardo da Vinci
+  check: '1519'
+- id: wv-1519-cortés-lands-in-mexico
+  year: 1519
+  region: americas
+  theme: power
+  title:
+    ru: Кортес в Мексике
+    en: Cortés lands in Mexico
+  text: Испанский отряд высаживается на берегу и идёт к Теночтитлану.
+  wiki: Spanish conquest of the Aztec Empire
+  check: '1519'
+- id: wv-1519-magellan-sets-sail
+  year: 1519
+  region: sea
+  theme: sea
+  title:
+    ru: Магеллан выходит в плавание
+    en: Magellan sets sail
+  text: Пять кораблей ищут западный путь к островам пряностей.
+  wiki: Magellan expedition
+  check: '1519'
+- id: wv-1520-suleiman-the-magnificent-becomes-sultan
+  year: 1520
+  region: ottoman
+  theme: power
+  title:
+    ru: Сулейман Великолепный — султан
+    en: Suleiman the Magnificent becomes sultan
+  text: Начинается сорокашестилетнее правление, вершина Османской державы.
+  wiki: Suleiman the Magnificent
+  check: '1520'
+- id: wv-1521-luther-at-the-diet-of-worms
+  year: 1521
+  region: europe
+  theme: faith
+  title:
+    ru: Лютер на Вормсском сейме
+    en: Luther at the Diet of Worms
+  text: Перед императором Лютер отказывается отречься от написанного и объявлен вне закона.
+  wiki: Diet of Worms
+  check: '1521'
+- id: wv-1521-the-fall-of-tenochtitlan
+  year: 1521
+  region: americas
+  theme: power
+  title:
+    ru: Падение Теночтитлана
+    en: The fall of Tenochtitlan
+  text: После осады столица ацтеков взята испанцами и их союзниками.
+  wiki: Fall of Tenochtitlan
+  check: '1521'
+- id: wv-1522-the-first-circumnavigation
+  year: 1522
+  region: sea
+  theme: sea
+  title:
+    ru: Первое плавание вокруг света
+    en: The first circumnavigation
+  text: Один корабль Магеллана под началом Элькано возвращается в Испанию.
+  wiki: Magellan expedition
+  check: '1522'
+- id: wv-1522-luthers-german-new-testament
+  year: 1522
+  region: europe
+  theme: book
+  title:
+    ru: Новый Завет Лютера по-немецки
+    en: Luther's German New Testament
+  text: Перевод, сделанный в Вартбурге, выходит в сентябре. Писание звучит на народном языке.
+  wiki: Luther Bible
+  check: '1522'
+- id: wv-1525-the-german-peasants-war
+  year: 1525
+  region: europe
+  theme: power
+  title:
+    ru: Крестьянская война в Германии
+    en: The German Peasants' War
+  text: Восстания крестьян от Швабии до Тюрингии подавлены князьями.
+  wiki: German Peasants' War
+  check: '1525'
+- id: wv-1526-tyndales-english-new-testament
+  year: 1526
+  region: europe
+  theme: book
+  title:
+    ru: Новый Завет Тиндейла по-английски
+    en: Tyndale's English New Testament
+  text: Первый печатный английский Новый Завет тайно ввозят в Англию.
+  wiki: Tyndale Bible
+  check: '1526'
+- id: wv-1526-the-battle-of-mohács
+  year: 1526
+  region: ottoman
+  theme: power
+  title:
+    ru: Битва при Мохаче
+    en: The Battle of Mohács
+  text: Сулейман разбивает венгерское войско; король Лайош II гибнет. Тем же годом Бабур побеждает при Панипате.
+  wiki: Battle of Mohács
+  check: '1526'
+- id: wv-1527-the-sack-of-rome
+  year: 1527
+  region: europe
+  theme: power
+  title:
+    ru: Разграбление Рима
+    en: The Sack of Rome
+  text: Взбунтовавшиеся войска императора Карла V берут и грабят Рим.
+  wiki: Sack of Rome (1527)
+  check: '1527'
+- id: wv-1529-the-ottomans-besiege-vienna
+  year: 1529
+  region: ottoman
+  theme: power
+  title:
+    ru: Османы под Веной
+    en: The Ottomans besiege Vienna
+  text: Сулейман осаждает Вену и отступает перед зимой.
+  wiki: Siege of Vienna (1529)
+  check: '1529'
+- id: wv-1530-the-augsburg-confession
+  year: 1530
+  region: europe
+  theme: faith
+  title:
+    ru: Аугсбургское исповедание
+    en: The Augsburg Confession
+  text: Лютеране излагают императору свою веру в двадцати восьми статьях.
+  wiki: Augsburg Confession
+  check: '1530'
+- id: wv-1532-pizarro-captures-atahualpa
+  year: 1532
+  region: americas
+  theme: power
+  title:
+    ru: Писарро берёт в плен Атауальпу
+    en: Pizarro captures Atahualpa
+  text: В Кахамарке испанцы захватывают правителя инков.
+  wiki: Battle of Cajamarca
+  check: '1532'
+- id: wv-1533-ivan-iv-becomes-grand-prince
+  year: 1533
+  region: russia
+  theme: power
+  title:
+    ru: Иван IV — великий князь
+    en: Ivan IV becomes Grand Prince
+  text: Трёхлетний сын Василия III наследует московский престол.
+  wiki: Ivan the Terrible
+  check: '1533'
+- id: wv-1534-england-breaks-with-rome
+  year: 1534
+  region: europe
+  theme: faith
+  title:
+    ru: Англия выходит из-под власти папы
+    en: England breaks with Rome
+  text: Акт о супрематии объявляет короля главой английской церкви.
+  wiki: Acts of Supremacy
+  check: '1534'
+- id: wv-1534-the-vow-at-montmartre
+  year: 1534
+  region: europe
+  theme: faith
+  title:
+    ru: Обет на Монмартре
+    en: The vow at Montmartre
+  text: Игнатий Лойола и шестеро товарищей дают в Париже обет бедности и служения. Из этого кружка вырастут иезуиты.
+  wiki: Jesuits
+  check: '1534'
+- id: wv-1534-luthers-complete-bible
+  year: 1534
+  region: europe
+  theme: book
+  title:
+    ru: Полная Библия Лютера
+    en: Luther's complete Bible
+  text: Выходит весь немецкий перевод Писания.
+  wiki: Luther Bible
+  check: '1534'
+- id: wv-1536-calvins-institutes
+  year: 1536
+  region: europe
+  theme: faith
+  title:
+    ru: «Наставление в христианской вере» Кальвина
+    en: Calvin's Institutes
+  text: В Базеле выходит первое издание главной книги Жана Кальвина.
+  wiki: Institutes of the Christian Religion
+  check: '1536'
+- id: wv-1540-the-jesuit-order-is-approved
+  year: 1540
+  region: europe
+  theme: faith
+  title:
+    ru: Утверждён орден иезуитов
+    en: The Jesuit order is approved
+  text: Папа Павел III утверждает Общество Иисуса.
+  wiki: Jesuits
+  check: '1540'
+- id: wv-1542-the-roman-inquisition
+  year: 1542
+  region: europe
+  theme: faith
+  title:
+    ru: Римская инквизиция
+    en: The Roman Inquisition
+  text: Папа учреждает в Риме конгрегацию по делам веры.
+  wiki: Roman Inquisition
+  check: '1542'
+- id: wv-1542-francis-xavier-arrives-in-goa
+  year: 1542
+  region: sea
+  theme: faith
+  title:
+    ru: Франциск Ксаверий в Гоа
+    en: Francis Xavier arrives in Goa
+  text: Первый иезуит-миссионер высаживается в Индии.
+  wiki: Francis Xavier
+  check: '1542'
+- id: wv-1543-copernicuss-on-the-revolutions
+  year: 1543
+  region: europe
+  theme: science
+  title:
+    ru: 'Коперник: «О вращении небесных сфер»'
+    en: Copernicus's On the Revolutions
+  text: В год смерти автора напечатана книга о том, что Земля обращается вокруг Солнца.
+  wiki: De revolutionibus orbium coelestium
+  check: '1543'
+- id: wv-1543-vesaliuss-anatomy
+  year: 1543
+  region: europe
+  theme: science
+  title:
+    ru: Анатомия Везалия
+    en: Vesalius's anatomy
+  text: Выходит «О строении человеческого тела» с гравюрами по вскрытиям.
+  wiki: De Humani Corporis Fabrica Libri Septem
+  check: '1543'
+- id: wv-1543-the-portuguese-reach-japan
+  year: 1543
+  region: east-asia
+  theme: sea
+  title:
+    ru: Португальцы в Японии
+    en: The Portuguese reach Japan
+  text: Купцы высаживаются на острове Танэгасима и привозят огнестрельное оружие.
+  wiki: Tanegashima
+  check: '1543'
+- id: wv-1545-the-council-of-trent-opens
+  year: 1545
+  region: europe
+  theme: faith
+  title:
+    ru: Открыт Тридентский собор
+    en: The Council of Trent opens
+  text: Католическая церковь собирается, чтобы ответить на Реформацию; собор продлится до 1563 года.
+  wiki: Council of Trent
+  check: '1545'
+- id: wv-1547-ivan-iv-is-crowned-tsar
+  year: 1547
+  region: russia
+  theme: power
+  title:
+    ru: Иван IV венчан на царство
+    en: Ivan IV is crowned tsar
+  text: Московский государь впервые принимает царский титул.
+  wiki: Ivan the Terrible
+  check: '1547'
+- id: wv-1555-the-peace-of-augsburg
+  year: 1555
+  region: europe
+  theme: faith
+  title:
+    ru: Аугсбургский религиозный мир
+    en: The Peace of Augsburg
+  text: 'В империи каждый князь выбирает веру своей земли: католическую или лютеранскую.'
+  wiki: Peace of Augsburg
+  check: '1555'
+- id: wv-1558-elizabeth-i-becomes-queen-of-england
+  year: 1558
+  region: europe
+  theme: power
+  title:
+    ru: Елизавета I — королева Англии
+    en: Elizabeth I becomes queen of England
+  text: Начало сорокачетырёхлетнего правления.
+  wiki: Elizabeth I
+  check: '1558'
+- id: wv-1560-the-goa-inquisition
+  year: 1560
+  region: sea
+  theme: faith
+  title:
+    ru: Инквизиция в Гоа
+    en: The Goa Inquisition
+  text: В португальской Индии учреждён церковный суд по делам веры.
+  wiki: Inquisition of Goa
+  check: '1560'
+- id: wv-1564-michelangelo-dies;-shakespeare-and-galil
+  year: 1564
+  region: europe
+  theme: art
+  title:
+    ru: Умер Микеланджело; родились Шекспир и Галилей
+    en: Michelangelo dies; Shakespeare and Galileo are born
+  text: В один год уходит мастер Возрождения и рождаются поэт и естествоиспытатель нового века.
+  wiki: Galileo Galilei
+  check: '1564'
+- id: wv-1571-the-battle-of-lepanto
+  year: 1571
+  region: ottoman
+  theme: power
+  title:
+    ru: Битва при Лепанто
+    en: The Battle of Lepanto
+  text: Флот Священной лиги разбивает османский флот у берегов Греции.
+  wiki: Battle of Lepanto
+  check: '1571'
+- id: wv-1572-the-st-bartholomews-day-massacre
+  year: 1572
+  region: europe
+  theme: faith
+  title:
+    ru: Варфоломеевская ночь
+    en: The St Bartholomew's Day massacre
+  text: В Париже и по Франции католики убивают тысячи гугенотов.
+  wiki: St. Bartholomew's Day massacre
+  check: '1572'
+- id: wv-1582-the-gregorian-calendar
+  year: 1582
+  region: europe
+  theme: science
+  title:
+    ru: Григорианский календарь
+    en: The Gregorian calendar
+  text: 'Папа Григорий XIII исправляет счёт дней: после 4 октября наступает 15-е. Все даты жизни Господа считаются по старому, юлианскому счёту.'
+  wiki: Gregorian calendar
+  check: '1582'
+- id: wv-1588-the-defeat-of-the-spanish-armada
+  year: 1588
+  region: europe
+  theme: power
+  title:
+    ru: Гибель Непобедимой армады
+    en: The defeat of the Spanish Armada
+  text: Испанский флот, посланный против Англии, разбит и рассеян бурями.
+  wiki: Spanish Armada
+  check: '1588'
+- id: wv-1598-the-edict-of-nantes
+  year: 1598
+  region: europe
+  theme: faith
+  title:
+    ru: Нантский эдикт
+    en: The Edict of Nantes
+  text: Генрих IV даёт французским гугенотам право на свою веру.
+  wiki: Edict of Nantes
+  check: '1598'
+- id: wv-1600-giordano-bruno-is-burned
+  year: 1600
+  region: europe
+  theme: faith
+  title:
+    ru: Казнь Джордано Бруно
+    en: Giordano Bruno is burned
+  text: В Риме на площади Цветов сожжён философ, учивший о бесконечности миров.
+  wiki: Giordano Bruno
+  check: '1600'
+- id: wv-1600-the-english-east-india-company-is-founde
+  year: 1600
+  region: sea
+  theme: sea
+  title:
+    ru: Основана английская Ост-Индская компания
+    en: The English East India Company is founded
+  text: Королева Елизавета даёт лондонским купцам грамоту на торговлю с Востоком.
+  wiki: East India Company
+  check: '1600'
