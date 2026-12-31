@@ -62,7 +62,7 @@
 | 1 | Явление в ночь затмения | `ev-gaura-appearance` |
 | 2 | Гая: встреча с Ишварой Пури и посвящение | `ev-gaya-ishvara-puri-initiation` |
 | 3 | Махапракаша в доме Шривасы | `ev-mahaprakasha-abhisheka` |
-| 4 | Освобождение Джагая и Мадхая | `ev-jagai-madhai-deliverance` |
+| 4 | Освобождение Джагая и Мадхая — **сделано**, `jagai-madhai-deliverance` | `ev-jagai-madhai-deliverance` |
 | 5 | Представление у Чандрашекхары | `ev-chandrashekhara-drama` |
 | 6 | Уход из дома и санньяса в Катве | `ev-leaving-navadvipa`, `ev-sannyasa-katwa` |
 | 7 | Встреча с матушкой Шачи в Шантипуре | `ev-shantipura-reunion` |
@@ -72,5 +72,5 @@
 | 11 | Рамакели: Рупа и Санатана ночью у Господа | `ev-ramakeli-rupa-sanatana` |
 | 12 | Уход Харидаса Тхакура | `ev-haridasa-departure` |
 
-Про запас: `ev-panihati-chida-dadhi`, `ev-varanasi-sannyasis`. Начать удобнее с № 4 или № 10: много подробностей, а места и
-вещи уже описаны в статьях.
+Про запас: `ev-panihati-chida-dadhi`, `ev-varanasi-sannyasis`. Дальше удобнее взять № 10: много подробностей, а места и вещи
+уже описаны в статьях.
