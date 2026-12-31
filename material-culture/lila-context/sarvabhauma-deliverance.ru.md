@@ -1,4 +1,4 @@
-<!-- GauraLila · разбор лилы · id: lc-sarvabhauma · лила: ev-sarvabhauma-deliverance · язык: ru · пара: sarvabhauma.en.md -->
+<!-- GauraLila · разбор лилы · id: lc-sarvabhauma-deliverance · лила: ev-sarvabhauma-deliverance · язык: ru · пара: sarvabhauma-deliverance.en.md -->
 
 # Клочок ваты
 

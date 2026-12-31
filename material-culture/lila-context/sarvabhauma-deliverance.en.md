@@ -1,4 +1,4 @@
-<!-- GauraLila · lila breakdown · id: lc-sarvabhauma · lila: ev-sarvabhauma-deliverance · language: en · pair: sarvabhauma.ru.md -->
+<!-- GauraLila · lila breakdown · id: lc-sarvabhauma-deliverance · lila: ev-sarvabhauma-deliverance · language: en · pair: sarvabhauma-deliverance.ru.md -->
 
 # A wisp of cotton
 

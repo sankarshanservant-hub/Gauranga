@@ -66,7 +66,7 @@
 | 5 | Представление у Чандрашекхары — **сделано**, `chandrashekhara-drama` | `ev-chandrashekhara-drama` |
 | 6 | Уход из дома и санньяса в Катве — **сделано**, `sannyasa-katwa` | `ev-sannyasa-katwa` (на странице рассказаны и `ev-leaving-navadvipa`, `ev-students-offend-sannyasa-resolve`, `ev-sannyasa-mantra-dream`, `ev-keshava-bharati-navadvipa`, `ev-sannyasa-decision-devotees-grief`, `ev-lament-after-lord-leaves`, `ev-nityananda-follows-to-katwa`, `ev-gangadhara-becomes-chaitanya-dasa`, `ev-keshava-bharati-dances-katwa`, коротко `ev-lord-consoles-shachi-before-sannyasa`, `ev-vishnupriya-pleads-before-sannyasa`, `ev-last-night-vishnupriya`) |
 | 7 | Встреча с матушкой Шачи в Шантипуре — **сделано**, `shantipura-reunion` | `ev-shantipura-reunion` (на странице рассказаны и `ev-radha-desha-wandering`, `ev-lord-praises-ganga`, `ev-advaita-boat-ganga-vrindavana`, `ev-advaita-feast-shantipura`, `ev-devotees-bind-lord-by-name`, `ev-shachi-breaks-fast-nityananda`, `ev-nityananda-brings-navadvipa-to-shantipura`, `ev-crowds-cross-ganga-phulia`, `ev-achyuta-child-meets-sannyasi-lord`, `ev-farewell-shantipura`, коротко `ev-chandrashekhara-sent-back`, `ev-navadvipa-lament-after-sannyasa`, `ev-shantipura-mahaprakasha`, `ev-gopinatha-acharya-sees-lords-body`) |
-| 8 | Сарвабхаума — **сделано**, `sarvabhauma` | `ev-sarvabhauma-deliverance` (на странице рассказаны и `ev-sarvabhauma-meeting`, `ev-first-darshan-jagannatha`, `ev-gopinatha-sarvabhauma-debate`, коротко `ev-jagannatha-embraces-gaura`, `ev-sarvabhauma-verse-lord-returns`) |
+| 8 | Сарвабхаума — **сделано**, `sarvabhauma-deliverance` | `ev-sarvabhauma-deliverance` (на странице рассказаны и `ev-sarvabhauma-meeting`, `ev-first-darshan-jagannatha`, `ev-gopinatha-sarvabhauma-debate`, коротко `ev-jagannatha-embraces-gaura`, `ev-sarvabhauma-verse-lord-returns`) |
 | 9 | Беседы с Раманандой Раем на Годавари | `ev-ramananda-raya-godavari` |
 | 10 | Уборка Гундичи и Ратха-ятра | `ev-gundicha-marjana`, `ev-ratha-yatra-gundicha`, `ev-prataparudra-mercy` |
 | 11 | Рамакели: Рупа и Санатана ночью у Господа | `ev-ramakeli-rupa-sanatana` |
@@ -103,7 +103,7 @@
 Шридхара Махараджа, scsmath.com/retro/1995/sept/math/volcano.html. В «Чаритамрите» М 3.113 Нитьянанда держит Адвайту, а не
 Господа (Господа — в 3.131).
 
-Из опыта № 8: slug страницы совпадает с портретом `sarvabhauma` (папки разные), в тексте писать «портрет `sarvabhauma`».
+Из опыта № 8: имя файла разбора не должно совпадать с именем портрета; поэтому разбор назван `sarvabhauma-deliverance`, портрет — `sarvabhauma`.
 Главное расхождение: у Кришнадаса Кавираджа и Вриндавана Даса Господь сначала в храме, у Мурари, Лочана и Карнапуры сначала
 у Сарвабхаумы. Комментарии ачарьев к главе лежат в `chaitanya-charitamrita/ed/ru/Madhya06-apb.md` и `-anu.md`. О самом
 Сарвабхауме читать статью Динешчандры Бхаттачарьи (Indian Historical Quarterly 16, 1940, с. 58–69; archive.org,

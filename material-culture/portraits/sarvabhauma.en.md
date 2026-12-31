@@ -20,7 +20,7 @@ was a family matter.
 
 ## Visharada's son
 
-His father, Maheshvara Visharada, lived near Navadvipa. The son was named Vasudeva; "Sarvabhauma" is a scholar's
+His father, Maheshvara Visharada, lived near Navadvipa. In his own book Sarvabhauma calls him Narahari. The son was named Vasudeva; "Sarvabhauma" is a scholar's
 title, "lord of the whole earth". How he learned the logic books of Mithila by heart and opened a school of his own at
 home is told in the article `tols-navadvipa`. It is a tradition, and the lives of Mahaprabhu don't have it.
 
@@ -58,7 +58,7 @@ question of His own. Sarvabhauma was ashamed[^7].
 ## Rice before sunrise
 
 Then came the *atmarama* verse. Sarvabhauma gave nine explanations of it, or thirteen in Vrindavana Dasa. The Lord
-touched none of them and gave His own. Then the scholar understood Who was in front of him and began to reproach
+gave His own and repeated none of these. Then the scholar understood Who was in front of him and began to reproach
 himself: I was proud and didn't know Him. Of himself he said[^8]:
 
 > Logic had made me as hard and dull as a lump of iron, yet You have melted me
@@ -166,4 +166,4 @@ mc-palm-leaf-notes, mc-sannyasi-etiquette
 [^15]: CC Madhya 1.141; Kavi Karnapura, *Chaitanya-charita-mahakavya* 14.42–56, and *Chaitanya-chandrodaya*, act 10 (our translations).
 [^16]: CC Antya 1.105–117; Narahari Chakravarti, *Bhakti-ratnakara* 3.155–215.
 [^17]: CC Antya 7.21–22; on Gopinatha, Madhya 6.245–246.
-[^18]: We give Dineshchandra Bhattacharya's opinion at second hand; we have not read his books ourselves.
+[^18]: On Mithila we give Dineshchandra Bhattacharya's opinion at second hand. His article on Sarvabhauma (Indian Historical Quarterly 16, 1940) is discussed in `sarvabhauma-deliverance`.
