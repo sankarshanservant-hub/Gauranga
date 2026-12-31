@@ -2,8 +2,8 @@
 
 # The Garland from His Neck
 
-*How the Lord and Nityananda Prabhu delivered Jagai and Madhai, in order, from the errand they were sent on to the late
-bathe in the Ganga. What each biography tells, where it happened, who was standing by, and what we do not know.*
+*How the Lord and Nityananda Prabhu delivered Jagai and Madhai, in order, from the errand they were sent on to the
+late bathe in the Ganga. What each biography tells, where it happened, who was standing by, and what we do not know.*
 
 The woman of the house brings out rice, and the two men at the door thank her and will not take it. They are dressed
 as sannyasis, and sannyasis come for food. We have come for something else, they say. These are the alms we want: sing
@@ -12,10 +12,9 @@ Prabhu and Haridasa Thakura.
 
 ## The errand
 
-The Lord had thought of it all of a sudden. He called the two of them and told them to go round the whole of Nadia,
-every house. They were to speak of nothing else and ask for nothing else, and come back at the end of the day to tell
-Him about it. And if anyone won't sing, He added, I shall take My chakra and cut off his head. The Vaishnavas
-smiled[^2].
+It came all of a sudden. The Lord called the two of them and told them to go round the whole of Nadia, every house.
+They were to speak of nothing else and ask for nothing else, and come back at the end of the day to tell Him about it.
+And if anyone won't sing, He added, I shall take My chakra and cut off his head. The Vaishnavas smiled[^2].
 
 Some householders promised: "Yes, yes, we'll do it." Others said the pair had gone mad and were driving other people
 mad too. The worst welcome came from those who had been refused entry to the night kirtan. They shouted, "Beat them!
@@ -28,33 +27,33 @@ Let them come once more, people said in such houses, and we'll take them to cour
 ## In the road, by day
 
 One day they came upon two drunkards. The men fell down, got up, went for passers-by with their fists, hugged each
-other and at once had each other by the hair. Vrindavana Dasa does not write out the words they were shouting; he gives
-only the first letters. People stood at a distance and watched[^4].
+other and at once had each other by the hair. Vrindavana Dasa does not write out the words they were shouting; he
+gives only the first letters. People stood at a distance and watched[^4].
 
-Nityananda asked them who these two were. He was told about the good family, the wine and the robbery. He took Haridasa
-aside. When the yavanas were beating you to death, He said, you wished them well. Wish these two well, and the Lord will
-not let your word fail. Haridasa knew Him, and answered that whatever He wanted the Lord wanted too. They embraced and
-went straight up to the brothers, though people tried to hold them back: those two have no respect for sannyasis, they
-may kill you[^5].
+Nityananda asked them who these two were. He was told about the good family, the wine and the robbery. He took
+Haridasa aside. When the yavanas were beating you to death, He said, you wished them well. Wish these two well, and
+the Lord will not let your word fail. Haridasa knew Him, and answered that whatever He wanted the Lord wanted too.
+They embraced and went straight up to the brothers, though people tried to hold them back: those two have no respect
+for sannyasis, they may kill you[^5].
 
 > Call on Krishna, worship Krishna and sing the names of Krishna. Krishna is mother and father. He is the wealth of life
 > itself.
 
-The brothers raised their heads. Their eyes were red. "Get them! Get them!" And both came after the sannyasis. Didn't we
-warn them, some people sighed. Others were pleased that Narayana was punishing the frauds at last[^6].
+The brothers raised their heads. Their eyes went red. "Get them! Get them!" And both came after the sannyasis. Didn't
+we warn them, some people sighed. Others were pleased that Narayana was punishing the frauds at last[^6].
 
 Nityananda and Haridasa bickered as they ran. Nityananda said they would be lucky today just to stay alive. Haridasa
 blamed Him: I shall die before my time because of You and Your restlessness, a fine pair You found to teach about
 Krishna. I'm not the restless one, Nityananda replied, your Lord is. He is a brahmana and gives orders like a king.
-Disobey and you perish, obey and you perish too[^7]. The brothers were fat. They fell behind, lost sight of the two and
-got into a fight with each other. The runaways looked round, saw an empty road, embraced, and went off laughing to the
-Lord.
+Disobey and you perish, obey and you perish too[^7]. The brothers were fat. They fell behind, lost sight of the two
+and got into a fight with each other. The runaways looked round, saw an empty road, embraced, and went off laughing to
+the Lord.
 
 ## Evening with the Lord
 
-He was sitting among the Vaishnavas, and they were talking of Krishna. The two came in and told Him about their day. Who
-are these men, the Lord asked. Gangadasa and Shrivasa were sitting right in front of Him, and they gave the names. There
-isn't a house in Nadia, they said, that those brothers haven't robbed[^8].
+He was sitting among the Vaishnavas, and they were talking of Krishna. The two came in and told Him about their day.
+Who are these men, the Lord asked. Gangadasa and Shrivasa were sitting right in front of Him, and they gave the names.
+There isn't a house in Nadia, they said, that those brothers haven't robbed[^8].
 
 > "I know them," the Lord answered. "If they come here, I shall tear them to pieces."
 
@@ -78,18 +77,18 @@ caste[^10].
 ## The ghat where people stopped bathing
 
 Some days went by, we do not know how many. The brothers wandered about the district, came to the very ghat where the
-Lord bathed, and stayed. They went out robbing from there and came back there. The rich feared them just as beggars did.
-After dark people now went down to the Ganga only in tens and twenties[^11].
+Lord bathed, and stayed. They went out robbing from there and came back there. The rich feared them just as beggars
+did. After dark people now went down to the Ganga only in tens and twenties[^11].
 
-From the ghat it is a short way to the Lord's house. When the singing began there, the brothers crept up to the sound of
-the mridangas and the little hand cymbals and danced in the dark. The more they listened, the more they drank. When they
-met Nimai afterwards, they paid Him compliments[^12]:
+From the ghat it is a short way to the Lord's house. When the singing began there, the brothers crept up to the sound
+of the mridangas and the little hand cymbals and danced in the dark. The more they listened, the more they drank. When
+they met Nimai afterwards, they paid Him compliments[^12]:
 
 > Nimai Pandit! You ought to sing all the songs of Mangalachandi. You have very good singers, and we want to see them. We
 > shall bring You whatever You wish.
 
-They took the kirtan for a rite of the goddess and were ready to bear the cost. The Lord kept well away from them. Other
-people, seeing them, turned off down another road or ran.
+They took the kirtan for a rite of the goddess and were ready to bear the cost. The Lord kept well away from them.
+Other people, seeing them, turned off down another road or ran.
 
 ## A name he did not like
 
@@ -105,9 +104,9 @@ remembering Govinda. Madhai swung again, and Jagai caught his arm[^14]:
 
 > Why did you do that? You have no heart. What will you get by beating a man from another country?
 
-Somebody was already running for the Lord. He came at once, and not alone. Nityananda stood between the brothers, covered
-in blood and smiling, and Madhai still had hold of His cloth. The Lord saw the blood and was aware of nothing else.
-"Chakra! Chakra! Chakra!" He called. Sudarshana appeared, and the brothers saw it. The devotees expected the
+Somebody was already running for the Lord. He came at once, and not alone. Nityananda stood between the brothers,
+covered in blood and smiling, and Madhai still had hold of His cloth. The Lord saw the blood and was aware of nothing
+else. "Chakra! Chakra! Chakra!" He called. Sudarshana appeared, and the brothers saw it. The devotees expected the
 worst[^15].
 
 It was the wounded one who spoke, and quickly:
@@ -115,9 +114,9 @@ It was the wounded one who spoke, and quickly:
 > When Madhai was hitting Me, Jagai protected Me. The blood came by the will of Providence, but I feel no pain. Lord,
 > give Me these two as alms. Please be calm. I am not hurt at all.
 
-"Jagai protected Me" was what the Lord heard. He embraced Jagai and gave him love for Krishna, and Jagai fell senseless.
-When he looked up he saw Him with four arms, holding conch, disc, club and lotus. The Lord put His foot on Jagai's chest,
-and Jagai held it with both hands and wept[^16].
+"Jagai protected Me" was what the Lord heard. He embraced Jagai and gave him love for Krishna, and Jagai fell
+senseless. When he looked up he saw Him with four arms, holding conch, disc, club and lotus. The Lord put His foot on
+Jagai's chest, and Jagai held it with both hands and wept[^16].
 
 Then Madhai let go of Nityananda's cloth and fell at the Lord's feet. He began to argue, and he argued rather well. We
 sinned together, so why is there mercy only for one? And the demons shot arrows at You, and You gave Your feet even to
@@ -126,12 +125,12 @@ them. The Lord answered that his offence was heavier than theirs[^17]:
 > Nityananda's body is greater than Mine.
 
 You are the best of physicians, said Madhai, how am I to be cured without You? The Lord sent him to the one he had
-struck. Nityananda said that He forgave him, and gave him all the good He had ever done, however much there was. Then He
-turned to the Lord and asked Him not to keep the man in confusion. He embraced Madhai and, Vrindavana Dasa writes,
+struck. Nityananda said that He forgave him, and gave him all the good He had ever done, however much there was. Then
+He turned to the Lord and asked Him not to keep the man in confusion. He embraced Madhai and, Vrindavana Dasa writes,
 entered his body with all His power[^18].
 
-"Never sin again." "No, Lord. Never again." The Lord made no other condition, and took upon Himself everything they had
-done in millions of births. The brothers lay unconscious. He had them picked up and carried to His house[^19].
+"Never sin again." "No, Lord. Never again." The Lord made no other condition, and took upon Himself everything they
+had done in millions of births. The brothers lay unconscious. He had them picked up and carried to His house[^19].
 
 ## Behind the closed door
 
@@ -140,9 +139,10 @@ Gadadhara on either side, Advaita opposite, and the others in a ring: Pundarika 
 Ramai and Shrivasa, Gangadasa, Vakreshvara, Chandrashekhara. Jagai and Madhai were there among them, weeping and
 trembling, and then they began to speak in verse. Everyone was amazed[^20].
 
-They remembered how people used to go and wash after touching their shadow. While they were still in the street the Lord
-had said that people would now speak of the two of them as they speak of the Ganga. Here He called them His servants and
-asked the company to forgive them. The brothers went round the ring and fell at the feet of each one[^21].
+They remembered how people used to go and wash after touching their shadow. While they were still in the street the
+Lord had said that people would now speak of the two of them as they speak of the Ganga. Here He called them His
+servants and asked the company to forgive them. The brothers went round the ring and fell at the feet of each
+one[^21].
 
 Then He showed where their sins had gone, and turned dark all over.
 
@@ -152,9 +152,10 @@ That is, like Krishna. The Lord laughed. Sing, He said, and let this blackness g
 devotees[^22].
 
 They began to sing. He danced with Nityananda, Advaita danced, everyone clapped and kept bumping into the Lord, and
-nobody was afraid. The brothers danced with them. Mother Shachi and her daughter-in-law watched from the house. When they
-sat down, writes Vrindavana Dasa, the dust on each of them was four fingers thick. The Lord told them they must not think
-of these two as sinners any more, and that whoever fed them would be putting honey into Krishna's mouth[^23].
+nobody was afraid. The brothers danced with them. Mother Shachi and her daughter-in-law watched from the house. When
+they sat down, writes Vrindavana Dasa, the dust on each of them was four fingers thick. The Lord told them they must
+not think of these two as sinners any more, and that whoever fed them would be putting honey into Krishna's
+mouth[^23].
 
 ## The Ganga at night
 
@@ -164,11 +165,11 @@ threw water in Advaita's eyes, and hard. Advaita was furious[^24]:
 
 > That drunkard Nityananda has blinded Me. Where did this reveller come from?
 
-The Lord was umpire: once doesn't count, it must be the best of three. Shrivasa caught it as well, for taking in a man of
-no known caste. In the end the two embraced.
+The Lord was umpire: once doesn't count, it must be the best of three. Shrivasa caught it as well, for taking in a man
+of no known caste. In the end the two embraced.
 
-On the bank the Lord gave out garlands and sandal paste and let everyone go home to supper. He put Jagai and Madhai in the
-devotees' care, and the garland from His own neck He gave to the two of them. At home He washed His feet, bowed to
+On the bank the Lord gave out garlands and sandal paste and let everyone go home to supper. He put Jagai and Madhai in
+the devotees' care, and the garland from His own neck He gave to the two of them. At home He washed His feet, bowed to
 Tulasi, ate what His mother brought, rinsed His mouth and sat for a while by the door. Then He went to bed[^25].
 
 Vrindavana Dasa adds that there had been other guests in the house that evening whom nobody saw. On the way home Yama,
@@ -187,57 +188,59 @@ Chitragupta answered, the scribes used to weep over them. Give the word and we'l
 | *Bhakti-ratnakara* | The preaching and the blow on one occasion. Jeering students send the preachers to the brothers | The Lord tells both to sweep the ghat. The whole town comes running to see |
 | *Prema-vilasa* | Two meetings, as in Vrindavana Dasa | Nityananda takes the sins, and it is He who turns dark |
 
-Krishnadasa Kaviraja has one line about it[^27]. We have followed Vrindavana Dasa, who tells it in most detail and was himself
-a disciple of Nityananda Prabhu. We have not worked Lochana's tulasi leaf into his night. Lochana has something found
-nowhere else: the Lord binds up Nityananda's head with His own cloth, for fear that a drop of His blood should fall on the
-earth[^28]. There too Nityananda tells the brothers:
+Krishnadasa Kaviraja has one line about it[^27]. We have followed Vrindavana Dasa, who tells it in most detail and was
+himself a disciple of Nityananda Prabhu. We have not worked Lochana's tulasi leaf into his night. Lochana has a detail
+we have not found in the other biographies: the Lord binds up Nityananda's head with His own cloth, for fear that a
+drop of His blood should fall on the earth[^28]. There too Nityananda tells the brothers:
 
 > You struck me with the rim of a pot — that I can bear,
 > but your evil plight I cannot bear.
 
 ## When it was
 
-Nobody gives a date. Only the outer limits can be named. Soon after Nityananda came to Navadvipa they kept Vyasa-puja, on
-the full moon. It is kept in the month of Ashadha, and in 1509 that was the beginning of July. At the end of January 1510
-the Lord left for Katwa. Haridasa recalls how Nityananda swam among the crocodiles in the rains, so the rains had begun
-or were over. And it all happened before the march to the Kazi, because that evening Madhai's ghat was already there
-(`nagara-kirtana-kazi`)[^29]. So it was between July and the end of the year. That is our inference.
+Nobody gives a date. Only the outer limits can be named. Soon after Nityananda came to Navadvipa they kept Vyasa-puja,
+on the full moon. It is kept in the month of Ashadha, and in 1509 that was the beginning of July. At the end of
+January 1510 the Lord left for Katwa. Haridasa recalls how Nityananda swam among the crocodiles in the rains, so the
+rains had begun or were over. And it all happened before the march to the Kazi, because that evening Madhai's ghat was
+already there (`nagara-kirtana-kazi`)[^29]. So it was between July and the end of the year. That is our inference.
 
-Not a word is said of a moon that night. The chase was by day and the report in the evening. The blow came after dark, but
-not in the dead of night, for the prayers, a long kirtan, the bathe and supper were all still to come. That too is our own
-reckoning.
+Not a word is said of a moon that night. The chase was by day and the report in the evening. The blow came after dark,
+but not in the dead of night, for the prayers, a long kirtan, the bathe and supper were all still to come. That too is
+our own reckoning.
 
 ## Where to look for the place
 
-Vrindavana Dasa does not say exactly where Madhai struck Nityananda. The brothers lived on the Lord's ghat and hung about
-near His house, and Nityananda was going there too. So it was somewhere between the house and the river. *Prema-vilasa*
-also says it was not far from the house. Many years later the old servant Ishana would point out the place where the
-brothers had lived[^30].
+Vrindavana Dasa does not say exactly where Madhai struck Nityananda. The brothers lived on the Lord's ghat and hung
+about near His house, and Nityananda was going there too. So it was somewhere between the house and the river.
+*Prema-vilasa* also says it was not far from the house. Many years later the old servant Ishana would point out the
+place where the brothers had lived[^30].
 
 Srila Bhaktisiddhanta Sarasvati puts the Lord's ghat slightly south of His house and Madhai's ghat beside it, near the
-present Shrinathpur. Neither can be shown today; the river has taken them. He rejects the story that Madhai's ghat was in
-another village[^31]. A pilgrim in Mayapur can stand at Jagannatha Mishra's house and look towards where the water was. The
-samadhi of the two brothers is shown a long way from here, a mile south of Katwa, on the road to Akaihat[^32].
+present Shrinathpur. Neither can be shown today; the river has taken them. He rejects the story that Madhai's ghat was
+in another village[^31]. A pilgrim in Mayapur can stand at Jagannatha Mishra's house and look towards where the water
+was. The samadhi of the two brothers is shown a long way from here, a mile south of Katwa, on the road to
+Akaihat[^32].
 
 ## What the neighbours were afraid of
 
-The brothers, writes Vrindavana Dasa, did not show up in court. We hear of nobody proposing to take them there. It was the
-preachers who were threatened with court. The neighbours spoke with dread of fire: the brothers had burnt houses before
-now, and roofs in the town were thatched. According to *Prema-vilasa* even the kazi did not dare move against them[^33].
-This is the officer of Sultan Husain Shah who will soon forbid kirtan in the town (`chand-kazi`, `under-the-sultans`).
-He does not come into Vrindavana Dasa's account of the brothers at all. Nor does any biography connect the Sultan's wars
-of that year with this night.
+The brothers, writes Vrindavana Dasa, did not show up in court. We hear of nobody proposing to take them there. It was
+the preachers who were threatened with court. The neighbours spoke with dread of fire: the brothers had burnt houses
+before now, and roofs in the town were thatched. According to *Prema-vilasa* even the kazi did not dare move against
+them[^33]. This is the officer of Sultan Husain Shah who will soon forbid kirtan in the town (`chand-kazi`,
+`under-the-sultans`). He does not come into Vrindavana Dasa's account of the brothers at all. Nor does any biography
+connect the Sultan's wars of that year with this night.
 
 Vrindavana Dasa mentions no weapons. Madhai struck with whatever came to hand. Broken pots lay in heaps beside Bengali
-houses, because a vessel that had become impure was thrown out, not washed[^34]. Only Lochana gives the brothers sticks.
+houses, because a vessel that had become impure was thrown out, not washed[^34]. Only Lochana gives the brothers
+sticks.
 
 ## Why Madhai was refused
 
-The *Gaudiya-bhashya* stops at this point. The demons' arrows were aimed at the Lord Himself, and that He bore. Madhai had
-wounded one who serves the Lord, and this the Lord finds harder to bear. So only Nityananda could forgive it. And
-Nityananda, Srila Bhaktisiddhanta Sarasvati explains, did not count it against Madhai at all[^35]. Over the verse where He
-gives away what is His stands the heading: "Nityananda begs the Lord's mercy for Madhai in exchange for His own good
-fortune"[^36].
+The *Gaudiya-bhashya* stops at this point. The demons' arrows were aimed at the Lord Himself, and that He bore. Madhai
+had wounded one who serves the Lord, and this the Lord finds harder to bear. So only Nityananda could forgive it. And
+Nityananda, Srila Bhaktisiddhanta Sarasvati explains, did not count it against Madhai at all[^35]. Over the verse
+where He gives away what is His stands the heading: "Nityananda begs the Lord's mercy for Madhai in exchange for His
+own good fortune"[^36].
 
 Once, in a talk, Srila Bhaktisiddhanta Sarasvati also recalled the houses where the preachers were heard and
 forgotten[^37]:
@@ -254,8 +257,8 @@ Srila Bhaktivinoda Thakura looks at Jagai[^38]:
 > Jagai, the first among the godless, no sooner met Nityananda Prabhu than he showed that his heart was soft, and he
 > received the mercy of Shri Gaurachandra.
 
-Elsewhere he quotes the brothers' promise not to sin again and remarks that after they received bhakti they no longer had
-even the wish.
+Elsewhere he quotes the brothers' promise not to sin again and remarks that after they received bhakti they no longer
+had even the wish.
 
 ## What we do not know
 
@@ -263,13 +266,13 @@ The date, the month, and whether there was a moon.
 
 What it was in the word "Avadhuta" that stung Madhai. Perhaps he thought he was being mocked.
 
-Whether Haridasa was there when Nityananda was struck. By day the brothers chased them both; at night Vrindavana Dasa names
-only Nityananda. In the house Haridasa is already sitting in the ring.
+Whether Haridasa was there when Nityananda was struck. By day the brothers chased them both; at night Vrindavana Dasa
+names only Nityananda. In the house Haridasa is already sitting in the ring.
 
 Who ran for the Lord, and how many people gathered.
 
-Who carried the brothers to the Lord's house, and where they slept towards morning. They were put in the devotees' care,
-but we are not told whose house it was.
+Who carried the brothers to the Lord's house, and where they slept towards morning. They were put in the devotees'
+care, but we are not told whose house it was.
 
 What became of the wound. An hour or two later Nityananda was dancing, and then splashing in the Ganga.
 
