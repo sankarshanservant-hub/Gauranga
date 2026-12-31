@@ -5,8 +5,8 @@
 *How the Lord and Nityananda Prabhu delivered Jagai and Madhai, in order, from the errand they were sent on to the
 late bathe in the Ganga. What each biography tells, where it happened, who was standing by, and what we do not know.*
 
-The woman of the house brings out rice, and the two men at the door thank her and will not take it. They are dressed
-as sannyasis, and sannyasis come for food. We have come for something else, they say. These are the alms we want: sing
+The people of the house hurry to offer a meal, and the two men at the door will not come in and eat. They are dressed
+as sannyasis, so the family took it that they had come for food. We have come for something else, they say. These are the alms we want: sing
 the names of Krishna, worship Krishna, learn from Krishna[^1]. And they go on to the next house. They are Nityananda
 Prabhu and Haridasa Thakura.
 
