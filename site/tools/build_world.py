@@ -54,7 +54,8 @@ items = load('items.json')
 articles = load('articles.json')
 portraits = load('portraits.json')
 # разбор рассказывает несколько лил: в заголовке одна, остальные — здесь
-ALSO = {'ev-gundicha-marjana': 'gundicha-and-ratha-yatra', 'ev-prataparudra-mercy': 'gundicha-and-ratha-yatra'}
+ALSO = {'ev-gundicha-marjana': 'gundicha-and-ratha-yatra', 'ev-prataparudra-mercy': 'gundicha-and-ratha-yatra',
+        **dict.fromkeys(['ev-ishvara-puri-navadvipa', 'ev-departure-for-gaya', 'ev-gaya-journey-deer-lesson', 'ev-mandara-fever-brahmana-water', 'ev-jagannatha-mishra-accepts-pinda', 'ev-gaya-vishnupada-prema', 'ev-gaya-heavenly-voice-return', 'ev-kanai-natashala-vision-after-gaya', 'ev-return-navadvipa-welcome'], 'gaya-initiation')}
 contexts = load('lila_context.json')   # разборы лил: по одному на событие
 events = load('history_events.json')
 persons = load('history_persons.json')
