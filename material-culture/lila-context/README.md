@@ -65,14 +65,14 @@
 | 4 | Освобождение Джагая и Мадхая — **сделано**, `jagai-madhai-deliverance` | `ev-jagai-madhai-deliverance` |
 | 5 | Представление у Чандрашекхары — **сделано**, `chandrashekhara-drama` | `ev-chandrashekhara-drama` |
 | 6 | Уход из дома и санньяса в Катве — **сделано**, `sannyasa-katwa` | `ev-sannyasa-katwa` (на странице рассказаны и `ev-leaving-navadvipa`, `ev-students-offend-sannyasa-resolve`, `ev-sannyasa-mantra-dream`, `ev-keshava-bharati-navadvipa`, `ev-sannyasa-decision-devotees-grief`, `ev-lament-after-lord-leaves`, `ev-nityananda-follows-to-katwa`, `ev-gangadhara-becomes-chaitanya-dasa`, `ev-keshava-bharati-dances-katwa`, коротко `ev-lord-consoles-shachi-before-sannyasa`, `ev-vishnupriya-pleads-before-sannyasa`, `ev-last-night-vishnupriya`) |
-| 7 | Встреча с матушкой Шачи в Шантипуре | `ev-shantipura-reunion` |
+| 7 | Встреча с матушкой Шачи в Шантипуре — **сделано**, `shantipura-reunion` | `ev-shantipura-reunion` (на странице рассказаны и `ev-radha-desha-wandering`, `ev-lord-praises-ganga`, `ev-advaita-boat-ganga-vrindavana`, `ev-advaita-feast-shantipura`, `ev-devotees-bind-lord-by-name`, `ev-shachi-breaks-fast-nityananda`, `ev-nityananda-brings-navadvipa-to-shantipura`, `ev-crowds-cross-ganga-phulia`, `ev-achyuta-child-meets-sannyasi-lord`, `ev-farewell-shantipura`, коротко `ev-chandrashekhara-sent-back`, `ev-navadvipa-lament-after-sannyasa`, `ev-shantipura-mahaprakasha`, `ev-gopinatha-acharya-sees-lords-body`) |
 | 8 | Сарвабхаума | `ev-sarvabhauma-meeting`, `ev-sarvabhauma-deliverance` |
 | 9 | Беседы с Раманандой Раем на Годавари | `ev-ramananda-raya-godavari` |
 | 10 | Уборка Гундичи и Ратха-ятра | `ev-gundicha-marjana`, `ev-ratha-yatra-gundicha`, `ev-prataparudra-mercy` |
 | 11 | Рамакели: Рупа и Санатана ночью у Господа | `ev-ramakeli-rupa-sanatana` |
 | 12 | Уход Харидаса Тхакура | `ev-haridasa-departure` |
 
-Про запас: `ev-panihati-chida-dadhi`, `ev-varanasi-sannyasis`. Дальше — по порядку, с № 7.
+Про запас: `ev-panihati-chida-dadhi`, `ev-varanasi-sannyasis`. Дальше — по порядку, с № 8.
 
 Из опыта № 1: гороскоп в «Амрита-праваха-бхашье» к ЧЧ Ади 13.89 читается как час явления (17:51 местного времени) и
 сходится с расчётом планет; тень коснулась луны только в 20:57. Обе даты и часы брать отсюда, если о них зайдёт речь в
@@ -95,6 +95,13 @@
 времени; полнолуние кончилось утром 25-го. Отсюда счёт дней Радхи и Шантипура: из Катвы Господь вышел на рассвете 27-го.
 У «Амрита-праваха-бхашьи» к ЧЧ Ади 17.272 готовая хроника ухода с Нидая-гхатом. Двор в Катве описан у Харидаса Даса
 («Абхидхана», т. 4, «Катоя»). Последняя ночь с Вишнуприей у Лочана есть не во всех изданиях.
+
+Из опыта № 7: у Кришнадаса Кавираджа и Вриндавана Даса это две разные истории (три дня и десять дней против двенадцати дней
+поста и одной ночи), соединять их нельзя, но уход из Шантипура по обоим счетам выходит около 7–12 февраля 1510 года. Отсюда
+считать дорогу в Пури: полнолуние пхалгуны, Дола-ятра, было в ночь на 24 февраля. О Бабле, Пхулии и русле Ганги — статьи
+«Абхидханы» Харидаса Даса, т. 4 (OCR лежит в `sources/narahari-chakravarti/`). О разлуке — «Трагедия разлуки» Шрилы
+Шридхара Махараджа, scsmath.com/retro/1995/sept/math/volcano.html. В «Чаритамрите» М 3.113 Нитьянанда держит Адвайту, а не
+Господа (Господа — в 3.131).
 
 Из опыта № 10: русские цитаты ЧЧ брать из `chaitanya-charitamrita/ed/vcd-rev/` (в `ed/vcd/` текст до правки, скрипт
 находит и его). Карнапура часто рассказывает о другом годе, чем Кришнадас Кавирадж: смотреть, после какого акта или
