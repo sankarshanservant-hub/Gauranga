@@ -124,7 +124,8 @@ that he wouldn't be coming there any more. In the evening Ramananda died, and hi
 
 According to Karnapura, on the way south the Lord stopped at the Godavari, wondered whether to speak to Ramananda, and
 went on past, and their talk took place on the way back. In the play he wrote later the same Karnapura puts the
-meeting where Kaviraja does. Lochana Dasa moves it to the city of Kanchi. There the Lord stands at the gate, the
+meeting where Kaviraja does. Murari Gupta (3.15), and Lochana Dasa after
+him, move it to the city of Kanchi. There the Lord stands at the gate, the
 doorkeeper doesn't dare to disturb the master at his worship, and Ramananda, with his eyes shut, sees the golden Gaura
 in place of Krishna[^16]. In Jayananda the Lord reproaches him for having forgotten the kirtan on his governor's seat.
 According to Madhava, the king put him in charge of the temple's income and expenses in Puri; nobody else writes about

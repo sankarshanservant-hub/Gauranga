@@ -59,7 +59,8 @@ ALSO = {'ev-gundicha-marjana': 'gundicha-and-ratha-yatra', 'ev-prataparudra-merc
         **dict.fromkeys(['ev-gangadasa-ferry-rescue', 'ev-murari-sees-rama-mahaprakasha', 'ev-haridasa-scars-mahaprakasha', 'ev-mukunda-danda-prasada', 'ev-lord-eats-offerings-throne'], 'mahaprakasha'),
         **dict.fromkeys(['ev-leaving-navadvipa', 'ev-students-offend-sannyasa-resolve', 'ev-sannyasa-mantra-dream', 'ev-keshava-bharati-navadvipa', 'ev-sannyasa-decision-devotees-grief', 'ev-lament-after-lord-leaves', 'ev-nityananda-follows-to-katwa', 'ev-gangadhara-becomes-chaitanya-dasa', 'ev-keshava-bharati-dances-katwa'], 'sannyasa-katwa'),
         **dict.fromkeys(['ev-radha-desha-wandering', 'ev-lord-praises-ganga', 'ev-advaita-boat-ganga-vrindavana', 'ev-advaita-feast-shantipura', 'ev-devotees-bind-lord-by-name', 'ev-shachi-breaks-fast-nityananda', 'ev-nityananda-brings-navadvipa-to-shantipura', 'ev-crowds-cross-ganga-phulia', 'ev-achyuta-child-meets-sannyasi-lord', 'ev-farewell-shantipura'], 'shantipura-reunion'),
-        **dict.fromkeys(['ev-sarvabhauma-meeting', 'ev-first-darshan-jagannatha', 'ev-gopinatha-sarvabhauma-debate'], 'sarvabhauma-deliverance')}
+        **dict.fromkeys(['ev-sarvabhauma-meeting', 'ev-first-darshan-jagannatha', 'ev-gopinatha-sarvabhauma-debate'], 'sarvabhauma-deliverance'),
+        **dict.fromkeys(['ev-departure-for-south', 'ev-alalanatha-prema-chain', 'ev-return-visit-ramananda'], 'ramananda-godavari')}
 contexts = load('lila_context.json')   # разборы лил: по одному на событие
 events = load('history_events.json')
 persons = load('history_persons.json')

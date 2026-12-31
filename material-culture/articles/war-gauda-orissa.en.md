@@ -170,7 +170,7 @@ mc-gajapati-court, mc-sultan-gauda, mc-kalapahar-1568
 [^16]: CC Madhya 19.13–30; the quotation is 19.29.
 [^17]: CC Madhya 19.31–34, 20.3–16.
 [^18]: Event `hv-1513-ramakeli-sultan-order` (B. Majumdar's reckoning and others).
-[^19]: Banerji, pp. 323–327; events `hv-1513-udayagiri-fall`, `hv-1515-kondavidu-fall`, `hv-1517-krishnadeva-peace`.
+[^19]: Banerji, pp. 323–327; events `hv-1513-udayagiri-fall`, `hv-1515-kondavidu-fall`, `hv-1517-krishnadeva-peace`. Subrahmanyam draws the frontier elsewhere, along the river Krishna: the land between it and the Godavari was given back to Prataparudra (see `ramananda-godavari`).
 [^20]: Banerji, pp. 329–330.
 [^21]: Banerji, pp. 334, 337–340; events `hv-1541-govinda-vidyadhara-usurps`, `hv-1568-kalapahar-orissa-falls`. The story of the murders rests on the *Madala Panji* alone.
 [^22]: Banerji, pp. 330–336.
