@@ -67,7 +67,7 @@
 | 6 | Уход из дома и санньяса в Катве — **сделано**, `sannyasa-katwa` | `ev-sannyasa-katwa` (на странице рассказаны и `ev-leaving-navadvipa`, `ev-students-offend-sannyasa-resolve`, `ev-sannyasa-mantra-dream`, `ev-keshava-bharati-navadvipa`, `ev-sannyasa-decision-devotees-grief`, `ev-lament-after-lord-leaves`, `ev-nityananda-follows-to-katwa`, `ev-gangadhara-becomes-chaitanya-dasa`, `ev-keshava-bharati-dances-katwa`, коротко `ev-lord-consoles-shachi-before-sannyasa`, `ev-vishnupriya-pleads-before-sannyasa`, `ev-last-night-vishnupriya`) |
 | 7 | Встреча с матушкой Шачи в Шантипуре — **сделано**, `shantipura-reunion` | `ev-shantipura-reunion` (на странице рассказаны и `ev-radha-desha-wandering`, `ev-lord-praises-ganga`, `ev-advaita-boat-ganga-vrindavana`, `ev-advaita-feast-shantipura`, `ev-devotees-bind-lord-by-name`, `ev-shachi-breaks-fast-nityananda`, `ev-nityananda-brings-navadvipa-to-shantipura`, `ev-crowds-cross-ganga-phulia`, `ev-achyuta-child-meets-sannyasi-lord`, `ev-farewell-shantipura`, коротко `ev-chandrashekhara-sent-back`, `ev-navadvipa-lament-after-sannyasa`, `ev-shantipura-mahaprakasha`, `ev-gopinatha-acharya-sees-lords-body`) |
 | 8 | Сарвабхаума — **сделано**, `sarvabhauma-deliverance` | `ev-sarvabhauma-deliverance` (на странице рассказаны и `ev-sarvabhauma-meeting`, `ev-first-darshan-jagannatha`, `ev-gopinatha-sarvabhauma-debate`, коротко `ev-jagannatha-embraces-gaura`, `ev-sarvabhauma-verse-lord-returns`) |
-| 9 | Беседы с Раманандой Раем на Годавари | `ev-ramananda-raya-godavari` |
+| 9 | Беседы с Раманандой Раем на Годавари — **сделано**, `ramananda-godavari` | `ev-ramananda-raya-godavari` (на странице коротко рассказаны и `ev-departure-for-south`, `ev-alalanatha-prema-chain`, `ev-kurma-vasudeva`, `ev-jiyada-nrisimha`, `ev-return-visit-ramananda`; упомянуто `ev-ramananda-governor-rajamahendri`) |
 | 10 | Уборка Гундичи и Ратха-ятра | `ev-gundicha-marjana`, `ev-ratha-yatra-gundicha`, `ev-prataparudra-mercy` |
 | 11 | Рамакели: Рупа и Санатана ночью у Господа | `ev-ramakeli-rupa-sanatana` |
 | 12 | Уход Харидаса Тхакура | `ev-haridasa-departure` |
@@ -109,6 +109,13 @@
 Сарвабхауме читать статью Динешчандры Бхаттачарьи (Indian Historical Quarterly 16, 1940, с. 58–69; archive.org,
 in.ernet.dli.2015.33107): там рукописи и спор о дате. «Золотой вулкан» Шрилы Шридхара Махараджа по главам —
 scsmathinternational.com; о Сарвабхауме глава «A Mysterious Incarnation».
+
+Из опыта № 9: самый близкий к месту источник — английская книжечка Шрилы Бхактисиддханты Сарасвати «Rai Ramananda» (Мадрас,
+1932), скан в `sources/south-india/gaudiya-math-south/`; текстового слоя нет, распознаётся `tesseract` после уменьшения
+страниц. Шрила Шридхар Махарадж разбирает беседу ступень за ступенью в «The Search for Sri Krishna», глава «Reality the
+Beautiful» (scsmath.com/books/Search_Sri_Krishna-Ch13.pdf). О Видьянагаре — «Анубхашья» к ЧЧ Мадхья 5.119 и Антья 9.122.
+О войне 1512–1519 годов и надписях — R. Subrahmanyam, «The Suryavamsi Gajapatis of Orissa», на wisdomlib.org. Строку песни
+«не Он — возлюбленный…» объяснять только словами ачарьев.
 
 Из опыта № 10: русские цитаты ЧЧ брать из `chaitanya-charitamrita/ed/vcd-rev/` (в `ed/vcd/` текст до правки, скрипт
 находит и его). Карнапура часто рассказывает о другом годе, чем Кришнадас Кавирадж: смотреть, после какого акта или
