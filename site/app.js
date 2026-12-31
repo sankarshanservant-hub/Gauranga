@@ -25,7 +25,7 @@
       draft: 'Временный текст — будет заменён описанием из выбранных источников.', noBio: 'Описание готовится.',
       ggd: '«Гаура-ганоддеша-дипика» Кави Карнапуры — кем был прежде', ggdOnlyRu: '',
       of: (i, n) => `${i} из ${n}`,
-      tabLilas: 'Лилы', tabMap: 'Карта', tabPeople: 'Спутники', tabLib: 'Писания', tabWorld: 'Мир', tabGame: 'Игра', around: 'Что вокруг', aroundT: 'Что вокруг этой лилы', back: '‹ Назад', hintWorld: 'Мир, в котором шли лилы: дома, дороги, праздники, люди. Любое подчёркнутое слово открывается.',
+      tabLilas: 'Лилы', tabMap: 'Карта', tabPeople: 'Спутники', tabLib: 'Писания', tabWorld: 'Мир', share: 'Поделиться ссылкой', shared: 'Ссылка на это место скопирована', tabGame: 'Игра', around: 'Что вокруг', aroundT: 'Что вокруг этой лилы', back: '‹ Назад', hintWorld: 'Мир, в котором шли лилы: дома, дороги, праздники, люди. Любое подчёркнутое слово открывается.',
       gameKicker: 'Игра по Гаура-лиле · пробная глава', gameTitle: 'Незримый гость', gamePlay: 'Играть ▸', gameLila: 'Эта лила в писаниях', gameBack: '‹ К описанию', gameOut: 'В отдельной вкладке ↗',
       gameLead: 'Вы — молодой гандхарва, небесный музыкант. Вам позволили незримо спуститься в глиняный двор Джаганнатхи Мишры в Навадвипе около 1490 года и увидеть, как маленький Нимай трижды съедает подношение странствующего брахмана — и в третий раз, ночью, являет ему Свой восьмирукий облик («Шри Чайтанья-бхагавата», Ади 5).',
       gamePoints: ['Реплики — словами писания — вы листаете щелчком, в своём темпе; когда лила ждёт, на земле горит золотой круг: подойдите к нему или нажмите «Дальше ▸»', 'Предметы быта той эпохи — с карточками «Как это было» из исторической базы', 'Кухня и комнаты — изнутри; день, сумерки и ночь; небесное зрение — Нидра-деви и Читрасена', 'Тихая музыка в раге по времени суток и звуки бенгальской природы'],
@@ -68,7 +68,7 @@
       draft: 'Provisional text — to be replaced with descriptions from the chosen sources.', noBio: 'Description in preparation.',
       ggd: 'Gaura-ganoddesha-dipika of Kavi Karnapura — who they were before', ggdOnlyRu: 'Translated into Russian only so far.',
       of: (i, n) => `${i} of ${n}`,
-      tabLilas: 'Pastimes', tabMap: 'Map', tabPeople: 'Associates', tabLib: 'Scriptures', tabWorld: 'World', tabGame: 'Game', around: 'Around it', aroundT: 'Around this pastime', back: '‹ Back', hintWorld: 'The world where the pastimes took place: houses, roads, festivals, people. Every underlined word opens.',
+      tabLilas: 'Pastimes', tabMap: 'Map', tabPeople: 'Associates', tabLib: 'Scriptures', tabWorld: 'World', share: 'Share a link', shared: 'Link to this place copied', tabGame: 'Game', around: 'Around it', aroundT: 'Around this pastime', back: '‹ Back', hintWorld: 'The world where the pastimes took place: houses, roads, festivals, people. Every underlined word opens.',
       gameKicker: 'A game of Gaura-lila · trial chapter', gameTitle: 'The Unseen Guest', gamePlay: 'Play ▸', gameLila: 'This pastime in the scriptures', gameBack: '‹ Back to the description', gameOut: 'Open in a new tab ↗',
       gameLead: 'You are a young gandharva, a celestial musician, allowed to descend unseen into the clay courtyard of Jagannatha Mishra in Navadvipa around 1490 and to witness how little Nimai three times eats the offering of a wandering brahmana — and the third time, at night, reveals to him His eight-armed form (Sri Chaitanya-bhagavata, Adi 5).',
       gamePoints: ['You turn the lines — in the words of the scripture — with a click, at your own pace; when the pastime is waiting, a golden circle glows on the ground: walk to it or press “Continue ▸”', 'Objects of daily life of the period — with “How it was” cards from our historical base', 'The kitchen and rooms from inside; day, dusk and night; celestial vision — Nidra Devi and Chitrasena', 'Quiet music in the raga of the hour and the sounds of Bengal'],
@@ -198,7 +198,7 @@
     lp.el.innerHTML = `<div class="lpage__scroll"><figure class="lpage__hero">${fig(ev.id, LOTUS)}</figure>
       <div class="lpage__head"><p class="lpage__k">${S.lang === 'en' ? 'Lila' : 'Лила'}</p><h2>${esc(L(ev, 'title'))}</h2><p>${esc(when(ev))}</p></div>
       <div class="lpage__sec"><h3>${esc(tt.sources(ev.sources.length))}</h3><ul class="lpage__list">${booksHtml(ev)}</ul></div></div>
-      <header class="lpage__bar"><button type="button" class="lpage__back" aria-label="${S.lang === 'en' ? 'Back to the ribbon' : 'Назад к ленте'}">‹ ${S.lang === 'en' ? 'Lilas' : 'Лилы'}</button><b>${esc(L(ev, 'title'))}</b></header>`;
+      <header class="lpage__bar"><button type="button" class="lpage__back" aria-label="${S.lang === 'en' ? 'Back to the ribbon' : 'Назад к ленте'}">‹ ${S.lang === 'en' ? 'Lilas' : 'Лилы'}</button><b>${esc(L(ev, 'title'))}</b><button type="button" class="lpage__back lpage__share" data-share aria-label="${tt.share}">${document.querySelector('.corner [data-share]').innerHTML}</button></header>`;
     const sc = lp.el.querySelector('.lpage__scroll'), bar = lp.el.querySelector('.lpage__bar'), hero = lp.el.querySelector('.lpage__hero');
     sc.addEventListener('scroll', () => {
       const y = sc.scrollTop;
@@ -228,6 +228,7 @@
       } });
     el.addEventListener('click', (e) => {
       const tg = e.target instanceof Element ? e.target : null; if (!tg) return;
+      if (tg.closest('[data-share]')) return;
       if (tg.closest('.lpage__back')) { lpClose(); return; }
       const ab = tg.closest('[data-around]'); if (ab) { openAround(ab.dataset.around); return; }
       const pb = tg.closest('.people-btn'); if (pb) { openPeople(pb.dataset.people); return; }
@@ -1126,6 +1127,7 @@
     document.querySelectorAll('[data-i18n]').forEach(el => { const v = t()[el.dataset.i18n]; if (typeof v === 'string') el.textContent = v; });
     document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === S.lang));
     musicLabel();
+    document.querySelectorAll('[data-share]').forEach(b => { b.setAttribute('aria-label', t().share); b.title = t().share; });
     $('prev').setAttribute('aria-label', t().prev); $('next').setAttribute('aria-label', t().next); $('r-close').setAttribute('aria-label', t().close);
     const c = document.querySelector('.is-center');
     keepPlace(c ? c.id.slice(5) : '', renderRibbon);
@@ -1252,7 +1254,7 @@
   });
 
   /* ——— запуск: по умолчанию раскрыт эпизод «Явление Господа» и лила рождения ——— */
-  fetch('data/persons.json').then(r => r.json()).then(p => { S.persons = p; renderReader(); if (S.tab === 'people') renderPeopleList(); }).catch(() => { S.persons = {}; });
+  const personsReady = fetch('data/persons.json').then(r => r.json()).then(p => { S.persons = p; renderReader(); if (S.tab === 'people') renderPeopleList(); }).catch(() => { S.persons = {}; });
   fetch('data/places.json').then(r => r.json()).then(p => { if (!S.places) S.places = p; }).catch(() => {});
   fetch('data/timeline.json').then(r => r.json()).then(d => {
     S.data = d;
@@ -1263,10 +1265,51 @@
       const def = 'ev-gaura-appearance', want = findEv(h)[0] ? h : null;
       S.open = want || (sheetMode() ? null : def); S.ep = findEv(want || def)[0].id;
     }
-    S.tab = TABS.includes(h) ? h : h.startsWith('lib/') ? 'lib' : h.startsWith('map/') ? 'map' : h.startsWith('world/') ? 'world' : 'lilas';
+    S.tab = TABS.includes(h) ? h : h.startsWith('lib/') ? 'lib' : h.startsWith('map/') ? 'map' : h.startsWith('world/') ? 'world' : h.startsWith('people/') ? 'people' : 'lilas';
     if (h.startsWith('world/')) GLWorld.W.path = h.slice(6);
     if (h.startsWith('lib/')) { const [, b, n] = h.split('/'); LIB.book = b || null; LIB.ch = n ? +n - 1 : null; }
     applyLang();
     requestAnimationFrame(() => { centerOn(S.open || S.ep, false); updateCenter(); });
+    if (h.startsWith('people/')) { const tag = '@' + h.slice(7); personsReady.then(() => { if ((S.persons || {})[tag]) openPerson(tag); }); }  // #people/<спутник>
   });
+
+  /* ——— адрес открытого места и «Поделиться» ———
+     Ссылка всегда ведёт на портал: harekrishna.info/apps/gaura-lila/#… . Там сайт стоит в рамке: портал передаёт раздел в адрес
+     рамки, а мы сообщаем ему, что открыто сейчас, чтобы его адресная строка показывала то же (public/apps/frame-link.js портала). */
+  const PORTAL = 'https://harekrishna.info';
+  function placeHash() {
+    const r = S.reader;
+    if (r && r.mode === 'person') return '#people/' + r.tag.slice(1);
+    if (r && r.mode === 'place') return '#map/' + r.tag.slice(1);
+    if (r && r.mode === 'people' && r.person) return '#people/' + r.person.slice(1);
+    if (r && r.mode === 'around') { const w = r.stack[r.stack.length - 1]; return w ? '#world/' + (typeof w === 'string' ? w : w.path) : '#' + r.id; }
+    if (r && r.ev) return '#' + r.ev;
+    if (S.tab === 'lilas') return '#' + (S.open || S.ep || '');
+    if (S.tab === 'world') return GLWorld.hash();
+    return /^#(lib|map)\//.test(location.hash) && location.hash.startsWith('#' + S.tab) ? location.hash : '#' + S.tab;
+  }
+  const shareUrl = () => PORTAL + (S.lang === 'en' ? '/en' : '') + '/apps/gaura-lila/' + placeHash();
+  let shTimer = 0;
+  function shareSay(text) {
+    const el = $('share-note'); el.textContent = text; el.hidden = false;
+    clearTimeout(shTimer); shTimer = setTimeout(() => { el.hidden = true; }, 3500);
+  }
+  async function share() {
+    const url = shareUrl();
+    // телефон — меню «Поделиться»; в рамке портала оно закрыто, поэтому там и на компьютере ссылка копируется
+    if (navigator.share && window.self === window.top && matchMedia('(pointer: coarse)').matches) {
+      try { await navigator.share({ title: t().title, url }); return; } catch (e) { if (e.name === 'AbortError') return; }
+    }
+    try { await navigator.clipboard.writeText(url); shareSay(t().shared); } catch (e) { window.prompt(t().share, url); }
+  }
+  document.addEventListener('click', e => { if (e.target.closest('[data-share]')) share(); });
+  if (window.self !== window.top) {
+    let last = '';
+    setInterval(() => { if (!S.data) return; const h = placeHash(); if (h !== last) { last = h; window.parent.postMessage({ type: 'hk-frame-place', hash: h }, '*'); } }, 400);
+    // человек вставил на портале другую ссылку в ту же вкладку
+    window.addEventListener('message', e => {
+      if (e.source !== window.parent || !e.data || e.data.type !== 'hk-frame-go' || !/^#[\w\/.%-]{1,200}$/.test(e.data.hash) || e.data.hash === last) return;
+      history.replaceState(null, '', e.data.hash); location.reload();
+    });
+  }
 })();

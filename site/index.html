@@ -39,6 +39,7 @@
           <button type="button" id="lang-ru" data-lang="ru" aria-pressed="true">RU</button>
           <button type="button" id="lang-en" data-lang="en" aria-pressed="false">EN</button>
         </div>
+        <button type="button" class="music" data-share aria-label="Поделиться ссылкой"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 10.7l6.8-3.9M8.6 13.3l6.8 3.9" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="6.3" cy="12" r="2.6" fill="currentColor"/><circle cx="17.7" cy="5.6" r="2.6" fill="currentColor"/><circle cx="17.7" cy="18.4" r="2.6" fill="currentColor"/></svg></button>
       </div>
     </div>
   </div>
@@ -57,6 +58,7 @@
     </label>
   </div>
 </header>
+<p class="share-note" id="share-note" role="status" hidden></p>
 <main>
 <div class="view" id="view-lilas">
   <section class="band" aria-labelledby="band-title">
@@ -173,6 +175,7 @@
   <article class="scroll" role="dialog" aria-modal="false" aria-labelledby="r-title">
     <header class="scroll__head">
       <button type="button" class="scroll__close" id="r-close" aria-label="Закрыть">×</button>
+      <button type="button" class="scroll__share" data-share aria-label="Поделиться ссылкой"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 10.7l6.8-3.9M8.6 13.3l6.8 3.9" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="6.3" cy="12" r="2.6" fill="currentColor"/><circle cx="17.7" cy="5.6" r="2.6" fill="currentColor"/><circle cx="17.7" cy="18.4" r="2.6" fill="currentColor"/></svg></button>
       <p class="scroll__lila" id="r-lila"></p>
       <h2 class="scroll__title" id="r-title"></h2>
       <p class="scroll__author" id="r-author"></p>
