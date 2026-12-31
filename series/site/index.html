@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Карта пересечений линий</title>
-<meta name="claude:search" content="Карта пересечений сюжетных линий для сериала о Шри Чайтанье Махапрабху. Сетка: герои восьми линий по строкам, шестнадцать периодов жизни Господа по столбцам; клетка показывает, сколько записей о герое в периоде. По нажатию открываются узлы, где сходятся линии, и события истории Бенгалии и Ориссы того же времени. Рабочий инструмент сценариста, тепловая карта и список событий.">
+<meta name="claude:search" content="Карта пересечений сюжетных линий для сериала о Шри Чайтанье Махапрабху. Сетка: герои восьми линий по строкам, шестнадцать периодов жизни Господа по столбцам; клетка показывает, сколько записей о герое в периоде. По нажатию открываются узлы, где сходятся линии, и события истории Бенгалии и Ориссы того же времени. Рабочий инструмент сценариста, тепловая карта и список событий; рядом мировой календарь 1450–1600: Европа, османы, Иран, Китай, Америка.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
 <style>
@@ -77,9 +77,11 @@ li.ev{padding:10px 0;border-top:1px solid var(--rule);display:flex;flex-directio
 .ev .meta{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:12px;color:var(--muted);align-items:center}
 .pill{border:1px solid var(--accent);color:var(--accent-ink);border-radius:999px;padding:0 8px;font-size:12px}
 .auth{font-variant-numeric:tabular-nums;border:1px solid var(--rule);border-radius:4px;padding:0 5px}
-li.hv{padding:7px 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:44px 1fr;gap:8px;font-size:14px}
+li.hv{padding:7px 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:58px 1fr;gap:8px;font-size:14px}
 li.hv time{font-variant-numeric:tabular-nums;color:var(--muted)}
 li.hv.lila span{font-weight:500}
+li.hv small{display:block;color:var(--muted);font-size:13px}
+#wtitle{margin-top:16px}
 .empty{color:var(--muted);padding:8px 0}
 footer{color:var(--muted);font-size:13px;max-width:72ch}
 </style>
@@ -104,6 +106,9 @@ footer{color:var(--muted);font-size:13px;max-width:72ch}
       <h2 id="htitle">В стране в это время</h2>
       <p class="lede">Полужирным — события, прямо связанные с лилой; остальное — фон эпохи.</p>
       <ul id="history"></ul>
+      <h2 id="wtitle">За пределами Индии</h2>
+      <p class="lede">Совпадения во времени. Причинной связи с лилой карта не утверждает.</p>
+      <ul id="world"></ul>
     </div>
   </section>
   <footer>Собрано из базы лил и картотеки истории эпохи. «Впервые рядом с Господом» — подсказка по порядку записей, не установленная первая встреча. Буква у события — авторитетность лучшего источника (A–D).</footer>
@@ -121,7 +126,7 @@ function boot() {
   D.lines.forEach((l, i) => { lineIdx[l.id] = i + 1; l.persons.forEach(p => { lineOf[p.id] = l.id; heroName[p.id] = p.name; }); });
   const nodes = D.events.filter(e => e.l.length >= 3).length;
   const heroes = D.lines.reduce((n, l) => n + l.persons.length, 0);
-  [[heroes, 'героев'], [D.lines.length, 'линий'], [D.events.length, 'событий с героями'], [nodes, 'узлов, где сходятся три линии и больше'], [D.history.length, 'событий истории']]
+  [[heroes, 'героев'], [D.lines.length, 'линий'], [D.events.length, 'событий с героями'], [nodes, 'узлов, где сходятся три линии и больше'], [D.history.length, 'событий истории'], [D.world.length, 'событий в мире']]
     .forEach(([n, t]) => { const s = el('span'); s.append(el('b', '', n), ' ' + t); $('stats').append(s); });
   D.lines.forEach(l => { const s = el('span'); const d = el('i', 'dot'); d.style.setProperty('--c', `var(--l${lineIdx[l.id]})`); s.append(d, l.name); $('legend').append(s); });
   [2, 3, 4, 5].forEach(n => { const b = el('button', '', n + '+'); b.type = 'button'; b.title = `Узлы, где сходится не меньше ${n} линий`; b.onclick = () => { state.min = n; render(); }; b.dataset.n = n; $('seg').append(b); });
@@ -139,6 +144,7 @@ function buildGrid() {
   const sum = (label, fn) => { const tr = el('tr', 'sum'); tr.append(el('td', 'name', label)); D.periods.forEach(p => tr.append(el('td', '', fn(p.id) || '·'))); body.append(tr); };
   sum('Узлы (3+ линии)', id => D.events.filter(e => e.p === id && e.l.length >= 3).length);
   sum('События истории', id => D.history.filter(h => h.p === id).length);
+  sum('В мире', id => D.world.filter(x => x.p.includes(id)).length);
   D.lines.forEach(l => {
     const lr = el('tr', 'line'), td = el('td', '', l.name); td.colSpan = D.periods.length + 1; td.style.setProperty('--c', `var(--l${lineIdx[l.id]})`); lr.append(td); body.append(lr);
     l.persons.forEach(h => {
@@ -186,6 +192,10 @@ function render() {
   const hs = D.history.filter(h => period ? h.p === period : false), ul = $('history');
   $('htitle').textContent = period ? `В стране в это время (${hs.length})` : 'В стране в это время';
   ul.replaceChildren(...hs.map(h => { const li = el('li', 'hv' + (h.layer === 'lila' ? ' lila' : '')); li.append(el('time', '', h.y), el('span', '', h.t)); return li; }));
+  const ws = D.world.filter(x => period && x.p.includes(period)), wl = $('world');
+  $('wtitle').textContent = period ? `За пределами Индии (${ws.length})` : 'За пределами Индии';
+  wl.replaceChildren(...ws.map(x => { const li = el('li', 'hv'), d = el('div'); d.append(el('span', '', x.t), el('small', '', x.x)); li.append(el('time', '', x.to ? `${x.y}–${String(x.to).slice(2)}` : x.y), d); return li; }));
+  if (!ws.length) wl.append(el('li', 'empty', period ? 'Для этого периода в мировом календаре записей нет.' : 'Выберите период.'));
   if (!hs.length) ul.append(el('li', 'empty', period ? 'Для этого периода в картотеке истории записей нет.' : 'Выберите период, чтобы увидеть исторический фон.'));
 }
 </script>

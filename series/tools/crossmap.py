@@ -11,6 +11,8 @@
 """
 import argparse, collections, json, pathlib
 
+import yaml
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 # Линии сериала: код -> (название, теги героев). Состав — рабочий, правится здесь.
@@ -42,6 +44,10 @@ PERIODS = [("P00", "До явления", ""), ("P01", "Предки, явлен
            ("P09", "Путь в Пури", "1510"), ("P10", "Сарвабхаума", "1510"), ("P11", "Юг", "1510–12"),
            ("P12", "Пури, Ратха-ятра", "1512–14"), ("P13", "Гауда, Вриндаван", "1514–16"),
            ("P14", "Антья-лила", "1516–33"), ("P15", "После ухода", "1533 и позже")]
+# Годы периодов для мирового календаря (событие попадает во все периоды, чьи годы его накрывают)
+SPAN = {"P01": (1450, 1486), "P02": (1486, 1487), "P03": (1487, 1491), "P04": (1491, 1496), "P05": (1496, 1508),
+        "P06": (1508, 1509), "P07": (1509, 1510), "P08": (1510, 1510), "P09": (1510, 1510), "P10": (1510, 1510),
+        "P11": (1510, 1512), "P12": (1512, 1514), "P13": (1514, 1516), "P14": (1516, 1533), "P15": (1533, 1600)}
 PIDX = {p[0]: i for i, p in enumerate(PERIODS)}
 GAURA = "@mahaprabhu"
 # С какого периода герой действует сам. Раньше этого он в записях — поэт с подписью под падой или
@@ -144,11 +150,18 @@ def main():
                        "layer": h["layer"], "r": r if isinstance(r, list) else [r], "k": h.get("kind", "")})
     hs.sort(key=lambda h: (h["y"] or 0))
 
+    world = []
+    wf = ROOT / "series" / "world" / "events.yaml"
+    for e in (yaml.safe_load(wf.read_text(encoding="utf-8")) if wf.exists() else []):
+        a0, a1 = e["year"], e.get("to", e["year"])
+        world.append({"id": e["id"], "y": e["year"], "to": e.get("to"), "t": e["title"]["ru"], "x": e["text"],
+                      "r": e["region"], "th": e["theme"], "p": [p for p, (b0, b1) in SPAN.items() if a0 <= b1 and a1 >= b0]})
+
     out = {"periods": [{"id": p, "name": n, "years": y} for p, n, y in PERIODS],
            "lines": [{"id": c, "name": n, "persons": [{"id": t, "name": persons[t]["ru"], "presence": presence[t],
                                                       "first": first.get(t)} for t in tags]} for c, n, tags in LINES],
-           "events": [v for v in evs if v["k"]], "history": hs,
-           "stats": {"events_total": len(evs), "lilas_total": len(lilas), "history_total": len(hs)}}
+           "events": [v for v in evs if v["k"]], "history": hs, "world": world,
+           "stats": {"events_total": len(evs), "lilas_total": len(lilas), "history_total": len(hs), "world_total": len(world)}}
     d = ROOT / "series" / "data"
     d.mkdir(parents=True, exist_ok=True)
     (d / "crossmap.json").write_text("[\n" + json.dumps(out, ensure_ascii=False) + "\n]\n", encoding="utf-8")
@@ -174,7 +187,8 @@ def write_md(out, by_id, persons):
     for per in out["periods"]:
         nodes = [v for v in out["events"] if v["p"] == per["id"] and len(v["l"]) >= 3]
         hist = [h for h in out["history"] if h["p"] == per["id"]]
-        if not nodes and not hist:
+        wld = [x for x in out["world"] if per["id"] in x["p"]]
+        if not nodes and not hist and not wld:
             continue
         w += [f"### {per['id']} · {per['name']}" + (f" ({per['years']})" if per["years"] else ""), ""]
         for v in sorted(nodes, key=lambda v: -len(v["l"]))[:12]:
@@ -184,6 +198,8 @@ def write_md(out, by_id, persons):
         if hist:
             w += ["", "В стране и в мире: " + "; ".join(f"{h['y']} — {h['t']}" for h in hist[:14])
                   + (f" … (всего {len(hist)})" if len(hist) > 14 else "")]
+        if wld:
+            w += ["", "За пределами Индии: " + "; ".join(f"{x['y']} — {x['t']}" for x in wld)]
         w.append("")
     (ROOT / "series" / "CROSSMAP.md").write_text("\n".join(w) + "\n", encoding="utf-8")
 
