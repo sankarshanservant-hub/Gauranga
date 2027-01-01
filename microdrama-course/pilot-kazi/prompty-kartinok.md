@@ -16,6 +16,8 @@
 
 ## Стиль (добавлять в конец каждого промпта)
 
+Здесь глиняные куклы. Два других варианта, свиток и «как живое», есть в `tz-generator-seriya-1.md`: замените первую фразу.
+
 ```
 Handmade Bengali terracotta and painted clay figurine style, like a stop-motion puppet film: matte clay skin with faint fingerprints, large almond-shaped eyes with dark outline, simplified noble features, hand-woven cotton cloth. Warm oil-lamp palette: terracotta, ochre, cream, deep shadow. Bengal, early 16th century, before the Mughals. No text, no letters, no watermark, no glass, no chairs, no modern objects.
 ```
