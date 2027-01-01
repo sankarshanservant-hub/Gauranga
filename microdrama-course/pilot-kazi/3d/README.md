@@ -17,6 +17,7 @@ node build.mjs                 # dist/index.html — один файл, откр
 python zvuk.py <папка голосов>  # звук (нужны numpy, scipy, piper-tts); после него снова build
 node render.mjs sheet 480 9,34  # проверить отдельные планы
 node render.mjs 540 24 4        # out/seriya-1.mp4: ширина, кадров в секунду, процессов
+RANGE=72.5-82.5 node render.mjs 540 24 4   # переписать только отрезок
 ```
 
 После смены длительностей: `build` → `zvuk.py` → `build` → `render`. Звук сам берёт времена из `shots.js`.

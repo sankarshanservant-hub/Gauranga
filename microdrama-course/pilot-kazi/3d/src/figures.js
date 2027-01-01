@@ -59,7 +59,7 @@ const robeG=(bot)=>once('robe'+bot,()=>mesh((x,y,z)=>{const t=Math.min(1,Math.ma
 const sashG=()=>once('sash',()=>mesh((x,y,z)=>{const q=len(x,z*1.25,0)-.176;let d=Math.max(Math.abs(q)-.012,Math.abs(y-1.0)-.045);d=smin(d,cap(x,y,z,[.07,1,.14],[.09,.74,.17],.02,.028),.02);return d+.003*Math.sin((y+x*.3)*190)},[-.22,.68,-.19],[.22,1.07,.22],.008));
 const shoeG=()=>once('shoe',()=>mesh((x,y,z)=>smax(smin(ell(x,y,z,0,.035,.05,.045,.045,.12),ell(x,y,z,0,.05,-.03,.042,.06,.06),.03),-y,.01),[-.07,-.01,-.13],[.07,.13,.2],.006));
 
-const eyeG=()=>once('eye',()=>{const g=new THREE.SphereGeometry(.0188,28,28),p=g.attributes.position,c=[];
+const eyeG=()=>once('eye',()=>{const g=new THREE.SphereGeometry(.0188,96,96),p=g.attributes.position,c=[];
  for(let i=0;i<p.count;i++){const a=Math.acos(Math.min(1,p.getZ(i)/.0188));const k=a<.2?[.01,.006,.005]:a<.47?[.1,.035,.015]:[.72,.62,.5];c.push(...k)}
  g.setAttribute('color',new THREE.Float32BufferAttribute(c,3));return g});
 
