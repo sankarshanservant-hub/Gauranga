@@ -1,5 +1,6 @@
 // Раскадровка серии 1 в цифрах. Менять здесь: d — секунды, cam — откуда [куда, угол], set — что происходит (u — 0..1 внутри плана, t — секунды плана).
 import R from './rhythm.json';
+import {PR} from './profile.js';
 export const lerp=(a,b,k)=>a+(b-a)*k,cl=x=>Math.max(0,Math.min(1,x)),ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)},mix=(a,b,k)=>a.map((v,i)=>lerp(v,b[i],k));
 // высота руки над ударом: 0 в миг удара
 export const strike=T=>{const p=((T%R.period)+R.period)%R.period,h=[...R.hits,R.period];let i=0;while(p>=h[i+1])i++;const g=h[i+1]-h[i],q=(p-h[i])/g;return Math.pow(Math.sin(Math.PI*Math.pow(q,.8)),.9)*(g/.4)};
@@ -41,7 +42,7 @@ export const SHOTS=[
 {d:2.5,sc:D,cam:u=>[[.3,1.1,.5],[-.45,.36+.07*u,.0],44],hemi:1.6,lamp:1,fire:()=>.6,fill:1.6,set(a,T,u){house(a,T,{bow:.8});a.boy.g.visible=false;drumLap(a,0,0,.05);const l=.16*ss(.5,1,u),gr=ss(0,.32,u),rl=ss(.62,.9,u);a.drum.position.y+=l;const d=a.drum.position;a.kazi.place(-.53,-.44,0);a.kazi.g.position.y=-.62;a.kazi.gripEnds(a.drum,[0,-.45,1],{away:.11*(1-gr),up:.1*(1-gr)});
 
   // музыкант держит корпус снизу, потом отпускает
-  for(const s of[-1,1])a.mus.arm(s,[s*(.13+rl*.07),d.y-.131-rl*(l+.01),.185-rl*.01],[0,.12,1],[0,1,0],'rest')}},
+  for(const s of[-1,1])a.mus.arm(s,[s*(.13+rl*.07),d.y-PR(s*.45)-.022-rl*(l+.01),.185-rl*.01],[0,.12,1],[0,1,0],'rest')}},
 {d:3,sc:D,cam:u=>[[.3-.06*u,1.38,-.08],[.04,1.33,-1.75],50],lamp:.5,fire:()=>1.7,key:[[-.75,1.75,-.55],[.05,1.45,-1.75],3.6,'#ffa860'],set(a,T,u){house(a,T,{bow:1});a.kazi.place(-.04,-1.9,.25);a.kazi.look(.08,.46);a.kazi.face({open:.62,gy:.3,frown:.12,brow:.25});const r=-.15+.8*ss(.1,.85,u);holdDrum(a,.04,1.27,-1.52,r,.12*Math.sin(u*3))}},
 {d:1.5,sc:D,cam:u=>[[.06,1.02,.6],[0,1.5,-1.95],37],hemi:.25,lamp:.15,fire:()=>.5,back:1,set(a,T,u){house(a,T,{bow:1});a.kazi.place(0,-1.95,0);const k=ss(0,.6,u);a.drum.visible=true;const y=lerp(1.45,1.88,k),z=lerp(-1.62,-1.8,k);a.drum.position.set(0,y,z);a.drum.rotation.set(0,0,0);a.kazi.gripEnds(a.drum,[0,1,.25+.5*(1-k)]);a.kazi.look(0,-.1*k)}},
 {d:1,sc:D,cam:u=>[[.34,.66,-.5],[.5,.64,.2],23],lamp:1,fire:()=>1.3,fill:.5,set(a,T,u,t){house(a,T,{bow:.4});const k=ss(.12,.2,u)*(1-.45*ss(.3,1,u));a.boy.lean(.02-.12*k);a.boy.look(0,.1-.1*k);a.boy.face({open:k>.5?.05:1.1+.3*ss(.3,1,u),brow:.9,sad:.8*k+.3,mouth:.1*k})}},

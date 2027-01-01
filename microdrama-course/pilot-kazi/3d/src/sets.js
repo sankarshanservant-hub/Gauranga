@@ -1,16 +1,16 @@
 // Дом, улица, мриданга, черепки, лампа, факелы.
 import * as THREE from 'three';
 import {mesh,clay,smin,smax,ell,cap,box,len} from './sdf.js';
+import {PR} from './profile.js';
 let sd=7;export const rnd=()=>((sd=(sd*16807)%2147483647)/2147483647);
 const M=(g,m,x=0,y=0,z=0)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;return o};
 const rough=(g,a,f=3)=>{const p=g.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i),z=p.getZ(i),n=Math.sin(x*f+y*2.1)*Math.sin(y*f*1.3+z*f)*a;p.setXYZ(i,x+n*(Math.abs(g.parameters.width||1)<.5?1:.2),y,z+n)}g.computeVertexNormals();return g};
 const wall=(w,h,d,x,y,z,m)=>M(rough(new THREE.BoxGeometry(w,h,d,Math.ceil(w*7),Math.ceil(h*7),Math.ceil(d*7)),.018),m,x,y,z);
-export const PR=t=>{const a=Math.abs(t);return .088+.034*Math.cos(t*2.2)+(t<0?.014*Math.min(1,-t*1.4):-.018*Math.min(1,Math.max(0,t)))};// профиль глиняного корпуса, t=-1..1
 const HL=.29;
 export function mridanga(){const g=new THREE.Group(),pts=[];for(let i=0;i<=40;i++){const t=i/20-1;pts.push(new THREE.Vector2(PR(t),t*HL))}
  const b=M(new THREE.LatheGeometry(pts,56),clay('#a04e28',{freq:70,bump:.3}));b.rotation.z=-Math.PI/2;g.add(b);
  const strap=clay('#c9a877',{freq:90});for(let i=0;i<22;i++){const a=i/22*Math.PI*2,c=[];for(let k=0;k<=10;k++){const t=k/5-1,r=PR(t)+.003,q=a+(i%2?1:-1)*.07*t;c.push(new THREE.Vector3(t*HL,Math.cos(q)*r,Math.sin(q)*r))}g.add(M(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(c),16,.0024,5),strap))}
- for(const s of[-1,1]){const r=PR(s),k=new THREE.Group();const rim=M(new THREE.TorusGeometry(r+.002,.0095,10,48),clay('#b18d5b'));const sk=M(new THREE.CylinderGeometry(r,r,.008,48),clay('#dcc59c',{freq:50,bump:.12,mottle:.3}));sk.rotation.x=Math.PI/2;const sp=M(new THREE.CylinderGeometry(r*.47,r*.5,.011,40),clay('#15110f',{rough:.5,bump:.1}));sp.rotation.x=Math.PI/2;k.add(rim,sk,sp);k.rotation.y=Math.PI/2;k.position.x=s*HL;g.add(k)}
+ for(const s of[-1,1]){const r=PR(s),k=new THREE.Group();const rim=M(new THREE.TorusGeometry(r+.002,.0095,10,48),clay('#b18d5b'));const sk=M(new THREE.CylinderGeometry(r,r,.008,48),clay('#dcc59c',{freq:50,bump:.12,mottle:.3}));sk.rotation.x=Math.PI/2;const sp=M(new THREE.CylinderGeometry(r*(s<0?.66:.42),r*(s<0?.68:.44),.011,40),clay('#15110f',{rough:.5,bump:.1}));sp.rotation.x=Math.PI/2;k.add(rim,sk,sp);k.rotation.y=Math.PI/2;k.position.x=s*HL;g.add(k)}
  return g}
 function shard(t0,t1,a0,a1){const N=7,P=[],I=[],th=.011,j=[0,1,2,3].map(()=>[...Array(N+1)].map((_,i)=>(i===0||i===N)?0:(rnd()-.5)*.16));
  for(const s of[0,1])for(let i=0;i<=N;i++)for(let k=0;k<=N;k++){let u=i/N,v=k/N;const uu=u+(1-u)*j[0][k]+u*j[1][k],vv=v+(1-v)*j[2][i]+v*j[3][i];const t=t0+(t1-t0)*uu,a=a0+(a1-a0)*vv,r=PR(t)-s*th;P.push(t*HL,Math.cos(a)*r,Math.sin(a)*r)}
