@@ -111,4 +111,13 @@ export class Figure{
   put(a.u,sh,el);put(a.f,el,W);a.e.position.copy(el);a.sh.position.copy(sh);
   F.normalize();const Y=Nn.clone().negate();Y.addScaledVector(F,-Y.dot(F)).normalize();const X=Y.clone().cross(F);a.hd.position.copy(W);a.hd.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(X,Y,F));
   for(const k in a.hs)a.hs[k].visible=k===pose}
+ // ладони ложатся на торцы мриданги с боков; f — куда смотрят пальцы (мир), away — отвести руки от торцов
+ gripEnds(drum,f,{away=0,up=0,pose='flat'}={}){drum.updateMatrixWorld(true);this.g.updateMatrixWorld(true);const q=drum.getWorldQuaternion(new THREE.Quaternion()),ax=V(1,0,0).applyQuaternion(q),c=drum.getWorldPosition(V(0,0,0));
+  for(const e of[-1,1]){const n=ax.clone().multiplyScalar(-e),F=V(...f);F.addScaledVector(n,-F.dot(n)).normalize();
+   const w=c.clone().addScaledVector(ax,e*.3).addScaledVector(F,-.055).addScaledVector(n,-(.021+away));w.y+=up;
+   const s=this.g.worldToLocal(c.clone().addScaledVector(ax,e)).x<this.g.worldToLocal(c.clone()).x?-1:1;this.arm(s,w.toArray(),F.toArray(),n.toArray(),pose,true)}}
+ // черепок зажат между ладонью, большим пальцем и согнутыми пальцами правой руки
+ holdShard(o){this.g.updateMatrixWorld(true);const h=this.arms[0].hd;h.getWorldQuaternion(o.quaternion).multiply(new THREE.Quaternion().setFromAxisAngle(V(1,0,0),-.62));o.position.copy(h.localToWorld(V(.036,-.033,.058)));o.scale.setScalar(.85*this.g.scale.x)}
+ // точка черепка, которой он стучит
+ shardTip(){return this.arms[0].hd.localToWorld(V(.1,-.036,.058))}
 }

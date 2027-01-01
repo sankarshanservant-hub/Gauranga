@@ -21,9 +21,9 @@ const a={S,
  s3:F({skin:'#96603c',cloth:'#d8c89e',cloth2:'#d9b25a',chadar:1,shikha:1,tilak:1,mala:1,hair:'#1a120d'}),
  g1:F({stand:1,skin:'#96603e',cloth:'#5b4a34',cloth2:'#3b2f24',turban:'#7a4a2c',beard:.012,hair:'#17100c'}),
  g2:F({stand:1,skin:'#8a5838',cloth:'#4c4436',cloth2:'#3b2f24',turban:'#5d4a34',beard:.02,hair:'#17100c'}),
- drum:K.mridanga(),sh:K.shards(),hero:K.heroShard(),lampPos:[.36,0,-.12],lampJ:0};
+ drum:K.mridanga(),sh:K.shards(),hero:K.heroShard(),lampPos:[.36,0,-.12],lampJ:0,X:new THREE.Vector3(1,0,0)};
 S.add(a.drum,a.hero);a.sh.g.position.set(0,0,-2.1);S.add(a.sh.g);
-const lampO=K.lamp();lampO.rotation.y=2.6;S.add(lampO);
+const lampO=K.lamp();lampO.rotation.y=-2.25;S.add(lampO);
 const tor=[a.g1,a.g2].map((g,i)=>{const t=K.torch();g.g.add(t);g.hold=i?-1:1;t.position.set(g.hold*.34,1.42,.26);return t});
 // свет
 const hemi=new THREE.HemisphereLight('#5c6f9c','#3a2416',.35);S.add(hemi);
@@ -37,7 +37,7 @@ const num=(v,...x)=>typeof v==='function'?v(...x):(v??0);
 export let cur=SHOTS[0];
 function pose(T,free){const s=cur=SHOTS.find(s=>T<s.t0+s.d-1e-6)||SHOTS.at(-1),t=T-s.t0,u=t/s.d;
  for(const k in a)if(a[k]instanceof Figure){a[k].reset();a[k].g.visible=false}
- const inH=!s.st;house.visible=inH;str.visible=!inH;a.drum.visible=a.hero.visible=a.sh.g.visible=false;a.hero.scale.setScalar(.75);a.lampJ=0;a.still=0;a.kazi.body.scale.set(1,1,1);a.kazi.feet.forEach((f,i)=>{f.position.set((i?1:-1)*.09,0,.05);f.rotation.x=0});
+ const inH=!s.st;house.visible=inH;str.visible=!inH;a.drum.visible=a.hero.visible=a.sh.g.visible=false;a.hero.scale.setScalar(.612);a.lampJ=0;a.still=0;a.kazi.body.scale.set(1,1,1);a.kazi.feet.forEach((f,i)=>{f.position.set((i?1:-1)*.09,0,.05);f.rotation.x=0});
  const vis=inH?['boy','mom','mus','old','s1','s2','s3',...(s.fire&&s.n>7&&s.n<22?['kazi']:[]),...([8,9,12,13,15,16,18,21].includes(s.n)?['g1','g2']:[])]:['kazi','g1'];vis.forEach(k=>a[k].g.visible=true);
  if(inH){a.g1.place(-.8,-3.4,.05);a.g2.place(.8,-3.6,-.05)}if([10,14,17,19].includes(s.n))a.kazi.g.visible=false;
  s.set(a,T,u,t);[a.g1,a.g2].forEach((g,i)=>g.arm(g.hold,[g.hold*.34,1.2,.2],[-g.hold*.9,.1,.5],[0,.15,1],'grip'));
