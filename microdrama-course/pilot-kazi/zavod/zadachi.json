@@ -1,0 +1,647 @@
+{
+ "seriya": "Кази. Серия 1, «Мриданга»",
+ "dlina": 84.5,
+ "zadachi": [
+  {
+   "id": "kadr5",
+   "imya": "Кази: ужас, взгляд мимо нас",
+   "gruppa": "Последний план",
+   "vid": "kartinka",
+   "mini": "f/emo-5-uzhas.jpg",
+   "zachem": "На этом кадре Кази смотрит прямо на зрителя. Отводим взгляд в сторону, остальное не трогаем.",
+   "gde": "Nano Banana",
+   "ssylka": "https://gemini.google.com/app",
+   "nastr": [
+    "Nano Banana",
+    "вертикально"
+   ],
+   "refs": [
+    {
+     "name": "Что правим",
+     "src": "f/emo-5-uzhas.jpg"
+    }
+   ],
+   "prompt": "Keep everything exactly the same: face, terror, hand, clothes, light, background, framing. Change only the direction of his gaze: both eyes look up and far to the left, past the camera, into the dark. He does not look at the viewer.",
+   "proverka": [
+    "Глаза смотрят вверх и в сторону",
+    "Лицо, рука и фон не изменились"
+   ]
+  },
+  {
+   "id": "klipA",
+   "sek": 4,
+   "imya": "«Кто посмел?!»",
+   "gruppa": "Улица",
+   "vid": "video",
+   "mini": "f/emo-1-gnev.jpg",
+   "zachem": "Кази обернулся на стук. Гнев сменяется тревогой.",
+   "gde": "Flow",
+   "ssylka": "https://labs.google/flow",
+   "nastr": [
+    "Frames to Video",
+    "вертикально",
+    "360p",
+    "4 секунды"
+   ],
+   "refs": [
+    {
+     "name": "Первый кадр",
+     "src": "f/emo-1-gnev.jpg"
+    },
+    {
+     "name": "Последний кадр",
+     "src": "f/emo-2-trevoga.jpg"
+    }
+   ],
+   "prompt": "The man has just shouted angrily into the dark. Nobody is there. His breath catches, the anger breaks and slowly turns into alarm: eyebrows lift, eyes search the darkness, mouth half closes. He does not speak any words. The guard behind him stays still, the torch flame flickers. Static camera. Handmade clay puppet film. He never looks into the camera. Smooth continuous motion, no sudden jumps, face shape stays the same. Sound: only breathing, cloth and night crickets; no speech, no music, no drumming. No text, no cuts.",
+   "proverka": [
+    "Чувство читается за секунду",
+    "Лицо то же, что на листе Кази, борода с проседью",
+    "Нет рывков и дрожания",
+    "Он не смотрит в камеру"
+   ],
+   "seg": [
+    66.5,
+    68.5
+   ],
+   "nachat": 1,
+   "sloy": 2
+  },
+  {
+   "id": "klipB",
+   "sek": 4,
+   "imya": "Догадка",
+   "gruppa": "Последний план",
+   "vid": "video",
+   "mini": "f/emo-3-ishchet.jpg",
+   "zachem": "Он ищет в темноте и вдруг понимает, откуда стук.",
+   "gde": "Flow",
+   "ssylka": "https://labs.google/flow",
+   "nastr": [
+    "Frames to Video",
+    "вертикально",
+    "360p",
+    "4 секунды"
+   ],
+   "refs": [
+    {
+     "name": "Первый кадр",
+     "src": "f/emo-3-ishchet.jpg"
+    },
+    {
+     "name": "Последний кадр",
+     "src": "f/emo-4-ponyal.jpg"
+    }
+   ],
+   "prompt": "The man searches the dark with angry narrowed eyes, teeth clenched, breathing hard. Then he freezes: he understands where the sound comes from. The anger drains from his face, his eyebrows rise, his eyes widen, his mouth falls open. The camera slowly moves closer to his face. Handmade clay puppet film. He never looks into the camera. Smooth continuous motion, no sudden jumps, face shape stays the same. Sound: only breathing, cloth and night crickets; no speech, no music, no drumming. No text, no cuts.",
+   "proverka": [
+    "Чувство читается за секунду",
+    "Лицо то же, что на листе Кази, борода с проседью",
+    "Нет рывков и дрожания",
+    "Он не смотрит в камеру"
+   ],
+   "seg": [
+    72.5,
+    76.5
+   ],
+   "nachat": 0,
+   "sloy": 2
+  },
+  {
+   "id": "klipV",
+   "sek": 6,
+   "imya": "Ладонь на груди",
+   "gruppa": "Последний план",
+   "vid": "video",
+   "mini": "f/emo-4-ponyal.jpg",
+   "zachem": "Главный план серии. Рука ложится на грудь, и стук становится мридангой.",
+   "gde": "Flow",
+   "ssylka": "https://labs.google/flow",
+   "nastr": [
+    "Frames to Video",
+    "вертикально",
+    "360p",
+    "6 секунд"
+   ],
+   "refs": [
+    {
+     "name": "Первый кадр",
+     "src": "f/emo-4-ponyal.jpg"
+    },
+    {
+     "name": "Последний кадр",
+     "iz": "kadr5"
+    }
+   ],
+   "prompt": "The man slowly lowers his frightened eyes to his own chest. His right hand rises, trembling, and clutches the cloth on his chest. He gasps, his shoulders jerk, then he lifts his face in terror, breathing heavily, and holds this look to the end. The camera slowly pulls back to the waist. Handmade clay puppet film. He never looks into the camera. Smooth continuous motion, no sudden jumps, face shape stays the same. Sound: only breathing, cloth and night crickets; no speech, no music, no drumming. No text, no cuts.",
+   "proverka": [
+    "Чувство читается за секунду",
+    "Лицо то же, что на листе Кази, борода с проседью",
+    "Нет рывков и дрожания",
+    "Он не смотрит в камеру"
+   ],
+   "seg": [
+    76.5,
+    82.5
+   ],
+   "nachat": 0,
+   "sloy": 2
+  },
+  {
+   "id": "kusok3",
+   "imya": "Мриданга разбита",
+   "gruppa": "Куски по видео",
+   "vid": "video",
+   "mini": "f/mridanga.jpg",
+   "zachem": "Он любуется мридангой, а потом разбивает её.",
+   "gde": "Flow",
+   "ssylka": "https://labs.google/flow",
+   "nastr": [
+    "правка своего видео",
+    "Omni Flash",
+    "360p",
+    "12,5 с целиком",
+    "около 15 кредитов"
+   ],
+   "refs": [
+    {
+     "name": "Видео-образец",
+     "src": "f/kusok-3.mp4",
+     "video": 1
+    },
+    {
+     "name": "Кази",
+     "src": "f/kazi-list.jpg"
+    },
+    {
+     "name": "Мриданга",
+     "src": "f/mridanga.jpg"
+    },
+    {
+     "name": "Комната",
+     "src": "f/komnata.jpg"
+    },
+    {
+     "name": "Мальчик",
+     "src": "f/malchik-list.jpg"
+    },
+    {
+     "name": "Мать",
+     "src": "f/mat-list.jpg"
+    },
+    {
+     "name": "Кази, лица",
+     "src": "f/kazi-lica.jpg"
+    }
+   ],
+   "prompt": "Restyle this rough 3D animatic into a finished handmade clay puppet film. Keep exactly the same shots, cut points, camera angles, framing, poses, hand positions and timing. Replace EVERYTHING visible, in every shot: all people, clothes, objects, walls, sky and background. Nothing of the animatic surfaces may remain. Hands hold objects firmly, five fingers, objects never change shape. Facial expressions follow the animatic: strong and clear, changing smoothly, without sudden jumps.\nShot 1 (0 to 3 s): the key moment: he holds the drum at both ends, angry; his anger melts, eyebrows rise, eyes soften, lips part, he is enchanted by its beauty; then he catches himself and his face hardens into anger again. The camera moves closer.\nShot 2 (3 to 4.5 s): black silhouette: he raises the drum high above his head.\nShot 3 (4.5 to 5.5 s): the boy flinches from the crash, squeezes his eyes shut, then stares with huge terrified eyes and open mouth; his mother behind him gasps.\nShot 4 (5.5 to 7.5 s): broken terracotta shards and leather straps rock on the floor at the threshold, one shard rolls toward the camera.\nShot 5 (7.5 to 10.5 s): wide shot: everybody is frozen in shock, nobody breathes.\nShot 6 (10.5 to 12.5 s): one curved shard rolls to the boy's knee and stops.\nPeople and clothes come from the reference images, but their expressions come from the animatic, not from the calm reference sheets. Other villagers and guards have different faces from the main man. The man in the turban has a short GREYING beard, not black, and two identical brown shoes.\nMatte clay skin with faint fingerprints, hand-woven cotton, warm oil-lamp and torch light, deep shadows. Nobody looks into the camera. SOUND: the soundtrack of this video is a rough guide. Keep every hit and every silence at exactly the same moment, do not add, remove or shift any. Replace the artificial timbre with real close acoustic recording: crackling torches, a soft ring of a fingernail on fired clay, then one loud crash of a breaking clay drum, scattering shards, then complete silence, then one shard rolling on earth. No speech, no singing, no music. No text, no subtitles.",
+   "proverka": [
+    "Склейки на своих местах",
+    "Руки держат предметы, по пять пальцев",
+    "Предметы не меняют форму",
+    "Ничего не осталось от серого 3D-черновика"
+   ],
+   "seg": [
+    23,
+    35.5
+   ],
+   "sek": 12.5,
+   "nachat": 0,
+   "sloy": 1
+  },
+  {
+   "id": "kusok5",
+   "imya": "Черепок",
+   "gruppa": "Куски по видео",
+   "vid": "video",
+   "mini": "f/plan-24-pervyy.jpg",
+   "zachem": "Мальчик находит черепок и отбивает ритм.",
+   "gde": "Flow",
+   "ssylka": "https://labs.google/flow",
+   "nastr": [
+    "правка своего видео",
+    "Omni Flash",
+    "360p",
+    "9,5 с целиком",
+    "около 10 кредитов"
+   ],
+   "refs": [
+    {
+     "name": "Видео-образец",
+     "src": "f/kusok-5.mp4",
+     "video": 1
+    },
+    {
+     "name": "Мальчик",
+     "src": "f/malchik-list.jpg"
+    },
+    {
+     "name": "Комната",
+     "src": "f/komnata.jpg"
+    },
+    {
+     "name": "Мать",
+     "src": "f/mat-list.jpg"
+    }
+   ],
+   "prompt": "Restyle this rough 3D animatic into a finished handmade clay puppet film. Keep exactly the same shots, cut points, camera angles, framing, poses, hand positions and timing. Replace EVERYTHING visible, in every shot: all people, clothes, objects, walls, sky and background. Nothing of the animatic surfaces may remain. Hands hold objects firmly, five fingers, objects never change shape. Facial expressions follow the animatic: strong and clear, changing smoothly, without sudden jumps.\nShot 1 (0 to 2.5 s): in the dark the villagers look at each other, stunned, grief and fear on every face.\nShot 2 (2.5 to 4.5 s): the boy's hand closes around a terracotta shard on the floor.\nShot 3 (4.5 to 7.5 s): his hand taps the rim of the clay oil lamp with the shard in a steady rhythm, the flame trembles.\nShot 4 (7.5 to 9.5 s): close-up of the boy: he is about to cry, then hears the rhythm; his eyebrows rise, his eyes open wide with wonder, and a small brave smile appears.\nPeople and clothes come from the reference images, but their expressions come from the animatic, not from the calm reference sheets. Other villagers and guards have different faces from the main man. The man in the turban has a short GREYING beard, not black, and two identical brown shoes.\nMatte clay skin with faint fingerprints, hand-woven cotton, warm oil-lamp and torch light, deep shadows. Nobody looks into the camera. SOUND: the soundtrack of this video is a rough guide. Keep every hit and every silence at exactly the same moment, do not add, remove or shift any. Replace the artificial timbre with real close acoustic recording: night quiet, then a real curved terracotta shard tapping on the rim of a small fired clay lamp: dry, hollow, earthy. No speech, no singing, no music. No text, no subtitles.",
+   "proverka": [
+    "Склейки на своих местах",
+    "Руки держат предметы, по пять пальцев",
+    "Предметы не меняют форму",
+    "Ничего не осталось от серого 3D-черновика"
+   ],
+   "seg": [
+    45.5,
+    55
+   ],
+   "sek": 9.5,
+   "nachat": 0,
+   "sloy": 1
+  },
+  {
+   "id": "kusok1",
+   "imya": "Киртан обрывается",
+   "gruppa": "Куски по видео",
+   "vid": "video",
+   "mini": "f/malchik-list.jpg",
+   "zachem": "Поют, и вдруг все видят, кто вошёл.",
+   "gde": "Flow",
+   "ssylka": "https://labs.google/flow",
+   "nastr": [
+    "правка своего видео",
+    "Omni Flash",
+    "360p",
+    "13 с целиком",
+    "около 16 кредитов"
+   ],
+   "refs": [
+    {
+     "name": "Видео-образец",
+     "src": "f/kusok-1.mp4",
+     "video": 1
+    },
+    {
+     "name": "Мальчик",
+     "src": "f/malchik-list.jpg"
+    },
+    {
+     "name": "Мать",
+     "src": "f/mat-list.jpg"
+    },
+    {
+     "name": "Мриданга",
+     "src": "f/mridanga.jpg"
+    },
+    {
+     "name": "Комната",
+     "src": "f/komnata.jpg"
+    }
+   ],
+   "prompt": "Restyle this rough 3D animatic into a finished handmade clay puppet film. Keep exactly the same shots, cut points, camera angles, framing, poses, hand positions and timing. Replace EVERYTHING visible, in every shot: all people, clothes, objects, walls, sky and background. Nothing of the animatic surfaces may remain. Hands hold objects firmly, five fingers, objects never change shape. Facial expressions follow the animatic: strong and clear, changing smoothly, without sudden jumps.\nShot 1 (0 to 2.5 s): a man's palm beats the clay drum with joy and energy; orange torch light creeps over his hand.\nShot 2 (2.5 to 4 s): the boy's palm happily taps the same beat on his knee.\nShot 3 (4 to 6 s): in front the boy sings with closed eyes in pure bliss; behind him his mother stops singing: her eyes fly wide open, eyebrows rise, mouth opens in silent horror as she sees someone at the door.\nShot 4 (6 to 7.5 s): the drummer's palm freezes in the air, trembling with fear.\nShot 5 (7.5 to 9.5 s): an old white-bearded singer: his song dies, his eyes widen, his face falls into fear.\nShot 6 (9.5 to 11.5 s): the boy's palm keeps tapping alone, carefree.\nShot 7 (11.5 to 13 s): the mother's hand quickly covers his hand and presses it tightly.\nPeople and clothes come from the reference images, but their expressions come from the animatic, not from the calm reference sheets. Other villagers and guards have different faces from the main man. The man in the turban has a short GREYING beard, not black, and two identical brown shoes.\nMatte clay skin with faint fingerprints, hand-woven cotton, warm oil-lamp and torch light, deep shadows. Nobody looks into the camera. SOUND: the soundtrack of this video is a rough guide. Keep every hit and every silence at exactly the same moment, do not add, remove or shift any. Replace the artificial timbre with real close acoustic recording: energetic playing of a real Bengali khol (fired clay drum) with small brass hand cymbals, then it breaks off and only a child's palm taps on his knee. No speech, no singing, no music. No text, no subtitles.",
+   "proverka": [
+    "Склейки на своих местах",
+    "Руки держат предметы, по пять пальцев",
+    "Предметы не меняют форму",
+    "Ничего не осталось от серого 3D-черновика"
+   ],
+   "seg": [
+    0,
+    13
+   ],
+   "sek": 13,
+   "nachat": 0,
+   "sloy": 1
+  },
+  {
+   "id": "kusok2",
+   "imya": "Кази в дверях",
+   "gruppa": "Куски по видео",
+   "vid": "video",
+   "mini": "f/kazi-lica.jpg",
+   "zachem": "Он забирает мридангу из рук музыканта.",
+   "gde": "Flow",
+   "ssylka": "https://labs.google/flow",
+   "nastr": [
+    "правка своего видео",
+    "Omni Flash",
+    "360p",
+    "10 с целиком",
+    "около 10 кредитов"
+   ],
+   "refs": [
+    {
+     "name": "Видео-образец",
+     "src": "f/kusok-2.mp4",
+     "video": 1
+    },
+    {
+     "name": "Кази",
+     "src": "f/kazi-list.jpg"
+    },
+    {
+     "name": "Кази, лица",
+     "src": "f/kazi-lica.jpg"
+    },
+    {
+     "name": "Мриданга",
+     "src": "f/mridanga.jpg"
+    },
+    {
+     "name": "Комната",
+     "src": "f/komnata.jpg"
+    }
+   ],
+   "prompt": "Restyle this rough 3D animatic into a finished handmade clay puppet film. Keep exactly the same shots, cut points, camera angles, framing, poses, hand positions and timing. Replace EVERYTHING visible, in every shot: all people, clothes, objects, walls, sky and background. Nothing of the animatic surfaces may remain. Hands hold objects firmly, five fingers, objects never change shape. Facial expressions follow the animatic: strong and clear, changing smoothly, without sudden jumps.\nShot 1 (0 to 3 s): low angle: the man in the turban fills the doorway like a threat, torches behind him, he does not move.\nShot 2 (3 to 5.5 s): close-up: he leans forward over the seated people, eyebrows drawn down hard, burning narrow eyes, and says one short cold question; at the end his eyes flash wide.\nShot 3 (5.5 to 7.5 s): from above: the seated villagers shrink and bow their heads in fear.\nShot 4 (7.5 to 10 s): his hands press the two ends of the drum and pull it out of the musician's hands; the musician's fingers cling to it and lose it.\nPeople and clothes come from the reference images, but their expressions come from the animatic, not from the calm reference sheets. Other villagers and guards have different faces from the main man. The man in the turban has a short GREYING beard, not black, and two identical brown shoes.\nMatte clay skin with faint fingerprints, hand-woven cotton, warm oil-lamp and torch light, deep shadows. Nobody looks into the camera. SOUND: the soundtrack of this video is a rough guide. Keep every hit and every silence at exactly the same moment, do not add, remove or shift any. Replace the artificial timbre with real close acoustic recording: crackling torches, night crickets, creak of leather straps; no drumming. No speech, no singing, no music. No text, no subtitles.",
+   "proverka": [
+    "Склейки на своих местах",
+    "Руки держат предметы, по пять пальцев",
+    "Предметы не меняют форму",
+    "Ничего не осталось от серого 3D-черновика"
+   ],
+   "seg": [
+    13,
+    23
+   ],
+   "sek": 10,
+   "nachat": 0,
+   "sloy": 1
+  },
+  {
+   "id": "kusok4",
+   "imya": "Запрет",
+   "gruppa": "Куски по видео",
+   "vid": "video",
+   "mini": "f/kazi-lica-gnev.jpg",
+   "zachem": "Кази угрожает и уходит.",
+   "gde": "Flow",
+   "ssylka": "https://labs.google/flow",
+   "nastr": [
+    "правка своего видео",
+    "Omni Flash",
+    "360p",
+    "10 с целиком",
+    "около 10 кредитов"
+   ],
+   "refs": [
+    {
+     "name": "Видео-образец",
+     "src": "f/kusok-4.mp4",
+     "video": 1
+    },
+    {
+     "name": "Кази",
+     "src": "f/kazi-list.jpg"
+    },
+    {
+     "name": "Кази, лица",
+     "src": "f/kazi-lica.jpg"
+    },
+    {
+     "name": "Мальчик",
+     "src": "f/malchik-list.jpg"
+    },
+    {
+     "name": "Мать",
+     "src": "f/mat-list.jpg"
+    },
+    {
+     "name": "Комната",
+     "src": "f/komnata.jpg"
+    }
+   ],
+   "prompt": "Restyle this rough 3D animatic into a finished handmade clay puppet film. Keep exactly the same shots, cut points, camera angles, framing, poses, hand positions and timing. Replace EVERYTHING visible, in every shot: all people, clothes, objects, walls, sky and background. Nothing of the animatic surfaces may remain. Hands hold objects firmly, five fingers, objects never change shape. Facial expressions follow the animatic: strong and clear, changing smoothly, without sudden jumps.\nShot 1 (0 to 3.5 s): he first speaks with lazy contempt, raised eyebrows, heavy eyelids; then suddenly leans forward, eyes blazing, eyebrows crashing down, and threatens with his raised hand.\nShot 2 (3.5 to 5 s): the mother clutches the boy to herself, both with huge frightened eyes and raised eyebrows, her lips tremble.\nShot 3 (5 to 7.5 s): already turning away, chin up, he throws the last words over his shoulder with cold disdain.\nShot 4 (7.5 to 10 s): the three men with torches walk away into the night, the light leaves the room.\nPeople and clothes come from the reference images, but their expressions come from the animatic, not from the calm reference sheets. Other villagers and guards have different faces from the main man. The man in the turban has a short GREYING beard, not black, and two identical brown shoes.\nMatte clay skin with faint fingerprints, hand-woven cotton, warm oil-lamp and torch light, deep shadows. Nobody looks into the camera. SOUND: the soundtrack of this video is a rough guide. Keep every hit and every silence at exactly the same moment, do not add, remove or shift any. Replace the artificial timbre with real close acoustic recording: crackling torches, cloth, footsteps going away. No speech, no singing, no music. No text, no subtitles.",
+   "proverka": [
+    "Склейки на своих местах",
+    "Руки держат предметы, по пять пальцев",
+    "Предметы не меняют форму",
+    "Ничего не осталось от серого 3D-черновика"
+   ],
+   "seg": [
+    35.5,
+    45.5
+   ],
+   "sek": 10.0,
+   "nachat": 0,
+   "sloy": 1
+  },
+  {
+   "id": "kusok6",
+   "imya": "Тише",
+   "gruppa": "Куски по видео",
+   "vid": "video",
+   "mini": "f/mat-lica.jpg",
+   "zachem": "Мать хочет остановить сына и не может.",
+   "gde": "Flow",
+   "ssylka": "https://labs.google/flow",
+   "nastr": [
+    "правка своего видео",
+    "Omni Flash",
+    "360p",
+    "7 с целиком",
+    "около 7 кредитов"
+   ],
+   "refs": [
+    {
+     "name": "Видео-образец",
+     "src": "f/kusok-6.mp4",
+     "video": 1
+    },
+    {
+     "name": "Мальчик",
+     "src": "f/malchik-list.jpg"
+    },
+    {
+     "name": "Мать",
+     "src": "f/mat-list.jpg"
+    },
+    {
+     "name": "Комната",
+     "src": "f/komnata.jpg"
+    }
+   ],
+   "prompt": "Restyle this rough 3D animatic into a finished handmade clay puppet film. Keep exactly the same shots, cut points, camera angles, framing, poses, hand positions and timing. Replace EVERYTHING visible, in every shot: all people, clothes, objects, walls, sky and background. Nothing of the animatic surfaces may remain. Hands hold objects firmly, five fingers, objects never change shape. Facial expressions follow the animatic: strong and clear, changing smoothly, without sudden jumps.\nShot 1 (0 to 2 s): the boy taps the lamp with the shard; his mother's hand reaches in fast to stop him.\nShot 2 (2 to 4.5 s): her hand hovers, trembling, above his hand, then gives up and sinks to the floor beside it.\nShot 3 (4.5 to 7 s): close-up of the mother: fear and pain on her face slowly turn into trembling wonder, her eyes fill with light, her lips part.\nPeople and clothes come from the reference images, but their expressions come from the animatic, not from the calm reference sheets. Other villagers and guards have different faces from the main man. The man in the turban has a short GREYING beard, not black, and two identical brown shoes.\nMatte clay skin with faint fingerprints, hand-woven cotton, warm oil-lamp and torch light, deep shadows. Nobody looks into the camera. SOUND: the soundtrack of this video is a rough guide. Keep every hit and every silence at exactly the same moment, do not add, remove or shift any. Replace the artificial timbre with real close acoustic recording: a real curved terracotta shard tapping on the rim of a small fired clay lamp: dry, hollow, earthy, very quiet. No speech, no singing, no music. No text, no subtitles.",
+   "proverka": [
+    "Склейки на своих местах",
+    "Руки держат предметы, по пять пальцев",
+    "Предметы не меняют форму",
+    "Ничего не осталось от серого 3D-черновика"
+   ],
+   "seg": [
+    55,
+    62
+   ],
+   "sek": 7,
+   "nachat": 0,
+   "sloy": 1
+  },
+  {
+   "id": "kusok7",
+   "imya": "Улица",
+   "gruppa": "Куски по видео",
+   "vid": "video",
+   "mini": "f/ulica.jpg",
+   "zachem": "Кази идёт домой и слышит стук.",
+   "gde": "Flow",
+   "ssylka": "https://labs.google/flow",
+   "nastr": [
+    "правка своего видео",
+    "Omni Flash",
+    "360p",
+    "10,5 с целиком",
+    "около 11 кредитов"
+   ],
+   "refs": [
+    {
+     "name": "Видео-образец",
+     "src": "f/kusok-7.mp4",
+     "video": 1
+    },
+    {
+     "name": "Кази",
+     "src": "f/kazi-list.jpg"
+    },
+    {
+     "name": "Кази, лица",
+     "src": "f/kazi-lica.jpg"
+    },
+    {
+     "name": "Улица",
+     "src": "f/ulica.jpg"
+    }
+   ],
+   "prompt": "Restyle this rough 3D animatic into a finished handmade clay puppet film. Keep exactly the same shots, cut points, camera angles, framing, poses, hand positions and timing. Replace EVERYTHING visible, in every shot: all people, clothes, objects, walls, sky and background. Nothing of the animatic surfaces may remain. Hands hold objects firmly, five fingers, objects never change shape. Facial expressions follow the animatic: strong and clear, changing smoothly, without sudden jumps.\nShot 1 (0 to 2.5 s): he walks down the night lane pleased with himself, chin up, a self-satisfied half-smile; a guard with a torch follows.\nShot 2 (2.5 to 4.5 s): close-up of his brown leather shoes: they stop dead.\nShot 3 (4.5 to 6.5 s): close-up: he hears something, his face flashes with anger, he whips his head around, mouth open in an angry shout, eyebrows crashed down; then his eyes dart, anger breaks into alarm.\nShot 4 (6.5 to 9 s): his point of view: the empty dark lane, nobody there.\nShot 5 (9 to 10.5 s): the guard with the torch: bored and sleepy, then he glances sideways at his master with raised eyebrows, lips closed, puzzled: he himself hears nothing at all.\nPeople and clothes come from the reference images, but their expressions come from the animatic, not from the calm reference sheets. Other villagers and guards have different faces from the main man. The man in the turban has a short GREYING beard, not black, and two identical brown shoes.\nMatte clay skin with faint fingerprints, hand-woven cotton, warm oil-lamp and torch light, deep shadows. Nobody looks into the camera. SOUND: the soundtrack of this video is a rough guide. Keep every hit and every silence at exactly the same moment, do not add, remove or shift any. Replace the artificial timbre with real close acoustic recording: footsteps on earth, crickets, torch fire, his sharp breath, and a faint knocking of a terracotta shard on fired clay: dry, hollow, echoing in the empty lane. No speech, no singing, no music. No text, no subtitles.",
+   "proverka": [
+    "Склейки на своих местах",
+    "Руки держат предметы, по пять пальцев",
+    "Предметы не меняют форму",
+    "Ничего не осталось от серого 3D-черновика"
+   ],
+   "seg": [
+    62,
+    72.5
+   ],
+   "sek": 10.5,
+   "nachat": 0,
+   "sloy": 1
+  }
+ ],
+ "obrazcy": [
+  {
+   "name": "Кази",
+   "src": "f/kazi-list.jpg"
+  },
+  {
+   "name": "Кази, лица",
+   "src": "f/kazi-lica.jpg"
+  },
+  {
+   "name": "Кази, гнев",
+   "src": "f/kazi-lica-gnev.jpg"
+  },
+  {
+   "name": "Мальчик",
+   "src": "f/malchik-list.jpg"
+  },
+  {
+   "name": "Мальчик, лица",
+   "src": "f/malchik-lica.jpg"
+  },
+  {
+   "name": "Мать",
+   "src": "f/mat-list.jpg"
+  },
+  {
+   "name": "Мать, лица",
+   "src": "f/mat-lica.jpg"
+  },
+  {
+   "name": "Мриданга",
+   "src": "f/mridanga.jpg"
+  },
+  {
+   "name": "Комната",
+   "src": "f/komnata.jpg"
+  },
+  {
+   "name": "Улица",
+   "src": "f/ulica.jpg"
+  }
+ ],
+ "subtitry": [
+  [
+   16.35,
+   18.3,
+   "На чью силу вы надеетесь?"
+  ],
+  [
+   35.8,
+   37.3,
+   "Сегодня прощаю."
+  ],
+  [
+   37.4,
+   39,
+   "Услышу ещё раз —"
+  ],
+  [
+   39,
+   40.5,
+   "— отниму всё."
+  ],
+  [
+   40.7,
+   42.6,
+   "И дом, и касту."
+  ],
+  [
+   50,
+   53,
+   "[стук]"
+  ],
+  [
+   55.5,
+   56.9,
+   "Тише."
+  ],
+  [
+   72.5,
+   75,
+   "[стук]"
+  ]
+ ],
+ "etapy": [
+  [
+   "Сценарий",
+   1
+  ],
+  [
+   "Раскадровка",
+   1
+  ],
+  [
+   "3D-черновик",
+   1
+  ],
+  [
+   "Образцы",
+   1
+  ],
+  [
+   "Кадры и клипы",
+   0
+  ],
+  [
+   "Монтаж и звук",
+   0
+  ],
+  [
+   "Субтитры",
+   0
+  ],
+  [
+   "Выпуск",
+   0
+  ]
+ ]
+}

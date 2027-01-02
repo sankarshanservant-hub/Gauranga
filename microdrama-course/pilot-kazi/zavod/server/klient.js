@@ -1,0 +1,13 @@
+// Та же страница завода, но данные, файлы, Claude и нейросети идут через свой сервер.
+{const ask=async(u,o={})=>{const r=await fetch(u,o);if(r.status===401){location.reload();throw{code:'session_expired'}}if(r.status===204)return null;const d=await r.json().catch(()=>({}));if(!r.ok)throw{code:r.status===413?'unsupported_type':'server',message:d.oshibka||'Сервер не ответил'};return d};
+const J=(m,d)=>({method:m,headers:{'content-type':'application/json'},body:JSON.stringify(d)});let D=null,rev='';const L=[];
+const fire=()=>L.forEach(f=>f()),pull=async()=>{const r=await ask('api/dannye?rev='+rev);if(r){D=r;rev=r.rev;fire()}};let t;const tick=async()=>{clearTimeout(t);if(!document.hidden)await pull().catch(()=>{});t=setTimeout(tick,D?.doki.raboty.some(x=>['zhdet','delaet'].includes(x.data.sost))?4000:12000)};document.addEventListener('visibilitychange',()=>document.hidden||tick());
+const snap=c=>({docs:(D?.doki[c]||[]).map(x=>({id:x.id,data:()=>x.data})),metadata:{fromCache:false}});
+const w=async p=>{const r=await p;await pull().catch(()=>{});return r},db={doc:k=>({set:d=>w(ask('api/doc/'+k,J('PUT',d))),update:d=>w(ask('api/doc/'+k,J('PATCH',d))),delete:()=>w(ask('api/doc/'+k,{method:'DELETE'}))}),collection:c=>({add:d=>w(ask('api/doc/'+c,J('POST',d))),onSnapshot:f=>{const g=()=>f(snap(c));L.push(g);if(D)g()}})};
+const assets={upload:b=>ask('api/fayl',{method:'POST',body:b}),delete:id=>ask('api/fayl/'+id,{method:'DELETE'})};
+const b64=b=>new Promise((y,n)=>{const r=new FileReader();r.onload=()=>y(r.result.split(',')[1]);r.onerror=n;r.readAsDataURL(b)});
+const sample=async()=>{throw{code:'capability_removed'}};sample.limits=async()=>({images:{}});sample.json=async(tekst,o={})=>ask('api/claude',J('POST',{vid:o.zavod,tekst,kartinki:await Promise.all([].concat(o.images||[]).map(b64))}));
+const downloads={save:async({filename,data})=>{const u=URL.createObjectURL(data instanceof Blob?data:new Blob([data])),a=document.createElement('a');a.href=u;a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(u),3e4);return{status:'saved'}}};
+const lyudi={spisok:()=>ask('api/lyudi').then(r=>r.lyudi),pustit:(id,pustit)=>ask('api/lyudi/'+id,J('PUT',{pustit})),material:(n,b)=>ask('api/material/'+n,{method:'PUT',body:b})};
+const gen={limity:()=>ask('api/limity'),sdelat:q=>w(ask('api/sdelat',J('POST',q)))};let first;
+window.ZAVOD={blob:'_blob/',lyudi,ya:()=>D?.ya,vyhod:()=>ask('api/vyhod',{method:'POST'}).then(()=>location.reload())};window.claude={use:async n=>{if(n==='db'){await(first??=tick());return D?db:null}if(n==='sample')return(await gen.limity().catch(()=>({}))).pomoshchnik?sample:null;return{assets,downloads,gen}[n]||null}}}
