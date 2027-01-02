@@ -7,7 +7,7 @@ export function zapros(url,{method='GET',headers={},body,timeout=720000,max=80e6
 const json=b=>{try{return JSON.parse(b.toString('utf8'))}catch{return null}};
 function plokho(r,chto){const m=String(json(r.body)?.error?.message||'').slice(0,300);console.error(`[${chto}] ${r.status} ${m}`);
  if(r.status===429)return new Oshibka('Нейросеть просит подождать: слишком много запросов или кончились деньги на счёте.');
- if(r.status===401||r.status===403)return new Oshibka('Нейросеть не приняла ключ. Скажите хозяину завода.');
+ if(r.status===401||r.status===403)return new Oshibka('Нейросеть не приняла ключ. Скажите куратору завода.');
  if(r.status===400)return new Oshibka('Нейросеть не приняла задание: '+(/safety|policy|blocked|prohibited/i.test(m)?'сработали правила безопасности. Измените промпт или картинки.':'проверьте картинки и длину клипа.'));
  return new Oshibka('Нейросеть сейчас не отвечает. Попробуйте позже.')}
 const gh=x=>({'x-goog-api-key':GK(),'content-type':'application/json',...x});
@@ -31,7 +31,7 @@ export async function geminiVideo({refs,prompt,razmer,sek,format}){const im=refs
   f.push(m[1]);await zhdi(m[1],'видео');const b=await zapros(`${G}/v1beta/${m[1]}:download?alt=media`,{headers:gh(),timeout:180000});
   if(b.status===302&&b.headers.location){const l=new URL(b.headers.location);if(l.protocol!=='https:'||!/\.(googleapis|googleusercontent)\.com$/.test(l.hostname))throw new Oshibka('Неожиданный адрес файла',true);const e=await zapros(l,{timeout:180000});if(e.status>=400)throw plokho(e,'скачивание');return[e.body]}
   if(b.status>=400)throw plokho(b,'скачивание');return[b.body]}finally{for(const n of f)uberi(n)}}
-// любая другая сеть с картинками по образцу OpenAI: адрес, ключ, модель и цену задаёт хозяин в окружении
+// любая другая сеть с картинками по образцу OpenAI: адрес, ключ, модель и цену задаёт куратор в окружении
 export async function drugayaKartinka({refs,prompt,razmer,format}){const B=process.env.KARTINKI2_URL.replace(/\/$/,'');if(!/^https:\/\//.test(B)&&!process.env.ZAVOD_TEST)throw new Oshibka('Адрес второй нейросети должен начинаться с https');const im=refs.filter(r=>r.mime.startsWith('image/')).slice(0,8),m=process.env.KARTINKI2_MODEL,size=format==='9:16'?'1024x1536':'1536x1024',a={authorization:'Bearer '+process.env.KARTINKI2_KEY};let r;
  if(im.length){const g='zavod'+Date.now(),p=[];for(const[k,v]of[['model',m],['prompt',podpis(im,prompt)],['size',size]])p.push(Buffer.from(`--${g}\r\ncontent-disposition: form-data; name="${k}"\r\n\r\n${v}\r\n`));im.forEach((x,i)=>p.push(Buffer.from(`--${g}\r\ncontent-disposition: form-data; name="image[]"; filename="${i}.${x.mime.split('/')[1]}"\r\ncontent-type: ${x.mime}\r\n\r\n`),x.buf,Buffer.from('\r\n')));p.push(Buffer.from(`--${g}--\r\n`));r=await zapros(B+'/images/edits',{method:'POST',headers:{...a,'content-type':'multipart/form-data; boundary='+g},body:Buffer.concat(p)})}
  else r=await zapros(B+'/images/generations',{method:'POST',headers:{...a,'content-type':'application/json'},body:JSON.stringify({model:m,prompt,size,n:1})});
@@ -50,6 +50,13 @@ export function modeli(){const o=[];if(GK())o.push({id:'nano',imya:'Nano Banana 
  if(process.env.KARTINKI2_URL&&process.env.KARTINKI2_KEY)o.push({id:'vtoraya',imya:process.env.KARTINKI2_IMYA||process.env.KARTINKI2_MODEL,vid:'kartinka',f:drugayaKartinka,razmery:[{id:'std',imya:'обычное',cena:+process.env.KARTINKI2_CENA||.05}]});return o}
 // помощник: проверка дубля и правка промпта. Есть ключ Claude — он, нет — Gemini тем же ключом, что картинки и клипы
 const STR={type:'string'},LST={type:'array',items:STR},O=(p)=>({type:'object',properties:p,required:Object.keys(p),additionalProperties:false});
+// модели, которые куратор подключает на странице: адреса только свои, отсюда; проверка ключа бесплатная
+const proba=async(u,headers)=>(await zapros(u,{headers,timeout:20000,max:5e6}));
+export const SETI={
+ google:{imya:'Google',chto:'Картинки, клипы, проверка дублей и правка промптов. Одного этого ключа хватает на всё.',gde:'https://aistudio.google.com/apikey',pole:'GEMINI_API_KEY',proba:async k=>(await proba(`${G}/v1beta/models?pageSize=1`,{'x-goog-api-key':k})).status===200},
+ kling:{imya:'Kling',chto:'Ещё один способ делать клипы. Дороже Google.',gde:'https://kling.ai/dev',pole:'KLING_API_KEY',proba:async k=>{const t=Date.now(),r=await proba(`${KL()}/account/costs?start_time=${t-864e5}&end_time=${t}`,{authorization:'Bearer '+k});return r.status===200&&json(r.body)?.code===0}},
+ claude:{imya:'Claude',chto:'Проверяет дубли и правит промпты вместо Google.',gde:'https://platform.claude.com/settings/keys',pole:'ANTHROPIC_API_KEY',proba:async k=>{const{default:A}=await import('@anthropic-ai/sdk');try{await new A({apiKey:k,timeout:20000,maxRetries:0,...(process.env.ANTHROPIC_URL?{baseURL:process.env.ANTHROPIC_URL}:{})}).models.list({limit:1});return true}catch(e){if(e instanceof A.AuthenticationError||e instanceof A.PermissionDeniedError)return false;throw e}}}};
+export const zabudKlienta=()=>{kl=null};
 export const pomoshchnik=()=>process.env.ANTHROPIC_API_KEY?'Claude':GK()?'Gemini':'';
 export const pomogi=x=>pomoshchnik()==='Claude'?claude(x):gemini(x);
 async function gemini({vid,tekst,kartinki}){const r=await zapros(`${G}/v1beta/interactions`,{method:'POST',timeout:180000,headers:gh({'api-revision':'2026-05-20'}),body:JSON.stringify({model:process.env.GEMINI_TEKST||'gemini-helium',store:false,input:[{type:'text',text:tekst},...kartinki.map(inl)],response_format:{type:'text',mime_type:'application/json',schema:SH[vid]}})});if(r.status>=400)throw plokho(r,'помощник');
@@ -57,6 +64,6 @@ async function gemini({vid,tekst,kartinki}){const r=await zapros(`${G}/v1beta/in
 const SH={proverka:O({itog:{type:'string',enum:['годится','переделать']},horosho:LST,ploho:LST,sovet:STR}),prompt:O({prompt:STR,chto:STR})};
 let kl;async function claude({vid,tekst,kartinki}){const{default:A}=await import('@anthropic-ai/sdk');kl??=new A({timeout:180000,maxRetries:1,...(process.env.ANTHROPIC_URL?{baseURL:process.env.ANTHROPIC_URL}:{})});
  let r;try{r=await kl.beta.messages.create({model:process.env.CLAUDE_MODEL||'claude-opus-5-6',max_tokens:6000,betas:['server-side-fallback-2026-07-01'],fallbacks:'default',output_config:{effort:'low',format:{type:'json_schema',schema:SH[vid]}},messages:[{role:'user',content:[...kartinki.map(k=>({type:'image',source:{type:'base64',media_type:k.mime,data:k.buf.toString('base64')}})),{type:'text',text:tekst}]}]})}
- catch(e){console.error('[claude]',e?.status||'',String(e?.message||'').slice(0,200));if(e instanceof A.RateLimitError)throw new Oshibka('Claude просит подождать. Попробуйте через минуту.');if(e instanceof A.AuthenticationError||e instanceof A.PermissionDeniedError)throw new Oshibka('Claude не принял ключ. Скажите хозяину завода.');throw new Oshibka('Claude сейчас не отвечает. Попробуйте позже.')}
+ catch(e){console.error('[claude]',e?.status||'',String(e?.message||'').slice(0,200));if(e instanceof A.RateLimitError)throw new Oshibka('Claude просит подождать. Попробуйте через минуту.');if(e instanceof A.AuthenticationError||e instanceof A.PermissionDeniedError)throw new Oshibka('Claude не принял ключ. Скажите куратору завода.');throw new Oshibka('Claude сейчас не отвечает. Попробуйте позже.')}
  const u=r.usage||{},cena=((u.input_tokens||0)*4+(u.output_tokens||0)*20)/1e6;if(r.stop_reason!=='end_turn'){const e=new Oshibka('Claude не смог ответить на это. Измените замечание.');e.cena=cena;throw e}
  return{otvet:JSON.parse(r.content.filter(b=>b.type==='text').map(b=>b.text).join('')),cena}}
