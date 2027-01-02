@@ -69,7 +69,7 @@ Ramakeli, a village of brahmanas, stood on the bank of the Ganga right by the ci
 lived there, Rupa and Sanatana among them. Each of the brothers had a tank dug. The tanks are still there and are
 called Rupa-sagara and Sanatana-sagara[^11].
 
-The Lord came here in the autumn of 1513, or by another reckoning in 1514. So many people were following Him that
+The Lord came here in the autumn of 1514, or by another reckoning in 1513. So many people were following Him that
 fences and houses were broken along the way. He wanted to stay in Ramakeli unnoticed, but everyone found out. For
 four or five days there was singing. Yavanas too bowed from a distance and sang the name of Hari, and the fortress
 next door, with the sultan in it, frightened nobody, though Vrindavana Dasa calls him cruel[^12]. The *kotwal*, the

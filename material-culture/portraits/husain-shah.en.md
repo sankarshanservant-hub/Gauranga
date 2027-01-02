@@ -110,7 +110,8 @@ hinder the Lord was proclaimed with drums[^16].
 In Jayananda it is all the other way about. There the king is angry: who is this Chaitanya, before whom the trees bow
 their heads? Keshava, seize Him and bring Him here. The Lord heard this and turned back[^17]. It is exactly what the
 Vaishnavas of Ramakeli were afraid of. We follow the two chief biographies. There is a late story that the sultan came
-to Mahaprabhu in person. Only Churamanidasa has it, and nothing bears it out[^18].
+to Mahaprabhu in person. Churamanidasa has it, and so does a local tradition written down by Abid Ali, but nothing bears
+it out[^18].
 
 ## What he wore
 
