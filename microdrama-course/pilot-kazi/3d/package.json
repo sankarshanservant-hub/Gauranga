@@ -1,0 +1,1 @@
+{"name":"pilot-kazi-3d","private":true,"type":"module","scripts":{"build":"node build.mjs","render":"node render.mjs"},"dependencies":{"three":"0.170.0"},"devDependencies":{"esbuild":"0.24.0"}}
