@@ -12,7 +12,7 @@ const out=document.createElement('canvas').getContext('2d');
 const F=o=>{const f=new Figure(o);S.add(f.g);return f};
 const a={S,
  kazi:F({stand:1,skin:'#a8714a',cloth:'#414453',cloth2:'#7a2f22',turban:'#d8cdb6',beard:.045,beardC:'#3b342f',hair:'#241b16'}),
- boy:F({child:1,scale:.72,skin:'#b0764a',cloth:'#d9c79c',hairCap:1}),
+ boy:F({child:1,scale:.72,skin:'#b0764a',cloth:'#d9c79c',cloth2:'#c98a35',chadar:2,hairCap:1}),
  mom:F({sari:1,skin:'#a96f48',cloth:'#b4532f'}),
  mus:F({skin:'#9a6340',cloth:'#dccba4',cloth2:'#c98a35',chadar:1,shikha:1,tilak:1,mala:1,hair:'#1a120d'}),
  old:F({skin:'#a06c48',cloth:'#e0d3b4',cloth2:'#e0d3b4',chadar:1,shikha:1,tilak:1,mala:1,beard:.03,beardC:'#cfc6b6',hair:'#cfc6b6'}),

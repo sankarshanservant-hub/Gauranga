@@ -50,6 +50,8 @@ const dhotiG=()=>once('dhoti',()=>mesh((x,y,z)=>{const ax=Math.abs(x);let d=ell(
  d=smax(d,y-.27,.03);return d+.0055*Math.sin(ax*55+z*38+Math.sin(y*20))},[-.43,-.03,-.22],[.43,.3,.42],.0105));
 const chadarG=()=>once('chadar',()=>mesh((x,y,z)=>{let d=seatSkin(x,y,z)-.016;d=smax(d,-(y-.5-x*1.15+.16*Math.max(0,-z*6)),.02);
  d=smin(d,cap(x,y,z,[.19,.55,-.08],[.16,.15,-.13],.045,.06),.05);return d+.005*Math.sin((y*.8+x)*85)},[-.28,.05,-.22],[.3,.68,.2],.0085));
+// детская накидка: закрывает плечи, грудь и спину
+const shawlG=()=>once('shawl',()=>mesh((x,y,z)=>{let d=seatSkin(x,y,z)-.019;d=smax(d,-(y-.27-.13*Math.abs(x+.05)*1.5),.02);d=smax(d,y-.655,.025);d=smin(d,cap(x,y,z,[.15,.6,.05],[-.12,.47,.125],.04,.045),.04);return d+.005*Math.sin((y*.9+x*.7)*85)},[-.3,.2,-.22],[.3,.7,.24],.0085));
 const sariG=()=>once('sari',()=>mesh((x,y,z)=>{const ax=Math.abs(x);let d=seatSkin(x,y,z)-.02;d=smin(d,ell(ax,y,z,.06,.45,.07,.06,.065,.055),.05);d=smax(d,y-.645,.03);
  d=smin(d,cap(x,y,z,[0,.6,-.1],[0,.12,-.15],.13,.17),.06);return d+.0045*Math.sin((y*.7-x)*80)},[-.3,.05,-.35],[.3,.72,.22],.0095));
 const robeG=(bot)=>once('robe'+bot,()=>mesh((x,y,z)=>{const t=Math.min(1,Math.max(0,(y-bot)/(1-bot)));
@@ -68,7 +70,7 @@ export class Figure{
   this.skin=S;const body=this.body=new THREE.Group();g.add(body);this.stand=!!o.stand;
   if(o.stand){this.robe=M(robeG(.07),C);body.add(this.robe,M(sashG(),C2));this.feet=[-1,1].map(s=>{const f=M(shoeG(),clay('#3a2013'));f.position.set(s*.09,0,.05);g.add(f);return f});this.sh=[.19,1.385,-.012];this.hy=1.61;this.al=[.3,.265];this.ar=[.062,.05,.046]}
   else{body.add(M(dhotiG(),C));this.sh=[.19,.56,-.012];this.hy=.81;this.al=[.285,.25];this.ar=[.043,.035,.026];
-   if(o.sari)body.add(M(sariG(),C));else{body.add(M(seatG(),S));if(o.chadar)body.add(M(chadarG(),C2));
+   if(o.sari)body.add(M(sariG(),C));else{body.add(M(seatG(),S));if(o.chadar)body.add(M(o.chadar===2?shawlG():chadarG(),C2));
     if(o.mala)for(let i=0;i<34;i++){const a=i/34*Math.PI*2,b=M(once('bead',()=>new THREE.SphereGeometry(.0062,8,8)),once('beadm',()=>clay('#6b4324')));b.position.set(Math.sin(a)*.066,.645-Math.cos(a)*.022,-.02+Math.cos(a)*.066);body.add(b)}}}
   const h=this.head=new THREE.Group();h.position.set(0,this.hy,0);body.add(h);const hm=this.hm=new THREE.Group();h.add(hm);hm.position.z=.012;if(o.child)hm.scale.set(1.13,1.08,1.1);
   hm.add(M(headG(),S));this.lips=M(lipG(),clay(o.lip||'#7a3423',{freq:150,bump:.08,rough:.6}));hm.add(this.lips);
