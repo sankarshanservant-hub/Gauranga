@@ -99,8 +99,8 @@ export class Figure{
  lookAt(x,y,z,k=1){this.g.updateMatrixWorld(true);const p=this.body.worldToLocal(V(x,y,z)).sub(this.head.position),yw=Math.atan2(p.x,p.z),pt=-Math.atan2(p.y,Math.hypot(p.x,p.z));this.look(Math.max(-1.25,Math.min(1.25,yw))*k,Math.max(-.6,Math.min(.75,pt))*k)}
  // open: веки 0..1.4, gx/gy — взгляд, brow — подъём, frown — сведение, mouth — раскрытие, wide — растянутость
  face({open=1,gx=0,gy=0,brow=0,frown=0,sad=0,mouth=0,wide=1,smile=0}){for(const e of this.eyes){e.b.rotation.set(gy,gx,0);const a=-.62+ (1-open)*.9-gy*-.35;e.u.rotation.x=-( .62*open-.24*(1-open))+gy*.4;e.w.rotation.x=.5-.28*(1-Math.min(1,open))*1.2}
-  this.brows.forEach((b,i)=>{const s=i?1:-1;b.position.set(s*(.0335-frown*.005),.0335+brow*.012-frown*.005,.0905);b.rotation.set(-.2,s*.42,s*(-.02+frown*.33-sad*.38))});
-  const o=mouth>.04;this.lips.visible=!o;this.mouth.visible=this.ring.visible=o;this.lips.scale.set(wide*(1+smile*.18),1,1);if(o){this.mouth.scale.set(.0125*wide,.0035+.013*mouth,.011);this.ring.scale.set(.0135*wide,.005+.0125*mouth,.014)}}
+  this.brows.forEach((b,i)=>{const s=i?1:-1;b.position.set(s*(.0335-frown*.0065),.0335+brow*.0165-frown*.0085,.0905+frown*.002);b.rotation.set(-.2,s*.42,s*(-.02+frown*.52-sad*.6))});
+  const o=mouth>.04;this.lips.visible=!o;this.mouth.visible=this.ring.visible=o;this.lips.scale.set(wide*(1+smile*.18),1,1);if(o){this.mouth.scale.set(.0135*wide,.0035+.017*mouth,.011);this.ring.scale.set(.0145*wide,.005+.0165*mouth,.014)}}
  // запястье в точке p (мир или местные координаты), f — куда пальцы, n — куда ладонь
  arm(s,p,f,n,pose='rest',world=false){const a=this.arms[s<0?0:1],W=V(...p),F=V(...f),Nn=V(...n);this.g.updateMatrixWorld(true);
   if(world){this.g.worldToLocal(W);const q=this.g.getWorldQuaternion(new THREE.Quaternion()).invert();F.applyQuaternion(q);Nn.applyQuaternion(q)}
