@@ -3,7 +3,7 @@ python zvuk.py <папка с dmitri.onnx и irina.onnx>  ->  zvuk-seriya-1.m4a"
 import json,sys,os,subprocess,wave,tempfile
 import numpy as np
 from scipy.signal import butter,sosfilt,resample_poly,stft,istft
-SR=44100;rng=np.random.default_rng(3);VD=sys.argv[1]
+SR=44100;rng=np.random.default_rng(3);VD=sys.argv[1];GID=len(sys.argv)>2 and sys.argv[2]=='gid'  # gid — образец для Flow: без пения и речи
 SH={n:(t,d) for n,t,d in json.load(open('dist/shots.json'))};R=json.load(open('src/rhythm.json'));TOT=sum(SH[max(SH)])
 L=np.zeros((int((TOT+.1)*SR),2))
 def put(x,t,g=1,pan=0):
@@ -38,7 +38,7 @@ def voice(f0,end,scale=1,lag=0,seed=0):
     for vi in range(4):
         m=((w.astype(int)//2)%4==vi).astype(float);kk=int(.05*SR);m=np.convolve(m,np.ones(kk)/kk,'same');y=sum(g*bp(src,F*scale*.9,F*scale*1.1,1) for F,g in zip(VOW[vi],(1,.6,.25)));out+=m*y
     return out*(.75+.25*np.cos(2*np.pi*(w%1)))*env(t,[(0,1),(end-.25,1),(end,.0),(d,0)])
-for f0,end,sc,lag,pan,g in((131,7.6,1,.01,-.5,.5),(98,8.5,.96,.03,.5,.45),(131,9.1,1.02,.0,.1,.4),(165,6.9,1,.04,-.2,.25),(262,3.9,1.17,.02,.35,.3),(262,9.35,1.28,.03,.25,.26)): put(voice(f0,end,sc,lag,f0%7),0,g,pan)
+for f0,end,sc,lag,pan,g in((131,7.6,1,.01,-.5,.5),(98,8.5,.96,.03,.5,.45),(131,9.1,1.02,.0,.1,.4),(165,6.9,1,.04,-.2,.25),(262,3.9,1.17,.02,.35,.3),(262,9.35,1.28,.03,.25,.26)): GID or put(voice(f0,end,sc,lag,f0%7),0,g,pan)
 stop=SH[4][0]
 for t,i in hits(0,stop): put(drum(True),t,.75 if i in(0,3) else .25);put(drum(False),t,.4);put(kart(),t,.5 if i==0 else .25,-.3);put(slap(),t,.12,.2)
 for t,i in hits(stop,stop+1): put(kart(),t,.2,-.3)
@@ -81,10 +81,11 @@ def line(txt,t0,ls,lim,**k):
     x=say('dmitri',txt,ls);x=low(x,.92);x=x+.12*lp(x,300);x/=abs(x).max();print(f'{txt!r}: {len(x)/SR:.2f} с из {lim}');put(x,t0,.5);e=np.zeros(len(x)+SR//2)
     for dly,gg in((.031,.12),(.047,.09),(.071,.06)): e[int(dly*SR):int(dly*SR)+len(x)]+=x*gg
     put(lp(e,2500),t0,.5)
-line('На чью силу вы надеетесь?',SH[9][0]+.35,1.0,2.1)
-line('Сегодня прощаю.',SH[18][0]+.3,1.0,1.4);line('Услышу ещё раз,',SH[18][0]+1.9,1.0,1.5);line('отниму всё.',SH[19][0]+.1,1.05,1.35);line('И дом, и касту.',SH[20][0]+.25,1.1,1.8)
-x=say('irina','Тише.',1.3);f,tm,Z=stft(x,SR,nperseg=700);_,w=istft(abs(Z)*np.exp(2j*np.pi*rng.random(Z.shape)),SR,nperseg=700);w=bp(w,500,7500);put(w/abs(w).max(),SH[26][0]+.5,.3,.3)
+if not GID:
+    line('На чью силу вы надеетесь?',SH[9][0]+.35,1.0,2.1)
+    line('Сегодня прощаю.',SH[18][0]+.3,1.0,1.4);line('Услышу ещё раз,',SH[18][0]+1.9,1.0,1.5);line('отниму всё.',SH[19][0]+.1,1.05,1.35);line('И дом, и касту.',SH[20][0]+.25,1.1,1.8)
+    x=say('irina','Тише.',1.3);f,tm,Z=stft(x,SR,nperseg=700);_,w=istft(abs(Z)*np.exp(2j*np.pi*rng.random(Z.shape)),SR,nperseg=700);w=bp(w,500,7500);put(w/abs(w).max(),SH[26][0]+.5,.3,.3)
 L[int(q0*SR):int(q1*SR)]*=np.clip(1-np.arange(int(q1*SR)-int(q0*SR))/(.25*SR),0,1)[:,None]  # полная тишина после удара
 L=np.tanh(L*1.15/np.percentile(abs(L),99.95)*.8)*.95;L[-2000:]*=np.linspace(1,0,2000)[:,None]
 p=tempfile.mktemp('.wav');w=wave.open(p,'wb');w.setnchannels(2);w.setsampwidth(2);w.setframerate(SR);w.writeframes((L[:int(TOT*SR)]*32767).astype('<i2').tobytes());w.close()
-subprocess.run(['ffmpeg','-y','-loglevel','error','-i',p,'-af','loudnorm=I=-17:TP=-1.5:LRA=14','-ar','44100','-c:a','aac','-b:a','128k','zvuk-seriya-1.m4a'],check=True)
+subprocess.run(['ffmpeg','-y','-loglevel','error','-i',p,'-af','loudnorm=I=-17:TP=-1.5:LRA=14','-ar','44100','-c:a','aac','-b:a','128k','dist/zvuk-gid.m4a' if GID else 'zvuk-seriya-1.m4a'],check=True)

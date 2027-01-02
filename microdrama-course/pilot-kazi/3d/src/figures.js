@@ -73,7 +73,9 @@ export class Figure{
   const h=this.head=new THREE.Group();h.position.set(0,this.hy,0);body.add(h);const hm=this.hm=new THREE.Group();h.add(hm);hm.position.z=.012;if(o.child)hm.scale.set(1.13,1.08,1.1);
   hm.add(M(headG(),S));this.lips=M(lipG(),clay(o.lip||'#7a3423',{freq:150,bump:.08,rough:.6}));hm.add(this.lips);
   this.mouth=new THREE.Mesh(new THREE.SphereGeometry(1,20,14),new THREE.MeshStandardMaterial({color:'#1c0705',roughness:.9}));this.mouth.position.set(0,-.06,.081);hm.add(this.mouth);
-  this.ring=M(new THREE.TorusGeometry(1,.26,10,26),this.lips.material);this.ring.position.set(0,-.06,.089);hm.add(this.ring);
+  this.teeth=new THREE.Mesh(once('teeth',()=>mesh((x,y,z)=>Math.max(box(x,y,z+x*x*9,0,0,0,.0155,.0032,.003,.002),-(Math.abs(((x+.0155)/.0052)%1-.5)>.46?.0004:1)),[-.02,-.006,-.012],[.02,.006,.006],.0011)),new THREE.MeshStandardMaterial({color:'#e6dac2',roughness:.45}));hm.add(this.teeth);
+  this.up=M(once('ul',()=>mesh((x,y,z)=>cap(Math.abs(x),y,z,[0,.0008,0],[.02,-.003,-.0085],.0046,.0026),[-.027,-.009,-.015],[.027,.008,.007],.0018)),this.lips.material);this.lo=M(once('ll',()=>mesh((x,y,z)=>cap(Math.abs(x),y,z,[0,-.0008,0],[.0185,.0035,-.008],.0052,.0026),[-.027,-.009,-.015],[.027,.009,.008],.0018)),this.lips.material);hm.add(this.up,this.lo);
+  this.ring=new THREE.Group();this.ring.position.set(0,-.06,.089);hm.add(this.ring);
   const dark=clay(o.hair||'#17100c',{freq:140,bump:.4});
   const es=o.child?1.16:o.sari?1.08:1,em=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.18});
   const lid=once('lid',()=>new THREE.SphereGeometry(.0204,26,14,0,Math.PI*2,0,Math.PI/2)),lash=once('lash',()=>new THREE.TorusGeometry(.0206,.0011,6,30,Math.PI));
@@ -100,7 +102,8 @@ export class Figure{
  // open: веки 0..1.4, gx/gy — взгляд, brow — подъём, frown — сведение, mouth — раскрытие, wide — растянутость
  face({open=1,gx=0,gy=0,brow=0,frown=0,sad=0,mouth=0,wide=1,smile=0}){for(const e of this.eyes){e.b.rotation.set(gy,gx,0);const a=-.62+ (1-open)*.9-gy*-.35;e.u.rotation.x=-( .62*open-.24*(1-open))+gy*.4;e.w.rotation.x=.5-.28*(1-Math.min(1,open))*1.2}
   this.brows.forEach((b,i)=>{const s=i?1:-1;b.position.set(s*(.0335-frown*.0065),.0335+brow*.0165-frown*.0085,.0905+frown*.002);b.rotation.set(-.2,s*.42,s*(-.02+frown*.52-sad*.6))});
-  const o=mouth>.04;this.lips.visible=!o;this.mouth.visible=this.ring.visible=o;this.lips.scale.set(wide*(1+smile*.18),1,1);if(o){this.mouth.scale.set(.0135*wide,.0035+.017*mouth,.011);this.ring.scale.set(.0145*wide,.005+.0165*mouth,.014)}}
+  const o=mouth>.04,mo=Math.min(1.2,mouth),rd=this.o.child?.8:1;this.lips.visible=!o;for(const q of[this.mouth,this.up,this.lo,this.teeth])q.visible=o;this.lips.scale.set(wide*(1+smile*.18),1,1);
+  if(o){const w=(.92+.1*mo)*wide*rd,g=.003+.0195*mo;this.up.position.set(0,-.0525+.0012*mo,.0915);this.up.scale.set(w,1,1);this.lo.position.set(0,-.0565-g,.0895-.004*mo);this.lo.scale.set(w*(.97-.1*mo),1,1);this.mouth.position.set(0,-.0545-g*.5,.0805);this.mouth.scale.set(.0188*w,.0025+g*.56,.0105);this.teeth.position.set(0,-.0572,.0878);this.teeth.scale.set(w*.88,Math.min(1,.35+mo*1.3),1)}}
  // запястье в точке p (мир или местные координаты), f — куда пальцы, n — куда ладонь
  arm(s,p,f,n,pose='rest',world=false){const a=this.arms[s<0?0:1],W=V(...p),F=V(...f),Nn=V(...n);this.g.updateMatrixWorld(true);
   if(world){this.g.worldToLocal(W);const q=this.g.getWorldQuaternion(new THREE.Quaternion()).invert();F.applyQuaternion(q);Nn.applyQuaternion(q)}
