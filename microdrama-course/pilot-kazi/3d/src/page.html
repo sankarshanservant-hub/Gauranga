@@ -9,7 +9,7 @@ button{font:inherit;font-weight:600;color:inherit;background:var(--surface);bord
 <p id="hint">Потяните картинку, чтобы покрутить камеру. Колесо или щипок приближает, стрелки поднимают и сдвигают камеру.</p>
 <div class="r"><button id="snap">Зафиксировать кадр</button><button id="back" hidden>Вернуться к кадру</button><button id="fix" hidden>Убрать мой ракурс</button></div>
 <label id="lens" hidden>Ближе <input type="range" id="fov" min="14" max="75" step="0.5"> шире</label><p id="note" role="status"></p>
-<div class="r"><span class="seg" role="group" aria-label="Формат кадра"><button id="f1" aria-pressed="true">9:16</button><button id="f2" aria-pressed="false">16:9</button></span><label><input type="checkbox" id="z">Зоны экрана</label></div>
+<div class="r"><span class="seg" role="group" aria-label="Формат кадра"><button id="f1" aria-pressed="true">9:16</button><button id="f2" aria-pressed="false">16:9</button></span></div>
 <div class="r"><button id="g1">Комната</button><button id="g2">Улица</button><button id="g3">Кази</button><label><input type="checkbox" id="nu" checked>Номер плана</label></div>
 </div>
 <script>addEventListener('error',e=>{const l=document.getElementById('load');if(l)l.textContent='Сцена не запустилась: '+e.message})</script><script>setTimeout(()=>{__JS__},30)</script></body></html>
