@@ -7,7 +7,7 @@ if(fs.existsSync('zvuk-seriya-1.m4a'))execFileSync('ffmpeg',['-y','-loglevel','e
 const a=fs.existsSync('dist/zvuk.mp3')?'data:audio/mpeg;base64,'+fs.readFileSync('dist/zvuk.mp3').toString('base64'):'';
 const js=r.outputFiles[0].text.replace(/<\/script/g,'<\\/script');
 fs.writeFileSync('dist/index.html',fs.readFileSync('src/page.html','utf8').replace('__AUDIO__',()=>a).replace('__JS__',()=>js));
-// для сервера завода: звук отдельным файлом рядом, иначе страница в репозитории весит вдвое больше
+// для сервера студии: звук отдельным файлом рядом, иначе страница в репозитории весит вдвое больше
 fs.writeFileSync('../zavod/scena.html',fs.readFileSync('src/page.html','utf8').replace('__AUDIO__','zvuk.mp3').replace('__JS__',()=>js));
 console.log('dist/index.html',(fs.statSync('dist/index.html').size/1e6).toFixed(2)+' MB');
 
