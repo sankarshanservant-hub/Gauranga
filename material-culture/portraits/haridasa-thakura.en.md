@@ -118,7 +118,7 @@ happiness is with you, said the Lord, it isn't right for you to go away and leav
 > If one insect like me is gone, what does it matter? When an ant dies, what does the earth lose?
 
 In the morning the Lord came with everyone and began a kirtana. Haridasa seated Him in front of himself, held His feet
-to his heart, looked into His face and wept. "Sri Krishna Chaitanya," he said, and with that name he died.
+to his heart, looked into His face and wept. "Sri Krishna Chaitanya," he said, and with that name he departed.
 
 The Lord took him in His arms and danced. With His own hands He covered him with sand by the sea, and He Himself went
 round the shops with the end of His cloth held out, asking for prasada for the feast (`mc-haridasa-samadhi`). When
@@ -142,7 +142,8 @@ pull it out, and he is sitting there chanting the name. Murari and Karnapura say
 - What he looked like. In the Chaitanya-bhagavata he has arms reaching to the knees, eyes like lotuses and a face like
   the moon, as many saints are described. In Jayananda his body is like pure gold.
 - What he counted the names on.
-- How old he was and in what year he died. Kaviraja says only that he was old. The bakula tree over his hut in Puri is
+- How old he was and in what year he departed. Kaviraja says only that he was old. The sources differ on
+  the month too: Bhadra by the accepted date, Phalguna in Jayananda (`haridasa-departure`). The bakula tree over his hut in Puri is
   known from later tradition.
 
 People and cards: @haridasa-thakura, @advaita, @nityananda, @rupa-gosvami, @sanatana-gosvami, mc-japa-counting,

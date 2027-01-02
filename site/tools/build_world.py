@@ -61,7 +61,8 @@ ALSO = {'ev-gundicha-marjana': 'gundicha-and-ratha-yatra', 'ev-prataparudra-merc
         **dict.fromkeys(['ev-radha-desha-wandering', 'ev-lord-praises-ganga', 'ev-advaita-boat-ganga-vrindavana', 'ev-advaita-feast-shantipura', 'ev-devotees-bind-lord-by-name', 'ev-shachi-breaks-fast-nityananda', 'ev-nityananda-brings-navadvipa-to-shantipura', 'ev-crowds-cross-ganga-phulia', 'ev-achyuta-child-meets-sannyasi-lord', 'ev-farewell-shantipura'], 'shantipura-reunion'),
         **dict.fromkeys(['ev-sarvabhauma-meeting', 'ev-first-darshan-jagannatha', 'ev-gopinatha-sarvabhauma-debate'], 'sarvabhauma-deliverance'),
         **dict.fromkeys(['ev-departure-for-south', 'ev-alalanatha-prema-chain', 'ev-return-visit-ramananda'], 'ramananda-godavari'),
-        **dict.fromkeys(['ev-gauda-sultan-sees-crowds', 'ev-natashala-kanai-return', 'ev-departure-for-gauda'], 'ramakeli-rupa-sanatana')}
+        **dict.fromkeys(['ev-gauda-sultan-sees-crowds', 'ev-natashala-kanai-return', 'ev-departure-for-gauda'], 'ramakeli-rupa-sanatana'),
+        'ev-haridasa-puri-hut': 'haridasa-departure'}
 contexts = load('lila_context.json')   # разборы лил: по одному на событие
 events = load('history_events.json')
 persons = load('history_persons.json')
