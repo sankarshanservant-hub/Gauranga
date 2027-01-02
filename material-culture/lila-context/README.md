@@ -69,7 +69,7 @@
 | 8 | Сарвабхаума — **сделано**, `sarvabhauma-deliverance` | `ev-sarvabhauma-deliverance` (на странице рассказаны и `ev-sarvabhauma-meeting`, `ev-first-darshan-jagannatha`, `ev-gopinatha-sarvabhauma-debate`, коротко `ev-jagannatha-embraces-gaura`, `ev-sarvabhauma-verse-lord-returns`) |
 | 9 | Беседы с Раманандой Раем на Годавари — **сделано**, `ramananda-godavari` | `ev-ramananda-raya-godavari` (на странице коротко рассказаны и `ev-departure-for-south`, `ev-alalanatha-prema-chain`, `ev-kurma-vasudeva`, `ev-jiyada-nrisimha`, `ev-return-visit-ramananda`; упомянуто `ev-ramananda-governor-rajamahendri`) |
 | 10 | Уборка Гундичи и Ратха-ятра | `ev-gundicha-marjana`, `ev-ratha-yatra-gundicha`, `ev-prataparudra-mercy` |
-| 11 | Рамакели: Рупа и Санатана ночью у Господа | `ev-ramakeli-rupa-sanatana` |
+| 11 | Рамакели: Рупа и Санатана ночью у Господа — **сделано**, `ramakeli-rupa-sanatana` | `ev-ramakeli-rupa-sanatana` (на странице рассказаны и `ev-gauda-sultan-sees-crowds`, `ev-natashala-kanai-return`, коротко `ev-departure-for-gauda`) |
 | 12 | Уход Харидаса Тхакура | `ev-haridasa-departure` |
 
 Про запас: `ev-panihati-chida-dadhi`, `ev-varanasi-sannyasis`. Дальше — по порядку, с № 9.
@@ -120,3 +120,10 @@ Beautiful» (scsmath.com/books/Search_Sri_Krishna-Ch13.pdf). О Видьянаг
 Из опыта № 10: русские цитаты ЧЧ брать из `chaitanya-charitamrita/ed/vcd-rev/` (в `ed/vcd/` текст до правки, скрипт
 находит и его). Карнапура часто рассказывает о другом годе, чем Кришнадас Кавирадж: смотреть, после какого акта или
 сарги стоит сцена.
+
+Из опыта № 11: встречу с братьями в Рамакели дают Кришнадас Кавирадж и очевидец Мурари (3.18), а Вриндаван Дас рассказывает
+только о султане; братья у него приходят в Пури (А 9). Порядок остановок в ЧЧ М 1 и М 16 разный. По счёту Кавираджа выход из
+Пури — Виджая-дашами 1514 года, у Маджумдара 1513; «15 июня 1515 года» в рассказах о ярмарке взято из нынешнего календаря.
+О местах: Abid Ali, «Memoirs of Gaur and Pandua» (1931), с. 34–35, 50–51, 75–76, 88–89. О стихе, который прозвучал той ночью,
+Шрила Шридхар Махарадж говорит в «Sri Guru and His Grace», глава «The Line of Sri Rupa» (scsmathinternational.com отдаёт
+страницы только с обычным заголовком браузера); о самой Рамакели его слов не нашлось.
