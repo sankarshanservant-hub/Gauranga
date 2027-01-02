@@ -86,8 +86,6 @@ know by heart all over the world[^25]:
 
 > In every town and village throughout the world My holy name will be sung.
 
-He said it in a village under a wall, and behind that wall they might at any moment have decided to send for Him.
-
 What sort of man Husain Shah was you can read in his portrait (`husain-shah`), and about his court and wars in
 `hussain-shah-bengal`.
 
@@ -117,9 +115,10 @@ to the service of Hari[^31]. So for the time being the two ministers were to go 
 
 ## At midnight
 
-They changed their clothes and at midnight came to where He was staying. Nityananda Prabhu and Haridasa met them and went in to tell
-Him. The brothers came in with bunches of straw between their teeth and a cloth wound round the neck like a captive's rope, and lay
-down flat on the ground. A man who takes grass in his teeth is saying: I am a beast, don't be angry with me[^32].
+They changed their clothes and at midnight came to where He was staying. Nityananda Prabhu and Haridasa met them and went in to
+tell Him. The brothers came in with bunches of straw between their teeth and a cloth wound round the neck like a captive's rope,
+and lay down flat on the ground. A man who takes grass in his teeth is saying: I am like a beast that eats grass, don't be angry
+with me[^32].
 
 “Rise, rise! Good fortune has come.” They got up and began to speak, with the straw still in their teeth. We are low, and we serve
 the low. Jagai and Madhai were easier to save. They were born brahmanas, they lived in Navadvipa, and they never did other men's
@@ -127,9 +126,9 @@ dirty work for pay. We are *mlecchas* by birth. There is no one in the world mor
 
 About their birth this is not true, and about what they felt it is. “The brothers were born in a pure family of Karnata
 brahmanas; such words are spoken out of humility,” writes Shrila Bhaktisiddhanta. Elsewhere he adds that they are “eternally
-perfect associates of Krishna in Vraja,” and look like conditioned souls only to the eyes of the world[^34]. One of the verses spoken
-that night Rupa later put into his *Bhakti-rasamrita-sindhu*: there is no sinner like me, and I am ashamed even to ask forgiveness.
-Shrila B. R. Sridhar Maharaj retells that prayer in Rupa's voice[^35]:
+perfect associates of Krishna in Vraja,” and look like conditioned souls only to the eyes of the world[^34]. One of the verses
+spoken that night Rupa later put into his *Bhakti-rasamrita-sindhu*: there is no sinner like me, and I am ashamed even to ask
+forgiveness. Shrila B. R. Sridhar Maharaj retells that prayer in Rupa's voice[^35]:
 
 > Hoping against hope, I have come to You. And I have only one solace, that I am the real object of Your mercy.
 
@@ -140,8 +139,8 @@ your humility breaks My heart”[^36]. And He told them something that nobody in
 
 He told them to go home and not be afraid, Krishna would soon set them free. He laid His hands on their heads, and they took His
 feet and placed them on their own heads. Then He embraced them both and asked the others to be merciful to them too. Nityananda
-Prabhu, Haridasa, Shrivasa, Gadadhara, Mukunda, Jagadananda, Murari and Vakreshvara were there. The brothers fell at the feet of each
-one[^37].
+Prabhu, Haridasa, Shrivasa, Gadadhara, Mukunda, Jagadananda, Murari and Vakreshvara were there. The brothers fell at the feet of
+each one[^37].
 
 Murari was present, and he has left his own account, a shorter one. In it the Lord puts His foot on Sanatana's head and says: “You
 are a dweller of Vrindavana — truly, truly, there is no doubt.” And straight away He gives him the task of finding the lost holy
