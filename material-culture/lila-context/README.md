@@ -70,7 +70,7 @@
 | 9 | Беседы с Раманандой Раем на Годавари — **сделано**, `ramananda-godavari` | `ev-ramananda-raya-godavari` (на странице коротко рассказаны и `ev-departure-for-south`, `ev-alalanatha-prema-chain`, `ev-kurma-vasudeva`, `ev-jiyada-nrisimha`, `ev-return-visit-ramananda`; упомянуто `ev-ramananda-governor-rajamahendri`) |
 | 10 | Уборка Гундичи и Ратха-ятра | `ev-gundicha-marjana`, `ev-ratha-yatra-gundicha`, `ev-prataparudra-mercy` |
 | 11 | Рамакели: Рупа и Санатана ночью у Господа — **сделано**, `ramakeli-rupa-sanatana` | `ev-ramakeli-rupa-sanatana` (на странице рассказаны и `ev-gauda-sultan-sees-crowds`, `ev-natashala-kanai-return`, коротко `ev-departure-for-gauda`) |
-| 12 | Уход Харидаса Тхакура | `ev-haridasa-departure` |
+| 12 | Уход Харидаса Тхакура — **сделано**, `haridasa-departure` | `ev-haridasa-departure` (на странице коротко рассказаны и `ev-haridasa-puri-hut`, `ev-nama-rahasya-patala-haridasa-samadhi`) |
 
 Про запас: `ev-panihati-chida-dadhi`, `ev-varanasi-sannyasis`. Дальше — по порядку, с № 9.
 
@@ -127,3 +127,10 @@ Beautiful» (scsmath.com/books/Search_Sri_Krishna-Ch13.pdf). О Видьянаг
 О местах: Abid Ali, «Memoirs of Gaur and Pandua» (1931), с. 34–35, 50–51, 75–76, 88–89. О стихе, который прозвучал той ночью,
 Шрила Шридхар Махарадж говорит в «Sri Guru and His Grace», глава «The Line of Sri Rupa» (scsmathinternational.com отдаёт
 страницы только с обычным заголовком браузера); о самой Рамакели его слов не нашлось.
+
+Из опыта № 12: весь рассказ держится на одной главе, ЧЧ Антья 11; «Бхагавата», Мурари, Карнапура и Лочана об уходе молчат. У
+Джаянанды (Васу, 1897) есть дата, светлое четырнадцатое пхалгуны, против принятой Ананта-чатурдаши в бхадре. Поза в могиле в
+ЧЧ названа: *ш́ойа̄ила̄*, «уложили», а соль и сидячее положение пришли из поздних самадхи. О погребении санньяси — Дюбуа (изд.
+1906, с. 538–540), о Сварга-дваре — Hunter, «Orissa» 1, с. 144–146 (archive.org, orissa02huntgoog). Стихи Шрилы Бхактивиноды
+Тхакура о самадхи — bhaktivinodainstitute.org. Шрила Шридхар Махарадж упоминает чтение этой главы у самадхи своего гуру
+(scsmathinternational.com, SSM-OnSrilaPrabhupadsDisappearance); разбора самой лилы у него не нашли.
